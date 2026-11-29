@@ -199,11 +199,6 @@ const colorStory = getSchoolColorStory(slug);
               ? "At the Foot of the Wasatch."
               : `A closer look at ${data.SchoolName}`}
           </h2>
-          {isByuEditorialPrototype && (
-            <p className={styles.reviewNote}>
-              Prototype editorial copy · review before publication
-            </p>
-          )}
         </div>
         <p className={styles.introduction}>{introduction}</p>
       </section>
