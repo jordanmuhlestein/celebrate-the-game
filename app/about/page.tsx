@@ -50,7 +50,7 @@ export default function AboutPage() {
       >
         <h1
           style={{
-            color: "#1B5E20",
+            color: "var(--ctg-heritage-teal)",
             fontSize: "3rem",
             fontWeight: "800",
             marginBottom: "10px",
@@ -74,13 +74,13 @@ export default function AboutPage() {
       <div
         style={{
           backgroundColor: "#F7F8F4",
-          borderLeft: "6px solid #1B5E20",
+          borderLeft: "6px solid var(--ctg-heritage-teal)",
           padding: "30px",
           borderRadius: "12px",
           marginBottom: "40px",
         }}
       >
-        <h2 style={{ color: "#1B5E20" }}>
+        <h2 style={{ color: "var(--ctg-heritage-teal)" }}>
           The Idea
         </h2>
 
@@ -106,7 +106,7 @@ export default function AboutPage() {
         </p>
       </div>
 
-  <h2 style={{ color: "#1B5E20" }}>
+  <h2 style={{ color: "var(--ctg-heritage-teal)" }}>
   A Southern Mother and a Western Father
 </h2>
 
@@ -172,7 +172,7 @@ export default function AboutPage() {
   how to enjoy them.
 </p>
 
-      <h2 style={{ color: "#1B5E20" }}>
+      <h2 style={{ color: "var(--ctg-heritage-teal)" }}>
   The Lesson I Hope My Children Remember
 </h2>
 
@@ -195,7 +195,7 @@ export default function AboutPage() {
 
       <div
         style={{
-          backgroundColor: "#1B5E20",
+          backgroundColor: "var(--ctg-heritage-teal)",
           color: "white",
           padding: "24px",
           borderRadius: "12px",
@@ -229,7 +229,7 @@ export default function AboutPage() {
   learning and something worth appreciating.
 </p>
 
-      <h2 style={{ color: "#1B5E20" }}>
+      <h2 style={{ color: "var(--ctg-heritage-teal)" }}>
   Even the Officials
 </h2>
 
@@ -256,7 +256,7 @@ export default function AboutPage() {
 <div
   style={{
     backgroundColor: "#F7F8F4",
-    borderLeft: "6px solid #1B5E20",
+    borderLeft: "6px solid var(--ctg-heritage-teal)",
     padding: "20px",
     borderRadius: "10px",
     fontSize: "1.3rem",
@@ -275,7 +275,7 @@ export default function AboutPage() {
   part of something bigger than a single play.
 </p>
 
-      <h2 style={{ color: "#1B5E20" }}>
+      <h2 style={{ color: "var(--ctg-heritage-teal)" }}>
   Why Celebrate The Game Exists
 </h2>
 
@@ -309,7 +309,7 @@ export default function AboutPage() {
     marginTop: "60px",
     padding: "40px",
     textAlign: "center",
-    backgroundColor: "#1B5E20",
+    backgroundColor: "var(--ctg-heritage-teal)",
     color: "white",
     borderRadius: "14px",
   }}
@@ -352,7 +352,7 @@ export default function AboutPage() {
           textAlign: "center",
           fontSize: "1.3rem",
           fontWeight: "700",
-          color: "#1B5E20",
+          color: "var(--ctg-heritage-teal)",
         }}
       >
         Cheer for your team. Respect your opponent.

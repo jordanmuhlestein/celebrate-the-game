@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import Image from "next/image";
+import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
 
 export default async function ExperiencePage({
   params,
@@ -18,7 +19,8 @@ export default async function ExperiencePage({
         SchoolName,
         SchoolSlug,
         PrimaryColor,
-        SecondaryColor
+        SecondaryColor,
+        SchoolColors
       )
     `)
     .eq("experience_slug", slug)
@@ -29,6 +31,11 @@ export default async function ExperiencePage({
   }
 
 const school = experience.schools;
+const schoolTheme = getSchoolCardTheme(school?.SchoolSlug ?? "", {
+  PrimaryColor: school?.PrimaryColor,
+  SecondaryColor: school?.SecondaryColor,
+  SchoolColors: school?.SchoolColors,
+});
 
 const { data: photos } = await supabase
   .from("experience_photos")
@@ -76,9 +83,9 @@ const { data: relatedExperiences } = await supabase
       <div
         style={{
           backgroundColor:
-            school?.PrimaryColor || "#333333",
+            schoolTheme.backgroundColor,
           color:
-            school?.SecondaryColor || "#FFFFFF",
+            schoolTheme.color,
           padding: "30px",
           borderRadius: "12px",
           textAlign: "center",
@@ -173,8 +180,8 @@ const { data: relatedExperiences } = await supabase
 )}
  <h2
   style={{
-    backgroundColor: school?.PrimaryColor,
-    color: school?.SecondaryColor,
+    backgroundColor: schoolTheme.backgroundColor,
+    color: schoolTheme.color,
     padding: "12px",
     borderRadius: "8px",
     marginBottom: "16px",
@@ -263,9 +270,9 @@ const { data: relatedExperiences } = await supabase
           <h2
             style={{
               backgroundColor:
-                school?.PrimaryColor,
+                schoolTheme.backgroundColor,
               color:
-                school?.SecondaryColor,
+                schoolTheme.color,
               margin:
                 "-20px -20px 20px -20px",
               padding: "12px",
@@ -295,9 +302,9 @@ const { data: relatedExperiences } = await supabase
           <h2
             style={{
               backgroundColor:
-                school?.PrimaryColor,
+                schoolTheme.backgroundColor,
               color:
-                school?.SecondaryColor,
+                schoolTheme.color,
               margin:
                 "-20px -20px 20px -20px",
               padding: "12px",
@@ -326,9 +333,9 @@ const { data: relatedExperiences } = await supabase
           <h2
             style={{
               backgroundColor:
-                school?.PrimaryColor,
+                schoolTheme.backgroundColor,
               color:
-                school?.SecondaryColor,
+                schoolTheme.color,
               margin:
                 "-20px -20px 20px -20px",
               padding: "12px",
@@ -357,9 +364,9 @@ const { data: relatedExperiences } = await supabase
           <h2
             style={{
               backgroundColor:
-                school?.PrimaryColor,
+                schoolTheme.backgroundColor,
               color:
-                school?.SecondaryColor,
+                schoolTheme.color,
               margin:
                 "-20px -20px 20px -20px",
               padding: "12px",
@@ -405,9 +412,9 @@ const { data: relatedExperiences } = await supabase
           <h2
             style={{
               backgroundColor:
-                school?.PrimaryColor,
+                schoolTheme.backgroundColor,
               color:
-                school?.SecondaryColor,
+                schoolTheme.color,
               margin:
                 "-20px -20px 20px -20px",
               padding: "12px",
@@ -445,9 +452,9 @@ const { data: relatedExperiences } = await supabase
   <h2
     style={{
       backgroundColor:
-        school?.PrimaryColor,
+        schoolTheme.backgroundColor,
       color:
-        school?.SecondaryColor,
+        schoolTheme.color,
       margin:
         "-20px -20px 20px -20px",
       padding: "12px",

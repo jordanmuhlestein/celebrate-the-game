@@ -110,7 +110,7 @@ export default async function ConferencesPage() {
         <Link
           href="/feedback?page=/conferences"
           style={{
-            color: "#1B5E20",
+            color: "var(--ctg-heritage-teal)",
             fontWeight: "bold",
           }}
         >

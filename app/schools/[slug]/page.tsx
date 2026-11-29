@@ -1,5 +1,11 @@
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
+import { getSchoolColorStory } from "@/lib/schoolColorStories";
+import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
+import { contrastRatio, readableTextOn } from "@/lib/schoolCardTheme";
+import SchoolColorsSection from "./SchoolColorsSection";
+import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
+import styles from "./SchoolProfileOpening.module.css";
 
 export default async function SchoolPage({
   params,
@@ -59,110 +65,155 @@ console.log(
   experiencesError
 );
 
+// Verified, context-specific palette takes precedence for presentation only.
+// Supabase records are intentionally not changed.
+const colorPresentation = getSchoolColorPresentation(slug, {
+  PrimaryColor: data.PrimaryColor,
+  SecondaryColor: data.SecondaryColor,
+  SchoolColors: data.SchoolColors,
+});
+const profilePalette = colorPresentation.profile;
+const displayPrimary = profilePalette.first.hex;
+const displaySecondary = profilePalette.second.hex;
+const profileBackground = displayPrimary ?? "#234448";
+const readableProfileText = readableTextOn(profileBackground);
+const readableProfileLink =
+  displayPrimary && contrastRatio(displayPrimary, "#FFFFFF") >= 4.5
+    ? displayPrimary
+    : "#234448";
 
+const location = [data.City, data.State].filter(Boolean).join(", ");
+const hasSchoolColors = Boolean(
+  displayPrimary || displaySecondary
+);
+const heroBackground =
+  displayPrimary && displaySecondary
+    ? `linear-gradient(118deg, ${displayPrimary} 0%, ${displayPrimary} 48%, ${displaySecondary} 48%, ${displaySecondary} 55%, ${displayPrimary} 55%, ${displayPrimary} 63%, ${displaySecondary} 63%, ${displaySecondary} 70%, ${displayPrimary} 70%, ${displayPrimary} 100%)`
+    : displayPrimary ||
+      displaySecondary ||
+      "var(--ctg-heritage-teal)";
+const artworkStatus = hasSchoolColors
+  ? "Abstract school-color art · no campus photo"
+  : "Temporary color placeholder · school colors unavailable";
+const introTopics: string[] = [];
 
+if (data.SchoolWideTraditions) {
+  introTopics.push("traditions");
+}
 
+if (data.CampusLandmarks) {
+  introTopics.push("campus highlights");
+}
 
+if (data.SchoolHistory) {
+  introTopics.push("history");
+}
 
+if (experiences && experiences.length > 0) {
+  introTopics.push("experiences");
+}
+
+const formattedIntroTopics =
+  introTopics.length > 2
+    ? `${introTopics.slice(0, -1).join(", ")}, and ${introTopics[introTopics.length - 1]}`
+    : introTopics.join(" and ");
+const introduction = introTopics.length
+  ? `Explore ${data.SchoolName} through its ${formattedIntroTopics}.`
+  : `Explore the information currently available for ${data.SchoolName}.`;
+const isByuEditorialPrototype = slug === "brigham-young";
+const colorStory = getSchoolColorStory(slug);
 
   return (
-    <main
-  style={{
-    padding: "12px",
-    maxWidth: "100%",
-    overflowX: "hidden",
-  }}
->
-      <p>
+    <main className={styles.page}>
+      <SchoolAccentSync
+        slug={slug}
+        primary={displayPrimary}
+        secondary={displaySecondary}
+      />
+      <p className={styles.backLink}>
         <Link href="/schools">
           ← Back to Schools Directory
         </Link>
       </p>
 
-      <div
-  style={{
-    backgroundColor: data.PrimaryColor || "#333333",
-    color: data.SecondaryColor || "#FFFFFF",
-    padding: "24px",
-    borderRadius: "12px",
-    textAlign: "center",
-    marginBottom: "20px",
-    width: "100%",
-boxSizing: "border-box",
+      <header className={styles.identity}>
+        <div className={styles.identityAccent} aria-hidden="true">
+          {displayPrimary && (
+            <span style={{ backgroundColor: displayPrimary }} />
+          )}
+          {displaySecondary && (
+            <span style={{ backgroundColor: displaySecondary }} />
+          )}
+        </div>
 
-  }}
->
-  <div
-  style={{
-    fontSize: "clamp(1.75rem, 5vw, 2.25rem)",
-    fontWeight: "bold",
-  }}
->
-  {data.SchoolName}
-</div>
+        <div className={styles.identityContent}>
+          <p className={styles.eyebrow}>School profile</p>
+          <h1 className={styles.schoolName}>{data.SchoolName}</h1>
+          <div className={styles.schoolMeta}>
+            {data.Nickname && (
+              <span className={styles.nickname}>{data.Nickname}</span>
+            )}
+            {data.Nickname && location && (
+              <span className={styles.metaDivider} aria-hidden="true">
+                ·
+              </span>
+            )}
+            {location && <span className={styles.location}>{location}</span>}
+          </div>
 
-{data.Nickname && (
-  <div
-    style={{
-      fontSize: "1.4rem",
-      marginTop: "10px",
-      fontWeight: "500",
-    }}
-  >
-    {data.Nickname}
-  </div>
-)}
+          {data.conferences && (
+            <Link
+              className={styles.conferenceLink}
+              href={`/conferences/${data.conferences.ConferenceSlug}`}
+            >
+              {data.conferences.ConferenceAbbreviation}
+            </Link>
+          )}
+        </div>
 
+        <div
+          className={styles.heroVisual}
+          style={{ background: heroBackground }}
+          role="img"
+          aria-label={`${data.SchoolName} ${
+            hasSchoolColors
+              ? "abstract graphic using available school colors"
+              : "temporary heritage-color graphic because school-color data is unavailable"
+          }; no campus photograph or official logo is shown.`}
+        >
+          <span className={styles.artworkStatus}>{artworkStatus}</span>
+        </div>
+      </header>
 
-</div>
+      <section
+        className={styles.story}
+        aria-labelledby="school-introduction"
+      >
+        <div className={styles.storyHeading}>
+          <p className={styles.eyebrow}>School story</p>
+          <h2
+            className={styles.heroTitle}
+            id="school-introduction"
+          >
+            {isByuEditorialPrototype
+              ? "At the Foot of the Wasatch."
+              : `A closer look at ${data.SchoolName}`}
+          </h2>
+        </div>
+        <p className={styles.introduction}>{introduction}</p>
+      </section>
 
-      <div
-  style={{
-    marginBottom: "20px",
-    textAlign: "center",
-  }}
->
-  <div
-    style={{
-      fontSize: "1.1rem",
-      fontWeight: "bold",
-    }}
-  >
-    {data.City}, {data.State}
-  </div>
-</div>
-
-      <div
-  style={{
-    display: "flex",
-    justifyContent: "center",
-    marginBottom: "20px",
-  }}
->
-  {data.conferences && (
-    <Link
-      href={`/conferences/${data.conferences.ConferenceSlug}`}
-      style={{
-        backgroundColor:
-          data.conferences.ConferencePrimaryColor,
-        color:
-          data.conferences.ConferenceSecondaryColor,
-        padding: "8px 16px",
-        borderRadius: "999px",
-        textDecoration: "none",
-        fontWeight: "bold",
-      }}
-    >
-      {data.conferences.ConferenceAbbreviation}
-    </Link>
-  )}
-</div>
+      <SchoolColorsSection
+        palette={profilePalette}
+        storyTeaser={colorStory?.profileTeaser}
+      />
 
      <div
+  className={styles.sectionsGrid}
   style={{
     display: "grid",
     gridTemplateColumns:
-      "repeat(auto-fit, minmax(240px, 1fr))",
+      "repeat(auto-fit, minmax(min(100%, 240px), 1fr))",
     gap: "16px",
     width: "100%",
   }}
@@ -180,8 +231,8 @@ boxSizing: "border-box",
   >
     <h2
   style={{
-    backgroundColor: data.PrimaryColor,
-    color: data.SecondaryColor,
+    backgroundColor: profileBackground,
+    color: readableProfileText,
     marginBottom: "20px",
     padding: "12px",
     borderTopLeftRadius: "12px",
@@ -220,53 +271,10 @@ boxSizing: "border-box",
       width: "100%",
     }}
   >
-    <h2><b>School Colors</b></h2>
-
-    <div
-      style={{
-        display: "flex",
-        gap: "10px",
-        marginBottom: "12px",
-      }}
-    >
-      <div
-        style={{
-          width: "50px",
-          height: "50px",
-          borderRadius: "6px",
-          backgroundColor: data.PrimaryColor,
-          border: "1px solid #ccc",
-        }}
-      />
-
-      <div
-        style={{
-          width: "50px",
-          height: "50px",
-          borderRadius: "6px",
-          backgroundColor: data.SecondaryColor,
-          border: "1px solid #ccc",
-        }}
-      />
-    </div>
-
-    <p>{data.SchoolColors}</p>
-  </div>
-
-  <div
-    style={{
-      border: "1px solid #ccc",
-      borderRadius: "12px",
-      padding: "20px",
-      boxSizing: "border-box",
-      boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
-      width: "100%",
-    }}
-  >
 <h2
   style={{
-    backgroundColor: data.PrimaryColor,
-    color: data.SecondaryColor,
+    backgroundColor: profileBackground,
+    color: readableProfileText,
     marginBottom: "20px",
     padding: "12px",
     borderTopLeftRadius: "12px",
@@ -291,8 +299,8 @@ boxSizing: "border-box",
   >
     <h2
   style={{
-    backgroundColor: data.PrimaryColor,
-    color: data.SecondaryColor,
+    backgroundColor: profileBackground,
+    color: readableProfileText,
     marginBottom: "20px",
     padding: "12px",
     borderTopLeftRadius: "12px",
@@ -318,8 +326,8 @@ boxSizing: "border-box",
   >
     <h2
   style={{
-    backgroundColor: data.PrimaryColor,
-    color: data.SecondaryColor,
+    backgroundColor: profileBackground,
+    color: readableProfileText,
     marginBottom: "20px",
     padding: "12px",
     borderTopLeftRadius: "12px",
@@ -345,8 +353,8 @@ boxSizing: "border-box",
   >
     <h2
   style={{
-    backgroundColor: data.PrimaryColor,
-    color: data.SecondaryColor,
+    backgroundColor: profileBackground,
+    color: readableProfileText,
     marginBottom: "20px",
     padding: "12px",
     borderTopLeftRadius: "12px",
@@ -373,8 +381,8 @@ boxSizing: "border-box",
 >
   <h2
     style={{
-      backgroundColor: data.PrimaryColor,
-      color: data.SecondaryColor,
+      backgroundColor: profileBackground,
+      color: readableProfileText,
       marginBottom: "20px",
       padding: "12px",
       borderTopLeftRadius: "12px",
@@ -387,10 +395,11 @@ boxSizing: "border-box",
 
   {experiences && experiences.length > 0 ? (
     <div
+      className={styles.experiencesGrid}
       style={{
         display: "grid",
         gridTemplateColumns:
-          "repeat(auto-fit, minmax(220px, 1fr))",
+          "repeat(auto-fit, minmax(min(100%, 220px), 1fr))",
         gap: "16px",
       }}
     >
@@ -422,7 +431,7 @@ boxSizing: "border-box",
 <Link
   href={`/experiences/${experience.experience_slug}`}
   style={{
-    color: data.PrimaryColor,
+    color: readableProfileLink,
     textDecoration: "underline",
     fontWeight: "bold",
   }}
@@ -500,8 +509,8 @@ boxSizing: "border-box",
 >
   <h2
     style={{
-      backgroundColor: data.PrimaryColor,
-      color: data.SecondaryColor,
+      backgroundColor: profileBackground,
+      color: readableProfileText,
       marginBottom: "20px",
       padding: "12px",
       borderTopLeftRadius: "12px",
@@ -564,8 +573,8 @@ boxSizing: "border-box",
   >
     <h2
   style={{
-    backgroundColor: data.PrimaryColor,
-    color: data.SecondaryColor,
+    backgroundColor: profileBackground,
+    color: readableProfileText,
     marginBottom: "20px",
     padding: "12px",
     borderTopLeftRadius: "12px",

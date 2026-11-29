@@ -1,4 +1,4 @@
-import Image from "next/image";
+import CTGWordmark from "@/components/CTGWordmark";
 import Link from "next/link";
 
 export default function HomePage() {
@@ -18,26 +18,19 @@ export default function HomePage() {
     paddingTop: "40px",
   }}
 >
-  <Image
-  src="/celebrate-the-game-logo.png"
-  alt="Celebrate The Game"
-  width={800}
-  height={300}
-  priority
-  style={{
-    maxWidth: "700px",
-    width: "100%",
-    height: "auto",
-    margin: "0 auto 24px auto",
-    display: "block",
-  }}
-/>
+  <div
+    role="img"
+    aria-label="Celebrate The Game"
+    style={{ width: "min(100%, 580px)", margin: "0 auto 24px" }}
+  >
+    <CTGWordmark onLightBackground />
+  </div>
 
   <div
     style={{
       width: "120px",
       height: "4px",
-      backgroundColor: "#1B5E20",
+      backgroundColor: "var(--ctg-heritage-teal)",
       margin: "0 auto 24px",
       borderRadius: "999px",
     }}
@@ -60,8 +53,8 @@ export default function HomePage() {
 
       <div
   style={{
-    backgroundColor: "#F7F8F4",
-    borderLeft: "6px solid #1B5E20",
+    backgroundColor: "var(--ctg-warm-ivory)",
+    borderLeft: "6px solid var(--ctg-heritage-teal)",
     padding: "36px",
     borderRadius: "12px",
     marginBottom: "50px",
@@ -71,7 +64,7 @@ export default function HomePage() {
   <h2
     style={{
       marginTop: 0,
-      color: "#1B5E20",
+      color: "var(--ctg-heritage-teal)",
       fontSize: "1.75rem",
     }}
   >
@@ -129,7 +122,7 @@ export default function HomePage() {
       textAlign: "center",
       fontWeight: "700",
       fontSize: "1.2rem",
-      color: "#1B5E20",
+      color: "var(--ctg-heritage-teal)",
       marginTop: "30px",
     }}
   >
@@ -168,7 +161,7 @@ export default function HomePage() {
           >
             <h2
   style={{
-    color: "#1B5E20",
+    color: "var(--ctg-heritage-teal)",
     marginBottom: "16px",
   }}
 >
@@ -203,7 +196,7 @@ export default function HomePage() {
           >
             <h2
   style={{
-    color: "#1B5E20",
+    color: "var(--ctg-heritage-teal)",
     marginBottom: "16px",
   }}
 >
@@ -227,7 +220,7 @@ export default function HomePage() {
 >
   <h2
     style={{
-      color: "#1B5E20",
+      color: "var(--ctg-heritage-teal)",
       marginBottom: "30px",
     }}
   >

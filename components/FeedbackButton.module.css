@@ -1,0 +1,27 @@
+.feedbackButton {
+  display: inline-flex;
+  min-height: 48px;
+  align-self: flex-end;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 20px 24px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background-color: var(--ctg-heritage-teal);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.feedbackButton:focus-visible {
+  outline: 3px solid #d5a14a;
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .feedbackButton {
+    align-self: center;
+    margin: 20px 16px 24px;
+  }
+}

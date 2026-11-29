@@ -15,6 +15,7 @@ export default async function SchoolsPage() {
     SchoolSlug,
     PrimaryColor,
     SecondaryColor,
+    SchoolColors,
     conferences (
       ConferenceAbbreviation,
       ConferencePrimaryColor,
@@ -53,7 +54,7 @@ export default async function SchoolsPage() {
         <Link
           href="/feedback?page=/schools"
           style={{
-            color: "#1B5E20",
+            color: "var(--ctg-heritage-teal)",
             fontWeight: "bold",
           }}
         >

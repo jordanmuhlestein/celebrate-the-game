@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
 
 type School = {
   SchoolID: number;
@@ -13,6 +14,7 @@ type School = {
   SchoolSlug: string;
   PrimaryColor: string | null;
   SecondaryColor: string | null;
+  SchoolColors?: string | null;
 
   conferences?: {
     ConferenceAbbreviation: string;
@@ -81,7 +83,7 @@ export default function SchoolsDirectory({
         style={{
           display: "grid",
           gridTemplateColumns:
-            "repeat(auto-fill, minmax(320px, 1fr))",
+            "repeat(auto-fill, minmax(min(100%, 280px), 1fr))",
           gap: "20px",
           marginTop: "20px",
         }}
@@ -107,10 +109,7 @@ export default function SchoolsDirectory({
                 marginBottom: "8px",
                 padding: "16px",
                 borderRadius: "8px",
-                backgroundColor:
-                  school.PrimaryColor || "#333333",
-                color:
-                  school.SecondaryColor || "#FFFFFF",
+                ...getSchoolCardTheme(school.SchoolSlug, school),
               }}
             >
               {school.SchoolName}
