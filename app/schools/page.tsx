@@ -1,65 +1,70 @@
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
+import DirectoryIntro from "@/components/DirectoryIntro";
+import pageStyles from "@/components/DirectoryPage.module.css";
 import SchoolsDirectory from "./SchoolsDirectory";
 
 export default async function SchoolsPage() {
- const { data: schools, error } = await supabase
-  .from("schools")
-  .select(`
-    SchoolID,
-    SchoolName,
-    Nickname,
-    City,
-    State,
-    FoundingYear,
-    SchoolSlug,
-    PrimaryColor,
-    SecondaryColor,
-    SchoolColors,
-    conferences (
-      ConferenceAbbreviation,
-      ConferencePrimaryColor,
-      ConferenceSecondaryColor
-    ),
-    school_aliases (
-      alias,
-      alias_type
-    )
-  `)
-  .order("SchoolName");
+  const { data: schools, error } = await supabase
+    .from("schools")
+    .select(`
+      SchoolID,
+      SchoolName,
+      Nickname,
+      City,
+      State,
+      FoundingYear,
+      SchoolSlug,
+      PrimaryColor,
+      SecondaryColor,
+      SchoolColors,
+      conferences (
+        ConferenceAbbreviation,
+        ConferenceName,
+        ConferencePrimaryColor,
+        ConferenceSecondaryColor
+      ),
+      school_aliases (
+        alias,
+        alias_type
+      )
+    `)
+    .order("SchoolName");
 
   if (error) {
-    return <div>Error: {error.message}</div>;
+    return <main className={pageStyles.error} role="alert">Unable to load the schools directory. Please try again soon.</main>;
   }
-  
+
+  const schoolList = schools ?? [];
+  const conferenceNames = new Set(
+    schoolList.flatMap((school) => {
+      // Supabase may return a many-to-one relation as an object, not an array.
+      const relation = school.conferences;
+      const related = Array.isArray(relation) ? relation : relation ? [relation] : [];
+      return related.map((conference) => conference.ConferenceAbbreviation).filter(Boolean);
+    }),
+  );
 
   return (
-    <main
-      style={{
-        maxWidth: "1400px",
-        margin: "0 auto",
-        padding: "20px",
-      }}
-    >
-      <h1>Schools Directory</h1>
-
-      <SchoolsDirectory schools={schools || []} />
-
-      <div
-        style={{
-          marginTop: "40px",
-          textAlign: "center",
-        }}
-      >
-        <Link
-          href="/feedback?page=/schools"
-          style={{
-            color: "var(--ctg-heritage-teal)",
-            fontWeight: "bold",
-          }}
-        >
-          Suggest a correction or improvement
-        </Link>
+    <main className={pageStyles.page}>
+      <div className={pageStyles.shell}>
+        <DirectoryIntro
+          edition="School directory"
+          titleLead="Explore the"
+          titleAccent="schools."
+          description="Every campus has traditions worth discovering. Start with your own team, then get to know the one across the field."
+          primaryCount={schoolList.length}
+          primaryLabel="Schools to discover"
+          secondaryCount={conferenceNames.size}
+          secondaryLabel="Conferences represented"
+          alternateHref="/conferences"
+          alternateLabel="Browse by conference"
+        />
+        <SchoolsDirectory schools={schoolList} />
+        <p className={pageStyles.feedback}>
+          Know a story or detail we should improve?{" "}
+          <Link href="/feedback?page=/schools">Suggest a correction or addition</Link>
+        </p>
       </div>
     </main>
   );
