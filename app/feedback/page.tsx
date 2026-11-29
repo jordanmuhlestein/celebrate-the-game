@@ -160,7 +160,7 @@ function FeedbackForm({
           style={{
             marginTop: "20px",
             padding: "12px 24px",
-            backgroundColor: "#1B5E20",
+            backgroundColor: "var(--ctg-heritage-teal)",
             color: "white",
             border: "none",
             borderRadius: "8px",

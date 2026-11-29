@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
+import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
 
 export default async function ConferencePage({
   params,
@@ -27,7 +28,8 @@ console.log(data);
   SchoolSlug,
   Nickname,
   PrimaryColor,
-  SecondaryColor
+  SecondaryColor,
+  SchoolColors
 `)
     .eq("ConferenceID", data.ConferenceID)
     .order("SchoolName");
@@ -123,10 +125,7 @@ console.log(data);
     >
       <div
         style={{
-          backgroundColor:
-            school.PrimaryColor || "#333333",
-          color:
-            school.SecondaryColor || "#FFFFFF",
+          ...getSchoolCardTheme(school.SchoolSlug, school),
           borderRadius: "12px",
           padding: "16px",
           textAlign: "center",
