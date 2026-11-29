@@ -2,184 +2,127 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
+import { readableTextOn } from "@/lib/schoolCardTheme";
+import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
+import {
+  filterDirectorySchools,
+  getConferenceOptions,
+  getSchoolConferences,
+  getSchoolInitials,
+  type DirectorySchool,
+} from "@/lib/schoolDirectory";
+import styles from "./SchoolsDirectory.module.css";
 
-type School = {
-  SchoolID: number;
-  SchoolName: string;
-  Nickname: string | null;
-  City: string | null;
-  State: string | null;
-  FoundingYear: number | null;
-  SchoolSlug: string;
-  PrimaryColor: string | null;
-  SecondaryColor: string | null;
-  SchoolColors?: string | null;
-
-  conferences?: {
-    ConferenceAbbreviation: string;
-    ConferencePrimaryColor: string;
-    ConferenceSecondaryColor: string;
-  }[];
-
-  school_aliases?: {
-    alias: string;
-    alias_type: string;
-  }[];
-};
-
-export default function SchoolsDirectory({
-  schools,
-}: {
-  schools: School[];
-}) {
+export default function SchoolsDirectory({ schools }: { schools: DirectorySchool[] }) {
   const [search, setSearch] = useState("");
+  const [conferenceFilter, setConferenceFilter] = useState("");
 
-  const filteredSchools = useMemo(() => {
-    const term = search.toLowerCase();
-
-    return schools.filter((school) => {
-  const aliasMatch =
-    school.school_aliases?.some((alias) =>
-      alias.alias.toLowerCase().includes(term)
-    ) || false;
-
-  return (
-    school.SchoolName?.toLowerCase().includes(term) ||
-    school.Nickname?.toLowerCase().includes(term) ||
-    school.City?.toLowerCase().includes(term) ||
-    school.State?.toLowerCase().includes(term) ||
-    school.conferences?.[0]?.ConferenceAbbreviation
-      ?.toLowerCase()
-      .includes(term) ||
-    aliasMatch
+  const conferences = useMemo(() => getConferenceOptions(schools), [schools]);
+  const filteredSchools = useMemo(
+    () => filterDirectorySchools(schools, search, conferenceFilter),
+    [schools, search, conferenceFilter],
   );
-});
-  }, [schools, search]);
+
+  const isFiltered = Boolean(search.trim() || conferenceFilter);
+  const clearFilters = () => { setSearch(""); setConferenceFilter(""); };
 
   return (
-    <>
-      <input
-        type="text"
-        placeholder="Search schools, nicknames, cities, conferences..."
-        value={search}
-        onChange={(e) => setSearch(e.target.value)}
-        style={{
-          width: "100%",
-          maxWidth: "600px",
-          padding: "12px",
-          fontSize: "1rem",
-          borderRadius: "8px",
-          border: "1px solid #ccc",
-          marginBottom: "10px",
-        }}
-      />
-
-      <p>
-        <strong>{filteredSchools.length}</strong> Schools Found
-      </p>
-
-      <div
-        style={{
-          display: "grid",
-          gridTemplateColumns:
-            "repeat(auto-fill, minmax(min(100%, 280px), 1fr))",
-          gap: "20px",
-          marginTop: "20px",
-        }}
-      >
-        {filteredSchools.map((school) => (
-          <Link
-            key={school.SchoolID}
-            href={`/schools/${school.SchoolSlug}`}
-            style={{
-              textDecoration: "none",
-              color: "inherit",
-              border: "1px solid #ccc",
-              borderRadius: "12px",
-              padding: "16px",
-              boxShadow: "0 4px 10px rgba(0,0,0,0.15)",
-            }}
-          >
-            <div
-              style={{
-                fontSize: "1.25rem",
-                fontWeight: "bold",
-                textAlign: "center",
-                marginBottom: "8px",
-                padding: "16px",
-                borderRadius: "8px",
-                ...getSchoolCardTheme(school.SchoolSlug, school),
-              }}
-            >
-              {school.SchoolName}
-            </div>
-
-            {school.Nickname && (
-              <div
-                style={{
-                  textAlign: "center",
-                  fontWeight: "600",
-                  marginBottom: "12px",
-                  fontSize: "1rem",
-                }}
-              >
-                {school.Nickname}
-              </div>
-            )}
-
-            <p>
-              {school.City}, {school.State}
-            </p>
-
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "center",
-                marginTop: "8px",
-              }}
-            >
-              <div>
-                {school.FoundingYear && (
-                  <>
-                    <strong>Founded:</strong>{" "}
-                    {school.FoundingYear}
-                  </>
-                )}
-              </div>
-
-              {school.conferences?.[0] && (
-  <div
-    style={{
-      backgroundColor:
-        school.conferences[0].ConferencePrimaryColor,
-      color:
-        school.conferences[0].ConferenceSecondaryColor,
-      padding: "4px 10px",
-      borderRadius: "999px",
-      fontSize: "0.8rem",
-      fontWeight: "bold",
-    }}
-  >
-    {school.conferences[0].ConferenceAbbreviation}
-  </div>
-)}
-            </div>
-          </Link>
-        ))}
+    <section className={styles.section} aria-labelledby="school-directory-heading">
+      <div className={styles.sectionHeading}>
+        <div>
+          <p className={styles.kicker}>Find your next school</p>
+          <h2 id="school-directory-heading" className={styles.heading}>The school directory</h2>
+        </div>
+        <p className={styles.results} role="status" aria-live="polite">
+          <strong>{filteredSchools.length}</strong> of {schools.length} schools
+        </p>
       </div>
 
-      {filteredSchools.length === 0 && (
-        <p
-          style={{
-            marginTop: "20px",
-            fontWeight: "bold",
-          }}
-        >
-          No schools found.
-        </p>
+      <div className={styles.filterPanel} role="search" aria-label="Search and filter schools">
+        <div className={styles.searchGroup}>
+          <label className={styles.controlLabel} htmlFor="school-directory-search">Search schools</label>
+          <div className={styles.searchControl}>
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+              <circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" />
+            </svg>
+            <input
+              id="school-directory-search"
+              type="search"
+              placeholder="School, mascot, city, or nickname"
+              autoComplete="off"
+              value={search}
+              onChange={(event) => setSearch(event.target.value)}
+            />
+          </div>
+        </div>
+        <div className={styles.selectGroup}>
+          <label className={styles.controlLabel} htmlFor="school-conference-filter">Conference</label>
+          <select id="school-conference-filter" value={conferenceFilter} onChange={(event) => setConferenceFilter(event.target.value)}>
+            <option value="">All conferences</option>
+            {conferences.map(([abbreviation, name]) => (
+              <option key={abbreviation} value={abbreviation}>{abbreviation} — {name}</option>
+            ))}
+          </select>
+        </div>
+        {isFiltered && (
+          <button className={styles.clearButton} type="button" onClick={clearFilters}>Clear filters</button>
+        )}
+      </div>
+
+      <div className={styles.listHeading}>
+        <p>Browse the schools <span aria-hidden="true">—</span> A to Z</p>
+        <span className={styles.listHint}>Select a school to explore its traditions and history.</span>
+      </div>
+
+      {filteredSchools.length > 0 ? (
+        <div className={styles.grid}>
+          {filteredSchools.map((school) => {
+            const palette = getSchoolColorPresentation(school.SchoolSlug, school).profile;
+            const primary = palette.first.hex ?? "#234448";
+            const secondary = palette.second.hex ?? "#D5A14A";
+            const cityState = [school.City, school.State].filter(Boolean).join(", ");
+            const conference = getSchoolConferences(school)[0]?.ConferenceAbbreviation;
+            return (
+              <Link key={school.SchoolID} href={`/schools/${school.SchoolSlug}`} className={styles.card}>
+                <div className={styles.cardRail} aria-hidden="true">
+                  <span style={{ backgroundColor: primary }} />
+                  <span style={{ backgroundColor: secondary }} />
+                </div>
+                <div className={styles.cardContent}>
+                  <div className={styles.cardTop}>
+                    <span className={styles.cardEyebrow}>School profile</span>
+                    {conference && <span className={styles.conferenceTag}>{conference}</span>}
+                  </div>
+                  <div className={styles.cardIdentity}>
+                    <div className={styles.letterMark} style={{ backgroundColor: primary, color: readableTextOn(primary) }} aria-hidden="true">
+                      <span>{getSchoolInitials(school.SchoolName)}</span>
+                      <span className={styles.letterMarkStripe} style={{ backgroundColor: secondary }} />
+                    </div>
+                    <div className={styles.identityText}>
+                      <h3>{school.SchoolName}</h3>
+                      <p>{school.Nickname || "Discover the campus"}</p>
+                    </div>
+                  </div>
+                  <div className={styles.cardDetails}>
+                    {cityState && <span>{cityState}</span>}
+                    {school.FoundingYear && school.FoundingYear > 0 && <span>Est. {school.FoundingYear}</span>}
+                  </div>
+                </div>
+                <div className={styles.cardFooter}>
+                  <span>Explore school profile</span>
+                  <span className={styles.cardArrow} aria-hidden="true">↗</span>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      ) : (
+        <div className={styles.emptyState}>
+          <p className={styles.emptyTitle}>No schools found with those filters.</p>
+          <p>Try another name or choose a different conference.</p>
+          <button type="button" onClick={clearFilters}>Show all schools</button>
+        </div>
       )}
-    </>
+    </section>
   );
 }

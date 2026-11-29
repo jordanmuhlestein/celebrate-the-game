@@ -1,0 +1,62 @@
+.section { min-width: 0; }
+.sectionHeading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 30px; margin-bottom: 19px; }
+.kicker { margin: 0 0 7px; color: #6c694f; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; }
+.heading { margin: 0; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 3.6vw, 2.9rem); font-weight: 700; letter-spacing: -0.035em; line-height: 1.12; }
+.results { margin: 0 0 3px; color: #425b5d; font-size: 0.91rem; white-space: nowrap; }
+.results strong { font-weight: 800; color: #234448; }
+.filterPanel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(210px, 290px) auto;
+  align-items: end;
+  gap: 15px;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #d5dbd4;
+  border-radius: 15px;
+  background: #fffefa;
+  box-shadow: 0 6px 24px rgb(35 68 72 / 5%);
+}
+.searchGroup, .selectGroup { min-width: 0; }
+.controlLabel { display: block; margin-bottom: 8px; color: #234448; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; }
+.searchControl { display: flex; align-items: center; gap: 12px; min-width: 0; min-height: 52px; padding: 0 16px; border: 1px solid #b7c3bf; border-radius: 8px; background: #fff; color: #52696a; }
+.searchControl:focus-within { border-color: #234448; outline: 3px solid rgb(213 161 74 / 32%); }
+.searchControl svg { flex: 0 0 auto; }
+.searchControl input { display: block; min-width: 0; width: 100%; height: 50px; border: 0; outline: none; background: transparent; color: #243c3e; font: inherit; font-size: 0.97rem; }
+.searchControl input::placeholder { color: #677877; opacity: 1; }
+.selectGroup select { display: block; width: 100%; min-height: 52px; padding: 0 38px 0 14px; border: 1px solid #b7c3bf; border-radius: 8px; background: #fff; color: #243c3e; font: inherit; font-size: 0.95rem; }
+.selectGroup select:focus-visible, .clearButton:focus-visible, .emptyState button:focus-visible { outline: 3px solid #d5a14a; outline-offset: 3px; }
+.clearButton { min-height: 52px; padding: 0 12px; border: 1px solid transparent; border-radius: 8px; color: #234448; background: #e8ede8; cursor: pointer; font: inherit; font-size: 0.86rem; font-weight: 800; white-space: nowrap; }
+.clearButton:hover { background: #dce5de; }
+.listHeading { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; margin: 32px 0 17px; padding-bottom: 12px; border-bottom: 1px solid rgb(35 68 72 / 23%); }
+.listHeading p { margin: 0; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: 1.29rem; font-weight: 700; }
+.listHeading p span { color: #ab8446; }
+.listHint { color: #506265; font-size: 0.85rem; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid #d4dad4; border-radius: 13px; background: #fffefa; color: #263c40; text-decoration: none; box-shadow: 0 3px 9px rgb(35 68 72 / 5%); transition: box-shadow 160ms ease, transform 160ms ease, border-color 160ms ease; }
+.card:hover { border-color: #9bad9e; box-shadow: 0 13px 24px rgb(35 68 72 / 12%); transform: translateY(-3px); }
+.card:focus-visible { outline: 3px solid #d5a14a; outline-offset: 4px; }
+.cardRail { display: flex; width: 100%; height: 5px; }
+.cardRail span:first-child { flex: 3; }
+.cardRail span:last-child { flex: 1; }
+.cardContent { display: flex; flex: 1; flex-direction: column; min-width: 0; padding: 19px 19px 18px; }
+.cardTop { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 28px; }
+.cardEyebrow { color: #6c7061; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+.conferenceTag { display: inline-flex; align-items: center; justify-content: center; max-width: 62%; min-height: 28px; padding: 4px 9px; border: 1px solid #dce2db; border-radius: 5px; background: #edf1ec; color: #234448; font-size: 0.71rem; font-weight: 800; white-space: nowrap; }
+.cardIdentity { display: flex; align-items: center; gap: 15px; min-width: 0; margin: 20px 0 17px; }
+.letterMark { position: relative; display: flex; flex: 0 0 64px; justify-content: center; align-items: center; width: 64px; height: 69px; overflow: hidden; border-radius: 7px; font-family: Georgia, "Times New Roman", serif; font-size: 1.55rem; font-weight: 700; letter-spacing: -0.06em; line-height: 1; }
+.letterMark span:first-child { position: relative; z-index: 1; }
+.letterMarkStripe { position: absolute; bottom: 0; left: 0; right: 0; height: 6px; }
+.identityText { min-width: 0; }
+.identityText h3 { margin: 0 0 7px; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.23rem, 1.65vw, 1.55rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; overflow-wrap: anywhere; }
+.identityText p { margin: 0; color: #5d6c69; font-size: 0.86rem; font-weight: 600; line-height: 1.45; }
+.cardDetails { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 15px; margin-top: auto; padding-top: 13px; border-top: 1px solid #e4e6de; color: #4f6263; font-size: 0.83rem; line-height: 1.6; }
+.cardFooter { display: flex; align-items: center; justify-content: space-between; gap: 15px; min-height: 47px; padding: 10px 19px; border-top: 1px solid #e1e5dc; background: #f5f7f1; color: #234448; font-size: 0.82rem; font-weight: 800; }
+.cardArrow { color: #85622a; font-size: 1.21rem; line-height: 1; }
+.emptyState { margin-top: 18px; padding: 46px 24px; border: 1px dashed #abb9ae; border-radius: 14px; background: #fffefa; text-align: center; }
+.emptyTitle { margin: 0 0 7px; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: 1.4rem; font-weight: 700; }
+.emptyState p:not(.emptyTitle) { margin: 0; color: #4f6263; }
+.emptyState button { margin-top: 20px; padding: 12px 18px; border: 0; border-radius: 6px; background: #234448; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+@media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 740px) { .filterPanel { grid-template-columns: 1fr; } .clearButton { justify-self: start; } }
+@media (max-width: 650px) { .grid { grid-template-columns: 1fr; } .cardIdentity { margin: 17px 0; } .letterMark { flex-basis: 58px; width: 58px; height: 62px; } .identityText h3 { font-size: 1.46rem; } }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
