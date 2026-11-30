@@ -12,8 +12,8 @@ The 2009 newsroom item makes a crossover visible. The literal orange tree helps 
 
 ## Scene and source plan
 
-Open with the academic and health programs’ adoption of a mark previously associated with Athletics (M3). Use the orange tree origin as a named university account (M2, M4). Return to the campus standard and current color values (M1).
+Open with the academic and health programs’ adoption of a mark previously associated with Athletics (M3). Use the orange tree origin as a named university account (M2, M4). Return to the campus standard and current color values (M8).
 
 ## Guardrails
 
-Preserve all three historical colors without treating white’s absence from the two-color graphic as a change in the school colors. Avoid a design-origin date unless period records confirm the event being dated. Use text only.
+Preserve all three historical colors without treating white’s absence from the two-color graphic as a change in the school colors. Avoid a design-origin date unless period records confirm the event being dated. M9’s use claim precedes the commission date in M2/M3. Use text only.

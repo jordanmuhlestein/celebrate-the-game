@@ -12,7 +12,7 @@ Make a name out of a color. The article shows cardinal moving through a student 
 
 ## Scene and source plan
 
-Start in 1981 with Kennedy’s decision (F3). Step back to gold versus cardinal and the first meeting with Cal (F3–F5). Explain white through the Athletics account (F3). Finish on the current color (F1–F2, F7).
+Start with Lucy Allabach’s red ribbon at the first Big Game in her March 19, 1892 letter (F8, F4). Step back to gold versus cardinal (F3). Explain white and the later Kennedy decision through the Athletics account (F3). Finish on the current color (F1–F2, F7).
 
 ## Guardrails
 

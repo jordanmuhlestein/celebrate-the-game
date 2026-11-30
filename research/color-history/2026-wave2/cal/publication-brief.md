@@ -12,7 +12,7 @@ The pair gained a life in the choices of students and spectators. The color card
 
 ## Scene and source plan
 
-Start in the rooting section as remembered in the university account (C5). Step back to the students and Rosa Letitia Scrivner (C5–C7), then take the card idea forward to shades for campus and department contexts (C1–C4).
+Start in the rooting section as remembered in competing university accounts (C5, C10–C12). Step back to the students and Rosa Letitia Scrivner (C5–C7), then take the card idea forward to shades for campus and department contexts (C1–C4).
 
 ## Guardrails
 

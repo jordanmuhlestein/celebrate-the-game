@@ -1,13 +1,13 @@
 # Wave 2 | Checkpoint C
 
-**Status** · Four packets drafted and self-checked. Independent review pending.
+**Status** · Four packets drafted and self-checked. Independent review revised.
 
 | School | Ledger entries / draft source URLs | Main finding | Open record |
 |---|---:|---|---|
 | [Syracuse](syracuse/research-dossier.md) | 7 / 6 | The 1890 adoption of orange is attributed. A 1966 orientation newspaper used the beanie to tell the story, and a 2004 Athletics announcement adopted the shared team name Orange. | Petition, formal alumni decision, current separate Athletics numerical guide. |
-| [Miami](miami/research-dossier.md) | 7 / 4 | The university attributes orange, green and white to the citrus tree. The 2009 release directly documents the extension of the split-U from Athletics to the university identity. | Selection and early logo records, current Athletics digital guide. |
-| [Stanford](stanford/research-dossier.md) | 7 / 5 | The color name supplies the singular team nickname. Stanford Archives gives March 19, 1892 for the first Big Game, while one Athletics history gives both 1891 and 1892. | Period press, student votes, white adoption and 1981 designation records. |
-| [Cal](cal/research-dossier.md) | 9 / 6 | Berkeley sources describe a student role in choosing the pair and a 1914 card stunt. Campus, alumni and 2026 basketball publication swatches have separate evidence. | Original committee and card-stunt records, yearbook issue dating and department-wide Athletics scheme. |
+| [Miami](miami/research-dossier.md) | 10 / 4 | The university attributes orange, green and white to the citrus tree. The 2009 release directly documents the extension of the split-U from Athletics to the university identity. | Selection and early logo records. A university pleading claims 1972 use, while institutional sources report a 1973 commission. Athletics digital guide remains open. |
+| [Stanford](stanford/research-dossier.md) | 9 / 6 | The color name supplies the singular team nickname. Stanford Archives gives March 19, 1892 for the first Big Game, while one Athletics history gives both 1891 and 1892. | The early game and stands are corroborated by Lucy Allabach’s reproduced 1892 letter. Student votes, white adoption and 1981 designation still need original records. |
+| [Cal](cal/research-dossier.md) | 14 / 10 | Berkeley sources describe a student role in choosing the pair and a 1914 card stunt. Campus, alumni and 2026 basketball publication swatches have separate evidence. | Seek first-use records for the 1908, 1910 and 1914 card-stunt dates, original committee and yearbook issue evidence, and a department-wide Athletics scheme. |
 
 ## Quality and handoff
 
@@ -15,4 +15,4 @@ Student agency and distinct public objects anchor the four stories: an orientati
 
 Existing CTG Syracuse and Miami palette entries were checked. Their documented institutional context is consistent with the sources read here. No existing code or palette entry was edited.
 
-The reviewer should prioritize Syracuse’s issue and page ID, Miami’s 2009 release and ACC spot-color scope, Stanford's contradictory game-date passages, and Cal’s three current color contexts plus student selection and yearbook chronology.
+**Review and decision** · All four received a separate factual audit. The Syracuse draft adds the Athletics launch palette details. The Miami dossier records the 1972/1973 discrepancy and the draft links the updated official color manual. Stanford and Cal cite Lucy Allabach’s reproduced March 19, 1892 letter. Cal now attributes distinct start dates, records the archival caption’s third date and limits exact sports swatches to game notes. The full audits preserve evidence limits for each claim.
