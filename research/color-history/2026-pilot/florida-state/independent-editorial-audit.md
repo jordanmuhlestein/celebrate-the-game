@@ -1,0 +1,29 @@
+# Florida State — independent editorial and evidence audit
+
+**Review date:** November 30, 2026. **Reviewer:** separate ChatGPT conversation from original Work researcher. **Reviewed:** source ledger, draft, original second-pass audit, additional university archive narratives. **Verdict:** CORRECTION REQUIRED — **fixed in companion draft**; remaining period-document holds disclosed.
+
+## Independent claim examination
+
+| Claim | Verdict | Direct source / limitation |
+|---|---|---|
+| Florida State College for Women's Thanksgiving-era Color Rush, campus-building captures, fishing-pole displays | Verified as university-exhibit historical reporting | [Florida State Traditions exhibit](https://fsutraditions.omeka.net/exhibits/show/florida-state--traditions/school-colors-garnet-gold); independent [2014 Special Collections article](https://fsuspecialcollections.wordpress.com/2014/11/26/thanksgiving-at-fscw/) corroborates 1913 tradition and decorating buildings. Neither replaces the original scrapbook leaf. |
+| Mary Cobb Nelson scrapbook mentioned in exhibit | Qualified | Exhibit identifies it; original scrapbook page is not accessible to this reviewer. Do not describe a visual detail absent from the supplied transcription. |
+| Earliest red + early purple yielding garnet | Qualified historical synthesis | [University traditions exhibit](https://fsutraditions.omeka.net/exhibits/show/florida-state--traditions/school-colors-garnet-gold); [2017 Athletics origin telling](https://seminoles.com/sports/2017/7/5/garnet-and-gold) is internally imprecise about formal crimson selection. No original administrative color decision inspected. |
+| Early predecessor football purple-and-gold uniforms | Supported by institution's archive summary; limited primary leads | [2021 FSU Special Collections “Hymn To the… Purple and Gold?”](https://fsuspecialcollections.wordpress.com/2021/09/03/hymn-to-the-purple-and-gold/) identifies **1901 Argo** and **1903 Argo** source documents. The linked digitized originals could not be retrieved from the browser. This is stronger than relying only on an Athletics retrospective, but still an archivist's description rather than independently inspected images. |
+| FSC becomes women-only in 1905, FSCW name by 1909, coeducational FSU in 1947 | Verified at source-summary level | FSU's 2016 Visitor Guide and [2021 Special Collections institutional summary](https://fsuspecialcollections.wordpress.com/2021/09/03/hymn-to-the-purple-and-gold/). |
+| Odd classes red/white/purple; Even classes **green/gold** | **DISPUTED / key audit discovery** | [FSU's 2016 Visitor Guide (indexed PDF)](https://financialaid.fsu.edu/sites/g/files/upcbnu646/files/Forms/FSU_Visitor_Guide_2016.pdf) and [2014 Special Collections](https://fsuspecialcollections.wordpress.com/2014/11/26/thanksgiving-at-fscw/) say green/gold; [2021 Special Collections archivist](https://fsuspecialcollections.wordpress.com/2021/09/03/hymn-to-the-purple-and-gold/) says Even **green/white uniforms**. This could reflect varying sports, periods, or an error; no primary uniform/program record was compared. **Companion article revised to present discrepancy explicitly.** |
+| Campus newspaper called the teams garnet and gold | Qualified | The [2021 Special Collections article](https://fsuspecialcollections.wordpress.com/2021/09/03/hymn-to-the-purple-and-gold/) and Visitor Guide repeat it, but the original *Flambeau* issue was not located. Now clearly attributed. |
+| 1904 and 1905 championship seasons | Unsupported in this review | Athletics origin page makes the claim; no period source checked. Draft already excludes the dates. Maintain that exclusion. |
+| First modern FSU football garnet/gold uniform Oct. 18, 1947, vs Stetson | Verified **as Athletics' first-use claim** | [FSU Athletics historical article](https://seminoles.com/sports/2017/7/5/garnet-and-gold) gives date and scope; the original program or newspaper uniform description not inspected. The schedule in the Work dossier independently checks the game. |
+| Current FSU Garnet **#782F40** and Gold **#CEB888** | Verified | [FSU official visual style](https://brand.fsu.edu/visual-style) and [official web palette](https://brand.fsu.edu/web/colors). These are current digital colors, not claims about circa-1900 dyes. |
+| 2026 Homecoming Odds & Evens with pickleball, basketball and sand volleyball | Verified as **scheduled**, not attendance | [FSU event calendar for November 15, 2026](https://calendar.fsu.edu/event/odds-evens-4472) lists all three. The draft appropriately says the calendar listed it, not that every activity occurred. |
+| Seminole Tribe heritage/turquoise | Not part of the article | Source ledger appropriately flags the need for the Tribe's own views before expansion. Do not add unsupported cultural history. |
+| Availability of 2016 Visitor Guide | **Access warning** | The publicly indexed 2016 guide contains the relevant text, but direct PDF open returned a 404 in the review browser. The new article also cites independently accessible FSU Special Collections HTML. |
+
+## Editorial review
+
+**Strengths:** The university women's-college story takes center stage, not modern football success. Color Rush is evocative and sourced with proper attribution. Current palette context is right.
+
+**Corrections made:** Replaced the assertive Odds/Evens palette paragraph with an explicitly attributed side-by-side account of FSU sources. Added 2014 and 2021 archive links, and distinguished reported team uniforms from student-newspaper shorthand.
+
+**Open priority:** Original class/color code, Mary Cobb Nelson scrapbook leaf, the 1901 *Argo* and 1926 *Flastacowo*, earliest *Talisman* and *Flambeau* usage. No claim of “first-ever appearance” without these. **Review state:** conditional editorial pass after correction; not final origin certification or publication approval.
