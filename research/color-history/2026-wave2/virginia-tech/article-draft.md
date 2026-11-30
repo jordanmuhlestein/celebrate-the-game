@@ -8,7 +8,7 @@ When Virginia Tech Athletics asked fans to stripe Lane Stadium for a football ga
 
 ## The first stripes belonged to the team
 
-Virginia Tech’s alumni history remembers its early teams in black-and-gray stripes. The university says a committee looked for a different pair in 1896 and chose burnt orange and Chicago maroon. In its account, the team first wore those colors on October 26, against Roanoke College. A decision about the appearance of a uniform became something people could recognize as belonging to the school. [Virginia Tech, History and Traditions](https://www.vt.edu/about/traditions.html) · [Virginia Tech Alumni Relations, Tech Traditions, Tech Triumph](https://alumni.vt.edu/about/traditions.html) · [Virginia Tech institutional history, Virginia Tech, 1872–1997](https://vtechworks.lib.vt.edu/bitstream/10919/108039/1/virginia-tech-land-grant-university-1872-1997.pdf)
+Virginia Tech’s alumni history remembers its early teams in black-and-gray stripes. The university says a committee looked for a different pair in 1896 and chose burnt orange and Chicago maroon. The university links their first appearance to a game against Roanoke College. The next year’s student yearbook and the Athletics schedule place the game on October 20, six days earlier than the traditions page does. The game records give a date for the matchup and leave the uniforms unconfirmed. A decision about the appearance of a uniform became something people could recognize as belonging to the school. [Virginia Tech, History and Traditions](https://www.vt.edu/about/traditions.html) · [Virginia Tech Alumni Relations, Tech Traditions, Tech Triumph](https://alumni.vt.edu/about/traditions.html) · [Virginia Tech institutional history, Virginia Tech, 1872–1997](https://vtechworks.lib.vt.edu/bitstream/10919/108039/1/virginia-tech-land-grant-university-1872-1997.pdf) · [Athletics’ 1896 schedule](https://stats.hokiesports.com/football/records/schedule.html#1896) · [1897 *Bugle* scan](https://upload.wikimedia.org/wikipedia/commons/d/d5/Virginia_Tech_Bugle_1897.pdf)
 
 ## The stands take a turn
 
@@ -18,6 +18,8 @@ A fan deciding what to wear to the game has an easier question to answer. In the
 
 ## Sources
 
+- [Virginia Tech Athletics, all-time schedule](https://stats.hokiesports.com/football/records/schedule.html#1896) · 1896 season.
+- [1897 *Bugle* scan](https://upload.wikimedia.org/wikipedia/commons/d/d5/Virginia_Tech_Bugle_1897.pdf) · Schedule of Games Played, ’96.
 - [Virginia Tech Athletics, Hokie Effect announcement](https://hokiesports.com/news/2021/06/24/hokie-effect-game-date-set-as-tech-fans-encouraged-to-stripe-lane-stadium) · Stripe Lane promotion and seat map
 - [Virginia Tech, History and Traditions](https://www.vt.edu/about/traditions.html) · Virginia Tech colors
 - [Virginia Tech Alumni Relations, Tech Traditions, Tech Triumph](https://alumni.vt.edu/about/traditions.html) · Colors

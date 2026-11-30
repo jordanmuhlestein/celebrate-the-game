@@ -12,7 +12,7 @@ The scarf is a useful scene in the account Virginia tells about recognizing a te
 
 ## Scene and source plan
 
-Open with visibility and Potts’s meeting in the Athletics telling (V3), then draw out the ordinary act of holding up two colors for a room to see. Use the published licensing distinction (V4) as the modern turn and exact current values (V1–V2).
+Open with visibility and Potts’s meeting in the Athletics telling (V3, V7), then draw out the ordinary act of holding up two colors for a room to see. Use the published guides (V1–V2, V4) as the modern turn and exact current values (V1–V2).
 
 ## Guardrails
 

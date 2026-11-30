@@ -12,7 +12,7 @@ The recurring visual is a stripe. Once the stripes belonged to players’ unifor
 
 ## Scene and source plan
 
-Open with the 2021 seat map (T5). Turn back to the earlier striped uniform and the October 1896 game (T3–T4), then return to the stands and modern color names (T1–T2, T5).
+Open with the 2021 seat map (T5). Turn back to the earlier striped uniform and the October 1896 game-date conflict (T3–T4, T8–T9), then return to the stands and modern color names (T1–T2, T5).
 
 ## Guardrails
 

@@ -17,6 +17,7 @@ Campus Cardinal Red **#AD0000**, black **#000000** and white **#FFFFFF** appear 
 | L5 | [Intercollegiate Registry of Academic Costume, Louisville entry](https://intercollegiate-registry.org/university-of-louisville/) | Undated · World Almanac chronology and account of red/black | Reports an early listing in the 1909 edition as scarlet and black. Specialist index is a lead, not the 1909 printed original. |
 | L6 | [Louisville Athletics, West Virginia game announcement](https://gocards.com/news/2006/9/20/UofL_West_Virginia_Football_Game_Designated_as) | Sept. 20, 2006 · Black Out Thursday notice | Asks fans to wear black to the Nov. 2 West Virginia game and identifies national television. |
 | L7 | [University Libraries, Student Newspaper Digital Collection announcement](https://uofllibraries.wordpress.com/2020/02/11/archives-and-special-collections-launches-student-newspaper-digital-collection/) | Feb. 11, 2020 · Collection dates | Dates the student newspaper lineage from Sept. 24, 1926. Useful for later student reception rather than direct 1913 selection evidence. |
+| L8 | [Louisville Historical League, UL: From the Red & Black to the Cardinals](https://img1.wsimg.com/blobby/go/0cf30637-bef7-4bfc-852b-7201c5d2d094/downloads/LHLNewsletter%20Spring%20REV.%202021%20Email.pdf?ver=1621469208244) | Spring 2021 · opening history | Secondary report identifies a 1901 newspaper lead for red and black and a 1908 robe lead. The period documents remain uninspected. |
 
 ## Working chronology
 
