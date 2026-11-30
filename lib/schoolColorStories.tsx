@@ -1,4 +1,8 @@
 import type { ReactNode } from "react";
+import { clemsonColorStory } from "./colorStories/clemson";
+import { floridaStateColorStory } from "./colorStories/florida-state";
+import { dukeColorStory } from "./colorStories/duke";
+import { bostonCollegeColorStory } from "./colorStories/boston-college";
 import { wisconsinColorStory } from "./colorStories/wisconsin";
 import { washingtonColorStory } from "./colorStories/washington";
 import { uscColorStory } from "./colorStories/usc";
@@ -54,6 +58,7 @@ export interface SchoolColorStory {
     href: string;
     linkText: string;
   };
+  relatedSchoolSlugs?: readonly string[];
   milestones: {
     date: string;
     label: string;
@@ -1219,6 +1224,10 @@ const utahColorStory: SchoolColorStory = {
 };
 
 const schoolColorStories: Record<string, SchoolColorStory> = {
+  [clemsonColorStory.schoolSlug]: clemsonColorStory,
+  [floridaStateColorStory.schoolSlug]: floridaStateColorStory,
+  [dukeColorStory.schoolSlug]: dukeColorStory,
+  [bostonCollegeColorStory.schoolSlug]: bostonCollegeColorStory,
   [wisconsinColorStory.schoolSlug]: wisconsinColorStory,
   [washingtonColorStory.schoolSlug]: washingtonColorStory,
   [uscColorStory.schoolSlug]: uscColorStory,

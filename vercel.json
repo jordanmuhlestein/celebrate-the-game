@@ -1,0 +1,7 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "feature/ctg-four-school-color-previews-2026-11-30": false
+    }
+  }
+}

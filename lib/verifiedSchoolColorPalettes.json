@@ -1041,5 +1041,81 @@
         "checkedOn": "2026-11-28"
       }
     }
+  },
+  "clemson": {
+    "profile": {
+      "context": "University and Athletics digital colors",
+      "first": {
+        "name": "Clemson Orange",
+        "hex": "#F56600"
+      },
+      "second": {
+        "name": "Regalia",
+        "hex": "#522D80"
+      },
+      "explanation": "Clemson’s university and Athletics guides use the same digital orange and Regalia purple. The university guide lists separate orange specifications for print and apparel.",
+      "source": {
+        "title": "Clemson University — Brand Colors",
+        "href": "https://www.clemson.edu/brand/color/",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "florida-state": {
+    "profile": {
+      "context": "University and Athletics digital colors",
+      "first": {
+        "name": "FSU Garnet",
+        "hex": "#782F40"
+      },
+      "second": {
+        "name": "FSU Gold",
+        "hex": "#CEB888"
+      },
+      "explanation": "Florida State’s university and Athletics guides agree on these digital swatches. The Athletics guide specifies a separate metallic gold for limited uses, including the football helmet.",
+      "source": {
+        "title": "Florida State University — Brand Style Guide",
+        "href": "https://brand.fsu.edu/visual-style",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "duke": {
+    "profile": {
+      "context": "Duke’s academic and athletics blues",
+      "first": {
+        "name": "Duke Navy Blue",
+        "hex": "#012169"
+      },
+      "second": {
+        "name": "Duke Royal Blue",
+        "hex": "#00539B"
+      },
+      "explanation": "The brand guide identifies Navy as Duke’s official academic blue and Royal as its blue for athletics, apparel and promotions. Duke Athletics pairs Royal with white.",
+      "source": {
+        "title": "Duke University — Brand Guide, Colors",
+        "href": "https://brand.duke.edu/colors/",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "boston-college": {
+    "profile": {
+      "context": "Boston College Athletics digital colors",
+      "first": {
+        "name": "Maroon",
+        "hex": "#8C2232"
+      },
+      "second": {
+        "name": "Vegas Gold",
+        "hex": "#DBCCA6"
+      },
+      "explanation": "Boston College identifies with maroon and gold. These digital swatches come from the Athletics style guide.",
+      "source": {
+        "title": "Boston College Athletics — August 2025 Style Guide",
+        "href": "https://bceagles.com/documents/download/2025/10/16/BC_Athletics_External_Style_Guide_2025.pdf",
+        "checkedOn": "2026-11-30"
+      }
+    }
   }
 }
