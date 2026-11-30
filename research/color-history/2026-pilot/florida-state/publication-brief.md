@@ -11,7 +11,7 @@
 |---|---|---|
 | Color Rush | A pole makes the roofline part of the game. | F3. Attribute the reconstruction to the exhibit. Avoid fictional students, weather and exact dates. |
 | Before the rush | Go back to the early college’s purple-and-gold football and red/crimson story. | F2, F3 and F6. Present the shared lineage with differences in scope. No specific vote or literal mixing. |
-| Class years | Explain who the Odds and Evens were and what newspaper shorthand the visitor guide remembers. | F5, F3. Attribute the newspaper claim through the guide. |
+| Class years | Explain Odds/Evens without treating all color descriptions as one fixed uniform set. FSU sources disagree over the Evens' **green/gold class colors** (F5/F12) vs **green/white uniforms** (F13). | F3, F5, F12, F13. Present both scopes; keep newspaper shorthand attributed to the guide/archivist, and request original ‘Flambeau’ evidence. |
 | 1947 and now | Stetson uniform milestone, scheduled modern event and today’s swatches. | F5–F7, F9, F1–F2. Establish the distinction between colors of a school and colors of a modern football uniform. |
 
 Give the women’s college full institutional name and the students agency. Stetson is a participant in a first-season milestone. Treat the Seminole Tribe of Florida as a distinct sovereign community if discussing the partnership or alternate uniforms in future work. The Color Rush story can stand without speculative cultural symbolism or Indigenous imagery.
