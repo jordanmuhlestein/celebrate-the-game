@@ -58,24 +58,7 @@
   },
   "utah": {
     "profile": {
-      "context": "Current university brand colors — selected pair",
-      "first": {
-        "name": "Utah Red",
-        "hex": "#BE0000"
-      },
-      "second": {
-        "name": "Black",
-        "hex": "#000000"
-      },
-      "explanation": "Utah Red is the university's defining color; black and white are also core colors. This profile pairs red with black. The history article instead highlights the red-and-white tradition.",
-      "source": {
-        "title": "University of Utah — Branding Colors",
-        "href": "https://websites.it.utah.edu/design-library/page-elements/branding-colors.php",
-        "checkedOn": "2026-11-28"
-      }
-    },
-    "story": {
-      "context": "Red-and-white tradition featured in this story",
+      "context": "Utah Athletics school colors — red and white",
       "first": {
         "name": "Utah Red",
         "hex": "#BE0000"
@@ -84,11 +67,28 @@
         "name": "White",
         "hex": "#FFFFFF"
       },
-      "explanation": "Red and white are highlighted here for traditions such as lighting the Block U and Red & White Friday. Black is another core university color; this is a story-focused selection, not an exclusive official pair.",
+      "explanation": "Utah Athletics identifies red and white as the Utes' school colors. The university's official core brand palette consists of Utah Red, white, and black. This two-color display features the athletic red-and-white pair; black remains a core institutional color. Utah Red uses the university's published digital value #BE0000.",
       "source": {
-        "title": "University of Utah — Branding Colors",
-        "href": "https://websites.it.utah.edu/design-library/page-elements/branding-colors.php",
-        "checkedOn": "2026-11-28"
+        "title": "University of Utah — University Core Colors",
+        "href": "https://uofuhealth.utah.edu/brand-and-style-guide/typography-color",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Utah Athletics school colors — red and white",
+      "first": {
+        "name": "Utah Red",
+        "hex": "#BE0000"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Utah Athletics identifies red and white as the Utes' school colors. The university's official core brand palette consists of Utah Red, white, and black. This two-color display features the athletic red-and-white pair; black remains a core institutional color. Utah Red uses the university's published digital value #BE0000.",
+      "source": {
+        "title": "University of Utah — University Core Colors",
+        "href": "https://uofuhealth.utah.edu/brand-and-style-guide/typography-color",
+        "checkedOn": "2026-11-30"
       }
     }
   },
