@@ -12,3 +12,5 @@
 | Early adoption date and ring specifics | Inaccessible | G5 indexing does not certify period text or object marks. Omitted. |
 
 Final read retained attribution through the early color section, used the source’s local Reck spelling for the car, and kept hex terminology in the present. The Athletics history URL yielded indexed evidence. G3 provides the accessible institutional backstop.
+
+Applied the independent reviewer’s indexed Athletics source substitution and narrowed the 1891 and modern specification passages. The direct G6 bitstream was inaccessible during independent review. The indexed replacement supports the attribution.
