@@ -4,7 +4,9 @@
 
 ## A Ford on the field
 
-On September 30, 1961, a 1930 Ford Model A Sport Coupe took the field before Georgia Tech played Rice. Dekle Rountree drove it. The school’s traditions history describes the car in Old Gold and White and remembers its introduction as the arrival of a mechanical mascot. The Ramblin’ Reck had a job an ordinary car could never have had. Its colors told the stadium whose team it was about to see. [Georgia Tech Traditions, The Ramblin’ Reck](https://www.traditions.gatech.edu/ramblinreck.html)
+At halftime on September 30, 1961, a gold 1930 Ford Model A Sport Coupe rolled along the east stands of Grant Field during Georgia Tech’s game against Rice. A student newspaper report the following week describes the car picking up an escort of nine cheerleaders before reaching midfield. Dekle Rountree drove the car, according to Georgia Tech’s traditions history, while Ramblin’ Reck Club president Don Gentry introduced the new mechanical mascot to the crowd. That afternoon’s debut came **during the game**, not before kickoff. The familiar pregame entrance would become part of the Reck’s later tradition. [*The Technique*, October 6, 1961, p. 11](https://repository.gatech.edu/bitstreams/6a284570-1d32-42d0-96d1-5700aa62e441/download) · [Georgia Tech Traditions, The Ramblin’ Reck](https://www.traditions.gatech.edu/ramblinreck.html)
+
+The Ramblin’ Reck had a job an ordinary car could never have had. Its colors identified Georgia Tech to the crowd, and over time its arrival became a signal that the team was about to take the field.
 
 ## Color in the crowd
 
@@ -19,6 +21,7 @@ The Institute’s web styles specify Tech Gold as **#B3A369**. Its brand policy 
 ## Sources
 
 - [Georgia Tech Traditions, The Ramblin’ Reck](https://www.traditions.gatech.edu/ramblinreck.html) · Opening and Sept. 30, 1961 paragraph
+- [*The Technique*, October 6, 1961, p. 11, “Gold ’30 Ford Becomes ‘Ramblin’ Reck’”](https://repository.gatech.edu/bitstreams/6a284570-1d32-42d0-96d1-5700aa62e441/download) · Contemporary student newspaper coverage explicitly states **halftime** and describes cheerleader escort and Don Gentry’s introduction; indexed text inspected, scan image not rendered
 - [Georgia Tech News Center, Athletics brand refinement](https://news.gatech.edu/news/2018/04/23/georgia-tech-athletics-unveils-comprehensive-brand-refinement) · Tech Gold and colors paragraphs
 - [Georgia Tech football media guide in the institutional repository](https://repository.gatech.edu/server/api/core/bitstreams/aac0d779-63d5-4f46-a50a-db84a94b1d5a/content) · Tech Tradition, 1893 paragraph
 - [Georgia Tech Policy Library, Brand Identity Standards](https://policylibrary.gatech.edu/campus-use-facilities/brand-identity-standards) · Brand elements
