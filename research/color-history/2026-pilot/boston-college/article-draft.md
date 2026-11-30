@@ -14,6 +14,12 @@ During the 1997–98 school year, Boston College students Jeff Bridge and Chris 
 
 On October 8, 1998, Boston College hosted Virginia Tech at Alumni Stadium in a game televised nationally on ESPN. Boston College Athletics remembers the night for the gold in the student section. One banner can show a crowd what to look for. The shirts let students become the thing there was to see. [Boston College Athletics’ SuperFan history](https://bceagles.com/sports/2016/7/18/superfan-history) · [Virginia Tech’s football broadcast records](https://stats.hokiesports.com/football/records/tv.html)
 
+## A shared standard for the teams
+
+Student fans were discovering what a crowd could look like in gold. In July 2000, Boston College Athletics described a different effort to bring its teams together. After a two-year review of athletic logos and trademarks, the department unveiled new marks and said it was standardizing uniform colors across sports. It acknowledged that football had drifted toward red, hockey toward yellow, and baseball toward gray. The stated goal was a consistent maroon-and-gold look on the fields, courts, and ice. [Boston College Athletics, July 27, 2000](https://bceagles.com/news/2000/7/27/New_Look_Same_Attitude_)
+
+The announcement is a useful reminder: choosing colors once does not make every later uniform or T-shirt the same shade. Boston College's colors had a long history, and their appearance could still change with the people and teams carrying them.
+
 ## Gold, in more than one shade
 
 Boston College still identifies itself with maroon and gold. Its Athletics style guide specifies Maroon (**#8C2232**) and Vegas Gold (**#DBCCA6**) for digital use. The shirts have had a color history of their own. Athletics recalls an early yellow and a later Vegas-style gold. In 2020, students voted on a new design, and the winning shirt was maroon. The design could change with the people who wore it. [Boston College’s public overview](https://www.bc.edu/about/) · [Athletics style guide](https://bceagles.com/documents/download/2025/10/16/BC_Athletics_External_Style_Guide_2025.pdf) · [Athletics’ 2020 SuperFan retrospective](https://bceagles.com/news/2020/4/28/eagles-unlimited-superfan-2-0-mixing-historic-tradition-with-future-untapped-vision)
@@ -22,5 +28,5 @@ If you go to a Boston College game, look for the people wearing the colors. The 
 
 ## Sources
 
-- Boston College Athletics · [“Maroon & Gold”](https://bceagles.com/sports/2016/7/18/maroon-gold), [SuperFan history](https://bceagles.com/sports/2016/7/18/superfan-history), [2020 SuperFan retrospective](https://bceagles.com/news/2020/4/28/eagles-unlimited-superfan-2-0-mixing-historic-tradition-with-future-untapped-vision) and [August 2025 Athletics style guide](https://bceagles.com/documents/download/2025/10/16/BC_Athletics_External_Style_Guide_2025.pdf).
+- Boston College Athletics · [“Maroon & Gold”](https://bceagles.com/sports/2016/7/18/maroon-gold), [SuperFan history](https://bceagles.com/sports/2016/7/18/superfan-history), [July 2000 standardization announcement](https://bceagles.com/news/2000/7/27/New_Look_Same_Attitude_), [2020 SuperFan retrospective](https://bceagles.com/news/2020/4/28/eagles-unlimited-superfan-2-0-mixing-historic-tradition-with-future-untapped-vision) and [August 2025 Athletics style guide](https://bceagles.com/documents/download/2025/10/16/BC_Athletics_External_Style_Guide_2025.pdf).
 - [Boston College’s public overview](https://www.bc.edu/about/), [Burns Library’s South End site record](https://findingaids.bc.edu/repositories/2/digital_objects/1068), [New England Conservatory’s institutional history](https://necmusic.edu/about/news/happy-birthday-new-england-conservatory/) and [Virginia Tech Athletics’ football broadcast records](https://stats.hokiesports.com/football/records/tv.html).
