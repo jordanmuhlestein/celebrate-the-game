@@ -1,4 +1,22 @@
 import type { ReactNode } from "react";
+import { wisconsinColorStory } from "./colorStories/wisconsin";
+import { washingtonColorStory } from "./colorStories/washington";
+import { uscColorStory } from "./colorStories/usc";
+import { uclaColorStory } from "./colorStories/ucla";
+import { rutgersColorStory } from "./colorStories/rutgers";
+import { purdueColorStory } from "./colorStories/purdue";
+import { pennStateColorStory } from "./colorStories/penn-state";
+import { oregonColorStory } from "./colorStories/oregon";
+import { ohioStateColorStory } from "./colorStories/ohio-state";
+import { northwesternColorStory } from "./colorStories/northwestern";
+import { nebraskaColorStory } from "./colorStories/nebraska";
+import { minnesotaColorStory } from "./colorStories/minnesota";
+import { michiganStateColorStory } from "./colorStories/michigan-state";
+import { michiganColorStory } from "./colorStories/michigan";
+import { marylandColorStory } from "./colorStories/maryland";
+import { iowaColorStory } from "./colorStories/iowa";
+import { indianaColorStory } from "./colorStories/indiana";
+import { illinoisColorStory } from "./colorStories/illinois";
 import { iowaStateColorStory } from "./colorStories/iowa-state";
 import { kansasStateColorStory } from "./colorStories/kansas-state";
 import { kansasColorStory } from "./colorStories/kansas";
@@ -1201,6 +1219,24 @@ const utahColorStory: SchoolColorStory = {
 };
 
 const schoolColorStories: Record<string, SchoolColorStory> = {
+  [wisconsinColorStory.schoolSlug]: wisconsinColorStory,
+  [washingtonColorStory.schoolSlug]: washingtonColorStory,
+  [uscColorStory.schoolSlug]: uscColorStory,
+  [uclaColorStory.schoolSlug]: uclaColorStory,
+  [rutgersColorStory.schoolSlug]: rutgersColorStory,
+  [purdueColorStory.schoolSlug]: purdueColorStory,
+  [pennStateColorStory.schoolSlug]: pennStateColorStory,
+  [oregonColorStory.schoolSlug]: oregonColorStory,
+  [ohioStateColorStory.schoolSlug]: ohioStateColorStory,
+  [northwesternColorStory.schoolSlug]: northwesternColorStory,
+  [nebraskaColorStory.schoolSlug]: nebraskaColorStory,
+  [minnesotaColorStory.schoolSlug]: minnesotaColorStory,
+  [michiganStateColorStory.schoolSlug]: michiganStateColorStory,
+  [michiganColorStory.schoolSlug]: michiganColorStory,
+  [marylandColorStory.schoolSlug]: marylandColorStory,
+  [iowaColorStory.schoolSlug]: iowaColorStory,
+  [indianaColorStory.schoolSlug]: indianaColorStory,
+  [illinoisColorStory.schoolSlug]: illinoisColorStory,
   [byuColorStory.schoolSlug]: byuColorStory,
   [arizonaStateColorStory.schoolSlug]: arizonaStateColorStory,
   [arizonaColorStory.schoolSlug]: arizonaColorStory,

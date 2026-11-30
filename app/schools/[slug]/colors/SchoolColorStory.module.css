@@ -168,9 +168,8 @@
 }
 
 .storySection {
-  display: grid;
-  grid-template-columns: minmax(105px, 0.28fr) minmax(0, 1fr);
-  gap: clamp(22px, 4vw, 54px);
+  display: block;
+  width: 100%;
   min-width: 0;
   padding: clamp(28px, 5vw, 56px) 0;
   border-top: 1px solid rgb(35 68 72 / 18%);

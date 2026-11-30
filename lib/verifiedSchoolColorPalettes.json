@@ -775,5 +775,271 @@
         "checkedOn": "2026-11-28"
       }
     }
+  },
+  "indiana": {
+    "profile": {
+      "context": "Current digital rendering of the traditional pair",
+      "first": {
+        "name": "Crimson",
+        "hex": "#990000"
+      },
+      "second": {
+        "name": "Cream (White)",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Indiana’s guide renders traditional Cream as white in normal design use. The cream name describes the tradition; the field follows its published digital convention.",
+      "source": {
+        "title": "Indiana University — Rivet Color Utilities",
+        "href": "https://rivet.iu.edu/utilities/color/",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "iowa": {
+    "profile": {
+      "context": "Current university brand pair",
+      "first": {
+        "name": "Gold",
+        "hex": "#FFCD00"
+      },
+      "second": {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      "explanation": "The central guide specifies the two colors. Historical use of old gold alone predates the modern black-and-gold identity.",
+      "source": {
+        "title": "University of Iowa — Color",
+        "href": "https://brand.uiowa.edu/color",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "michigan-state": {
+    "profile": {
+      "context": "Official university colors",
+      "first": {
+        "name": "Spartan Green",
+        "hex": "#18453B"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "The MSU Brand Studio verifies this core pair. Additional greens are accents and do not replace Spartan Green in the showcase.",
+      "source": {
+        "title": "MSU Brand Studio — Color Palette",
+        "href": "https://brand.msu.edu/visual/color-palette",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "minnesota": {
+    "profile": {
+      "context": "Signature university colors",
+      "first": {
+        "name": "UMN Maroon",
+        "hex": "#6D001F"
+      },
+      "second": {
+        "name": "UMN Gold",
+        "hex": "#FFCC33"
+      },
+      "explanation": "The September 2026 university refresh specifies a darker maroon and retains UMN Gold. Athletics describes its colors as maroon and gold without specifying a new team-only web hex.",
+      "source": {
+        "title": "University of Minnesota — Colors, University Brand Identity",
+        "href": "https://brand.umn.edu/colors",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "nebraska": {
+    "profile": {
+      "context": "Official university colors",
+      "first": {
+        "name": "Scarlet",
+        "hex": "#D00000"
+      },
+      "second": {
+        "name": "Cream",
+        "hex": "#F5F1E7"
+      },
+      "explanation": "The current campus guide specifies Scarlet and Cream. A lighter Cream is complementary; “red and white” describes other usage without replacing the named pair.",
+      "source": {
+        "title": "University of Nebraska–Lincoln — Colors",
+        "href": "https://ucomm.unl.edu/brand/templates-assets/colors/",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "northwestern": {
+    "profile": {
+      "context": "Northwestern Purple and its conventional licensed companion",
+      "first": {
+        "name": "Northwestern Purple",
+        "hex": "#4E2A84"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Northwestern’s historical timeline records purple as the only official school color selected in 1892. Current licensing guidance pairs it with White. The display reflects that usage.",
+      "source": {
+        "title": "Northwestern University — Correct Use of Trademarks",
+        "href": "https://www.northwestern.edu/procurement/source-purchase/compliance/trademark-licensing/correct-use-of-trademarks.html",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "ohio-state": {
+    "profile": {
+      "context": "Current university signature colors",
+      "first": {
+        "name": "Scarlet",
+        "hex": "#BA0C2F"
+      },
+      "second": {
+        "name": "Gray",
+        "hex": "#A7B1B7"
+      },
+      "explanation": "The current Buckeye UX guide specifies the institutional web scarlet and gray. White also belongs to the primary brand palette; team fabrics and accents have their own contexts.",
+      "source": {
+        "title": "Ohio State University — Primary Colors, Buckeye UX Design System",
+        "href": "https://bux.osu.edu/color/primary-colors/",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "oregon": {
+    "profile": {
+      "context": "Primary institutional colors",
+      "first": {
+        "name": "UO Green",
+        "hex": "#007030"
+      },
+      "second": {
+        "name": "UO Yellow",
+        "hex": "#FEE11A"
+      },
+      "explanation": "The university’s central guide and web strategy identify green and yellow. The historical term lemon yellow describes early usage, and team alternates are separate.",
+      "source": {
+        "title": "University of Oregon University Communications — Colors",
+        "href": "https://communications.uoregon.edu/uo-brand/visual-identity/colors",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "penn-state": {
+    "profile": {
+      "context": "School-color selection from the current university palette",
+      "first": {
+        "name": "Nittany Navy",
+        "hex": "#001E44"
+      },
+      "second": {
+        "name": "White Out",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Blue and white are the historic pair. Current university branding supplies these swatches and includes Beaver Blue as another primary brand color.",
+      "source": {
+        "title": "Penn State — Design Essentials",
+        "href": "https://brand.psu.edu/design-toolkit/design-essentials",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "purdue": {
+    "profile": {
+      "context": "Current Purdue brand colors",
+      "first": {
+        "name": "Boilermaker Gold",
+        "hex": "#CFB991"
+      },
+      "second": {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      "explanation": "The institutional guide gives Boilermaker Gold and Black. The historical name old gold describes the tradition rather than an exact period textile match.",
+      "source": {
+        "title": "Purdue University — Purdue Brand Canva Toolbox for Students",
+        "href": "https://marcom.purdue.edu/app/uploads/2024/02/508_Purdue-Brand-Canva-Toolbox-v5.pdf",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "ucla": {
+    "profile": {
+      "context": "Primary university identity colors",
+      "first": {
+        "name": "UCLA Blue",
+        "hex": "#2774AE"
+      },
+      "second": {
+        "name": "UCLA Gold",
+        "hex": "#FFD100"
+      },
+      "explanation": "UCLA’s main brand and design system specify the institutional pair. A dated athletics guide has a distinct Westwood Gold (#F2A900).",
+      "source": {
+        "title": "UCLA — Design System Colors",
+        "href": "https://designsystem.brand.ucla.edu/build/v2.0.0/docs/style-guide/colors.html",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "usc": {
+    "profile": {
+      "context": "Official university brand colors",
+      "first": {
+        "name": "USC Cardinal",
+        "hex": "#990000"
+      },
+      "second": {
+        "name": "USC Gold",
+        "hex": "#FFCC00"
+      },
+      "explanation": "USC publishes equal primary weight for both colors and distinct production values. Athletics has documented occasional black and white and tertiary metallic gold.",
+      "source": {
+        "title": "USC — Color, Brand and Identity Guidelines",
+        "href": "https://identity.usc.edu/identity/color/",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "washington": {
+    "profile": {
+      "context": "Institutional Husky hues for digital use",
+      "first": {
+        "name": "Husky Purple",
+        "hex": "#32006E"
+      },
+      "second": {
+        "name": "Husky Gold",
+        "hex": "#E8E3D3"
+      },
+      "explanation": "Washington’s central guide distinguishes Husky Purple from Spirit Purple and lists #E8E3D3 as the web-only Husky Gold. The athletics guide publishes separately scoped values.",
+      "source": {
+        "title": "University of Washington — Colors, UW Brand",
+        "href": "https://www.washington.edu/brand/brand-elements/colors/",
+        "checkedOn": "2026-11-28"
+      }
+    }
+  },
+  "wisconsin": {
+    "profile": {
+      "context": "Current UW–Madison brand colors",
+      "first": {
+        "name": "Badger Red",
+        "hex": "#C5050C"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "The university calls the modern cardinal swatch Badger Red. White is a current primary brand companion; its historical adoption date remains open.",
+      "source": {
+        "title": "University of Wisconsin–Madison — Colors, Brand and Visual Identity",
+        "href": "https://brand.wisc.edu/visual-identity/colors/",
+        "checkedOn": "2026-11-28"
+      }
+    }
   }
 }
