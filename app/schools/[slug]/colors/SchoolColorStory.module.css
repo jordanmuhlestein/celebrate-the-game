@@ -137,6 +137,24 @@
   list-style: none;
 }
 
+/* Give five-milestone timelines three balanced cards above two centered cards.
+   Four-card timelines and all other milestone counts retain their default grid. */
+.moments:has(> .moment:nth-child(5):last-child) {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.moments:has(> .moment:nth-child(5):last-child) > .moment {
+  grid-column: span 2;
+}
+
+.moments:has(> .moment:nth-child(5):last-child) > .moment:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.moments:has(> .moment:nth-child(5):last-child) > .moment:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
 .moment {
   min-width: 0;
   padding: 18px 16px;
@@ -318,6 +336,19 @@
   .moments {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 9px;
+  }
+
+  /* On phones and narrow tablets, use two columns with a full-width final card. */
+  .moments:has(> .moment:nth-child(5):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .moments:has(> .moment:nth-child(5):last-child) > .moment {
+    grid-column: auto;
+  }
+
+  .moments:has(> .moment:nth-child(5):last-child) > .moment:last-child {
+    grid-column: 1 / -1;
   }
 
   .moment {
