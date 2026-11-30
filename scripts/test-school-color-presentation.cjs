@@ -36,15 +36,16 @@ test('Arizona profile and history both use verified institutional values, not st
   assert.ok(colors.profile.source.href.startsWith('https://marcom.arizona.edu/'));
 });
 
-test('Utah profile and history deliberately use different, both sourced, contexts', () => {
+test('Utah profile and history show the same red-and-white athletic pair with institutional context', () => {
   const colors = getSchoolColorPresentation('utah', {PrimaryColor:'#CC0000',SecondaryColor:'#000000',SchoolColors:'Crimson and Black'});
-  assert.deepEqual([colors.profile.first.name,colors.profile.first.hex, colors.profile.second.name,colors.profile.second.hex],
-    ['Utah Red','#BE0000','Black','#000000']);
-  assert.deepEqual([colors.story.first.name,colors.story.first.hex,colors.story.second.name,colors.story.second.hex],
-    ['Utah Red','#BE0000','White','#FFFFFF']);
-  assert.match(colors.profile.explanation,/history.*red.and.white/i);
-  assert.match(colors.story.explanation,/Black is another core university color/);
-  assert.equal(colors.profile.source.href, colors.story.source.href);
+  for (const palette of [colors.profile, colors.story]) {
+    assert.deepEqual([palette.first.name,palette.first.hex,palette.second.name,palette.second.hex],
+      ['Utah Red','#BE0000','White','#FFFFFF']);
+    assert.match(palette.context,/Athletics school colors/i);
+    assert.match(palette.explanation,/black remains a core institutional color/i);
+    assert.match(palette.explanation,/red and white as the Utes' school colors/i);
+    assert.equal(palette.source.href,'https://uofuhealth.utah.edu/brand-and-style-guide/typography-color');
+  }
 });
 
 test('BYU and ASU keep their reviewed primary showcase pairings', () => {
