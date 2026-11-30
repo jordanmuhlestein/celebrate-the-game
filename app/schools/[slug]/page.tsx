@@ -92,9 +92,6 @@ const heroBackground =
     : displayPrimary ||
       displaySecondary ||
       "var(--ctg-heritage-teal)";
-const artworkStatus = hasSchoolColors
-  ? "Abstract school-color art · no campus photo"
-  : "Temporary color placeholder · school colors unavailable";
 const introTopics: string[] = [];
 
 if (data.SchoolWideTraditions) {
@@ -181,7 +178,6 @@ const colorStory = getSchoolColorStory(slug);
               : "temporary heritage-color graphic because school-color data is unavailable"
           }; no campus photograph or official logo is shown.`}
         >
-          <span className={styles.artworkStatus}>{artworkStatus}</span>
         </div>
       </header>
 
