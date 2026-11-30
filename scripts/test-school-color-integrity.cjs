@@ -63,11 +63,11 @@ test('25 new sourced profiles replace bad or ambiguous data with reviewed names 
   }
 });
 
-test('context-sensitive palettes preserve Utah story and BYU/ASU/Arizona profile colors',()=>{
+test('sourced Utah athletic colors and BYU/ASU/Arizona profile colors remain accurate',()=>{
   const az = getSchoolColorPresentation('arizona',{PrimaryColor:'#CC0033',SecondaryColor:'#003366',SchoolColors:'Red and Blue'});
   assert.deepEqual([az.profile.first.hex,az.profile.second.hex],['#AB0520','#0C234B']);
   const utah = getSchoolColorPresentation('utah',{PrimaryColor:'#CC0000',SecondaryColor:'#000000',SchoolColors:'Crimson and Black'});
-  assert.deepEqual([utah.profile.first.hex,utah.profile.second.hex],['#BE0000','#000000']);
+  assert.deepEqual([utah.profile.first.hex,utah.profile.second.hex],['#BE0000','#FFFFFF']);
   assert.deepEqual([utah.story.first.hex,utah.story.second.hex],['#BE0000','#FFFFFF']);
 });
 
