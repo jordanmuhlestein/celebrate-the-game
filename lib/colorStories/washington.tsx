@@ -11,7 +11,7 @@ export const washingtonColorStory: SchoolColorStory = {
     linkText: "Read the poem behind Washington’s colors",
   },
   milestones: [
-    { date: "1892", label: "University Athletics history credits students and English instructor Louise Frazyer with a Byron-inspired choice." },
+    { date: "1892", label: "A university historical account credits students and English instructor Louise Frazyer with a Byron-inspired choice." },
     { date: "Circa 1900 and later", label: "School color citations appear in almanacs summarized by the academic costume registry." },
     { date: "1915", label: "A student-newspaper contest produces “Bow Down to Washington.” Supporters carry the song and colors to San Francisco." },
     { date: "Later song tradition", label: "The colors reach campus and alumni through Washington’s fight song." },
@@ -23,7 +23,7 @@ export const washingtonColorStory: SchoolColorStory = {
       title: "A useful couple of words",
       paragraphs: [
         <>
-          {"A University of Washington Athletics history credits Louise Frazyer, an instructor in English, rhetoric and elocution, with recommending purple and gold to students in 1892. She had found them together in Lord Byron’s “The Destruction of Sennacherib.” They already looked good side by side on the page. Students took them out of the poem and gave them an identity beside their own university’s name. "}
+          {"A university historical account credits Louise Frazyer, an instructor in English, rhetoric and elocution, with recommending purple and gold to students in 1892. She had found them together in Lord Byron’s “The Destruction of Sennacherib.” They already looked good side by side on the page. Students took them out of the poem and gave them an identity beside their own university’s name. "}
           <a href={"https://uw.manifoldapp.org/read/90f4fb3c6f9695287af87427555c01b7/section/d2fd7385-ba6c-4f5d-ac3d-53bd82d7c530"}>{"University history of the 1892 color selection"}</a>
         </>,
       ],
@@ -33,7 +33,7 @@ export const washingtonColorStory: SchoolColorStory = {
       title: "Before there was agreement",
       paragraphs: [
         <>
-          {"The academic costume registry records a competing idea. With a state named for George Washington, some students favored national colors. The registry’s account gives a sense of what was at stake in choosing one thing to represent a student body. The university’s published athletics history supplies the decisive recommendation. The original process would be worth tracing through contemporary papers. The remembered choice already has a distinctive character: A line somebody could hear in a classroom supplied two words people could carry into the rest of campus. "}
+          {"The academic costume registry records a competing idea. With a state named for George Washington, some students favored national colors. The registry’s account gives a sense of what was at stake in choosing one thing to represent a student body. The university-hosted historical account describes the recommendation. The original process would be worth tracing through contemporary papers. The remembered choice already has a distinctive character: A line somebody could hear in a classroom supplied two words people could carry into the rest of campus. "}
           <a href={"https://intercollegiate-registry.org/university-of-washington/"}>{"Academic costume registry"}</a>
           {" "}
           <a href={"https://historylink.org/File/8521"}>{"HistoryLink’s account drawing on university records"}</a>
