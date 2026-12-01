@@ -6,6 +6,7 @@ import { contrastRatio, readableTextOn } from "@/lib/schoolCardTheme";
 import SchoolColorsSection from "./SchoolColorsSection";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
 import styles from "./SchoolProfileOpening.module.css";
+import SchoolExperienceDiscovery from "@/components/experiences/SchoolExperienceDiscovery";
 
 export default async function SchoolPage({
   params,
@@ -364,134 +365,7 @@ const colorStory = getSchoolColorStory(slug);
     <p>{data.SchoolHistory}</p>
   </div>
 
-<div
-  style={{
-    border: "1px solid #ccc",
-    borderRadius: "12px",
-    padding: "20px",
-    boxSizing: "border-box",
-    boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
-    width: "100%",
-    gridColumn: "1 / -1",
-  }}
->
-  <h2
-    style={{
-      backgroundColor: profileBackground,
-      color: readableProfileText,
-      marginBottom: "20px",
-      padding: "12px",
-      borderTopLeftRadius: "12px",
-      borderTopRightRadius: "12px",
-      fontSize: "1rem",
-    }}
-  >
-    <b>⭐ Must Experience</b>
-  </h2>
-
-  {experiences && experiences.length > 0 ? (
-    <div
-      className={styles.experiencesGrid}
-      style={{
-        display: "grid",
-        gridTemplateColumns:
-          "repeat(auto-fit, minmax(min(100%, 220px), 1fr))",
-        gap: "16px",
-      }}
-    >
-      {experiences.map((experience) => (
-        <div
-  key={experience.experience_id}
-  style={{
-    border: "1px solid #ddd",
-    borderRadius: "8px",
-    padding: "16px",
-    backgroundColor: "#fafafa",
-    boxSizing: "border-box",
-    width: "100%",
-  }}
->
-<div
-  style={{
-    fontSize: "1.1rem",
-    fontWeight: "bold",
-    marginBottom: "8px",
-  }}
->
-  {"⭐".repeat(experience.ctg_rating || 1)}
-  {" "}
-
-  {experience.icon_emoji}
-  {" "}
-
-<Link
-  href={`/experiences/${experience.experience_slug}`}
-  style={{
-    color: readableProfileLink,
-    textDecoration: "underline",
-    fontWeight: "bold",
-  }}
->
-  {experience.experience_name}
-</Link>
-</div>
-
-
-  <div
-    style={{
-      fontSize: ".85rem",
-      color: "#666",
-      marginBottom: "10px",
-    }}
-  >
-    {experience.experience_type}
-  </div>
-
-  <div
-    style={{
-      marginBottom: "12px",
-    }}
-  >
-    {experience.short_description}
-  </div>
-
-  {experience.best_time_to_experience && (
-    <div
-      style={{
-        fontSize: ".8rem",
-        color: "#555",
-        marginBottom: "8px",
-      }}
-    >
-      <strong>Best Time:</strong>{" "}
-      {experience.best_time_to_experience}
-    </div>
-  )}
-
-  {experience.visitor_tip && (
-    <div
-      style={{
-        fontSize: ".8rem",
-        color: "#444",
-        backgroundColor: "#f2f2f2",
-        padding: "8px",
-        borderRadius: "6px",
-      }}
-    >
-      <strong>Visitor Tip:</strong>{" "}
-      {experience.visitor_tip}
-    </div>
-  )}
-</div>
-      ))}
-    </div>
-  ) : (
-    <p>
-      Experiences for this school are still being
-      added.
-    </p>
-  )}
-</div>
+<SchoolExperienceDiscovery schoolName={data.SchoolName} experiences={experiences ?? []} />
 
 <div
   style={{
