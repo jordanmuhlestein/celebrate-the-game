@@ -58,7 +58,7 @@ export default async function ExperiencePage({
         <span>Experiences</span>
       </div>
 
-      <header className={`${styles.hero} ${portraitHero ? styles.heroPortrait : ""}`} style={{ backgroundColor: hero ? theme.backgroundColor : "#234448" }}>
+      <header className={`${styles.hero} ${portraitHero ? styles.heroPortrait : ""} ${hero ? "" : styles.heroNoPhoto}`} style={{ backgroundColor: hero ? theme.backgroundColor : "#234448" }}>
         {hero && (
           <Image
             src={hero.src}
