@@ -31,6 +31,12 @@ class FixtureQuery implements PromiseLike<{ data: FixtureRow[]; error: null }> {
     return this;
   }
 
+  in(key: string, values: readonly unknown[]) {
+    const accepted = new Set(values);
+    this.rows = this.rows.filter((row) => accepted.has(row[key]));
+    return this;
+  }
+
   order(key: string) {
     this.rows.sort((a, b) => {
       const left = a[key];
