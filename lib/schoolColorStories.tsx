@@ -1,4 +1,16 @@
 import type { ReactNode } from "react";
+import { alabamaColorStory } from "./colorStories/alabama";
+import { auburnColorStory } from "./colorStories/auburn";
+import { floridaColorStory } from "./colorStories/florida";
+import { georgiaColorStory } from "./colorStories/georgia";
+import { kentuckyColorStory } from "./colorStories/kentucky";
+import { lsuColorStory } from "./colorStories/lsu";
+import { oleMissColorStory } from "./colorStories/ole-miss";
+import { mississippiStateColorStory } from "./colorStories/mississippi-state";
+import { missouriColorStory } from "./colorStories/missouri";
+import { southCarolinaColorStory } from "./colorStories/south-carolina";
+import { tennesseeColorStory } from "./colorStories/tennessee";
+import { vanderbiltColorStory } from "./colorStories/vanderbilt";
 import { clemsonColorStory } from "./colorStories/clemson";
 import { floridaStateColorStory } from "./colorStories/florida-state";
 import { dukeColorStory } from "./colorStories/duke";
@@ -1262,6 +1274,18 @@ const schoolColorStories: Record<string, SchoolColorStory> = {
   [cincinnatiColorStory.schoolSlug]: cincinnatiColorStory,
   [ucfColorStory.schoolSlug]: ucfColorStory,
   [westVirginiaColorStory.schoolSlug]: westVirginiaColorStory,
+  [alabamaColorStory.schoolSlug]: alabamaColorStory,
+  [auburnColorStory.schoolSlug]: auburnColorStory,
+  [floridaColorStory.schoolSlug]: floridaColorStory,
+  [georgiaColorStory.schoolSlug]: georgiaColorStory,
+  [kentuckyColorStory.schoolSlug]: kentuckyColorStory,
+  [lsuColorStory.schoolSlug]: lsuColorStory,
+  [oleMissColorStory.schoolSlug]: oleMissColorStory,
+  [mississippiStateColorStory.schoolSlug]: mississippiStateColorStory,
+  [missouriColorStory.schoolSlug]: missouriColorStory,
+  [southCarolinaColorStory.schoolSlug]: southCarolinaColorStory,
+  [tennesseeColorStory.schoolSlug]: tennesseeColorStory,
+  [vanderbiltColorStory.schoolSlug]: vanderbiltColorStory,
 };
 
 export function getSchoolColorStory(
