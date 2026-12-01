@@ -85,7 +85,7 @@
 .paletteSwatch { width: 18px; height: 18px; flex: none; border: 1px solid #84918d; border-radius: 50%; }
 .paletteReview { margin: 6px 0 0; color: #6c6960; font-size: .76rem; }
 .snapshot {
-  align-self: stretch;
+  align-self: center;
   padding: clamp(19px, 2.3vw, 29px);
   border: 1px solid #ddd7c7;
   border-radius: 17px;
