@@ -20,3 +20,8 @@
 .sources ul{padding-left:1.3rem;line-height:1.65;margin:1rem 0 0}
 .sources li{margin-bottom:.5rem}
 .sources a{color:#234448;text-decoration:underline}
+
+/* Most Experiences do not yet have photographs; avoid an empty cinematic canvas. */
+.heroNoPhoto{min-height:clamp(290px,32vw,390px);background:linear-gradient(135deg,#234448,#1c3546)}
+.heroNoPhoto .heroShade{background:linear-gradient(90deg,rgba(8,24,33,.18),rgba(8,24,33,.50))}
+.heroNoPhoto .heroText{padding-top:2.5rem;padding-bottom:2.5rem}
