@@ -30,7 +30,7 @@
 .identityAccent {
   display: flex;
   width: 100%;
-  height: 15px;
+  height: clamp(36px, 3vw, 48px);
   background: var(--ctg-heritage-teal);
 }
 .identityAccent span { flex: 1; min-width: 0; }
@@ -137,6 +137,7 @@
 @media (max-width: 460px) {
   .page { padding: 12px; }
   .identity { border-radius: 18px; }
+  .identityAccent { height: 32px; }
   .identityBody { padding: 23px 19px; }
   .snapshotGrid { gap: 14px 10px; }
   .schoolMeta { gap: 8px; }

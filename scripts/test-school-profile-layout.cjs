@@ -21,6 +21,11 @@ test("profile folds school snapshot into the opening and eliminates abstract her
   assert.doesNotMatch(css, /\.heroVisual/);
 });
 
+test("school profile accent bars are taller on desktop and compact on mobile", () => {
+  assert.match(css, /\.identityAccent\s*{[^}]*height:\s*clamp\(36px,\s*3vw,\s*48px\)/);
+  assert.match(css, /@media \(max-width: 460px\)[\s\S]*?\.identityAccent\s*{\s*height:\s*32px;/);
+});
+
 test("main discovery sections are in the agreed order", () => {
   const sections = ["<SchoolColorsSection", "<SchoolExperienceDiscovery", "<SchoolRivalriesSection", "<details className={styles.moreAbout}>"];
   const positions = sections.map((section) => page.indexOf(section));
@@ -51,6 +56,17 @@ test("rival cards only render source-reviewed dossiers, with canonical opponent 
   assert.match(registry, /byucougars\.com/);
   assert.match(registry, /auburntigers\.com/);
   assert.doesNotMatch(rivalries, /win.loss|win.losses|series.record|win.percent|scores/i);
+});
+
+test("rivalry top color bars name both schools with contrast-safe text and a linked opponent", () => {
+  const start = rivalries.indexOf('<div className={styles.identityArtwork}');
+  const end = rivalries.indexOf('<div className={styles.cardBody}', start);
+  const artwork = rivalries.slice(start, end);
+  assert.ok(start >= 0 && end > start);
+  assert.match(artwork, /card\.sourceSchoolName/);
+  assert.match(artwork, /card\.opponentName/);
+  assert.match(artwork, /readableTextOn\(/);
+  assert.match(artwork, /href=\{`\/schools\/\$\{card\.opponentSlug\}`\}/);
 });
 
 test("unverified rival color swatches fall back instead of being asserted as official", () => {

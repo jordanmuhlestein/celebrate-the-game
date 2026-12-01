@@ -11,20 +11,18 @@
 .intro { max-width: 750px; margin: 1rem 0 1.5rem; font-size: 1rem; line-height: 1.65; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); align-items: start; gap: 1.15rem; }
 .card { min-width: 0; overflow: hidden; border: 1px solid #dbd5c8; border-radius: 14px; background: #fffdf8; }
-.identityArtwork { position: relative; display: flex; height: clamp(95px, 11vw, 145px); overflow: hidden; }
-.identityArtwork > span:not(.junction) { flex: 1; }
-.identityArtwork > span:nth-child(2) { border-left: 3px solid #fffdf8; }
-.junction { position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 48px; height: 48px; border: 3px solid #fffdf8; border-radius: 50%; background: #f4f0e6; color: #234448; font-family: Georgia, serif; font-size: 1.7rem; font-weight: 700; transform: translate(-50%, -50%); }
+.identityArtwork { position: relative; display: flex; height: clamp(112px, 10vw, 138px); overflow: hidden; }
+.schoolColorBlock { display: flex; flex: 1; min-width: 0; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 12px clamp(28px, 4vw, 40px); text-align: center; }
+.schoolColorBlock + .schoolColorBlock { border-left: 3px solid #fffdf8; }
+.schoolLabel { max-width: 100%; font-family: Georgia, serif; font-size: clamp(.85rem, 1.2vw, 1.02rem); font-weight: 800; line-height: 1.2; text-wrap: balance; overflow-wrap: anywhere; }
+.schoolLink { color: inherit; text-decoration: none; }
+.schoolLink:hover { text-decoration: underline; text-underline-offset: 3px; }
+.schoolLink:focus-visible { border-radius: 3px; outline: 3px solid currentColor; outline-offset: 3px; }
+.colorLabel { font-size: .73rem; font-weight: 650; line-height: 1.25; }
+.junction { position: absolute; z-index: 1; top: 50%; left: 50%; display: grid; place-items: center; width: 44px; height: 44px; border: 3px solid #fffdf8; border-radius: 50%; background: #f4f0e6; color: #234448; font-family: Georgia, serif; font-size: 1.55rem; font-weight: 700; transform: translate(-50%, -50%); }
 .cardBody { padding: clamp(20px, 2.5vw, 32px); }
 .sport { margin: 0 0 .4rem; color: #526c65; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .card h3 { margin: 0 0 1rem; color: #19343c; font-family: Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.17; }
-.schoolDuo { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 9px 13px; padding: 0 0 1rem; border-bottom: 1px solid #e1ddd1; }
-.schoolIdentity { display: inline-flex; align-items: flex-start; gap: 8px; max-width: 100%; color: #273f40; font-size: .88rem; font-weight: 700; line-height: 1.35; }
-.schoolIdentity a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-.schoolIdentity a:focus-visible { outline: 3px solid #b4873d; outline-offset: 3px; }
-.schoolIdentity small { display: block; margin-top: 2px; color: #657170; font-size: .75rem; font-weight: 500; }
-.swatch { display: inline-block; width: 15px; height: 15px; flex: none; margin-top: 2px; border: 1px solid #8a9490; border-radius: 50%; }
-.ampersand { color: #6f776f; }
 .story { max-width: 77ch; margin: 1.15rem 0; color: #374b4b; font-size: clamp(.94rem, 1.3vw, 1.01rem); line-height: 1.7; }
 .story p { margin: 0 0 .85rem; }
 .highlight { max-width: 77ch; padding: .9rem 1.1rem; margin: 1.2rem 0; border-left: 3px solid #b28b45; background: #f5f1e7; color: #334d49; font-size: .9rem; line-height: 1.6; }
@@ -41,4 +39,4 @@
 .more > summary { cursor: pointer; width: fit-content; padding: 10px 16px; border: 1px solid #b9c4bc; border-radius: 999px; background: #fffdf8; color: #234448; font-weight: 800; }
 .more > .grid { margin-top: 18px; }
 .empty { margin: .9rem 0 0; max-width: 65ch; line-height: 1.65; }
-@media (max-width: 640px) { .cardBody { padding: 20px; } .schoolDuo { gap: 7px 10px; } }
+@media (max-width: 640px) { .schoolColorBlock { padding: 10px 24px; } .schoolLabel { font-size: .85rem; } .colorLabel { font-size: .7rem; } .cardBody { padding: 20px; } }

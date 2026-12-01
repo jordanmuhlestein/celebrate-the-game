@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { readableTextOn } from "@/lib/schoolCardTheme";
 import type { RivalrySource } from "@/lib/rivalries/verifiedPilots";
 import styles from "./SchoolRivalriesSection.module.css";
 
@@ -20,30 +21,27 @@ export type RivalryCard = {
 };
 
 function RivalryCardView({ card }: { card: RivalryCard }) {
+  const sourceColor = card.sourceSchoolColor ?? "#234448";
+  const opponentColor = card.opponentSchoolColor ?? "#d5a14a";
+
   return (
     <article className={styles.card}>
-      <div className={styles.identityArtwork} aria-hidden="true">
-        <span style={{ backgroundColor: card.sourceSchoolColor ?? "#234448" }} />
-        <span style={{ backgroundColor: card.opponentSchoolColor ?? "#d5a14a" }} />
-        <span className={styles.junction}>&amp;</span>
+      <div className={styles.identityArtwork} role="group" aria-label="Schools represented in this rivalry">
+        <div className={styles.schoolColorBlock} style={{ backgroundColor: sourceColor, color: readableTextOn(sourceColor) }}>
+          <span className={styles.schoolLabel}>{card.sourceSchoolName}</span>
+          {card.sourceColorName && <small className={styles.colorLabel}>{card.sourceColorName}</small>}
+        </div>
+        <div className={styles.schoolColorBlock} style={{ backgroundColor: opponentColor, color: readableTextOn(opponentColor) }}>
+          <Link className={`${styles.schoolLabel} ${styles.schoolLink}`} href={`/schools/${card.opponentSlug}`}>
+            {card.opponentName}
+          </Link>
+          {card.opponentColorName && <small className={styles.colorLabel}>{card.opponentColorName}</small>}
+        </div>
+        <span className={styles.junction} aria-hidden="true">&amp;</span>
       </div>
       <div className={styles.cardBody}>
         <p className={styles.sport}>{card.sport} · A shared tradition</p>
         <h3>{card.title}</h3>
-        <div className={styles.schoolDuo} aria-label="Schools and colors represented in this rivalry">
-          <span className={styles.schoolIdentity}>
-            <span className={styles.swatch} style={{ backgroundColor: card.sourceSchoolColor ?? "#234448" }} aria-hidden="true" />
-            <span>{card.sourceSchoolName}{card.sourceColorName ? <small>{card.sourceColorName}</small> : null}</span>
-          </span>
-          <span className={styles.ampersand} aria-hidden="true">&amp;</span>
-          <span className={styles.schoolIdentity}>
-            <span className={styles.swatch} style={{ backgroundColor: card.opponentSchoolColor ?? "#d5a14a" }} aria-hidden="true" />
-            <span>
-              <Link href={`/schools/${card.opponentSlug}`}>{card.opponentName}</Link>
-              {card.opponentColorName ? <small>{card.opponentColorName}</small> : null}
-            </span>
-          </span>
-        </div>
         <div className={styles.story}>
           {card.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
         </div>
