@@ -22,7 +22,7 @@ export default function SchoolExperienceDiscovery({
     return (
       <section className={styles.section}>
         <h2>Must Experiences</h2>
-        <p>We're still gathering the traditions that make this school special.</p>
+        <p>We are still gathering the traditions that make this school special.</p>
       </section>
     );
   }
