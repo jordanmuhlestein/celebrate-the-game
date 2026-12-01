@@ -40,7 +40,17 @@ const nextConfig: NextConfig = {
           headers: [
             {
               key: "Content-Security-Policy",
-              value: "connect-src 'self'; form-action 'none'; img-src 'self' data:; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'",
+              value: [
+                "default-src 'self'",
+                "script-src 'self' 'unsafe-inline'",
+                "style-src 'self' 'unsafe-inline'",
+                "connect-src 'self'",
+                "form-action 'none'",
+                "img-src 'self' data:",
+                "frame-src 'none'",
+                "object-src 'none'",
+                "base-uri 'self'",
+              ].join("; "),
             },
             { key: "X-Robots-Tag", value: "noindex, nofollow" },
           ],

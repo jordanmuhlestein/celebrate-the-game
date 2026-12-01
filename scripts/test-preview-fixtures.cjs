@@ -26,6 +26,7 @@ test("Vercel previews and explicit local fixtures select the offline client", as
     assert.equal(preview.turbopack.resolveAlias["@/lib/supabase"], "./lib/preview/fixture-client.ts");
     const [{ headers }] = await preview.headers();
     const policy = headers.find(({ key }) => key === "Content-Security-Policy").value;
+    assert.match(policy, /default-src 'self'/);
     assert.match(policy, /connect-src 'self'/);
     assert.match(policy, /form-action 'none'/);
   }

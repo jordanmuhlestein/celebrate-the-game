@@ -8,7 +8,10 @@ const required = readJSON("required-server-files.json");
 assert.equal(required.config.env.NEXT_PUBLIC_CTG_FIXTURE_MODE, "1", "Expected a fixture build");
 const headers = readJSON("routes-manifest.json").headers.flatMap((route) => route.headers);
 assert.ok(headers.some(({ key, value }) =>
-  key === "Content-Security-Policy" && value.includes("connect-src 'self'") && value.includes("form-action 'none'"),
+  key === "Content-Security-Policy" &&
+  value.includes("default-src 'self'") &&
+  value.includes("connect-src 'self'") &&
+  value.includes("form-action 'none'"),
 ));
 
 const backendPatterns = [
