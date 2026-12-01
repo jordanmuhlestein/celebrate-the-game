@@ -14,9 +14,11 @@ export type SchoolExperienceItem = {
 export default function SchoolExperienceDiscovery({
   schoolName,
   experiences,
+  photoCoverById = {},
 }: {
   schoolName: string;
   experiences: SchoolExperienceItem[];
+  photoCoverById?: Record<string, string>;
 }) {
   if (!experiences.length) {
     return (
@@ -35,7 +37,8 @@ export default function SchoolExperienceDiscovery({
       </p>
       <div className={styles.grid}>
         {experiences.map((experience) => {
-          const photo = byuExperiencePilots[experience.experience_slug]?.photos[0];
+          const photoSrc = byuExperiencePilots[experience.experience_slug]?.photos[0]?.src
+            ?? photoCoverById[String(experience.experience_id)];
           return (
             <Link
               key={experience.experience_id}
@@ -43,8 +46,8 @@ export default function SchoolExperienceDiscovery({
               className={styles.card}
             >
               <div className={styles.image}>
-                {photo ? (
-                  <Image src={photo.src} alt="" fill unoptimized sizes="(max-width: 640px) 100vw, (max-width: 1040px) 50vw, 33vw" />
+                {photoSrc ? (
+                  <Image src={photoSrc} alt="" fill unoptimized sizes="(max-width: 640px) 100vw, (max-width: 1040px) 50vw, 33vw" />
                 ) : (
                   <span className={styles.placeholder}>A tradition worth discovering</span>
                 )}

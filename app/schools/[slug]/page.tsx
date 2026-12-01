@@ -7,6 +7,7 @@ import SchoolColorsSection from "./SchoolColorsSection";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
 import styles from "./SchoolProfileOpening.module.css";
 import SchoolExperienceDiscovery from "@/components/experiences/SchoolExperienceDiscovery";
+import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
 
 export default async function SchoolPage({
   params,
@@ -65,6 +66,16 @@ console.log(
   "Experiences Error:",
   experiencesError
 );
+
+// The same approved photo records used by detail galleries also power the
+// school discovery cards. Future submissions need no new card-specific code.
+const { data: schoolExperiencePhotos } = experiences?.length
+  ? await supabase
+      .from("experience_photos")
+      .select("experience_id, photo_url, featured_flag, sort_order")
+      .in("experience_id", experiences.map((experience) => experience.experience_id))
+  : { data: [] };
+const photoCovers = experiencePhotoCovers(schoolExperiencePhotos);
 
 // Verified, context-specific palette takes precedence for presentation only.
 // Supabase records are intentionally not changed.
@@ -361,7 +372,7 @@ const colorStory = getSchoolColorStory(slug);
     <p>{data.SchoolHistory}</p>
   </div>
 
-<SchoolExperienceDiscovery schoolName={data.SchoolName} experiences={experiences ?? []} />
+<SchoolExperienceDiscovery schoolName={data.SchoolName} experiences={experiences ?? []} photoCoverById={photoCovers} />
 
 <div
   style={{
