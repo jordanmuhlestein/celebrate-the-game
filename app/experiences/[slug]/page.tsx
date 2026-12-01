@@ -1,7 +1,10 @@
 import Link from "next/link";
-import { supabase } from "@/lib/supabase";
 import Image from "next/image";
+import { supabase } from "@/lib/supabase";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
+import ExperienceGallery from "@/components/experiences/ExperienceGallery";
+import { byuExperiencePilots, type ExperiencePhoto } from "@/lib/experiences/byuPilots";
+import styles from "./ExperiencePage.module.css";
 
 export default async function ExperiencePage({
   params,
@@ -9,549 +12,166 @@ export default async function ExperiencePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-
   const { data: experience } = await supabase
     .from("experiences")
-    .select(`
-      *,
-      schools (
-        SchoolID,
-        SchoolName,
-        SchoolSlug,
-        PrimaryColor,
-        SecondaryColor,
-        SchoolColors
-      )
-    `)
+    .select(`*, schools (SchoolID, SchoolName, SchoolSlug, PrimaryColor, SecondaryColor, SchoolColors)`)
     .eq("experience_slug", slug)
     .single();
 
-  if (!experience) {
-    return <div>Experience not found.</div>;
-  }
+  if (!experience) return <main className={styles.page}><p>Experience not found.</p></main>;
 
-const school = experience.schools;
-const schoolTheme = getSchoolCardTheme(school?.SchoolSlug ?? "", {
-  PrimaryColor: school?.PrimaryColor,
-  SecondaryColor: school?.SecondaryColor,
-  SchoolColors: school?.SchoolColors,
-});
+  const school = experience.schools;
+  const theme = getSchoolCardTheme(school?.SchoolSlug ?? "", {
+    PrimaryColor: school?.PrimaryColor,
+    SecondaryColor: school?.SecondaryColor,
+    SchoolColors: school?.SchoolColors,
+  });
 
-const { data: photos } = await supabase
-  .from("experience_photos")
-  .select("*")
-  .eq(
-    "experience_id",
-    experience.experience_id
-  )
-  .order("sort_order");
-const heroPhoto =
-  photos && photos.length > 0
-    ? photos[0]
-    : null;
+  const [{ data: databasePhotos }, { data: relatedExperiences }] = await Promise.all([
+    supabase.from("experience_photos").select("*").eq("experience_id", experience.experience_id).order("sort_order"),
+    supabase.from("experiences").select("*").eq("school_id", experience.school_id).neq("experience_id", experience.experience_id).order("display_order"),
+  ]);
 
-   
+  const pilot = school?.SchoolSlug === "brigham-young" ? byuExperiencePilots[slug] : undefined;
+  const photos: ExperiencePhoto[] = pilot?.photos ?? (databasePhotos ?? []).map((p) => ({
+    id: String(p.photo_id),
+    src: p.photo_url,
+    thumb: p.photo_url,
+    caption: p.caption || "",
+    alt: p.caption || `Photograph of ${experience.experience_name}`,
+    creator: p.creator || "Photographer not listed",
+    license: p.license || "",
+    width: 1200,
+    height: 800,
+  }));
 
-
-
-const { data: relatedExperiences } = await supabase
-  .from("experiences")
-  .select("*")
-  .eq("school_id", experience.school_id)
-  .neq(
-    "experience_id",
-    experience.experience_id
-  )
-  .order("display_order");
+  const hero = photos[0];
+  const storyText = pilot?.opening || experience.full_description || experience.short_description;
   return (
-    <main
-      className="experience-page"
-      style={{
-        maxWidth: "1200px",
-        margin: "0 auto",
-        padding: "20px",
-      }}
-    >
-      <p>
-        <Link
-          href={`/schools/${school?.SchoolSlug}`}
-        >
-          ← Back to {school?.SchoolName}
-        </Link>
-      </p>
-
-      <div
-        style={{
-          backgroundColor:
-            schoolTheme.backgroundColor,
-          color:
-            schoolTheme.color,
-          padding: "30px",
-          borderRadius: "12px",
-          textAlign: "center",
-          marginBottom: "20px",
-        }}
-      >
-        <div
-          style={{
-            fontSize: "3rem",
-            marginBottom: "10px",
-          }}
-        >
-          {experience.icon_emoji}
-        </div>
-
-        <h1
-          style={{
-            margin: 0,
-          }}
-        >
-          {experience.experience_name}
-        </h1>
-
-        <div
-          style={{
-            marginTop: "10px",
-            fontSize: "1.1rem",
-          }}
-        >
-          {"⭐".repeat(
-            experience.ctg_rating || 1
-          )}
-        </div>
-
-        <div
-          style={{
-            marginTop: "10px",
-          }}
-        >
-          {experience.experience_type}
-        </div>
+    <main className={styles.page}>
+      <div className={styles.breadcrumb}>
+        <Link href={`/schools/${school?.SchoolSlug}`}>← {school?.SchoolName || "School"}</Link>
+        <span aria-hidden="true">/</span>
+        <span>Experiences</span>
       </div>
 
-  
-      {heroPhoto && (
-  <div
-    style={{
-      marginBottom: "20px",
-    }}
-  >
-    <Image
-      src={heroPhoto.photo_url}
-      alt={
-        heroPhoto.caption ||
-        experience.experience_name
-      }
-      width={1200}
-      height={800}
-      unoptimized
-      style={{
-        width: "100%",
-        height: "auto",
-        borderRadius: "12px",
-        display: "block",
-      }}
-    />
+      <header className={styles.hero} style={{ backgroundColor: theme.backgroundColor, color: theme.color }}>
+        {hero && (
+          <Image
+            src={hero.src}
+            alt={hero.alt}
+            fill
+            priority
+            sizes="100vw"
+            unoptimized
+            className={styles.heroImage}
+          />
+        )}
+        <div className={styles.heroShade} aria-hidden="true" />
+        <div className={styles.heroText}>
+          <p className={styles.heroEyebrow}>{pilot?.eyebrow || experience.experience_type || "College tradition"}</p>
+          <h1>{pilot?.headline || experience.experience_name}</h1>
+          <p className={styles.standfirst}>{pilot?.standfirst || experience.short_description}</p>
+        </div>
+      </header>
 
-    <div
-  style={{
-    fontSize: ".85rem",
-    color: "#666",
-    marginTop: "8px",
-  }}
->
-  {heroPhoto.caption && (
-    <div
-      style={{
-        marginBottom: "4px",
-      }}
-    >
-      {heroPhoto.caption}
-    </div>
-  )}
+      <div className={styles.content}>
+        <nav className={styles.jumpLinks} aria-label="On this page">
+          <a href="#story">The story</a>
+          {photos.length > 0 && <a href="#photographs">Photo gallery</a>}
+          <a href="#visit">Plan your visit</a>
+        </nav>
 
-  <div>
-    Photo: {heroPhoto.creator}
-    {" • "}
-    {heroPhoto.license}
-  </div>
-</div>
-  </div>
-)}
- <h2
-  style={{
-    backgroundColor: schoolTheme.backgroundColor,
-    color: schoolTheme.color,
-    padding: "12px",
-    borderRadius: "8px",
-    marginBottom: "16px",
-  }}
->
-  Additional Photos
-</h2>
-{photos && photos.length > 1 && (
-  <div
-    className="experience-page__photo-grid"
-    style={{
-      marginBottom: "20px",
-      display: "grid",
-      gap: "12px",
-    }}
-  >
-    {photos.slice(1).map((photo) => (
-      <div
-  key={photo.photo_id}
-  style={{
-    backgroundColor: "#fff",
-    border: "1px solid #ddd",
-    borderRadius: "8px",
-    overflow: "hidden",
-  }}
->
-        <Image
-  src={photo.photo_url}
-  alt={photo.caption}
-  width={1200}
-  height={800}
-  unoptimized
-  style={{
-    width: "100%",
-    height: "auto",
-    display: "block",
-    objectFit: "contain",
-  }}
-/>
+        <section className={styles.quickFacts} aria-label="Experience essentials">
+          <div><span>When</span><strong>{experience.best_time_to_experience || "Check official schedule"}</strong></div>
+          <div><span>Where</span><strong>{experience.location_name || school?.SchoolName || "On campus"}</strong></div>
+          <div><span>For whom</span><strong>{experience.audience_type || "Fans and visitors"}</strong></div>
+        </section>
 
-        <div
-          style={{
-            fontSize: ".8rem",
-            color: "#666",
-            marginTop: "6px",
-            lineHeight: "1.4",
-          }}
-        >
-          {photo.caption && (
-            <div
-              style={{
-                marginBottom: "4px",
-              }}
-            >
-              {photo.caption}
+        <section id="story" className={styles.story}>
+          <p className={styles.sectionEyebrow}>Step into the tradition</p>
+          <h2>{experience.experience_name}</h2>
+          <p className={styles.lead}>{storyText}</p>
+
+          {pilot ? (
+            <div className={styles.chapters}>
+              {pilot.chapters.map((chapter, index) => {
+                const photo = pilot.photos[chapter.photoIndex];
+                return (
+                  <article className={styles.chapter} key={`${chapter.heading}-${index}`}>
+                    <div className={styles.chapterImage}>
+                      <Image
+                        src={photo.src}
+                        alt={photo.alt}
+                        fill
+                        sizes="(max-width: 850px) 100vw, 55vw"
+                        unoptimized
+                      />
+                    </div>
+                    <div className={styles.chapterCopy}>
+                      <span className={styles.chapterNumber}>{String(index + 1).padStart(2, "0")}</span>
+                      <h3>{chapter.heading}</h3>
+                      <p>{chapter.text}</p>
+                      <small>{photo.caption}</small>
+                    </div>
+                  </article>
+                );
+              })}
             </div>
-          )}
+          ) : experience.why_it_matters ? (
+            <div className={styles.why}><h3>Why it matters</h3><p>{experience.why_it_matters}</p></div>
+          ) : null}
 
-          <div>
-            Photo: {photo.creator}
-            {" • "}
-            {photo.license}
+          {pilot && <p className={styles.closing}>{pilot.closing}</p>}
+        </section>
+
+        {photos.length > 0 && (
+          <div id="photographs">
+            <ExperienceGallery photos={photos} title={experience.experience_name} />
           </div>
-        </div>
-      </div>
-    ))}
-  </div>
-)}
+        )}
 
-      <div
-        className="experience-page__details-grid"
-        style={{
-          display: "grid",
-          gap: "20px",
-        }}
-      >
-        <div
-          style={{
-            border: "1px solid #ccc",
-            borderRadius: "12px",
-            padding: "20px",
-            boxShadow:
-              "0 2px 6px rgba(0,0,0,0.1)",
-          }}
-        >
-          <h2
-            style={{
-              backgroundColor:
-                schoolTheme.backgroundColor,
-              color:
-                schoolTheme.color,
-              margin:
-                "-20px -20px 20px -20px",
-              padding: "12px",
-              borderTopLeftRadius: "12px",
-              borderTopRightRadius: "12px",
-              fontSize: "1rem",
-            }}
-          >
-            Experience Overview
-          </h2>
+        <section id="visit" className={styles.visit}>
+          <div>
+            <p className={styles.sectionEyebrow}>For those who can be there</p>
+            <h2>Plan your visit</h2>
+            <p>Not able to make it in person? We hope the story and photographs brought a little of this tradition to you.</p>
+          </div>
+          <div className={styles.visitDetails}>
+            {experience.best_time_to_experience && <p><strong>When:</strong> {experience.best_time_to_experience}</p>}
+            {experience.location_name && <p><strong>Where:</strong> {experience.location_name}</p>}
+            {experience.visitor_tip && <p><strong>Good to know:</strong> {experience.visitor_tip}</p>}
+            <p className={styles.scheduleWarning}>Routes, times and availability can change. Confirm details with the school before visiting.</p>
+            {experience.official_url && <a href={experience.official_url} target="_blank" rel="noopener noreferrer">Official information ↗</a>}
+          </div>
+        </section>
 
-          <p>
-            {experience.full_description ||
-              experience.short_description}
-          </p>
-        </div>
-
-        <div
-          style={{
-            border: "1px solid #ccc",
-            borderRadius: "12px",
-            padding: "20px",
-            boxShadow:
-              "0 2px 6px rgba(0,0,0,0.1)",
-          }}
-        >
-          <h2
-            style={{
-              backgroundColor:
-                schoolTheme.backgroundColor,
-              color:
-                schoolTheme.color,
-              margin:
-                "-20px -20px 20px -20px",
-              padding: "12px",
-              borderTopLeftRadius: "12px",
-              borderTopRightRadius: "12px",
-              fontSize: "1rem",
-            }}
-          >
-            Why It Matters
-          </h2>
-
-          <p>
-            {experience.why_it_matters}
-          </p>
-        </div>
-
-        <div
-          style={{
-            border: "1px solid #ccc",
-            borderRadius: "12px",
-            padding: "20px",
-            boxShadow:
-              "0 2px 6px rgba(0,0,0,0.1)",
-          }}
-        >
-          <h2
-            style={{
-              backgroundColor:
-                schoolTheme.backgroundColor,
-              color:
-                schoolTheme.color,
-              margin:
-                "-20px -20px 20px -20px",
-              padding: "12px",
-              borderTopLeftRadius: "12px",
-              borderTopRightRadius: "12px",
-              fontSize: "1rem",
-            }}
-          >
-            Visitor Tip
-          </h2>
-
-          <p>
-            {experience.visitor_tip}
-          </p>
-        </div>
-
-        <div
-          style={{
-            border: "1px solid #ccc",
-            borderRadius: "12px",
-            padding: "20px",
-            boxShadow:
-              "0 2px 6px rgba(0,0,0,0.1)",
-          }}
-        >
-          <h2
-            style={{
-              backgroundColor:
-                schoolTheme.backgroundColor,
-              color:
-                schoolTheme.color,
-              margin:
-                "-20px -20px 20px -20px",
-              padding: "12px",
-              borderTopLeftRadius: "12px",
-              borderTopRightRadius: "12px",
-              fontSize: "1rem",
-            }}
-          >
-            Planning Information
-          </h2>
-
-          <p>
-            <strong>Best Time:</strong>{" "}
-            {experience.best_time_to_experience}
-          </p>
-
-          <p>
-            <strong>Audience:</strong>{" "}
-            {experience.audience_type}
-          </p>
-
-          <p>
-            <strong>Category:</strong>{" "}
-            {experience.experience_type}
-          </p>
-
-          <p>
-            <strong>Scope:</strong>{" "}
-            {experience.sport_scope}
-          </p>
-        </div>
-
-        <div
-          style={{
-            border: "1px solid #ccc",
-            borderRadius: "12px",
-            padding: "20px",
-            boxShadow:
-              "0 2px 6px rgba(0,0,0,0.1)",
-            gridColumn: "1 / -1",
-          }}
-        >
-          <h2
-            style={{
-              backgroundColor:
-                schoolTheme.backgroundColor,
-              color:
-                schoolTheme.color,
-              margin:
-                "-20px -20px 20px -20px",
-              padding: "12px",
-              borderTopLeftRadius: "12px",
-              borderTopRightRadius: "12px",
-              fontSize: "1rem",
-            }}
-          >
-            Related School
-          </h2>
-
-          <p>
-            This experience is part of the
-            traditions and culture that make{" "}
-            <Link
-              href={`/schools/${school?.SchoolSlug}`}
-            >
-              {school?.SchoolName}
-            </Link>{" "}
-            unique.
-          </p>
-        </div>
-      </div>
-
-      <div
-  style={{
-    marginTop: "30px",
-    border: "1px solid #ccc",
-    borderRadius: "12px",
-    padding: "20px",
-    boxShadow:
-      "0 2px 6px rgba(0,0,0,0.1)",
-  }}
->
-  <h2
-    style={{
-      backgroundColor:
-        schoolTheme.backgroundColor,
-      color:
-        schoolTheme.color,
-      margin:
-        "-20px -20px 20px -20px",
-      padding: "12px",
-      borderTopLeftRadius: "12px",
-      borderTopRightRadius: "12px",
-      fontSize: "1rem",
-    }}
-  >
-    More Experiences at {school?.SchoolName}
-  </h2>
-
-  {relatedExperiences &&
-  relatedExperiences.length > 0 ? (
-    <div
-      className="experience-page__related-grid"
-      style={{
-        display: "grid",
-        gap: "16px",
-      }}
-    >
-      {relatedExperiences.map(
-        (related) => (
-          <Link
-            key={related.experience_id}
-            href={`/experiences/${related.experience_slug}`}
-            style={{
-              textDecoration: "none",
-              color: "inherit",
-            }}
-          >
-            <div
-              style={{
-                border:
-                  "1px solid #ddd",
-                borderRadius: "8px",
-                padding: "16px",
-                backgroundColor:
-                  "#fafafa",
-                height: "100%",
-              }}
-            >
-              <div
-                style={{
-                  fontWeight: "bold",
-                  marginBottom:
-                    "8px",
-                }}
-              >
-                {related.icon_emoji}{" "}
-                {related.experience_name}
-              </div>
-
-              <div
-                style={{
-                  fontSize: ".85rem",
-                  color: "#666",
-                  marginBottom:
-                    "8px",
-                }}
-              >
-                {related.experience_type}
-              </div>
-
-              <div
-                style={{
-                  fontSize: ".9rem",
-                }}
-              >
-                {
-                  related.short_description
-                }
-              </div>
+        {relatedExperiences && relatedExperiences.length > 0 && (
+          <section className={styles.more}>
+            <p className={styles.sectionEyebrow}>Keep exploring</p>
+            <h2>More at {school?.SchoolName}</h2>
+            <div className={styles.relatedGrid}>
+              {relatedExperiences.map((related) => {
+                const cover = byuExperiencePilots[related.experience_slug]?.photos[0];
+                return (
+                  <Link key={related.experience_id} href={`/experiences/${related.experience_slug}`} className={styles.relatedCard}>
+                    <div className={styles.relatedImage} style={{ backgroundColor: theme.backgroundColor }}>
+                      {cover ? <Image src={cover.src} alt="" fill sizes="(max-width: 700px) 100vw, 360px" unoptimized /> : <span className={styles.relatedPlaceholder}>Discover the tradition</span>}
+                    </div>
+                    <div className={styles.relatedCopy}>
+                      <span>{related.experience_type}</span>
+                      <h3>{related.experience_name}</h3>
+                      <p>{related.short_description}</p>
+                    </div>
+                  </Link>
+                );
+              })}
             </div>
-          </Link>
-        )
-      )}
-    </div>
-  ) : (
-    <p>
-      No related experiences
-      available.
-    </p>
-  )}
-</div>
-
-      <div
-        style={{
-          marginTop: "30px",
-        }}
-      >
-        <Link
-          href={`/feedback?page=${encodeURIComponent(
-            `/experiences/${slug}`
-          )}`}
-        >
-          Suggest a correction or improvement
-        </Link>
+          </section>
+        )}
+        <p className={styles.feedback}>
+          <Link href={`/feedback?page=${encodeURIComponent(`/experiences/${slug}`)}`}>Suggest a correction or improvement</Link>
+        </p>
       </div>
     </main>
   );
