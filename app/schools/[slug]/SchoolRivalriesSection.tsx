@@ -38,7 +38,10 @@ function RivalryCardView({ card }: { card: RivalryCard }) {
           <span className={styles.ampersand} aria-hidden="true">&amp;</span>
           <span className={styles.schoolIdentity}>
             <span className={styles.swatch} style={{ backgroundColor: card.opponentSchoolColor ?? "#d5a14a" }} aria-hidden="true" />
-            <span>{card.opponentName}{card.opponentColorName ? <small>{card.opponentColorName}</small> : null}</span>
+            <span>
+              <Link href={`/schools/${card.opponentSlug}`}>{card.opponentName}</Link>
+              {card.opponentColorName ? <small>{card.opponentColorName}</small> : null}
+            </span>
           </span>
         </div>
         <div className={styles.story}>
