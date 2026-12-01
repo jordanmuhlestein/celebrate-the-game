@@ -36,11 +36,11 @@ export const georgiaColorStory: SchoolColorStory = {
       paragraphs: [
         <>
           {"A later Athletics history says literary societies once announced old gold, black and crimson before gold disappeared from Georgia’s color story. The claimed 1891 magazine notice has not been directly recovered, and a period press directory gives a different establishment date for that publication. The 1894 World Almanac offers firmer evidence: its entry for Georgia simply reads red and black."}{" "}
-          <a href="https://georgiadogs.com/documents/download/2026/6/3/11FB_MediaGuide.pdf#page=184">Georgia Athletics retrospective</a>{" · "}<a href="https://digital.library.unt.edu/ark:/67531/metadc9241/m1/98/">Ayer's press directory</a>{" · "}<a href="https://archive.org/details/worldalmanacency1894newy/page/241/mode/1up">1894 World Almanac</a>
+          <a href="https://georgiadogs.com/documents/download/2026/6/3/11FB_MediaGuide.pdf#page=184">Georgia Athletics retrospective</a>{" · "}<a href="https://digital.library.unt.edu/ark:/67531/metadc9241/m1/98/">Ayer’s press directory</a>{" · "}<a href="https://archive.org/details/worldalmanacency1894newy/page/241/mode/1up">1894 World Almanac</a>
         </>,
         <>
           {"Seventy years later, Georgia alumna Anne Donaldson designed the G for Vince Dooley’s 1964 football helmet. Athletics says Dooley wanted a letter with forward motion. Set in black and white against red, it made the school visible across a stadium. Former player George Nowicki remembered trying a striped white prototype that spring before the red version arrived in the fall. Deciding how to wear familiar colors could still be a creative adventure."}{" "}
-          <a href="https://georgiadogs.com/sports/2017/6/16/traditions?id=46">Georgia Athletics · the G</a>{" · "}<a href="https://www.ugalettermensclub.com/huddle/Huddlefall2024.pdf#page=11">Lettermen's Club recollection</a>
+          <a href="https://georgiadogs.com/sports/2017/6/16/traditions?id=46">Georgia Athletics · the G</a>{" · "}<a href="https://www.ugalettermensclub.com/huddle/Huddlefall2024.pdf#page=11">Lettermen’s Club recollection</a>
         </>,
       ],
     },
@@ -64,10 +64,10 @@ export const georgiaColorStory: SchoolColorStory = {
     {"publisher":"Georgia Historical Society marker","title":"Georgia Historical Society marker","href":"https://www.georgiahistory.com/ghmi_marker_updated/the-red-and-black/"},
     {"publisher":"UGA Special Collections · early football","title":"UGA Special Collections · early football","href":"https://digilab.libs.uga.edu/scl/exhibits/show/covered_with_glory/brief_history"},
     {"publisher":"Georgia Athletics retrospective","title":"Georgia Athletics retrospective","href":"https://georgiadogs.com/documents/download/2026/6/3/11FB_MediaGuide.pdf#page=184"},
-    {"publisher":"Ayer's press directory","title":"Ayer's press directory","href":"https://digital.library.unt.edu/ark:/67531/metadc9241/m1/98/"},
+    {"publisher":"Ayer’s press directory","title":"Ayer’s press directory","href":"https://digital.library.unt.edu/ark:/67531/metadc9241/m1/98/"},
     {"publisher":"1894 World Almanac","title":"1894 World Almanac","href":"https://archive.org/details/worldalmanacency1894newy/page/241/mode/1up"},
     {"publisher":"Georgia Athletics · the G","title":"Georgia Athletics · the G","href":"https://georgiadogs.com/sports/2017/6/16/traditions?id=46"},
-    {"publisher":"Lettermen's Club recollection","title":"Lettermen's Club recollection","href":"https://www.ugalettermensclub.com/huddle/Huddlefall2024.pdf#page=11"},
+    {"publisher":"Lettermen’s Club recollection","title":"Lettermen’s Club recollection","href":"https://www.ugalettermensclub.com/huddle/Huddlefall2024.pdf#page=11"},
     {"publisher":"1971 Red and Black report","title":"1971 Red and Black report","href":"https://digilab.libs.uga.edu/scl/files/original/b7cf870c6931324064952e0a10c7bb57.jpg"},
     {"publisher":"UGA Special Collections · student life","title":"UGA Special Collections · student life","href":"https://digilab.libs.uga.edu/scl/exhibits/show/makingspace/blackstudentlife/athletics"},
     {"publisher":"UGA brand guide","title":"UGA brand guide","href":"https://brand.uga.edu/visual-identity/visual-style/"},
