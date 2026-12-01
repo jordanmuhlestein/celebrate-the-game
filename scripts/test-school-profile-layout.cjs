@@ -38,18 +38,31 @@ test("temporary expandable section preserves all five existing school text field
   assert.match(page, /<summary>More About This School<\/summary>/);
 });
 
-test("rival cards use canonical opponent slugs, grouped expansion and no scores or records", () => {
-  assert.match(page, /opponentById\.get/);
-  assert.match(page, /opponent\?\.SchoolSlug/);
+test("rival cards only render source-reviewed dossiers, with canonical opponent slugs", () => {
+  const registry = read("lib/rivalries/verifiedPilots.ts");
+  assert.match(page, /getPilotRivalriesForSchool\(slug\)/);
+  assert.match(page, /opponentSlug/);
   assert.match(rivalries, /href=\{\`\/schools\/\$\{card\.opponentSlug\}\`\}/);
   assert.match(rivalries, /cards\.slice\(0, 3\)/);
   assert.match(rivalries, /cards\.slice\(3\)/);
+  assert.match(rivalries, /card\.sources\.map/);
+  assert.match(registry, /"brigham-young", "utah"/);
+  assert.match(registry, /"alabama", "auburn"/);
+  assert.match(registry, /byucougars\.com/);
+  assert.match(registry, /auburn\.edu/);
   assert.doesNotMatch(rivalries, /win.loss|win.losses|series.record|win.percent|scores/i);
 });
 
 test("unverified rival color swatches fall back instead of being asserted as official", () => {
-  assert.match(page, /opponentPalette\?\.verification === "institutional-source"/);
+  assert.match(page, /opponentPalette\.verification === "institutional-source"/);
   assert.match(page, /profilePalette\.verification === "institutional-source"/);
+});
+
+test("older rivalry records are preserved as unreviewed references, not sourced cards", () => {
+  assert.match(page, /Additional Rivalry References/);
+  assert.match(page, /legacyRivalries/);
+  assert.match(page, /getPilotRivalriesForSchool/);
+  assert.match(page, /read-only|research|not all have/);
 });
 
 test("research branch cannot automatically deploy to production-linked Vercel Preview", () => {
