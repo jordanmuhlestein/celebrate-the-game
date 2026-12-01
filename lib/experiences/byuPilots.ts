@@ -28,6 +28,7 @@ export type ExperienceVisit = {
 
 export type EditorialExperience = {
   visit: ExperienceVisit;
+  sources: { label: string; url: string }[];
   eyebrow: string;
   headline: string;
   standfirst: string;
@@ -77,6 +78,10 @@ export const byuExperiencePilots: Record<string, EditorialExperience> = {
       { photoIndex: 4, heading: "Then the team arrives", text: "The players finally come down the route, close enough for fans to reach out with a greeting. That closeness is the appeal: the people fans will cheer for in a few hours are right there in front of them. BYU introduced the Cougar Canyon gathering area in 2019 and routed the already-traditional Cougar Walk through it. The welcome itself is older than the newer festival surrounding it." },
     ],
     closing: "For an opposing fan, these photographs offer a particularly good introduction to BYU. You may be hoping the Cougars lose later that day. You can still understand why the people along the street cherish this moment. The game has not even started, and there is already something worth celebrating.",
+    sources: [
+      { label: "BYU Athletics — Cougar Canyon and the 2026 game-day schedule", url: "https://byucougars.com/sports/fan-events" },
+      { label: "BYU Athletics — Cougar Canyon announcement (June 18, 2019)", url: "https://byucougars.com/news/2019/06/18/cougar-canyon-coming-to-edwards-stadium-in-2019" },
+    ],
     visit: {
       when: "BYU football home-game days; approximately 2½ hours before kickoff under the 2026 event schedule",
       where: "Cougar Canyon on Canyon Road, directly west of LaVell Edwards Stadium",
@@ -108,6 +113,10 @@ export const byuExperiencePilots: Record<string, EditorialExperience> = {
       { photoIndex: 4, heading: "One that lasts longer", text: "Just when you think the tradition cannot get any more playful, there are plush CougarTails on the merchandise rack, complete with smiling faces. Here is a version you can take home without leaving frosting on your hands. It is the sort of detail that would make a child laugh and a visiting fan stop for a second look." },
     ],
     closing: "Some traditions are grand, full of music and spectacle. Others fit in a blue box—albeit a surprisingly long one. College sports has room for both. And while the Cougars have given this one a name of their own, any fan can appreciate the ingenuity of making a doughnut into a story.",
+    sources: [
+      { label: "BYU Magazine — Cougar Eats: A BYU Dining History (2022)", url: "https://magazine.byu.edu/article/cougar-eats-a-byu-dining-history/" },
+      { label: "BYU Athletics — Farmington Fan Fest (May 21, 2026)", url: "https://byucougars.com/news/2026/05/21/cougar-nation-represents-at-farmington-fan-fest" },
+    ],
     visit: {
       when: "At select BYU sporting events and special fan events; availability varies",
       where: "BYU event concessions, when offered",
