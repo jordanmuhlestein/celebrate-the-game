@@ -1,0 +1,56 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+
+const root = path.resolve(__dirname, "..");
+const read = (filename) => fs.readFileSync(path.join(root, filename), "utf8");
+const page = read("app/schools/[slug]/page.tsx");
+const rivalries = read("app/schools/[slug]/SchoolRivalriesSection.tsx");
+const css = read("app/schools/[slug]/SchoolProfileOpening.module.css");
+const vercel = JSON.parse(read("vercel.json"));
+
+test("profile folds school snapshot into the opening and eliminates abstract hero and redundant school story", () => {
+  const header = page.substring(page.indexOf("<header"), page.indexOf("</header>") + 9);
+  assert.match(header, /School Snapshot/);
+  assert.match(header, /className=\{styles\.identityAccent\}/);
+  assert.match(header, /profilePalette\.first\.hex/);
+  assert.match(header, /profilePalette\.second\.hex/);
+  assert.doesNotMatch(page, /heroVisual|School story|school-introduction/);
+  assert.doesNotMatch(css, /\.heroVisual/);
+});
+
+test("main discovery sections are in the agreed order", () => {
+  const sections = ["<SchoolColorsSection", "<SchoolExperienceDiscovery", "<SchoolRivalriesSection", "<details className={styles.moreAbout}>"];
+  const positions = sections.map((section) => page.indexOf(section));
+  assert.ok(positions.every((index) => index > 0), "all sections must be present");
+  assert.deepEqual(positions, [...positions].sort((a, b) => a - b));
+});
+
+test("temporary expandable section preserves all five existing school text fields", () => {
+  for (const field of [
+    "CampusLandmarks", "OffCampusLandmarks", "SchoolWideTraditions",
+    "SchoolHistory", "NotesForVisitingFans",
+  ]) {
+    assert.match(page, new RegExp("school\\." + field));
+  }
+  assert.match(page, /<summary>More About This School<\/summary>/);
+});
+
+test("rival cards use canonical opponent slugs, grouped expansion and no scores or records", () => {
+  assert.match(page, /opponentById\.get/);
+  assert.match(page, /opponent\?\.SchoolSlug/);
+  assert.match(rivalries, /href=\{\`\/schools\/\$\{card\.opponentSlug\}\`\}/);
+  assert.match(rivalries, /cards\.slice\(0, 3\)/);
+  assert.match(rivalries, /cards\.slice\(3\)/);
+  assert.doesNotMatch(rivalries, /win.loss|win.losses|series.record|win.percent|scores/i);
+});
+
+test("unverified rival color swatches fall back instead of being asserted as official", () => {
+  assert.match(page, /opponentPalette\?\.verification === "institutional-source"/);
+  assert.match(page, /profilePalette\.verification === "institutional-source"/);
+});
+
+test("research branch cannot automatically deploy to production-linked Vercel Preview", () => {
+  assert.equal(vercel.git.deploymentEnabled["feature/ctg-school-profile-four-sections-2026-12-01"], false);
+});
