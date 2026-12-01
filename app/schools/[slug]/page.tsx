@@ -2,7 +2,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
-import { contrastRatio, readableTextOn } from "@/lib/schoolCardTheme";
+import { readableTextOn } from "@/lib/schoolCardTheme";
 import SchoolColorsSection from "./SchoolColorsSection";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
 import styles from "./SchoolProfileOpening.module.css";
@@ -78,10 +78,6 @@ const displayPrimary = profilePalette.first.hex;
 const displaySecondary = profilePalette.second.hex;
 const profileBackground = displayPrimary ?? "#234448";
 const readableProfileText = readableTextOn(profileBackground);
-const readableProfileLink =
-  displayPrimary && contrastRatio(displayPrimary, "#FFFFFF") >= 4.5
-    ? displayPrimary
-    : "#234448";
 
 const location = [data.City, data.State].filter(Boolean).join(", ");
 const hasSchoolColors = Boolean(
