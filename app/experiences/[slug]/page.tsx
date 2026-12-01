@@ -126,6 +126,18 @@ export default async function ExperiencePage({
           ) : null}
 
           {pilot && <p className={styles.closing}>{pilot.closing}</p>}
+          {pilot && pilot.sources.length > 0 && (
+            <details className={styles.sources}>
+              <summary>Sources and background</summary>
+              <ul>
+                {pilot.sources.map((source) => (
+                  <li key={source.url}>
+                    <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
         </section>
 
         {photos.length > 0 && (
