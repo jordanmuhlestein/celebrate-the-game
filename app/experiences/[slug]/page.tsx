@@ -4,6 +4,7 @@ import { supabase } from "@/lib/supabase";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
 import ExperienceGallery from "@/components/experiences/ExperienceGallery";
 import { byuExperiencePilots, type ExperiencePhoto } from "@/lib/experiences/byuPilots";
+import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
 import styles from "./ExperiencePage.module.css";
 
 export default async function ExperiencePage({
@@ -31,6 +32,15 @@ export default async function ExperiencePage({
     supabase.from("experience_photos").select("*").eq("experience_id", experience.experience_id).order("sort_order"),
     supabase.from("experiences").select("*").eq("school_id", experience.school_id).neq("experience_id", experience.experience_id).order("display_order"),
   ]);
+
+  const relatedIds = (relatedExperiences ?? []).map((item) => item.experience_id);
+  const { data: relatedPhotoRecords } = relatedIds.length
+    ? await supabase
+        .from("experience_photos")
+        .select("experience_id, photo_url, featured_flag, sort_order")
+        .in("experience_id", relatedIds)
+    : { data: [] };
+  const relatedPhotoCovers = experiencePhotoCovers(relatedPhotoRecords);
 
   const pilot = school?.SchoolSlug === "brigham-young" ? byuExperiencePilots[slug] : undefined;
   const photos: ExperiencePhoto[] = pilot?.photos ?? (databasePhotos ?? []).map((p) => ({
@@ -167,11 +177,12 @@ export default async function ExperiencePage({
             <h2>More at {school?.SchoolName}</h2>
             <div className={styles.relatedGrid}>
               {relatedExperiences.map((related) => {
-                const cover = byuExperiencePilots[related.experience_slug]?.photos[0];
+                const cover = byuExperiencePilots[related.experience_slug]?.photos[0]?.src
+                  ?? relatedPhotoCovers[String(related.experience_id)];
                 return (
                   <Link key={related.experience_id} href={`/experiences/${related.experience_slug}`} className={styles.relatedCard}>
                     <div className={styles.relatedImage} style={{ backgroundColor: theme.backgroundColor }}>
-                      {cover ? <Image src={cover.src} alt="" fill sizes="(max-width: 700px) 100vw, 360px" unoptimized /> : <span className={styles.relatedPlaceholder}>Discover the tradition</span>}
+                      {cover ? <Image src={cover} alt="" fill sizes="(max-width: 700px) 100vw, 360px" unoptimized /> : <span className={styles.relatedPlaceholder}>Discover the tradition</span>}
                     </div>
                     <div className={styles.relatedCopy}>
                       <span>{related.experience_type}</span>
