@@ -170,7 +170,7 @@
   },
   "florida": {
     "profile": {
-      "context": "University institutional core colors",
+      "context": "Verified contemporary university identity colors",
       "first": {
         "name": "Core Orange",
         "hex": "#FA4616"
@@ -179,11 +179,28 @@
         "name": "Core Blue",
         "hex": "#0021A5"
       },
-      "explanation": "Florida publishes these as Core Orange and Core Blue for its current digital identity. The old database entries were reversed and used a different blue code.",
+      "explanation": "Current Florida institutional digital palette; historical selection and adoption dates remain disputed.",
       "source": {
         "title": "University of Florida — Brand Center Colors",
         "href": "https://brandcenter.ufl.edu/colors/",
-        "checkedOn": "2026-11-28"
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Core Orange",
+        "hex": "#FA4616"
+      },
+      "second": {
+        "name": "Core Blue",
+        "hex": "#0021A5"
+      },
+      "explanation": "Current Florida institutional digital palette; historical selection and adoption dates remain disputed.",
+      "source": {
+        "title": "University of Florida — Brand Center Colors",
+        "href": "https://brandcenter.ufl.edu/colors/",
+        "checkedOn": "2026-11-30"
       }
     }
   },
@@ -1114,6 +1131,402 @@
       "source": {
         "title": "Boston College Athletics — August 2025 Style Guide",
         "href": "https://bceagles.com/documents/download/2025/10/16/BC_Athletics_External_Style_Guide_2025.pdf",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "alabama": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Crimson Flame",
+        "hex": "#9E1B32"
+      },
+      "second": {
+        "name": "Victory White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "University brand primary colors; exact Athletics merchandise specifications may differ.",
+      "source": {
+        "title": "University of Alabama — Brand Colors",
+        "href": "https://brand.ua.edu/colors/",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Crimson Flame",
+        "hex": "#9E1B32"
+      },
+      "second": {
+        "name": "Victory White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "University brand primary colors; exact Athletics merchandise specifications may differ.",
+      "source": {
+        "title": "University of Alabama — Brand Colors",
+        "href": "https://brand.ua.edu/colors/",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "auburn": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Auburn Orange",
+        "hex": "#E86100"
+      },
+      "second": {
+        "name": "Auburn Blue",
+        "hex": "#0B2341"
+      },
+      "explanation": "University communications brand values for digital use; Athletics lists separate specifications.",
+      "source": {
+        "title": "Auburn University — February 2026 Brand Guide",
+        "href": "https://ocm.auburn.edu/brand-center/_assets/pdf/ocm-aubrand-quickrefguide-feb26.pdf#page=9",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Auburn Orange",
+        "hex": "#E86100"
+      },
+      "second": {
+        "name": "Auburn Blue",
+        "hex": "#0B2341"
+      },
+      "explanation": "University communications brand values for digital use; Athletics lists separate specifications.",
+      "source": {
+        "title": "Auburn University — February 2026 Brand Guide",
+        "href": "https://ocm.auburn.edu/brand-center/_assets/pdf/ocm-aubrand-quickrefguide-feb26.pdf#page=9",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "georgia": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Bulldog Red",
+        "hex": "#BA0C2F"
+      },
+      "second": {
+        "name": "Arch Black",
+        "hex": "#000000"
+      },
+      "explanation": "Georgia's university identity colors for present digital use; not a measurement of historical uniforms.",
+      "source": {
+        "title": "University of Georgia — Visual Style",
+        "href": "https://brand.uga.edu/visual-identity/visual-style/",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Bulldog Red",
+        "hex": "#BA0C2F"
+      },
+      "second": {
+        "name": "Arch Black",
+        "hex": "#000000"
+      },
+      "explanation": "Georgia's university identity colors for present digital use; not a measurement of historical uniforms.",
+      "source": {
+        "title": "University of Georgia — Visual Style",
+        "href": "https://brand.uga.edu/visual-identity/visual-style/",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "kentucky": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Wildcat Blue",
+        "hex": "#0033A0"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Current university brand blue and white; historical accounts of the original color decision differ.",
+      "source": {
+        "title": "University of Kentucky — Brand Guidelines",
+        "href": "https://brand.uky.edu/sites/default/files/2025-04/uky-006-guidelines-new-april-8.pdf#page=92",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Wildcat Blue",
+        "hex": "#0033A0"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Current university brand blue and white; historical accounts of the original color decision differ.",
+      "source": {
+        "title": "University of Kentucky — Brand Guidelines",
+        "href": "https://brand.uky.edu/sites/default/files/2025-04/uky-006-guidelines-new-april-8.pdf#page=92",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "lsu": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "LSU Purple",
+        "hex": "#461D7C"
+      },
+      "second": {
+        "name": "LSU Gold",
+        "hex": "#FDD023"
+      },
+      "explanation": "University and Athletics digital palette; historical ribbons and fabrics are not tied to these hexadecimal values.",
+      "source": {
+        "title": "LSU — Brand Guide",
+        "href": "https://www.lsu.edu/communications/files/brand-guide.pdf#page=50",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "LSU Purple",
+        "hex": "#461D7C"
+      },
+      "second": {
+        "name": "LSU Gold",
+        "hex": "#FDD023"
+      },
+      "explanation": "University and Athletics digital palette; historical ribbons and fabrics are not tied to these hexadecimal values.",
+      "source": {
+        "title": "LSU — Brand Guide",
+        "href": "https://www.lsu.edu/communications/files/brand-guide.pdf#page=50",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "ole-miss": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Lyceum Red",
+        "hex": "#CF142B"
+      },
+      "second": {
+        "name": "Oxford Blue",
+        "hex": "#142142"
+      },
+      "explanation": "University primary digital colors; Magnolia White is also primary, and Powder Blue is a secondary brand color.",
+      "source": {
+        "title": "University of Mississippi — Brand Guidelines",
+        "href": "https://olemiss.widen.net/s/dxwqdpvhsj/ole-miss-brand-guidelines_12.19.24_hb",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Lyceum Red",
+        "hex": "#CF142B"
+      },
+      "second": {
+        "name": "Oxford Blue",
+        "hex": "#142142"
+      },
+      "explanation": "University primary digital colors; Magnolia White is also primary, and Powder Blue is a secondary brand color.",
+      "source": {
+        "title": "University of Mississippi — Brand Guidelines",
+        "href": "https://olemiss.widen.net/s/dxwqdpvhsj/ole-miss-brand-guidelines_12.19.24_hb",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "mississippi-state": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Maroon",
+        "hex": "#5D1725"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Current university and Athletics identity colors; gray is an additional Athletics swatch.",
+      "source": {
+        "title": "Mississippi State — Brand Center",
+        "href": "https://www.brand.msstate.edu/assets/index.php",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Maroon",
+        "hex": "#5D1725"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Current university and Athletics identity colors; gray is an additional Athletics swatch.",
+      "source": {
+        "title": "Mississippi State — Brand Center",
+        "href": "https://www.brand.msstate.edu/assets/index.php",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "missouri": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Tiger Paw Black",
+        "hex": "#000000"
+      },
+      "second": {
+        "name": "Mizzou Gold",
+        "hex": "#FDB719"
+      },
+      "explanation": "Campus and Athletics digital values; the gold value reflects the university's February 2025 update.",
+      "source": {
+        "title": "University of Missouri — Brand Colors",
+        "href": "https://brand.missouri.edu/brand-visuals/colors/",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Tiger Paw Black",
+        "hex": "#000000"
+      },
+      "second": {
+        "name": "Mizzou Gold",
+        "hex": "#FDB719"
+      },
+      "explanation": "Campus and Athletics digital values; the gold value reflects the university's February 2025 update.",
+      "source": {
+        "title": "University of Missouri — Brand Colors",
+        "href": "https://brand.missouri.edu/brand-visuals/colors/",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "south-carolina": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Garnet",
+        "hex": "#73000A"
+      },
+      "second": {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      "explanation": "Current university digital primary colors; white is a further primary. School colors are traditionally garnet and black.",
+      "source": {
+        "title": "University of South Carolina — Colors",
+        "href": "https://sc.edu/about/offices_and_divisions/communications/toolbox/colors/index.php",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Garnet",
+        "hex": "#73000A"
+      },
+      "second": {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      "explanation": "Current university digital primary colors; white is a further primary. School colors are traditionally garnet and black.",
+      "source": {
+        "title": "University of South Carolina — Colors",
+        "href": "https://sc.edu/about/offices_and_divisions/communications/toolbox/colors/index.php",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "tennessee": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Tennessee Orange",
+        "hex": "#FF8200"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "University of Tennessee Knoxville digital palette; Smokey Gray and Athletics-specific marks use separate color standards.",
+      "source": {
+        "title": "UT Knoxville — Brand Colors",
+        "href": "https://brand.utk.edu/standards/colors/",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Tennessee Orange",
+        "hex": "#FF8200"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "University of Tennessee Knoxville digital palette; Smokey Gray and Athletics-specific marks use separate color standards.",
+      "source": {
+        "title": "UT Knoxville — Brand Colors",
+        "href": "https://brand.utk.edu/standards/colors/",
+        "checkedOn": "2026-11-30"
+      }
+    }
+  },
+  "vanderbilt": {
+    "profile": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      },
+      "second": {
+        "name": "Flat Gold",
+        "hex": "#CFAE70"
+      },
+      "explanation": "Vanderbilt campus digital values; Athletics also specifies Rich Black #000000 for some uses.",
+      "source": {
+        "title": "Vanderbilt University — Colors",
+        "href": "https://brand.vanderbilt.edu/color/",
+        "checkedOn": "2026-11-30"
+      }
+    },
+    "story": {
+      "context": "Verified contemporary university identity colors",
+      "first": {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      },
+      "second": {
+        "name": "Flat Gold",
+        "hex": "#CFAE70"
+      },
+      "explanation": "Vanderbilt campus digital values; Athletics also specifies Rich Black #000000 for some uses.",
+      "source": {
+        "title": "Vanderbilt University — Colors",
+        "href": "https://brand.vanderbilt.edu/color/",
         "checkedOn": "2026-11-30"
       }
     }
