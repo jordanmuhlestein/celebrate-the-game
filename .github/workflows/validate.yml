@@ -29,6 +29,12 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Review dependency security advisories (non-blocking diagnostic)
+        run: |
+          npm audit --json > /tmp/ctg-audit-all.json || true
+          npm audit --omit=dev --json > /tmp/ctg-audit-prod.json || true
+          node -e 'for (const mode of ["all","prod"]) { const a = require("/tmp/ctg-audit-" + mode + ".json"); console.log("AUDIT_" + mode.toUpperCase() + "_TOTAL", JSON.stringify(a.metadata?.vulnerabilities || {})); for (const [name, v] of Object.entries(a.vulnerabilities || {})) console.log("AUDIT_" + mode.toUpperCase() + "_PACKAGE", JSON.stringify({name,severity:v.severity,range:v.range,isDirect:v.isDirect,via:v.via,fixAvailable:v.fixAvailable})); }'
+
       - name: Lint
         run: npm run lint
 
