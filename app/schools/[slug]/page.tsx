@@ -2,6 +2,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
+import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
 import SchoolColorsSection from "./SchoolColorsSection";
 import SchoolRivalriesSection, { type RivalryCard } from "./SchoolRivalriesSection";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
@@ -61,41 +62,54 @@ export default async function SchoolPage({
   const profilePalette = colorPresentation.profile;
   const firstColor = profilePalette.first.hex;
   const secondColor = profilePalette.second.hex;
-  const verifiedSourceColor = profilePalette.verification === "institutional-source"
-    ? firstColor
-    : null;
-
-  // Use canonical school IDs and slugs for links instead of the legacy
-  // free-text OpponentName field. This is read-only and requires no migration.
-  const opponentIds = Array.from(
-    new Set((rivalries ?? []).map((rivalry) => rivalry.OpponentSchoolID).filter((id) => id != null)),
-  );
-  const { data: opponents } = opponentIds.length
-    ? await supabase
-        .from("schools")
-        .select("SchoolID, SchoolName, SchoolSlug, PrimaryColor, SecondaryColor, SchoolColors")
-        .in("SchoolID", opponentIds)
-    : { data: [] };
-  const opponentById = new Map((opponents ?? []).map((opponent) => [String(opponent.SchoolID), opponent]));
-  const rivalryCards: RivalryCard[] = (rivalries ?? []).map((rivalry) => {
-    const opponent = opponentById.get(String(rivalry.OpponentSchoolID));
-    const opponentPalette = opponent
-      ? getSchoolColorPresentation(opponent.SchoolSlug, {
-          PrimaryColor: opponent.PrimaryColor,
-          SecondaryColor: opponent.SecondaryColor,
-          SchoolColors: opponent.SchoolColors,
-        }).profile
-      : null;
+  // Rivalry rows in Supabase are older research leads and not all have
+  // passed CTG's publication standards. Show sourced stories only from the
+  // independent editorial registry; preserve old leads below for discovery.
+  const vettedPairs = getPilotRivalriesForSchool(slug);
+  const rivalryCards: RivalryCard[] = vettedPairs.map(({ rivalry, opponentSlug, opponentName }) => {
+    const opponentPalette = getSchoolColorPresentation(opponentSlug, {}).profile;
     return {
-      id: String(rivalry.RivalryID),
-      name: rivalry.RivalryName ?? "School rivalry",
-      opponentName: opponent?.SchoolName ?? rivalry.OpponentName ?? "Opponent school",
-      opponentSlug: opponent?.SchoolSlug ?? null,
-      sourceSchoolColor: verifiedSourceColor,
-      opponentSchoolColor: opponentPalette?.verification === "institutional-source"
+      id: rivalry.id,
+      title: rivalry.title,
+      sport: rivalry.sport,
+      sourceSchoolName: school.SchoolName,
+      opponentName,
+      opponentSlug,
+      sourceSchoolColor: profilePalette.verification === "institutional-source" ? firstColor : null,
+      sourceColorName: profilePalette.verification === "institutional-source" ? profilePalette.first.name : null,
+      opponentSchoolColor: opponentPalette.verification === "institutional-source"
         ? opponentPalette.first.hex
         : null,
+      opponentColorName: opponentPalette.verification === "institutional-source"
+        ? opponentPalette.first.name
+        : null,
+      paragraphs: rivalry.paragraphs,
+      highlight: rivalry.highlight,
+      backgroundNote: rivalry.backgroundNote,
+      sources: rivalry.sources,
     };
+  });
+  const reviewedOpponents = new Set(vettedPairs.map((pair) => pair.opponentSlug));
+  const legacyOpponentIds = Array.from(new Set(
+    (rivalries ?? []).map((rivalry) => rivalry.OpponentSchoolID).filter((id) => id != null),
+  ));
+  const { data: legacyOpponents } = legacyOpponentIds.length
+    ? await supabase.from("schools")
+        .select("SchoolID, SchoolName, SchoolSlug")
+        .in("SchoolID", legacyOpponentIds)
+    : { data: [] };
+  const legacyOpponentById = new Map(
+    (legacyOpponents ?? []).map((opponent) => [String(opponent.SchoolID), opponent]),
+  );
+  const legacyRivalries = (rivalries ?? []).flatMap((row) => {
+    const opponent = legacyOpponentById.get(String(row.OpponentSchoolID));
+    if (!opponent || reviewedOpponents.has(opponent.SchoolSlug)) return [];
+    return [{
+      id: String(row.RivalryID),
+      name: row.RivalryName,
+      opponentName: opponent.SchoolName,
+      opponentSlug: opponent.SchoolSlug,
+    }];
   });
 
   const location = [school.City, school.State].filter(Boolean).join(", ");
@@ -216,6 +230,19 @@ export default async function SchoolPage({
                   </section>
                 ))}
               </div>
+              {legacyRivalries.length > 0 && (
+                <section className={styles.note}>
+                  <h3>Additional Rivalry References</h3>
+                  <p>These existing rivalry listings are being researched for the new section.</p>
+                  <ul>
+                    {legacyRivalries.map((item) => (
+                      <li key={item.id}>
+                        {item.name} — <Link href={`/schools/${item.opponentSlug}`}>{item.opponentName}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
             </div>
           </details>
         )}
