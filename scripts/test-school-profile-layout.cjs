@@ -49,7 +49,7 @@ test("rival cards only render source-reviewed dossiers, with canonical opponent 
   assert.match(registry, /"brigham-young", "utah"/);
   assert.match(registry, /"alabama", "auburn"/);
   assert.match(registry, /byucougars\.com/);
-  assert.match(registry, /auburn\.edu/);
+  assert.match(registry, /auburntigers\.com/);
   assert.doesNotMatch(rivalries, /win.loss|win.losses|series.record|win.percent|scores/i);
 });
 
