@@ -62,6 +62,9 @@ export default async function SchoolColorHistoryPage({
   const primaryName = storyPalette.first.name;
   const secondaryName = storyPalette.second.name;
   const royalFeature = story.royalFeature;
+  const relatedStories = (story.relatedSchoolSlugs ?? [])
+    .map(getSchoolColorStory)
+    .filter((related) => related !== null);
 
   return (
     <main className={styles.page}>
@@ -217,6 +220,24 @@ export default async function SchoolColorHistoryPage({
             </ol>
           </section>
         </article>
+
+        {relatedStories.length > 0 && (
+          <nav className={styles.related} aria-labelledby="related-stories-title">
+            <h2 className={styles.sourcesTitle} id="related-stories-title">
+              Discover the colors another school wears
+            </h2>
+            <ul className={styles.relatedList}>
+              {relatedStories.map((related) => (
+                <li key={related.schoolSlug}>
+                  <Link href={related.profileTeaser.href}>{related.title}</Link>
+                </li>
+              ))}
+            </ul>
+            <Link className={styles.directoryLink} href="/schools">
+              Explore the schools directory <span aria-hidden="true">→</span>
+            </Link>
+          </nav>
+        )}
 
         <p className={styles.bottomLink}>
           <Link href={`/schools/${slug}`}>

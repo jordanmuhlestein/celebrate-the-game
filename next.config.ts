@@ -1,9 +1,63 @@
 import type { NextConfig } from "next";
+import { resolve } from "node:path";
+
+const vercelProduction = process.env.VERCEL_ENV === "production";
+const fixturePreview =
+  process.env.CTG_PREVIEW_FIXTURES === "1" ||
+  process.env.VERCEL_ENV === "preview" ||
+  (process.env.VERCEL === "1" && !vercelProduction);
+
+if (fixturePreview && vercelProduction) {
+  throw new Error("Fixture mode cannot be used for a Vercel Production build.");
+}
+
+if (
+  fixturePreview &&
+  Object.keys(process.env).some(
+    (key) => /SUPABASE|^(?:POSTGRES|DATABASE)_/i.test(key) && process.env[key],
+  )
+) {
+  throw new Error("Fixture mode requires a build environment without database credentials.");
+}
+
+const fixtureModule = "./lib/preview/fixture-client.ts";
 
 const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  env: { NEXT_PUBLIC_CTG_FIXTURE_MODE: fixturePreview ? "1" : "0" },
+  ...(fixturePreview && {
+    turbopack: { resolveAlias: { "@/lib/supabase": fixtureModule } },
+    webpack(config) {
+      config.resolve.alias["@/lib/supabase"] = resolve(fixtureModule);
+      return config;
+    },
+    async headers() {
+      return [
+        {
+          source: "/:path*",
+          headers: [
+            {
+              key: "Content-Security-Policy",
+              value: [
+                "default-src 'self'",
+                "script-src 'self' 'unsafe-inline'",
+                "style-src 'self' 'unsafe-inline'",
+                "connect-src 'self'",
+                "form-action 'none'",
+                "img-src 'self' data:",
+                "frame-src 'none'",
+                "object-src 'none'",
+                "base-uri 'self'",
+              ].join("; "),
+            },
+            { key: "X-Robots-Tag", value: "noindex, nofollow" },
+          ],
+        },
+      ];
+    },
+  }),
 };
 
 export default nextConfig;
