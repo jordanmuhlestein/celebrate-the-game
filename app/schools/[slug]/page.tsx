@@ -72,6 +72,7 @@ export default async function SchoolPage({
       id: rivalry.id,
       title: rivalry.title,
       sport: rivalry.sport,
+      status: rivalry.status,
       sourceSchoolName: school.SchoolName,
       opponentName,
       opponentSlug,
