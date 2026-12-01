@@ -54,3 +54,13 @@ test("fixture queries provide the sample pages and fail closed for mutations", a
   assert.equal(supabase.from("schools").upsert, undefined);
   assert.equal(supabase.rpc, undefined);
 });
+
+test("BYU pilot pages resolve from read-only preview fixtures", async () => {
+  const { supabase } = loadTypeScript("lib/preview/fixture-client.ts");
+  const { data: school } = supabase.from("schools").select().eq("SchoolSlug", "brigham-young").single();
+  assert.ok(school);
+
+  const { data: experiences } = await supabase.from("experiences").select().eq("school_id", school.SchoolID).order("display_order");
+  assert.deepEqual(experiences.map((experience) => experience.experience_slug), ["cougar-walk", "cougartail"]);
+  assert.ok(experiences.every((experience) => experience.schools.SchoolSlug === "brigham-young"));
+});
