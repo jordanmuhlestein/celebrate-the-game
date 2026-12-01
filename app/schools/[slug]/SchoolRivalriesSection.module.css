@@ -20,6 +20,8 @@
 .card h3 { margin: 0 0 1rem; color: #19343c; font-family: Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.17; }
 .schoolDuo { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 9px 13px; padding: 0 0 1rem; border-bottom: 1px solid #e1ddd1; }
 .schoolIdentity { display: inline-flex; align-items: flex-start; gap: 8px; max-width: 100%; color: #273f40; font-size: .88rem; font-weight: 700; line-height: 1.35; }
+.schoolIdentity a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.schoolIdentity a:focus-visible { outline: 3px solid #b4873d; outline-offset: 3px; }
 .schoolIdentity small { display: block; margin-top: 2px; color: #657170; font-size: .75rem; font-weight: 500; }
 .swatch { display: inline-block; width: 15px; height: 15px; flex: none; margin-top: 2px; border: 1px solid #8a9490; border-radius: 50%; }
 .ampersand { color: #6f776f; }
