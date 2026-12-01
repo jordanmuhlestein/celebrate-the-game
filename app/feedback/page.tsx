@@ -26,6 +26,10 @@ function FeedbackForm({
   ) {
     e.preventDefault();
 
+    if (process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1") {
+      return;
+    }
+
     setLoading(true);
 
     const { error } = await supabase
@@ -185,6 +189,15 @@ function FeedbackPageContent() {
 }
 
 export default function FeedbackPage() {
+  if (process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1") {
+    return (
+      <main style={{ maxWidth: "800px", margin: "0 auto", padding: "40px 20px" }}>
+        <h1>Feedback</h1>
+        <p>Feedback is unavailable in this read-only preview. Share review notes in the pull request.</p>
+      </main>
+    );
+  }
+
   return (
     <Suspense fallback={<FeedbackForm sourcePage="/" />}>
       <FeedbackPageContent />

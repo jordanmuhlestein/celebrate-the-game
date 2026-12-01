@@ -32,7 +32,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Navbar />
           {children}
         </SchoolBrandAccentProvider>
-        <FeedbackButton />
+        {process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1" ? (
+          <p style={{ margin: 0, padding: "12px 20px", textAlign: "center", background: "var(--ctg-warm-ivory)", color: "var(--ctg-heritage-teal)" }}>
+            Read-only preview with sample data
+          </p>
+        ) : (
+          <FeedbackButton />
+        )}
       </body>
     </html>
   );
