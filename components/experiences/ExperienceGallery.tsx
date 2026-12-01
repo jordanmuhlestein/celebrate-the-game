@@ -28,6 +28,9 @@ export default function ExperienceGallery({
     } else if (event.key === "ArrowRight") {
       event.preventDefault();
       next();
+    } else if (event.key === "Escape") {
+      event.preventDefault();
+      dialog.current?.close();
     }
   }
 

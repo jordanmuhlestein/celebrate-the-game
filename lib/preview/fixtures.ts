@@ -69,10 +69,36 @@ const experiences = ["sample-campus-walk", "sample-game-day"].map((slug, index) 
   visitor_tip: "Allow time to explore the campus.",
 }));
 
+const byuSchool = schools.find((school) => school.SchoolSlug === "brigham-young");
+if (!byuSchool) throw new Error("BYU preview fixture school is required.");
+
+const byuExperiences = [
+  {
+    experience_slug: "cougar-walk",
+    experience_name: "Cougar Walk",
+    experience_type: "Game day",
+    short_description: "The crowd gathers, the band plays, and the players pass close enough to say hello.",
+  },
+  {
+    experience_slug: "cougartail",
+    experience_name: "CougarTail",
+    experience_type: "Game day treat",
+    short_description: "Part enormous maple bar, part game-day ritual, and a little more frosting than you expected.",
+  },
+].map((experience, index) => ({
+  experience_id: index + 3,
+  ...experience,
+  audience_type: "All fans",
+  sport_scope: "Football",
+  school_id: byuSchool.SchoolID,
+  schools: byuSchool,
+  display_order: index + 2,
+}));
+
 export const fixtureTables = {
   conferences,
   schools,
-  experiences,
+  experiences: [...experiences, ...byuExperiences],
   experience_photos: [{
     photo_id: 1,
     experience_id: 1,

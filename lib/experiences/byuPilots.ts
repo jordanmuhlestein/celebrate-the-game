@@ -53,8 +53,8 @@ const image = (
   alt,
   creator: "CTG founder (credit pending final review)",
   license: "Original photograph — rights confirmation pending",
-  width: landscape ? 2048 : 1536,
-  height: landscape ? 1536 : 2048,
+  width: landscape ? 1600 : 1200,
+  height: landscape ? 1200 : 1600,
 });
 
 export const byuExperiencePilots: Record<string, EditorialExperience> = {
