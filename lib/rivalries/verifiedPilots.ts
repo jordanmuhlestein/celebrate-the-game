@@ -55,7 +55,8 @@ export const pilotRivalries: readonly RivalryPilot[] = [
     backgroundNote: "The 1893 game predates the Iron Bowl nickname. Sources trace the later name to Birmingham's ironmaking heritage. The rivalry paused after 1907 and resumed in 1948.",
     sources: [
       { title: "Alabama Athletics — Series Preview: Alabama vs. Auburn", href: "https://rolltide.com/news/2008/11/27/Series_Preview_Alabama_vs_Auburn" },
-      { title: "Auburn University — Foy ODK Trophy", href: "https://auburn.edu/main/welcome/traditions/odktrophy.php" },
+      { title: "Auburn Athletics — Foy-ODK trophy presentation", href: "https://auburntigers.com/news/2018/02/19/rival-rematch-no-12-auburn-returns-home-to-face-alabama" },
+      { title: "Alabama Athletics — Foy Trophy history", href: "https://rolltide.com/news/2003/11/18/Alabama_Football_Game_Twelve_Notes_at_Auburn" },
       { title: "Encyclopedia of Alabama — Iron Bowl", href: "https://encyclopediaofalabama.org/article/iron-bowl/" },
       { title: "Auburn Athletics — The Opening Drive: Auburn at Alabama", href: "https://auburntigers.com/news/2022/11/23/the-opening-drive-auburn-at-alabama" },
     ],
