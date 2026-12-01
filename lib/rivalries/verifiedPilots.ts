@@ -1,3 +1,5 @@
+import { expandedRivalries } from "./expandedPairs";
+
 /**
  * Editorially researched CTG rivalry pilot. Store one shared two-school
  * narrative per relationship; school profiles supply the opposite school's
@@ -13,8 +15,8 @@ export type RivalrySource = {
 export type RivalryPilot = {
   id: string;
   title: string;
-  sport: "Football";
-  status: "Active";
+  sport: string;
+  status: "Active" | "Intermittent" | "Historic";
   schools: readonly [string, string];
   paragraphs: readonly [string, string];
   highlight?: string;
@@ -68,10 +70,20 @@ export const pilotSchools: Readonly<Record<string, string>> = {
   "utah": "University of Utah",
   "alabama": "University of Alabama",
   "auburn": "Auburn University",
+  "utah-state": "Utah State University",
+  "boise-state": "Boise State University",
+  "wyoming": "University of Wyoming",
+  "san-diego-state": "San Diego State University",
+  "colorado-state": "Colorado State University",
+  "georgia": "University of Georgia",
+  "lsu": "Louisiana State University",
+  "florida": "University of Florida",
+  "georgia-institute-of-technology": "Georgia Institute of Technology",
+  "clemson": "Clemson University",
 };
 
 export function getPilotRivalriesForSchool(slug: string) {
-  return pilotRivalries.flatMap((rivalry) => {
+  return [...pilotRivalries, ...expandedRivalries].flatMap((rivalry) => {
     if (!rivalry.schools.includes(slug)) return [];
     const opponentSlug = rivalry.schools.find((school) => school !== slug);
     if (!opponentSlug || !pilotSchools[opponentSlug]) return [];
