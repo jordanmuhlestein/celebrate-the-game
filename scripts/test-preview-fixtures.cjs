@@ -64,3 +64,32 @@ test("BYU pilot pages resolve from read-only preview fixtures", async () => {
   assert.deepEqual(experiences.map((experience) => experience.experience_slug), ["cougar-walk", "cougartail"]);
   assert.ok(experiences.every((experience) => experience.schools.SchoolSlug === "brigham-young"));
 });
+
+
+test("Experience photo covers prefer featured photos and support future uploads", async () => {
+  const { experiencePhotoCovers } = loadTypeScript("lib/experiences/experiencePhotoCovers.ts");
+  const photos = [
+    { experience_id: 26, photo_url: "/second.jpg", featured_flag: false, sort_order: 2 },
+    { experience_id: 26, photo_url: "/first.jpg", featured_flag: true, sort_order: 1 },
+    { experience_id: 9, photo_url: "/latest.jpg", featured_flag: false, sort_order: 10 },
+    { experience_id: 9, photo_url: "/earliest.jpg", featured_flag: false, sort_order: 1 },
+    { experience_id: 10, photo_url: null, featured_flag: true, sort_order: 0 },
+  ];
+  assert.deepEqual(experiencePhotoCovers(photos), {
+    "9": "/earliest.jpg",
+    "26": "/first.jpg",
+  });
+  assert.deepEqual(experiencePhotoCovers([]), {});
+});
+
+test("fixture photo lookups can filter by related Experience IDs without network access", async () => {
+  const { supabase } = loadTypeScript("lib/preview/fixture-client.ts");
+  const { data: photos } = await supabase.from("experience_photos")
+    .select("experience_id, photo_url, featured_flag, sort_order")
+    .in("experience_id", [1, 3, 4]);
+  assert.ok(photos.length >= 1);
+  assert.ok(photos.every((photo) => [1, 3, 4].includes(photo.experience_id)));
+  const { data: notFound } = await supabase.from("experience_photos").select()
+    .in("experience_id", [99999]);
+  assert.equal(notFound.length, 0);
+});
