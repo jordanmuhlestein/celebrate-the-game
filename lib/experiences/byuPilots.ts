@@ -51,8 +51,8 @@ const image = (
   thumb: `/experiences/byu/${group}/${String(index + 1).padStart(2, "0")}-${id}-thumb.webp`,
   caption,
   alt,
-  creator: "CTG founder (credit pending final review)",
-  license: "Original photograph — rights confirmation pending",
+  creator: "Celebrate The Game",
+  license: "Original CTG photograph; published with photographer permission",
   width: landscape ? 1600 : 1200,
   height: landscape ? 1200 : 1600,
 });
