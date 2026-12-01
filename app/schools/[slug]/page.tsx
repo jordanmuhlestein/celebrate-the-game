@@ -113,11 +113,16 @@ export default async function SchoolPage({
   });
 
   const location = [school.City, school.State].filter(Boolean).join(", ");
-  const introduction = slug === "brigham-young"
-    ? "At the foot of the Wasatch Mountains in Provo, BYU has a distinctive setting and generations of Cougar traditions. Get to know the colors, experiences, and rivalries that make this campus special to its community."
-    : location
-      ? `In ${location}, ${school.SchoolName} has its own campus character and traditions worth discovering. Explore the colors, experiences, and rivalries that bring its community together.`
-      : `Get to know ${school.SchoolName} through the colors, experiences, and rivalries that shape its community.`;
+  const reviewedIntroductions: Record<string, string> = {
+    "brigham-young": "At the foot of the Wasatch Mountains in Provo, BYU is a campus shaped by learning, faith, and generations of Cougar traditions. Its blue and white have a story that reaches far beyond game day.",
+    "utah": "Above Salt Lake City, the University of Utah pairs a foothill campus with the energy of the state capital. Its red-and-white traditions welcome a community of Utes from across Utah and beyond.",
+    "alabama": "In Tuscaloosa, the University of Alabama combines a historic campus with generations of Crimson Tide traditions. That familiar crimson color is one of many ways this community recognizes home.",
+    "auburn": "In east Alabama, Auburn's orange and blue are an unmistakable welcome. The Auburn Family and its enduring “War Eagle” greeting turn school spirit into a feeling of belonging.",
+  };
+  const introduction = reviewedIntroductions[slug]
+    ?? (location
+      ? `In ${location}, ${school.SchoolName} has its own campus story and traditions worth discovering. Explore the colors, experiences, and rivalries that bring its community together.`
+      : `Get to know ${school.SchoolName} through the colors, experiences, and rivalries that shape its community.`);
 
   const enrollment = school.Enrollment != null && String(school.Enrollment).trim() !== ""
     && Number.isFinite(Number(school.Enrollment))
