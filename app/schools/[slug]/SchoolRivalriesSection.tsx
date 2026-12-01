@@ -7,6 +7,7 @@ export type RivalryCard = {
   id: string;
   title: string;
   sport: string;
+  status: "Active" | "Intermittent" | "Historic";
   sourceSchoolName: string;
   opponentName: string;
   opponentSlug: string;
@@ -40,7 +41,9 @@ function RivalryCardView({ card }: { card: RivalryCard }) {
         <span className={styles.junction} aria-hidden="true">&amp;</span>
       </div>
       <div className={styles.cardBody}>
-        <p className={styles.sport}>{card.sport} · A shared tradition</p>
+        <p className={styles.sport}>
+          {card.sport} · {card.status === "Historic" ? "Historic rivalry" : card.status === "Intermittent" ? "Intermittent meetings" : "Continuing tradition"}
+        </p>
         <h3>{card.title}</h3>
         <div className={styles.story}>
           {card.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
