@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Node test runner uses CommonJS for this repository's test-*.cjs convention. */
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
