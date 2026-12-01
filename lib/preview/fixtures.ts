@@ -9,6 +9,14 @@ const conferences = [
   Website: "/conferences",
 }));
 
+const snapshotSamples: Record<string, { Enrollment: number; UniversityType: string; Motto: string }> = {
+  "brigham-young": { Enrollment: 34000, UniversityType: "Private", Motto: "Enter to Learn, Go Forth to Serve" },
+  utah: { Enrollment: 35000, UniversityType: "Public", Motto: "Imagine. Then Do." },
+  alabama: { Enrollment: 39000, UniversityType: "Public", Motto: "The Capstone" },
+  auburn: { Enrollment: 32000, UniversityType: "Public", Motto: "For the Advancement of Science and Arts" },
+  duke: { Enrollment: 17000, UniversityType: "Private", Motto: "Eruditio et Religio" },
+};
+
 const schools = [
   { slug: "clemson", name: "Clemson University", nickname: "Tigers", city: "Clemson", state: "SC", year: 1889, conference: 1, colors: ["Orange", "Purple", "#F56600", "#522D80"], alias: "Clemson" },
   { slug: "florida-state", name: "Florida State University", nickname: "Seminoles", city: "Tallahassee", state: "FL", year: 1851, conference: 1, colors: ["Garnet", "Gold", "#782F40", "#CEB888"], alias: "FSU" },
@@ -39,6 +47,7 @@ const schools = [
   City: school.city,
   State: school.state,
   FoundingYear: school.year,
+  ...(snapshotSamples[school.slug] ?? {}), // Illustrative read-only visual fixture fields.
   SchoolColors: school.colors.slice(0, 2).join(" and "),
   PrimaryColor: school.colors[2],
   SecondaryColor: school.colors[3],
