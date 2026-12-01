@@ -13,3 +13,10 @@
   .heroPortrait .heroShade{background:linear-gradient(180deg,rgba(8,24,33,.08) 0%,rgba(8,24,33,.10) 37%,rgba(8,24,33,.82) 69%,rgba(8,24,33,.99) 100%)}
   .heroPortrait .heroText h1{max-width:100%}
 }
+
+.sources{max-width:780px;margin:0 auto 2rem;padding:1rem 0;border-top:1px solid #d2d2cb;color:#365459;font-size:.9rem}
+.sources summary{cursor:pointer;font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:35px}
+.sources summary:focus-visible{outline:3px solid #b4883e;outline-offset:3px}
+.sources ul{padding-left:1.3rem;line-height:1.65;margin:1rem 0 0}
+.sources li{margin-bottom:.5rem}
+.sources a{color:#234448;text-decoration:underline}
