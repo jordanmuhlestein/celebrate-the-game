@@ -2,12 +2,12 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
-import { readableTextOn } from "@/lib/schoolCardTheme";
 import SchoolColorsSection from "./SchoolColorsSection";
+import SchoolRivalriesSection, { type RivalryCard } from "./SchoolRivalriesSection";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
-import styles from "./SchoolProfileOpening.module.css";
 import SchoolExperienceDiscovery from "@/components/experiences/SchoolExperienceDiscovery";
 import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
+import styles from "./SchoolProfileOpening.module.css";
 
 export default async function SchoolPage({
   params,
@@ -15,464 +15,217 @@ export default async function SchoolPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  console.log("ROUTE SLUG:", slug);
+  const { data: school } = await supabase
+    .from("schools")
+    .select(`
+      *,
+      conferences (
+        ConferenceID,
+        ConferenceName,
+        ConferenceSlug,
+        ConferenceAbbreviation,
+        ConferencePrimaryColor,
+        ConferenceSecondaryColor
+      )
+    `)
+    .eq("SchoolSlug", slug)
+    .single();
 
-console.log("ROUTE SLUG:", slug);
-
-const { data, error } = await supabase
-  .from("schools")
-  .select(`
-    *,
-    conferences (
-      ConferenceID,
-      ConferenceName,
-      ConferenceSlug,
-      ConferenceAbbreviation,
-      ConferencePrimaryColor,
-      ConferenceSecondaryColor
-    )
-  `)
-  .eq("SchoolSlug", slug)
-  .single();
-
-console.log("SCHOOL DATA:", data);
-console.log("SCHOOL ERROR:", error);
-
-  if (!data) {
+  if (!school) {
     return <div>School not found.</div>;
   }
-const { data: rivalries } = await supabase
-  .from("rivalries")
-  .select("*")
-  .eq("SchoolID", data.SchoolID);
 
-  console.log(
-  "SchoolID:",
-  data.SchoolID
-);
+  const { data: rivalries } = await supabase
+    .from("rivalries")
+    .select("*")
+    .eq("SchoolID", school.SchoolID);
 
-const { data: experiences, error: experiencesError } =
-  await supabase
+  const { data: experiences } = await supabase
     .from("experiences")
     .select("*")
-    .eq("school_id", data.SchoolID);
+    .eq("school_id", school.SchoolID);
 
-console.log(
-  "Experiences:",
-  experiences
-);
+  const { data: schoolExperiencePhotos } = experiences?.length
+    ? await supabase
+        .from("experience_photos")
+        .select("experience_id, photo_url, featured_flag, sort_order")
+        .in("experience_id", experiences.map((experience) => experience.experience_id))
+    : { data: [] };
+  const photoCovers = experiencePhotoCovers(schoolExperiencePhotos);
 
-console.log(
-  "Experiences Error:",
-  experiencesError
-);
+  const colorPresentation = getSchoolColorPresentation(slug, {
+    PrimaryColor: school.PrimaryColor,
+    SecondaryColor: school.SecondaryColor,
+    SchoolColors: school.SchoolColors,
+  });
+  const profilePalette = colorPresentation.profile;
+  const firstColor = profilePalette.first.hex;
+  const secondColor = profilePalette.second.hex;
+  const verifiedSourceColor = profilePalette.verification === "institutional-source"
+    ? firstColor
+    : null;
 
-// The same approved photo records used by detail galleries also power the
-// school discovery cards. Future submissions need no new card-specific code.
-const { data: schoolExperiencePhotos } = experiences?.length
-  ? await supabase
-      .from("experience_photos")
-      .select("experience_id, photo_url, featured_flag, sort_order")
-      .in("experience_id", experiences.map((experience) => experience.experience_id))
-  : { data: [] };
-const photoCovers = experiencePhotoCovers(schoolExperiencePhotos);
+  // Use canonical school IDs and slugs for links instead of the legacy
+  // free-text OpponentName field. This is read-only and requires no migration.
+  const opponentIds = Array.from(
+    new Set((rivalries ?? []).map((rivalry) => rivalry.OpponentSchoolID).filter((id) => id != null)),
+  );
+  const { data: opponents } = opponentIds.length
+    ? await supabase
+        .from("schools")
+        .select("SchoolID, SchoolName, SchoolSlug, PrimaryColor, SecondaryColor, SchoolColors")
+        .in("SchoolID", opponentIds)
+    : { data: [] };
+  const opponentById = new Map((opponents ?? []).map((opponent) => [String(opponent.SchoolID), opponent]));
+  const rivalryCards: RivalryCard[] = (rivalries ?? []).map((rivalry) => {
+    const opponent = opponentById.get(String(rivalry.OpponentSchoolID));
+    const opponentPalette = opponent
+      ? getSchoolColorPresentation(opponent.SchoolSlug, {
+          PrimaryColor: opponent.PrimaryColor,
+          SecondaryColor: opponent.SecondaryColor,
+          SchoolColors: opponent.SchoolColors,
+        }).profile
+      : null;
+    return {
+      id: String(rivalry.RivalryID),
+      name: rivalry.RivalryName ?? "School rivalry",
+      opponentName: opponent?.SchoolName ?? rivalry.OpponentName ?? "Opponent school",
+      opponentSlug: opponent?.SchoolSlug ?? null,
+      sourceSchoolColor: verifiedSourceColor,
+      opponentSchoolColor: opponentPalette?.verification === "institutional-source"
+        ? opponentPalette.first.hex
+        : null,
+    };
+  });
 
-// Verified, context-specific palette takes precedence for presentation only.
-// Supabase records are intentionally not changed.
-const colorPresentation = getSchoolColorPresentation(slug, {
-  PrimaryColor: data.PrimaryColor,
-  SecondaryColor: data.SecondaryColor,
-  SchoolColors: data.SchoolColors,
-});
-const profilePalette = colorPresentation.profile;
-const displayPrimary = profilePalette.first.hex;
-const displaySecondary = profilePalette.second.hex;
-const profileBackground = displayPrimary ?? "#234448";
-const readableProfileText = readableTextOn(profileBackground);
+  const location = [school.City, school.State].filter(Boolean).join(", ");
+  const introduction = slug === "brigham-young"
+    ? "At the foot of the Wasatch Mountains in Provo, BYU has a distinctive setting and generations of Cougar traditions. Get to know the colors, experiences, and rivalries that make this campus special to its community."
+    : location
+      ? `In ${location}, ${school.SchoolName} has its own campus character and traditions worth discovering. Explore the colors, experiences, and rivalries that bring its community together.`
+      : `Get to know ${school.SchoolName} through the colors, experiences, and rivalries that shape its community.`;
 
-const location = [data.City, data.State].filter(Boolean).join(", ");
-const hasSchoolColors = Boolean(
-  displayPrimary || displaySecondary
-);
-const heroBackground =
-  displayPrimary && displaySecondary
-    ? `linear-gradient(118deg, ${displayPrimary} 0%, ${displayPrimary} 48%, ${displaySecondary} 48%, ${displaySecondary} 55%, ${displayPrimary} 55%, ${displayPrimary} 63%, ${displaySecondary} 63%, ${displaySecondary} 70%, ${displayPrimary} 70%, ${displayPrimary} 100%)`
-    : displayPrimary ||
-      displaySecondary ||
-      "var(--ctg-heritage-teal)";
-const introTopics: string[] = [];
+  const enrollment = school.Enrollment != null && String(school.Enrollment).trim() !== ""
+    && Number.isFinite(Number(school.Enrollment))
+    ? Number(school.Enrollment).toLocaleString("en-US")
+    : null;
+  const snapshot = [
+    { label: "Founded", value: school.FoundingYear ? String(school.FoundingYear) : null },
+    { label: "Enrollment", value: enrollment },
+    { label: "University type", value: school.UniversityType },
+    { label: "Motto", value: school.Motto },
+  ].filter((fact) => fact.value != null && String(fact.value).trim() !== "");
 
-if (data.SchoolWideTraditions) {
-  introTopics.push("traditions");
-}
+  // Keep existing copy accessible until approved Experiences and rivalry
+  // stories can absorb the useful information. Do not delete database fields.
+  const extraSchoolInfo = [
+    { title: "Campus Highlights", content: school.CampusLandmarks },
+    { title: "Nearby Landmarks", content: school.OffCampusLandmarks },
+    { title: "Traditions", content: school.SchoolWideTraditions },
+    { title: "History", content: school.SchoolHistory },
+    { title: "Visitor Information", content: school.NotesForVisitingFans },
+  ].filter((item) => typeof item.content === "string" && item.content.trim() !== "");
 
-if (data.CampusLandmarks) {
-  introTopics.push("campus highlights");
-}
-
-if (data.SchoolHistory) {
-  introTopics.push("history");
-}
-
-if (experiences && experiences.length > 0) {
-  introTopics.push("experiences");
-}
-
-const formattedIntroTopics =
-  introTopics.length > 2
-    ? `${introTopics.slice(0, -1).join(", ")}, and ${introTopics[introTopics.length - 1]}`
-    : introTopics.join(" and ");
-const introduction = introTopics.length
-  ? `Explore ${data.SchoolName} through its ${formattedIntroTopics}.`
-  : `Explore the information currently available for ${data.SchoolName}.`;
-const isByuEditorialPrototype = slug === "brigham-young";
-const colorStory = getSchoolColorStory(slug);
+  const colorStory = getSchoolColorStory(slug);
 
   return (
     <main className={styles.page}>
-      <SchoolAccentSync
-        slug={slug}
-        primary={displayPrimary}
-        secondary={displaySecondary}
-      />
+      <SchoolAccentSync slug={slug} primary={firstColor} secondary={secondColor} />
       <p className={styles.backLink}>
-        <Link href="/schools">
-          ← Back to Schools Directory
-        </Link>
+        <Link href="/schools">← Back to Schools Directory</Link>
       </p>
 
       <header className={styles.identity}>
         <div className={styles.identityAccent} aria-hidden="true">
-          {displayPrimary && (
-            <span style={{ backgroundColor: displayPrimary }} />
-          )}
-          {displaySecondary && (
-            <span style={{ backgroundColor: displaySecondary }} />
-          )}
+          <span style={{ backgroundColor: firstColor ?? "var(--ctg-heritage-teal)" }} />
+          <span style={{ backgroundColor: secondColor ?? "var(--ctg-celebratory-brass)" }} />
         </div>
-
-        <div className={styles.identityContent}>
-          <p className={styles.eyebrow}>School profile</p>
-          <h1 className={styles.schoolName}>{data.SchoolName}</h1>
-          <div className={styles.schoolMeta}>
-            {data.Nickname && (
-              <span className={styles.nickname}>{data.Nickname}</span>
+        <div className={styles.identityBody}>
+          <div>
+            <p className={styles.eyebrow}>School profile</p>
+            <h1 className={styles.schoolName}>{school.SchoolName}</h1>
+            <div className={styles.schoolMeta}>
+              {school.Nickname && <strong>{school.Nickname}</strong>}
+              {location && <span>{location}</span>}
+              {school.conferences?.ConferenceSlug && (
+                <Link
+                  className={styles.conferenceLink}
+                  href={`/conferences/${school.conferences.ConferenceSlug}`}
+                >
+                  {school.conferences.ConferenceAbbreviation ?? school.conferences.ConferenceName}
+                </Link>
+              )}
+            </div>
+            <p className={styles.introduction}>{introduction}</p>
+            <div className={styles.paletteChips} aria-label="Displayed school colors">
+              {profilePalette.first.hex && (
+                <span className={styles.paletteChip}>
+                  <span className={styles.paletteSwatch} style={{ backgroundColor: profilePalette.first.hex }} aria-hidden="true" />
+                  {profilePalette.first.name}
+                </span>
+              )}
+              {profilePalette.second.hex && (
+                <span className={styles.paletteChip}>
+                  <span className={styles.paletteSwatch} style={{ backgroundColor: profilePalette.second.hex }} aria-hidden="true" />
+                  {profilePalette.second.name}
+                </span>
+              )}
+            </div>
+            {profilePalette.verification !== "institutional-source" && (
+              <p className={styles.paletteReview}>School-color source verification is in progress.</p>
             )}
-            {data.Nickname && location && (
-              <span className={styles.metaDivider} aria-hidden="true">
-                ·
-              </span>
-            )}
-            {location && <span className={styles.location}>{location}</span>}
           </div>
-
-          {data.conferences && (
-            <Link
-              className={styles.conferenceLink}
-              href={`/conferences/${data.conferences.ConferenceSlug}`}
-            >
-              {data.conferences.ConferenceAbbreviation}
-            </Link>
+          {snapshot.length > 0 && (
+            <aside className={styles.snapshot} aria-label="School Snapshot">
+              <h2 className={styles.snapshotTitle}>School Snapshot</h2>
+              <dl className={styles.snapshotGrid}>
+                {snapshot.map((fact) => (
+                  <div className={styles.snapshotItem} key={fact.label}>
+                    <dt>{fact.label}</dt>
+                    <dd>{fact.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </aside>
           )}
-        </div>
-
-        <div
-          className={styles.heroVisual}
-          style={{ background: heroBackground }}
-          role="img"
-          aria-label={`${data.SchoolName} ${
-            hasSchoolColors
-              ? "abstract graphic using available school colors"
-              : "temporary heritage-color graphic because school-color data is unavailable"
-          }; no campus photograph or official logo is shown.`}
-        >
         </div>
       </header>
 
-      <section
-        className={styles.story}
-        aria-labelledby="school-introduction"
-      >
-        <div className={styles.storyHeading}>
-          <p className={styles.eyebrow}>School story</p>
-          <h2
-            className={styles.heroTitle}
-            id="school-introduction"
-          >
-            {isByuEditorialPrototype
-              ? "At the Foot of the Wasatch."
-              : `A closer look at ${data.SchoolName}`}
-          </h2>
-        </div>
-        <p className={styles.introduction}>{introduction}</p>
-      </section>
+      <div className={styles.mainSections}>
+        <SchoolColorsSection palette={profilePalette} storyTeaser={colorStory?.profileTeaser} />
+        <SchoolExperienceDiscovery
+          schoolName={school.SchoolName}
+          experiences={experiences ?? []}
+          photoCoverById={photoCovers}
+        />
+        <SchoolRivalriesSection schoolName={school.SchoolName} cards={rivalryCards} />
 
-      <SchoolColorsSection
-        palette={profilePalette}
-        storyTeaser={colorStory?.profileTeaser}
-      />
+        {extraSchoolInfo.length > 0 && (
+          <details className={styles.moreAbout}>
+            <summary>More About This School</summary>
+            <div className={styles.moreAboutBody}>
+              <p className={styles.moreAboutIntro}>
+                Additional background and visiting notes from our existing school profile.
+                As we develop new stories, the most useful details will move into the Experiences and Rivalries sections.
+              </p>
+              <div className={styles.moreAboutGrid}>
+                {extraSchoolInfo.map((item) => (
+                  <section className={styles.note} key={item.title}>
+                    <h3>{item.title}</h3>
+                    <p>{item.content}</p>
+                  </section>
+                ))}
+              </div>
+            </div>
+          </details>
+        )}
+      </div>
 
-     <div
-  className={styles.sectionsGrid}
-  style={{
-    display: "grid",
-    gridTemplateColumns:
-      "repeat(auto-fit, minmax(min(100%, 240px), 1fr))",
-    gap: "16px",
-    width: "100%",
-  }}
->
-
-  <div
-    style={{
-      border: "1px solid #ccc",
-      borderRadius: "12px",
-      padding: "20px",
-      boxSizing: "border-box",
-      boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
-      width: "100%",
-    }}
-  >
-    <h2
-  style={{
-    backgroundColor: profileBackground,
-    color: readableProfileText,
-    marginBottom: "20px",
-    padding: "12px",
-    borderTopLeftRadius: "12px",
-    borderTopRightRadius: "12px",
-    fontSize: "1rem",
-  }}
->
-  <b>School Snapshot</b>
-</h2>
-
-    <p>
-      <strong>Founded:</strong> {data.FoundingYear}
-    </p>
-
-    <p>
-      <strong>Enrollment:</strong>{" "}
-{Number(data.Enrollment).toLocaleString()}
-    </p>
-
-    <p>
-      <strong>Type:</strong> {data.UniversityType}
-    </p>
-
-    <p>
-      <strong>Motto:</strong> {data.Motto}
-    </p>
-  </div>
-
-  <div
-    style={{
-      border: "1px solid #ccc",
-      borderRadius: "12px",
-      padding: "20px",
-      boxSizing: "border-box",
-      boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
-      width: "100%",
-    }}
-  >
-<h2
-  style={{
-    backgroundColor: profileBackground,
-    color: readableProfileText,
-    marginBottom: "20px",
-    padding: "12px",
-    borderTopLeftRadius: "12px",
-    borderTopRightRadius: "12px",
-    fontSize: "1rem",
-  }}
->
-  <b>Campus Highlights</b>
-</h2>
-    <p>{data.CampusLandmarks}</p>
-  </div>
-
-  <div
-    style={{
-      border: "1px solid #ccc",
-      borderRadius: "12px",
-      padding: "20px",
-      boxSizing: "border-box",
-      boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
-      width: "100%",
-    }}
-  >
-    <h2
-  style={{
-    backgroundColor: profileBackground,
-    color: readableProfileText,
-    marginBottom: "20px",
-    padding: "12px",
-    borderTopLeftRadius: "12px",
-    borderTopRightRadius: "12px",
-    fontSize: "1rem",
-  }}
->
-  <b>Nearby Landmarks</b>
-</h2>
-
-    <p>{data.OffCampusLandmarks}</p>
-  </div>
-
-  <div
-    style={{
-      border: "1px solid #ccc",
-      borderRadius: "12px",
-      padding: "20px",
-      boxSizing: "border-box",
-      boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
-      width: "100%",
-    }}
-  >
-    <h2
-  style={{
-    backgroundColor: profileBackground,
-    color: readableProfileText,
-    marginBottom: "20px",
-    padding: "12px",
-    borderTopLeftRadius: "12px",
-    borderTopRightRadius: "12px",
-    fontSize: "1rem",
-  }}
->
-  <b>Traditions</b>
-</h2>
-
-    <p>{data.SchoolWideTraditions}</p>
-  </div>
-
-  <div
-    style={{
-      border: "1px solid #ccc",
-      borderRadius: "12px",
-      padding: "20px",
-      boxSizing: "border-box",
-      boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
-      width: "100%",
-    }}
-  >
-    <h2
-  style={{
-    backgroundColor: profileBackground,
-    color: readableProfileText,
-    marginBottom: "20px",
-    padding: "12px",
-    borderTopLeftRadius: "12px",
-    borderTopRightRadius: "12px",
-    fontSize: "1rem",
-  }}
->
-  <b>History</b>
-</h2>
-
-    <p>{data.SchoolHistory}</p>
-  </div>
-
-<SchoolExperienceDiscovery schoolName={data.SchoolName} experiences={experiences ?? []} photoCoverById={photoCovers} />
-
-<div
-  style={{
-    border: "1px solid #ccc",
-    borderRadius: "12px",
-    padding: "20px",
-    boxSizing: "border-box",
-    boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
-    width: "100%",
-  }}
->
-  <h2
-    style={{
-      backgroundColor: profileBackground,
-      color: readableProfileText,
-      marginBottom: "20px",
-      padding: "12px",
-      borderTopLeftRadius: "12px",
-      borderTopRightRadius: "12px",
-      fontWeight: "bold",
-      fontSize: "1rem",
-    }}
-  >
-    Rivalries
-  </h2>
-
- {rivalries && rivalries.length > 0 ? (
-  rivalries.map((rivalry) => (
-    <div
-      key={rivalry.RivalryID}
-      style={{
-        marginBottom: "16px",
-      }}
-    >
-    <strong>{rivalry.RivalryName}</strong>
-
-{rivalry.OpponentName && (
-  <div
-    style={{
-      marginTop: "6px",
-      marginBottom: "6px",
-      fontWeight: "bold",
-    }}
-  >
-    vs {rivalry.OpponentName}
-  </div>
-)}
-
-{rivalry.TrophyName && (
-  <div>
-    Trophy: {rivalry.TrophyName}
-  </div>
-)}
-
-<div>{rivalry.Description}</div>
-    </div>
-  ))
-) : (
-  <p>No rivalry information available.</p>
-)}
-</div>
-
-
-
-  <div
-    style={{
-      border: "1px solid #ccc",
-      borderRadius: "12px",
-      padding: "20px",
-      boxSizing: "border-box",
-      boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
-      width: "100%",
-      gridColumn: "1 / -1",
-    }}
-  >
-    <h2
-  style={{
-    backgroundColor: profileBackground,
-    color: readableProfileText,
-    marginBottom: "20px",
-    padding: "12px",
-    borderTopLeftRadius: "12px",
-    borderTopRightRadius: "12px",
-    fontSize: "1rem",
-  }}
->
-  
-  <b>Visitor Information</b>
-</h2>
-
-    <p>{data.NotesForVisitingFans}</p>
-  </div>
-</div>
-<Link
-  href={`/feedback?page=${encodeURIComponent(
-    `/schools/${slug}`
-  )}`}
->
-  Suggest a correction or improvement
-</Link>
+      <p className={styles.feedback}>
+        <Link href={`/feedback?page=${encodeURIComponent(`/schools/${slug}`)}`}>
+          Suggest a correction or improvement
+        </Link>
+      </p>
     </main>
   );
 }
