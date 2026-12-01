@@ -102,7 +102,7 @@ export default function SchoolRivalriesSection({
         </>
       ) : (
         <p className={styles.empty}>
-          We're gathering the stories behind {schoolName}'s rivalries. Each researched
+          We are gathering the stories of the rivalries connected with {schoolName}. Each researched
           relationship will appear here with the traditions and voices of both schools.
         </p>
       )}
