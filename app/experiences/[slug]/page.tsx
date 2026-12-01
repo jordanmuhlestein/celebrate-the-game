@@ -46,6 +46,9 @@ export default async function ExperiencePage({
   }));
 
   const hero = photos[0];
+  const portraitHero = Boolean(hero && hero.height > hero.width);
+  const officialUrl = pilot?.visit.officialUrl || experience.official_url;
+  const officialLabel = pilot?.visit.officialLabel || "Official information";
   const storyText = pilot?.opening || experience.full_description || experience.short_description;
   return (
     <main className={styles.page}>
@@ -55,7 +58,7 @@ export default async function ExperiencePage({
         <span>Experiences</span>
       </div>
 
-      <header className={styles.hero} style={{ backgroundColor: theme.backgroundColor, color: theme.color }}>
+      <header className={`${styles.hero} ${portraitHero ? styles.heroPortrait : ""}`} style={{ backgroundColor: hero ? theme.backgroundColor : "#234448" }}>
         {hero && (
           <Image
             src={hero.src}
@@ -83,9 +86,9 @@ export default async function ExperiencePage({
         </nav>
 
         <section className={styles.quickFacts} aria-label="Experience essentials">
-          <div><span>When</span><strong>{experience.best_time_to_experience || "Check official schedule"}</strong></div>
-          <div><span>Where</span><strong>{experience.location_name || school?.SchoolName || "On campus"}</strong></div>
-          <div><span>For whom</span><strong>{experience.audience_type || "Fans and visitors"}</strong></div>
+          <div><span>When</span><strong>{pilot?.visit.when || experience.best_time_to_experience || "Check official schedule"}</strong></div>
+          <div><span>Where</span><strong>{pilot?.visit.where || experience.location_name || school?.SchoolName || "On campus"}</strong></div>
+          <div><span>For whom</span><strong>{pilot?.visit.audience || experience.audience_type || "Fans and visitors"}</strong></div>
         </section>
 
         <section id="story" className={styles.story}>
@@ -138,11 +141,11 @@ export default async function ExperiencePage({
             <p>Not able to make it in person? We hope the story and photographs brought a little of this tradition to you.</p>
           </div>
           <div className={styles.visitDetails}>
-            {experience.best_time_to_experience && <p><strong>When:</strong> {experience.best_time_to_experience}</p>}
-            {experience.location_name && <p><strong>Where:</strong> {experience.location_name}</p>}
-            {experience.visitor_tip && <p><strong>Good to know:</strong> {experience.visitor_tip}</p>}
-            <p className={styles.scheduleWarning}>Routes, times and availability can change. Confirm details with the school before visiting.</p>
-            {experience.official_url && <a href={experience.official_url} target="_blank" rel="noopener noreferrer">Official information ↗</a>}
+            {(pilot?.visit.when || experience.best_time_to_experience) && <p><strong>When:</strong> {pilot?.visit.when || experience.best_time_to_experience}</p>}
+            {(pilot?.visit.where || experience.location_name) && <p><strong>Where:</strong> {pilot?.visit.where || experience.location_name}</p>}
+            {(pilot?.visit.tip || experience.visitor_tip) && <p><strong>Good to know:</strong> {pilot?.visit.tip || experience.visitor_tip}</p>}
+            <p className={styles.scheduleWarning}>{pilot?.visit.note || "Routes, times and availability can change. Confirm details with the school before visiting."}</p>
+            {officialUrl && <a href={officialUrl} target="_blank" rel="noopener noreferrer">{officialLabel} ↗</a>}
           </div>
         </section>
 
