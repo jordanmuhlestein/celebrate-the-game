@@ -4,6 +4,8 @@ import { allVerifiedRivalries, pilotSchools, type RivalryPilot } from "@/lib/riv
 import { waveFiveRivalries } from "@/lib/rivalries/waveFivePairs";
 import { final36RivalriesA } from "@/lib/rivalries/final36PairsA";
 import { final36RivalriesB } from "@/lib/rivalries/final36PairsB";
+import { pilotRivalries } from "@/lib/rivalries/verifiedPilots";
+import { expandedRivalries } from "@/lib/rivalries/expandedPairs";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
 import { readableTextOn } from "@/lib/schoolCardTheme";
@@ -11,7 +13,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "Rivalry Stories | Celebrate The Game",
-  description: "Explore 77 carefully researched rivalry stories connecting all 138 schools, with traditions and people worth appreciating on every side.",
+  description: "Explore 89 fully researched rivalry stories connecting all 138 schools, from the Holy War and Iron Bowl to new traditions across college sports.",
 };
 
 function identity(slug: string) {
@@ -55,13 +57,14 @@ function StoryCard({ rivalry, newStory = false }: { rivalry: RivalryPilot; newSt
 export default function RivalryStoriesPage() {
   const final36Rivalries = [...final36RivalriesA, ...final36RivalriesB]
     .sort((a, b) => a.title.localeCompare(b.title));
+  const restoredClassics = [...pilotRivalries, ...expandedRivalries];
+  const classicIds = new Set(restoredClassics.map((rivalry) => rivalry.id));
   const newIds = new Set(final36Rivalries.map((rivalry) => rivalry.id));
   const waveFiveIds = new Set(waveFiveRivalries.map((rivalry) => rivalry.id));
   const olderFeatures = allVerifiedRivalries
-    .filter((rivalry) => !newIds.has(rivalry.id) && !waveFiveIds.has(rivalry.id) && getFullRivalryArticle(rivalry.id))
+    .filter((rivalry) => !classicIds.has(rivalry.id) && !newIds.has(rivalry.id) && !waveFiveIds.has(rivalry.id) && getFullRivalryArticle(rivalry.id))
     .sort((a, b) => a.title.localeCompare(b.title));
-  const earlierSnapshots = allVerifiedRivalries.filter((rivalry) => !getFullRivalryArticle(rivalry.id));
-  const articleCount = newIds.size + waveFiveIds.size + olderFeatures.length;
+  const articleCount = restoredClassics.length + newIds.size + waveFiveIds.size + olderFeatures.length;
 
   return (
     <main className={styles.page}>
@@ -79,11 +82,29 @@ export default function RivalryStoriesPage() {
           <div className={styles.heroStats} aria-label="Rivalry collection statistics">
             <span><strong>{articleCount}</strong> full-length stories</span>
             <span aria-hidden="true" className={styles.statDot}>✦</span>
-            <span><strong>{earlierSnapshots.length}</strong> additional short histories</span>
+            <span><strong>138</strong> schools represented</span>
           </div>
         </div>
       </header>
       <div className={styles.content}>
+        <section className={styles.section} aria-labelledby="restored-classics">
+          <div className={styles.sectionHead}>
+            <div>
+              <p className={styles.kicker}>Founding favorites · Now complete</p>
+              <h2 id="restored-classics">The stories that started it all</h2>
+              <p className={styles.sectionDescription}>
+                From the Holy War and Iron Bowl to the Old Wagon Wheel, these twelve
+                well-loved relationships now have the same full-length, carefully sourced
+                treatment as every other rivalry in our collection.
+              </p>
+            </div>
+            <span className={styles.edition}>12 COMPLETE STORIES</span>
+          </div>
+          <div className={styles.grid}>
+            {restoredClassics.map((rivalry) => <StoryCard key={rivalry.id} rivalry={rivalry} newStory />)}
+          </div>
+        </section>
+
         <section className={styles.section} aria-labelledby="complete-coverage">
           <div className={styles.sectionHead}>
             <div>
@@ -140,23 +161,6 @@ export default function RivalryStoriesPage() {
           </div>
         </section>
 
-        {earlierSnapshots.length > 0 && (
-          <section className={styles.snapshotSection} aria-labelledby="short-histories">
-            <p className={styles.kicker}>More traditions to explore</p>
-            <h2 id="short-histories">The original rivalry stories</h2>
-            <p>These shorter, source-backed introductions are available on their universities&apos; school profiles.</p>
-            <ul className={styles.snapshotGrid}>
-              {earlierSnapshots.map((rivalry) => (
-                <li key={rivalry.id}>
-                  <Link href={"/schools/" + rivalry.schools[0]}>
-                    <strong>{rivalry.title}</strong>
-                    <span>{rivalry.schools.map((slug) => pilotSchools[slug] ?? slug).join(" · ")}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
         <footer className={styles.footer}>
           <span className={styles.footerMark} aria-hidden="true">✦</span>
           <p>Cheer for your team. Respect your opponent. Celebrate the game.</p>

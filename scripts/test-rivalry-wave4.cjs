@@ -103,7 +103,8 @@ test("a beautiful accessible shared story directory lists every feature with zer
   const css = read("app/rivalries/page.module.css");
   assert.match(registry, /\.\.\.waveFourRivalries/);
   assert.match(directory, /olderFeatures\.map/);
-  assert.match(directory, /earlierSnapshots\.map/);
+  assert.match(directory, /restoredClassics\.map/);
+  assert.doesNotMatch(directory, /earlierSnapshots\.map/);
   assert.match(directory, /getFullRivalryArticle/);
   assert.match(directory, /readableTextOn/);
   assert.match(directory, /href=\{"\/rivalries\/" \+ rivalry\.id\}/);
