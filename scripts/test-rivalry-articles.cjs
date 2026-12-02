@@ -67,3 +67,25 @@ test("Battle of I-75 separates 2011 official award from 2012 physical trophy", (
   assert.match(cards, /officially awarded in 2011/);
   assert.doesNotMatch(cards, /trophy was first awarded in 2012/);
 });
+
+test("published stories do not contain editor-facing process language", () => {
+  for (const [id, paragraphs] of Object.entries(all)) {
+    const story = paragraphs.join(" ");
+    assert.doesNotMatch(story, /For Celebrate The Game|for Celebrate The Game|We should not write|There is a (particularly|wonderful) (good )?reason for Celebrate The Game/, id);
+  }
+});
+
+test("Battle for the Bones card describes a bronzed rather than solid-bronze object", () => {
+  const cardCopy = read("lib/rivalries/waveFivePairs.ts");
+  const entry = cardCopy.split('"id": "battle-for-the-bones"')[1].split('"id":')[0];
+  assert.match(entry, /100-pound bronzed rack of barbecue ribs/);
+  assert.doesNotMatch(entry, /The trophy is bronze/);
+});
+
+test("school profiles expose vetted rivalry cards but not unreviewed legacy rows", () => {
+  assert.match(school, /getPilotRivalriesForSchool\(slug\)/);
+  assert.doesNotMatch(school, /from\("rivalries"\)/);
+  assert.doesNotMatch(school, /Additional Rivalry References|legacyRivalries/);
+  const vercel = JSON.parse(read("vercel.json"));
+  assert.equal(vercel.git.deploymentEnabled["fix/ctg-published-rivalries-audit-2026-12-01"], false);
+});

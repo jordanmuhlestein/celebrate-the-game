@@ -75,11 +75,11 @@ test("unverified rival color swatches fall back instead of being asserted as off
   assert.match(page, /profilePalette\.verification === "institutional-source"/);
 });
 
-test("older rivalry records are preserved as unreviewed references, not sourced cards", () => {
-  assert.match(page, /Additional Rivalry References/);
-  assert.match(page, /legacyRivalries/);
-  assert.match(page, /getPilotRivalriesForSchool/);
-  assert.match(page, /read-only|research|not all have/);
+test("only vetted rivalry stories are displayed; old unreviewed leads stay unpublished", () => {
+  assert.match(page, /getPilotRivalriesForSchool\(slug\)/);
+  assert.match(page, /independent editorial registry/);
+  assert.doesNotMatch(page, /Additional Rivalry References|legacyRivalries/);
+  assert.doesNotMatch(page, /\.from\("rivalries"\)/);
 });
 
 test("research branch cannot automatically deploy to production-linked Vercel Preview", () => {
