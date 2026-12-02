@@ -71,7 +71,7 @@ jobs:
             test -s "out/profile-qa/$slug-mobile.png"
           done
 
-          for id in palmetto-bowl duke-unc battle-i75 army-navy michigan-ohio-state territorial-cup cy-hawk golden-egg land-of-lincoln backyard-brawl red-river-rivalry battle-for-the-bones marshall-east-carolina governors-cup-kentucky-louisville penn-state-syracuse bedlam golden-boot-arkansas-lsu airforce-academies ndsu-sdsu sacstate-ucdavis emu-cmu tulsa-okstate; do
+          for id in palmetto-bowl duke-unc battle-i75 army-navy michigan-ohio-state territorial-cup cy-hawk golden-egg land-of-lincoln backyard-brawl red-river-rivalry battle-for-the-bones marshall-east-carolina governors-cup-kentucky-louisville penn-state-syracuse bedlam golden-boot-arkansas-lsu airforce-academies ndsu-sdsu sacstate-ucdavis emu-cmu tulsa-okstate holy-war iron-bowl old-wagon-wheel byu-sdsu-basketball deep-south-oldest-rivalry auburn-georgia-tech; do
             curl --silent --show-error --fail --output /dev/null "http://127.0.0.1:3000/rivalries/$id"
             "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=1440,2500 --screenshot="out/profile-qa/article-$id-desktop.png" "http://127.0.0.1:3000/rivalries/$id" >/dev/null 2>&1
             "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=390,4200 --screenshot="out/profile-qa/article-$id-mobile.png" "http://127.0.0.1:3000/rivalries/$id" >/dev/null 2>&1
@@ -108,6 +108,18 @@ jobs:
               curl --silent --show-error --fail "http://127.0.0.1:3000/schools/$school" > /tmp/ctg-wave5-school.html
               if grep -Fq "School not found" /tmp/ctg-wave5-school.html; then echo "Missing Wave 5 school $school" >&2; exit 1; fi
               if ! grep -Fq "/rivalries/$id" /tmp/ctg-wave5-school.html; then echo "Wave 5 missing reciprocal link $id on $school" >&2; exit 1; fi
+            done
+          done
+          # Founding-rivalry expansion: all twelve now have full feature pages.
+          # Check both university profile links for each newly completed story.
+          for entry in "brigham-young:utah:holy-war" "alabama:auburn:iron-bowl" "brigham-young:utah-state:old-wagon-wheel" "brigham-young:boise-state:byu-boise-state" "brigham-young:wyoming:byu-wyoming" "brigham-young:san-diego-state:byu-sdsu-basketball" "brigham-young:colorado-state:byu-colorado-state" "auburn:georgia:deep-south-oldest-rivalry" "auburn:lsu:auburn-lsu" "auburn:florida:auburn-florida" "auburn:georgia-institute-of-technology:auburn-georgia-tech" "auburn:clemson:auburn-clemson"; do
+            IFS=':' read -r first second id <<< "$entry"
+            curl --silent --show-error --fail "http://127.0.0.1:3000/rivalries/$id" > /tmp/ctg-classic-article.html
+            if ! grep -Fq "Sources" /tmp/ctg-classic-article.html; then echo "Missing sources for full article $id" >&2; exit 1; fi
+            for school in "$first" "$second"; do
+              curl --silent --show-error --fail "http://127.0.0.1:3000/schools/$school" > /tmp/ctg-classic-school.html
+              if grep -Fq "School not found" /tmp/ctg-classic-school.html; then echo "Missing $school fixture for $id" >&2; exit 1; fi
+              if ! grep -Fq "/rivalries/$id" /tmp/ctg-classic-school.html; then echo "Missing reciprocal $school link to $id" >&2; exit 1; fi
             done
           done
       - name: Upload screenshots for human review
