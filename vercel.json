@@ -6,7 +6,12 @@
       "feature/ctg-sec-colors-publication-2026-12-01": false,
       "work/ctg-experiences-photo-pilot-2026-12-01": false,
       "feature/ctg-stadium-photo-cards-2026-12-01": false,
-      "feature/ctg-school-profile-four-sections-2026-12-01": false
+      "feature/ctg-school-profile-four-sections-2026-12-01": false,
+      "research/ctg-rivalries-all-schools-2026-12-01": false,
+      "feature/ctg-rivalry-wave1-readonly-2026-12-01": false,
+      "feature/ctg-rivalry-wave2-readonly-2026-12-01": false,
+      "feature/ctg-rivalry-wave3-readonly-2026-12-01": false,
+      "feature/ctg-rivalries-waves1-3-articles-readonly-2026-12-01": false
     }
   }
 }

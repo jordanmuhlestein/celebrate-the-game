@@ -7,6 +7,7 @@ on:
       - 'app/schools/[slug]/**'
       - 'components/experiences/**'
       - 'lib/rivalries/**'
+      - 'app/rivalries/**'
       - 'lib/preview/**'
       - 'lib/verifiedSchoolColorPalettes.json'
       - '.github/workflows/school-profile-visual-qa.yml'
@@ -38,7 +39,7 @@ jobs:
         run: npm run build
       - name: Assert no production Supabase references in build
         run: node scripts/check-fixture-build.mjs
-      - name: Start fixture app and render five real school pages
+      - name: Start fixture app and render representative school and rivalry article pages
         shell: bash
         run: |
           set -euo pipefail
@@ -58,12 +59,24 @@ jobs:
             exit 1
           fi
           mkdir -p out/profile-qa
-          for slug in brigham-young utah alabama auburn duke; do
-            curl --silent --show-error --fail --output /dev/null "http://127.0.0.1:3000/schools/$slug"
+          for slug in brigham-young clemson south-carolina florida-state north-carolina cal stanford washington oregon bowling-green toledo troy tulane rice army navy indiana michigan usc ucla texas-state smu nevada---las-vegas western-kentucky tulsa; do
+            curl --silent --show-error --fail "http://127.0.0.1:3000/schools/$slug" > /tmp/ctg-school-fixture.html
+            if grep -Fq "School not found" /tmp/ctg-school-fixture.html; then
+              echo "Fixture returned missing school for $slug" >&2
+              exit 1
+            fi
             "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=1440,3200 --screenshot="out/profile-qa/$slug-desktop.png" "http://127.0.0.1:3000/schools/$slug" >/dev/null 2>&1
             "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=390,4900 --screenshot="out/profile-qa/$slug-mobile.png" "http://127.0.0.1:3000/schools/$slug" >/dev/null 2>&1
             test -s "out/profile-qa/$slug-desktop.png"
             test -s "out/profile-qa/$slug-mobile.png"
+          done
+
+          for id in palmetto-bowl duke-unc battle-i75 battle-for-the-belt army-navy i35-rivalry; do
+            curl --silent --show-error --fail --output /dev/null "http://127.0.0.1:3000/rivalries/$id"
+            "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=1440,2500 --screenshot="out/profile-qa/article-$id-desktop.png" "http://127.0.0.1:3000/rivalries/$id" >/dev/null 2>&1
+            "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=390,4200 --screenshot="out/profile-qa/article-$id-mobile.png" "http://127.0.0.1:3000/rivalries/$id" >/dev/null 2>&1
+            test -s "out/profile-qa/article-$id-desktop.png"
+            test -s "out/profile-qa/article-$id-mobile.png"
           done
       - name: Upload screenshots for human review
         if: success()
