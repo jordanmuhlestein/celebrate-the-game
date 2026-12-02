@@ -68,6 +68,9 @@ test("publication caveats protect tragedy, schedules and distinct trophy origins
   assert.match(get("victory-bell-cincinnati-miami").backgroundNote,/no future/i);
   assert.match(get("golden-boot-arkansas-lsu").backgroundNote,/1901/);
   assert.match(get("georgia-grown-bowl").backgroundNote,/2024/);
+  assert.match(get("valley-trophy-fresno-san-jose").backgroundNote,/2027.*2035/);
+  assert.match(get("valley-trophy-fresno-san-jose").backgroundNote,/2029/);
+  assert.equal(get("valley-trophy-fresno-san-jose").status,"Intermittent");
 });
 test("new source-linked palette values preserve the old Army hold",()=>{
   const checks={"louisville":"#AD0000","marshall":"#00AC3E","east-carolina":"#592A8A","louisiana-monroe":"#840029","fresno-state":"#C41230","san-jose-state-":"#0055A2","uab":"#1A5632","memphis":"#00498F","georgia-state":"#0039A6","arkansas":"#9D2235"};

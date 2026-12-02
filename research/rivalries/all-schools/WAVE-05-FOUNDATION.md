@@ -11,7 +11,7 @@
 | Kentucky – Louisville (`kentucky`, `louisville`) | **The Governor's Cup**: one state, two beloved campuses, revival after many decades | Football 1912–24, resumed as Governor's Cup in 1994; 2020 exception. The 2026 contest happened Nov. 28. NCAA-vacated 2021 win changes all-time counts; omit win records | Active |
 | Marshall – East Carolina (`marshall`, `east-carolina`) | **A Shared Remembrance**: compassionate, historically careful memorial story that recognizes communities on both sides | First met football 1967; 75 people died returning from Greenville on Nov. 14, 1970. ECU held memorial service Nov. 15. Planned 2020 fiftieth-anniversary game was canceled, not played; 2023 game later occurred. Avoid trivializing loss | Intermittent |
 | Louisiana – ULM (`louisiana`, `louisiana-monroe`) | **Battle on the Bayou**: Lafayette and Monroe, two university cultures of one state | Football first played 1951, annual since 1997; Sun Belt series from 2001; an NCAA-vacated Louisiana 2011 result complicates tally | Active |
-| Fresno State – San José State (`fresno-state`, `san-jose-state-`) | **Valley Trophy**: Silicon Valley and San Joaquin Valley, strong 2025 cooperative scheduling decision | First played 1921. Announced six-game continuation in Feb. 2025 despite conference realignment; 2026 game occurred. Future agreed dates should not be generalized as perpetual schedule | Active |
+| Fresno State – San José State (`fresno-state`, `san-jose-state-`) | **Valley Trophy**: Silicon Valley and San Joaquin Valley, strong 2025 cooperative scheduling decision | First played 1921; Valley Trophy introduced 2013. Original six-game 2025 schedule revised Sept. 16, 2026: the 2027 game moved to Sept. 8, 2035, next scheduled game is 2029 | Intermittent |
 | Penn State – Syracuse (`penn-state`, `syracuse`) | **The Northeast Reunion**: first contest at the Polo Grounds, planned 2027–28 renewal | First played 1922, last played 2013. Future games agreed Sept. 4, 2027 and Sept. 9, 2028; do not portray these future games as results | Intermittent |
 | UAB – Memphis (`uab`, `memphis`) | **Battle for the Bones**: barbecue, student government and a 100-pound bronze rack of ribs | Football series began 1997, bronze trophy created 2006 with athletics and student groups; 2026 game took place Oct. 10 | Active |
 | Georgia State – Georgia Southern (`georgia-state`, `georgia-southern`) | **Georgia Grown Bowl**: agricultural traditions celebrated by a new reciprocal statewide trophy | Football series began Oct. 25, 2014; Georgia Grown title and Commissioner's Cup introduced 2024, not 2014; 2026 was the third sponsored Bowl | Active |
@@ -40,6 +40,7 @@
 ### Fresno State – San José State
 - [Fresno 2025 continuation agreement](https://gobulldogs.com/news/2025/2/11/football-fresno-state-announces-future-scheduling-agreement-with-san-jose-state)
 - [Fresno Sept. 2026 Valley Trophy history](https://gobulldogs.com/news/2026/9/14/football-dogs-travel-to-san-jose-state-play-for-valley-trophy)
+- [San José State Sept. 16, 2026 superseding schedule: 2027 moved to 2035](https://sjsuspartans.com/news/2026/09/16/sjsu-announces-future-football-slate-with-fresno-state-and-sac-state)
 - [Fresno 2002 history](https://gobulldogs.com/news/2002/11/21/Fresno_State_vs_San_Jose_State_The_Rivalry_Continues)
 
 ### Penn State – Syracuse

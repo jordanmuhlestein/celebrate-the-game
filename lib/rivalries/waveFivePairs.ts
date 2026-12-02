@@ -12,7 +12,7 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
       "memphis"
     ],
     "paragraphs": [
-      "A bronze rack of barbecue ribs is perhaps the most deliciously unlikely prize in college football. The 100-pound Battle for the Bones trophy was created in 2006 with help from the athletic departments and student supporters at UAB and Memphis.",
+      "A bronzed rack of barbecue ribs is perhaps the most deliciously unlikely prize in college football. The 100-pound Battle for the Bones trophy was created in 2006 with help from the athletic departments and student supporters at UAB and Memphis.",
       "Birmingham and Memphis both take pride in their barbecue traditions. Their football rivalry celebrates something that belongs to the people of each city, giving visitors a reason to learn about the other community as well as the game."
     ],
     "highlight": "A bronze rack of barbecue ribs is perhaps the most deliciously unlikely prize in college football.",
@@ -160,17 +160,17 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
     "id": "valley-trophy-fresno-san-jose",
     "title": "The Valley Trophy",
     "sport": "Football",
-    "status": "Active",
+    "status": "Intermittent",
     "schools": [
       "fresno-state",
       "san-jose-state-"
     ],
     "paragraphs": [
       "Fresno State and San José State first played in 1921. Their Valley Trophy is an unusual meeting of two California identities: the agricultural San Joaquin Valley and Silicon Valley.",
-      "When conference changes might have separated them, the universities announced a six-game agreement in 2025 to continue the series. That mutual effort is as worthy of celebration as the trophy itself."
+      "When conference changes threatened their annual meeting, the universities arranged future games in 2025. Their original 2027 date was later moved to 2035, with their next matchup scheduled for 2029. Keeping this tradition alive requires care from both sides."
     ],
     "highlight": "Fresno State and San José State first played in 1921.",
-    "backgroundNote": "Separate geographic regions; 2025 agreement provides specific scheduled future games, not a permanent guarantee. The schools were not uninterrupted opponents every year since 1921.",
+    "backgroundNote": "Football series began in 1921; the Valley Trophy itself was introduced in 2013. A February 2025 six-game agreement scheduled a 2027 meeting, but a September 16, 2026 San José State announcement MOVED the 2027 matchup to September 8, 2035. The September 2026 meeting was the last scheduled until September 2029. Distinguish original schedule from current schedule and do not describe the football series as annual or continuous.",
     "sources": [
       {
         "title": "Fresno State — 2025 scheduling agreement",
@@ -183,6 +183,14 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
       {
         "title": "Fresno State — 2002 history",
         "href": "https://gobulldogs.com/news/2002/11/21/Fresno_State_vs_San_Jose_State_The_Rivalry_Continues"
+      },
+      {
+        "title": "San José State Athletics — September 16, 2026 official revised Valley rivalry schedule",
+        "href": "https://sjsuspartans.com/news/2026/09/16/sjsu-announces-future-football-slate-with-fresno-state-and-sac-state"
+      },
+      {
+        "title": "Fresno State Athletics — September 18, 2026 confirms next Valley Trophy contest is in 2029",
+        "href": "https://gobulldogs.com/news/2026/9/18/football-tune-in-fresno-state-at-san-jose-state-2"
       }
     ]
   },

@@ -15,14 +15,14 @@ Canonical ID: `battle-for-the-bones` | SchoolSlugs: `uab / memphis` | Status: Ac
 
 ## Reciprocal short card
 
-A bronze rack of barbecue ribs is perhaps the most deliciously unlikely prize in college football. The 100-pound Battle for the Bones trophy was created in 2006 with help from the athletic departments and student supporters at UAB and Memphis.
+A bronzed rack of barbecue ribs is perhaps the most deliciously unlikely prize in college football. The 100-pound Battle for the Bones trophy was created in 2006 with help from the athletic departments and student supporters at UAB and Memphis.
 Birmingham and Memphis both take pride in their barbecue traditions. Their football rivalry celebrates something that belongs to the people of each city, giving visitors a reason to learn about the other community as well as the game.
 
 ## Full-length original feature
 
-College sports offers plenty of unusual trophies, but Birmingham and Memphis may have produced the one most likely to make a visitor hungry. Their football teams compete for a great bronze rack of barbecue ribs, a prize so distinctive that the name Battle for the Bones seems almost inevitable.
+College sports offers plenty of unusual trophies, but Birmingham and Memphis may have produced the one most likely to make a visitor hungry. Their football teams compete for a great bronzed rack of barbecue ribs, a prize so distinctive that the name Battle for the Bones seems almost inevitable.
 UAB and Memphis first played football in 1997. Their rivalry grew through their years together in Conference USA, long before the trophy was created. Both universities served cities with proud local cooking traditions, and people involved with the programs realized that barbecue could make the shared contest especially memorable.
-In 2006, the athletics departments worked with student government and student supporter groups to establish the award. UAB's original announcement described a nearly 100-pound bronze sculpture by Heather Spencer, an artist associated with Birmingham's Sloss Furnace. A traveling trophy was born from a partnership rather than a feud.
+In 2006, the athletics departments worked with student government and student supporter groups to establish the award. UAB's original announcement described a nearly 100-pound bronzed sculpture by Heather Spencer, an artist associated with Birmingham's Sloss Furnace. A traveling trophy was born from a partnership rather than a feud.
 Students were not the only people invited to participate. The first rivalry celebration included a barbecue competition for fans, who could show their culinary loyalty while football players represented their universities on the field. It is difficult to imagine a more welcoming beginning for a trophy tradition.
 Memphis has a rich barbecue heritage, and Birmingham has its own remarkable food culture. You do not need to settle a culinary argument to appreciate the people who gather around either city's tables. An afternoon sharing food can create a memory long after the final play.
 The series did not proceed every year without interruption. Conference changes took the programs onto different paths, and their reunion in the American Conference brought back familiar opportunities to compete. They met again in October 2026, still playing for the sculpted ribs.
