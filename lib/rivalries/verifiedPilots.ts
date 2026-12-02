@@ -217,7 +217,6 @@ export function getPilotRivalriesForSchool(slug: string) {
     wisconsin: ["paul-bunyans-axe"],
     kansas: ["sunflower-showdown"],
     "kansas-state": ["sunflower-showdown"],
-    oklahoma: ["red-river-rivalry"],
     texas: ["red-river-rivalry", "lone-star-showdown"],
     "ole-miss": ["golden-egg"],
     "mississippi-state": ["golden-egg"],
