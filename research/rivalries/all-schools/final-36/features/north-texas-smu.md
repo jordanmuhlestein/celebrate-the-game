@@ -26,3 +26,5 @@ This is a rivalry built in the space between two cities that know each other wel
 **Article word count:** Recalculate after editorial revision; original draft 325
 
 **Additional documented sources:** [North Texas athletics, 2007 game retrospective](https://meangreensports.com/news/2011/7/26/No_46_Daniel_Meager_Scorches_SMU) · [Dave Campbell's Texas Football, nickname origin, Nov. 8, 2023](https://www.texasfootball.com/articles/article/default.aspx?url=2023%2F11%2F08%2Funt-smu-piece) · [SMU 2023 historical series notes](https://meangreensports.com/documents/download/2023/11/7/North_Texas_Game_10.pdf)
+
+**Supplemental original university source:** [North Texas February 8, 2005 renewed-series announcement confirms Hayden Fry coached SMU 1962–72 and North Texas 1973–78](https://meangreensports.com/news/2005/2/8/north_texas_and_smu_renew_football_rivalry). Matt Simon nickname anecdote remains attributed to Dave Campbell's reporting, not a verified contemporary 1994 quote.
