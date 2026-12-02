@@ -91,6 +91,7 @@ export default function SchoolRivalriesSection({
         Rivalries are more than a game on the calendar. Meet the schools, stories and shared
         traditions that mean so much to the communities on both sides.
       </p>
+      <Link className={styles.libraryLink} href="/rivalries">Browse the Rivalry Stories collection <span aria-hidden="true">→</span></Link>
       {cards.length ? (
         <>
           <div className={styles.grid}>

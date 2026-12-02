@@ -5,7 +5,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const root = path.resolve(__dirname, "..");
 const read = (p) => fs.readFileSync(path.join(root, p), "utf8");
-const names = ["One", "Two", "Three"];
+const names = ["One", "Two", "Three", "Four"];
 const waves = names.map((name) => JSON.parse(read("lib/rivalries/featuresWave" + name + ".json")));
 const all = Object.assign({}, ...waves);
 const registry = read("lib/rivalries/verifiedPilots.ts");
@@ -14,9 +14,9 @@ const school = read("app/schools/[slug]/page.tsx");
 const article = read("app/rivalries/[id]/page.tsx");
 const colors = JSON.parse(read("lib/verifiedSchoolColorPalettes.json"));
 
-test("all thirty unique sourced rivalry features are 300–500 words", () => {
-  assert.deepEqual(waves.map((wave) => Object.keys(wave).length), [10, 10, 10]);
-  assert.equal(Object.keys(all).length, 30, "duplicate rivalry ids across waves");
+test("all forty unique sourced rivalry features are 300–500 words", () => {
+  assert.deepEqual(waves.map((wave) => Object.keys(wave).length), [10, 10, 10, 10]);
+  assert.equal(Object.keys(all).length, 40, "duplicate rivalry ids across waves");
   for (const [id, paragraphs] of Object.entries(all)) {
     assert.ok(/^[a-z0-9-]+$/.test(id), id);
     assert.ok(Array.isArray(paragraphs) && paragraphs.length >= 5, id);
@@ -30,7 +30,7 @@ test("all thirty unique sourced rivalry features are 300–500 words", () => {
 test("every story is accessible from either university via one canonical article route", () => {
   const modules = names.map((name) => read("lib/rivalries/wave" + name + "Pairs.ts"));
   for (const id of Object.keys(all)) {
-    assert.equal(modules.filter((code) => code.includes('id: "' + id + '"')).length, 1,
+    assert.equal(modules.filter((code) => (code.includes('id: "' + id + '"') || code.includes('"id": "' + id + '"'))).length, 1,
       "Each long-form article must match exactly one shared pair registry: " + id);
   }
   for (const name of names) assert.ok(registry.includes("...wave" + name + "Rivalries"));
