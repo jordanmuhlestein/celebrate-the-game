@@ -18,7 +18,6 @@
 .schoolLink { color: inherit; text-decoration: none; }
 .schoolLink:hover { text-decoration: underline; text-underline-offset: 3px; }
 .schoolLink:focus-visible { border-radius: 3px; outline: 3px solid currentColor; outline-offset: 3px; }
-.colorLabel { font-size: .73rem; font-weight: 650; line-height: 1.25; }
 .junction { position: absolute; z-index: 1; top: 50%; left: 50%; display: grid; place-items: center; width: 44px; height: 44px; border: 3px solid #fffdf8; border-radius: 50%; background: #f4f0e6; color: #234448; font-family: Georgia, serif; font-size: 1.55rem; font-weight: 700; transform: translate(-50%, -50%); }
 .cardBody { padding: clamp(20px, 2.5vw, 32px); }
 .sport { margin: 0 0 .4rem; color: #526c65; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -39,4 +38,4 @@
 .more > summary { cursor: pointer; width: fit-content; padding: 10px 16px; border: 1px solid #b9c4bc; border-radius: 999px; background: #fffdf8; color: #234448; font-weight: 800; }
 .more > .grid { margin-top: 18px; }
 .empty { margin: .9rem 0 0; max-width: 65ch; line-height: 1.65; }
-@media (max-width: 640px) { .schoolColorBlock { padding: 10px 24px; } .schoolLabel { font-size: .85rem; } .colorLabel { font-size: .7rem; } .cardBody { padding: 20px; } }
+@media (max-width: 640px) { .schoolColorBlock { padding: 10px 24px; } .schoolLabel { font-size: .85rem; } .cardBody { padding: 20px; } }
