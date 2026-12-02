@@ -14,13 +14,13 @@ Celebrate students, culture, campus identity, historical nuance, shared families
 |---|---|
 | First football pairing in 1896; not first 'Palmetto Bowl' | Clemson 2014 institutional press release explicitly distinguishes 1896 beginning from 2014 name |
 | Palmetto Bowl adopted jointly in Nov. 2014 | Clemson release quotes directors of both Clemson and South Carolina |
-| Big Thursday connected the game with South Carolina State Fair in Columbia | South Carolina university history; specific final calendar year varies by retrospective account, omit a precise endpoint |
-| A violent 1902 student episode interrupted the series | South Carolina university history; exclude inflammatory imagery and implications of current hostility from public copy |
+| Big Thursday connected the game with South Carolina State Fair in Columbia | Clemson 2008 historical feature identifies last Big Thursday as 1959; South Carolina's 2023 history confirms the move after 1959. Another USC retrospective mentions 1961, so note discrepant retrospective rather than treating all dates as equally verified |
+| A violent 1902 student episode interrupted the series | South Carolina 2023 institutional history; omit violent details from public copy and place historical nuance in source audit |
 
 ### Sources
 - [Clemson Athletics, 2014 naming announcement](https://clemsontigers.com/news/2014/11/26/clemson-usc-football-game-officially-named-the-palmetto-bowl)
-- [University of South Carolina, The Journey of Our In-State Rivalry (2016)](https://sc.edu/uofsc/posts/2016/11/rivalry_week.php)
-- [University of South Carolina, Tiger Burn history (2019)](https://visitorcenter.sc.edu/uofsc/posts/2019/11/tiger_burn.php)
+- [University of South Carolina, Carolina vs. Clemson (2023)](https://sc.edu/uofsc/posts/2023/11/carolina-clemson-rivalry-for-the-ages.php)
+- [Clemson Athletics, Big Thursday historical feature (2008)](https://clemsontigers.com/news/2008/11/27/clemson-football-game-program-feature-big-thursday)
 
 ## Card draft
 
@@ -32,7 +32,7 @@ Their football history began in 1896, but “The Palmetto Bowl” is a much youn
 
 If you arrive in South Carolina knowing only that one school wears orange and the other wears garnet and black, you have already learned one of the essential facts about autumn here. The Clemson Tigers and South Carolina Gamecocks represent different campuses, different traditions and families whose allegiances can be divided right down the dinner table. Yet the two universities also share a history that stretches back to the nineteenth century.
 
-Their football relationship began in 1896. In the decades that followed, the annual gathering became closely linked to the South Carolina State Fair in Columbia. People called the occasion “Big Thursday,” and it was more than a date on a football schedule. The fair brought people to town, and the football game gave them another reason to meet. Think of a family planning a day around the fairgrounds, with a little university pride packed alongside everything else.
+Their football relationship began in 1896. In the decades that followed, the annual gathering became closely linked to the South Carolina State Fair in Columbia. People called the occasion “Big Thursday,” and it was more than a date on a football schedule. The fair brought people to town, and the football game gave them another reason to meet. Think of a family planning a day around the fairgrounds, with a little university pride packed alongside everything else. Clemson's historical feature even describes dignitaries switching sides at halftime, so people from both schools could have a turn to greet them. That may be one of the finest small traditions in college football.
 
 That early history was not always cheerful. The University of South Carolina's own retrospective describes a serious student confrontation in 1902 and a resulting interruption to the series. It is a useful reminder that the best traditions are the ones communities choose to improve. Passion for a school ought to make a gathering memorable, not dangerous.
 
@@ -44,6 +44,6 @@ On a visit to either campus, ask someone what the Palmetto Bowl means in their f
 
 ## Second-pass audit notes and publication holds
 
-Use current name only for games since its formal 2014 adoption. USC archives' differing recollections about the precise final year of Big Thursday mean this draft avoids an endpoint. No trademarked Palmetto Bowl logo or historical photographs.
+Use current name only for games since its formal 2014 adoption. Clemson's 2008 history and South Carolina's 2023 history identify 1959 as the final Big Thursday; an older USC retrospective mentions 1961. This draft avoids an endpoint to keep the focus on well-shared tradition. Dignitaries switching sides at halftime are directly documented by Clemson's 2008 feature. No trademarked Palmetto Bowl logo or historical photographs.
 
 **Verification label:** Claim-by-claim self-audit against identified institutional documents, not an independent external reviewer. Final copyedit, reciprocal-link test, verified palette audit, rights review and founder approval remain required before any production registry entry.
