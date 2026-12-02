@@ -20,3 +20,5 @@ The [Athletics-hosted art sheet](https://storage.googleapis.com/golobos-com/2024
 ## Archive and rights queue
 
 Locate 1896 class invitations, class records, faculty or regents’ minutes and the testimony behind the two institutional retellings. Search The Cactus for Jenness’ own words; an unsuccessful search would not disprove an oral suggestion. First use of the name cherry and first athletic uniform remain open. No rival claim material to the piece. Ask UNM’s Center for Southwest Research and Special Collections about catalog reproduction and ask the Newsroom for photo credit and editorial clearance before using any arch photograph. No images or marks included.
+
+**Alumni PDF access.** The guide’s public search-indexed copy opened as a full PDF and the class attribution is on PDF p. 4. The host may redirect clean unsessioned links through its alumni portal. Search the exact title with “2025_walking_tour_brochure_web.pdf” and “class of 1896” if the clean link redirects. Obtain a stable university-hosted permalink before implementation. No transient portal session identifier is stored here.
