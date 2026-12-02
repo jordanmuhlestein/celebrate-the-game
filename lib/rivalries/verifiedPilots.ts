@@ -1,0 +1,92 @@
+import { expandedRivalries } from "./expandedPairs";
+
+/**
+ * Editorially researched CTG rivalry pilot. Store one shared two-school
+ * narrative per relationship; school profiles supply the opposite school's
+ * verified slug and colors at render time.
+ *
+ * This registry is deliberately separate from historical/unreviewed Supabase
+ * rivalry rows. Only source-reviewed content enters public story cards.
+ */
+export type RivalrySource = {
+  title: string;
+  href: string;
+};
+export type RivalryPilot = {
+  id: string;
+  title: string;
+  sport: string;
+  status: "Active" | "Intermittent" | "Historic";
+  schools: readonly [string, string];
+  paragraphs: readonly [string, string];
+  highlight?: string;
+  backgroundNote?: string;
+  sources: readonly RivalrySource[];
+};
+
+export const pilotRivalries: readonly RivalryPilot[] = [
+  {
+    id: "holy-war",
+    title: "The Holy War",
+    sport: "Football",
+    status: "Active",
+    schools: ["brigham-young", "utah"],
+    paragraphs: [
+      "Along the Wasatch Front, autumn brings two instantly recognizable colors into view: BYU blue and Utah red. Provo and Salt Lake City have different campus personalities, but their students, alumni, friends and families share a corner of the world. That closeness gives the Holy War much of its meaning.",
+      "Even its beginning invites a little historical conversation. Utah counts football meetings with Brigham Young Academy in the 1890s; BYU begins its university-sanctioned football history in 1922. More recently, university leaders on both sides launched “Rival Right,” encouraging fans to bring passion and kindness to the same Saturday. The jerseys may say Cougars and Utes. The people wearing them are often neighbors.",
+    ],
+    highlight: "A shared tradition: Both universities began the Rival Right initiative in 2024 to encourage passionate, respectful support.",
+    backgroundNote: "A historical distinction: Utah counts Brigham Young Academy meetings from the 1890s; BYU's university-sanctioned football chronology begins in 1922.",
+    sources: [
+      { title: "BYU Athletics — The Holy War: a historical look", href: "https://byucougars.com/news/2000/11/22/the-holy-war-a-historical-look-at-the-76th-meeting-between-utah-and-byu" },
+      { title: "Utah Athletics — BYU opponent history", href: "https://utahutes.com/sports/football/opponent-history/byu/51" },
+      { title: "University of Utah — Utah–BYU kicks off Rival Right era", href: "https://attheu.utah.edu/events/utah-byu-kicks-off-rival-right-civility/" },
+    ],
+  },
+  {
+    id: "iron-bowl",
+    title: "The Iron Bowl",
+    sport: "Football",
+    status: "Active",
+    schools: ["alabama", "auburn"],
+    paragraphs: [
+      "In Alabama, family gatherings have a way of revealing two loyalties: crimson for the Crimson Tide and orange and blue for Auburn's Tigers. The schools first played football in Birmingham in 1893. The nickname Iron Bowl arrived later, honoring the city's industrial heritage, where so many early meetings took place.",
+      "There was once a stretch of four decades when the schools didn't play at all. Disagreements over officiating and expenses kept them apart, until students symbolically buried a hatchet when the rivalry returned in 1948. That same year, student leadership groups from both universities established a sportsmanship trophy—later named for James E. Foy. It is a lovely reminder that even Alabama's fiercest football neighbors can share a tradition of respect.",
+    ],
+    highlight: "A trophy for sportsmanship: The schools' Omicron Delta Kappa chapters established a traveling trophy in 1948. Its presentation connects the football rivalry to a basketball gathering.",
+    backgroundNote: "The 1893 game predates the Iron Bowl nickname. Sources trace the later name to Birmingham's ironmaking heritage. The rivalry paused after 1907 and resumed in 1948.",
+    sources: [
+      { title: "Alabama Athletics — Series Preview: Alabama vs. Auburn", href: "https://rolltide.com/news/2008/11/27/Series_Preview_Alabama_vs_Auburn" },
+      { title: "Auburn Athletics — Foy-ODK trophy presentation", href: "https://auburntigers.com/news/2018/02/19/rival-rematch-no-12-auburn-returns-home-to-face-alabama" },
+      { title: "Alabama Athletics — Foy Trophy history", href: "https://rolltide.com/news/2003/11/18/Alabama_Football_Game_Twelve_Notes_at_Auburn" },
+      { title: "Encyclopedia of Alabama — Iron Bowl", href: "https://encyclopediaofalabama.org/article/iron-bowl/" },
+      { title: "Auburn Athletics — The Opening Drive: Auburn at Alabama", href: "https://auburntigers.com/news/2022/11/23/the-opening-drive-auburn-at-alabama" },
+    ],
+  },
+];
+
+export const pilotSchools: Readonly<Record<string, string>> = {
+  "brigham-young": "Brigham Young University",
+  "utah": "University of Utah",
+  "alabama": "University of Alabama",
+  "auburn": "Auburn University",
+  "utah-state": "Utah State University",
+  "boise-state": "Boise State University",
+  "wyoming": "University of Wyoming",
+  "san-diego-state": "San Diego State University",
+  "colorado-state": "Colorado State University",
+  "georgia": "University of Georgia",
+  "lsu": "Louisiana State University",
+  "florida": "University of Florida",
+  "georgia-institute-of-technology": "Georgia Institute of Technology",
+  "clemson": "Clemson University",
+};
+
+export function getPilotRivalriesForSchool(slug: string) {
+  return [...pilotRivalries, ...expandedRivalries].flatMap((rivalry) => {
+    if (!rivalry.schools.includes(slug)) return [];
+    const opponentSlug = rivalry.schools.find((school) => school !== slug);
+    if (!opponentSlug || !pilotSchools[opponentSlug]) return [];
+    return [{ rivalry, opponentSlug, opponentName: pilotSchools[opponentSlug] }];
+  });
+}
