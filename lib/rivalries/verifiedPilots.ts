@@ -2,6 +2,7 @@ import { expandedRivalries } from "./expandedPairs";
 import { waveOneRivalries } from "./waveOnePairs";
 import { waveTwoRivalries } from "./waveTwoPairs";
 import { waveThreeRivalries } from "./waveThreePairs";
+import { waveFourRivalries } from "./waveFourPairs";
 
 /**
  * Editorially researched CTG rivalry pilot. Store one shared two-school
@@ -137,10 +138,28 @@ export const pilotSchools: Readonly<Record<string, string>> = {
   "nevada-reno": "University of Nevada, Reno",
   "middle-tennessee-state": "Middle Tennessee State University",
   "western-kentucky": "Western Kentucky University",
+  "ohio-state": "Ohio State University",
+  "iowa": "University of Iowa",
+  "iowa-state": "Iowa State University",
+  "arizona": "University of Arizona",
+  "arizona-state": "Arizona State University",
+  "minnesota": "University of Minnesota",
+  "wisconsin": "University of Wisconsin–Madison",
+  "kansas": "University of Kansas",
+  "kansas-state": "Kansas State University",
+  "texas": "University of Texas at Austin",
+  "oklahoma": "University of Oklahoma",
+  "ole-miss": "University of Mississippi",
+  "mississippi-state": "Mississippi State University",
+  "pittsburgh": "University of Pittsburgh",
+  "west-virginia": "West Virginia University",
+  "texas-am": "Texas A&M University",
+  "northwestern": "Northwestern University",
+  "illinois": "University of Illinois Urbana-Champaign",
 };
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
-  ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries,
+  ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries,
 ];
 
 export function getPilotRivalriesForSchool(slug: string) {
@@ -171,6 +190,25 @@ export function getPilotRivalriesForSchool(slug: string) {
     "washington-state": ["apple-cup"],
     oregon: ["oregon-state-rivalry"],
     "oregon-state": ["oregon-state-rivalry"],
+    michigan: ["michigan-ohio-state", "paul-bunyan"],
+    "ohio-state": ["michigan-ohio-state"],
+    iowa: ["cy-hawk"],
+    "iowa-state": ["cy-hawk"],
+    arizona: ["territorial-cup"],
+    "arizona-state": ["territorial-cup"],
+    minnesota: ["paul-bunyans-axe"],
+    wisconsin: ["paul-bunyans-axe"],
+    kansas: ["sunflower-showdown"],
+    "kansas-state": ["sunflower-showdown"],
+    oklahoma: ["red-river-rivalry"],
+    texas: ["red-river-rivalry", "lone-star-showdown"],
+    "ole-miss": ["golden-egg"],
+    "mississippi-state": ["golden-egg"],
+    pittsburgh: ["backyard-brawl"],
+    "west-virginia": ["backyard-brawl"],
+    "texas-am": ["lone-star-showdown"],
+    illinois: ["land-of-lincoln"],
+    northwestern: ["land-of-lincoln"],
   };
   const preference = featuredOrder[slug] ?? [];
   const rank = (id: string) => {

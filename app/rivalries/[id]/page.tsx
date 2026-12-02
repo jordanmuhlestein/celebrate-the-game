@@ -48,7 +48,9 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
       <nav aria-label="Breadcrumb" className={styles.breadcrumb}>
         <Link href="/schools">Schools</Link>
         <span aria-hidden="true">/</span>
-        <span>Rivalry stories</span>
+        <Link href="/rivalries">Rivalry stories</Link>
+        <span aria-hidden="true">/</span>
+        <span>{rivalry.title}</span>
       </nav>
       <header className={styles.header}>
         <p className={styles.eyebrow}>Shared histories · Rivalry stories</p>
@@ -92,6 +94,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
       </aside>
       <footer className={styles.footer}>
         <p>Cheer for your team. Respect your opponent. Celebrate the game.</p>
+        <Link href="/rivalries" className={styles.indexLink}>Explore more rivalry stories</Link>
         <div className={styles.backLinks}>
           {schools.map((school) => (
             <Link key={school.slug} href={"/schools/" + school.slug}>

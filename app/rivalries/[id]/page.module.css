@@ -27,3 +27,6 @@
 .backLinks { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px; }
 .backLinks a { padding: 10px 16px; border: 1px solid #aebdb4; border-radius: 999px; color: #234448; background: #fffdf8; font-size: .89rem; font-weight: 800; text-decoration: none; }
 @media (max-width: 600px) { .schoolPanel { padding: 16px 9px; min-height: 132px; } .panelHint { font-size: .72rem; } .story p:first-child::first-letter { float: none; font-size: inherit; line-height: inherit; } }
+
+.indexLink { display: inline-block; margin-top: 10px; color: #24594c; font-weight: 750; text-decoration: underline; text-underline-offset: 4px; }
+.indexLink:focus-visible { outline: 3px solid #b78a3b; outline-offset: 4px; }

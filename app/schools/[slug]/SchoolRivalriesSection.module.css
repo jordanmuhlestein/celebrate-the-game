@@ -45,3 +45,7 @@
 .articleLink { display: block; width: fit-content; padding: .7rem 1.05rem; margin: 1.1rem 0 .7rem; border-radius: 999px; background: #234448; color: #fffdf8; font-size: .92rem; font-weight: 800; text-decoration: none; }
 .articleLink:hover { background: #315a50; }
 .articleLink:focus-visible, .storyTitleLink:focus-visible { outline: 3px solid #b4873d; outline-offset: 3px; }
+
+.libraryLink { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.7rem; font-weight: 800; color: #1B5E20; text-decoration: underline; text-underline-offset: 4px; }
+.libraryLink:hover { color: #14451C; }
+.libraryLink:focus-visible { outline: 3px solid #BC995C; outline-offset: 4px; }
