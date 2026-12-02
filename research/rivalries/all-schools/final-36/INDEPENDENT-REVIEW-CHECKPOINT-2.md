@@ -17,7 +17,7 @@ Legend: **S** = key issue corroborated by independently reopened institutional p
 |---|---|---|
 | `airforce-academies.md` | S | Air Force beat Army 24–21 on Nov 7, 2026 to claim CIC Trophy; three-way Army–Navy–Air Force identity compulsory; verify 1972 founding separately. https://goairforcefalcons.com/news/2026/11/8/football-air-force-earns-cic-trophy-with-24-21-win-at-army |
 | `arkstate-memphis.md` | S | Memphis explicitly calls matchup Paint Bucket Bowl and describes historic campus painting; CTG should not endorse unsanctioned defacement. Check 1914 origin separately. https://gotigersgo.com/news/2026/9/2/football-tigers-set-to-host-arkansas-state-in-home-opener-at-newly-renovated-simmons-bank-liberty-stadium |
-| `baylor-texas-tech.md` | P | Verify first game 1929, precise neutral-site interval, 2019 campus return and Nov 2026 meeting separately against both athletics departments. |
+| `baylor-texas-tech.md` | S | Baylor and Texas Tech both show Nov 2, 1929 origin, neutral-site games 2009–18, return to Waco in 2019, and Nov 21, 2026 game. Baylor's contemporaneous 2009 report explicitly says it was the FIRST neutral-site game. https://baylorbears.com/sports/football/opponent-history/texas-tech-university/41 ; https://texastech.com/sports/football/opponent-history/baylor/336?path=football ; https://baylorbears.com/news/2009/11/28/Baylor_Texas_Tech_Postgame_Notes |
 | `boston-college-notre-dame.md` | S | Nov 14, 2026 meeting occurred; Boston College's results list Notre Dame 41, BC 7. Check 1975 debut from opponent history; culturally respectful nickname qualification retained. https://bceagles.com/sports/football/schedule/2026 |
 | `buffalo-akron.md` | S | **Material first-date error fixed:** 1999 first game, NOT 2000. No unsupported trophy. See correction and contemporary archival sources above. |
 | `charlotte-appstate.md` | S | 2019 announcement identifies 2018 first game and initial 2026–29 deal; App State's updated October 2026 future schedule retains 2027–29 games. Treat remaining future games as scheduled, not played. https://appstatesports.com/news/2019/4/18/app-state-charlotte-announce-four-game-football-series.aspx ; https://appstatesports.com/sports/2018/5/18/future-non-conference-schedules.aspx |
@@ -51,14 +51,14 @@ Legend: **S** = key issue corroborated by independently reopened institutional p
 4. **Future games remain future games.** Correct dates as of December 1, 2026; check both schools' most recent schedules again immediately before release.
 5. **Particular page types:** External university rivalry (UC Davis, SDSU) is not a phantom internal school page. Commander-in-Chief's Trophy must show Air Force, Army and Navy. General regional opponents (Buffalo–Akron, Jax State–Kennesaw, Missouri State–Arkansas State) should not be misrepresented as famous named trophies.
 6. **Images:** Existing university pages and trophy photographs do not automatically authorize reproduction. Maintain a rights queue; use school-color typography and original design when permission is absent.
-7. **Do not mark the 27 manuscripts approved.** Two rows (Baylor–Texas Tech and North Texas–SMU) remain P for key claims; all 27 still need sentence-by-sentence checks, copyediting and any necessary rewrite.
+7. **Do not mark the 27 manuscripts approved.** One row (North Texas–SMU) remains P for the Safeway Bowl naming history; all 27 still need sentence-by-sentence checks, copyediting and any necessary rewrite.
 
 ## Release gate
 
 - [x] Read all 27 feature candidates; cross-check material high-risk claims against a sample of independently reopened university records.
 - [x] Correct confirmed Buffalo–Akron 1999 origin in research manuscript.
 - [x] Independently corroborate Hawai‘i-side Paniolo Trophy replacement.
-- [ ] Open and verify all material primary evidence for remaining P rows (Baylor–Texas Tech, North Texas–SMU); also resolve residual holds on S rows.
+- [ ] Open and verify all material primary evidence for remaining P row (North Texas–SMU nickname chronology); also resolve residual holds on S rows.
 - [ ] Complete sentence-by-sentence claim ledger and revised visitor-facing manuscripts for all 27.
 - [ ] Resolve special three-way and external-opponent UI.
 - [ ] Preview with isolated read-only fixtures, review mobile/desktop and rights.
@@ -69,3 +69,5 @@ Legend: **S** = key issue corroborated by independently reopened institutional p
 ## Verification addendum (same review session)
 
 Additional institutional source pages reopened after the initial table: Colorado, Kennesaw State, Louisiana Tech, Texas State, Tulsa and UMass. The matrix above reflects those checks. A source confirmation is a claim-level finding, **not** full sentence-level article approval.
+
+Further verification: North Texas's official opponent table confirms Oct 6, 1922 debut and Nov 10, 2023 last listed game, but the exact origin/era of the **Safeway Bowl** nickname remains unsupported by the opened UNT retrospective. https://meangreensports.com/sports/football/opponent-history/southern-methodist-university/105 . Do not stamp the whole story fact-checked.
