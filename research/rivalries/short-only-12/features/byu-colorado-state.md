@@ -1,6 +1,6 @@
 # BYU and Colorado State — A Reunion in the Rockies
 
-**Status:** Editorial candidate — not approved or published.  **Verified draft word count:** 336.
+**Status:** Founder approved for integration on December 2, 2026 — **not publicly published**; final release approval still required.  **Verified draft word count:** 336.
 
 ## Original feature article
 
@@ -30,4 +30,4 @@ The 2026 game is completed, while the 2029 fixture is still scheduled. Avoid des
 
 ## Publication instruction
 
-Do not import this draft into the live article registry or public UI before independent audit and founder approval; preserve existing two-paragraph discovery card in the meantime.
+Founder reviewed and approved this story for integration. Preserve its existing canonical ID. Production release requires separate authorization.
