@@ -69,3 +69,35 @@ jobs:
           path: out/rivalry-qa/
           retention-days: 10
           if-no-files-found: error
+
+  visual-evidence:
+    name: Visual evidence group ${{ matrix.part }}
+    needs: fixture-screenshots
+    if: github.head_ref == 'release/ctg-rivalries-waves1-3-2026-12-01'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6]
+    steps:
+      - name: Read completed fixture screenshots
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: ctg-combined-rivalry-review
+          path: out/rivalry-qa
+      - name: Make this image group directly reviewable
+        env:
+          CTG_REVIEW_PART: ${{ matrix.part }}
+        run: |
+          node --input-type=module <<'JS'
+          import { readdirSync, readFileSync } from 'node:fs';
+          const root = 'out/rivalry-qa';
+          const files = readdirSync(root).filter(name => name.endsWith('-review.jpg')).sort();
+          if (files.length !== 84) throw new Error('Expected all 84 card screenshots');
+          const part = Number(process.env.CTG_REVIEW_PART);
+          for (const file of files.slice(part * 12, (part + 1) * 12)) {
+            const [, id, size] = file.match(/^(.*)-(desktop|mobile)-review\.jpg$/);
+            console.log('CTG_REVIEW_IMAGE ' + JSON.stringify({ id, size, mimeType: 'image/jpeg', data: readFileSync(root + '/' + file).toString('base64') }));
+          }
+          JS
