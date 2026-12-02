@@ -30,13 +30,11 @@ function RivalryCardView({ card }: { card: RivalryCard }) {
       <div className={styles.identityArtwork} role="group" aria-label="Schools represented in this rivalry">
         <div className={styles.schoolColorBlock} style={{ backgroundColor: sourceColor, color: readableTextOn(sourceColor) }}>
           <span className={styles.schoolLabel}>{card.sourceSchoolName}</span>
-          {card.sourceColorName && <small className={styles.colorLabel}>{card.sourceColorName}</small>}
         </div>
         <div className={styles.schoolColorBlock} style={{ backgroundColor: opponentColor, color: readableTextOn(opponentColor) }}>
           <Link className={`${styles.schoolLabel} ${styles.schoolLink}`} href={`/schools/${card.opponentSlug}`}>
             {card.opponentName}
           </Link>
-          {card.opponentColorName && <small className={styles.colorLabel}>{card.opponentColorName}</small>}
         </div>
         <span className={styles.junction} aria-hidden="true">&amp;</span>
       </div>
