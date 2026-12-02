@@ -70,11 +70,15 @@ export default async function SchoolPage({
       sourceSchoolName: school.SchoolName,
       opponentName,
       opponentSlug,
-      opponents: opponentSlugs.map((slug) => ({
-        slug,
-        name: pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug,
-        externalUrl: externalRivalrySchools[slug]?.url,
-      })),
+      opponents: opponentSlugs.map((slug) => {
+        const palette = getSchoolColorPresentation(slug, {}).profile;
+        return {
+          slug,
+          name: pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug,
+          externalUrl: externalRivalrySchools[slug]?.url,
+          color: palette.verification === "institutional-source" ? palette.first.hex : null,
+        };
+      }),
       sourceSchoolColor: profilePalette.verification === "institutional-source" ? firstColor : null,
       sourceColorName: profilePalette.verification === "institutional-source" ? profilePalette.first.name : null,
       opponentSchoolColor: opponentPalette.verification === "institutional-source"
