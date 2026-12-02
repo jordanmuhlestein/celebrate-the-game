@@ -3,6 +3,7 @@ import { waveOneRivalries } from "./waveOnePairs";
 import { waveTwoRivalries } from "./waveTwoPairs";
 import { waveThreeRivalries } from "./waveThreePairs";
 import { waveFourRivalries } from "./waveFourPairs";
+import { waveFiveRivalries } from "./waveFivePairs";
 
 /**
  * Editorially researched CTG rivalry pilot. Store one shared two-school
@@ -156,10 +157,26 @@ export const pilotSchools: Readonly<Record<string, string>> = {
   "texas-am": "Texas A&M University",
   "northwestern": "Northwestern University",
   "illinois": "University of Illinois Urbana-Champaign",
+  "kentucky": "University of Kentucky",
+  "louisville": "University of Louisville",
+  "marshall": "Marshall University",
+  "east-carolina": "East Carolina University",
+  "louisiana": "University of Louisiana at Lafayette",
+  "louisiana-monroe": "University of Louisiana Monroe",
+  "fresno-state": "Fresno State University",
+  "san-jose-state-": "San José State University",
+  "penn-state": "Pennsylvania State University",
+  "syracuse": "Syracuse University",
+  "uab": "University of Alabama at Birmingham",
+  "memphis": "University of Memphis",
+  "georgia-state": "Georgia State University",
+  "oklahoma-state": "Oklahoma State University",
+  "cincinnati": "University of Cincinnati",
+  "arkansas": "University of Arkansas",
 };
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
-  ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries,
+  ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries,
 ];
 
 export function getPilotRivalriesForSchool(slug: string) {
@@ -209,6 +226,10 @@ export function getPilotRivalriesForSchool(slug: string) {
     "texas-am": ["lone-star-showdown"],
     illinois: ["land-of-lincoln"],
     northwestern: ["land-of-lincoln"],
+    oklahoma: ["red-river-rivalry", "bedlam"],
+    "georgia-southern": ["app-state-georgia-southern", "georgia-grown-bowl"],
+    lsu: ["golden-boot-arkansas-lsu"],
+    "miami-(ohio)": ["battle-of-bricks", "victory-bell-cincinnati-miami"],
   };
   const preference = featuredOrder[slug] ?? [];
   const rank = (id: string) => {
