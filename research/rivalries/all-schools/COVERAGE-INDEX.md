@@ -185,6 +185,32 @@ As of **December 1, 2026**, Wave 1 has **10 complete source-led pair dossiers**,
 
 **As of this research milestone:** The live code remains at **12 published pair relationships on 14 school profiles**. Wave 1 adds ten *unpublished* pair stories across 16 school profiles; Wave 2 adds ten more unpublished pair stories across 20 more profiles. The staged research index must never be mistaken for publication coverage.
 
+### Wave 3 — research-complete, NOT published
+
+Ten additional shared rivalry dossiers across **20 currently underserved CTG profiles** now have original reciprocal card copy, 300–500-word feature articles and university-source second-pass internal audits.
+
+| Canonical pair | Status and historical caveat |
+|---|---|
+| army--navy | Continuing — 1890 tradition, Dec. 12, 2026 matchup not yet played |
+| indiana--purdue | Continuing — football since 1891; 1925 Old Oaken Bucket |
+| michigan--michigan-state | Continuing — 1953 Paul Bunyan Trophy, more historic games before trophy |
+| ucla--usc | Continuing — Victory Bell agreement 1942; 1941 prank not endorsement |
+| smu--tcu | Intermittent — 2025 last then-scheduled Iron Skillet football game |
+| ucf--usf | Historic — all-sports I-4 identity from 2016; football on hiatus since 2022 |
+| texas-state--utsa | Continuing — all-sports I-35 from 2007–08, football since 2012 |
+| new-mexico-state--utep | Intermittent — football not scheduled in 2026 after UTEP realignment |
+| nevada---las-vegas--nevada-reno | Continuing — 1970 Fremont Cannon after first 1969 football game |
+| middle-tennessee-state--western-kentucky | Continuing — 1914 history, neutral public name |
+
+**Milestones as of Dec. 1, 2026:** 12 published pair relationships across 14 schools; **30 additional pair drafts** spanning **56 schools across Waves 1–3** (some Wave 1 schools were already in published coverage); **70 school profiles** still lack published or staged researched Rivalry cards if all three draft waves are eventually accepted. None of these 30 pairs is yet live.
+
+- Wave 3 initial source inventory: `WAVE-03-FOUNDATION.md`
+- 10 full dossiers: `wave-03/*.md`
+- Brand verification: `wave-03/BRAND-REVIEW.md`
+- Editorial review packet: `WAVE-03-EDITORIAL-HANDOFF.md`
+
+**Important:** The school and conference labels in this index reflect the production Supabase snapshot from the research start, not an up-to-date source for 2026 conference membership. Staged source files are not evidence of production publication.
+
 ## Research method
 1. Discover additional named, unnamed, former-conference, state, traditional, and major basketball rivalries from both universities' published material; do not assume the legacy database is exhaustive.
 2. Check names, origins, trophies, historical dates, multiple sports and whether the relationship is currently scheduled or historic. Record controversies/contradictory histories explicitly.
