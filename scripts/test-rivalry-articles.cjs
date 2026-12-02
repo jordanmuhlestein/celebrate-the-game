@@ -5,7 +5,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const root = path.resolve(__dirname, "..");
 const read = (p) => fs.readFileSync(path.join(root, p), "utf8");
-const names = ["One", "Two", "Three", "Four"];
+const names = ["One", "Two", "Three", "Four", "Five"];
 const waves = names.map((name) => JSON.parse(read("lib/rivalries/featuresWave" + name + ".json")));
 const all = Object.assign({}, ...waves);
 const registry = read("lib/rivalries/verifiedPilots.ts");
@@ -14,9 +14,9 @@ const school = read("app/schools/[slug]/page.tsx");
 const article = read("app/rivalries/[id]/page.tsx");
 const colors = JSON.parse(read("lib/verifiedSchoolColorPalettes.json"));
 
-test("all forty unique sourced rivalry features are 300–500 words", () => {
-  assert.deepEqual(waves.map((wave) => Object.keys(wave).length), [10, 10, 10, 10]);
-  assert.equal(Object.keys(all).length, 40, "duplicate rivalry ids across waves");
+test("all fifty unique sourced rivalry features are 300–500 words", () => {
+  assert.deepEqual(waves.map((wave) => Object.keys(wave).length), [10, 10, 10, 10, 10]);
+  assert.equal(Object.keys(all).length, 50, "duplicate rivalry ids across waves");
   for (const [id, paragraphs] of Object.entries(all)) {
     assert.ok(/^[a-z0-9-]+$/.test(id), id);
     assert.ok(Array.isArray(paragraphs) && paragraphs.length >= 5, id);

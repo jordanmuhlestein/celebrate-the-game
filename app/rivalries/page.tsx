@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { allVerifiedRivalries, pilotSchools, type RivalryPilot } from "@/lib/rivalries/verifiedPilots";
-import { waveFourRivalries } from "@/lib/rivalries/waveFourPairs";
+import { waveFiveRivalries } from "@/lib/rivalries/waveFivePairs";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
 import { readableTextOn } from "@/lib/schoolCardTheme";
@@ -9,7 +9,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "Rivalry Stories | Celebrate The Game",
-  description: "Two schools. Shared traditions. Explore 40 researched college-sports rivalry stories written to inspire respect for the people behind every team's colors.",
+  description: "Two schools. Shared traditions. Explore 50 researched college-sports rivalry stories written to inspire respect for the people behind every team's colors.",
 };
 
 function identity(slug: string) {
@@ -51,7 +51,7 @@ function StoryCard({ rivalry, newStory = false }: { rivalry: RivalryPilot; newSt
 }
 
 export default function RivalryStoriesPage() {
-  const newIds = new Set(waveFourRivalries.map((rivalry) => rivalry.id));
+  const newIds = new Set(waveFiveRivalries.map((rivalry) => rivalry.id));
   const olderFeatures = allVerifiedRivalries
     .filter((rivalry) => !newIds.has(rivalry.id) && getFullRivalryArticle(rivalry.id))
     .sort((a, b) => a.title.localeCompare(b.title));
@@ -82,17 +82,17 @@ export default function RivalryStoriesPage() {
         <section className={styles.section} aria-labelledby="latest-rivalries">
           <div className={styles.sectionHead}>
             <div>
-              <p className={styles.kicker}>Fresh from the archives · Wave 4</p>
+              <p className={styles.kicker}>Fresh from the archives · Wave 5</p>
               <h2 id="latest-rivalries">Ten new reasons to explore</h2>
               <p className={styles.sectionDescription}>
-                From the nation&apos;s oldest trophy discoveries to an agreement made for
-                better sportsmanship, these traditions belong to two university families.
+                From a shared remembrance at Marshall and East Carolina to a bronze rack of barbecue ribs,
+                these new stories celebrate the people and traditions on both sidelines.
               </p>
             </div>
             <span className={styles.edition}>THE NEW EDITION · 10 STORIES</span>
           </div>
           <div className={styles.grid}>
-            {waveFourRivalries.map((rivalry) => <StoryCard key={rivalry.id} rivalry={rivalry} newStory />)}
+            {waveFiveRivalries.map((rivalry) => <StoryCard key={rivalry.id} rivalry={rivalry} newStory />)}
           </div>
         </section>
 
@@ -108,7 +108,7 @@ export default function RivalryStoriesPage() {
               <p className={styles.kicker}>The growing collection</p>
               <h2 id="collection">Keep discovering</h2>
               <p className={styles.sectionDescription}>
-                The first three research waves, still ready whenever you want to meet another school.
+                The first four research waves, still ready whenever you want to meet another school.
               </p>
             </div>
           </div>

@@ -24,6 +24,21 @@ const snapshotSamples: Record<string, { Enrollment: number; UniversityType: stri
 };
 
 const schools = [
+  { slug: "louisville", name: "University of Louisville", nickname: "Cardinals", city: "Louisville", state: "KY", year: 0, conference: 1, colors: ["Cardinal Red","Black","#AD0000","#000000"], alias: "Louisville" },
+  { slug: "marshall", name: "Marshall University", nickname: "Thundering Herd", city: "Huntington", state: "WV", year: 0, conference: 7, colors: ["Marshall Web Green","Black","#00AC3E","#131716"], alias: "Marshall" },
+  { slug: "east-carolina", name: "East Carolina University", nickname: "Pirates", city: "Greenville", state: "NC", year: 0, conference: 8, colors: ["ECU Purple","ECU Gold","#592A8A","#FEC923"], alias: "ECU" },
+  { slug: "louisiana", name: "University of Louisiana at Lafayette", nickname: "Ragin' Cajuns", city: "Lafayette", state: "LA", year: 0, conference: 7, colors: ["Vermilion Red","White","#CE181E","#FFFFFF"], alias: "Louisiana" },
+  { slug: "louisiana-monroe", name: "University of Louisiana Monroe", nickname: "Warhawks", city: "Monroe", state: "LA", year: 0, conference: 7, colors: ["Warhawk Maroon","Heritage Gold","#840029","#FDB913"], alias: "ULM" },
+  { slug: "fresno-state", name: "Fresno State University", nickname: "Bulldogs", city: "Fresno", state: "CA", year: 0, conference: 5, colors: ["Cardinal Red","Fresno State Blue","#C41230","#13284C"], alias: "Fresno State" },
+  { slug: "san-jose-state-", name: "San José State University", nickname: "Spartans", city: "San José", state: "CA", year: 0, conference: 10, colors: ["SJSU Blue","SJSU Gold","#0055A2","#E5A823"], alias: "SJSU" },
+  { slug: "penn-state", name: "Pennsylvania State University", nickname: "Nittany Lions", city: "University Park", state: "PA", year: 0, conference: 3, colors: ["Nittany Navy","White Out","#001E44","#FFFFFF"], alias: "Penn State" },
+  { slug: "syracuse", name: "Syracuse University", nickname: "Orange", city: "Syracuse", state: "NY", year: 0, conference: 1, colors: ["Syracuse Orange","Syracuse Blue","#F76900","#000E54"], alias: "Syracuse" },
+  { slug: "uab", name: "University of Alabama at Birmingham", nickname: "Blazers", city: "Birmingham", state: "AL", year: 0, conference: 8, colors: ["UAB Green","UAB Gold","#1A5632","#FDB913"], alias: "UAB" },
+  { slug: "memphis", name: "University of Memphis", nickname: "Tigers", city: "Memphis", state: "TN", year: 0, conference: 8, colors: ["Memphis Blue","Memphis Gray","#00498F","#9C9EA1"], alias: "Memphis" },
+  { slug: "georgia-state", name: "Georgia State University", nickname: "Panthers", city: "Atlanta", state: "GA", year: 0, conference: 7, colors: ["Georgia State Blue","White","#0039A6","#FFFFFF"], alias: "Georgia State" },
+  { slug: "oklahoma-state", name: "Oklahoma State University", nickname: "Cowboys", city: "Stillwater", state: "OK", year: 0, conference: 2, colors: ["Orange","Black","#FE5C00","#000000"], alias: "Oklahoma State" },
+  { slug: "cincinnati", name: "University of Cincinnati", nickname: "Bearcats", city: "Cincinnati", state: "OH", year: 0, conference: 2, colors: ["UC Red","UC Black","#E00122","#000000"], alias: "Cincinnati" },
+  { slug: "arkansas", name: "University of Arkansas", nickname: "Razorbacks", city: "Fayetteville", state: "AR", year: 0, conference: 4, colors: ["Razorback Red","Apple Blossom","#9D2235","#FFFFFF"], alias: "Arkansas" },
   { slug: "ohio-state", name: "Ohio State University", nickname: "Buckeyes", city: "Columbus", state: "OH", year: 1870, conference: 3, colors: ["Scarlet", "Gray", "#BA0C2F", "#A7B1B7"], alias: "Ohio State" },
   { slug: "iowa", name: "University of Iowa", nickname: "Hawkeyes", city: "Iowa City", state: "IA", year: 1855, conference: 3, colors: ["Gold", "Black", "#FFCD00", "#000000"], alias: "Iowa" },
   { slug: "iowa-state", name: "Iowa State University", nickname: "Cyclones", city: "Ames", state: "IA", year: 1858, conference: 2, colors: ["Cardinal", "Gold", "#C8102E", "#F1BE48"], alias: "Iowa State" },
