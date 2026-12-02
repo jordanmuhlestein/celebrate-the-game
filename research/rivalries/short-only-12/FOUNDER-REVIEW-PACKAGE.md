@@ -47,6 +47,8 @@ All 12 original drafts are complete, **325–382 words each** (checked from exac
 
 If those read well, the remaining five have fully documented factual and editorial dispositions in the review ledgers.
 
+**Link repair completed:** A formerly indexed Auburn Foy–ODK traditions page returned HTTP 404 in automated QA. The Iron Bowl source ledger now cites Alabama Athletics' exact 1948/1978 chronology and Auburn Athletics' current trophy-presentation record. Historical claims were preserved, not guessed. Two other institution sites (Oklahoma State, Johns Hopkins) prohibit this automated client's requests but are independently retrievable.
+
 ## Material exceptions that remain visible
 
 - **Holy War**: University of Utah counts Brigham Young Academy games from 1896, while BYU counts its official football series starting 1922. Do not publish a single unqualified total.
@@ -70,7 +72,7 @@ If those read well, the remaining five have fully documented factual and editori
 ## Release sequence *after* founder signoff
 
 1. Finish owner-reviewed editorial edits in this 12-feature research package; resolve only essential remaining exceptions.
-2. Convert the articles into a separate **12-entry fullArticle JSON module** and import in the existing article router, with tests for **89 total full-length articles, 0 short-only holdouts and 138/138 school coverage**. Preserve existing card IDs and reciprocal school links. Do not duplicate relationships.
+2. The article manuscripts are already staged as **12 entries in `lib/rivalries/featuresShortOnly12.json`**, tested against the Markdown drafts. **After founder approval only**, import them into the article router, then verify **89 total full-length articles, 0 short-only holdouts and 138/138 school coverage**. Preserve existing card IDs and reciprocal school links. Do not duplicate relationships.
 3. Complete prior [PR #33](https://github.com/jordanmuhlestein/celebrate-the-game/pull/33) and [PR #34](https://github.com/jordanmuhlestein/celebrate-the-game/pull/34) in order. Protect main per [Issue #35](https://github.com/jordanmuhlestein/celebrate-the-game/issues/35).
 4. Run isolated read-only fixtures, mobile/desktop article/card screenshots, complete source-link checks, accessibility and contrast review, then request explicit publication approval.
 5. Only after authorization: publish through Vercel, verify live routes for all 138 schools and 89 articles.
