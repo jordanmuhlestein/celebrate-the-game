@@ -8,42 +8,42 @@
 
 | Conference in original index | Remaining school | Canonical slug | Proposed relationship dossier(s) |
 |---|---|---|---|
-| American Athletic Conference | Temple University | `temple` | [`temple-rutgers`](RESEARCH-DOSSIERS.md#temple-rutgers) |
-| American Athletic Conference | University of North Carolina at Charlotte | `charlotte` | [`charlotte-appstate`](RESEARCH-DOSSIERS.md#charlotte-appstate) |
-| American Athletic Conference | University of North Texas | `north-texas` | [`north-texas-smu`](RESEARCH-DOSSIERS.md#north-texas-smu) |
-| American Athletic Conference | University of Tulsa | `tulsa` | [`tulsa-okstate`](RESEARCH-DOSSIERS.md#tulsa-okstate) |
-| Atlantic Coast Conference | Boston College | `boston-college` | [`boston-college-notre-dame`](RESEARCH-DOSSIERS.md#boston-college-notre-dame) |
-| Atlantic Coast Conference | Wake Forest University | `wake-forest` | [`wake-ncstate`](RESEARCH-DOSSIERS.md#wake-ncstate) |
-| Big 12 Conference | Baylor University | `baylor` | [`baylor-texas-tech`](RESEARCH-DOSSIERS.md#baylor-texas-tech) |
-| Big 12 Conference | Texas Tech University | `texas-tech` | [`baylor-texas-tech`](RESEARCH-DOSSIERS.md#baylor-texas-tech) |
-| Big 12 Conference | University of Colorado | `colorado` | [`colorado-nebraska`](RESEARCH-DOSSIERS.md#colorado-nebraska) |
-| Big Ten Conference | Rutgers University | `rutgers` | [`temple-rutgers`](RESEARCH-DOSSIERS.md#temple-rutgers) |
-| Big Ten Conference | University of Maryland | `maryland` | [`maryland-west-virginia`](RESEARCH-DOSSIERS.md#maryland-west-virginia) |
-| Big Ten Conference | University of Nebraska | `nebraska` | [`colorado-nebraska`](RESEARCH-DOSSIERS.md#colorado-nebraska) |
-| Conference USA | Jacksonville State University | `jacksonville-state` | [`jaxstate-kennesaw`](RESEARCH-DOSSIERS.md#jaxstate-kennesaw) |
-| Conference USA | Kennesaw State University | `kennesaw-state` | [`jaxstate-kennesaw`](RESEARCH-DOSSIERS.md#jaxstate-kennesaw) |
-| Conference USA | Liberty University | `liberty` | [`liberty-coastal`](RESEARCH-DOSSIERS.md#liberty-coastal) |
-| Conference USA | Louisiana Tech University | `louisiana-tech` | [`latech-southernmiss`](RESEARCH-DOSSIERS.md#latech-southernmiss) |
-| Conference USA | Missouri State University | `missouri-state` | [`missouri-state-arkstate`](RESEARCH-DOSSIERS.md#missouri-state-arkstate) |
-| Conference USA | Sam Houston State University | `sam-houston-state` | [`samhouston-texasstate`](RESEARCH-DOSSIERS.md#samhouston-texasstate) |
-| Conference USA | University of Delaware | `delaware` | [`delaware-jmu`](RESEARCH-DOSSIERS.md#delaware-jmu) |
-| FBS Independent | University of Connecticut | `uconn` | [`uconn-umass`](RESEARCH-DOSSIERS.md#uconn-umass) |
-| FBS Independent | University of Notre Dame | `notre-dame` | [`boston-college-notre-dame`](RESEARCH-DOSSIERS.md#boston-college-notre-dame) |
-| Mid-American Conference | Eastern Michigan University | `eastern-michigan` | [`emu-cmu`](RESEARCH-DOSSIERS.md#emu-cmu) |
-| Mid-American Conference | Sacramento State University | `sacramento-state` | [`sacstate-ucdavis`](RESEARCH-DOSSIERS.md#sacstate-ucdavis) |
-| Mid-American Conference | University at Buffalo | `buffalo` | [`buffalo-akron`](RESEARCH-DOSSIERS.md#buffalo-akron) |
-| Mid-American Conference | University of Massachusetts Amherst | `umass` | [`uconn-umass`](RESEARCH-DOSSIERS.md#uconn-umass) |
-| Mountain West Conference | Air Force Academy | `air-force` | [`airforce-academies`](RESEARCH-DOSSIERS.md#airforce-academies) |
-| Mountain West Conference | North Dakota State University | `north-dakota-state` | [`ndsu-sdsu`](RESEARCH-DOSSIERS.md#ndsu-sdsu) |
-| Mountain West Conference | University of Hawaii at Manoa | `hawaii` | [`hawaii-wyoming`](RESEARCH-DOSSIERS.md#hawaii-wyoming) |
-| Mountain West Conference | University of New Mexico | `new-mexico` | [`newmexico-nmsu`](RESEARCH-DOSSIERS.md#newmexico-nmsu) |
-| Southeastern Conference | University of Missouri | `missouri` | [`missouri-kansas`](RESEARCH-DOSSIERS.md#missouri-kansas) |
-| Southeastern Conference | University of Tennessee | `tennessee` | [`tennessee-vandy`](RESEARCH-DOSSIERS.md#tennessee-vandy) |
-| Southeastern Conference | Vanderbilt University | `vanderbilt` | [`tennessee-vandy`](RESEARCH-DOSSIERS.md#tennessee-vandy) |
-| Sun Belt Conference | Arkansas State University | `arkansas-state` | [`missouri-state-arkstate`](RESEARCH-DOSSIERS.md#missouri-state-arkstate), [`arkstate-memphis`](RESEARCH-DOSSIERS.md#arkstate-memphis) |
-| Sun Belt Conference | Coastal Carolina University | `coastal-carolina` | [`liberty-coastal`](RESEARCH-DOSSIERS.md#liberty-coastal) |
-| Sun Belt Conference | James Madison University | `james-madison` | [`delaware-jmu`](RESEARCH-DOSSIERS.md#delaware-jmu), [`odu-jmu`](RESEARCH-DOSSIERS.md#odu-jmu) |
-| Sun Belt Conference | Old Dominion University | `old-dominion` | [`odu-jmu`](RESEARCH-DOSSIERS.md#odu-jmu) |
+| American Athletic Conference | Temple University | `temple` | [`temple-rutgers`](RESEARCH-DOSSIERS.md) |
+| American Athletic Conference | University of North Carolina at Charlotte | `charlotte` | [`charlotte-appstate`](RESEARCH-DOSSIERS.md) |
+| American Athletic Conference | University of North Texas | `north-texas` | [`north-texas-smu`](RESEARCH-DOSSIERS.md) |
+| American Athletic Conference | University of Tulsa | `tulsa` | [`tulsa-okstate`](RESEARCH-DOSSIERS.md) |
+| Atlantic Coast Conference | Boston College | `boston-college` | [`boston-college-notre-dame`](RESEARCH-DOSSIERS.md) |
+| Atlantic Coast Conference | Wake Forest University | `wake-forest` | [`wake-ncstate`](RESEARCH-DOSSIERS.md) |
+| Big 12 Conference | Baylor University | `baylor` | [`baylor-texas-tech`](RESEARCH-DOSSIERS.md) |
+| Big 12 Conference | Texas Tech University | `texas-tech` | [`baylor-texas-tech`](RESEARCH-DOSSIERS.md) |
+| Big 12 Conference | University of Colorado | `colorado` | [`colorado-nebraska`](RESEARCH-DOSSIERS.md) |
+| Big Ten Conference | Rutgers University | `rutgers` | [`temple-rutgers`](RESEARCH-DOSSIERS.md) |
+| Big Ten Conference | University of Maryland | `maryland` | [`maryland-west-virginia`](RESEARCH-DOSSIERS.md) |
+| Big Ten Conference | University of Nebraska | `nebraska` | [`colorado-nebraska`](RESEARCH-DOSSIERS.md) |
+| Conference USA | Jacksonville State University | `jacksonville-state` | [`jaxstate-kennesaw`](RESEARCH-DOSSIERS.md) |
+| Conference USA | Kennesaw State University | `kennesaw-state` | [`jaxstate-kennesaw`](RESEARCH-DOSSIERS.md) |
+| Conference USA | Liberty University | `liberty` | [`liberty-coastal`](RESEARCH-DOSSIERS.md) |
+| Conference USA | Louisiana Tech University | `louisiana-tech` | [`latech-southernmiss`](RESEARCH-DOSSIERS.md) |
+| Conference USA | Missouri State University | `missouri-state` | [`missouri-state-arkstate`](RESEARCH-DOSSIERS.md) |
+| Conference USA | Sam Houston State University | `sam-houston-state` | [`samhouston-texasstate`](RESEARCH-DOSSIERS.md) |
+| Conference USA | University of Delaware | `delaware` | [`delaware-jmu`](RESEARCH-DOSSIERS.md) |
+| FBS Independent | University of Connecticut | `uconn` | [`uconn-umass`](RESEARCH-DOSSIERS.md) |
+| FBS Independent | University of Notre Dame | `notre-dame` | [`boston-college-notre-dame`](RESEARCH-DOSSIERS.md) |
+| Mid-American Conference | Eastern Michigan University | `eastern-michigan` | [`emu-cmu`](RESEARCH-DOSSIERS.md) |
+| Mid-American Conference | Sacramento State University | `sacramento-state` | [`sacstate-ucdavis`](RESEARCH-DOSSIERS.md) |
+| Mid-American Conference | University at Buffalo | `buffalo` | [`buffalo-akron`](RESEARCH-DOSSIERS.md) |
+| Mid-American Conference | University of Massachusetts Amherst | `umass` | [`uconn-umass`](RESEARCH-DOSSIERS.md) |
+| Mountain West Conference | Air Force Academy | `air-force` | [`airforce-academies`](RESEARCH-DOSSIERS.md) |
+| Mountain West Conference | North Dakota State University | `north-dakota-state` | [`ndsu-sdsu`](RESEARCH-DOSSIERS.md) |
+| Mountain West Conference | University of Hawaii at Manoa | `hawaii` | [`hawaii-wyoming`](RESEARCH-DOSSIERS.md) |
+| Mountain West Conference | University of New Mexico | `new-mexico` | [`newmexico-nmsu`](RESEARCH-DOSSIERS.md) |
+| Southeastern Conference | University of Missouri | `missouri` | [`missouri-kansas`](RESEARCH-DOSSIERS.md) |
+| Southeastern Conference | University of Tennessee | `tennessee` | [`tennessee-vandy`](RESEARCH-DOSSIERS.md) |
+| Southeastern Conference | Vanderbilt University | `vanderbilt` | [`tennessee-vandy`](RESEARCH-DOSSIERS.md) |
+| Sun Belt Conference | Arkansas State University | `arkansas-state` | [`missouri-state-arkstate`](RESEARCH-DOSSIERS.md), [`arkstate-memphis`](RESEARCH-DOSSIERS.md) |
+| Sun Belt Conference | Coastal Carolina University | `coastal-carolina` | [`liberty-coastal`](RESEARCH-DOSSIERS.md) |
+| Sun Belt Conference | James Madison University | `james-madison` | [`delaware-jmu`](RESEARCH-DOSSIERS.md), [`odu-jmu`](RESEARCH-DOSSIERS.md) |
+| Sun Belt Conference | Old Dominion University | `old-dominion` | [`odu-jmu`](RESEARCH-DOSSIERS.md) |
 
 ## Editorial priorities
 
