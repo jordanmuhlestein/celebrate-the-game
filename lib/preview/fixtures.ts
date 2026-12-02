@@ -1,3 +1,5 @@
+import { pilotSchools } from "../rivalries/verifiedPilots";
+
 const conferences = [
   { ConferenceID: 1, ConferenceName: "Atlantic Coast Conference", ConferenceSlug: "acc", ConferenceAbbreviation: "ACC", ConferencePrimaryColor: "#0B2350", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 1953 },
   { ConferenceID: 2, ConferenceName: "Big 12 Conference", ConferenceSlug: "big-12", ConferenceAbbreviation: "Big 12", ConferencePrimaryColor: "#A71930", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 1994 },
@@ -192,9 +194,35 @@ const byuExperiences = [
   display_order: index + 2,
 }));
 
+// Every canonical school must be testable in the isolated, offline QA app.
+// For school profiles not previously represented by visual fixtures, use only
+// the existing canonical school name. Do not invent city, nickname, colors,
+// conference membership, traditions or other university facts for a screenshot.
+const additionalSchoolFixtures = Object.entries(pilotSchools)
+  .filter(([slug]) => !schools.some((school) => school.SchoolSlug === slug))
+  .map(([slug, name], index) => ({
+    SchoolID: 1000 + index,
+    SchoolSlug: slug,
+    SchoolName: name,
+    ConferenceID: null,
+    conferences: null,
+    Nickname: null,
+    City: null,
+    State: null,
+    FoundingYear: null,
+    SchoolColors: null,
+    PrimaryColor: null,
+    SecondaryColor: null,
+    SchoolWideTraditions: null,
+    CampusLandmarks: null,
+    SchoolHistory: null,
+    NotesForVisitingFans: null,
+    school_aliases: [],
+  }));
+
 export const fixtureTables = {
   conferences,
-  schools,
+  schools: [...schools, ...additionalSchoolFixtures],
   experiences: [...experiences, ...byuExperiences],
   experience_photos: [{
     photo_id: 1,
