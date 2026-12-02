@@ -37,11 +37,6 @@ export default async function SchoolPage({
     return <div>School not found.</div>;
   }
 
-  const { data: rivalries } = await supabase
-    .from("rivalries")
-    .select("*")
-    .eq("SchoolID", school.SchoolID);
-
   const { data: experiences } = await supabase
     .from("experiences")
     .select("*")
@@ -92,29 +87,6 @@ export default async function SchoolPage({
       articleHref: getFullRivalryArticle(rivalry.id) ? "/rivalries/" + rivalry.id : undefined,
     };
   });
-  const reviewedOpponents = new Set(vettedPairs.map((pair) => pair.opponentSlug));
-  const legacyOpponentIds = Array.from(new Set(
-    (rivalries ?? []).map((rivalry) => rivalry.OpponentSchoolID).filter((id) => id != null),
-  ));
-  const { data: legacyOpponents } = legacyOpponentIds.length
-    ? await supabase.from("schools")
-        .select("SchoolID, SchoolName, SchoolSlug")
-        .in("SchoolID", legacyOpponentIds)
-    : { data: [] };
-  const legacyOpponentById = new Map(
-    (legacyOpponents ?? []).map((opponent) => [String(opponent.SchoolID), opponent]),
-  );
-  const legacyRivalries = (rivalries ?? []).flatMap((row) => {
-    const opponent = legacyOpponentById.get(String(row.OpponentSchoolID));
-    if (!opponent || reviewedOpponents.has(opponent.SchoolSlug)) return [];
-    return [{
-      id: String(row.RivalryID),
-      name: row.RivalryName,
-      opponentName: opponent.SchoolName,
-      opponentSlug: opponent.SchoolSlug,
-    }];
-  });
-
   const location = [school.City, school.State].filter(Boolean).join(", ");
   const reviewedIntroductions: Record<string, string> = {
     "brigham-young": "At the foot of the Wasatch Mountains in Provo, BYU is a campus shaped by learning, faith, and generations of Cougar traditions. Its blue and white have a story that reaches far beyond game day.",
@@ -238,19 +210,6 @@ export default async function SchoolPage({
                   </section>
                 ))}
               </div>
-              {legacyRivalries.length > 0 && (
-                <section className={styles.note}>
-                  <h3>Additional Rivalry References</h3>
-                  <p>These existing rivalry listings are being researched for the new section.</p>
-                  <ul>
-                    {legacyRivalries.map((item) => (
-                      <li key={item.id}>
-                        {item.name} — <Link href={`/schools/${item.opponentSlug}`}>{item.opponentName}</Link>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-              )}
             </div>
           </details>
         )}
