@@ -1,6 +1,6 @@
 # The Holy War — BYU and Utah
 
-**Status:** Editorial candidate — not approved or published.  **Verified draft word count:** 340.
+**Status:** Founder approved for integration on December 2, 2026 — **not publicly published**; final release approval still required.  **Verified draft word count:** 340.
 
 ## Original feature article
 
@@ -29,4 +29,4 @@ Do not publish a single unqualified all-time game total or imply that religion d
 
 ## Publication instruction
 
-Do not import this draft into the live article registry or public UI before the founder reviews required flagship articles and independently audited exceptions. Preserve the existing 2-paragraph discovery card until approved.
+Founder reviewed and approved the story for integration. Keep canonical rivalry ID; do not merge or publish without separately authorized production release.
