@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { allVerifiedRivalries, pilotSchools, type RivalryPilot } from "@/lib/rivalries/verifiedPilots";
 import { waveFiveRivalries } from "@/lib/rivalries/waveFivePairs";
+import { final36RivalriesA } from "@/lib/rivalries/final36PairsA";
+import { final36RivalriesB } from "@/lib/rivalries/final36PairsB";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
 import { readableTextOn } from "@/lib/schoolCardTheme";
@@ -9,7 +11,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "Rivalry Stories | Celebrate The Game",
-  description: "Two schools. Shared traditions. Explore 50 researched college-sports rivalry stories written to inspire respect for the people behind every team's colors.",
+  description: "Explore 77 carefully researched rivalry stories connecting all 138 schools, with traditions and people worth appreciating on every side.",
 };
 
 function identity(slug: string) {
@@ -19,7 +21,7 @@ function identity(slug: string) {
     : "#234448";
   return {
     slug,
-    name: pilotSchools[slug] ?? slug,
+    name: pilotSchools[slug] ?? ({ "uc-davis": "University of California, Davis", "south-dakota-state": "South Dakota State University" } as Record<string, string>)[slug] ?? slug,
     color,
     ink: readableTextOn(color),
   };
@@ -35,7 +37,7 @@ function StoryCard({ rivalry, newStory = false }: { rivalry: RivalryPilot; newSt
             <span>{school.name}</span>
           </div>
         ))}
-        <span className={styles.ampersand} aria-hidden="true">&amp;</span>
+        <span className={styles.ampersand} aria-hidden="true">{schools.length === 3 ? "✦" : "&"}</span>
       </div>
       <div className={styles.cardBody}>
         <div className={styles.meta}>
@@ -51,12 +53,15 @@ function StoryCard({ rivalry, newStory = false }: { rivalry: RivalryPilot; newSt
 }
 
 export default function RivalryStoriesPage() {
-  const newIds = new Set(waveFiveRivalries.map((rivalry) => rivalry.id));
+  const final36Rivalries = [...final36RivalriesA, ...final36RivalriesB]
+    .sort((a, b) => a.title.localeCompare(b.title));
+  const newIds = new Set(final36Rivalries.map((rivalry) => rivalry.id));
+  const waveFiveIds = new Set(waveFiveRivalries.map((rivalry) => rivalry.id));
   const olderFeatures = allVerifiedRivalries
-    .filter((rivalry) => !newIds.has(rivalry.id) && getFullRivalryArticle(rivalry.id))
+    .filter((rivalry) => !newIds.has(rivalry.id) && !waveFiveIds.has(rivalry.id) && getFullRivalryArticle(rivalry.id))
     .sort((a, b) => a.title.localeCompare(b.title));
   const earlierSnapshots = allVerifiedRivalries.filter((rivalry) => !getFullRivalryArticle(rivalry.id));
-  const articleCount = newIds.size + olderFeatures.length;
+  const articleCount = newIds.size + waveFiveIds.size + olderFeatures.length;
 
   return (
     <main className={styles.page}>
@@ -65,7 +70,7 @@ export default function RivalryStoriesPage() {
         <div className={styles.heroContent}>
           <Link className={styles.back} href="/schools">← Explore all schools</Link>
           <p className={styles.eyebrow}>Celebrate The Game · Shared histories</p>
-          <h1>Two schools. <em>One story worth sharing.</em></h1>
+          <h1>Every school. <em>A story worth sharing.</em></h1>
           <p className={styles.heroDescription}>
             There is more than one side to every Saturday. Discover the students,
             campus communities and surprising traditions that make even the other
@@ -79,20 +84,38 @@ export default function RivalryStoriesPage() {
         </div>
       </header>
       <div className={styles.content}>
+        <section className={styles.section} aria-labelledby="complete-coverage">
+          <div className={styles.sectionHead}>
+            <div>
+              <p className={styles.kicker}>From every corner of college football</p>
+              <h2 id="complete-coverage">One rivalry for every school</h2>
+              <p className={styles.sectionDescription}>
+                Discover 27 additional stories that bring all 138 schools into the rivalry collection.
+                The Commander-in-Chief&apos;s Trophy honors three academies; a few authentic relationships
+                extend beyond our school directory.
+              </p>
+            </div>
+            <span className={styles.edition}>27 FEATURED STORIES</span>
+          </div>
+          <div className={styles.grid}>
+            {final36Rivalries.map((rivalry) => <StoryCard key={rivalry.id} rivalry={rivalry} newStory />)}
+          </div>
+        </section>
+
         <section className={styles.section} aria-labelledby="latest-rivalries">
           <div className={styles.sectionHead}>
             <div>
-              <p className={styles.kicker}>Fresh from the archives · Wave 5</p>
+              <p className={styles.kicker}>Earlier published features · Wave 5</p>
               <h2 id="latest-rivalries">Ten new reasons to explore</h2>
               <p className={styles.sectionDescription}>
                 From a shared remembrance at Marshall and East Carolina to a bronze rack of barbecue ribs,
-                these new stories celebrate the people and traditions on both sidelines.
+                these stories celebrate the people and traditions on both sidelines.
               </p>
             </div>
-            <span className={styles.edition}>THE NEW EDITION · 10 STORIES</span>
+            <span className={styles.edition}>WAVE 5 · 10 STORIES</span>
           </div>
           <div className={styles.grid}>
-            {waveFiveRivalries.map((rivalry) => <StoryCard key={rivalry.id} rivalry={rivalry} newStory />)}
+            {waveFiveRivalries.map((rivalry) => <StoryCard key={rivalry.id} rivalry={rivalry} />)}
           </div>
         </section>
 
