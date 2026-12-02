@@ -57,9 +57,11 @@ test("Air Force and NDSU official colors are coded with proper institutional and
   assert.match(data["north-dakota-state"].profile.source.href, /ndsu\.edu.*NDSU-Brand-Basics\.pdf/);
 });
 
-test("research branch is isolated; new unapproved stories are not imported into public routes", () => {
+test("founder-approved stories are now attached to canonical article routes, never deployed from this review branch", () => {
   const config = JSON.parse(read("vercel.json"));
   assert.equal(config.git.deploymentEnabled["research/ctg-rivalries-full-articles-12-2026-12-02"], false);
   const publishedArticles = read("lib/rivalries/fullArticles.ts");
-  assert.doesNotMatch(publishedArticles, /featuresShortOnly12|rivalries\/short-only-12/);
+  assert.match(publishedArticles, /import featuresShortOnly12 from/);
+  assert.match(publishedArticles, /\.\.\.featuresShortOnly12/);
+  assert.doesNotMatch(publishedArticles, /rivalries\/short-only-12/);
 });
