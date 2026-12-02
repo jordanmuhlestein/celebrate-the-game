@@ -85,7 +85,8 @@ test("Wave 5 discovery stays read-only and previous forty stories remain availab
   assert.match(directory,/waveFiveRivalries\.map/);
   assert.match(directory,/olderFeatures\.map/);
   assert.match(directory,/getFullRivalryArticle/);
-  assert.match(directory,/earlierSnapshots\.map/);
+  assert.match(directory,/restoredClassics\.map/);
+  assert.doesNotMatch(directory,/earlierSnapshots\.map/);
   assert.doesNotMatch(directory,/<Image|<img|\.insert\(|\.update\(/);
   assert.equal(JSON.parse(read("vercel.json")).git.deploymentEnabled["feature/ctg-rivalry-wave5-2026-12-01"],false);
 });
