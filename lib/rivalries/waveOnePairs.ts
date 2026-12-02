@@ -21,7 +21,7 @@ export const waveOneRivalries: readonly RivalryPilot[] = [
     backgroundNote: "The football relationship dates to 1896, but the Palmetto Bowl name was formally adopted in 2014. Earlier Big Thursday games were associated with the South Carolina State Fair.",
     sources: [
       { title: "Clemson Athletics, 2014 naming announcement", href: "https://clemsontigers.com/news/2014/11/26/clemson-usc-football-game-officially-named-the-palmetto-bowl" },
-      { title: "University of South Carolina, Carolina vs. Clemson (2023)", href: "https://sc.edu/uofsc/posts/2023/11/carolina-clemson-rivalry-for-the-ages.php" },
+      { title: "University of South Carolina, Carolina vs. Clemson (2023)", href: "https://www.sc.edu/uofsc/posts/2025/11/11-rivalry-week-guide.php" },
       { title: "Clemson Athletics, Big Thursday historical feature (2008)", href: "https://clemsontigers.com/news/2008/11/27/clemson-football-game-program-feature-big-thursday" },
     ],
   },
