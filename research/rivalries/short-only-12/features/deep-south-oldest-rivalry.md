@@ -1,6 +1,6 @@
 # The Deep South's Oldest Rivalry — Auburn and Georgia
 
-**Status:** Editorial candidate — not approved or published.  **Verified draft word count:** 341.
+**Status:** Founder approved for integration on December 2, 2026 — **not publicly published**; final release approval still required.  **Verified draft word count:** 341.
 
 ## Original feature article
 
@@ -29,4 +29,4 @@ The title Oldest Rivalry belongs to a particular regional football tradition; it
 
 ## Publication instruction
 
-Do not import this draft into the live article registry or public UI before independent audit and founder approval; preserve existing two-paragraph discovery card in the meantime.
+Founder reviewed and approved this story for integration. Preserve its existing canonical ID. Production release requires separate authorization.
