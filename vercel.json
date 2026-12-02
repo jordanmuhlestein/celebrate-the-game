@@ -16,7 +16,8 @@
       "feature/ctg-rivalry-wave4-2026-12-01": false,
       "feature/ctg-rivalry-wave5-2026-12-01": false,
       "fix/ctg-published-rivalries-audit-2026-12-01": false,
-      "feature/ctg-rivalries-all-138-integration-2026-12-01": false
+      "feature/ctg-rivalries-all-138-integration-2026-12-01": false,
+      "research/ctg-rivalries-full-articles-12-2026-12-02": false
     }
   }
 }
