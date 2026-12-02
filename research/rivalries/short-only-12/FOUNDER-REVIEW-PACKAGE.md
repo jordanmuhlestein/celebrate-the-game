@@ -1,8 +1,10 @@
 # CTG — Founder review package for all twelve short-only rivalries
 
-**Prepared December 2, 2026 · Status: READY FOR FOUNDER EDITORIAL REVIEW, NOT FOR PUBLICATION.**
+**Prepared and approved editorially December 2, 2026 · Status: FOUNDER-APPROVED TEXT, STAGED FOR TECHNICAL RELEASE REVIEW; NOT PUBLISHED.**
 
 ## Founder-approved editorial policy
+
+**Editorial decision:** The founder reviewed the flagship and representative stories and responded, “These look great. Wonderful. Go to the next step.” This constitutes approval of the narrative drafts for integration, **not permission to bypass branch protections or initiate production publication**.
 
 1. **All 12** existing short-only rivalries receive the same 300–500-word original narrative treatment as newer pieces.
 2. **Tell what is really distinctive**: source-confirmed traditions, people, universities, geography, surprising events, occasional games; never manufacture a title, annual schedule or traveling trophy.
@@ -69,12 +71,12 @@ If those read well, the remaining five have fully documented factual and editori
 - NDSU: **NDSU Green `#00583D`** and **NDSU Yellow `#FFC425`**. Darker Evergreen `#003524` is in an expanded secondary palette.
 - These codes are staged in the research-branch palette JSON with university source citations; no public site deployment.
 
-## Release sequence *after* founder signoff
+## Release sequence after editorial signoff
 
-1. Finish owner-reviewed editorial edits in this 12-feature research package; resolve only essential remaining exceptions.
-2. The article manuscripts are already staged as **12 entries in `lib/rivalries/featuresShortOnly12.json`**, tested against the Markdown drafts. **After founder approval only**, import them into the article router, then verify **89 total full-length articles, 0 short-only holdouts and 138/138 school coverage**. Preserve existing card IDs and reciprocal school links. Do not duplicate relationships.
+1. **Completed:** Founder reviewed and approved the 12 narrative drafts. Each keeps its existing canonical ID, institutional source ledger and editorial exceptions.
+2. **Implemented for release review:** All 12 JSON articles are now imported by `lib/rivalries/fullArticles.ts` on this deployment-suppressed branch; the rivalry directory features the originals. New tests verify **89 unique full-length articles, 0 short-only holdouts and 138/138 school coverage**. This is still staged, not publicly live.
 3. Complete prior [PR #33](https://github.com/jordanmuhlestein/celebrate-the-game/pull/33) and [PR #34](https://github.com/jordanmuhlestein/celebrate-the-game/pull/34) in order. Protect main per [Issue #35](https://github.com/jordanmuhlestein/celebrate-the-game/issues/35).
-4. Run isolated read-only fixtures, mobile/desktop article/card screenshots, complete source-link checks, accessibility and contrast review, then request explicit publication approval.
+4. Run isolated read-only fixtures, mobile/desktop article/card screenshots, full source-link checks, accessibility and contrast review. Any failures must be corrected on the same branch and revalidated at its latest commit before release approval.
 5. Only after authorization: publish through Vercel, verify live routes for all 138 schools and 89 articles.
 
 **No publication, production DB changes, merging, rights grants or hosted previews are authorized or performed by this research package.**
