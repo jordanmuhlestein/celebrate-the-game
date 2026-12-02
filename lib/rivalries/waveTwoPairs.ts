@@ -126,7 +126,7 @@ export const waveTwoRivalries: readonly RivalryPilot[] = [
       "The Battle for the Belt name fits the traveling trophy and the schools' Sun Belt football heritage. A later road-safety campaign even gave the word 'belt' another meaning. The story begins with two university communities creating a tradition together.",
     ],
     highlight: "Student leaders created a championship-style traveling belt in 2015, a playful nod to the Sun Belt Conference shared by the two Alabama universities.",
-    backgroundNote: "First football meeting 2012; belt introduced 2015. Troy's institutional school-color names are confirmed, but exact current digital cardinal HEX remains on verification hold.",
+    backgroundNote: "First football meeting 2012; belt introduced 2015. Troy's official university toolkit now verifies TROY Cardinal #910039 and Black #000000. The 2012 inaugural series and 2015 belt introduction are distinct dates.",
     sources: [
       { title: "South Alabama Athletics, September 2015 student-led launch", href: "https://usajaguars.com/news/2015/9/28/FB_0928150351.aspx" },
       { title: "Troy Athletics, September 2015 university release", href: "https://troytrojans.com/news/2015/9/28/FB_0928154222?path=football" },
