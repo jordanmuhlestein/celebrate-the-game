@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
 import { readableTextOn } from "@/lib/schoolCardTheme";
 import { fullRivalryArticles, getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
-import { allVerifiedRivalries, pilotSchools } from "@/lib/rivalries/verifiedPilots";
+import { allVerifiedRivalries, pilotSchools, externalRivalrySchools } from "@/lib/rivalries/verifiedPilots";
 import styles from "./page.module.css";
 
 type ArticlePageProps = { params: Promise<{ id: string }> };
@@ -36,7 +36,8 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
     const background = hex ?? "#234448";
     return {
       slug,
-      name: pilotSchools[slug] ?? slug,
+      name: pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug,
+      externalUrl: externalRivalrySchools[slug]?.url,
       background,
       foreground: readableTextOn(background),
       verified: Boolean(hex),
@@ -56,20 +57,22 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
         <p className={styles.eyebrow}>Shared histories · Rivalry stories</p>
         <h1>{rivalry.title}</h1>
         <p className={styles.deck}>
-          Two universities. Distinctive traditions. A story worth appreciating from both sides.
+          {schools.length === 3 ? "Three academies. Distinctive traditions. One trophy shared by all." : "Two universities. Distinctive traditions. A story worth appreciating from both sides."}
         </p>
         <p className={styles.sport}>
           {rivalry.sport} · {rivalry.status === "Historic" ? "Historic relationship" : rivalry.status === "Intermittent" ? "Intermittent meetings" : "Continuing tradition"}
         </p>
       </header>
-      <div className={styles.schoolBanner} aria-label="Universities in this rivalry">
-        {schools.map((school) => (
-          <Link
-            key={school.slug}
-            href={"/schools/" + school.slug}
-            className={styles.schoolPanel}
-            style={{ backgroundColor: school.background, color: school.foreground }}
-          >
+      <div className={`${styles.schoolBanner} ${schools.length === 3 ? styles.threeSchoolBanner : ""}`} aria-label="Universities in this rivalry">
+        {schools.map((school) => school.externalUrl ? (
+          <a key={school.slug} href={school.externalUrl} target="_blank" rel="noopener noreferrer"
+            className={styles.schoolPanel} style={{ backgroundColor: school.background, color: school.foreground }}>
+            <span className={styles.panelLabel}>{school.name}</span>
+            <span className={styles.panelHint}>Visit athletics website (external)</span>
+          </a>
+        ) : (
+          <Link key={school.slug} href={"/schools/" + school.slug}
+            className={styles.schoolPanel} style={{ backgroundColor: school.background, color: school.foreground }}>
             <span className={styles.panelLabel}>{school.name}</span>
             <span className={styles.panelHint}>Explore this school</span>
           </Link>
@@ -96,7 +99,11 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
         <p>Cheer for your team. Respect your opponent. Celebrate the game.</p>
         <Link href="/rivalries" className={styles.indexLink}>Explore more rivalry stories</Link>
         <div className={styles.backLinks}>
-          {schools.map((school) => (
+          {schools.map((school) => school.externalUrl ? (
+            <a key={school.slug} href={school.externalUrl} target="_blank" rel="noopener noreferrer">
+              Explore {school.name} (external)
+            </a>
+          ) : (
             <Link key={school.slug} href={"/schools/" + school.slug}>
               Explore {school.name}
             </Link>
