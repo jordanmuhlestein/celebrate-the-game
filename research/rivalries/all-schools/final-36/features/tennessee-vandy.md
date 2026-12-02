@@ -11,7 +11,7 @@ Their campuses in Knoxville and Nashville have distinct traditions and academic 
 
 Tennessee has two university communities whose football traditions belong to very different settings. The Volunteers gather around the University of Tennessee in Knoxville; Vanderbilt's Commodores represent a campus in Nashville. Their annual meeting has connected the two for generations.
 The schools first played football in 1892, according to Tennessee's opponent history. The relationship became a familiar postwar appointment, giving students and alumni a date on the calendar that could continue while both institutions changed around it.
-The precise start of the long annual streak needs careful documentation. Some retrospectives describe consecutive meetings from 1945, others from 1946. Those accounts may be counting the same sequence differently, and the full season record should resolve it before a definitive number is published.
+The annual appointment began in 1945, after the two schools did not meet in the 1943 and 1944 seasons. Tennessee's university athletics department expressly confirms the every-year-since-1945 run, and its historical series list includes that December 1945 game. Students now inherit a tradition that resumed in the first football season after the end of World War II.
 Regardless of that statistical detail, a rivalry running across so many autumns becomes part of family history. People who attended games as children later return with children of their own, often to a campus they have loved since their student years.
 Knoxville has its own Volunteer traditions and a university setting near the Tennessee River. Nashville offers another academic and cultural environment, and Vanderbilt's students have a distinctive experience of their city and campus.
 The schools met again in November 2026. The game gives both communities another opportunity to welcome visitors, introduce alumni to old friends and hear the school music they know by heart.
@@ -20,7 +20,8 @@ Tennessee and Vanderbilt can disagree intensely about a football game while shar
 
 ## Source and history caveats
 
-**Factual and editorial hold:** Institutional summaries differ about a 1945 vs 1946 annual streak start; NCAA-vacated results also complicate all-time records.
+**Independent review resolution (December 1, 2026):** Tennessee's Nov. 25, 2026 preview explicitly says the teams have played every year since **1945**; its detailed historic series lists 1945, 1946 and every subsequent year to 2026, while 1943–44 have no listed games. Earlier draft's 1945-versus-1946 hold is resolved as 1945 using direct university evidence. All-time win totals differ between on-field and NCAA-vacated records; don't blend them. Other sentences still require final audit.
 **Primary-source trail:** [Institutional source 1](https://utsports.com/news/2026/11/25/football-fb-preview-5-vols-travel-to-nashville-for-in-state-clash-vs-vanderbilt) · [Institutional source 2](https://utsports.com/sports/football/opponent-history/vanderbilt-university/80)
 
-**Full feature word count:** 309
+**Full feature word count:** Recalculate after final editorial revision
+**Additional primary sources:** [Tennessee 2026 rivalry preview](https://utsports.com/news/2026/11/25/football-fb-preview-5-vols-travel-to-nashville-for-in-state-clash-vs-vanderbilt) · [Tennessee historical series ledger](https://utsports.com/sports/2017/6/15/genrel-111901aaa-html) · [Tennessee 2025 postgame notes confirming 1945](https://utsports.com/news/2025/11/29/football-postgame-notes-18-18-19-tennessee-24-12-12-14-vanderbilt-45)
