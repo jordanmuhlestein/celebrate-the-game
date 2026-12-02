@@ -48,3 +48,12 @@
 @media(max-width:900px){.snapshotGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.edition{display:none}}
 @media(max-width:670px){.hero{min-height:auto;padding:34px 22px 45px}.eyebrow{margin-top:45px}.heroOrnament{right:-390px}.heroStats{gap:12px}.statDot{display:none}.heroStats span:not(.statDot){width:100%}.grid,.snapshotGrid{grid-template-columns:1fr}.teams{min-height:103px}.team{padding:17px 18px}.team span{font-size:.89rem}.cardBody{padding:21px 21px 24px}.messageBand{gap:10px;padding:23px 14px}.star{display:none}.section{margin-bottom:52px}.content{padding:32px 17px}.snapshotSection{padding:26px 17px}}
 @media(prefers-reduced-motion:reduce){.storyCard{transition:none}.storyCard:hover{transform:none}}
+
+/* A three-school trophy needs three equal visual identities, not a forced pair. */
+.threeTeams { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.threeTeams .team { padding-inline: 12px; }
+@media (max-width: 600px) {
+  .threeTeams { grid-template-columns: minmax(0,1fr); }
+  .threeTeams .team { min-height: 72px; }
+  .threeTeams .team + .team { border-left: 0; border-top: 3px solid #fffdf7; }
+}

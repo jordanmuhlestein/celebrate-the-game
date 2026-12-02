@@ -192,9 +192,74 @@ const byuExperiences = [
   display_order: index + 2,
 }));
 
+const additionalSchoolNames: Readonly<Record<string, string>> = {
+  "utah-state": "Utah State University",
+  "boise-state": "Boise State University",
+  "wyoming": "University of Wyoming",
+  "san-diego-state": "San Diego State University",
+  "colorado-state": "Colorado State University",
+  "georgia-institute-of-technology": "Georgia Institute of Technology",
+  "temple": "Temple University",
+  "charlotte": "University of North Carolina at Charlotte",
+  "north-texas": "University of North Texas",
+  "wake-forest": "Wake Forest University",
+  "texas-tech": "Texas Tech University",
+  "colorado": "University of Colorado Boulder",
+  "rutgers": "Rutgers University",
+  "maryland": "University of Maryland",
+  "nebraska": "University of Nebraska–Lincoln",
+  "jacksonville-state": "Jacksonville State University",
+  "kennesaw-state": "Kennesaw State University",
+  "liberty": "Liberty University",
+  "louisiana-tech": "Louisiana Tech University",
+  "missouri-state": "Missouri State University",
+  "sam-houston-state": "Sam Houston State University",
+  "delaware": "University of Delaware",
+  "uconn": "University of Connecticut",
+  "notre-dame": "University of Notre Dame",
+  "eastern-michigan": "Eastern Michigan University",
+  "sacramento-state": "Sacramento State University",
+  "buffalo": "University at Buffalo",
+  "umass": "University of Massachusetts Amherst",
+  "air-force": "United States Air Force Academy",
+  "north-dakota-state": "North Dakota State University",
+  "hawaii": "University of Hawai‘i at Mānoa",
+  "new-mexico": "University of New Mexico",
+  "arkansas-state": "Arkansas State University",
+  "coastal-carolina": "Coastal Carolina University",
+  "james-madison": "James Madison University",
+  "old-dominion": "Old Dominion University",
+};
+
+// Every canonical school must be testable in the isolated, offline QA app.
+// For school profiles not previously represented by visual fixtures, use only
+// the existing canonical school name. Do not invent city, nickname, colors,
+// conference membership, traditions or other university facts for a screenshot.
+const additionalSchoolFixtures = Object.entries(additionalSchoolNames)
+  .filter(([slug]) => !schools.some((school) => school.SchoolSlug === slug))
+  .map(([slug, name], index) => ({
+    SchoolID: 1000 + index,
+    SchoolSlug: slug,
+    SchoolName: name,
+    ConferenceID: null,
+    conferences: null,
+    Nickname: null,
+    City: null,
+    State: null,
+    FoundingYear: null,
+    SchoolColors: null,
+    PrimaryColor: null,
+    SecondaryColor: null,
+    SchoolWideTraditions: null,
+    CampusLandmarks: null,
+    SchoolHistory: null,
+    NotesForVisitingFans: null,
+    school_aliases: [],
+  }));
+
 export const fixtureTables = {
   conferences,
-  schools,
+  schools: [...schools, ...additionalSchoolFixtures],
   experiences: [...experiences, ...byuExperiences],
   experience_photos: [{
     photo_id: 1,

@@ -30,3 +30,10 @@
 
 .indexLink { display: inline-block; margin-top: 10px; color: #24594c; font-weight: 750; text-decoration: underline; text-underline-offset: 4px; }
 .indexLink:focus-visible { outline: 3px solid #b78a3b; outline-offset: 4px; }
+
+/* The Commander-in-Chief's Trophy belongs equally to three academies. */
+.threeSchoolBanner { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 600px) {
+  .threeSchoolBanner { grid-template-columns: minmax(0, 1fr); }
+  .threeSchoolBanner .schoolPanel + .schoolPanel { border-left: 0; border-top: 3px solid #fffdf8; }
+}

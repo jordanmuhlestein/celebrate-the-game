@@ -2,7 +2,7 @@ name: Validate site
 
 on:
   pull_request:
-    branches: [main]
+    branches: [main, "fix/ctg-published-rivalries-audit-2026-12-01"]
   push:
     branches: [main]
 

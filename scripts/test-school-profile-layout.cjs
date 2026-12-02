@@ -59,15 +59,15 @@ test("rival cards only render source-reviewed dossiers, with canonical opponent 
 });
 
 test("rivalry top color bars name both schools with contrast-safe text and a linked opponent", () => {
-  const start = rivalries.indexOf('<div className={styles.identityArtwork}');
+  const start = rivalries.indexOf("role=\"group\"");
   const end = rivalries.indexOf('<div className={styles.cardBody}', start);
   const artwork = rivalries.slice(start, end);
   assert.ok(start >= 0 && end > start);
   assert.match(artwork, /card\.sourceSchoolName/);
-  assert.match(artwork, /card\.opponentName/);
+  assert.match(artwork, /opponent\.name/);
   assert.doesNotMatch(artwork, /card\.sourceColorName|card\.opponentColorName|styles\.colorLabel|<small/);
   assert.match(artwork, /readableTextOn\(/);
-  assert.match(artwork, /href=\{`\/schools\/\$\{card\.opponentSlug\}`\}/);
+  assert.match(artwork, /href=\{`\/schools\/\$\{opponent\.slug\}`\}/);
 });
 
 test("unverified rival color swatches fall back instead of being asserted as official", () => {
@@ -77,7 +77,7 @@ test("unverified rival color swatches fall back instead of being asserted as off
 
 test("only vetted rivalry stories are displayed; old unreviewed leads stay unpublished", () => {
   assert.match(page, /getPilotRivalriesForSchool\(slug\)/);
-  assert.match(page, /independent editorial registry/);
+  assert.match(page, /getFullRivalryArticle\(rivalry\.id\)/);
   assert.doesNotMatch(page, /Additional Rivalry References|legacyRivalries/);
   assert.doesNotMatch(page, /\.from\("rivalries"\)/);
 });

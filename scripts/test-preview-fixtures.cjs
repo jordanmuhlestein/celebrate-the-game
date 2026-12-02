@@ -96,3 +96,17 @@ test("fixture photo lookups can filter by related Experience IDs without network
     .in("experience_id", [99999]);
   assert.equal(notFound.length, 0);
 });
+
+
+test("all 138 canonical school profiles resolve in isolated fixture mode without invented facts", async () => {
+  const { fixtureTables } = loadTypeScript("lib/preview/fixtures.ts");
+  const schools = fixtureTables.schools;
+  assert.equal(schools.length, 138);
+  assert.equal(new Set(schools.map((school) => school.SchoolSlug)).size, 138);
+  for (const slug of ["temple", "air-force", "north-dakota-state", "sacramento-state", "wake-forest", "utah-state"]) {
+    const found = schools.find((school) => school.SchoolSlug === slug);
+    assert.ok(found, `Missing school fixture ${slug}`);
+    assert.equal(found.PrimaryColor, null, `Do not invent official color swatches for ${slug}`);
+    assert.equal(found.conferences, null, `Do not invent conference membership for ${slug}`);
+  }
+});

@@ -49,3 +49,12 @@
 .libraryLink { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.7rem; font-weight: 800; color: #1B5E20; text-decoration: underline; text-underline-offset: 4px; }
 .libraryLink:hover { color: #14451C; }
 .libraryLink:focus-visible { outline: 3px solid #BC995C; outline-offset: 4px; }
+
+/* Honor Air Force, Army and Navy equally in the three-academy competition. */
+.multiParticipantArtwork .schoolColorBlock { padding-inline: 12px; }
+.multiParticipantArtwork .schoolLabel { font-size: clamp(.75rem, 1vw, .95rem); }
+@media (max-width: 640px) {
+  .multiParticipantArtwork { height: auto; flex-direction: column; }
+  .multiParticipantArtwork .schoolColorBlock { flex: none; min-height: 66px; padding: 10px 14px; }
+  .multiParticipantArtwork .schoolColorBlock + .schoolColorBlock { border-left: 0; border-top: 3px solid #fffdf8; }
+}

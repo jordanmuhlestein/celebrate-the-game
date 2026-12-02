@@ -11,6 +11,7 @@ export type RivalryCard = {
   sourceSchoolName: string;
   opponentName: string;
   opponentSlug: string;
+  opponents: readonly { slug: string; name: string; externalUrl?: string; color: string | null }[];
   sourceSchoolColor: string | null;
   sourceColorName: string | null;
   opponentSchoolColor: string | null;
@@ -24,20 +25,30 @@ export type RivalryCard = {
 
 function RivalryCardView({ card }: { card: RivalryCard }) {
   const sourceColor = card.sourceSchoolColor ?? "#234448";
-  const opponentColor = card.opponentSchoolColor ?? "#d5a14a";
 
   return (
     <article className={styles.card}>
-      <div className={styles.identityArtwork} role="group" aria-label="Schools represented in this rivalry">
+      <div className={`${styles.identityArtwork} ${card.opponents.length > 1 ? styles.multiParticipantArtwork : ""}`} role="group" aria-label="Schools represented in this rivalry">
         <div className={styles.schoolColorBlock} style={{ backgroundColor: sourceColor, color: readableTextOn(sourceColor) }}>
           <span className={styles.schoolLabel}>{card.sourceSchoolName}</span>
         </div>
-        <div className={styles.schoolColorBlock} style={{ backgroundColor: opponentColor, color: readableTextOn(opponentColor) }}>
-          <Link className={`${styles.schoolLabel} ${styles.schoolLink}`} href={`/schools/${card.opponentSlug}`}>
-            {card.opponentName}
-          </Link>
-        </div>
-        <span className={styles.junction} aria-hidden="true">&amp;</span>
+        {card.opponents.map((opponent) => {
+          const color = opponent.color ?? "#234448";
+          return (
+            <div key={opponent.slug} className={styles.schoolColorBlock} style={{ backgroundColor: color, color: readableTextOn(color) }}>
+              {opponent.externalUrl ? (
+                <a className={`${styles.schoolLabel} ${styles.schoolLink}`} href={opponent.externalUrl} target="_blank" rel="noopener noreferrer">
+                  {opponent.name} (external)
+                </a>
+              ) : (
+                <Link className={`${styles.schoolLabel} ${styles.schoolLink}`} href={`/schools/${opponent.slug}`}>
+                  {opponent.name}
+                </Link>
+              )}
+            </div>
+          );
+        })}
+        {card.opponents.length === 1 && <span className={styles.junction} aria-hidden="true">&amp;</span>}
       </div>
       <div className={styles.cardBody}>
         <p className={styles.sport}>
@@ -53,9 +64,25 @@ function RivalryCardView({ card }: { card: RivalryCard }) {
             Read the full rivalry story <span aria-hidden="true">→</span>
           </Link>
         )}
-        <Link className={styles.link} href={`/schools/${card.opponentSlug}`}>
-          Get to know {card.opponentName} <span aria-hidden="true">→</span>
-        </Link>
+        {card.opponents.length === 1 && !card.opponents[0].externalUrl ? (
+          <Link className={styles.link} href={`/schools/${card.opponentSlug}`}>
+            Get to know {card.opponentName} <span aria-hidden="true">→</span>
+          </Link>
+        ) : (
+          <p className={styles.link}>
+            Explore the other universities:{" "}
+            {card.opponents.map((opponent, index) => (
+              <span key={opponent.slug}>
+                {index > 0 ? " · " : ""}
+                {opponent.externalUrl ? (
+                  <a href={opponent.externalUrl} target="_blank" rel="noopener noreferrer">{opponent.name} (athletics site)</a>
+                ) : (
+                  <Link href={"/schools/" + opponent.slug}>{opponent.name}</Link>
+                )}
+              </span>
+            ))}
+          </p>
+        )}
         <details className={styles.sources}>
           <summary>Sources &amp; historical notes</summary>
           {card.backgroundNote && <p>{card.backgroundNote}</p>}
