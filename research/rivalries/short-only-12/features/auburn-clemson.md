@@ -1,6 +1,6 @@
 # Auburn and Clemson — Two Tiger Traditions
 
-**Status:** Editorial candidate — not approved or published.  **Verified draft word count:** 361.
+**Status:** Founder approved for integration on December 2, 2026 — **not publicly published**; final release approval still required.  **Verified draft word count:** 361.
 
 ## Original feature article
 
@@ -32,4 +32,4 @@ Do not claim present annual games; Heisman coached both but at different times, 
 
 ## Publication instruction
 
-Keep this draft on the research branch pending independent fact-check, founder review and explicit authorization. The existing short rivalry card remains the public presentation.
+Story approved for integration after source-led second pass. Production deployment and public release require separate founder authorization.
