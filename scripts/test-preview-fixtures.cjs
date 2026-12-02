@@ -10,7 +10,15 @@ function loadTypeScript(path, env = {}) {
   const code = ts.transpileModule(readFileSync(resolve(__dirname, "..", path), "utf8"), {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
   }).outputText;
-  const load = (name) => name === "./fixtures" ? loadTypeScript("lib/preview/fixtures.ts") : require(name);
+  const load = (name) => {
+    if (name === "./fixtures") return loadTypeScript("lib/preview/fixtures.ts");
+    if (name === "./byuPilots") return loadTypeScript("lib/experiences/byuPilots.ts");
+    if (name === "./southCarolinaPilots") return loadTypeScript("lib/experiences/southCarolinaPilots.ts");
+    if (name === "./tennesseePilots") return loadTypeScript("lib/experiences/tennesseePilots.ts");
+    if (name === "./texasPilots") return loadTypeScript("lib/experiences/texasPilots.ts");
+    if (name === "./vanderbiltPilots") return loadTypeScript("lib/experiences/vanderbiltPilots.ts");
+    return require(name);
+  };
   new Function("exports", "require", "process", code)(exports, load, { env });
   return exports;
 }
@@ -68,6 +76,132 @@ test("BYU pilot pages resolve from read-only preview fixtures", async () => {
   assert.ok(experiences.every((experience) => experience.schools.SchoolSlug === "brigham-young"));
 });
 
+test("South Carolina drafts are fixture-only, photo-free and uniquely routed", async () => {
+  const { fixtureTables } = loadTypeScript("lib/preview/fixtures.ts");
+  const { southCarolinaExperiencePilots } = loadTypeScript("lib/experiences/southCarolinaPilots.ts");
+  const { getExperiencePilot } = loadTypeScript("lib/experiences/experiencePilots.ts");
+  const { data: school } = supabaseFixtureClient().from("schools").select()
+    .eq("SchoolSlug", "south-carolina").single();
+  assert.ok(school);
+
+  const rows = fixtureTables.experiences.filter((experience) => experience.school_id === school.SchoolID);
+  const slugs = Object.keys(southCarolinaExperiencePilots);
+  assert.deepEqual(rows.map((experience) => experience.experience_slug), slugs);
+  assert.equal(new Set(slugs).size, 3);
+
+  for (const slug of slugs) {
+    const pilot = southCarolinaExperiencePilots[slug];
+    const row = rows.find((experience) => experience.experience_slug === slug);
+    const story = [pilot.opening, ...pilot.chapters.map((chapter) => chapter.text), pilot.closing].join(" ");
+    const wordCount = story.match(/\b[\w’'-]+\b/g).length;
+    assert.ok(row, `Missing fixture row for ${slug}`);
+    assert.equal(row.schools.SchoolSlug, "south-carolina");
+    assert.equal(pilot.photos.length, 0);
+    assert.ok(pilot.chapters.every((chapter) => chapter.photoIndex === undefined));
+    assert.ok(wordCount >= 300 && wordCount <= 500, `${slug} has ${wordCount} words`);
+    assert.ok(pilot.sources.every((source) => source.url.startsWith("https://")));
+    assert.deepEqual(getExperiencePilot("south-carolina", slug, true), pilot);
+    assert.equal(getExperiencePilot("south-carolina", slug, false), undefined);
+  }
+
+  const { byuExperiencePilots } = loadTypeScript("lib/experiences/byuPilots.ts");
+  assert.deepEqual(getExperiencePilot("brigham-young", "cougar-walk", false), byuExperiencePilots["cougar-walk"]);
+});
+
+test("Tennessee drafts are fixture-only, photo-free and uniquely routed", async () => {
+  const { fixtureTables } = loadTypeScript("lib/preview/fixtures.ts");
+  const { tennesseeExperiencePilots } = loadTypeScript("lib/experiences/tennesseePilots.ts");
+  const { getExperiencePilot } = loadTypeScript("lib/experiences/experiencePilots.ts");
+  const { data: school } = supabaseFixtureClient().from("schools").select()
+    .eq("SchoolSlug", "tennessee").single();
+  assert.ok(school);
+
+  const rows = fixtureTables.experiences.filter((experience) => experience.school_id === school.SchoolID);
+  const slugs = Object.keys(tennesseeExperiencePilots);
+  assert.deepEqual(rows.map((experience) => experience.experience_slug), slugs);
+  assert.equal(new Set(slugs).size, 3);
+
+  for (const slug of slugs) {
+    const pilot = tennesseeExperiencePilots[slug];
+    const row = rows.find((experience) => experience.experience_slug === slug);
+    const story = [pilot.opening, ...pilot.chapters.map((chapter) => chapter.text), pilot.closing].join(" ");
+    const wordCount = story.match(/\b[\w’'-]+\b/g).length;
+    assert.ok(row, `Missing fixture row for ${slug}`);
+    assert.equal(fixtureTables.experiences.filter((experience) => experience.experience_slug === slug).length, 1);
+    assert.equal(row.schools.SchoolSlug, "tennessee");
+    assert.equal(pilot.photos.length, 0);
+    assert.ok(pilot.chapters.every((chapter) => chapter.photoIndex === undefined));
+    assert.ok(wordCount >= 300 && wordCount <= 500, `${slug} has ${wordCount} words`);
+    assert.ok(pilot.sources.every((source) => source.url.startsWith("https://")));
+    assert.deepEqual(getExperiencePilot("tennessee", slug, true), pilot);
+    assert.equal(getExperiencePilot("tennessee", slug, false), undefined);
+  }
+});
+
+test("Texas drafts are fixture-only, photo-free and uniquely routed", async () => {
+  const { fixtureTables } = loadTypeScript("lib/preview/fixtures.ts");
+  const { texasExperiencePilots } = loadTypeScript("lib/experiences/texasPilots.ts");
+  const { getExperiencePilot } = loadTypeScript("lib/experiences/experiencePilots.ts");
+  const { data: school } = supabaseFixtureClient().from("schools").select()
+    .eq("SchoolSlug", "texas").single();
+  assert.ok(school);
+
+  const rows = fixtureTables.experiences.filter((experience) => experience.school_id === school.SchoolID);
+  const slugs = Object.keys(texasExperiencePilots);
+  assert.deepEqual(rows.map((experience) => experience.experience_slug), slugs);
+  assert.equal(new Set(slugs).size, 3);
+
+  for (const slug of slugs) {
+    const pilot = texasExperiencePilots[slug];
+    const row = rows.find((experience) => experience.experience_slug === slug);
+    const story = [pilot.opening, ...pilot.chapters.map((chapter) => chapter.text), pilot.closing].join(" ");
+    const wordCount = story.match(/\b[\w’'-]+\b/g).length;
+    assert.ok(row, `Missing fixture row for ${slug}`);
+    assert.equal(fixtureTables.experiences.filter((experience) => experience.experience_slug === slug).length, 1);
+    assert.equal(row.schools.SchoolSlug, "texas");
+    assert.equal(pilot.photos.length, 0);
+    assert.ok(pilot.chapters.every((chapter) => chapter.photoIndex === undefined));
+    assert.ok(wordCount >= 300 && wordCount <= 500, `${slug} has ${wordCount} words`);
+    assert.ok(pilot.sources.every((source) => source.url.startsWith("https://")));
+    assert.deepEqual(getExperiencePilot("texas", slug, true), pilot);
+    assert.equal(getExperiencePilot("texas", slug, false), undefined);
+  }
+});
+
+test("Vanderbilt drafts are fixture-only, photo-free and uniquely routed", async () => {
+  const { fixtureTables } = loadTypeScript("lib/preview/fixtures.ts");
+  const { vanderbiltExperiencePilots } = loadTypeScript("lib/experiences/vanderbiltPilots.ts");
+  const { getExperiencePilot } = loadTypeScript("lib/experiences/experiencePilots.ts");
+  const { data: school } = supabaseFixtureClient().from("schools").select()
+    .eq("SchoolSlug", "vanderbilt").single();
+  assert.ok(school);
+
+  const rows = fixtureTables.experiences.filter((experience) => experience.school_id === school.SchoolID);
+  const slugs = Object.keys(vanderbiltExperiencePilots);
+  assert.deepEqual(rows.map((experience) => experience.experience_slug), slugs);
+  assert.equal(new Set(slugs).size, 3);
+
+  for (const slug of slugs) {
+    const pilot = vanderbiltExperiencePilots[slug];
+    const row = rows.find((experience) => experience.experience_slug === slug);
+    const story = [pilot.opening, ...pilot.chapters.map((chapter) => chapter.text), pilot.closing].join(" ");
+    const wordCount = story.match(/\b[\w’'-]+\b/g).length;
+    assert.ok(row, `Missing fixture row for ${slug}`);
+    assert.equal(fixtureTables.experiences.filter((experience) => experience.experience_slug === slug).length, 1);
+    assert.equal(row.schools.SchoolSlug, "vanderbilt");
+    assert.equal(pilot.photos.length, 0);
+    assert.ok(pilot.chapters.every((chapter) => chapter.photoIndex === undefined));
+    assert.ok(wordCount >= 300 && wordCount <= 500, `${slug} has ${wordCount} words`);
+    assert.ok(pilot.sources.length >= 2, `${slug} needs corroborating source records`);
+    assert.ok(pilot.sources.every((source) => source.url.startsWith("https://")));
+    assert.deepEqual(getExperiencePilot("vanderbilt", slug, true), pilot);
+    assert.equal(getExperiencePilot("vanderbilt", slug, false), undefined);
+  }
+});
+
+function supabaseFixtureClient() {
+  return loadTypeScript("lib/preview/fixture-client.ts").supabase;
+}
 
 test("Experience photo covers prefer featured photos and support future uploads", async () => {
   const { experiencePhotoCovers } = loadTypeScript("lib/experiences/experiencePhotoCovers.ts");

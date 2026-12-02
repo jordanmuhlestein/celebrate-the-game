@@ -43,15 +43,13 @@ export default function SchoolExperienceDiscovery({
             <Link
               key={experience.experience_id}
               href={`/experiences/${experience.experience_slug}`}
-              className={styles.card}
+              className={`${styles.card} ${photoSrc ? "" : styles.cardTextOnly}`}
             >
-              <div className={styles.image}>
-                {photoSrc ? (
+              {photoSrc && (
+                <div className={styles.image}>
                   <Image src={photoSrc} alt="" fill unoptimized sizes="(max-width: 640px) 100vw, (max-width: 1040px) 50vw, 33vw" />
-                ) : (
-                  <span className={styles.placeholder}>A tradition worth discovering</span>
-                )}
-              </div>
+                </div>
+              )}
               <div className={styles.copy}>
                 <span>{experience.experience_type || "Campus tradition"}</span>
                 <h3>{experience.experience_name}</h3>

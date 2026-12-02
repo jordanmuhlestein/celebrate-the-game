@@ -13,7 +13,7 @@ export type ExperiencePhoto = {
 export type ExperienceChapter = {
   heading: string;
   text: string;
-  photoIndex: number;
+  photoIndex?: number;
 };
 
 export type ExperienceVisit = {
@@ -26,9 +26,16 @@ export type ExperienceVisit = {
   note: string;
 };
 
+export type ExperienceSource = {
+  label: string;
+  url: string;
+  supports?: string;
+  accessed?: string;
+};
+
 export type EditorialExperience = {
   visit: ExperienceVisit;
-  sources: { label: string; url: string }[];
+  sources: ExperienceSource[];
   eyebrow: string;
   headline: string;
   standfirst: string;

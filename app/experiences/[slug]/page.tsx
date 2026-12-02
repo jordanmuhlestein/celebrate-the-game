@@ -3,7 +3,8 @@ import Image from "next/image";
 import { supabase } from "@/lib/supabase";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
 import ExperienceGallery from "@/components/experiences/ExperienceGallery";
-import { byuExperiencePilots, type ExperiencePhoto } from "@/lib/experiences/byuPilots";
+import { type ExperiencePhoto } from "@/lib/experiences/byuPilots";
+import { getExperiencePilot } from "@/lib/experiences/experiencePilots";
 import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
 import styles from "./ExperiencePage.module.css";
 
@@ -42,8 +43,8 @@ export default async function ExperiencePage({
     : { data: [] };
   const relatedPhotoCovers = experiencePhotoCovers(relatedPhotoRecords);
 
-  const pilot = school?.SchoolSlug === "brigham-young" ? byuExperiencePilots[slug] : undefined;
-  const photos: ExperiencePhoto[] = pilot?.photos ?? (databasePhotos ?? []).map((p) => ({
+  const pilot = getExperiencePilot(school?.SchoolSlug, slug);
+  const photos: ExperiencePhoto[] = pilot?.photos.length ? pilot.photos : (databasePhotos ?? []).map((p) => ({
     id: String(p.photo_id),
     src: p.photo_url,
     thumb: p.photo_url,
@@ -109,23 +110,33 @@ export default async function ExperiencePage({
           {pilot ? (
             <div className={styles.chapters}>
               {pilot.chapters.map((chapter, index) => {
-                const photo = pilot.photos[chapter.photoIndex];
+                const photo = chapter.photoIndex === undefined
+                  ? undefined
+                  : pilot.photos[chapter.photoIndex];
+                if (chapter.photoIndex !== undefined && !photo) {
+                  throw new Error(`Missing photo for experience chapter: ${chapter.heading}`);
+                }
                 return (
-                  <article className={styles.chapter} key={`${chapter.heading}-${index}`}>
-                    <div className={styles.chapterImage}>
-                      <Image
-                        src={photo.src}
-                        alt={photo.alt}
-                        fill
-                        sizes="(max-width: 850px) 100vw, 55vw"
-                        unoptimized
-                      />
-                    </div>
+                  <article
+                    className={`${styles.chapter} ${photo ? "" : styles.chapterTextOnly}`}
+                    key={`${chapter.heading}-${index}`}
+                  >
+                    {photo && (
+                      <div className={styles.chapterImage}>
+                        <Image
+                          src={photo.src}
+                          alt={photo.alt}
+                          fill
+                          sizes="(max-width: 850px) 100vw, 55vw"
+                          unoptimized
+                        />
+                      </div>
+                    )}
                     <div className={styles.chapterCopy}>
                       <span className={styles.chapterNumber}>{String(index + 1).padStart(2, "0")}</span>
                       <h3>{chapter.heading}</h3>
                       <p>{chapter.text}</p>
-                      <small>{photo.caption}</small>
+                      {photo && <small>{photo.caption}</small>}
                     </div>
                   </article>
                 );
@@ -143,6 +154,8 @@ export default async function ExperiencePage({
                 {pilot.sources.map((source) => (
                   <li key={source.url}>
                     <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a>
+                    {source.supports && <span>{source.supports}</span>}
+                    {source.accessed && <time dateTime={source.accessed}>Accessed {source.accessed}</time>}
                   </li>
                 ))}
               </ul>
@@ -160,7 +173,11 @@ export default async function ExperiencePage({
           <div>
             <p className={styles.sectionEyebrow}>For those who can be there</p>
             <h2>Plan your visit</h2>
-            <p>Not able to make it in person? We hope the story and photographs brought a little of this tradition to you.</p>
+            <p>
+              {photos.length > 0
+                ? "Not able to make it in person? We hope the story and photographs bring a little of this tradition to you."
+                : "Not able to make it in person? We hope this story brings a little of this tradition to you."}
+            </p>
           </div>
           <div className={styles.visitDetails}>
             {(pilot?.visit.when || experience.best_time_to_experience) && <p><strong>When:</strong> {pilot?.visit.when || experience.best_time_to_experience}</p>}
@@ -177,13 +194,19 @@ export default async function ExperiencePage({
             <h2>More at {school?.SchoolName}</h2>
             <div className={styles.relatedGrid}>
               {relatedExperiences.map((related) => {
-                const cover = byuExperiencePilots[related.experience_slug]?.photos[0]?.src
+                const cover = getExperiencePilot(school?.SchoolSlug, related.experience_slug)?.photos[0]?.src
                   ?? relatedPhotoCovers[String(related.experience_id)];
                 return (
-                  <Link key={related.experience_id} href={`/experiences/${related.experience_slug}`} className={styles.relatedCard}>
-                    <div className={styles.relatedImage} style={{ backgroundColor: theme.backgroundColor }}>
-                      {cover ? <Image src={cover} alt="" fill sizes="(max-width: 700px) 100vw, 360px" unoptimized /> : <span className={styles.relatedPlaceholder}>Discover the tradition</span>}
-                    </div>
+                  <Link
+                    key={related.experience_id}
+                    href={`/experiences/${related.experience_slug}`}
+                    className={`${styles.relatedCard} ${cover ? "" : styles.relatedCardTextOnly}`}
+                  >
+                    {cover && (
+                      <div className={styles.relatedImage} style={{ backgroundColor: theme.backgroundColor }}>
+                        <Image src={cover} alt="" fill sizes="(max-width: 700px) 100vw, 360px" unoptimized />
+                      </div>
+                    )}
                     <div className={styles.relatedCopy}>
                       <span>{related.experience_type}</span>
                       <h3>{related.experience_name}</h3>

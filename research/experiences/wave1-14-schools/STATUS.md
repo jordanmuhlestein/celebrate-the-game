@@ -21,35 +21,58 @@ This index tracks the private research and fixture-only review work on
 
 | School | School ID | Existing Experience rows | Candidate package | Research | Drafts | Fixture review |
 |---|---:|---:|---|---|---:|---|
-| South Carolina | 61 | 0 | `south-carolina/` | In progress | 0/3 | Pending |
-| Tennessee | 62 | 0 | `tennessee/` | In progress | 0/3 | Pending |
-| Texas | 63 | 0 | `texas/` | In progress | 0/3 | Pending |
-| Vanderbilt | 65 | 0 | `vanderbilt/` | In progress | 0/3 | Pending |
-| Penn State | 27 | 0 | `penn-state/` | In progress | 0/3 | Pending |
-| Iowa | 18 | 0 | `iowa/` | In progress | 0/3 | Pending |
-| Wisconsin | 32 | 0 | `wisconsin/` | In progress | 0/3 | Pending |
-| Clemson | 2 | 0 | `clemson/` | In progress | 0/3 | Pending |
-| Virginia Tech | 14 | 0 | `virginia-tech/` | In progress | 0/3 | Pending |
-| Boise State | 111 | 0 | `boise-state/` | In progress | 0/3 | Pending |
-| Appalachian State | 122 | 0 | `appalachian-state/` | In progress | 0/3 | Pending |
+| South Carolina | 61 | 0 | `south-carolina/` | Research complete; author self-review only | 3/3 first drafts | Fixture preview and regression checks passed |
+| Tennessee | 62 | 0 | `tennessee/` | Source review complete; author self-review only | 3/3 first drafts | Fixture preview and regression checks passed |
+| Texas | 63 | 0 | `texas/` | Source review complete; author self-review only; archival follow-up remains | 3/3 first drafts | Offline fixture regression passed |
+| Vanderbilt | 65 | 0 | `vanderbilt/` | Direct source review complete; official Athletics sources only; author self-review only | 3/3 first drafts | Offline fixture regression passed |
+| Penn State | 27 | 0 | `penn-state/` | Not started | 0/3 | Pending |
+| Iowa | 18 | 0 | `iowa/` | Not started | 0/3 | Pending |
+| Wisconsin | 32 | 0 | `wisconsin/` | Not started | 0/3 | Pending |
+| Clemson | 2 | 0 | `clemson/` | Not started | 0/3 | Pending |
+| Virginia Tech | 14 | 0 | `virginia-tech/` | Not started | 0/3 | Pending |
+| Boise State | 111 | 0 | `boise-state/` | Not started | 0/3 | Pending |
+| Appalachian State | 122 | 0 | `appalachian-state/` | Not started | 0/3 | Pending |
 | BYU | 37 | 6 | `byu/` | Inventory complete; source review pending | 0/3 | Pending |
 | Auburn | 52 | 6 | `auburn/` | Inventory complete; source review pending | 0/3 | Pending |
 | Colorado | 39 | 6 | `colorado/` | Inventory complete; source review pending | 0/3 | Pending |
 
-Research status reflects the active independent source-review work; drafts are
+Research status reflects direct source inspection and claim-level review by the
+authoring assistant; no independent factual reviewer was available. Drafts are
 not counted until a complete article and claim-level citations are checked in.
 
 ## Checkpoints
 
-1. **Inventory and isolation** - in progress. Read-only data audit complete;
-   exact-branch Vercel automatic-deployment suppression added before any push.
-2. **Research packages** - pending. Finish source review and candidate selection
-   for all 14 schools.
-3. **Fixture-only implementation** - pending. Add drafts and preview fixtures
-   without production database or schema changes.
-4. **Validation and review PR** - pending. Run the required checks, inspect
-   browser views, then publish only to the protected work branch and open a draft
-   PR marked not ready to merge.
+1. **Inventory and isolation** - complete. Read-only data audit complete;
+   exact-branch Vercel automatic-deployment suppression remains intact.
+2. **SEC research packages** - first-draft checkpoint complete for South
+   Carolina, Tennessee, Texas and Vanderbilt: 12 total stories. Source and
+   archival follow-up remains documented in each school's package; no
+   independent reviewer was available.
+3. **Fixture-only implementation** - complete for the SEC checkpoint. All four
+   schools have offline fixture records and fixture-gated article data; the
+   existing BYU image experience remains unchanged.
+4. **Validation and review PR** - local validation complete. Commit and push only
+   after confirming the existing branch remains a safe fast-forward; any review
+   PR remains a draft and unmerged.
+
+## SEC checkpoint validation
+
+- Offline preview regression: 11/11 tests passed, including three photo-free,
+  unique, fixture-gated story routes for each SEC school.
+- Targeted ESLint, `npx tsc --noEmit`, fixture-configured production build, and
+  `git diff --check` passed. The build used sanitized environment variables and
+  the read-only fixture client; no database credentials were used.
+- Local mobile browser review: all 12 SEC story routes rendered at 375px without
+  horizontal overflow or missing Experience records. Vanderbilt was also
+  inspected at desktop width.
+- BYU's existing Cougar Walk and CougarTail pages rendered; gallery next and
+  full-screen controls worked. All 20 existing BYU WebP and thumbnail assets
+  remain present.
+- The development browser reported React's dev-only `eval()` diagnostic under
+  the strict preview CSP; page content and gallery controls worked. No CSP
+  relaxation was made.
+- The pilot branch's `vercel.json` suppression remains present. No production
+  database writes, deployment, merge, or publication occurred.
 
 ## Current blockers and review gates
 

@@ -192,6 +192,208 @@ const byuExperiences = [
   display_order: index + 2,
 }));
 
+const southCarolinaSchool = schools.find((school) => school.SchoolSlug === "south-carolina");
+if (!southCarolinaSchool) throw new Error("South Carolina preview fixture school is required.");
+
+const southCarolinaExperiences = [
+  {
+    experience_id: 101,
+    experience_slug: "south-carolina-gamecock-walk",
+    experience_name: "Gamecock Walk",
+    experience_type: "Game day",
+    short_description: "A pregame welcome along the route to Williams-Brice Stadium.",
+    full_description: "An offline editorial draft based on South Carolina Athletics announcements from 2012 and 2013.",
+    why_it_matters: "The route has included the band, spirit groups, fans and—in one documented event—student-athletes from every varsity sport.",
+    best_time_to_experience: "Before select South Carolina home football games; event timing varies.",
+    visitor_tip: "Check current South Carolina Athletics game-day information for that game's route and timing.",
+  },
+  {
+    experience_id: 102,
+    experience_slug: "south-carolina-sandstorm",
+    experience_name: "Sandstorm",
+    experience_type: "Game day tradition",
+    short_description: "A stadium cue that grew into a shared fan ritual.",
+    full_description: "An offline editorial draft separating the reported 2008 playlist addition from the defining 2009 Ole Miss game.",
+    why_it_matters: "The song and later rally towels gave South Carolina fans a participatory tradition across multiple sports.",
+    best_time_to_experience: "At select South Carolina athletics events; use and timing vary.",
+    visitor_tip: "Specific music and towel distribution are not guaranteed at every event.",
+  },
+  {
+    experience_id: 103,
+    experience_slug: "south-carolina-cocky",
+    experience_name: "Cocky",
+    experience_type: "Mascot tradition",
+    short_description: "The story of a mascot whose first planned entrance did not go as planned.",
+    full_description: "An offline editorial draft based on a university retrospective with former performer recollections.",
+    why_it_matters: "Cocky's story includes student creativity, adaptation and a role passed between generations.",
+    best_time_to_experience: "At select South Carolina athletics events and scheduled campus appearances.",
+    visitor_tip: "Check the current athletics schedule; mascot appearances vary.",
+  },
+].map((experience, index) => ({
+  ...experience,
+  audience_type: "Fans and visitors",
+  sport_scope: "South Carolina athletics",
+  school_id: southCarolinaSchool.SchoolID,
+  schools: southCarolinaSchool,
+  display_order: index + 1,
+  ctg_rating: null,
+  icon_emoji: null,
+  official_url: "https://gamecocksonline.com/traditions/",
+}));
+
+const tennesseeSchool = schools.find((school) => school.SchoolSlug === "tennessee");
+if (!tennesseeSchool) throw new Error("Tennessee preview fixture school is required.");
+
+const tennesseeExperiences = [
+  {
+    experience_id: 104,
+    experience_slug: "tennessee-vol-walk",
+    experience_name: "Vol Walk",
+    experience_type: "Game day tradition",
+    short_description: "A routine route to Neyland Stadium became a public welcome for the team.",
+    full_description: "An offline editorial draft based on Tennessee Athletics’ 2012 retrospective.",
+    why_it_matters: "The Vol Walk joins a team’s entrance with generations of fans and family members.",
+    best_time_to_experience: "Before select Tennessee home football games; schedule varies.",
+    visitor_tip: "Confirm current route, access and timing for the specific game.",
+    official_url: "https://utsports.com/news/2012/10/20/The_Vol_Walk_Celebrates_An_Anniversary",
+  },
+  {
+    experience_id: 105,
+    experience_slug: "tennessee-smokey",
+    experience_name: "Smokey",
+    experience_type: "Live mascot tradition",
+    short_description: "A 1953 halftime contest began a tradition carried by a family and student handlers.",
+    full_description: "An offline editorial draft based on Tennessee Athletics’ 2019 handler-reunion retrospective.",
+    why_it_matters: "Smokey’s story includes live-animal stewardship and a student role passed across generations.",
+    best_time_to_experience: "At select Tennessee football games and scheduled mascot events; appearances vary.",
+    visitor_tip: "Check current Tennessee Athletics information for Smokey’s appearances.",
+    official_url: "https://utsports.com/news/2019/10/21/cheer-dance-mascots-tennessee-spirit-honors-tradition-of-smokey",
+  },
+  {
+    experience_id: 106,
+    experience_slug: "tennessee-vol-navy",
+    experience_name: "Vol Navy",
+    experience_type: "Game day tradition",
+    short_description: "A broadcaster’s reported 1962 boat ride became a river arrival shared by Tennessee fans.",
+    full_description: "An offline editorial draft based on WBIR, KIII-TV and SEC reporting.",
+    why_it_matters: "The Vol Navy connects Tennessee football with the river beside Neyland Stadium.",
+    best_time_to_experience: "On select Tennessee football game days; boating activity and access vary.",
+    visitor_tip: "Confirm current docking and access rules with the relevant marina and game-day authorities.",
+    official_url: "https://www.secsports.com/videos/2024/10/the-vol-navy-tennessee-fans-special-gameday-tradition",
+  },
+].map((experience, index) => ({
+  ...experience,
+  audience_type: "Fans and visitors",
+  sport_scope: "Tennessee athletics",
+  school_id: tennesseeSchool.SchoolID,
+  schools: tennesseeSchool,
+  display_order: index + 1,
+  ctg_rating: null,
+  icon_emoji: null,
+}));
+
+const texasSchool = schools.find((school) => school.SchoolSlug === "texas");
+if (!texasSchool) throw new Error("Texas preview fixture school is required.");
+
+const texasExperiences = [
+  {
+    experience_id: 107,
+    experience_slug: "texas-bevo",
+    experience_name: "Bevo",
+    experience_type: "Live mascot tradition",
+    short_description: "The 1916 debut and a later branding prank tell different parts of Bevo's story.",
+    full_description: "An offline editorial draft based on a Texas Exes historical retrospective.",
+    why_it_matters: "Bevo's early history connects alumni support, a live mascot and an origin story corrected by the timeline.",
+    best_time_to_experience: "At scheduled university appearances; check current Athletics announcements.",
+    visitor_tip: "Do not assume Bevo will appear at every game; confirm current appearance and access information.",
+    official_url: "https://www.texasexes.org/about-us/history-and-traditions/truth-about-bevo",
+  },
+  {
+    experience_id: 108,
+    experience_slug: "texas-hook-em-horns",
+    experience_name: "Hook 'em Horns",
+    experience_type: "Campus tradition",
+    short_description: "A student noticed a longhorn in a hand's shadow; a cheerleader introduced the sign in 1955.",
+    full_description: "An offline editorial draft based on Texas Athletics retrospectives.",
+    why_it_matters: "A small student idea became a portable welcome shared across generations of Longhorns.",
+    best_time_to_experience: "At Longhorn gatherings and events; individual programs vary.",
+    visitor_tip: "Check Texas Athletics for specific rally details; the historical sources do not establish current schedules.",
+    official_url: "https://texaslonghorns.com/sports/2013/7/28/traditions_0728135417.aspx",
+  },
+  {
+    experience_id: 109,
+    experience_slug: "texas-tower-lighting",
+    experience_name: "UT Tower Lighting",
+    experience_type: "Campus tradition",
+    short_description: "Changing light on a campus landmark marks university milestones and Longhorn achievements.",
+    full_description: "An offline editorial draft based on University of Texas at Austin Tower histories and dated notices.",
+    why_it_matters: "The Tower's lighting shares academic, athletic and university milestones with the Austin skyline.",
+    best_time_to_experience: "After select football wins and for university-designated occasions; configuration varies.",
+    visitor_tip: "Check the current UT Tower announcement before interpreting a lighting configuration.",
+    official_url: "https://tower.utexas.edu/lightings/",
+  },
+].map((experience, index) => ({
+  ...experience,
+  audience_type: "Fans and visitors",
+  sport_scope: "Texas athletics and university traditions",
+  school_id: texasSchool.SchoolID,
+  schools: texasSchool,
+  display_order: index + 1,
+  ctg_rating: null,
+  icon_emoji: null,
+}));
+
+const vanderbiltSchool = schools.find((school) => school.SchoolSlug === "vanderbilt");
+if (!vanderbiltSchool) throw new Error("Vanderbilt preview fixture school is required.");
+
+const vanderbiltExperiences = [
+  {
+    experience_id: 110,
+    experience_slug: "vanderbilt-dore-alley",
+    experience_name: "Dore Alley",
+    experience_type: "Game day tradition",
+    short_description: "A 2011 walk brought the team through Vandyville to meet fans on the way to the stadium.",
+    full_description: "An offline editorial draft based on Vanderbilt Athletics' 2011–13 tradition histories.",
+    why_it_matters: "Dore Alley made the team's arrival a close meeting between players, students and fans.",
+    best_time_to_experience: "Historical game-day tradition; verify current dates and timing with Vanderbilt Athletics.",
+    visitor_tip: "The cited reports describe the route in 2011–12, not current access or schedule.",
+    official_url: "https://vucommodores.com/news/2012/09/04/gameday-traditions-dore-alley",
+  },
+  {
+    experience_id: 111,
+    experience_slug: "vanderbilt-anchor",
+    experience_name: "The Vanderbilt Anchor",
+    experience_type: "Game day tradition",
+    short_description: "Two selected players carried the anchor during Star Walk, with the symbol also traveling on the road.",
+    full_description: "An offline editorial draft based on Vanderbilt Athletics' 2012–13 tradition histories.",
+    why_it_matters: "The anchor gives Vanderbilt's team a shared symbol of steadiness, carried together by players.",
+    best_time_to_experience: "Historical game-day tradition; verify current ceremonies with Vanderbilt Athletics.",
+    visitor_tip: "The historical reports do not establish current stadium access or ceremony timing.",
+    official_url: "https://vucommodores.com/news/2012/08/26/gameday-traditions-anchor",
+  },
+  {
+    experience_id: 112,
+    experience_slug: "vanderbilt-the-admiral",
+    experience_name: "The Admiral",
+    experience_type: "Game day tradition",
+    short_description: "A press-box foghorn named by a fan signals key moments in Vanderbilt football.",
+    full_description: "An offline editorial draft based on Vanderbilt Athletics' 2012 tradition histories.",
+    why_it_matters: "The Admiral links the stadium's naval identity with a distinct game-day sound and its student operators.",
+    best_time_to_experience: "During Vanderbilt football game days; confirm current soundings and event timing.",
+    visitor_tip: "The historical account does not guarantee when the horn will sound at a future game.",
+    official_url: "https://vucommodores.com/news/2012/08/23/gameday-traditions-the-admiral",
+  },
+].map((experience, index) => ({
+  ...experience,
+  audience_type: "Fans and visitors",
+  sport_scope: "Vanderbilt football",
+  school_id: vanderbiltSchool.SchoolID,
+  schools: vanderbiltSchool,
+  display_order: index + 1,
+  ctg_rating: null,
+  icon_emoji: null,
+}));
+
 const additionalSchoolNames: Readonly<Record<string, string>> = {
   "utah-state": "Utah State University",
   "boise-state": "Boise State University",
@@ -260,7 +462,14 @@ const additionalSchoolFixtures = Object.entries(additionalSchoolNames)
 export const fixtureTables = {
   conferences,
   schools: [...schools, ...additionalSchoolFixtures],
-  experiences: [...experiences, ...byuExperiences],
+  experiences: [
+    ...experiences,
+    ...byuExperiences,
+    ...southCarolinaExperiences,
+    ...tennesseeExperiences,
+    ...texasExperiences,
+    ...vanderbiltExperiences,
+  ],
   experience_photos: [{
     photo_id: 1,
     experience_id: 1,
