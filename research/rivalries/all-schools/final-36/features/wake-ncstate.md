@@ -13,9 +13,9 @@ The schools met again October 10, 2026, preserving a remarkably long annual appo
 
 Wake Forest and NC State have a distinction few college football neighbors can match: a relationship that keeps finding its way back onto the autumn calendar. The universities represent different experiences of North Carolina, but their students have inherited a remarkably steady appointment.
 
-NC State's full records date the first game to October 19, 1895, while Wake Forest's institutional notes independently identify the annual sequence beginning in 1910. The schools later began their consecutive annual run in 1910, a tradition carried by changing generations of players, faculty, alumni and families. Both university records include the October 10, 2026 meeting, when Wake Forest won 38–14 in Raleigh. That recent chapter belongs to a college sports story stretching back to a world almost impossible to recognize today.
+NC State's full records date the first game to October 19, 1895, while Wake Forest's institutional notes trace the uninterrupted annual sequence to 1910. That remarkable run has linked generations of players, faculty, alumni and families. Both university records include the October 10, 2026 meeting, when Wake Forest won 38–14 in Raleigh. That recent chapter belongs to a college sports story stretching back to a world almost impossible to recognize today.
 
-The series began October 19, 1895, when the universities played to a 4–4 tie. Its long sequence of annual meetings began in 1910, later spanning Wake Forest's move from its original town to Winston-Salem. Students at both schools have inherited a meeting older than many of their best-loved campus customs.
+That first contest ended in a 4–4 tie. The rivalry's annual chapter later spanned Wake Forest's move from the town of Wake Forest to Winston-Salem, giving alumni memories connected to more than one campus setting. Students at both schools have inherited a meeting older than many of their best-loved customs.
 
 Wake Forest's move to Winston-Salem gave its university community a different setting, while NC State grew in Raleigh. The campuses have distinct architecture and traditions, and supporters would have reasons to cherish them even if no football game had ever been scheduled.
 
