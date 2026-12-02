@@ -23,11 +23,25 @@ The current CTG institutional palette registry includes **Ohio University, Appal
 | `southern-mississippi` | Southern Miss Black `#000000` | Southern Miss Gold `#FFAB00` | [Institutional brand](https://www.usm.edu/university-communications/files/usm_graphic_standards_september2020.pdf) | Institutional 2020 guide lists two permitted web golds #FFAB00 and #FFD046; choose #FFAB00 as one sanctioned option, document alternative |
 | `rice` | Rice University Blue `#00205B` | Rice University Gray `#7C7E7F` | [Institutional brand](https://brand.rice.edu/colors) | University says school colors were chosen 1912 by founding president Lovett; official web color codes |
 
-## Troy University — verification hold
+## Troy University — official digital HEX values VERIFIED
 
-Troy's official [university help-desk policy](https://helpdesk.troy.edu/TDClient/1924/Portal/KB/Article/44755/What-are-your-school-colors) specifies **Cardinal, Silver and Black**, confirmed by the [NCAA university profile](https://www.ncaa.com/schools/troy). Its own historical athletics records give Cardinal **PMS 202** (e.g. 2024 sports quick facts), but we could not locate an accessible *unambiguous university-hosted current digital HEX specification*. Online third-party color aggregators give significantly different cardinal HEX values (`#8B2232`, `#862633`, `#6D0017`). None should be silently declared verified.
+**Founder-provided official source:** [Troy University — All Ways Real. Always TROY. — Visual Brand Toolkit](https://www.troy.edu/about-us/offices-departments/office-marketing-communication/all-ways-real-always-troy.html), Color section. The values appear **inside university-hosted color swatch graphics**, rather than as readable HTML text; linked image cards were individually inspected.
 
-**Action:** Hold Troy's custom palette pending an official current school publication or direct brand-guideline confirmation. The staging component can display a neutral heritage fallback with its existing verification notice; do not label that fallback an official cardinal value. There is no need to invent a color to make the page appear complete.
+| University brand color | Published HEX | Use |
+|---|---|---|
+| **TROY Cardinal** | **`#910039`** | CTG primary school-color bar |
+| Black | `#000000` | CTG representative second color |
+| Dark Cardinal | `#720724` | University-approved secondary tone, documented but not substituted for main cardinal |
+| Grey | `#999999` | University brand neutral |
+| Wheat | `#EFD19F` | Restricted accent; official swatch says 10% of each canvas |
+| Sand | `#F1EFE3` | Warm neutral |
+
+**Verified palette decision:** Troy `profile.first = TROY Cardinal #910039`, `profile.second = Black #000000`. Lift the `COLOR_REVIEW_HOLDS` entry for `troy` once the official values are added to the presentation registry, preserving other holds.
+
+**Technical documentation discrepancy:** The Cardinal graphic prints HEX `#910039` alongside RGB `152 0 46` (which computes to `#98002E`). The Grey graphic prints HEX `#999999` and RGB `138 141 143` (which computes to `#8A8D8F`). These figures disagree **within the same official graphic**. For a website whose schema calls for HEX, CTG records the official **explicitly labeled HEX**, avoids silently converting the RGB fields, and preserves this discrepancy for future brand-office clarification. This is no longer an unverified/third-party shade.
+
+**No licensing inference:** University images of swatches serve as source evidence only. Do not reproduce the proprietary official TROY logos or university photography without rights.
+
 
 ## Material distinctions
 
@@ -35,7 +49,7 @@ Troy's official [university help-desk policy](https://helpdesk.troy.edu/TDClient
 2. **Florida International** current digital gold `#D1A644` differs from a prior unit-level print gold `#B6862C`. Use current official digital code.
 3. **Western Michigan** brand now says gold should play the dominant visual role: `#F1C500` first, brown `#532E1F` second. The other school-color bar must compute a dark foreground for readable gold.
 4. **Southern Miss** official 2020 web guidelines provide *two* gold alternatives. Both are sanctioned, and selecting `#FFAB00` is a rendering decision, not proof that it is exclusive.
-5. **Troy** institutional colors verified as names only, exact HEX remains unresolved and requires human/official-source confirmation.
+5. **Troy:** Official 2026 visual toolkit supplies Cardinal `#910039` and Black `#000000`; follow the labeled HEX rather than the internally inconsistent RGB captions.
 6. All verified color values are documentary research. They do **not** constitute permission to reproduce school marks, photographs, apparel or protected logos.
 
 **Card display rule:** Each side of the rivalry banner shows **only the university name**, no color-name labels. Preserve keyboard accessibility and readable foreground color on bright orange/gold. Do not edit production Supabase.
