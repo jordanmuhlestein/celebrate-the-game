@@ -37,7 +37,7 @@ Do not claim future football games are scheduled after 2026. An older 2017 serie
 
 - [Cincinnati Athletics — 129th Battle for the Victory Bell, Sept. 2026](https://gobearcats.com/news/2026/09/14/battle-for-the-victory-bell-heads-to-tql-stadium-for-saturday-matchup-vs-miami-ohio)
 - [Miami Athletics — original Harrison Hall bell account, Sept. 2026](https://miamiredhawks.com/news/2026/9/15/football-redhawks-face-bearcats-for-129th-time-on-saturday)
-- [Cincinnati Athletics — Sept. 21, 2026 series hiatus confirmation](https://gobearcats.com/news/2026/09/21/cincinnati-hosts-kansas-state-under-the-lights-in-big-12-opener)
+- [Cincinnati Athletics — Sept. 21, 2026 series hiatus confirmation](https://miamioh.edu/news/2026/09/home-opener-tql-stadium-ahead-for-redhawk-football.html)
 - [Cincinnati Athletics — traveling replica and older trophy chronology](https://gobearcats.com/news/2022/09/14/game-preview-uc-looks-to-take-series-lead-in-rivalry)
 
 ## Author self-review; not independent factual approval
