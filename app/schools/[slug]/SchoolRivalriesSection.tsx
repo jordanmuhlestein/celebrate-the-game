@@ -11,7 +11,7 @@ export type RivalryCard = {
   sourceSchoolName: string;
   opponentName: string;
   opponentSlug: string;
-  opponents: readonly { slug: string; name: string; externalUrl?: string }[];
+  opponents: readonly { slug: string; name: string; externalUrl?: string; color: string | null }[];
   sourceSchoolColor: string | null;
   sourceColorName: string | null;
   opponentSchoolColor: string | null;
@@ -29,31 +29,27 @@ function RivalryCardView({ card }: { card: RivalryCard }) {
 
   return (
     <article className={styles.card}>
-      <div className={styles.identityArtwork} role="group" aria-label="Schools represented in this rivalry">
+      <div className={`${styles.identityArtwork} ${card.opponents.length > 1 ? styles.multiParticipantArtwork : ""}`} role="group" aria-label="Schools represented in this rivalry">
         <div className={styles.schoolColorBlock} style={{ backgroundColor: sourceColor, color: readableTextOn(sourceColor) }}>
           <span className={styles.schoolLabel}>{card.sourceSchoolName}</span>
         </div>
-        <div className={styles.schoolColorBlock} style={{ backgroundColor: opponentColor, color: readableTextOn(opponentColor) }}>
-          {card.opponents.length === 1 && !card.opponents[0].externalUrl ? (
-            <Link className={`${styles.schoolLabel} ${styles.schoolLink}`} href={`/schools/${card.opponentSlug}`}>
-              {card.opponentName}
-            </Link>
-          ) : (
-            <span className={styles.schoolLabel}>
-              {card.opponents.map((opponent, index) => (
-                <span key={opponent.slug}>
-                  {index > 0 ? " · " : ""}
-                  {opponent.externalUrl ? (
-                    <a className={styles.schoolLink} href={opponent.externalUrl} rel="noopener noreferrer" target="_blank">{opponent.name} (external)</a>
-                  ) : (
-                    <Link className={styles.schoolLink} href={"/schools/" + opponent.slug}>{opponent.name}</Link>
-                  )}
-                </span>
-              ))}
-            </span>
-          )}
-        </div>
-        <span className={styles.junction} aria-hidden="true">&amp;</span>
+        {card.opponents.map((opponent) => {
+          const color = opponent.color ?? "#234448";
+          return (
+            <div key={opponent.slug} className={styles.schoolColorBlock} style={{ backgroundColor: color, color: readableTextOn(color) }}>
+              {opponent.externalUrl ? (
+                <a className={`${styles.schoolLabel} ${styles.schoolLink}`} href={opponent.externalUrl} target="_blank" rel="noopener noreferrer">
+                  {opponent.name} (external)
+                </a>
+              ) : (
+                <Link className={`${styles.schoolLabel} ${styles.schoolLink}`} href={`/schools/${opponent.slug}`}>
+                  {opponent.name}
+                </Link>
+              )}
+            </div>
+          );
+        })}
+        {card.opponents.length === 1 && <span className={styles.junction} aria-hidden="true">&amp;</span>}
       </div>
       <div className={styles.cardBody}>
         <p className={styles.sport}>
