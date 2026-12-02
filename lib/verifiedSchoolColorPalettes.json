@@ -2252,5 +2252,195 @@
         "checkedOn": "2026-12-01"
       }
     }
+  },
+  "louisville": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "Cardinal Red",
+        "hex": "#AD0000"
+      },
+      "second": {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      "explanation": "University's 2026 brand guide: primary Cardinal Red and Black, digital hex values; white also primary.",
+      "source": {
+        "title": "University of Louisville — Color | Brand Identity & Visual Standards",
+        "href": "https://brand.louisville.edu/visual/color",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "marshall": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "Marshall Web Green",
+        "hex": "#00AC3E"
+      },
+      "second": {
+        "name": "Black",
+        "hex": "#131716"
+      },
+      "explanation": "Official website-specific green and black, distinct from central brand print PMS 354 (#00B140 cited elsewhere); do not label as the unique athletics green.",
+      "source": {
+        "title": "Marshall University — Marsha Web Colors",
+        "href": "https://www.marshall.edu/marsha/colors/",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "east-carolina": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "ECU Purple",
+        "hex": "#592A8A"
+      },
+      "second": {
+        "name": "ECU Gold",
+        "hex": "#FEC923"
+      },
+      "explanation": "Official university digital palette; the published RGB components in ECU source differ slightly from listed web HEX, so values follow explicit HEX fields.",
+      "source": {
+        "title": "East Carolina University — ECU Brand Color Palette",
+        "href": "https://brand.ecu.edu/",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "louisiana-monroe": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "Warhawk Maroon",
+        "hex": "#840029"
+      },
+      "second": {
+        "name": "Heritage Gold",
+        "hex": "#FDB913"
+      },
+      "explanation": "Current ULM 2025–26 institutional maroon and gold digital colors.",
+      "source": {
+        "title": "University of Louisiana Monroe — Approved Colors",
+        "href": "https://www.ulm.edu/pharmacy/currents.html",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "fresno-state": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "Cardinal Red",
+        "hex": "#C41230"
+      },
+      "second": {
+        "name": "Fresno State Blue",
+        "hex": "#13284C"
+      },
+      "explanation": "Official primary digital colors; athletics Green V is a separate subordinate mark, not a primary color.",
+      "source": {
+        "title": "Fresno State University — University Marketing Color",
+        "href": "https://marcomm.fresnostate.edu/color.html",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "san-jose-state-": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "SJSU Blue",
+        "hex": "#0055A2"
+      },
+      "second": {
+        "name": "SJSU Gold",
+        "hex": "#E5A823"
+      },
+      "explanation": "Official University Marketing blue and gold hex; university-wide palette, not SJSU Online sub-brand.",
+      "source": {
+        "title": "San Jose State — Web Colors",
+        "href": "https://www.sjsu.edu/communications/brand/visual-style/color/print.php",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "uab": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "UAB Green",
+        "hex": "#1A5632"
+      },
+      "second": {
+        "name": "UAB Gold",
+        "hex": "#FDB913"
+      },
+      "explanation": "Official institutional green and gold digital hex; UAB Green should predominate.",
+      "source": {
+        "title": "UAB Brand Guide — University Colors",
+        "href": "https://www.uab.edu/brandguide/university/colors",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "memphis": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "Memphis Blue",
+        "hex": "#00498F"
+      },
+      "second": {
+        "name": "Memphis Gray",
+        "hex": "#9C9EA1"
+      },
+      "explanation": "Current 2026 primary blue/gray digital palette. These institutional colors must not be confused with secondary Brister Blue.",
+      "source": {
+        "title": "University of Memphis — March 2026 Brand Guidelines, Color",
+        "href": "https://www.memphis.edu/communications/brand/pdfs/uofm-brand-guidelines_update_3.9.26.pdf#page=54",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "georgia-state": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "Georgia State Blue",
+        "hex": "#0039A6"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Current institutional primary blue and white; red belongs to secondary accents.",
+      "source": {
+        "title": "Georgia State University — Web Color Guidelines",
+        "href": "https://commkit.gsu.edu/website-management/web-color-guidelines/",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "arkansas": {
+    "profile": {
+      "context": "Official university digital identity colors",
+      "first": {
+        "name": "Razorback Red",
+        "hex": "#9D2235"
+      },
+      "second": {
+        "name": "Apple Blossom",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Current central university web identity; Athletics licensing separately provides a Cardinal fabrication color, not substituted for web.",
+      "source": {
+        "title": "University of Arkansas — Approved Web Colors",
+        "href": "https://includes.uark.edu/examples/approved-colors.html",
+        "checkedOn": "2026-12-01"
+      }
+    }
   }
 }
