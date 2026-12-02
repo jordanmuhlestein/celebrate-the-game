@@ -59,7 +59,7 @@ jobs:
             exit 1
           fi
           mkdir -p out/profile-qa
-          for slug in brigham-young clemson south-carolina florida-state north-carolina cal stanford washington oregon bowling-green toledo troy tulane rice army navy indiana michigan usc ucla texas-state smu nevada---las-vegas western-kentucky tulsa ohio-state arizona-state arizona iowa iowa-state wisconsin kansas-state mississippi-state ole-miss pittsburgh west-virginia northwestern texas-am; do
+          for slug in brigham-young clemson south-carolina florida-state north-carolina cal stanford washington oregon bowling-green toledo troy tulane rice army navy indiana michigan usc ucla texas-state smu nevada---las-vegas western-kentucky tulsa ohio-state arizona-state arizona iowa iowa-state wisconsin kansas-state mississippi-state ole-miss pittsburgh west-virginia northwestern texas-am louisville marshall east-carolina louisiana-monroe fresno-state san-jose-state- penn-state syracuse uab memphis georgia-state oklahoma-state cincinnati arkansas; do
             curl --silent --show-error --fail "http://127.0.0.1:3000/schools/$slug" > /tmp/ctg-school-fixture.html
             if grep -Fq "School not found" /tmp/ctg-school-fixture.html; then
               echo "Fixture returned missing school for $slug" >&2
@@ -71,7 +71,7 @@ jobs:
             test -s "out/profile-qa/$slug-mobile.png"
           done
 
-          for id in palmetto-bowl duke-unc battle-i75 army-navy michigan-ohio-state territorial-cup cy-hawk golden-egg land-of-lincoln backyard-brawl red-river-rivalry; do
+          for id in palmetto-bowl duke-unc battle-i75 army-navy michigan-ohio-state territorial-cup cy-hawk golden-egg land-of-lincoln backyard-brawl red-river-rivalry battle-for-the-bones marshall-east-carolina governors-cup-kentucky-louisville penn-state-syracuse bedlam golden-boot-arkansas-lsu; do
             curl --silent --show-error --fail --output /dev/null "http://127.0.0.1:3000/rivalries/$id"
             "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=1440,2500 --screenshot="out/profile-qa/article-$id-desktop.png" "http://127.0.0.1:3000/rivalries/$id" >/dev/null 2>&1
             "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=390,4200 --screenshot="out/profile-qa/article-$id-mobile.png" "http://127.0.0.1:3000/rivalries/$id" >/dev/null 2>&1
@@ -97,6 +97,17 @@ jobs:
               curl --silent --show-error --fail "http://127.0.0.1:3000/schools/$school" > /tmp/ctg-wave4-school.html
               if grep -Fq "School not found" /tmp/ctg-wave4-school.html; then echo "Missing $school school fixture" >&2; exit 1; fi
               if ! grep -Fq "/rivalries/$id" /tmp/ctg-wave4-school.html; then echo "Missing reciprocal article $id on $school" >&2; exit 1; fi
+            done
+          done
+          # Wave 5 checks that all ten new full features link from BOTH schools.
+          for entry in "kentucky:louisville:governors-cup-kentucky-louisville" "marshall:east-carolina:marshall-east-carolina" "louisiana:louisiana-monroe:battle-on-the-bayou" "fresno-state:san-jose-state-:valley-trophy-fresno-san-jose" "penn-state:syracuse:penn-state-syracuse" "uab:memphis:battle-for-the-bones" "georgia-state:georgia-southern:georgia-grown-bowl" "oklahoma-state:oklahoma:bedlam" "cincinnati:miami-(ohio):victory-bell-cincinnati-miami" "arkansas:lsu:golden-boot-arkansas-lsu"; do
+            IFS=':' read -r first second id <<< "$entry"
+            curl --silent --show-error --fail "http://127.0.0.1:3000/rivalries/$id" > /tmp/ctg-wave5-article.html
+            if ! grep -Fq "Sources" /tmp/ctg-wave5-article.html; then echo "Wave 5 article missing sources for $id" >&2; exit 1; fi
+            for school in "$first" "$second"; do
+              curl --silent --show-error --fail "http://127.0.0.1:3000/schools/$school" > /tmp/ctg-wave5-school.html
+              if grep -Fq "School not found" /tmp/ctg-wave5-school.html; then echo "Missing Wave 5 school $school" >&2; exit 1; fi
+              if ! grep -Fq "/rivalries/$id" /tmp/ctg-wave5-school.html; then echo "Wave 5 missing reciprocal link $id on $school" >&2; exit 1; fi
             done
           done
       - name: Upload screenshots for human review
