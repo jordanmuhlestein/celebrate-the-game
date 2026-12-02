@@ -55,7 +55,7 @@ test("all new stories include sourced historic notes and pair-specific research 
   assert.match(pairs, /NIU football moved|NIU football moved from/);
   assert.match(pairs, /2022–23/);
   // Card data is rendered as ordinary JSX text, not a Markdown parser.
-  assert.doesNotMatch(pairs, /\\*\\*[A-Z]/, "Markdown emphasis must not appear literally in published story cards");
+  assert.doesNotMatch(pairs, /\*\*[A-Z]/, "Markdown emphasis must not appear literally in published story cards");
 });
 
 test("split rivalry banners display university names and preserve opponent profile navigation", () => {
