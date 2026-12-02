@@ -72,7 +72,7 @@ test('sourced Utah athletic colors and BYU/ASU/Arizona profile colors remain acc
 });
 
 test('known unresolved reversed label/hex records are withheld rather than misrepresented',()=>{
-  assert.deepEqual([...COLOR_REVIEW_HOLDS].sort(),['army','troy','tulsa']);
+  assert.deepEqual([...COLOR_REVIEW_HOLDS].sort(),['army']);
   for (const slug of COLOR_REVIEW_HOLDS) {
     const colors = getSchoolColorPresentation(slug,badRecord);
     assert.equal(colors.profile.first.hex,null,slug);
@@ -80,6 +80,14 @@ test('known unresolved reversed label/hex records are withheld rather than misre
     assert.match(colors.profile.explanation,/withheld/,slug);
     assert.equal(colors.profile.verification,'site-record-unverified',slug);
   }
+});
+
+test('Troy uses the explicit university HEX color guide instead of pending fallback',()=>{
+  const colors = getSchoolColorPresentation('troy',badRecord);
+  assert.deepEqual([colors.profile.first.name, colors.profile.first.hex, colors.profile.second.name, colors.profile.second.hex],['TROY Cardinal','#910039','Black','#000000']);
+  assert.equal(colors.profile.verification,'institutional-source');
+  assert.equal(colors.profile.source?.href,'https://www.troy.edu/about-us/offices-departments/office-marketing-communication/all-ways-real-always-troy.html');
+  assert.ok(!COLOR_REVIEW_HOLDS.includes('troy'));
 });
 
 test('other unreviewed schools retain values without claims of source verification',()=>{
@@ -112,4 +120,12 @@ test('source links, context and explanatory information exist in every reviewed 
       assert.ok(/^#[0-9A-Fa-f]{6}$/.test(palette.second.hex),`${slug}/${kind}`);
     }
   }
+});
+
+test('Tulsa 2026 official athletic blue and flat gold clear the color hold', () => {
+  const colors = getSchoolColorPresentation('tulsa', {PrimaryColor:'#D0B787',SecondaryColor:'#003595',SchoolColors:'Gold and Blue'});
+  assert.deepEqual([colors.profile.first.hex, colors.profile.second.hex],['#003595','#D0B787']);
+  assert.equal(colors.profile.verification, 'institutional-source');
+  assert.match(colors.profile.source.href, /Tulsa_StyleGuide_26\.pdf/);
+  assert.ok(!COLOR_REVIEW_HOLDS.includes('tulsa'));
 });
