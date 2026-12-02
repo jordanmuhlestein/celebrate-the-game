@@ -31,13 +31,13 @@ function StoryCard({ rivalry, newStory = false }: { rivalry: RivalryPilot; newSt
   const schools = rivalry.schools.map(identity);
   return (
     <Link href={"/rivalries/" + rivalry.id} className={styles.storyCard} aria-label={"Read " + rivalry.title + " — " + schools.map((item) => item.name).join(" and ")}>
-      <div className={styles.teams}>
+      <div className={`${styles.teams} ${schools.length === 3 ? styles.threeTeams : ""}`}>
         {schools.map((school) => (
           <div key={school.slug} className={styles.team} style={{ backgroundColor: school.color, color: school.ink }}>
             <span>{school.name}</span>
           </div>
         ))}
-        <span className={styles.ampersand} aria-hidden="true">{schools.length === 3 ? "✦" : "&"}</span>
+        {schools.length === 2 && <span className={styles.ampersand} aria-hidden="true">&amp;</span>}
       </div>
       <div className={styles.cardBody}>
         <div className={styles.meta}>
