@@ -20,7 +20,8 @@ Alabama's Crimson Tide and Auburn's Tigers have produced dramatic football after
 |---|---|
 | [Encyclopedia of Alabama, Iron Bowl](https://encyclopediaofalabama.org/article/iron-bowl/) | First contest Feb. 22, 1893, Birmingham; rivalry and industrial-name history. |
 | [Alabama Athletics, rivalry historical notes, 2007](https://rolltide.com/news/2007/11/19/Alabama_Begins_Preparations_for_Auburn) | 1907–1948 scheduling pause and student leaders' hatchet ceremony. |
-| [Auburn University, official traditions: Foy–ODK Trophy](https://auburn.edu/main/welcome/traditions/odktrophy.php) | July 13, 1948 founding, original display/parade, January 1978 dedication to James E. Foy. |
+| [Alabama Athletics, 2003 football notes on the Foy–ODK Trophy](https://rolltide.com/news/2003/11/18/Alabama_Football_Game_Twelve_Notes_at_Auburn) | July 13, 1948 founding, original display/parade, and January 1978 dedication to James E. Foy, independently documented by Alabama. |
+| [Auburn Athletics, 2018 Foy–ODK presentation report](https://auburntigers.com/news/2018/02/20/rival-rematch-no-12-auburn-returns-home-to-face-alabama) | Auburn-side confirmation that the Foy–ODK trophy is still presented in connection with a basketball meeting. |
 | [Auburn Athletics, football opening drive against Alabama](https://auburntigers.com/news/2022/11/23/the-opening-drive-auburn-at-alabama) | Further institutional rivalry chronology. |
 
 ## Editorial review exceptions
