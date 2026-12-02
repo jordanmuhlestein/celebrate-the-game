@@ -12,7 +12,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "ohio-state"
     ],
     "highlight": "Each university played in the other's stadium dedication; Ohio State's gold-pants charms began in 1934.",
-    "background": "The first football meeting was in 1897; the celebrated late-season placement dates to 1935. The 2020 meeting was canceled, so never say the rivalry has been uninterrupted since 1897.",
+    "backgroundNote": "The first football meeting was in 1897; the celebrated late-season placement dates to 1935. The 2020 meeting was canceled, so never say the rivalry has been uninterrupted since 1897.",
     "sources": [
       {
         "title": "Michigan Athletics — The Game history and stadium dedications (Nov. 2026)",
@@ -42,7 +42,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "iowa-state"
     ],
     "highlight": "Fans from both schools formed the Greater Des Moines Athletic Club and created the first Cy-Hawk Trophy for the 1977 renewal.",
-    "background": "The football series started in 1894, stopped after 1934, and returned in 1977. The broader Iowa Corn Cy-Hawk Series has its own all-sports standings; football trophy designs changed in 2011–12.",
+    "backgroundNote": "The football series started in 1894, stopped after 1934, and returned in 1977. The broader Iowa Corn Cy-Hawk Series has its own all-sports standings; football trophy designs changed in 2011–12.",
     "sources": [
       {
         "title": "University of Iowa — 2025 football guide, Cy-Hawk Trophy history",
@@ -76,7 +76,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "arizona-state"
     ],
     "highlight": "An 1899 silver-plated trophy was rediscovered decades later and now moves between the universities under archival supervision.",
-    "background": "The 1899 opponent was then called Arizona Territorial Normal School (later ASU); Arizona became a state in 1912. The original cup's location was unknown for decades and it has not served continuously as the game trophy. Modern descriptions calling it the oldest rivalry trophy refer to its date, not unbroken use.",
+    "backgroundNote": "The 1899 opponent was then called Arizona Territorial Normal School (later ASU); Arizona became a state in 1912. The original cup's location was unknown for decades and it has not served continuously as the game trophy. Modern descriptions calling it the oldest rivalry trophy refer to its date, not unbroken use.",
     "sources": [
       {
         "title": "Arizona Athletics — Territorial Cup historical account",
@@ -110,7 +110,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "wisconsin"
     ],
     "highlight": "The lost Slab of Bacon resurfaced in 1994; Paul Bunyan's Axe has been the shared football prize since 1948.",
-    "background": "Minnesota documents an 1890 origin, a 1906 gap, Slab of Bacon adoption in 1930 and its reappearance in 1994; Wisconsin's W Club introduced the current Axe in 1948. Do not claim an unbroken every-year series since 1890.",
+    "backgroundNote": "Minnesota documents an 1890 origin, a 1906 gap, Slab of Bacon adoption in 1930 and its reappearance in 1994; Wisconsin's W Club introduced the current Axe in 1948. Do not claim an unbroken every-year series since 1890.",
     "sources": [
       {
         "title": "Minnesota Athletics — Paul Bunyan's Axe and the lost Slab of Bacon",
@@ -136,7 +136,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "kansas-state"
     ],
     "highlight": "The Jayhawks and Wildcats share one state symbol and an uninterrupted football series dating to 1911.",
-    "background": "The schools disagree about parts of the all-time series tally because of a historical forfeiture; CTG avoids assigning a definitive win count. Rivalry dates back to 1902 but was interrupted before becoming annual from 1911. Governor's Cup era began 1969.",
+    "backgroundNote": "The schools disagree about parts of the all-time series tally because of a historical forfeiture; CTG avoids assigning a definitive win count. Rivalry dates back to 1902 but was interrupted before becoming annual from 1911. Governor's Cup era began 1969.",
     "sources": [
       {
         "title": "Kansas Athletics — 2025 Sunflower Showdown history and series continuity",
@@ -170,7 +170,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "texas"
     ],
     "highlight": "The famous Golden Hat began as a Bronze Hat in 1941; its gold appearance dates to a later redesign.",
-    "background": "The football series began in 1900; Dallas has hosted the yearly fixture since 1912, with State Fair setting from 1929. The trophy was originally bronze in 1941; university histories agree it became gold in the 1970s. Do not call the 1941 award gold-colored.",
+    "backgroundNote": "The football series began in 1900; Dallas has hosted the yearly fixture since 1912, with State Fair setting from 1929. The trophy was originally bronze in 1941; university histories agree it became gold in the 1970s. Do not call the 1941 award gold-colored.",
     "sources": [
       {
         "title": "Texas Athletics — Red River Rivalry history, Dallas and State Fair",
@@ -200,7 +200,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "ole-miss"
     ],
     "highlight": "The 1927 student agreement called for improved athletic relations, clean sportsmanship and a lasting tradition.",
-    "background": "The series started in 1901, the trophy in 1927; the name 'Egg Bowl' became popular in newspaper coverage only in the late 1970s. University sources differ on some newspaper naming attribution dates; don't present a single exact year as the uncontested origin. The 1926 crowd disorder is history, not conduct to celebrate.",
+    "backgroundNote": "The series started in 1901, the trophy in 1927; the name 'Egg Bowl' became popular in newspaper coverage only in the late 1970s. University sources differ on some newspaper naming attribution dates; don't present a single exact year as the uncontested origin. The 1926 crowd disorder is history, not conduct to celebrate.",
     "sources": [
       {
         "title": "Ole Miss Athletics — Golden Egg origin and students' 1927 resolution",
@@ -234,7 +234,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "west-virginia"
     ],
     "highlight": "The universities jointly announced renewed home-and-home games for 2029 through 2036, after a scheduled break in 2026–28.",
-    "background": "The series started 1895; annual football stopped after 2011 and games resumed 2022–25. Both athletics departments announced scheduled 2029–2036 dates, not guaranteed future results. Categorize as intermittent in December 2026.",
+    "backgroundNote": "The series started 1895; annual football stopped after 2011 and games resumed 2022–25. Both athletics departments announced scheduled 2029–2036 dates, not guaranteed future results. Categorize as intermittent in December 2026.",
     "sources": [
       {
         "title": "Pitt Athletics — 2025 extension announcement, historic series",
@@ -260,7 +260,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "texas-am"
     ],
     "highlight": "A cherished football series returned in 2024 after an 11-season hiatus, alongside a renewed all-sports showcase.",
-    "background": "The series began 1894; annual meetings took place through 2011, then resumed in 2024. A separate annual all-sports Lone Star Showdown trophy began 2004–05, paused after 2011–12, and was reimagined for 2024–25. Avoid confusing its origin with the football origin.",
+    "backgroundNote": "The series began 1894; annual meetings took place through 2011, then resumed in 2024. A separate annual all-sports Lone Star Showdown trophy began 2004–05, paused after 2011–12, and was reimagined for 2024–25. Avoid confusing its origin with the football origin.",
     "sources": [
       {
         "title": "Texas A&M Athletics — Lone Star Showdown history and all-sports charter",
@@ -294,7 +294,7 @@ export const waveFourRivalries: readonly RivalryPilot[] = [
       "northwestern"
     ],
     "highlight": "Fans of both universities helped select a new, respectful trophy in 2009; the design came from cartoonist Dick Locher.",
-    "background": "Original football meetings date to 1892. The earlier trophy was retired in 2008 out of respect for Native American Nations; the Land of Lincoln Trophy was jointly announced in 2009 and debuted that fall. Avoid using the retired award name as a present-day title or making light of its harmful representation.",
+    "backgroundNote": "Original football meetings date to 1892. The earlier trophy was retired in 2008 out of respect for Native American Nations; the Land of Lincoln Trophy was jointly announced in 2009 and debuted that fall. Avoid using the retired award name as a present-day title or making light of its harmful representation.",
     "sources": [
       {
         "title": "Illinois Athletics — 2009 universities' joint new-trophy announcement",
