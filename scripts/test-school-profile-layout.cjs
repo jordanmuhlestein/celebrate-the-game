@@ -65,6 +65,7 @@ test("rivalry top color bars name both schools with contrast-safe text and a lin
   assert.ok(start >= 0 && end > start);
   assert.match(artwork, /card\.sourceSchoolName/);
   assert.match(artwork, /card\.opponentName/);
+  assert.doesNotMatch(artwork, /card\.sourceColorName|card\.opponentColorName|styles\.colorLabel|<small/);
   assert.match(artwork, /readableTextOn\(/);
   assert.match(artwork, /href=\{`\/schools\/\$\{card\.opponentSlug\}`\}/);
 });
