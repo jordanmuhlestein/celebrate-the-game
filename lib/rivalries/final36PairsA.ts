@@ -18,15 +18,15 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · goairforcefalcons.com",
         "href": "https://goairforcefalcons.com/news/2026/11/8/football-air-force-earns-cic-trophy-with-24-21-win-at-army"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · goairforcefalcons.com",
         "href": "https://goairforcefalcons.com/documents/download/2026/11/2/09._Air_Force_Game_Notes_at_Army.pdf"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · navysports.com",
         "href": "https://navysports.com/news/2026/9/28/football-navy-travels-to-air-force-for-opening-leg-of-commander-in-chiefs-trophy.aspx"
       }
     ]
@@ -48,15 +48,15 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · gotigersgo.com",
         "href": "https://gotigersgo.com/news/2026/9/2/football-tigers-set-to-host-arkansas-state-in-home-opener-at-newly-renovated-simmons-bank-liberty-stadium"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · astateredwolves.com",
         "href": "https://astateredwolves.com/sports/football/opponent-history/university-of-memphis/96"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · gotigersgo.com",
         "href": "https://gotigersgo.com/sports/football/stats/2026"
       }
     ]
@@ -78,15 +78,15 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · baylorbears.com",
         "href": "https://baylorbears.com/news/2026/11/15/football-baylor-hosts-no-11-texas-tech-on-senior-day-saturday"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · baylorbears.com",
         "href": "https://baylorbears.com/sports/football/opponent-history/texas-tech-university/41"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · baylorbears.com",
         "href": "https://baylorbears.com/news/2026/11/21/football-recap-vs-texas-tech"
       }
     ]
@@ -108,19 +108,19 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · bceagles.com",
         "href": "https://bceagles.com/sports/football/opponent-history/notre-dame/28"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · bceagles.com",
         "href": "https://bceagles.com/documents/download/2025/10/28/GAME_9_BC_NOTES_102725.pdf"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · bceagles.com",
         "href": "https://bceagles.com/sports/football/schedule/1975"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · bceagles.com",
         "href": "https://bceagles.com/news/2012/11/8/The_Holy_War_Greatest_Moments"
       }
     ]
@@ -142,19 +142,19 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · gozips.com",
         "href": "https://gozips.com/sports/football/opponent-history/buffalo/10"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · ubbulls.com",
         "href": "https://ubbulls.com/sports/football/opponent-history/university-of-akron/13"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · gozips.com",
         "href": "https://gozips.com/news/2000/11/6/11_6_2000_2891"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · gozips.com",
         "href": "https://gozips.com/news/2014/11/7/11_7_2014_1559"
       }
     ]
@@ -176,15 +176,15 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · appstatesports.com",
         "href": "https://appstatesports.com/news/2019/4/18/app-state-charlotte-announce-four-game-football-series.aspx"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · appstatesports.com",
         "href": "https://appstatesports.com/news/2026/5/27/kickoff-times-tv-designations-announced-for-six-football-games-in-2026.aspx"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · appstatesports.com",
         "href": "https://appstatesports.com/sports/football/stats/2026"
       }
     ]
@@ -206,11 +206,11 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · cubuffs.com",
         "href": "https://cubuffs.com/news/2024/9/7/football-buffs-at-nebraska-what-you-need-to-know"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · cubuffs.com",
         "href": "https://cubuffs.com/sports/football/opponent-history/nebraska/28"
       }
     ]
@@ -232,15 +232,15 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · bluehens.com",
         "href": "https://bluehens.com/sports/football/opponent-history/james-madison-university/25"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · jmusports.com",
         "href": "https://jmusports.com/sports/football/opponent-history/delaware/35"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · bluehens.com",
         "href": "https://bluehens.com/sports/football/opponent-history/james-madison-hall-of-fame-weekend/25"
       }
     ]
@@ -262,15 +262,15 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · emueagles.com",
         "href": "https://emueagles.com/news/2026/11/4/football-a-new-piece-of-history-for-a-rivalry-124-years-in-the-making"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · emueagles.com",
         "href": "https://emueagles.com/documents/download/2026/11/12/26_FB_Notes_11_WMU.pdf"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · cmuchippewas.com",
         "href": "https://cmuchippewas.com/news/2026/10/31/football-news-notes-motor-city-maction-wednesday-night-versus-eastern-michigan-at-ford-field"
       }
     ]
@@ -292,15 +292,15 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · gowyo.com",
         "href": "https://gowyo.com/news/2026/9/21/football-cowboys-host-hawai-i-on-homecoming-in-gold-out-of-war-memorial-stadium"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · hawaiiathletics.com",
         "href": "https://hawaiiathletics.com/sports/football"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · hawaiiathletics.com",
         "href": "https://hawaiiathletics.com/sports/2014/5/14/FB_0514143420"
       }
     ]
@@ -322,15 +322,15 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · ksuowls.com",
         "href": "https://ksuowls.com/sports/football/opponent-history/jacksonville-state-university/29"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · jaxstate.com",
         "href": "https://jaxstate.com/sports/football"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · ksuowls.com",
         "href": "https://ksuowls.com/sports/football/stats/2017/-3-jacksonville-state/boxscore/7682"
       }
     ]
@@ -352,19 +352,19 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · latechsports.com",
         "href": "https://latechsports.com/news/2014/10/24/_LATechFB_to_Unveil_White_Helmets_in_Rivalry_in_Dixie_Game_at_Southern_Miss"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · southernmiss.com",
         "href": "https://southernmiss.com/documents/download/2018/6/21/13783__m_footbl_2013_14_misc_non_event__110913-latc-their-game-notes.pdf"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · latechsports.com",
         "href": "https://latechsports.com/news/2013/1/30/dates_set_for_inaugural_conference_usa_football_schedule"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · latechsports.com",
         "href": "https://latechsports.com/news/2014/10/24/_latechfb_to_unveil_white_helmets_in_rivalry_in_dixie_game_at_southern_miss"
       }
     ]
@@ -386,19 +386,19 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · libertyflames.com",
         "href": "https://libertyflames.com/news/2014/11/20/between-the-lines-beat-coastal-rivalry"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · libertyflames.com",
         "href": "https://libertyflames.com/sports/football/opponent-history/coastal-carolina/13"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · libertyflames.com",
         "href": "https://libertyflames.com/sports/football/opponent-history/no-44-coastal-carolina/13"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · libertyflames.com",
         "href": "https://libertyflames.com/news/2026/9/23/football-game-day-coastal-carolina"
       }
     ]
@@ -420,15 +420,15 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
     "backgroundNote": "School histories document this relationship; future scheduling is subject to change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · umterps.com",
         "href": "https://umterps.com/news/2021/9/3/football-a-rivalry-reignited-maryland-takes-on-west-virginia-in-border-battle"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · wvusports.com",
         "href": "https://wvusports.com/news/2021/8/30/football-west-virginia-maryland-game-notes"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · umterps.com",
         "href": "https://umterps.com/sports/football/opponent-history/west-virginia-university/205"
       }
     ]
