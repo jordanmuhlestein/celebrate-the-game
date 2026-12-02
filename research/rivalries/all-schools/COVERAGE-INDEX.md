@@ -154,6 +154,18 @@ Source: current CTG Supabase `schools`, `conferences` and legacy `rivalries` tab
 | Sun Belt Conference | University of South Alabama | `south-alabama` | 0 | 0 |  |
 | Sun Belt Conference | University of Southern Mississippi | `southern-mississippi` | 0 | 0 |  |
 
+## Research-stage progress (not published)
+
+As of **December 1, 2026**, Wave 1 has **10 complete source-led pair dossiers**, each with a short card, original 300–500-word feature, documented second-pass author fact review, and source-to-claim matrix. These 10 new pairs encompass **16 school profiles**, of which **14 lack a currently published rivalry story**. The on-site reviewed coverage above remains **14 school profiles / 12 pair stories** until Wave 1 is explicitly approved and merged. Do **not** count staged stories as published.
+
+- Wave 1 full research and publishing holds: `WAVE-01-EDITORIAL-HANDOFF.md` and `wave-01/*.md` in **Draft PR #24**
+- Wave 1 live-component proposal: **Draft PR #25**, ten shared cards, read-only fixture render, pending founder and independent editorial review
+- Wave 2: **ten additional unique pair candidates covering 20 additional school profiles** with institutional source leads in `WAVE-02-DISCOVERY.md`. Discovery only; the second wave has **not** yet produced final source-checked article drafts.
+- Before any other new publication, verify opponent identities, historical names, official colors, current/historic status, legal photo rights and both university perspectives. Never silently promote legacy database leads.
+
+### Wave 1 staged-but-unpublished school slugs
+`cal`, `clemson`, `duke`, `florida`, `florida-state`, `miami`, `north-carolina`, `north-carolina-state`, `oregon`, `oregon-state`, `south-carolina`, `stanford`, `virginia`, `virginia-tech`, `washington`, `washington-state`.
+
 ## Research method
 1. Discover additional named, unnamed, former-conference, state, traditional, and major basketball rivalries from both universities' published material; do not assume the legacy database is exhaustive.
 2. Check names, origins, trophies, historical dates, multiple sports and whether the relationship is currently scheduled or historic. Record controversies/contradictory histories explicitly.
