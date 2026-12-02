@@ -166,6 +166,25 @@ As of **December 1, 2026**, Wave 1 has **10 complete source-led pair dossiers**,
 ### Wave 1 staged-but-unpublished school slugs
 `cal`, `clemson`, `duke`, `florida`, `florida-state`, `miami`, `north-carolina`, `north-carolina-state`, `oregon`, `oregon-state`, `south-carolina`, `stanford`, `virginia`, `virginia-tech`, `washington`, `washington-state`.
 
+### Wave 2 — research-complete, NOT published
+
+**Ten additional shared rivalry dossiers covering 20 new school profiles** were researched and drafted on December 1, 2026. Every pair has two-paragraph card text, 300–500-word original feature, university sources and an internal claim audit. Code previews are staged in **Draft PR #26**; authoritative research remains in **Draft PR #24**. No new story was published or added to the live website.
+
+| Canonical pair | Research status |
+|---|---|
+| `bowling-green--toledo` | Battle of I-75 — drafted; trophy redesign chronology reviewed |
+| `akron--kent-state` | Wagon Wheel — drafted; original buggy narrative identified as legend |
+| `miami-(ohio)--ohio` | Battle of the Bricks — drafted; 1908 first-game date distinct from title origin |
+| `central-michigan--western-michigan` | Victory Cannon — drafted; 2008 student government trophy |
+| `ball-state--northern-illinois` | Bronze Stalk — drafted; 2026 NIU football conference transition flagged |
+| `appalachian-state--georgia-southern` | Appalachian State/Georgia Southern — drafted; neutral name and 1932 origin |
+| `south-alabama--troy` | Battle for the Belt — drafted; Troy digital HEX still unverified |
+| `florida-atlantic--florida-international` | Shula Bowl — drafted; 2002 origin and 2023 scheduling gap |
+| `southern-mississippi--tulane` | Battle for the Bell — drafted; 1999 trophy, 1979 series |
+| `houston--rice` | Bayou Bucket — drafted; no definite return after 2025 |
+
+**As of this research milestone:** The live code remains at **12 published pair relationships on 14 school profiles**. Wave 1 adds ten *unpublished* pair stories across 16 school profiles; Wave 2 adds ten more unpublished pair stories across 20 more profiles. The staged research index must never be mistaken for publication coverage.
+
 ## Research method
 1. Discover additional named, unnamed, former-conference, state, traditional, and major basketball rivalries from both universities' published material; do not assume the legacy database is exhaustive.
 2. Check names, origins, trophies, historical dates, multiple sports and whether the relationship is currently scheduled or historic. Record controversies/contradictory histories explicitly.
