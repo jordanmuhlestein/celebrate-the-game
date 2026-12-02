@@ -15,7 +15,7 @@ Ten shared rivalry relationships covering twenty existing CTG university profile
 
 | Relationship | Shared story focus | Remaining editorial consideration |
 |---|---|---|
-| [Battle of I-75](wave-02/bowling-green--toledo.md) — Bowling Green–Toledo | Nearby campuses; original football 1919; 2011 joint respectful trophy redesign; first award 2012 | Do not reintroduce retired prior trophy as current, do not conflate year announced and first awarded |
+| [Battle of I-75](wave-02/bowling-green--toledo.md) — Bowling Green–Toledo | Nearby campuses; original football 1919; 2011 joint respectful redesign and official award; completed trophy first physically hoisted in 2012 | Do not reintroduce retired prior trophy as current, do not conflate the 2011 official award with the 2012 first physical lifting |
 | [Wagon Wheel](wave-02/akron--kent-state.md) — Akron–Kent State | Football since 1923; 1946 traveling wheel; unusual 1870 buggy *legend* | Do not present alleged historic buggy incident as fact; all-sports Wagon Wheel Challenge ended after 2022–23 |
 | [Battle of the Bricks](wave-02/miami-(ohio)--ohio.md) — Miami (Ohio)–Ohio | Oxford/Athens bricks and longstanding university roots; 1908 football history | First meeting date does not establish date the present rivalry *name* was adopted; confirm Miami University archive if future attribution needed |
 | [Victory Cannon](wave-02/central-michigan--western-michigan.md) — Central/Western Michigan | Student governments created traveling cannon prize in 2008 | Not the separate three-way Michigan MAC Trophy with Eastern Michigan |
