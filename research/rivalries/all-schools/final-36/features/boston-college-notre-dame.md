@@ -19,7 +19,7 @@ Boston College itself has used the nickname Holy War for the series, while descr
 
 The most interesting thing to ask a graduate might not be who won a famous game. It might be what the campus taught them, which traditions welcomed them as a first-year student, and what music, buildings or ordinary routines still make the place feel like home.
 
-Boston College's records document another football meeting November 14, 2026, at Notre Dame, when the Irish won 41–7. That modern date is a reminder that changing conferences and schedules have not erased the connection entirely. Yet the series has been intermittent, so it should not be presented as an uninterrupted annual ritual.
+Boston College's records document another football meeting November 14, 2026, at Notre Dame, when the Irish won 41–7. That modern date is a reminder that changing conferences and schedules have not erased the connection entirely. The meetings have been intermittent rather than annual, giving each reunion its own place in the universities' shared memory.
 
 Families who follow either team have good reasons to take a trip to the other university. A Notre Dame fan can discover what a Boston-area campus is like; an Eagles supporter can experience the campus surroundings that mean so much to a Fighting Irish family.
 
