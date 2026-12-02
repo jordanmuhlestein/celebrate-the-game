@@ -13,9 +13,9 @@ The schools met again October 10, 2026, preserving a remarkably long annual appo
 
 Wake Forest and NC State have a distinction few college football neighbors can match: a relationship that keeps finding its way back onto the autumn calendar. The universities represent different experiences of North Carolina, but their students have inherited a remarkably steady appointment.
 
-NC State's historical records place the first football meeting in 1895. The schools later began their consecutive annual run in 1910, a tradition carried by changing generations of players, faculty, alumni and families. Both university records include the October 10, 2026 meeting, when Wake Forest won 38–14 in Raleigh. That recent chapter belongs to a college sports story stretching back to a world almost impossible to recognize today.
+NC State's full records date the first game to October 19, 1895, while Wake Forest's institutional notes independently identify the annual sequence beginning in 1910. The schools later began their consecutive annual run in 1910, a tradition carried by changing generations of players, faculty, alumni and families. Both university records include the October 10, 2026 meeting, when Wake Forest won 38–14 in Raleigh. That recent chapter belongs to a college sports story stretching back to a world almost impossible to recognize today.
 
-Those early years deserve careful research. One school's modern online opponent list reaches back only to 1917, which does not mean the first game occurred then. A record table can tell the truth about the games it contains while omitting chapters that happened earlier.
+The series began October 19, 1895, when the universities played to a 4–4 tie. Its long sequence of annual meetings began in 1910, later spanning Wake Forest's move from its original town to Winston-Salem. Students at both schools have inherited a meeting older than many of their best-loved campus customs.
 
 Wake Forest's move to Winston-Salem gave its university community a different setting, while NC State grew in Raleigh. The campuses have distinct architecture and traditions, and supporters would have reasons to cherish them even if no football game had ever been scheduled.
 
@@ -36,3 +36,5 @@ Wake Forest and NC State offer a lesson in lasting rivalry: familiarity does not
 **Full feature word count:** Recalculate after editorial revision; original draft 347
 
 **Additional institutional corroboration:** [NC State opponent history, 1895–2026](https://gopack.com/sports/football/opponent-history/16-wake-forest/45) · [Wake Forest opponent history through Oct. 10, 2026](https://godeacs.com/sports/football/opponent-history/nc-state-university/92) · [Wake Forest 2025 postgame notes affirming annual series since 1910](https://godeacs.com/documents/download/2025/9/12/2025_Wake_Forest_Football_Postgame_Notes_-_NC_State.pdf)
+
+**Audit addendum Dec. 1, 2026:** NC State opponent ledger confirms first game Oct. 19, 1895, 4–4 tie; Wake Forest 2025 game notes say annually played since 1910; Wake's 2026 actual game report confirms 38–14 victory at Raleigh on Oct. 10. Do not call truncated Wake 1917 online opponent table the beginning. 'Wake Forest's move' is historical geographical context, not a football rivalry origin claim. https://gopack.com/sports/football/opponent-history/16-wake-forest/45 ; https://godeacs.com/news/2026/10/10/football-second-half-surge-sparks-demon-deacons-to-38-14-win-over-big-four-rival-nc-state
