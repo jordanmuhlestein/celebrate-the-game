@@ -1,0 +1,50 @@
+.page{--green:#1b5e20;--ink:#213d35;--paper:#f7f4ea;--border:#dfd8c7;min-height:100vh;background:var(--paper);color:var(--ink);}
+.page a:focus-visible{outline:3px solid #b98c34;outline-offset:4px;border-radius:4px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 94% 14%,#34744b 0%,transparent 40%),linear-gradient(130deg,#123e25 5%,#1b5e32 65%,#315a3e 100%);color:#fffdf5;padding:clamp(36px,7vw,86px) clamp(22px,5vw,76px);min-height:435px}
+.heroOrnament{position:absolute;width:530px;height:530px;right:-175px;top:-235px;transform:rotate(-19deg);opacity:.13;border:2px solid #efd5a1;border-radius:50%;box-shadow:0 0 0 46px #123e25,0 0 0 48px #f0d59a,0 0 0 96px #133e28,0 0 0 98px #efd5a1;pointer-events:none}
+.heroContent{position:relative;max-width:1150px;margin:auto}
+.back{color:#f0dfb0;text-decoration:underline;text-underline-offset:4px;font-size:.88rem;font-weight:700}
+.eyebrow{font-size:.74rem;letter-spacing:.19em;font-weight:800;text-transform:uppercase;margin:54px 0 16px;color:#e7d2a0}
+.hero h1{font:700 clamp(2.8rem,6vw,5.3rem)/1.06 Georgia,"Times New Roman",serif;max-width:15ch;margin:0;letter-spacing:-.025em;text-wrap:balance}
+.hero h1 em{font-weight:400;color:#e9c77d}
+.heroDescription{max-width:69ch;font-size:clamp(1.03rem,1.9vw,1.23rem);line-height:1.7;margin:25px 0;color:#f3ede1}
+.heroStats{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:31px;color:#f6eaca;font-size:.93rem}
+.heroStats strong{font:700 1.5rem Georgia,serif;color:#fff}
+.statDot{opacity:.75}
+.content{max-width:1260px;margin:0 auto;padding:clamp(28px,5vw,64px) clamp(18px,4vw,52px)}
+.section{margin-bottom:70px}
+.sectionHead{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:30px}
+.kicker{font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#47724b;margin:0 0 10px}
+.section h2,.snapshotSection h2{font:700 clamp(2rem,3.8vw,3.35rem)/1.14 Georgia,serif;letter-spacing:-.025em;color:#1e402e;margin:0 0 12px;text-wrap:balance}
+.sectionDescription,.snapshotSection>p:not(.kicker){font-size:1.04rem;line-height:1.7;color:#55685b;max-width:70ch;margin:0}
+.edition{font-size:.68rem;font-weight:800;letter-spacing:.13em;padding:12px 14px;border-top:1px solid #a1a991;border-bottom:1px solid #a1a991;white-space:nowrap;color:#365b40}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.storyCard{display:flex;flex-direction:column;min-width:0;background:#fffdf7;border:1px solid var(--border);border-radius:15px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 3px 9px rgb(26 58 38 / 5%);transition:box-shadow .2s ease,transform .2s ease}
+.storyCard:hover{transform:translateY(-3px);box-shadow:0 12px 29px rgb(26 58 38 / 13%)}
+.teams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:relative;min-height:116px}
+.team{display:flex;align-items:center;justify-content:center;text-align:center;padding:20px 26px;min-width:0}
+.team span{display:block;font:700 clamp(.86rem,1.35vw,1.1rem)/1.35 Georgia,serif;overflow-wrap:anywhere;text-wrap:balance}
+.team+.team{border-left:3px solid #fffdf7}
+.ampersand{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:33px;height:33px;display:grid;place-items:center;border-radius:50%;background:#fffdf7;border:1px solid #d7cdb7;color:#2d4d3b;font:700 1rem Georgia,serif;box-shadow:0 2px 7px #0002}
+.cardBody{padding:26px clamp(20px,3vw,30px) 28px;display:flex;flex:1;flex-direction:column}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#576960;letter-spacing:.035em;font-weight:750;font-size:.71rem;line-height:1.5}
+.newTag{color:#226338;font-weight:850;background:#eaf2e6;border-radius:99px;padding:3px 9px;white-space:nowrap}
+.cardBody h3{font:700 clamp(1.47rem,2.15vw,2.05rem)/1.23 Georgia,serif;color:#203e31;margin:14px 0 13px;text-wrap:balance}
+.cardBody p{line-height:1.68;color:#4e6057;font-size:.99rem;margin:0 0 20px}
+.readMore{display:inline-block;align-self:flex-start;margin-top:auto;border-bottom:1.5px solid #65856b;padding:0 0 5px;color:#245c36;font-weight:800;font-size:.87rem}
+.messageBand{margin:12px 0 72px;background:#e9eee0;border:1px solid #d4dfce;border-radius:12px;padding:28px;display:flex;align-items:center;justify-content:center;gap:24px;color:#2a5b39;text-align:center}
+.messageBand p{font:italic 500 clamp(1.08rem,2vw,1.55rem)/1.5 Georgia,serif;max-width:65ch;margin:0}.star{font-size:1.4rem;color:#ae914c}
+.snapshotSection{padding:38px clamp(20px,4vw,48px);background:#ece9dd;border-radius:18px;border:1px solid #dbd5c3}
+.snapshotGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0 0;padding:0;list-style:none}
+.snapshotGrid li{min-width:0}
+.snapshotGrid a{display:flex;flex-direction:column;gap:7px;height:100%;background:#fffdf7;border:1px solid #ddd5c4;border-radius:9px;padding:18px;text-decoration:none;color:#2b5638}
+.snapshotGrid a:hover{background:#f5f8ee}
+.snapshotGrid strong{font:700 1.13rem/1.3 Georgia,serif}
+.snapshotGrid span{color:#677367;font-size:.77rem;line-height:1.5}
+.footer{text-align:center;margin:70px 0 12px;padding:28px 0 0;border-top:1px solid #d3cfbc}
+.footerMark{color:#bd9959;font-size:1.4rem}
+.footer p{font:italic 600 clamp(1.05rem,2vw,1.36rem) Georgia,serif;color:#31593c;margin:12px 0 15px}
+.footer a{color:#245b36;font-size:.88rem;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:900px){.snapshotGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.edition{display:none}}
+@media(max-width:670px){.hero{min-height:auto;padding:34px 22px 45px}.eyebrow{margin-top:45px}.heroOrnament{right:-390px}.heroStats{gap:12px}.statDot{display:none}.heroStats span:not(.statDot){width:100%}.grid,.snapshotGrid{grid-template-columns:1fr}.teams{min-height:103px}.team{padding:17px 18px}.team span{font-size:.89rem}.cardBody{padding:21px 21px 24px}.messageBand{gap:10px;padding:23px 14px}.star{display:none}.section{margin-bottom:52px}.content{padding:32px 17px}.snapshotSection{padding:26px 17px}}
+@media(prefers-reduced-motion:reduce){.storyCard{transition:none}.storyCard:hover{transform:none}}
