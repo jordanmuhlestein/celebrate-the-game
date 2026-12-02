@@ -16,7 +16,7 @@ Instead of copying another school's mascot or borrowing a familiar trophy shape,
 That choice reveals something generous about rivalry. A border can be a dividing line, but it can also be the place where neighbors meet. Both university communities helped make a tradition out of an object that neither school could really claim as exclusively its own.
 Fargo and Brookings offer different student experiences. Alumni from either school have personal reasons for loving the campus they attended. The Dakota Marker simply provides another reason to learn about the university on the other side of the state line.
 The matchup's scheduling context needs special care as North Dakota State moves into a different level of football competition in 2026. The story is historically significant, but a beloved annual appointment is not guaranteed simply because it has happened often before.
-There is also a CTG product issue: South Dakota State is not one of the website's current 138 school profiles. That is a reason to create an honest external-opponent feature, not to replace a genuine century-old relationship with a less meaningful on-directory pairing.
+There is a lovely detail in the trophy's beginnings: North Dakota State's Blue Key Honor Society proposed the Marker, while the student associations at both universities shared ownership of the award. The idea was not simply to award a prize to one side. It was to make something meaningful to both. A stone marking a boundary became an object that could travel between neighbors.
 
 ## Source and history caveats
 
