@@ -25,7 +25,6 @@ export type RivalryCard = {
 
 function RivalryCardView({ card }: { card: RivalryCard }) {
   const sourceColor = card.sourceSchoolColor ?? "#234448";
-  const opponentColor = card.opponentSchoolColor ?? "#d5a14a";
 
   return (
     <article className={styles.card}>
