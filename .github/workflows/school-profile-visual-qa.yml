@@ -80,7 +80,7 @@ jobs:
           done
           # Check that the new rivalry directory is a real page, not a blank or not-found response.
           curl --silent --show-error --fail http://127.0.0.1:3000/rivalries > /tmp/ctg-rivalry-index.html
-          if ! grep -Fq "Ten new reasons to explore" /tmp/ctg-rivalry-index.html; then
+          if ! grep -Fq "One rivalry for every school" /tmp/ctg-rivalry-index.html; then
             echo "Rivalries collection failed to render" >&2
             exit 1
           fi
