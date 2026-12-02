@@ -46,7 +46,12 @@ test("fixture builds reject inherited database credentials and cannot select fix
 test("fixture queries provide the sample pages and fail closed for mutations", async () => {
   const { supabase } = loadTypeScript("lib/preview/fixture-client.ts");
   const { data } = await supabase.from("schools").select().eq("ConferenceID", 1).order("SchoolName");
-  assert.deepEqual(data.map((school) => school.SchoolSlug), ["boston-college", "clemson", "duke", "florida-state"]);
+  // Wave 1 adds representative ACC research fixtures; all remain synthetic, read-only.
+  assert.deepEqual(data.map((school) => school.SchoolSlug), [
+    "boston-college", "clemson", "duke", "florida-state",
+    "north-carolina-state", "stanford", "cal", "miami",
+    "north-carolina", "virginia", "virginia-tech",
+  ]);
   assert.equal(supabase.from("schools").select().eq("SchoolSlug", "no-such-school").single().data, null);
   assert.throws(() => supabase.from("feedback").insert([{ feedbacktext: "must stay offline" }]), /read-only fixture/);
   assert.equal(supabase.from("schools").update, undefined);
