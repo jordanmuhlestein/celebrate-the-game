@@ -268,7 +268,7 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
       "The universities met for the 129th time in September 2026, but Cincinnati has since described the football series as paused with no future game scheduled. The shared story remains worth discovering even during a break."
     ],
     "highlight": "Cincinnati and Miami University began playing football in 1888, and their long history has become the Battle for the Victory Bell.",
-    "backgroundNote": "Do not claim future football games are scheduled after 2026. An older 2017 series extension announced games through 2029, but Cincinnati's September 21, 2026 account states the series has paused with none currently scheduled. First meeting 1888, traveling trophy replica later; distinguish original Harrison Hall bell from modern award.",
+    "backgroundNote": "No future football meetings are currently scheduled after September 2026. An older 2017 series extension had announced games through 2029, but Miami University's September 10, 2026 report identifies that month's matchup as the last currently scheduled. First meeting 1888, traveling trophy replica later; distinguish original Harrison Hall bell from modern award.",
     "sources": [
       {
         "title": "Cincinnati Athletics — 129th Battle for the Victory Bell, Sept. 2026",
@@ -279,7 +279,7 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
         "href": "https://miamiredhawks.com/news/2026/9/15/football-redhawks-face-bearcats-for-129th-time-on-saturday"
       },
       {
-        "title": "Cincinnati Athletics — Sept. 21, 2026 series hiatus confirmation",
+        "title": "Miami University — Sept. 10, 2026 final currently scheduled game",
         "href": "https://miamioh.edu/news/2026/09/home-opener-tql-stadium-ahead-for-redhawk-football.html"
       },
       {
