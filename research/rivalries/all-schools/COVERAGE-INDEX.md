@@ -178,7 +178,7 @@ As of **December 1, 2026**, Wave 1 has **10 complete source-led pair dossiers**,
 | `central-michigan--western-michigan` | Victory Cannon — drafted; 2008 student government trophy |
 | `ball-state--northern-illinois` | Bronze Stalk — drafted; 2026 NIU football conference transition flagged |
 | `appalachian-state--georgia-southern` | Appalachian State/Georgia Southern — drafted; neutral name and 1932 origin |
-| `south-alabama--troy` | Battle for the Belt — drafted; Troy digital HEX still unverified |
+| `south-alabama--troy` | Battle for the Belt — drafted; Troy Cardinal #910039 and Black #000000 verified from official university brand toolkit |
 | `florida-atlantic--florida-international` | Shula Bowl — drafted; 2002 origin and 2023 scheduling gap |
 | `southern-mississippi--tulane` | Battle for the Bell — drafted; 1999 trophy, 1979 series |
 | `houston--rice` | Bayou Bucket — drafted; no definite return after 2025 |
