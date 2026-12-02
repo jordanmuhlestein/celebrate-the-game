@@ -14,13 +14,14 @@ export const waveTwoRivalries: readonly RivalryPilot[] = [
     schools: ["bowling-green", "toledo"],
     paragraphs: [
       "Bowling Green and Toledo are connected by just a short trip along Interstate 75. The Falcons and Rockets first met in football in 1919, and generations of students have learned to recognize a familiar opponent just down the road.",
-      "In 2011, leaders from both universities jointly chose a new trophy after listening to Native American community members about the symbolism of its predecessor. The Battle of I-75 trophy was first awarded in 2012. It's a thoughtful reminder that the best traditions can grow more welcoming with time.",
+      "In 2011, leaders from both universities jointly chose a new trophy after listening to Native American community members about the symbolism of its predecessor. The replacement was officially awarded in 2011, although the finished sculpture was first raised in 2012. It's a thoughtful reminder that the best traditions can grow more welcoming with time.",
     ],
-    highlight: "The universities chose a new traveling trophy in 2011 after listening to Native American community members; Toledo records its first presentation in 2012.",
-    backgroundNote: "The football series began in 1919. The prior trophy was formally retired in 2011; the Battle of I-75 trophy was first awarded in 2012.",
+    highlight: "The universities chose a new traveling trophy in 2011 after listening to Native American community members; the award began in 2011 and the physical trophy was first hoisted in 2012.",
+    backgroundNote: "The football series began in 1919. The prior trophy was formally retired in 2011; the new trophy was officially awarded in 2011, but was not ready for its first on-field lifting until 2012.",
     sources: [
       { title: "Bowling Green Athletics, joint 2011 trophy announcement", href: "https://bgsufalcons.com/news/2011/10/10/FB_1010113720" },
       { title: "Toledo Athletics, parallel 2011 announcement", href: "https://utrockets.com/news/2011/10/10/Toledo_and_Bowling_Green_Announce_New_Battle_of_I_75_Trophy_for_Football_Series" },
+      { title: "Toledo Athletics (2017) — awarded in 2011, first hoisted in 2012", href: "https://utrockets.com/news/2017/11/13/football-rockets-head-to-bowling-green-for-annual-battle-of-i-75" },
       { title: "University of Toledo, History and Traditions", href: "https://www.utoledo.edu/traditions/" },
       { title: "Bowling Green Athletics, Battle of I-75 All-Sports program (2025)", href: "https://bgsufalcons.com/sports/2025/9/26/battle-of-i-75" },
     ],

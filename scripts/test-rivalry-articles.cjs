@@ -56,3 +56,12 @@ test("article pages are entirely read-only and carry no unlicensed university im
   assert.doesNotMatch(article, /\.from\(|\.insert\(|\.update\(|\.upsert\(/);
   assert.doesNotMatch(article, /<Image|<img/);
 });
+
+test("Battle of I-75 separates 2011 official award from 2012 physical trophy", () => {
+  const story = all["battle-i75"].join(" ");
+  const cards = read("lib/rivalries/waveTwoPairs.ts");
+  assert.match(story, /officially awarded in 2011/);
+  assert.match(story, /2012, when the completed sculpture was first hoisted/);
+  assert.match(cards, /officially awarded in 2011/);
+  assert.doesNotMatch(cards, /trophy was first awarded in 2012/);
+});
