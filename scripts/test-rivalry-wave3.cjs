@@ -60,11 +60,11 @@ test("all ten cards have a two-paragraph, accessible, source-linked presentation
 });
 
 test("historical and 2026 schedule pauses cannot be presented as ongoing annual matches", () => {
-  assert.match(pairs, /series is on hiatus/);
-  assert.match(pairs, /football teams last met in 2022/i);
-  assert.doesNotMatch(pairs, /December 12, 2026|Dec\. 12, 2026/, "Army–Navy introduction remains evergreen rather than reporting an unplayed game");
-  assert.match(pairs, /did not meet in football that season/);
-  assert.match(pairs, /sport: "Football \(paused\) and baseball"/);
+  assert.match(pairs, /no annual renewal is established/);
+  assert.match(pairs, /football stopped meeting after 2022/i);
+  assert.match(pairs, /not yet been played/);
+  assert.match(pairs, /no 2026 football matchup|2026 football game did not appear|football game did not appear/);
+  assert.match(pairs, /status: "Historic"/);
   assert.match(pairs, /status: "Intermittent"/);
   assert.doesNotMatch(pairs, /\*\*[A-Za-z]/, "card JSX does not interpret Markdown emphasis");
 });

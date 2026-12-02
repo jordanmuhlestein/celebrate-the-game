@@ -19,6 +19,7 @@ export type RivalryCard = {
   highlight?: string;
   backgroundNote?: string;
   sources: readonly RivalrySource[];
+  articleHref?: string;
 };
 
 function RivalryCardView({ card }: { card: RivalryCard }) {
@@ -42,11 +43,16 @@ function RivalryCardView({ card }: { card: RivalryCard }) {
         <p className={styles.sport}>
           {card.sport} · {card.status === "Historic" ? "Historic rivalry" : card.status === "Intermittent" ? "Intermittent meetings" : "Continuing tradition"}
         </p>
-        <h3>{card.title}</h3>
+        <h3>{card.articleHref ? <Link className={styles.storyTitleLink} href={card.articleHref}>{card.title}</Link> : card.title}</h3>
         <div className={styles.story}>
           {card.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
         </div>
         {card.highlight && <p className={styles.highlight}>{card.highlight}</p>}
+        {card.articleHref && (
+          <Link className={styles.articleLink} href={card.articleHref}>
+            Read the full rivalry story <span aria-hidden="true">→</span>
+          </Link>
+        )}
         <Link className={styles.link} href={`/schools/${card.opponentSlug}`}>
           Get to know {card.opponentName} <span aria-hidden="true">→</span>
         </Link>

@@ -72,7 +72,7 @@ test('sourced Utah athletic colors and BYU/ASU/Arizona profile colors remain acc
 });
 
 test('known unresolved reversed label/hex records are withheld rather than misrepresented',()=>{
-  assert.deepEqual([...COLOR_REVIEW_HOLDS].sort(),['army','tulsa']);
+  assert.deepEqual([...COLOR_REVIEW_HOLDS].sort(),['army']);
   for (const slug of COLOR_REVIEW_HOLDS) {
     const colors = getSchoolColorPresentation(slug,badRecord);
     assert.equal(colors.profile.first.hex,null,slug);
@@ -120,4 +120,12 @@ test('source links, context and explanatory information exist in every reviewed 
       assert.ok(/^#[0-9A-Fa-f]{6}$/.test(palette.second.hex),`${slug}/${kind}`);
     }
   }
+});
+
+test('Tulsa 2026 official athletic blue and flat gold clear the color hold', () => {
+  const colors = getSchoolColorPresentation('tulsa', {PrimaryColor:'#D0B787',SecondaryColor:'#003595',SchoolColors:'Gold and Blue'});
+  assert.deepEqual([colors.profile.first.hex, colors.profile.second.hex],['#003595','#D0B787']);
+  assert.equal(colors.profile.verification, 'institutional-source');
+  assert.match(colors.profile.source.href, /Tulsa_StyleGuide_26\.pdf/);
+  assert.ok(!COLOR_REVIEW_HOLDS.includes('tulsa'));
 });

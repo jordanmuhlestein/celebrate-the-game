@@ -52,7 +52,7 @@ test("all new stories include sourced historic notes and pair-specific research 
   }
   assert.match(pairs, /status: "Historic"/);
   assert.match(pairs, /status: "Intermittent"/);
-  assert.match(pairs, /NIU's (?:2026 )?move to the Mountain West/);
+  assert.match(pairs, /NIU football moved|NIU football moved from/);
   assert.match(pairs, /2022–23/);
   // Card data is rendered as ordinary JSX text, not a Markdown parser.
   assert.doesNotMatch(pairs, /\*\*[A-Z]/, "Markdown emphasis must not appear literally in published story cards");
@@ -88,7 +88,7 @@ test("all 14 added university palettes have sources and Troy is no longer on col
   assert.equal(palettes.troy.profile.source.href,
     "https://www.troy.edu/about-us/offices-departments/office-marketing-communication/all-ways-real-always-troy.html");
   assert.doesNotMatch(colorPresentation, /COLOR_REVIEW_HOLDS = \[[^\]]*"troy"/);
-  assert.match(colorPresentation, /COLOR_REVIEW_HOLDS = \["army", "tulsa"\]/);
+  assert.match(colorPresentation, /COLOR_REVIEW_HOLDS = \["army"\]/);
 });
 
 test("do not push research into Supabase or permit auto-deployment of the feature branch", () => {

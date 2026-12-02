@@ -1,0 +1,29 @@
+.page { max-width: 1180px; min-width: 0; margin: 0 auto; padding: clamp(20px, 4vw, 52px); color: #233d3e; background: #f4f0e6; }
+.page a:focus-visible { outline: 3px solid #b78a3b; outline-offset: 4px; border-radius: 3px; }
+.breadcrumb { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: clamp(24px, 5vw, 55px); font-size: .87rem; color: #4c6864; }
+.breadcrumb a { font-weight: 750; text-underline-offset: 4px; color: #234448; }
+.header { max-width: 850px; margin: 0 auto clamp(25px, 4vw, 44px); text-align: center; }
+.eyebrow { margin: 0 0 15px; color: #466c62; font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; }
+.header h1 { margin: 0; color: #19383b; font: 700 clamp(2.55rem, 6vw, 4.9rem)/1.08 Georgia, "Times New Roman", serif; text-wrap: balance; }
+.deck { max-width: 59ch; margin: 20px auto 13px; color: #425a58; font-size: clamp(1.04rem, 2vw, 1.29rem); line-height: 1.55; }
+.sport { margin: 17px 0 0; color: #536c67; font-size: .78rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
+.schoolBanner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: hidden; border-radius: 16px; border: 3px solid #fffdf8; box-shadow: 0 15px 35px rgb(15 41 34 / 12%); }
+.schoolPanel { min-height: 152px; min-width: 0; padding: 26px; display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center; text-align: center; text-decoration: none; }
+.schoolPanel + .schoolPanel { border-left: 3px solid #fffdf8; }
+.panelLabel { max-width: 100%; font: 700 clamp(1rem, 2.2vw, 1.48rem)/1.25 Georgia, serif; overflow-wrap: anywhere; text-wrap: balance; }
+.panelHint { font-size: .81rem; font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
+.colorNote { max-width: 75ch; margin: 13px auto 0; color: #54665e; font-size: .79rem; text-align: center; }
+.story { max-width: 73ch; margin: clamp(36px, 5vw, 65px) auto; color: #273e3d; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.09rem, 1.7vw, 1.24rem); line-height: 1.81; }
+.story p { margin: 0 0 1.45em; }
+.story p:first-child::first-letter { float: left; margin: .05em .09em 0 0; color: #23564a; font-size: 3.1em; line-height: .85; }
+.notes { max-width: 77ch; margin: 0 auto; padding: clamp(20px, 4vw, 35px); border: 1px solid #d8d1bc; border-radius: 13px; background: #fffdf8; }
+.notes h2 { margin: 0 0 13px; color: #234448; font: 700 clamp(1.4rem, 2.3vw, 1.8rem) Georgia, serif; }
+.notes p, .notes li { color: #3f5953; font-size: .93rem; line-height: 1.7; }
+.notes ul { padding-left: 1.25rem; margin-bottom: 0; }
+.notes li { margin-bottom: .5rem; overflow-wrap: anywhere; }
+.notes a { color: #1c5850; text-underline-offset: 3px; }
+.footer { max-width: 77ch; margin: 38px auto 0; text-align: center; }
+.footer p { color: #234448; font: italic 600 1.16rem Georgia, serif; }
+.backLinks { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px; }
+.backLinks a { padding: 10px 16px; border: 1px solid #aebdb4; border-radius: 999px; color: #234448; background: #fffdf8; font-size: .89rem; font-weight: 800; text-decoration: none; }
+@media (max-width: 600px) { .schoolPanel { padding: 16px 9px; min-height: 132px; } .panelHint { font-size: .72rem; } .story p:first-child::first-letter { float: none; font-size: inherit; line-height: inherit; } }

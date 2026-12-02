@@ -1,0 +1,69 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Node regression tests. */
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const root = path.resolve(__dirname, "..");
+const read = (p) => fs.readFileSync(path.join(root, p), "utf8");
+const names = ["One", "Two", "Three"];
+const waves = names.map((name) => JSON.parse(read("lib/rivalries/featuresWave" + name + ".json")));
+const all = Object.assign({}, ...waves);
+const registry = read("lib/rivalries/verifiedPilots.ts");
+const card = read("app/schools/[slug]/SchoolRivalriesSection.tsx");
+const school = read("app/schools/[slug]/page.tsx");
+const article = read("app/rivalries/[id]/page.tsx");
+const colors = JSON.parse(read("lib/verifiedSchoolColorPalettes.json"));
+
+test("all thirty unique sourced rivalry features are 300–500 words", () => {
+  assert.deepEqual(waves.map((wave) => Object.keys(wave).length), [10, 10, 10]);
+  assert.equal(Object.keys(all).length, 30, "duplicate rivalry ids across waves");
+  for (const [id, paragraphs] of Object.entries(all)) {
+    assert.ok(/^[a-z0-9-]+$/.test(id), id);
+    assert.ok(Array.isArray(paragraphs) && paragraphs.length >= 5, id);
+    const words = paragraphs.join(" ").trim().split(/\s+/).length;
+    assert.ok(words >= 300 && words <= 500, id + " has " + words + " words");
+    assert.ok(paragraphs.every((p) => typeof p === "string" && p.trim()), id);
+    assert.ok(!paragraphs.join(" ").includes("**"), id + " unrendered Markdown");
+  }
+});
+
+test("every story is accessible from either university via one canonical article route", () => {
+  const modules = names.map((name) => read("lib/rivalries/wave" + name + "Pairs.ts"));
+  for (const id of Object.keys(all)) {
+    assert.equal(modules.filter((code) => code.includes('id: "' + id + '"')).length, 1,
+      "Each long-form article must match exactly one shared pair registry: " + id);
+  }
+  for (const name of names) assert.ok(registry.includes("...wave" + name + "Rivalries"));
+  assert.match(card, /card\.articleHref/);
+  assert.match(card, /Read the full rivalry story/);
+  assert.match(school, /getFullRivalryArticle\(rivalry\.id\)/);
+  assert.match(school, /"\/rivalries\/" \+ rivalry\.id/);
+  assert.match(article, /generateStaticParams/);
+  assert.match(article, /rivalry\.schools\.map/);
+  assert.match(article, /rivalry\.sources\.map/);
+});
+
+test("verified colors are retained and Army maintains a neutral fallback", () => {
+  assert.equal(colors.tulsa.profile.first.hex, "#003595");
+  assert.equal(colors.tulsa.profile.second.hex, "#D0B787");
+  assert.equal(colors.troy.profile.first.hex, "#910039");
+  assert.equal(colors.troy.profile.second.hex, "#000000");
+  assert.equal(colors.army, undefined);
+  assert.match(article, /palette\.verification === "institutional-source"/);
+  const vercel = JSON.parse(read("vercel.json"));
+  assert.equal(vercel.git.deploymentEnabled["feature/ctg-rivalries-waves1-3-articles-readonly-2026-12-01"], false);
+});
+
+test("article pages are entirely read-only and carry no unlicensed university images", () => {
+  assert.doesNotMatch(article, /\.from\(|\.insert\(|\.update\(|\.upsert\(/);
+  assert.doesNotMatch(article, /<Image|<img/);
+});
+
+test("Battle of I-75 separates 2011 official award from 2012 physical trophy", () => {
+  const story = all["battle-i75"].join(" ");
+  const cards = read("lib/rivalries/waveTwoPairs.ts");
+  assert.match(story, /officially awarded in 2011/);
+  assert.match(story, /2012, when the completed sculpture was first hoisted/);
+  assert.match(cards, /officially awarded in 2011/);
+  assert.doesNotMatch(cards, /trophy was first awarded in 2012/);
+});

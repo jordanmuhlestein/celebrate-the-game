@@ -139,8 +139,12 @@ export const pilotSchools: Readonly<Record<string, string>> = {
   "western-kentucky": "Western Kentucky University",
 };
 
+export const allVerifiedRivalries: readonly RivalryPilot[] = [
+  ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries,
+];
+
 export function getPilotRivalriesForSchool(slug: string) {
-  const pairs = [...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries].flatMap((rivalry) => {
+  const pairs = allVerifiedRivalries.flatMap((rivalry) => {
     if (!rivalry.schools.includes(slug)) return [];
     const opponentSlug = rivalry.schools.find((school) => school !== slug);
     if (!opponentSlug || !pilotSchools[opponentSlug]) return [];

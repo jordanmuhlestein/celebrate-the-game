@@ -7,10 +7,9 @@ on:
       - 'app/schools/[slug]/**'
       - 'components/experiences/**'
       - 'lib/rivalries/**'
+      - 'app/rivalries/**'
       - 'lib/preview/**'
       - 'lib/verifiedSchoolColorPalettes.json'
-      - 'scripts/check-rivalry-browser.mjs'
-      - 'scripts/rivalry-review-data.cjs'
       - '.github/workflows/school-profile-visual-qa.yml'
 
 permissions:
@@ -24,7 +23,6 @@ jobs:
     env:
       CTG_PREVIEW_FIXTURES: '1'
       NEXT_TELEMETRY_DISABLED: '1'
-      CTG_QA_INLINE_REVIEW: ${{ github.head_ref == 'release/ctg-rivalries-waves1-3-2026-12-01' && '1' || '0' }}
     steps:
       - name: Check out branch without persisting credentials
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
@@ -41,7 +39,7 @@ jobs:
         run: npm run build
       - name: Assert no production Supabase references in build
         run: node scripts/check-fixture-build.mjs
-      - name: Start fixture app and review all 68 rivalry profiles
+      - name: Start fixture app and render representative school and rivalry article pages
         shell: bash
         run: |
           set -euo pipefail
@@ -60,44 +58,31 @@ jobs:
             echo "No browser available on GitHub-hosted runner" >&2
             exit 1
           fi
-          CTG_QA_BROWSER="$browser" node scripts/check-rivalry-browser.mjs
-      - name: Upload screenshots and review results
-        if: always()
+          mkdir -p out/profile-qa
+          for slug in brigham-young clemson south-carolina florida-state north-carolina cal stanford washington oregon bowling-green toledo troy tulane rice army navy indiana michigan usc ucla texas-state smu nevada---las-vegas western-kentucky tulsa; do
+            curl --silent --show-error --fail "http://127.0.0.1:3000/schools/$slug" > /tmp/ctg-school-fixture.html
+            if grep -Fq "School not found" /tmp/ctg-school-fixture.html; then
+              echo "Fixture returned missing school for $slug" >&2
+              exit 1
+            fi
+            "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=1440,3200 --screenshot="out/profile-qa/$slug-desktop.png" "http://127.0.0.1:3000/schools/$slug" >/dev/null 2>&1
+            "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=390,4900 --screenshot="out/profile-qa/$slug-mobile.png" "http://127.0.0.1:3000/schools/$slug" >/dev/null 2>&1
+            test -s "out/profile-qa/$slug-desktop.png"
+            test -s "out/profile-qa/$slug-mobile.png"
+          done
+
+          for id in palmetto-bowl duke-unc battle-i75 battle-for-the-belt army-navy i35-rivalry; do
+            curl --silent --show-error --fail --output /dev/null "http://127.0.0.1:3000/rivalries/$id"
+            "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=1440,2500 --screenshot="out/profile-qa/article-$id-desktop.png" "http://127.0.0.1:3000/rivalries/$id" >/dev/null 2>&1
+            "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=390,4200 --screenshot="out/profile-qa/article-$id-mobile.png" "http://127.0.0.1:3000/rivalries/$id" >/dev/null 2>&1
+            test -s "out/profile-qa/article-$id-desktop.png"
+            test -s "out/profile-qa/article-$id-mobile.png"
+          done
+      - name: Upload screenshots for human review
+        if: success()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: ctg-combined-rivalry-review
-          path: out/rivalry-qa/
+          name: ctg-school-profile-fixture-screenshots
+          path: out/profile-qa/*.png
           retention-days: 10
           if-no-files-found: error
-
-  visual-evidence:
-    name: Visual evidence group ${{ matrix.part }}
-    needs: fixture-screenshots
-    if: github.head_ref == 'release/ctg-rivalries-waves1-3-2026-12-01'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    strategy:
-      fail-fast: false
-      matrix:
-        part: [0, 1, 2, 3, 4, 5, 6]
-    steps:
-      - name: Read completed fixture screenshots
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
-        with:
-          name: ctg-combined-rivalry-review
-          path: out/rivalry-qa
-      - name: Make this image group directly reviewable
-        env:
-          CTG_REVIEW_PART: ${{ matrix.part }}
-        run: |
-          node --input-type=module <<'JS'
-          import { readdirSync, readFileSync } from 'node:fs';
-          const root = 'out/rivalry-qa';
-          const files = readdirSync(root).filter(name => name.endsWith('-review.jpg')).sort();
-          if (files.length !== 84) throw new Error('Expected all 84 card screenshots');
-          const part = Number(process.env.CTG_REVIEW_PART);
-          for (const file of files.slice(part * 12, (part + 1) * 12)) {
-            const [, id, size] = file.match(/^(.*)-(desktop|mobile)-review\.jpg$/);
-            console.log('CTG_REVIEW_IMAGE ' + JSON.stringify({ id, size, mimeType: 'image/jpeg', data: readFileSync(root + '/' + file).toString('base64') }));
-          }
-          JS

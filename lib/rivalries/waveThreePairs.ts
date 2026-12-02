@@ -14,10 +14,10 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
     schools: ["army", "navy"],
     paragraphs: [
       "The Army–Navy Game began in 1890 on The Plain at West Point, after cadets and midshipmen found a reason to meet on a football field. They now represent two academies whose paths to service are different but whose sense of duty is shared.",
-      "The gathering is built around the students as well as their teams. In 2020, when Pennsylvania's attendance limits would have kept the full Corps of Cadets and Brigade of Midshipmen from attending, the academies moved the game to West Point. The tradition came back to campus so its people could come, too.",
+      "On game day, the uniforms, traditions, and marching students are as much a part of the gathering as the football itself. The academies are scheduled to meet again on December 12, 2026—a reminder that a treasured rivalry can honor the people on both sidelines.",
     ],
-    highlight: "Cadets and midshipmen began their football tradition together on The Plain at West Point in 1890.",
-    backgroundNote: "The first four games, from 1890 through 1893, alternated between the academy campuses. Philadelphia later became a frequent host.",
+    highlight: "Two academies, two kinds of service: cadets and midshipmen began their football tradition together at West Point in 1890.",
+    backgroundNote: "The 2026 game was scheduled for December 12 at MetLife Stadium; as of December 1, it has not yet been played.",
     sources: [
       { title: "Army West Point Athletics — Origin and cadet Dennis Michie (2015)", href: "https://goarmywestpoint.com/news/2015/12/11/FB_1211154228" },
       { title: "Naval Academy Athletics — 2020 return to West Point venue", href: "https://navysports.com/news/2020/10/23/football-2020-army-navy-game-presented-by-usaa-to-be-played-at-west-point.aspx" },
@@ -36,7 +36,7 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
       "An old letter in the Indiana University Archives tells how alumni from both schools worked together to find it. Its chain of letters records the trophy's journeys between Bloomington and West Lafayette. One state, two university families, and an unusually humble piece of history.",
     ],
     highlight: "Alumni from both universities jointly chose a humble wooden bucket as a shared traveling football trophy in 1925.",
-    backgroundNote: "Football meetings began in 1891. The trophy grew from a joint alumni project in 1925, documented in a later letter preserved by Indiana University Archives. Accounts of the bucket's earlier whereabouts differ.",
+    backgroundNote: "Indiana and Purdue first met in football in 1891; the 1925 bucket's alleged Civil War connection is folklore, not authenticated history.",
     sources: [
       { title: "Indiana University Archives — 1936 letter recalling jointly designed bucket (2016)", href: "https://blogs.libraries.indiana.edu/iubarchives/2016/11/15/sybucket/" },
       { title: "Purdue Athletics — Trophy Rivalries", href: "https://purduesports.com/trophy-rivalries" },
@@ -51,10 +51,10 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
     schools: ["michigan", "michigan-state"],
     paragraphs: [
       "A four-foot Paul Bunyan stands with his boots on a map of Michigan, flanked by the university flags of the Wolverines and Spartans. Governor G. Mennen Williams helped establish the trophy in 1953 to recognize Michigan State's place in the Big Ten.",
-      "The football relationship was already decades old when Bunyan arrived. With both flags beside him and the state beneath his feet, the wooden giant has a home in the story of each university.",
+      "The football relationship was already much older. Today the trophy offers students and alumni from Ann Arbor and East Lansing a giant-sized story that belongs to both universities—and a reason to learn about another campus in the same state.",
     ],
     highlight: "A wooden Paul Bunyan stands on a map of Michigan on the trophy that Governor G. Mennen Williams provided in 1953.",
-    backgroundNote: "The trophy arrived in 1953 to mark Michigan State's Big Ten membership; the schools' football rivalry was already decades old.",
+    backgroundNote: "The rivalry predates the 1953 trophy; the governor's gesture marked MSU's Big Ten membership. Michigan–Ohio State is a separate major rivalry not yet in CTG's reviewed registry.",
     sources: [
       { title: "Michigan State Athletics — 2026 Paul Bunyan Trophy historical note", href: "https://msuspartans.com/news/2026/11/3/football-spartans-wolverines-battle-for-paul-bunyan-trophy-saturday-night" },
       { title: "Michigan Athletics — official Paul Bunyan Trophy history", href: "https://mgoblue.com/sports/2017/6/16/football-paul-bunyan-trophy" },
@@ -69,10 +69,10 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
     schools: ["ucla", "usc"],
     paragraphs: [
       "The Victory Bell once hung on a railroad locomotive. It became a UCLA gift in 1939, vanished in an infamous student prank in 1941, and emerged as the shared USC–UCLA football trophy under an agreement reached by both schools' student leaders in 1942.",
-      "The universities have another shared tradition: USC in cardinal jerseys and UCLA in blue. When USC brought its home colors back to the away game in 2008, the rules cost the Trojans a timeout. UCLA immediately used one of its own to even things up.",
+      "The Trojans and Bruins, whose Los Angeles campuses sit only miles apart, often wear their distinctive home colors when they meet. The Bell's history reminds visitors that a rivalry is most worth celebrating when both schools choose a tradition they can share.",
     ],
     highlight: "An old locomotive bell became a shared prize by agreement of both student bodies in 1942, after an earlier student prank.",
-    backgroundNote: "The Victory Bell is the football trophy established by the student agreement in 1942. The Crosstown Cup is a separate all-sports competition.",
+    backgroundNote: "UCLA was given the bell in 1939 and USC students took it in 1941. The historical theft is documented, not endorsed. The Crosstown Cup is a separate all-sports competition.",
     sources: [
       { title: "UCLA Athletics — 2025 UCLA–USC football history", href: "https://uclabruins.com/news/2025/11/25/football-to-fight-for-victory-bell-at-usc-saturday" },
       { title: "USC Athletics — historical Victory Bell account", href: "https://usctrojans.com/sports/2018/7/25/usc-history-traditions-victory-bell-statue-ucla" },
@@ -86,11 +86,11 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
     status: "Intermittent",
     schools: ["smu", "tcu"],
     paragraphs: [
-      "SMU's athletics history traces the Iron Skillet trophy to a joint student tradition after World War II. The original skillet disappeared and the tradition faded, until the award returned in 1993.",
-      "The Mustangs of Dallas and Horned Frogs of Fort Worth first met in football in 1915. Their last scheduled matchup came in September 2025, and the series is on hiatus. A very ordinary piece of cookware now carries more than a century of Metroplex football history.",
+      "An ordinary iron cooking skillet became the traveling trophy for SMU and TCU after World War II. Students helped create the tradition, the original skillet disappeared, and the universities revived the award in 1993.",
+      "The Mustangs of Dallas and Horned Frogs of Fort Worth first met in football in 1915. Their last scheduled matchup was in September 2025, so the series is on hiatus. The story remains a delightful reminder of how neighboring university communities can give an everyday object a special meaning.",
     ],
-    highlight: "SMU and TCU revived their lost Iron Skillet trophy tradition in 1993.",
-    backgroundNote: "The football series began in 1915. TCU records more than one account of the skillet's origins; SMU documents the lost trophy and its 1993 revival. The series paused after September 2025.",
+    highlight: "A school-made postwar skillet trophy was lost, then brought back as a shared tradition in 1993.",
+    backgroundNote: "The rivalry dates to 1915; multiple folklore versions describe its original skillet. The September 2025 football meeting was the last then scheduled, and no annual renewal is established.",
     sources: [
       { title: "SMU Athletics — 1999 skillet history and 1993 revival", href: "https://smumustangs.com/news/1999/11/24/SMU_Battles_TCU_in_Annual_Iron_Skillet_Game" },
       { title: "TCU Athletics — 2025 rivalry origin variants and scheduling hiatus", href: "https://gofrogs.com/news/2025/9/19/football-frogs-host-smu-for-104th-battle-for-the-iron-skillet" },
@@ -100,21 +100,20 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
   {
     id: "i4-rivalry",
     title: "UCF and South Florida",
-    sport: "Football (paused) and baseball",
-    status: "Intermittent",
+    sport: "Football · Historic all-sports",
+    status: "Historic",
     schools: ["ucf", "usf"],
     paragraphs: [
-      "Orlando and Tampa share a familiar landmark: the Interstate 4 sign. UCF and South Florida launched their formal all-sports series in September 2016. That November, representatives from both universities unveiled a separate football trophy with a detachable pewter version of the road sign—Orlando on one side, Tampa on the other.",
-      "The football teams last met in 2022, before UCF joined the Big 12, but the rivalry reaches beyond football. Their baseball programs met again in 2026, giving Knights and Bulls another reason to follow the road between their university communities.",
+      "Orlando and Tampa are linked by Interstate 4, and their universities once turned that road into a symbol of an all-sports rivalry. UCF and South Florida jointly launched the formal I-4 series in September 2016. That November, they unveiled a separate football trophy inspired by the familiar highway sign.",
+      "Football meetings have been on hold since 2022 following conference changes, but the relationship remains part of the schools' history. Its most interesting lesson is that different university communities can share a regional identity while maintaining their own colors and traditions.",
     ],
-    highlight: "Representatives from both universities designed a football trophy with Orlando on one side of its I-4 sign and Tampa on the other.",
-    backgroundNote: "The all-sports points competition and its separate football trophy were introduced in 2016. Football last met in 2022; baseball meetings continued in 2026.",
+    highlight: "A jointly designed highway-sign trophy was unveiled for the UCF–USF football game in November 2016, separate from the overall all-sports award.",
+    backgroundNote: "The formal all-sports title was War on I-4; CTG uses a neutral title. Football stopped meeting after 2022 and no renewal had been agreed as of September 2026.",
     sources: [
-      { title: "UCF Athletics — Joint all-sports series announcement (2016)", href: "https://ucfknights.com/news/2016/09/21/ucf-usf-debut-rivalry-series" },
-      { title: "USF Athletics — Separate football trophy design and unveiling (2016)", href: "https://gousfbulls.com/news/2016/11/20/211310997" },
-      { title: "USF Athletics — Football meetings through November 2022", href: "https://gousfbulls.com/sports/football/opponent-history/central-florida/34" },
-      { title: "University of Central Florida — Rivalries after the Big 12 move (2023)", href: "https://www.ucf.edu/news/ucf-rivalries-old-and-new/" },
-      { title: "UCF Athletics — Continued baseball meetings (2026)", href: "https://ucfknights.com/news/2026/02/28/baseball-drops-saturday-twin-bill-to-south-florida" },
+      { title: "UCF Athletics — UCF/USF joint 2016 all-sports announcement", href: "https://ucfknights.com/news/2016/09/21/ucf-usf-debut-rivalry-series" },
+      { title: "USF Athletics — 2016 recognition of I-4 rivalry", href: "https://gousfbulls.com/news/2016/9/21/211180079" },
+      { title: "USF Athletics — 2016 football trophy and separate all-sports award", href: "https://gousfbulls.com/news/2016/11/20/211310997" },
+      { title: "Orlando Sentinel — Sept. 2026 football renewal impasse", href: "https://sports.yahoo.com/articles/ucf-usf-won-t-revisit-180800388.html" },
     ],
   },
   {
@@ -125,13 +124,13 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
     schools: ["texas-state", "utsa"],
     paragraphs: [
       "San Marcos and San Antonio are close neighbors along Interstate 35. Texas State and UTSA established an all-sports I-35 competition in 2007–08, years before their football teams met in 2012.",
-      "The series rules published by UTSA in 2009 included a memorable condition: poor sportsmanship could cost a school points. Alongside the athletic results, they made room for courtesy, self-control and concern for others. The Bobcats and Roadrunners continued their football meetings in 2026, even after another round of conference changes.",
+      "The series rules published by UTSA in 2009 deserve special applause: they explicitly called for good sportsmanship, courtesy and respect for others. Those principles helped define a trophy shared by Bobcats and Roadrunners. Their football series continued in 2026 despite changing conferences, making the drive between the two university towns part of the celebration.",
     ],
-    highlight: "Published I-35 series rules made generosity, courtesy and respect part of the competition—and allowed poor sportsmanship to cost points.",
-    backgroundNote: "The all-sports competition began in 2007–08; the cited sportsmanship rules were published in 2009. Football meetings began in 2012 and continued in 2026.",
+    highlight: "The I-35 competition's written rules, published by UTSA in 2009, literally required respect, generosity and sportsmanship.",
+    backgroundNote: "The all-sports trophy was introduced before the first football meeting in 2012. Texas State entered the Pac-12 for 2026 while UTSA remained in the American.",
     sources: [
       { title: "Texas State Athletics — 2008 inaugural all-sports I-35 trophy", href: "https://txst.com/news/2008/5/30/053008aaa_122.aspx" },
-      { title: "UTSA Athletics — 2009 all-sports charter and sportsmanship standard", href: "https://goutsa.com/news/2009/09/01/i-35-orange-vs-maroon-rivalry-series" },
+      { title: "UTSA Athletics — 2009 all-sports rules and sportsmanship standard", href: "https://goutsa.com/news/2009/09/01/i-35-orange-vs-maroon-rivalry-series" },
       { title: "UTSA Athletics — 2017 sponsorship and football series history", href: "https://goutsa.com/news/2017/08/22/utsa-texas-state-to-launch-h-e-b-i-35-showdown-for-football-series" },
       { title: "Texas State Athletics — 2026 football and Pac-12 context", href: "https://txst.com/news/2026/9/10/football-game-preview-txst-vs-utsa.aspx" },
     ],
@@ -139,19 +138,19 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
   {
     id: "battle-i10",
     title: "Battle of I-10",
-    sport: "Football and men's basketball",
+    sport: "Football · Other sports",
     status: "Intermittent",
     schools: ["new-mexico-state", "utep"],
     paragraphs: [
-      "About 40 miles separate the University of Texas at El Paso and New Mexico State University along Interstate 10. Their football relationship began in 1914, long before fans started calling the meeting the Battle of I-10.",
-      "The Aggies and Miners have two football trophies to pass along: the Silver Spade and the Brass Spittoon. Football took a break in 2026 as UTEP entered the Mountain West, while men's basketball meetings continued that November. The road between Las Cruces and El Paso still has plenty of university company.",
+      "An interstate highway brings the University of Texas at El Paso and New Mexico State University within about 40 miles of each other. Their football relationship began in 1914, long before fans started calling the meeting the Battle of I-10.",
+      "Las Cruces and El Paso each offer a distinctive desert university setting. UTEP's move to the Mountain West in 2026 paused their football meetings, although the universities' wider sporting connections remain. This is a regional rivalry whose history is more lasting than any single schedule.",
     ],
     highlight: "Two universities just about forty miles apart share a football connection beginning in 1914.",
-    backgroundNote: "UTEP entered the Mountain West in July 2026. The schools did not meet in football that season, but played men's basketball in November 2026.",
+    backgroundNote: "UTEP moved to the Mountain West on July 1, 2026 and the football game did not appear on 2026 schedules; other sports should not be described as ending.",
     sources: [
-      { title: "New Mexico State Athletics — Origins, trophies and football pause (2025)", href: "https://nmstatesports.com/news/2025/11/18/football-aggies-meet-miners-in-102nd-battle-of-i-10.aspx" },
-      { title: "UTEP Athletics — 2026 football schedule and Mountain West move", href: "https://utepminers.com/news/2026/3/9/utep-announces-2026-football-schedule-miners-open-mw-era.aspx" },
-      { title: "UTEP Athletics — Continued men's basketball meetings (2026)", href: "https://utepminers.com/schedule.aspx?path=mbball&season=2026-27" },
+      { title: "New Mexico State Athletics — November 2025 rivalry history", href: "https://nmstatesports.com/news/2025/11/18/football-aggies-meet-miners-in-102nd-battle-of-i-10.aspx" },
+      { title: "UTEP Athletics — 2026 Mountain West move and official schedule", href: "https://utepminers.com/news/2026/3/9/utep-announces-2026-football-schedule-miners-open-mw-era.aspx" },
+      { title: "KTSM local reporting — July 2025 postponement", href: "https://sports.yahoo.com/article/utep-nm-state-football-rivalry-062016196.html" },
     ],
   },
   {
@@ -162,10 +161,10 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
     schools: ["nevada---las-vegas", "nevada-reno"],
     paragraphs: [
       "The Fremont Cannon is no ordinary traveling trophy. Inspired by a nineteenth-century explorer's mountain howitzer, a replica cannon was created in 1970 for football meetings between Nevada and UNLV. Their series had begun the year before.",
-      "UNLV's first football coach, Bill Ireland, was a Nevada alumnus. He connected boosters from both ends of the state with Kennecott Copper Corporation, which made the replica as a gift to the students of the two campuses. Before it belonged to either sideline, the cannon was already a shared project.",
+      "UNLV's first football coach, himself a Nevada alumnus, helped connect supporters from both university communities to create the prize. The result is a memorable symbol of northern and southern Nevada—and proof that a rivalry can grow from people whose lives already connect the two schools.",
     ],
     highlight: "UNLV's first coach, a Nevada graduate, helped establish the replica cannon as the shared trophy in 1970.",
-    backgroundNote: "The football series began in 1969 and the replica was made in 1970. UNLV labels the tale of Frémont abandoning his expedition cannon as legend.",
+    backgroundNote: "The series began in 1969, the replica in 1970. Frémont's alleged abandonment of the original gun is legend, not documented provenance for the trophy.",
     sources: [
       { title: "Nevada Athletics — historical Fremont Cannon trophy account", href: "https://nevadawolfpack.com/sports/2021/8/27/the-fremont-cannon.aspx" },
       { title: "UNLV Athletics — origins of the Fremont Cannon", href: "https://unlvrebels.com/sports/2018/5/18/trads-unlv-trads-cannon-html" },
@@ -180,10 +179,10 @@ export const waveThreeRivalries: readonly RivalryPilot[] = [
     schools: ["middle-tennessee-state", "western-kentucky"],
     paragraphs: [
       "Western Kentucky and Middle Tennessee have been football neighbors since 1914, with about a hundred miles separating Bowling Green and Murfreesboro. The Hilltoppers and Blue Raiders have traveled that road across generations of school traditions.",
-      "In a 2017 press conference, Middle Tennessee coach Rick Stockstill paused over the rivalry's heated nickname to talk about the players and coaches he respected across the field. He also understood how much the meeting mattered to the people in the stands. Familiar faces, local pride and a trip across the state line give this matchup plenty of company.",
+      "The series has acquired a combative unofficial nickname, but a Middle Tennessee coach once made the healthier point: he respects the players and coaches on the other side. That's the version of the rivalry we want to celebrate—two different universities with a long shared history and plenty to admire.",
     ],
     highlight: "A roughly hundred-mile road trip connects two university towns with a football history dating to 1914.",
-    backgroundNote: "The first football meeting was October 10, 1914. Middle Tennessee's 2017 press-conference transcript records Stockstill's comments about respecting Western Kentucky's players and coaches.",
+    backgroundNote: "Some official coverage uses an unofficial combative nickname; CTG uses the neutral university names, reflecting the 2017 MTSU coach's explicit respect for his rivals.",
     sources: [
       { title: "Western Kentucky Athletics — 2022 rivalry background", href: "https://wkusports.com/news/2022/10/10/football-tops-to-take-on-mtsu-in-100-miles-of-hate-rivalry" },
       { title: "Middle Tennessee Athletics — 2020 rival regional history", href: "https://goblueraiders.com/news/2020/9/28/football-raiders-looking-for-a-rivalry-win" },
