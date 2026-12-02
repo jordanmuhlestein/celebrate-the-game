@@ -4,6 +4,8 @@ import { waveTwoRivalries } from "./waveTwoPairs";
 import { waveThreeRivalries } from "./waveThreePairs";
 import { waveFourRivalries } from "./waveFourPairs";
 import { waveFiveRivalries } from "./waveFivePairs";
+import { final36RivalriesA } from "./final36PairsA";
+import { final36RivalriesB } from "./final36PairsB";
 
 /**
  * Editorially researched CTG rivalry pilot. Store one shared two-school
@@ -22,7 +24,7 @@ export type RivalryPilot = {
   title: string;
   sport: string;
   status: "Active" | "Intermittent" | "Historic";
-  schools: readonly [string, string];
+  schools: readonly string[];
   paragraphs: readonly [string, string];
   highlight?: string;
   backgroundNote?: string;
@@ -173,18 +175,62 @@ export const pilotSchools: Readonly<Record<string, string>> = {
   "oklahoma-state": "Oklahoma State University",
   "cincinnati": "University of Cincinnati",
   "arkansas": "University of Arkansas",
+  "temple": "Temple University",
+  "charlotte": "University of North Carolina at Charlotte",
+  "north-texas": "University of North Texas",
+  "tulsa": "University of Tulsa",
+  "boston-college": "Boston College",
+  "wake-forest": "Wake Forest University",
+  "baylor": "Baylor University",
+  "texas-tech": "Texas Tech University",
+  "colorado": "University of Colorado Boulder",
+  "rutgers": "Rutgers University",
+  "maryland": "University of Maryland",
+  "nebraska": "University of Nebraska–Lincoln",
+  "jacksonville-state": "Jacksonville State University",
+  "kennesaw-state": "Kennesaw State University",
+  "liberty": "Liberty University",
+  "louisiana-tech": "Louisiana Tech University",
+  "missouri-state": "Missouri State University",
+  "sam-houston-state": "Sam Houston State University",
+  "delaware": "University of Delaware",
+  "uconn": "University of Connecticut",
+  "notre-dame": "University of Notre Dame",
+  "eastern-michigan": "Eastern Michigan University",
+  "sacramento-state": "Sacramento State University",
+  "buffalo": "University at Buffalo",
+  "umass": "University of Massachusetts Amherst",
+  "air-force": "United States Air Force Academy",
+  "north-dakota-state": "North Dakota State University",
+  "hawaii": "University of Hawai‘i at Mānoa",
+  "new-mexico": "University of New Mexico",
+  "missouri": "University of Missouri",
+  "tennessee": "University of Tennessee",
+  "vanderbilt": "Vanderbilt University",
+  "arkansas-state": "Arkansas State University",
+  "coastal-carolina": "Coastal Carolina University",
+  "james-madison": "James Madison University",
+  "old-dominion": "Old Dominion University",
 };
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
-  ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries,
+  ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB,
 ];
+
+/** These universities are intentionally outside the 138-school directory. */
+export const externalRivalrySchools: Readonly<Record<string, {name: string; url: string}>> = {
+  "uc-davis": { name: "University of California, Davis", url: "https://ucdavisaggies.com/" },
+  "south-dakota-state": { name: "South Dakota State University", url: "https://gojacks.com/" },
+};
 
 export function getPilotRivalriesForSchool(slug: string) {
   const pairs = allVerifiedRivalries.flatMap((rivalry) => {
     if (!rivalry.schools.includes(slug)) return [];
-    const opponentSlug = rivalry.schools.find((school) => school !== slug);
-    if (!opponentSlug || !pilotSchools[opponentSlug]) return [];
-    return [{ rivalry, opponentSlug, opponentName: pilotSchools[opponentSlug] }];
+    const opponentSlugs = rivalry.schools.filter((school) => school !== slug);
+    if (!opponentSlugs.length || opponentSlugs.some((opponent) => !pilotSchools[opponent] && !externalRivalrySchools[opponent])) return [];
+    const opponentSlug = opponentSlugs[0];
+    const opponentNames = opponentSlugs.map((opponent) => pilotSchools[opponent] ?? externalRivalrySchools[opponent].name);
+    return [{ rivalry, opponentSlug, opponentSlugs, opponentName: opponentNames.join(" and ") }];
   });
 
   // The strongest rivalry should come first on *each* school's profile.
