@@ -33,7 +33,7 @@ test("every one of the 12 short-only published IDs has an original 300-500 word 
     const sources = draft.match(/\]\(https:\/\//g) || [];
     assert.ok(sources.length >= 3, id + " must cite multiple institutional sources");
     assert.match(draft, /## Editorial review exceptions/, id);
-    assert.match(draft, /not approved or published/i, id);
+    assert.match(draft, /Founder approved for integration on December 2, 2026/i, id);
     assert.doesNotMatch(article[1], /For Celebrate The Game|published story should|in the research dossier/i, id);
   }
 });
