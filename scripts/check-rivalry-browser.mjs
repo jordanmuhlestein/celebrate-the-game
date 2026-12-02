@@ -116,7 +116,7 @@ async function worker() {
                 title: article.querySelector('h3').textContent,
                 opponentHref: group.querySelector('a').getAttribute('href'),
                 ctaHref: [...article.querySelectorAll('a')].find(link => link.textContent.startsWith('Get to know ')).getAttribute('href'),
-                sources: [...article.querySelectorAll('details a')].map(link => ({ title:link.textContent, href:link.getAttribute('href') })),
+                sources: [...article.querySelector('details').querySelectorAll('a')].map(link => ({ title:link.textContent, href:link.getAttribute('href') })),
                 text: article.textContent,
                 labels: labels.map(label => {
                   const r = label.getBoundingClientRect();
