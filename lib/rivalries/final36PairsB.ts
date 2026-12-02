@@ -17,19 +17,19 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · kuathletics.com",
         "href": "https://kuathletics.com/news/2026/4/10/football-kansas-vs-missouri-set-for-friday-night-battle-on-national-television"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · mutigers.com",
         "href": "https://mutigers.com/news/2026/09/11/scene-set-for-122nd-edition-of-storagemart-border-showdown"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · kuathletics.com",
         "href": "https://kuathletics.com/news/2020/5/2/kansas-football-announces-renewed-series-with-missouri"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · kuathletics.com",
         "href": "https://kuathletics.com/news/2026/9/11/football-jayhawks-fall-to-23-missouri-in-border-showdown"
       }
     ]
@@ -51,15 +51,15 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · missouristatebears.com",
         "href": "https://missouristatebears.com/news/2025/1/22/missouri-state-arkansas-state-announce-football-series"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · missouristatebears.com",
         "href": "https://missouristatebears.com/sports/football/opponent-history/arkansas-state-university/12"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · missouristatebears.com",
         "href": "https://missouristatebears.com/news/2025/12/19/football-bears-fourth-quarter-rally-makes-game-of-first-xbox-bowl"
       }
     ]
@@ -81,15 +81,15 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · gojacks.com",
         "href": "https://gojacks.com/news/2008/11/19/1628371"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · gojacks.com",
         "href": "https://gojacks.com/news/2025/10/22/football-dakota-marker-rivalry-again-a-1-vs-2-battle"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · gojacks.com",
         "href": "https://gojacks.com/news/2010/11/9/205027578"
       }
     ]
@@ -111,19 +111,19 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · golobos.com",
         "href": "https://golobos.com/news/2026/2/13/lobos-and-aggies-set-dates-for-rio-grande-rivalry-for-2026-through-2029"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · nmstatesports.com",
         "href": "https://nmstatesports.com/news/2026/9/21/aggies-return-home-for-rio-grande-rivalry.aspx"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · golobos.com",
         "href": "https://golobos.com/news/2015/10/4/gen-1004155631"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · golobos.com",
         "href": "https://golobos.com/news/2008/06/25/209069090"
       }
     ]
@@ -145,19 +145,19 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · meangreensports.com",
         "href": "https://meangreensports.com/news/2014/11/4/A_Look_Back_At_NT_Football_History_North_Texas_vs_SMU_1977"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · meangreensports.com",
         "href": "https://meangreensports.com/sports/football/opponent-history/southern-methodist-university/105"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · meangreensports.com",
         "href": "https://meangreensports.com/news/2011/7/26/No_46_Daniel_Meager_Scorches_SMU"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · texasfootball.com",
         "href": "https://www.texasfootball.com/articles/article/default.aspx?url=2023%2F11%2F08%2Funt-smu-piece"
       }
     ]
@@ -179,11 +179,11 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · odusports.com",
         "href": "https://odusports.com/news/2022/10/26/odu-and-jmu-athletics-formalize-royal-rivalry-with-challenge-from-townebank"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · jmusports.com",
         "href": "https://jmusports.com/news/2026/5/21/administration-jmu-wins-2025-26-townebank-royal-rivalry-challenge"
       }
     ]
@@ -205,19 +205,19 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · ucdavisaggies.com",
         "href": "https://ucdavisaggies.com/news/2025/11/20/no-15-uc-davis-football-welcomes-sacramento-state-in-latest-edition-of-the-causeway-classic.aspx"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · hornetsports.com",
         "href": "https://hornetsports.com/news/2026/11/11/mens-basketball-mens-hoops-hosts-uc-davis-saturday-night-at-5-pm-124th-meeting-in-the-all-time-series.aspx"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · hornetsports.com",
         "href": "https://hornetsports.com/news/2026/11/14/mens-basketball-mens-basketball-goes-cold-in-the-second-half-falls-to-uc-davis.aspx"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · ucdavisaggies.com",
         "href": "https://ucdavisaggies.com/news/2026/7/29/football-2026-uc-davis-football-camp-opens-thursday.aspx"
       }
     ]
@@ -239,15 +239,15 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · txst.com",
         "href": "https://txst.com/news/2023/4/25/football-texas-state-to-renew-rivalry-against-sam-houston-in-2024"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · gobearkats.com",
         "href": "https://gobearkats.com/news/2023/4/25/football-kats-to-play-texas-state-at-nrg-stadium-in-2024"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · txst.com",
         "href": "https://txst.com/news/2024/9/28/football-bobcats-fall-to-sam-houston-40-39.aspx"
       }
     ]
@@ -269,15 +269,15 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · owlsports.com",
         "href": "https://owlsports.com/news/2025/6/9/temple-football-adds-future-home-and-home-games-with-rutgers-and-delaware"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · owlsports.com",
         "href": "https://owlsports.com/sports/football/opponent-history/rutgers/8"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · owlsports.com",
         "href": "https://owlsports.com/sports/2013/12/20/FB_1220135521"
       }
     ]
@@ -299,19 +299,19 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · utsports.com",
         "href": "https://utsports.com/news/2026/11/25/football-fb-preview-5-vols-travel-to-nashville-for-in-state-clash-vs-vanderbilt"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · utsports.com",
         "href": "https://utsports.com/sports/football/opponent-history/vanderbilt-university/80"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · utsports.com",
         "href": "https://utsports.com/sports/2017/6/15/genrel-111901aaa-html"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · utsports.com",
         "href": "https://utsports.com/news/2025/11/29/football-postgame-notes-18-18-19-tennessee-24-12-12-14-vanderbilt-45"
       }
     ]
@@ -333,19 +333,19 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · tulsahurricane.com",
         "href": "https://tulsahurricane.com/news/2019/5/10/tulsa-osu-agree-to-new-eight-year-home-and-home-series-in-football"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · okstate.com",
         "href": "https://okstate.com/news/2026/9/3/cowboy-football-inside-the-series-oklahoma-state-vs-tulsa"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · tulsahurricane.com",
         "href": "https://tulsahurricane.com/news/2026/9/5/football-tulsa-in-control-from-start-to-finish-in-24-10-victory-over-oklahoma-state"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · tulsahurricane.com",
         "href": "https://tulsahurricane.com/sports/2026/5/1/2025-football-media-center"
       }
     ]
@@ -367,15 +367,15 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · umassathletics.com",
         "href": "https://umassathletics.com/news/2026/10/19/football-heads-to-uconn-for-friday-night-tilt"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · umassathletics.com",
         "href": "https://umassathletics.com/news/2022/10/31/massachusetts-and-connecticut-announce-football-series-extension"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · umassathletics.com",
         "href": "https://umassathletics.com/news/2026/10/23/football-falls-to-uconn-on-friday-night"
       }
     ]
@@ -397,19 +397,19 @@ export const final36RivalriesB: readonly RivalryPilot[] = [
     "backgroundNote": "Historical dates are based on the linked university records; future game schedules may change.",
     "sources": [
       {
-        "title": "University historical source 1",
+        "title": "Historical source 1 · gopack.com",
         "href": "https://gopack.com/sports/football/opponent-history/16-wake-forest/45"
       },
       {
-        "title": "University historical source 2",
+        "title": "Historical source 2 · godeacs.com",
         "href": "https://godeacs.com/sports/football/opponent-history/nc-state-university/92"
       },
       {
-        "title": "University historical source 3",
+        "title": "Historical source 3 · godeacs.com",
         "href": "https://godeacs.com/documents/download/2025/9/12/2025_Wake_Forest_Football_Postgame_Notes_-_NC_State.pdf"
       },
       {
-        "title": "University historical source 4",
+        "title": "Historical source 4 · godeacs.com",
         "href": "https://godeacs.com/news/2026/10/10/football-second-half-surge-sparks-demon-deacons-to-38-14-win-over-big-four-rival-nc-state"
       }
     ]
