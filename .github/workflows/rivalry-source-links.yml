@@ -2,9 +2,10 @@ name: Rivalry source link diagnostic
 
 on:
   pull_request:
-    branches: [main, "fix/ctg-published-rivalries-audit-2026-12-01"]
+    branches: [main, "fix/ctg-published-rivalries-audit-2026-12-01", "feature/ctg-rivalries-all-138-integration-2026-12-01"]
     paths:
       - 'lib/rivalries/**'
+      - 'research/rivalries/short-only-12/**'
       - 'scripts/audit-rivalry-sources.mjs'
       - '.github/workflows/rivalry-source-links.yml'
   workflow_dispatch:
