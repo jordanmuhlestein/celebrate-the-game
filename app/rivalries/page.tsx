@@ -69,7 +69,7 @@ export default function RivalryStoriesPage() {
           <p className={styles.heroDescription}>
             There is more than one side to every Saturday. Discover the students,
             campus communities and surprising traditions that make even the other
-            team's colors worth getting to know.
+            team&apos;s colors worth getting to know.
           </p>
           <div className={styles.heroStats} aria-label="Rivalry collection statistics">
             <span><strong>{articleCount}</strong> full-length stories</span>
@@ -98,7 +98,7 @@ export default function RivalryStoriesPage() {
 
         <div className={styles.messageBand}>
           <span aria-hidden="true" className={styles.star}>✦</span>
-          <p>A great rivalry gives you every reason to love your team—and one more reason to appreciate somebody else's.</p>
+          <p>A great rivalry gives you every reason to love your team—and one more reason to appreciate somebody else&apos;s.</p>
           <span aria-hidden="true" className={styles.star}>✦</span>
         </div>
 
