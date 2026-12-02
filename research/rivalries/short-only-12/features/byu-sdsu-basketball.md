@@ -1,6 +1,6 @@
 # BYU and San Diego State — A Basketball Rivalry with Two Homes
 
-**Status:** Editorial candidate — not approved or published.  **Verified draft word count:** 356.
+**Status:** Founder approved for integration on December 2, 2026 — **not publicly published**; final release approval still required.  **Verified draft word count:** 356.
 
 ## Original feature article
 
@@ -29,4 +29,4 @@ Do not conflate 2011 regular-season wins with the Mountain West tournament final
 
 ## Publication instruction
 
-Do not import this draft into the live article registry or public UI before independent audit and founder approval; preserve existing two-paragraph discovery card in the meantime.
+Founder reviewed and approved this story for integration. Preserve its existing canonical ID. Production release requires separate authorization.
