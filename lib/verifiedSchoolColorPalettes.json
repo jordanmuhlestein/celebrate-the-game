@@ -1672,13 +1672,13 @@
         "hex": "#4B9CD3"
       },
       "second": {
-        "name": "Carolina White",
+        "name": "White",
         "hex": "#FFFFFF"
       },
       "explanation": "UNC Athletics publicly recognizes Carolina blue and white as its primary pair, with current university units listing #4B9CD3. Navy is an additional athletics support color.",
       "source": {
-        "title": "University of North Carolina Athletics — Carolina Blue Refreshed",
-        "href": "https://goheels.com/news/2015/4/21/210037812",
+        "title": "UNC Innovate Carolina — University color palette (page 12)",
+        "href": "https://innovate.unc.edu/app/uploads/2024/04/Brand-guide-2024.pdf#page=12",
         "checkedOn": "2026-12-01"
       }
     }
@@ -1943,8 +1943,8 @@
       },
       "explanation": "Florida Atlantic primary digital blue/red; silver not first/second.",
       "source": {
-        "title": "florida-atlantic institutional brand reference",
-        "href": "https://www.fau.edu/styleguide/colors/",
+        "title": "Florida Atlantic University — Visual Standards",
+        "href": "https://www.fau.edu/administration/communications/branding/visual-standards/",
         "checkedOn": "2026-12-01"
       }
     }
@@ -2055,7 +2055,7 @@
         "name": "SMU Red",
         "hex": "#CC0035"
       },
-      "explanation": "Current Southern Methodist University online palette; primary blue and complementary red",
+      "explanation": "SMU's primary online colors are blue and red.",
       "source": {
         "title": "smu official institutional brand color guide",
         "href": "https://www.smu.edu/brand/color-palette",
@@ -2133,8 +2133,8 @@
       },
       "explanation": "Western Kentucky university current website color standard; white as representative second primary from university branding manual",
       "source": {
-        "title": "western-kentucky official institutional brand color guide",
-        "href": "https://www.wku.edu/web-cms/best-practices/colors/",
+        "title": "Western Kentucky University — Communication and Branding Manual (page 9)",
+        "href": "https://www.wku.edu/marketingandcommunications/documents/wku-communication-and-branding-manual-2021.pdf#page=9",
         "checkedOn": "2026-12-01"
       }
     }

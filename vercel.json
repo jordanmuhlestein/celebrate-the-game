@@ -11,7 +11,8 @@
       "feature/ctg-rivalry-wave1-readonly-2026-12-01": false,
       "feature/ctg-rivalry-wave2-readonly-2026-12-01": false,
       "feature/ctg-rivalry-wave3-readonly-2026-12-01": false,
-      "feature/ctg-rivalries-waves1-3-articles-readonly-2026-12-01": false
+      "feature/ctg-rivalries-waves1-3-articles-readonly-2026-12-01": false,
+      "release/ctg-rivalries-waves1-3-2026-12-01": false
     }
   }
 }
