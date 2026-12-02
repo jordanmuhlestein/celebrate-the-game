@@ -12,9 +12,13 @@ const ids = [
   "auburn-georgia-tech", "auburn-clemson",
 ];
 const shortCards = read("lib/rivalries/verifiedPilots.ts") + read("lib/rivalries/expandedPairs.ts");
+const stagedFeatures = JSON.parse(read("lib/rivalries/featuresShortOnly12.json"));
+
 
 test("every one of the 12 short-only published IDs has an original 300-500 word source-led candidate", () => {
   assert.equal(new Set(ids).size, 12);
+  assert.deepEqual(Object.keys(stagedFeatures), ids);
+
   for (const id of ids) {
     assert.ok(shortCards.includes('id: "' + id + '"'), id + " not in canonical published short cards");
     const draft = read("research/rivalries/short-only-12/features/" + id + ".md");
@@ -24,6 +28,7 @@ test("every one of the 12 short-only published IDs has an original 300-500 word 
     const words = article[1].trim().split(/\s+/).length;
     assert.ok(words >= 300 && words <= 500, id + " body has " + words + " words");
     assert.ok(paragraphs.length >= 5 && paragraphs.length <= 8, id + " expected short feature paragraphs");
+    assert.deepEqual(stagedFeatures[id], paragraphs, id + " staged article JSON and founder-review Markdown must match");
     const sources = draft.match(/\]\(https:\/\//g) || [];
     assert.ok(sources.length >= 3, id + " must cite multiple institutional sources");
     assert.match(draft, /## Editorial review exceptions/, id);
