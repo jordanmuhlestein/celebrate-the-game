@@ -59,7 +59,7 @@ test("rival cards only render source-reviewed dossiers, with canonical opponent 
 });
 
 test("rivalry top color bars name both schools with contrast-safe text and a linked opponent", () => {
-  const start = rivalries.indexOf('<div className={styles.identityArtwork}');
+  const start = rivalries.indexOf("role=\"group\"");
   const end = rivalries.indexOf('<div className={styles.cardBody}', start);
   const artwork = rivalries.slice(start, end);
   assert.ok(start >= 0 && end > start);
