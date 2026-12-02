@@ -2176,5 +2176,81 @@
         "checkedOn": "2026-12-01"
       }
     }
+  },
+  "texas": {
+    "profile": {
+      "context": "Official contemporary institutional digital palette",
+      "first": {
+        "name": "Burnt Orange",
+        "hex": "#BF5700"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Official digital burnt orange and white, distinct from manufacturing specifications.",
+      "source": {
+        "title": "University of Texas at Austin — Official Brand Colors",
+        "href": "https://umac.utexas.edu/brand-center/colors/",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "oklahoma": {
+    "profile": {
+      "context": "Official contemporary institutional digital palette",
+      "first": {
+        "name": "Oklahoma Crimson",
+        "hex": "#841617"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "OU specifies Oklahoma Crimson, black and white for the web; cream is print-only, so it is not used as a digital companion.",
+      "source": {
+        "title": "University of Oklahoma — Design System Colors",
+        "href": "https://www.ou.edu/brand/creative-platform/design-system/colors",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "pittsburgh": {
+    "profile": {
+      "context": "Official contemporary institutional digital palette",
+      "first": {
+        "name": "Pitt Royal Blue",
+        "hex": "#003594"
+      },
+      "second": {
+        "name": "Pitt Gold",
+        "hex": "#FFB81C"
+      },
+      "explanation": "Official Pitt Royal and Gold digital palette, not a claim about early uniforms.",
+      "source": {
+        "title": "University of Pittsburgh — Color Palettes",
+        "href": "https://www.brand.pitt.edu/brand-elements/color-palettes",
+        "checkedOn": "2026-12-01"
+      }
+    }
+  },
+  "texas-am": {
+    "profile": {
+      "context": "Official contemporary institutional digital palette",
+      "first": {
+        "name": "Aggie Maroon",
+        "hex": "#500000"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Official Texas A&M Athletics maroon/white, corroborated by central University identity; gray is an additional accent.",
+      "source": {
+        "title": "Texas A&M Athletics — 2022 Brand Guide",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tamu.sidearmsports.com/documents/2022/11/2/TAMU_21-22_BrandGuide.pdf?timestamp=20221102073934",
+        "checkedOn": "2026-12-01"
+      }
+    }
   }
 }
