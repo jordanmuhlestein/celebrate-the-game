@@ -60,8 +60,8 @@ jobs:
             exit 1
           fi
           CTG_QA_BROWSER="$browser" node scripts/check-rivalry-browser.mjs
-      - name: Upload screenshots for human review
-        if: success()
+      - name: Upload screenshots and review results
+        if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: ctg-combined-rivalry-review

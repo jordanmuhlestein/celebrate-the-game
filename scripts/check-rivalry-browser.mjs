@@ -83,9 +83,12 @@ async function worker() {
   const client = await connect(target.webSocketDebuggerUrl);
   await client.send("Page.enable");
   await client.send("Runtime.enable");
+  await client.send("Page.bringToFront");
+  let activeProfile = "starting";
   try {
     while (nextJob < jobs.length) {
       const { profile, size, width, height } = jobs[nextJob++];
+      activeProfile = `${profile.slug}/${size}`;
       client.errors.length = 0;
       await client.send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile: size === "mobile" });
       await client.send("Page.navigate", { url: `${base}/schools/${encodeURIComponent(profile.slug)}` });
@@ -161,6 +164,8 @@ async function worker() {
       results.push({ slug:profile.slug, size, width, cards:data.cards.map(({ title, opponentHref, labels }) => ({ title, opponentHref, labels })), overflow:data.overflow, browserErrors:[...client.errors] });
       if (results.length % 10 === 0) console.log(`Reviewed ${results.length}/${jobs.length} profile viewports`);
     }
+  } catch (error) {
+    throw new Error(`${activeProfile}: ${error.message}`, { cause: error });
   } finally {
     client.close();
     await fetch(`http://${browserUrl.host}/json/close/${target.id}`);
@@ -168,7 +173,8 @@ async function worker() {
 }
 
 try {
-  const checks = await Promise.allSettled(Array.from({ length: 3 }, worker));
+  // Keep the page visible: Chromium suspends animation frames in background tabs.
+  const checks = await Promise.allSettled([worker()]);
   const rejected = checks.filter(result => result.status === "rejected");
   await writeFile(path.join(output, "browser-review.json"), JSON.stringify({ totalRelationships: review.allRivalries.length, profileViewports:results.length, results, failures:rejected.map(result => String(result.reason)) }, null, 2) + "\n");
   if (rejected.length) throw new AggregateError(rejected.map(result => result.reason), "Browser review failed");
