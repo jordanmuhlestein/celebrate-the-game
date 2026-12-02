@@ -55,4 +55,6 @@ The Battle for the Belt is proof that a rivalry does not need to be ancient to b
 
 2012 first game and 2015 inaugural belt are independently documented by Troy and South Alabama. Road safety initiative dated 2019; do not present as founding purpose or necessarily current. No actual belt photo rights are assumed.
 
-**Unresolved gate:** Independent human fact review and editorial sign-off; institution-specific verified brand color pairs; fixture-only mobile/desktop visual and accessibility QA; user approval before publication. Do not write Supabase or merge to main.
+**Brand verification resolved (Dec. 1, 2026):** Troy University's own [Visual Brand Toolkit](https://www.troy.edu/about-us/offices-departments/office-marketing-communication/all-ways-real-always-troy.html) explicitly lists TROY Cardinal **`#910039`** and Black **`#000000`** in image swatches. See `BRAND-REVIEW.md` for approved supporting tones and a source-internal HEX/RGB discrepancy. No logo/photo license is implied.
+
+**Unresolved gate:** Independent human factual/editorial approval; fixture-only mobile/desktop visual and accessibility QA; user's authorization to publish. Do not write Supabase or merge to main.
