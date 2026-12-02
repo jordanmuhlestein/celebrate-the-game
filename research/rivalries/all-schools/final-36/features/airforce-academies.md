@@ -16,7 +16,7 @@ On November 7, 2026, Air Force defeated Army and clinched that year's Commander-
 A family visiting any of the three academies can learn about the lives of cadets and midshipmen—their academic responsibilities, training and the pride that surrounds their school traditions. Competition offers an occasion to discover another academy's culture rather than merely to contrast uniforms.
 Service-academy sports often carry added symbolism because these young people are preparing to serve their country. That does not mean every person on one campus has an identical story, or that the experiences of the academies should be collapsed into one.
 The physical trophy itself makes the shared tradition visible: Navy's athletics history describes a three-sided award displaying each academy's seal and mascot. The competition has its own history, too. Army won its first edition in 1972, with Navy and Air Force earning their own years of distinction since then. Each academy has its own proud traditions, and none is a supporting character in the others' story.
-The best version of the story welcomes all three academies to the page. Cheer for the Falcons, Black Knights or Midshipmen—and remember that the competing students also share a commitment to serving something greater than themselves.
+The competition is richer because all three academies belong to it. Cheer for the Falcons, Black Knights or Midshipmen—and remember that the competing students also share a commitment to serving something greater than themselves.
 
 ## Supporting institutional source trail and caveats
 
