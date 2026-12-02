@@ -68,6 +68,7 @@ const schools = [
   { slug: "appalachian-state", name: "Appalachian State University", nickname: "Mountaineers", city: "Boone", state: "NC", year: 1899, conference: 7, colors: ["Black", "Gold", "#010101", "#FFCC00"], alias: "appalachian-state" },
   { slug: "georgia-southern", name: "Georgia Southern University", nickname: "Eagles", city: "Statesboro", state: "GA", year: 1906, conference: 7, colors: ["Navy", "White", "#001344", "#FFFFFF"], alias: "georgia-southern" },
   { slug: "south-alabama", name: "University of South Alabama", nickname: "Jaguars", city: "Mobile", state: "AL", year: 1963, conference: 7, colors: ["Red", "Blue", "#BF0D3E", "#00205B"], alias: "south-alabama" },
+  { slug: "tulsa", name: "The University of Tulsa", nickname: "Golden Hurricane", city: "Tulsa", state: "OK", year: 1894, conference: 8, colors: ["Blue", "Flat Gold", "#003595", "#D0B787"], alias: "Tulsa" },
   { slug: "troy", name: "Troy University", nickname: "Trojans", city: "Troy", state: "AL", year: 1887, conference: 7, colors: ["TROY Cardinal", "Black", "#910039", "#000000"], alias: "troy" },
   { slug: "florida-atlantic", name: "Florida Atlantic University", nickname: "Owls", city: "Boca Raton", state: "FL", year: 1961, conference: 8, colors: ["Blue", "Red", "#003366", "#CC0000"], alias: "florida-atlantic" },
   { slug: "florida-international", name: "Florida International University", nickname: "Panthers", city: "Miami", state: "FL", year: 1965, conference: 9, colors: ["Blue", "Gold", "#081E3F", "#D1A644"], alias: "florida-international" },
