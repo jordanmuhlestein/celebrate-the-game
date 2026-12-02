@@ -106,9 +106,9 @@ export default function RivalryStoriesPage() {
           <div className={styles.sectionHead}>
             <div>
               <p className={styles.kicker}>Earlier published features · Wave 5</p>
-              <h2 id="latest-rivalries">Ten new reasons to explore</h2>
+              <h2 id="latest-rivalries">Ten more reasons to explore</h2>
               <p className={styles.sectionDescription}>
-                From a shared remembrance at Marshall and East Carolina to a bronze rack of barbecue ribs,
+                From a shared remembrance at Marshall and East Carolina to a bronzed rack of barbecue ribs,
                 these stories celebrate the people and traditions on both sidelines.
               </p>
             </div>
@@ -131,7 +131,7 @@ export default function RivalryStoriesPage() {
               <p className={styles.kicker}>The growing collection</p>
               <h2 id="collection">Keep discovering</h2>
               <p className={styles.sectionDescription}>
-                The first four research waves, still ready whenever you want to meet another school.
+                Earlier research waves, ready whenever you want to discover another university.
               </p>
             </div>
           </div>
