@@ -1,7 +1,7 @@
 // Read-only network check for university source links. No credentials or database access.
 // Usage: node scripts/audit-rivalry-sources.mjs [--max 208]
 // Diagnostic only: institutional sites can block CI automation without a broken public link.
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { mkdirSync } from "node:fs";
 const files = ["verifiedPilots.ts","expandedPairs.ts","waveOnePairs.ts","waveTwoPairs.ts","waveThreePairs.ts","waveFourPairs.ts","waveFivePairs.ts","final36PairsA.ts","final36PairsB.ts"];
 const sources = new Map();
@@ -15,6 +15,19 @@ for (const file of files) {
     sources.get(url).add(file);
   }
 }
+// Include founder-review candidates in the diagnostic without publishing them.
+// These Markdown source URLs are not part of the live full-article registry.
+const reviewDir = "research/rivalries/short-only-12/features";
+for (const file of readdirSync(reviewDir).filter((name) => name.endsWith(".md"))) {
+  const body = readFileSync(reviewDir + "/" + file, "utf8");
+  const citations = [...body.matchAll(/\]\((https:\/\/[^)\s]+)\)/g)];
+  for (const match of citations) {
+    const url = match[1];
+    if (!sources.has(url)) sources.set(url, new Set());
+    sources.get(url).add(reviewDir + "/" + file);
+  }
+}
+
 const maxIndex = process.argv.indexOf("--max");
 const maximum = maxIndex >= 0 ? Number(process.argv[maxIndex+1]) : sources.size;
 if (!Number.isInteger(maximum) || maximum < 1) throw Error("Invalid --max");
