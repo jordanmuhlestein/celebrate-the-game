@@ -1,0 +1,26 @@
+# Jacksonville State–Kennesaw State: Growing Together
+
+**Status:** Source-based original publication candidate; not independently verified or approved.
+
+## Two-paragraph reciprocal card
+
+Jacksonville State and Kennesaw State first met in an FCS playoff game in December 2017. Their subsequent meetings followed the programs into Conference USA.
+This growing conference relationship is worth celebrating without inventing an old named trophy or rivalry legend. Both schools are building traditions that newer classes of fans can help shape.
+
+## Original 300–500-word feature
+
+The story of Jacksonville State and Kennesaw State is not an old rivalry dug out of a dusty trophy case. It is the story of two university football programs whose paths crossed as college sports itself changed around them.
+Kennesaw State's official opponent history begins with an especially memorable setting: a Football Championship Subdivision playoff game in December 2017. A first meeting in postseason competition offers a different kind of introduction than the usual arrangement of a conference schedule.
+Both schools have distinctive student communities in Alabama and Georgia. Jacksonville State's Gamecocks have traditions connected to the foothills of northeast Alabama; Kennesaw State's Owls represent a growing university in the Atlanta metropolitan area.
+The programs encountered one another again after the first game, and their later transition into Conference USA competition gave the matchup an additional context. Recent official histories document games including the 2026 season.
+There is no need to invent a trophy or a century of mutual resentment. The genuine history is interesting enough. Students who watched an early playoff contest could later discover that the other institution had become a familiar conference neighbor.
+Newer FBS programs also remind fans that university traditions are made by living people. The game-day customs now taken for granted at older schools once had their own first seasons, first gatherings and early moments when fans decided what would matter.
+A visitor can appreciate that creative beginning on either campus. Ask why a Gamecock or an Owl supporter loves the school, what its students are proud of, and which campus traditions still seem new enough to be shaped by the next class.
+Jacksonville State and Kennesaw State are not required to become caricatures of a rivalry to have a story worth sharing. They are neighboring institutions writing a fresh chapter in their athletic lives, and that is a fine reason to cheer and learn.
+
+## Historical and sourcing audit holds
+
+**Factual and editorial hold:** This is a modern series, not a century-old rivalry. No adequately supported traveling-trophy claim found.
+**Primary-source trail:** [Institutional source 1](https://ksuowls.com/sports/football/opponent-history/jacksonville-state-university/29) · [Institutional source 2](https://jaxstate.com/sports/football)
+
+**Article word count:** 311
