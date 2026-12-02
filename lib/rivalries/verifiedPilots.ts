@@ -227,9 +227,9 @@ export function getPilotRivalriesForSchool(slug: string) {
     illinois: ["land-of-lincoln"],
     northwestern: ["land-of-lincoln"],
     oklahoma: ["red-river-rivalry", "bedlam"],
-    "georgia-southern": ["app-state-georgia-southern", "georgia-grown-bowl"],
+    "georgia-southern": ["appstate-georgia-southern", "georgia-grown-bowl"],
     lsu: ["golden-boot-arkansas-lsu"],
-    "miami-(ohio)": ["battle-of-bricks", "victory-bell-cincinnati-miami"],
+    "miami-(ohio)": ["battle-of-the-bricks", "victory-bell-cincinnati-miami"],
   };
   const preference = featuredOrder[slug] ?? [];
   const rank = (id: string) => {
