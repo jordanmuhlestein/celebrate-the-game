@@ -326,8 +326,8 @@ export const final36RivalriesA: readonly RivalryPilot[] = [
         "href": "https://ksuowls.com/sports/football/opponent-history/jacksonville-state-university/29"
       },
       {
-        "title": "Historical source 2 · jaxstate.com",
-        "href": "https://jaxstate.com/sports/football"
+        "title": "Historical source 2 · jaxstatesports.com",
+        "href": "https://jaxstatesports.com/news/2017/12/2/football-gamecocks-fall-to-kennesaw-state-17-7-in-fcs-playoffs"
       },
       {
         "title": "Historical source 3 · ksuowls.com",
