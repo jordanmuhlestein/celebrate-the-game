@@ -67,7 +67,7 @@ test("rivalry top color bars name both schools with contrast-safe text and a lin
   assert.match(artwork, /opponent\.name/);
   assert.doesNotMatch(artwork, /card\.sourceColorName|card\.opponentColorName|styles\.colorLabel|<small/);
   assert.match(artwork, /readableTextOn\(/);
-  assert.match(artwork, /href=\{`\/schools\/\$\{card\.opponentSlug\}`\}/);
+  assert.match(artwork, /href=\{`\/schools\/\$\{opponent\.slug\}`\}/);
 });
 
 test("unverified rival color swatches fall back instead of being asserted as official", () => {
