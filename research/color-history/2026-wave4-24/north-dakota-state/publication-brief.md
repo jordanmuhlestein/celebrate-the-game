@@ -1,0 +1,3 @@
+# North Dakota State | Publication brief
+
+Start with three people’s years of service on a Day of Honor program. Let the bell and song introduce its agricultural imagery. Move from two professors to the Lettermen’s Club and the paper asking other schools to recognize the Bison. Come back to Fargo for fans meeting a new conference opponent. The centerpiece is the printed order of service: a custodian and a celebrated coach belong to the same community. Target 300–500 words. Avoid imagining grief, claiming a witnessed performance, assigning the lyrics’ prairie imagery to faculty motives, or treating FBS entry as the start of Bison football history.
