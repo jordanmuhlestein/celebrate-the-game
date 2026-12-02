@@ -24,7 +24,7 @@ Draft: [feature candidate](features/iron-bowl.md)
 |---|---|
 | **1893 inaugural game and hiatus** — VERIFIED | First game Feb. 22, 1893 Birmingham; annual contest ended after 1907 and resumed 1948. [Primary source](https://encyclopediaofalabama.org/article/iron-bowl/) · [Second corroboration/context](https://rolltide.com/news/2007/11/19/Alabama_Begins_Preparations_for_Auburn) |
 | **Reasons for pause and reconciliation** — VERIFIED ATTRIBUTION | Alabama historical account includes fees, officiating and scheduling; student leaders held symbolic 1948 hatchet burial, but no claim of identical institutional blame. [Primary source](https://rolltide.com/news/2007/11/19/Alabama_Begins_Preparations_for_Auburn) · [Second corroboration/context](https://encyclopediaofalabama.org/article/iron-bowl/) |
-| **ODK/Foy award** — VERIFIED AUBURN PRIMARY | Auburn traditions page states July 13, 1948 student-group trophy creation; dedication to James E. Foy in January 1978; the object is for sportsmanship, not solely score victory. [Primary source](https://auburn.edu/main/welcome/traditions/odktrophy.php) · [Second corroboration/context](https://rolltide.com/news/2003/11/18/Alabama_Football_Game_Twelve_Notes_at_Auburn) |
+| **ODK/Foy award** — CORROBORATED ALABAMA HISTORICAL PRIMARY AND AUBURN PRESENTATION | Alabama Athletics' 2003 game notes give July 13, 1948 student-group trophy creation and January 1978 dedication to James E. Foy. Auburn Athletics confirms the ongoing Foy–ODK presentation at a basketball halftime, not a score trophy solely for touchdowns. [Primary source](https://rolltide.com/news/2003/11/18/Alabama_Football_Game_Twelve_Notes_at_Auburn) · [Second corroboration/context](https://rolltide.com/news/2003/11/18/Alabama_Football_Game_Twelve_Notes_at_Auburn) |
 
 **Editorial and remaining evidence gate:** Do not overstate a single origin for Iron Bowl nickname; distinguish 1893 first meeting from later title. Neither team is a villain in the article.
 
@@ -67,3 +67,5 @@ Draft: [feature candidate](features/byu-boise-state.md)
 - All exceptions are retained and must remain visible to the founder and eventual production reviewer.
 
 **Disposition: publication candidates pending founder and final technical release approval. No deployment or production database writes.**
+
+**Link correction, Dec. 2, 2026:** Older Auburn University traditions URL returned HTTP 404 in CI; exact 1948/1978 chronology now cites Alabama Athletics' surviving 2003 record and Auburn Athletics' contemporary trophy presentation at https://auburntigers.com/news/2018/02/20/rival-rematch-no-12-auburn-returns-home-to-face-alabama. No historical claim was discarded.
