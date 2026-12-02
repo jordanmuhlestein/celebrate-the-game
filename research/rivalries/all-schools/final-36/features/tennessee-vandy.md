@@ -15,7 +15,7 @@ The annual appointment began in 1945, after the two schools did not meet in the 
 After so many consecutive autumns, the matchup has become part of family history. People who attended games as children later return with children of their own, often to a campus they have loved since their student years.
 Knoxville has its own Volunteer traditions and a university setting near the Tennessee River. Nashville offers another academic and cultural environment, and Vanderbilt's students have a distinctive experience of their city and campus.
 The schools met again in November 2026. The game gives both communities another opportunity to welcome visitors, introduce alumni to old friends and hear the school music they know by heart.
-All-time records can be complicated by NCAA-vacated results, which is one more reason that CTG does not need to recite the standings to explain the relationship. There is much more to appreciate in the loyalty that sustains both university families.
+A win-loss tally cannot capture the connection between these university families. Generations of students and alumni have made the trip between Knoxville and Nashville, returning to school songs, campus landmarks and friends who recognize the ritual.
 Tennessee and Vanderbilt can disagree intensely about a football game while sharing deep affection for the state that holds them. For visiting fans, the best discovery may be learning that the people on the other sideline cherish their campus in much the same way.
 
 ## Source and history caveats
