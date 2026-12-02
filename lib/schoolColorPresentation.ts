@@ -35,7 +35,7 @@ type ReviewedSchool = {
 // Clear label/value conflicts whose current exact digital swatches are still
 // being verified. Avoid presenting obviously reversed imports as school colors.
 // Remove a slug only after it has a documented registry entry.
-export const COLOR_REVIEW_HOLDS = ["army", "troy", "tulsa"] as const;
+export const COLOR_REVIEW_HOLDS = ["army", "tulsa"] as const;
 const colorReviewHoldSlugs = new Set<string>(COLOR_REVIEW_HOLDS);
 
 function pendingVerification(): ColorSelection {
