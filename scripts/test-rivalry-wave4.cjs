@@ -38,7 +38,7 @@ test("all ten new rivalries are distinct reciprocal pairs on exact canonical slu
     for (const slug of schoolSlugs) {
       visited.add(slug);
       assert.ok(registry.includes('"' + slug + '":'), "missing school: " + slug);
-      assert.ok(fixture.includes('slug: "' + slug + '"'), "missing fixture: " + slug);
+      assert.ok(fixture.includes('slug: "' + slug + '"') || fixture.includes('slug:"' + slug + '"'), "missing fixture: " + slug);
     }
   }
   assert.equal(visited.size, 19, "Wave 4 covers 19 distinct slugs including already covered Michigan");
