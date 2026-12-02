@@ -1,4 +1,5 @@
 import { expandedRivalries } from "./expandedPairs";
+import { waveThreeRivalries } from "./waveThreePairs";
 
 /**
  * Editorially researched CTG rivalry pilot. Store one shared two-school
@@ -80,10 +81,30 @@ export const pilotSchools: Readonly<Record<string, string>> = {
   "florida": "University of Florida",
   "georgia-institute-of-technology": "Georgia Institute of Technology",
   "clemson": "Clemson University",
+  "army": "United States Military Academy",
+  "navy": "United States Naval Academy",
+  "indiana": "Indiana University",
+  "purdue": "Purdue University",
+  "michigan": "University of Michigan",
+  "michigan-state": "Michigan State University",
+  "usc": "University of Southern California",
+  "ucla": "University of California, Los Angeles",
+  "smu": "Southern Methodist University",
+  "tcu": "Texas Christian University",
+  "ucf": "University of Central Florida",
+  "usf": "University of South Florida",
+  "texas-state": "Texas State University",
+  "utsa": "University of Texas at San Antonio",
+  "new-mexico-state": "New Mexico State University",
+  "utep": "University of Texas at El Paso",
+  "nevada---las-vegas": "University of Nevada, Las Vegas",
+  "nevada-reno": "University of Nevada, Reno",
+  "middle-tennessee-state": "Middle Tennessee State University",
+  "western-kentucky": "Western Kentucky University",
 };
 
 export function getPilotRivalriesForSchool(slug: string) {
-  return [...pilotRivalries, ...expandedRivalries].flatMap((rivalry) => {
+  return [...pilotRivalries, ...expandedRivalries, ...waveThreeRivalries].flatMap((rivalry) => {
     if (!rivalry.schools.includes(slug)) return [];
     const opponentSlug = rivalry.schools.find((school) => school !== slug);
     if (!opponentSlug || !pilotSchools[opponentSlug]) return [];
