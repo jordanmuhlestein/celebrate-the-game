@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Node CommonJS regression suite. */
 /* Node built-in test suite: publication-candidate research, not an authorization to release. */
 const test = require("node:test");
 const assert = require("node:assert/strict");
