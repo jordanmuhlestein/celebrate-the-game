@@ -15,8 +15,8 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
       "A bronzed rack of barbecue ribs is perhaps the most deliciously unlikely prize in college football. The 100-pound Battle for the Bones trophy was created in 2006 with help from the athletic departments and student supporters at UAB and Memphis.",
       "Birmingham and Memphis both take pride in their barbecue traditions. Their football rivalry celebrates something that belongs to the people of each city, giving visitors a reason to learn about the other community as well as the game."
     ],
-    "highlight": "A bronze rack of barbecue ribs is perhaps the most deliciously unlikely prize in college football.",
-    "backgroundNote": "Memphis–UAB football began 1997; bronze trophy introduced 2006. Annual games did not continue uninterrupted after 2012; schools later resumed as American Conference peers. The trophy is bronze, not edible ribs. Do not claim any fixed barbecue style is superior.",
+    "highlight": "A 100-pound bronzed rack of barbecue ribs is perhaps the most deliciously unlikely prize in college football.",
+    "backgroundNote": "Memphis–UAB football began in 1997; the bronzed ribs trophy was introduced in 2006. Annual games did not continue uninterrupted after 2012; the universities later resumed meetings as American Conference peers. UAB's original release describes a 100-pound bronzed sculpture; its exact metal composition is not established by that wording.",
     "sources": [
       {
         "title": "UAB Athletics — Original Battle for the Bones announcement, Oct. 2006",
