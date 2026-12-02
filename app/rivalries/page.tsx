@@ -85,7 +85,7 @@ export default function RivalryStoriesPage() {
               <p className={styles.kicker}>Fresh from the archives · Wave 4</p>
               <h2 id="latest-rivalries">Ten new reasons to explore</h2>
               <p className={styles.sectionDescription}>
-                From the nation's oldest trophy discoveries to an agreement made for
+                From the nation&apos;s oldest trophy discoveries to an agreement made for
                 better sportsmanship, these traditions belong to two university families.
               </p>
             </div>
@@ -121,7 +121,7 @@ export default function RivalryStoriesPage() {
           <section className={styles.snapshotSection} aria-labelledby="short-histories">
             <p className={styles.kicker}>More traditions to explore</p>
             <h2 id="short-histories">The original rivalry stories</h2>
-            <p>These shorter, source-backed introductions are available on their universities' school profiles.</p>
+            <p>These shorter, source-backed introductions are available on their universities&apos; school profiles.</p>
             <ul className={styles.snapshotGrid}>
               {earlierSnapshots.map((rivalry) => (
                 <li key={rivalry.id}>
