@@ -2,7 +2,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
-import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
+import { getPilotRivalriesForSchool, externalRivalrySchools, pilotSchools } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import SchoolColorsSection from "./SchoolColorsSection";
 import SchoolRivalriesSection, { type RivalryCard } from "./SchoolRivalriesSection";
@@ -58,11 +58,9 @@ export default async function SchoolPage({
   const profilePalette = colorPresentation.profile;
   const firstColor = profilePalette.first.hex;
   const secondColor = profilePalette.second.hex;
-  // Rivalry rows in Supabase are older research leads and not all have
-  // passed CTG's publication standards. Show sourced stories only from the
-  // independent editorial registry; preserve old leads below for discovery.
+  // Only source-reviewed registry stories appear on public school profiles.
   const vettedPairs = getPilotRivalriesForSchool(slug);
-  const rivalryCards: RivalryCard[] = vettedPairs.map(({ rivalry, opponentSlug, opponentName }) => {
+  const rivalryCards: RivalryCard[] = vettedPairs.map(({ rivalry, opponentSlug, opponentSlugs, opponentName }) => {
     const opponentPalette = getSchoolColorPresentation(opponentSlug, {}).profile;
     return {
       id: rivalry.id,
@@ -72,6 +70,11 @@ export default async function SchoolPage({
       sourceSchoolName: school.SchoolName,
       opponentName,
       opponentSlug,
+      opponents: opponentSlugs.map((slug) => ({
+        slug,
+        name: pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug,
+        externalUrl: externalRivalrySchools[slug]?.url,
+      })),
       sourceSchoolColor: profilePalette.verification === "institutional-source" ? firstColor : null,
       sourceColorName: profilePalette.verification === "institutional-source" ? profilePalette.first.name : null,
       opponentSchoolColor: opponentPalette.verification === "institutional-source"
