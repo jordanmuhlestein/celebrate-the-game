@@ -77,7 +77,7 @@ test("unverified rival color swatches fall back instead of being asserted as off
 
 test("only vetted rivalry stories are displayed; old unreviewed leads stay unpublished", () => {
   assert.match(page, /getPilotRivalriesForSchool\(slug\)/);
-  assert.match(page, /independent editorial registry/);
+  assert.match(page, /getFullRivalryArticle\(rivalry\.id\)/);
   assert.doesNotMatch(page, /Additional Rivalry References|legacyRivalries/);
   assert.doesNotMatch(page, /\.from\("rivalries"\)/);
 });
