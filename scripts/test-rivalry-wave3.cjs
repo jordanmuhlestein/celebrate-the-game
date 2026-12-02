@@ -53,7 +53,7 @@ test("all ten cards have a two-paragraph, accessible, source-linked presentation
   assert.match(cards, /card\.opponentSlug/);
   assert.match(cards, /cards\.slice\(0, 3\)/);
   assert.match(cards, /cards\.slice\(3\)/);
-  const banner = cards.slice(cards.indexOf('className={styles.identityArtwork}'), cards.indexOf('className={styles.cardBody}'));
+  const banner = cards.slice(cards.indexOf("role=\"group\""), cards.indexOf("className={styles.cardBody}"));
   assert.match(banner, /card\.sourceSchoolName/);
   assert.match(banner, /card\.opponentName/);
   assert.doesNotMatch(banner, /ColorName|colorLabel|<small/);
