@@ -8,7 +8,7 @@ Ten shared rivalry relationships covering twenty existing CTG university profile
 
 - A researched two-paragraph rivalry card, original **300–500-word feature**, publication brief, date-sensitive sport/status classification, 2–5 cited reference links per pair, and a source-to-claim matrix.
 - A documented second-pass factual **self-audit**; **not** an independently commissioned human fact-check or founder editorial approval.
-- Thirteen newly verified university digital color pairs recorded in [Wave 2 brand review](wave-02/BRAND-REVIEW.md). Six other institutional pair colors were already verified in main. Troy's colors are verified **by name only**; the exact official digital cardinal HEX value is unresolved and must remain on hold.
+- **Fourteen** newly verified university digital color pairs documented in [Wave 2 brand review](wave-02/BRAND-REVIEW.md), including Troy Cardinal **#910039** and Black **#000000** from the founder-provided official 2026 brand toolkit. Six other schools' palettes were already verified in main. Troy's swatch HEX/RGB captions contain a documented discrepancy; CTG follows the explicitly labeled HEX.
 - Code-only staging in [Draft PR #26](https://github.com/jordanmuhlestein/celebrate-the-game/pull/26), which is based on main, with Vercel automatic deployments disabled.
 
 ## Ten pair dossiers
@@ -21,7 +21,7 @@ Ten shared rivalry relationships covering twenty existing CTG university profile
 | [Victory Cannon](wave-02/central-michigan--western-michigan.md) — Central/Western Michigan | Student governments created traveling cannon prize in 2008 | Not the separate three-way Michigan MAC Trophy with Eastern Michigan |
 | [Bronze Stalk](wave-02/ball-state--northern-illinois.md) — Ball State–NIU | Agricultural sculpture by Renée Bemis; 2007 announcement and 2008 debut | NIU football moved to Mountain West effective July 2026; no claim this is still annual MAC game |
 | [Appalachian State–Georgia Southern](wave-02/appalachian-state--georgia-southern.md) | Universities in contrasting landscapes; 1932 history; Southern Conference and Sun Belt | Seek Appalachian State-side archival material for earliest history; combative rivalry nickname omitted from public CTG title |
-| [Battle for the Belt](wave-02/south-alabama--troy.md) — South Alabama–Troy | Student-made championship belt debuted 2015 after first 2012 game | Troy cardinal/silver/black **names** are official; exact HEX is not confirmed, keep neutral banner fallback |
+| [Battle for the Belt](wave-02/south-alabama--troy.md) — South Alabama–Troy | Student-made championship belt debuted 2015 after first 2012 game | Troy's university digital Cardinal **#910039** / Black **#000000** now verified and staged; standard contrast rules apply |
 | [Shula Bowl](wave-02/florida-atlantic--florida-international.md) — FAU–FIU | Young programs and Don Shula links through both founding football coaches | Name existed ahead of 2002 inaugural game; acknowledge 2023 gap rather than claim unbroken annual series |
 | [Battle for the Bell](wave-02/southern-mississippi--tulane.md) — Southern Miss–Tulane | 1979 series, alumnus-donated bell launched 1999, 2026 renewed meeting | Intermittent football relationship, not current permanent annual meeting |
 | [Bayou Bucket](wave-02/houston--rice.md) — Houston–Rice | Volunteers bought antique bucket while traveling to New Braunfels; 1974 prize | 2025 last then-scheduled meeting. News report suggests no 2030 availability; never announce a definite future date |
@@ -33,7 +33,7 @@ Ten shared rivalry relationships covering twenty existing CTG university profile
 - [x] University source references and second-pass internal claim audits for each
 - [x] Future versus completed matches and trophy dates differentiated
 - [x] No triumphalism, win-loss record, scoreboard recitation, insult or unlicensed school images
-- [x] 13 additional official digital color pairs with source links; Troy documented exception
+- [x] 14 additional official digital color pairs with source links; Troy HEX/RGB caption discrepancy documented
 - [x] Code preview branch with deployment suppression established before adding UI files
 - [ ] Confirm latest GitHub code quality, fixture isolation and visual screenshots all pass
 - [ ] Independent human editorial review of remaining open claims and language
