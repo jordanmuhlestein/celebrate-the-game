@@ -24,6 +24,21 @@ const snapshotSamples: Record<string, { Enrollment: number; UniversityType: stri
 };
 
 const schools = [
+  { slug: "ohio-state", name: "Ohio State University", nickname: "Buckeyes", city: "Columbus", state: "OH", year: 1870, conference: 3, colors: ["Scarlet", "Gray", "#BA0C2F", "#A7B1B7"], alias: "Ohio State" },
+  { slug: "iowa", name: "University of Iowa", nickname: "Hawkeyes", city: "Iowa City", state: "IA", year: 1855, conference: 3, colors: ["Gold", "Black", "#FFCD00", "#000000"], alias: "Iowa" },
+  { slug: "iowa-state", name: "Iowa State University", nickname: "Cyclones", city: "Ames", state: "IA", year: 1858, conference: 2, colors: ["Cardinal", "Gold", "#C8102E", "#F1BE48"], alias: "Iowa State" },
+  { slug: "arizona", name: "University of Arizona", nickname: "Wildcats", city: "Tucson", state: "AZ", year: 1885, conference: 2, colors: ["Arizona Red", "Arizona Blue", "#AB0520", "#0C234B"], alias: "Arizona" },
+  { slug: "arizona-state", name: "Arizona State University", nickname: "Sun Devils", city: "Tempe", state: "AZ", year: 1885, conference: 2, colors: ["Maroon", "Gold", "#8C1D40", "#FFC627"], alias: "ASU" },
+  { slug: "wisconsin", name: "University of Wisconsin–Madison", nickname: "Badgers", city: "Madison", state: "WI", year: 1848, conference: 3, colors: ["Badger Red", "White", "#C5050C", "#FFFFFF"], alias: "Wisconsin" },
+  { slug: "kansas", name: "University of Kansas", nickname: "Jayhawks", city: "Lawrence", state: "KS", year: 1865, conference: 2, colors: ["Crimson", "Kansas Blue", "#E8000D", "#0051BA"], alias: "Kansas" },
+  { slug: "kansas-state", name: "Kansas State University", nickname: "Wildcats", city: "Manhattan", state: "KS", year: 1863, conference: 2, colors: ["Royal Purple", "White", "#512888", "#FFFFFF"], alias: "K-State" },
+  { slug: "texas", name: "University of Texas at Austin", nickname: "Longhorns", city: "Austin", state: "TX", year: 1883, conference: 4, colors: ["Burnt Orange", "White", "#BF5700", "#FFFFFF"], alias: "Texas" },
+  { slug: "oklahoma", name: "University of Oklahoma", nickname: "Sooners", city: "Norman", state: "OK", year: 1890, conference: 4, colors: ["Oklahoma Crimson", "White", "#841617", "#FFFFFF"], alias: "OU" },
+  { slug: "pittsburgh", name: "University of Pittsburgh", nickname: "Panthers", city: "Pittsburgh", state: "PA", year: 1787, conference: 1, colors: ["Pitt Royal", "Pitt Gold", "#003594", "#FFB81C"], alias: "Pitt" },
+  { slug: "west-virginia", name: "West Virginia University", nickname: "Mountaineers", city: "Morgantown", state: "WV", year: 1867, conference: 2, colors: ["Gold", "Blue", "#EEAA00", "#002855"], alias: "WVU" },
+  { slug: "texas-am", name: "Texas A&M University", nickname: "Aggies", city: "College Station", state: "TX", year: 1876, conference: 4, colors: ["Aggie Maroon", "White", "#500000", "#FFFFFF"], alias: "Texas A&M" },
+  { slug: "northwestern", name: "Northwestern University", nickname: "Wildcats", city: "Evanston", state: "IL", year: 1851, conference: 3, colors: ["Northwestern Purple", "White", "#4E2A84", "#FFFFFF"], alias: "Northwestern" },
+  { slug: "illinois", name: "University of Illinois Urbana-Champaign", nickname: "Fighting Illini", city: "Champaign", state: "IL", year: 1867, conference: 3, colors: ["Illini Orange", "Illini Blue", "#FF5F05", "#13294B"], alias: "Illinois" },
   { slug: "clemson", name: "Clemson University", nickname: "Tigers", city: "Clemson", state: "SC", year: 1889, conference: 1, colors: ["Orange", "Purple", "#F56600", "#522D80"], alias: "Clemson" },
   { slug: "florida-state", name: "Florida State University", nickname: "Seminoles", city: "Tallahassee", state: "FL", year: 1851, conference: 1, colors: ["Garnet", "Gold", "#782F40", "#CEB888"], alias: "FSU" },
   { slug: "duke", name: "Duke University", nickname: "Blue Devils", city: "Durham", state: "NC", year: 1838, conference: 1, colors: ["Blue", "White", "#012169", "#FFFFFF"], alias: "Duke" },
