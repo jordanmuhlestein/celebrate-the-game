@@ -101,7 +101,7 @@ test("all ten cards have distinct date and trophy cautions", () => {
 test("a beautiful accessible shared story directory lists every feature with zero unlicensed images", () => {
   const directory = read("app/rivalries/page.tsx");
   const css = read("app/rivalries/page.module.css");
-  assert.match(directory, /waveFourRivalries\.map/);
+  assert.match(registry, /\.\.\.waveFourRivalries/);
   assert.match(directory, /olderFeatures\.map/);
   assert.match(directory, /earlierSnapshots\.map/);
   assert.match(directory, /getFullRivalryArticle/);
