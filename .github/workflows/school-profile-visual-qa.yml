@@ -2,7 +2,7 @@ name: Visual QA — isolated school profiles
 
 on:
   pull_request:
-    branches: [main, "fix/ctg-published-rivalries-audit-2026-12-01"]
+    branches: [main, "fix/ctg-published-rivalries-audit-2026-12-01", "feature/ctg-rivalries-all-138-integration-2026-12-01"]
     paths:
       - 'app/schools/[slug]/**'
       - 'components/experiences/**'
