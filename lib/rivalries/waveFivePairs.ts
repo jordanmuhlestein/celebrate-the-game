@@ -280,7 +280,7 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
       },
       {
         "title": "Cincinnati Athletics — Sept. 21, 2026 series hiatus confirmation",
-        "href": "https://gobearcats.com/news/2026/09/21/cincinnati-hosts-kansas-state-under-the-lights-in-big-12-opener"
+        "href": "https://miamioh.edu/news/2026/09/home-opener-tql-stadium-ahead-for-redhawk-football.html"
       },
       {
         "title": "Cincinnati Athletics — traveling replica and older trophy chronology",
