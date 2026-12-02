@@ -2442,5 +2442,43 @@
         "checkedOn": "2026-12-01"
       }
     }
+  },
+  "air-force": {
+    "profile": {
+      "context": "Verified U.S. Air Force Academy institutional primary colors (December 2026)",
+      "first": {
+        "name": "Academy Blue",
+        "hex": "#003594"
+      },
+      "second": {
+        "name": "Class Royal",
+        "hex": "#002554"
+      },
+      "explanation": "The U.S. Air Force Academy official brand lists Academy Blue and Class Royal as primary institutional colors, alongside White and Academy Grey; secondary reds and yellows are not used for this two-color pairing.",
+      "source": {
+        "title": "United States Air Force Academy — Brand Colors",
+        "href": "https://www.usafa.edu/brand/brand-colors/",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "north-dakota-state": {
+    "profile": {
+      "context": "Verified NDSU institutional primary colors (August 2026 brand basics)",
+      "first": {
+        "name": "NDSU Green",
+        "hex": "#00583D"
+      },
+      "second": {
+        "name": "NDSU Yellow",
+        "hex": "#FFC425"
+      },
+      "explanation": "The August 2026 NDSU Brand Basics PDF identifies NDSU Green and NDSU Yellow as its primary official colors; Evergreen #003524 belongs to the secondary expanded palette, not the standard main pair.",
+      "source": {
+        "title": "North Dakota State University — Brand Basics, August 2026, page 2",
+        "href": "https://www.ndsu.edu/sites/default/files/documents/NDSU-Brand-Basics.pdf",
+        "checkedOn": "2026-12-02"
+      }
+    }
   }
 }
