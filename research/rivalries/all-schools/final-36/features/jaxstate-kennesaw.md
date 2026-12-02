@@ -9,7 +9,7 @@ This growing conference relationship is worth celebrating without inventing an o
 
 ## Original 300–500-word feature
 
-The story of Jacksonville State and Kennesaw State is not an old rivalry dug out of a dusty trophy case. It is the story of two university football programs whose paths crossed as college sports itself changed around them.
+Jacksonville State and Kennesaw State began their football relationship not with a century-old trophy but with a postseason game. The young series followed two programs as the landscape of college football changed around them.
 The first meeting took place on December 2, 2017, in Jacksonville, Alabama, where Kennesaw State won a Football Championship Subdivision playoff game 17–7. A first meeting in postseason competition offers a different kind of introduction than the usual arrangement of a conference schedule.
 Both schools have distinctive student communities in Alabama and Georgia. Jacksonville State's Gamecocks have traditions connected to the foothills of northeast Alabama; Kennesaw State's Owls represent a growing university in the Atlanta metropolitan area.
 The programs encountered one another again after the first game, and their later transition into Conference USA competition gave the matchup an additional context. The matchup continued into the 2026 season, including an October 7 meeting in Kennesaw, where Jacksonville State won 27–26.
