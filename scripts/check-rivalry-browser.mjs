@@ -156,6 +156,10 @@ async function worker() {
         if (profile.slug === expected.schools[0]) {
           const screenshot = await client.send("Page.captureScreenshot", { format: "png", captureBeyondViewport: true, clip: { ...card.clip, scale: 1 } });
           await writeFile(path.join(output, `${expected.id}-${size}-card.png`), Buffer.from(screenshot.data, "base64"));
+          if (process.env.CTG_QA_INLINE_REVIEW === "1") {
+            const inline = await client.send("Page.captureScreenshot", { format: "jpeg", quality: 75, captureBeyondViewport: true, clip: { ...card.clip, scale: 1 } });
+            console.log("CTG_REVIEW_IMAGE " + JSON.stringify({ id: expected.id, size, mimeType: "image/jpeg", data: inline.data }));
+          }
         }
       }
       assert.equal(client.errors.length, 0, `${profile.slug}/${size}: browser exception`);
@@ -179,6 +183,7 @@ try {
   await writeFile(path.join(output, "browser-review.json"), JSON.stringify({ totalRelationships: review.allRivalries.length, profileViewports:results.length, results, failures:rejected.map(result => String(result.reason)) }, null, 2) + "\n");
   if (rejected.length) throw new AggregateError(rejected.map(result => result.reason), "Browser review failed");
   assert.equal(results.length, 136);
+  if (process.env.CTG_QA_INLINE_REVIEW === "1") console.log("CTG_REVIEW_DATA " + JSON.stringify({ totalRelationships: review.allRivalries.length, profiles: review.profiles }));
   console.log(`PASS: 42 relationships, 68 profiles, 136 viewports, 168 reciprocal card views; opponent/source targets, notes, ordering, university labels and banner contrast checked.`);
 } finally {
   browser.kill("SIGTERM");
