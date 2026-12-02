@@ -1,6 +1,6 @@
 # Auburn and LSU — When Tigers Meet Tigers
 
-**Status:** Editorial candidate — not approved or published.  **Verified draft word count:** 354.
+**Status:** Founder approved for integration on December 2, 2026 — **not publicly published**; final release approval still required.  **Verified draft word count:** 354.
 
 ## Original feature article
 
@@ -29,4 +29,4 @@ Do not equate a seismograph trace with destructive earthquake; do not suggest th
 
 ## Publication instruction
 
-Keep this draft on the research branch pending independent fact-check, founder review and explicit authorization. The existing short rivalry card remains the public presentation.
+Story approved for integration after source-led second pass. Production deployment and public release require separate founder authorization.
