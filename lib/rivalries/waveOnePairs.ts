@@ -33,10 +33,10 @@ export const waveOneRivalries: readonly RivalryPilot[] = [
     schools: ["florida", "florida-state"],
     paragraphs: [
       "Gainesville and Tallahassee are different college towns with a familiar Florida connection. In one, orange and blue fills the stands; in the other, garnet and gold tells you where you are. The Gators and Seminoles began meeting in football in 1958, and their rivalry has become a statewide gathering for families and alumni.",
-      "“Sunshine Showdown” is a newer name than the series itself. Whatever the banner says, the most interesting part may be the two universities and communities whose stories continue to cross on the same Florida calendar.",
+      "“Sunshine Showdown” is a name used in university athletics coverage. Whatever the banner says, the most interesting part may be the two universities and communities whose stories continue to cross on the same Florida calendar.",
     ],
-    highlight: "Shared Florida heritage: The universities' football series began in 1958, long before the modern Sunshine Showdown branding.",
-    backgroundNote: "Both official team opponent histories date their first football meeting to Nov. 22, 1958. Sunshine Showdown is later institutional branding.",
+    highlight: "Shared Florida heritage: The universities' football series began in 1958 and is known as the Sunshine Showdown.",
+    backgroundNote: "Both official team opponent histories date their first football meeting to Nov. 22, 1958. Sunshine Showdown is used in university athletics coverage.",
     sources: [
       { title: "Florida State Athletics, Florida opponent history", href: "https://seminoles.com/sports/football/opponent-history/university-of-florida/13" },
       { title: "Florida Athletics, Florida State opponent history", href: "https://floridagators.com/sports/football/opponent-history/florida-state-university/22" },
@@ -51,7 +51,7 @@ export const waveOneRivalries: readonly RivalryPilot[] = [
     schools: ["florida-state", "miami"],
     paragraphs: [
       "A football weekend connecting Tallahassee and South Florida can feel like a gathering of relatives who learned different school songs. Florida State's garnet and gold and Miami's orange and green are instantly recognizable, yet fans from both communities know how much a university can mean to its people.",
-      "Their football history dates to 1951. Later seasons brought the Seminoles and Hurricanes into the same conference conversation, but the relationship is older than any modern conference alignment. It is a story of two distinctive campuses and the Florida families who keep returning to it.",
+      "Their football history dates to 1951. Later seasons brought the Seminoles and Hurricanes into the same conference conversation, but the relationship is older than their shared conference membership. It is a story of two distinctive campuses and the Florida families who keep returning to it.",
     ],
     highlight: "Two campuses, one state: The Seminoles and Hurricanes share a football history beginning in 1951, regardless of later conference realignment.",
     backgroundNote: "Florida State's own football opponent history records a first meeting on Oct. 5, 1951. No official named traveling trophy is claimed.",
@@ -86,10 +86,10 @@ export const waveOneRivalries: readonly RivalryPilot[] = [
     status: "Active",
     schools: ["duke", "north-carolina"],
     paragraphs: [
-      "The first Carolina–Trinity basketball meeting in 1920 took place in a gym so small that today's fans might struggle to imagine it. Trinity later became Duke University, while its familiar neighbor remained North Carolina. The two campuses have helped make winter evenings a shared tradition.",
+      "The first Carolina–Trinity men's basketball meeting in 1920 took place in a gym so small that today's fans might struggle to imagine it. Trinity later became Duke University, while its familiar neighbor remained North Carolina. The two campuses have helped make winter evenings a shared tradition.",
       "Football has its own tangible story: in 1948, students from both schools arranged a traveling Victory Bell, using an old railroad bell. Basketball fans have their own gatherings, including the women's teams. Two very different school colors, and plenty of history to ring a bell about.",
     ],
-    highlight: "Two student-built traditions: The 1920 basketball relationship began while Duke was Trinity College, and student cheerleaders created football's traveling Victory Bell in 1948.",
+    highlight: "A small gym and a student-created bell: The 1920 men's basketball relationship began while Duke was Trinity College, and student cheerleaders created football's traveling Victory Bell in 1948.",
     backgroundNote: "Tobacco Road describes a broader region including other campuses; it is not an exclusive formal name for Duke–UNC. Women's basketball series history is distinct from men's basketball.",
     sources: [
       { title: "Duke Athletics, The Dawn of the Rivalry (2011)", href: "https://goduke.com/news/2011/2/7/205091517" },
@@ -158,7 +158,7 @@ export const waveOneRivalries: readonly RivalryPilot[] = [
     id: "apple-cup",
     title: "The Apple Cup",
     sport: "Football",
-    status: "Intermittent",
+    status: "Active",
     schools: ["washington", "washington-state"],
     paragraphs: [
       "Washington and Washington State have been football neighbors since 1900. Their schools are set in very different places—Seattle and Pullman—but the Apple Cup draws its name from something that helps define the state both call home.",

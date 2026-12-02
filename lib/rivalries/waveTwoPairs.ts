@@ -55,10 +55,10 @@ export const waveTwoRivalries: readonly RivalryPilot[] = [
       "The name Battle of the Bricks makes the connection visible. Miami's RedHawks and Ohio's Bobcats bring different school cultures to the same region, and the university rivalry has extended beyond football. Sometimes the most memorable shared tradition is right beneath your feet.",
     ],
     highlight: "Miami University and Ohio University share historic red-brick campuses in Oxford and Athens; the name celebrates what visitors see at both schools.",
-    backgroundNote: "The football series began in 1908. Exact adoption date of the 'Battle of the Bricks' nickname is not independently established; don't confuse with 1908 first game.",
+    backgroundNote: "The universities' football meetings began in 1908. Today the Battle of the Bricks encompasses an all-sports series between Miami and Ohio.",
     sources: [
       { title: "Ohio University, 100th Battle of the Bricks institutional feature", href: "https://www.ohio.edu/100th-battle-bricks" },
-      { title: "Miami University, university traditions Battle of the Bricks", href: "https://aims.miamioh.edu/about/history/traditions/" },
+      { title: "Miami University, university traditions Battle of the Bricks", href: "https://miamioh.edu/about/history/traditions/" },
       { title: "Miami University Athletics, November 2026 annual Battle of the Bricks preview", href: "https://miamiredhawks.com/news/2026/11/5/football-redhawks-host-ohio-on-senior-night" },
     ],
   },
