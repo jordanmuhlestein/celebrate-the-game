@@ -38,7 +38,7 @@ jobs:
         run: npm run build
       - name: Assert no production Supabase references in build
         run: node scripts/check-fixture-build.mjs
-      - name: Start fixture app and render thirteen representative school pages
+      - name: Start fixture app and render fourteen representative school pages
         shell: bash
         run: |
           set -euo pipefail
