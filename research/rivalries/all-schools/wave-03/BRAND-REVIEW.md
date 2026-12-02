@@ -2,9 +2,9 @@
 
 **Checked December 1, 2026. Research only.** University colors are documentary reference, **not logo/photo licensing**. Rivalry banner continues to display only university names (never color names). Automatic accessible text contrast is required.
 
-## Thirteen existing source-linked school palettes
+## Twelve existing source-linked school palettes
 
-Indiana, Purdue, Michigan, Michigan State, USC, UCLA, TCU, UCF, UTSA, UTEP, Nevada–Reno and UNLV all already have verified institutional sources in the main CTG palette registry. **Count: 12**, not 13. They must be preserved unchanged, not silently “updated” from third-party team-color tables.
+Indiana, Purdue, Michigan, Michigan State, USC, UCLA, TCU, UCF, UTSA, UTEP, Nevada–Reno and UNLV all already have verified institutional sources in the main CTG palette registry. **Count: 12.** They must be preserved unchanged, not silently “updated” from third-party team-color tables.
 
 - Indiana Crimson #990000 (IU Rivet)
 - Purdue Boilermaker Gold #CFB991
