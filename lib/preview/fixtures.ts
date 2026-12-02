@@ -3,6 +3,11 @@ const conferences = [
   { ConferenceID: 2, ConferenceName: "Big 12 Conference", ConferenceSlug: "big-12", ConferenceAbbreviation: "Big 12", ConferencePrimaryColor: "#A71930", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 1994 },
   { ConferenceID: 3, ConferenceName: "Big Ten Conference", ConferenceSlug: "big-ten", ConferenceAbbreviation: "Big Ten", ConferencePrimaryColor: "#151D34", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 1896 },
   { ConferenceID: 4, ConferenceName: "Southeastern Conference", ConferenceSlug: "sec", ConferenceAbbreviation: "SEC", ConferencePrimaryColor: "#223B5C", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 1932 },
+  { ConferenceID: 5, ConferenceName: "Mid-American Conference", ConferenceSlug: "mac", ConferenceAbbreviation: "MAC", ConferencePrimaryColor: "#234448", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 0 },
+  { ConferenceID: 6, ConferenceName: "Sun Belt Conference", ConferenceSlug: "sun-belt", ConferenceAbbreviation: "Sun Belt", ConferencePrimaryColor: "#234448", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 0 },
+  { ConferenceID: 7, ConferenceName: "American Athletic Conference", ConferenceSlug: "american", ConferenceAbbreviation: "American", ConferencePrimaryColor: "#234448", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 0 },
+  { ConferenceID: 8, ConferenceName: "Conference USA", ConferenceSlug: "conference-usa", ConferenceAbbreviation: "C-USA", ConferencePrimaryColor: "#234448", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 0 },
+  { ConferenceID: 9, ConferenceName: "Mountain West Conference", ConferenceSlug: "mountain-west", ConferenceAbbreviation: "MW", ConferencePrimaryColor: "#234448", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 0 },
 ].map((conference) => ({
   ...conference,
   ConferenceDescription: "Sample conference for testing the directory and member-school layout.",
@@ -17,6 +22,7 @@ const snapshotSamples: Record<string, { Enrollment: number; UniversityType: stri
   duke: { Enrollment: 17000, UniversityType: "Private", Motto: "Eruditio et Religio" },
 };
 
+// Isolated visual-review fixtures only, never authoritative school database records.
 const schools = [
   { slug: "clemson", name: "Clemson University", nickname: "Tigers", city: "Clemson", state: "SC", year: 1889, conference: 1, colors: ["Orange", "Purple", "#F56600", "#522D80"], alias: "Clemson" },
   { slug: "florida-state", name: "Florida State University", nickname: "Seminoles", city: "Tallahassee", state: "FL", year: 1851, conference: 1, colors: ["Garnet", "Gold", "#782F40", "#CEB888"], alias: "FSU" },
@@ -38,6 +44,26 @@ const schools = [
   { slug:"south-carolina", name:"University of South Carolina", nickname:"Gamecocks", city:"Columbia", state:"SC", year:1801, conference:4, colors:["Garnet","Black","#73000A","#000000"], alias:"south-carolina" },
   { slug:"tennessee", name:"University of Tennessee, Knoxville", nickname:"Volunteers", city:"Knoxville", state:"TN", year:1794, conference:4, colors:["Tennessee Orange","White","#FF8200","#FFFFFF"], alias:"tennessee" },
   { slug:"vanderbilt", name:"Vanderbilt University", nickname:"Commodores", city:"Nashville", state:"TN", year:1873, conference:4, colors:["Black","Flat Gold","#1C1C1C","#CFAE70"], alias:"vanderbilt" },
+  { slug: "bowling-green", name: "Bowling Green State University", nickname: "Falcons", city: "Bowling Green", state: "OH", year: 1910, conference: 5, colors: ["Orange", "Brown", "#FD5000", "#4F2C1D"], alias: "bowling-green" },
+  { slug: "toledo", name: "University of Toledo", nickname: "Rockets", city: "Toledo", state: "OH", year: 1872, conference: 5, colors: ["Midnight Blue", "Gold", "#003E7E", "#FFD200"], alias: "toledo" },
+  { slug: "akron", name: "University of Akron", nickname: "Zips", city: "Akron", state: "OH", year: 1870, conference: 5, colors: ["Buchtel Blue", "Prezi Gold", "#070C72", "#9D9362"], alias: "akron" },
+  { slug: "kent-state", name: "Kent State University", nickname: "Golden Flashes", city: "Kent", state: "OH", year: 1910, conference: 5, colors: ["Blue", "Gold", "#003976", "#EFAB00"], alias: "kent-state" },
+  { slug: "miami-(ohio)", name: "Miami University (Ohio)", nickname: "RedHawks", city: "Oxford", state: "OH", year: 1809, conference: 5, colors: ["Miami Red", "White", "#C41230", "#FFFFFF"], alias: "miami-(ohio)" },
+  { slug: "ohio", name: "Ohio University", nickname: "Bobcats", city: "Athens", state: "OH", year: 1804, conference: 5, colors: ["Cutler Green", "White", "#00694E", "#FFFFFF"], alias: "ohio" },
+  { slug: "central-michigan", name: "Central Michigan University", nickname: "Chippewas", city: "Mount Pleasant", state: "MI", year: 1892, conference: 5, colors: ["Maroon", "Gold", "#6A0032", "#FFC82E"], alias: "central-michigan" },
+  { slug: "western-michigan", name: "Western Michigan University", nickname: "Broncos", city: "Kalamazoo", state: "MI", year: 1903, conference: 5, colors: ["Gold", "Brown", "#F1C500", "#532E1F"], alias: "western-michigan" },
+  { slug: "ball-state", name: "Ball State University", nickname: "Cardinals", city: "Muncie", state: "IN", year: 1918, conference: 5, colors: ["Cardinal Red", "White", "#BA0C2F", "#FFFFFF"], alias: "ball-state" },
+  { slug: "northern-illinois", name: "Northern Illinois University", nickname: "Huskies", city: "DeKalb", state: "IL", year: 1895, conference: 9, colors: ["NIU Red", "Black", "#C8102E", "#000000"], alias: "northern-illinois" },
+  { slug: "appalachian-state", name: "Appalachian State University", nickname: "Mountaineers", city: "Boone", state: "NC", year: 1899, conference: 6, colors: ["Black", "Gold", "#010101", "#FFCC00"], alias: "appalachian-state" },
+  { slug: "georgia-southern", name: "Georgia Southern University", nickname: "Eagles", city: "Statesboro", state: "GA", year: 1906, conference: 6, colors: ["Navy", "White", "#001344", "#FFFFFF"], alias: "georgia-southern" },
+  { slug: "south-alabama", name: "University of South Alabama", nickname: "Jaguars", city: "Mobile", state: "AL", year: 1963, conference: 6, colors: ["Red", "Blue", "#BF0D3E", "#00205B"], alias: "south-alabama" },
+  { slug: "troy", name: "Troy University", nickname: "Trojans", city: "Troy", state: "AL", year: 1887, conference: 6, colors: ["Cardinal", "Silver", null, null], alias: "troy" },
+  { slug: "florida-atlantic", name: "Florida Atlantic University", nickname: "Owls", city: "Boca Raton", state: "FL", year: 1961, conference: 7, colors: ["Blue", "Red", "#003366", "#CC0000"], alias: "florida-atlantic" },
+  { slug: "florida-international", name: "Florida International University", nickname: "Panthers", city: "Miami", state: "FL", year: 1965, conference: 8, colors: ["Blue", "Gold", "#081E3F", "#D1A644"], alias: "florida-international" },
+  { slug: "southern-mississippi", name: "University of Southern Mississippi", nickname: "Golden Eagles", city: "Hattiesburg", state: "MS", year: 1910, conference: 6, colors: ["Black", "Gold", "#000000", "#FFAB00"], alias: "southern-mississippi" },
+  { slug: "tulane", name: "Tulane University", nickname: "Green Wave", city: "New Orleans", state: "LA", year: 1834, conference: 7, colors: ["Green", "Blue", "#006747", "#418FDE"], alias: "tulane" },
+  { slug: "houston", name: "University of Houston", nickname: "Cougars", city: "Houston", state: "TX", year: 1927, conference: 2, colors: ["Red", "White", "#C8102E", "#FFFFFF"], alias: "houston" },
+  { slug: "rice", name: "Rice University", nickname: "Owls", city: "Houston", state: "TX", year: 1912, conference: 7, colors: ["Blue", "Gray", "#00205B", "#7C7E7F"], alias: "rice" },
 ].map((school, index) => ({
   SchoolID: index + 1,
   ConferenceID: school.conference,
