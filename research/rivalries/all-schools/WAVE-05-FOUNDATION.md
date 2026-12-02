@@ -67,7 +67,7 @@
 ### Cincinnati – Miami (OH)
 - [Cincinnati Sept. 14, 2026 129th game](https://gobearcats.com/news/2026/09/14/battle-for-the-victory-bell-heads-to-tql-stadium-for-saturday-matchup-vs-miami-ohio)
 - [Miami Sept. 15, 2026 original Harrison Hall bell](https://miamiredhawks.com/news/2026/9/15/football-redhawks-face-bearcats-for-129th-time-on-saturday)
-- [Cincinnati Sept. 21, 2026 hiatus](https://gobearcats.com/news/2026/09/21/cincinnati-hosts-kansas-state-under-the-lights-in-big-12-opener)
+- [Miami University Sept. 10, 2026 last-scheduled-game announcement](https://miamioh.edu/news/2026/09/home-opener-tql-stadium-ahead-for-redhawk-football.html)
 - [Cincinnati 2022 replica history](https://gobearcats.com/news/2022/09/14/game-preview-uc-looks-to-take-series-lead-in-rivalry)
 
 ### Arkansas – LSU
