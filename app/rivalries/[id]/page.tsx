@@ -75,7 +75,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
       </div>
       {schools.some((school) => !school.verified) && (
         <p className={styles.colorNote}>
-          Where a university's digital colors are still being verified, a neutral Celebrate The Game color is shown.
+          Where a university&apos;s digital colors are still being verified, a neutral Celebrate The Game color is shown.
         </p>
       )}
       <article className={styles.story} aria-label={rivalry.title + " feature story"}>
