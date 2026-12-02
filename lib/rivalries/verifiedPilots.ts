@@ -1,4 +1,5 @@
 import { expandedRivalries } from "./expandedPairs";
+import { waveOneRivalries } from "./waveOnePairs";
 
 /**
  * Editorially researched CTG rivalry pilot. Store one shared two-school
@@ -80,13 +81,55 @@ export const pilotSchools: Readonly<Record<string, string>> = {
   "florida": "University of Florida",
   "georgia-institute-of-technology": "Georgia Institute of Technology",
   "clemson": "Clemson University",
-};
+
+  "south-carolina": "University of South Carolina",
+  "florida-state": "Florida State University",
+  "miami": "University of Miami",
+  "virginia": "University of Virginia",
+  "virginia-tech": "Virginia Tech",
+  "duke": "Duke University",
+  "north-carolina": "University of North Carolina",
+  "north-carolina-state": "North Carolina State University",
+  "cal": "University of California, Berkeley",
+  "stanford": "Stanford University",
+  "washington": "University of Washington",
+  "washington-state": "Washington State University",
+  "oregon": "University of Oregon",
+  "oregon-state": "Oregon State University",};
 
 export function getPilotRivalriesForSchool(slug: string) {
-  return [...pilotRivalries, ...expandedRivalries].flatMap((rivalry) => {
+  const pairs = [...pilotRivalries, ...expandedRivalries, ...waveOneRivalries].flatMap((rivalry) => {
     if (!rivalry.schools.includes(slug)) return [];
     const opponentSlug = rivalry.schools.find((school) => school !== slug);
     if (!opponentSlug || !pilotSchools[opponentSlug]) return [];
     return [{ rivalry, opponentSlug, opponentName: pilotSchools[opponentSlug] }];
   });
+
+  // The strongest rivalry should come first on *each* school's profile.
+  // Do not rely on a single global array order for relationships shared by
+  // multiple schools (for example Clemson-Auburn versus Clemson-South Carolina).
+  const featuredOrder: Readonly<Record<string, readonly string[]>> = {
+    clemson: ["palmetto-bowl", "auburn-clemson"],
+    "south-carolina": ["palmetto-bowl"],
+    florida: ["sunshine-showdown", "auburn-florida"],
+    "florida-state": ["sunshine-showdown", "fsu-miami"],
+    miami: ["fsu-miami"],
+    virginia: ["commonwealth-cup", "souths-oldest-rivalry"],
+    "virginia-tech": ["commonwealth-cup"],
+    duke: ["duke-unc"],
+    "north-carolina": ["duke-unc", "unc-nc-state", "souths-oldest-rivalry"],
+    "north-carolina-state": ["unc-nc-state"],
+    cal: ["big-game"],
+    stanford: ["big-game"],
+    washington: ["apple-cup"],
+    "washington-state": ["apple-cup"],
+    oregon: ["oregon-state-rivalry"],
+    "oregon-state": ["oregon-state-rivalry"],
+  };
+  const preference = featuredOrder[slug] ?? [];
+  const rank = (id: string) => {
+    const position = preference.indexOf(id);
+    return position < 0 ? 1000 : position;
+  };
+  return pairs.sort((a, b) => rank(a.rivalry.id) - rank(b.rivalry.id));
 }
