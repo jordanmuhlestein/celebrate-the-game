@@ -28,8 +28,10 @@ test("all thirty unique sourced rivalry features are 300–500 words", () => {
 });
 
 test("every story is accessible from either university via one canonical article route", () => {
+  const modules = names.map((name) => read("lib/rivalries/wave" + name + "Pairs.ts"));
   for (const id of Object.keys(all)) {
-    assert.ok(registry.includes('id: "' + id + '"'), "missing shared story " + id);
+    assert.equal(modules.filter((code) => code.includes('id: "' + id + '"')).length, 1,
+      "Each long-form article must match exactly one shared pair registry: " + id);
   }
   for (const name of names) assert.ok(registry.includes("...wave" + name + "Rivalries"));
   assert.match(card, /card\.articleHref/);
