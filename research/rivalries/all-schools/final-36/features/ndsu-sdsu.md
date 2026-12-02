@@ -15,7 +15,7 @@ The Dakota Marker arrived in 2004, when both schools were moving into NCAA Divis
 Instead of copying another school's mascot or borrowing a familiar trophy shape, students looked to actual border markers. The red quartzite stone made a fitting representation of two states that are distinct but connected along one boundary.
 That choice reveals something generous about rivalry. A border can be a dividing line, but it can also be the place where neighbors meet. Both university communities helped make a tradition out of an object that neither school could really claim as exclusively its own.
 Fargo and Brookings offer different student experiences. Alumni from either school have personal reasons for loving the campus they attended. The Dakota Marker simply provides another reason to learn about the university on the other side of the state line.
-The matchup's scheduling context needs special care as North Dakota State moves into a different level of football competition in 2026. The story is historically significant, but a beloved annual appointment is not guaranteed simply because it has happened often before.
+North Dakota State's move to a different level of football competition in 2026 gives the longtime series a new scheduling context. Whatever future calendars hold, the Dakota Marker already preserves something generations of students built together.
 The actual boundary stones were placed along the states' border in the 1890s. A replica now travels between two communities with longstanding ties. The two states have their own identities, but the shared border—and the students' idea—gave the universities something to celebrate together.
 
 ## Source and history caveats
