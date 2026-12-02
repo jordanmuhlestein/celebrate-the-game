@@ -3,6 +3,7 @@ import { supabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
 import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
+import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import SchoolColorsSection from "./SchoolColorsSection";
 import SchoolRivalriesSection, { type RivalryCard } from "./SchoolRivalriesSection";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
@@ -88,6 +89,7 @@ export default async function SchoolPage({
       highlight: rivalry.highlight,
       backgroundNote: rivalry.backgroundNote,
       sources: rivalry.sources,
+      articleHref: getFullRivalryArticle(rivalry.id) ? "/rivalries/" + rivalry.id : undefined,
     };
   });
   const reviewedOpponents = new Set(vettedPairs.map((pair) => pair.opponentSlug));
