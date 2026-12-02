@@ -68,7 +68,7 @@ test("split rivalry banners display university names and preserve opponent profi
   assert.match(cards, /cards\.slice\(3\)/);
 });
 
-test("13 additional school color values have official URLs and Troy remains an explicit hold", () => {
+test("all 14 added university palettes have sources and Troy is no longer on color hold", () => {
   const official = {
     "bowling-green": "#FD5000", toledo: "#003E7E", akron: "#070C72",
     "kent-state": "#003976", "miami-(ohio)": "#C41230",
@@ -82,8 +82,13 @@ test("13 additional school color values have official URLs and Troy remains an e
     assert.equal(palettes[slug]?.profile?.first?.hex, hex, slug);
     assert.match(palettes[slug]?.profile?.source?.href ?? "", /^https:\/\//);
   }
-  assert.equal(palettes.troy, undefined);
-  assert.match(colorPresentation, /COLOR_REVIEW_HOLDS = \[[^\]]*"troy"/);
+  // Troy's own 2026 visual toolkit contains explicit digital HEX values.
+  assert.equal(palettes.troy.profile.first.hex, "#910039");
+  assert.equal(palettes.troy.profile.second.hex, "#000000");
+  assert.equal(palettes.troy.profile.source.href,
+    "https://www.troy.edu/about-us/offices-departments/office-marketing-communication/all-ways-real-always-troy.html");
+  assert.doesNotMatch(colorPresentation, /COLOR_REVIEW_HOLDS = \[[^\]]*"troy"/);
+  assert.match(colorPresentation, /COLOR_REVIEW_HOLDS = \["army", "tulsa"\]/);
 });
 
 test("do not push research into Supabase or permit auto-deployment of the feature branch", () => {
