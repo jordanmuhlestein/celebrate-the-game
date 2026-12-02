@@ -51,7 +51,7 @@ export const waveTwoRivalries: readonly RivalryPilot[] = [
     schools: ["miami-(ohio)", "ohio"],
     paragraphs: [
       "Two of Ohio's historic university towns, Oxford and Athens, have something more tangible than football in common: welcoming campuses built with plenty of red brick. Their football series began in 1908, long before anyone could follow it on a phone.",
-      "The name **Battle of the Bricks** makes the connection visible. Miami's RedHawks and Ohio's Bobcats bring different school cultures to the same region, and the university rivalry has extended beyond football. Sometimes the most memorable shared tradition is right beneath your feet.",
+      "The name Battle of the Bricks makes the connection visible. Miami's RedHawks and Ohio's Bobcats bring different school cultures to the same region, and the university rivalry has extended beyond football. Sometimes the most memorable shared tradition is right beneath your feet.",
     ],
     highlight: "Miami University and Ohio University share historic red-brick campuses in Oxford and Athens; the name celebrates what visitors see at both schools.",
     backgroundNote: "The football series began in 1908. Exact adoption date of the 'Battle of the Bricks' nickname is not independently established; don't confuse with 1908 first game.",
@@ -123,7 +123,7 @@ export const waveTwoRivalries: readonly RivalryPilot[] = [
     schools: ["south-alabama", "troy"],
     paragraphs: [
       "Troy and South Alabama began their football series in 2012, and their students soon decided the rivalry deserved a prize unlike an ordinary silver cup. In 2015, student leaders from both universities introduced a championship-style belt.",
-      "The **Battle for the Belt** name fits the traveling trophy and the schools' Sun Belt football heritage. A later road-safety campaign even gave the word 'belt' another meaning. The story begins with two university communities creating a tradition together.",
+      "The Battle for the Belt name fits the traveling trophy and the schools' Sun Belt football heritage. A later road-safety campaign even gave the word 'belt' another meaning. The story begins with two university communities creating a tradition together.",
     ],
     highlight: "Student leaders created a championship-style traveling belt in 2015, a playful nod to the Sun Belt Conference shared by the two Alabama universities.",
     backgroundNote: "First football meeting 2012; belt introduced 2015. Troy's institutional school-color names are confirmed, but exact current digital cardinal HEX remains on verification hold.",
@@ -140,7 +140,7 @@ export const waveTwoRivalries: readonly RivalryPilot[] = [
     status: "Active",
     schools: ["florida-atlantic", "florida-international"],
     paragraphs: [
-      "Florida Atlantic and FIU have relatively young football programs, but their rivalry has a name tied to South Florida's remarkable football history. The two schools first met in 2002, and the **Shula Bowl** was named before that first game.",
+      "Florida Atlantic and FIU have relatively young football programs, but their rivalry has a name tied to South Florida's remarkable football history. The two schools first met in 2002, and the Shula Bowl was named before that first game.",
       "The connection runs through their founding coaches: Florida Atlantic's Howard Schnellenberger coached with Miami Dolphins legend Don Shula, while FIU's Don Strock played for him. Boca Raton and Miami have different university communities, but they share a memorable piece of South Florida history.",
     ],
     highlight: "The schools began playing football in 2002, already calling the game Shula Bowl because both founding coaches had a connection to the Miami Dolphins' Don Shula.",
@@ -160,7 +160,7 @@ export const waveTwoRivalries: readonly RivalryPilot[] = [
     schools: ["southern-mississippi", "tulane"],
     paragraphs: [
       "Southern Miss and Tulane share a Gulf South football tradition linking Hattiesburg and New Orleans. Their series began in 1979, and in 1999 the schools introduced a traveling bell donated by the Southern Miss Alumni Association.",
-      "The three-foot bell gave the **Battle for the Bell** a wonderful sound and a tangible symbol of a connection that stretches across conference changes. The Golden Eagles and Green Wave renewed their meetings in 2026. The ringing may be loud, but the best stories belong to the university people on both sides.",
+      "The three-foot bell gave the Battle for the Bell a wonderful sound and a tangible symbol of a connection that stretches across conference changes. The Golden Eagles and Green Wave renewed their meetings in 2026. The ringing may be loud, but the best stories belong to the university people on both sides.",
     ],
     highlight: "Southern Miss alumni donated a three-foot traveling bell, jointly embraced by the two universities in 1999 to celebrate their Gulf South football relationship.",
     backgroundNote: "The schools first met in 1979. The bell award and 'Battle for the Bell' name began in 1999; a 2026 meeting was documented, but the series is not guaranteed annual.",
@@ -177,7 +177,7 @@ export const waveTwoRivalries: readonly RivalryPilot[] = [
     schools: ["houston", "rice"],
     paragraphs: [
       "Rice and Houston share more than a city. Their football series began in 1971, and a few years later volunteers from the Touchdown Club of Houston searched for a trophy that would feel unmistakably local.",
-      "According to a history preserved by Rice, they found a beat-up old bucket in a New Braunfels antique shop and turned it into the **Bayou Bucket** in 1974. The game is now on hiatus, but the trophy remains a warm, wonderfully homespun symbol of two university communities just down the road from one another.",
+      "According to a history preserved by Rice, they found a beat-up old bucket in a New Braunfels antique shop and turned it into the Bayou Bucket in 1974. The game is now on hiatus, but the trophy remains a warm, wonderfully homespun symbol of two university communities just down the road from one another.",
     ],
     highlight: "A Houston volunteer found a battered antique bucket in New Braunfels in 1974 and helped turn it into the city's beloved cross-campus football prize.",
     backgroundNote: "Rice and Houston first met in 1971, bucket in 1974. The 2025 game was the last then-scheduled meeting; no official future restart year has been set.",
