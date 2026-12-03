@@ -139,3 +139,10 @@ not counted until a complete article and claim-level citations are checked in.
 - Yosef’s historically inaccurate 'yearbook typo' headline was replaced with **'The Freshman Who Never Existed'**; its new story discusses Appalachian community pride alongside historical stereotypes.
 - Other reviews' concrete changes were addressed in tracked separate files (see revision index); unresolved archival, contemporary operational and secondary corroboration questions remain.
 - **Review status: Revisions completed, 0/21 publication-cleared.** No separate-person independent reviewer/founder approval, no fixtures, no DB writes, no Vercel deployment, no PR merge. Future status should distinguish completion of the editorial repair pass from full historical certification.
+
+## Founder review handoff — December 3, 2026
+
+- Prepared eight independently source-rechecked **representative clean story copies** covering seven schools, including Bucky and Yosef exception stories. All eight story bodies are within the 300–500-word editorial target.
+- Read [Batch B founder review packet](BATCH_B_FOUNDER_REVIEW_PACKET_2026-12-03.md) for eight linked samples, documented key sources, targeted founder questions and exact publication boundaries.
+- These are editorial-direction samples. The **21-story publication gate remains open**: comprehensive claim-by-claim archival audit for all revisions, full coverage of remaining 13 stories, owner approval, licensed imagery and safe fixture/deployment testing are still outstanding.
+- **No live release or database work**, no merge of draft PR #37, and no change to approved BYU photo assets.
