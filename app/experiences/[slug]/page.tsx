@@ -59,7 +59,8 @@ export default async function ExperiencePage({
   const portraitHero = Boolean(hero && hero.height > hero.width);
   const officialUrl = pilot?.visit.officialUrl || experience.official_url;
   const officialLabel = pilot?.visit.officialLabel || "Official information";
-  const storyText = pilot?.opening || experience.full_description || experience.short_description;
+  const storyText: string = pilot?.opening || experience.full_description || experience.short_description || "";
+  const storyParagraphs = !pilot && storyText ? storyText.split(/\n\s*\n/).map((paragraph: string) => paragraph.trim()).filter(Boolean) : null;
   return (
     <main className={styles.page}>
       <div className={styles.breadcrumb}>
@@ -104,7 +105,15 @@ export default async function ExperiencePage({
         <section id="story" className={styles.story}>
           <p className={styles.sectionEyebrow}>Step into the tradition</p>
           <h2>{experience.experience_name}</h2>
-          <p className={styles.lead}>{storyText}</p>
+          {storyParagraphs && storyParagraphs.length > 1 ? (
+            <div className={styles.prose}>
+              {storyParagraphs.map((paragraph: string, index: number) => (
+                <p key={index} className={index === 0 ? styles.lead : undefined}>{paragraph}</p>
+              ))}
+            </div>
+          ) : (
+            <p className={styles.lead}>{storyText}</p>
+          )}
 
           {pilot ? (
             <div className={styles.chapters}>
