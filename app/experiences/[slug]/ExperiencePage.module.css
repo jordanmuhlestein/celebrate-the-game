@@ -25,3 +25,9 @@
 .heroNoPhoto{min-height:clamp(290px,32vw,390px);background:linear-gradient(135deg,#234448,#1c3546)}
 .heroNoPhoto .heroShade{background:linear-gradient(90deg,rgba(8,24,33,.18),rgba(8,24,33,.50))}
 .heroNoPhoto .heroText{padding-top:2.5rem;padding-bottom:2.5rem}
+
+/* Paragraph rhythm for researched DB-backed Experiences; BYU's photo chapters remain unchanged. */
+.prose{max-width:780px;margin-bottom:2.8rem}
+.prose p{font-family:Georgia,serif;font-size:clamp(1.06rem,1.7vw,1.21rem);line-height:1.8;margin:0 0 1.35rem}
+.prose p:last-child{margin-bottom:0}
+.prose .lead{font-size:clamp(1.2rem,2.3vw,1.55rem);line-height:1.66;margin:0 0 1.7rem}
