@@ -63,8 +63,8 @@ export const rivalryNameNotes: Readonly<Record<string, RivalryNameNote>> = {
       "Golden Hat",
       "Governor's Cup"
     ],
-    "history": "Previously called the Red River Shootout; renamed the Red River Rivalry in 2005, Red River Showdown in 2014, and subsequently again promoted as the Red River Rivalry.",
-    "source": "https://texaslonghorns.com/news/2014/4/4/FB_0404140703",
+    "history": "Previously called the Red River Shootout; renamed the Red River Rivalry in 2005, Red River Showdown in 2014, and restored to Red River Rivalry in 2023.",
+    "source": "https://texaslonghorns.com/news/2023/7/17/football-learfield-unveils-new-name-of-tradition-rich-cotton-bowl-meeting-between-oklahoma-and-texas",
     "label": "Also known as: Red River Shootout"
   },
   "oregon-state-rivalry": {
