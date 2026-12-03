@@ -140,5 +140,5 @@ test("Wave 2 ten-school Experiences are complete, readable, and entirely offline
   const { supabase } = loadTypeScript("lib/preview/fixture-client.ts");
   const { data: detail } = supabase.from("experiences").select().eq("experience_slug", "oregon-the-duck").single();
   assert.ok(detail && detail.full_description.includes("Puddles"));
-  assert.throws(() => supabase.from("experiences").insert([{ experience_slug: "unauthorized" }]), /read-only fixture/);
+  assert.equal(supabase.from("experiences").insert, undefined);
 });
