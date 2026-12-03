@@ -25,7 +25,7 @@ This index tracks the private research and fixture-only review work on
 | Tennessee | 62 | 0 | `tennessee/` | Source review complete; author self-review only | 3/3 first drafts | Fixture preview and regression checks passed |
 | Texas | 63 | 0 | `texas/` | Source review complete; author self-review only; archival follow-up remains | 3/3 first drafts | Offline fixture regression passed |
 | Vanderbilt | 65 | 0 | `vanderbilt/` | Direct source review complete; official Athletics sources only; author self-review only | 3/3 first drafts | Offline fixture regression passed |
-| Penn State | 27 | 0 | `penn-state/` | White Out and Blue Band packages archived with bounded independent reviews; Lion Shrine draft still external | 2/3 checked into GitHub | Pending |
+| Penn State | 27 | 0 | `penn-state/` | Three complete source packages archived; preliminary independent reviews filed; final revisions required | 3/3 checked into GitHub | Pending |
 | Iowa | 18 | 0 | `iowa/` | Not started | 0/3 | Pending |
 | Wisconsin | 32 | 0 | `wisconsin/` | Not started | 0/3 | Pending |
 | Clemson | 2 | 0 | `clemson/` | Not started | 0/3 | Pending |
@@ -100,3 +100,10 @@ not counted until a complete article and claim-level citations are checked in.
 - Preserved the desktop Copilot Blue Band and Floating Lions publication candidate, research dossier, source ledger, self-review and author audit queue in `penn-state/BLUE_BAND_*.md`.
 - Added `penn-state/BLUE_BAND_INDEPENDENT_REVIEW_2026-12-03.md`. Core chronology and named people verified against Penn State institutional history and Centre County secondary reporting; editorial enhancement via a documented 2026 multigenerational band-family story recommended. No release authorization.
 - Penn State now has **2/3** of its desired Experience research packages committed to the branch; the Nittany Lion Shrine package is next.
+
+### Penn State research checkpoint complete (December 3, 2026)
+
+- Archived third five-file dossier, `penn-state/LION_SHRINE_*.md`, and a separate bounded review at `penn-state/LION_SHRINE_INDEPENDENT_REVIEW_2026-12-03.md`.
+- All three Penn State story packages (White Out, Blue Band/Floating Lions, Nittany Lion Shrine) are now durably committed, **3/3 research packages completed**, but **0/3 independently cleared for publication**. No fixture or production record added for Penn State yet.
+- Shrine review found duplicated source links in the ledger; refine 1904 Princeton conception vs. 1907 *The Lemon* printed advocacy; confirm spelling variance for Warneke assistant. Final polishing/auditing remains open across Penn State.
+- Next desktop Copilot research: **Iowa**, one Experience at a time, starting with the Kinnick Wave. Do not merge/deploy/modify database or obtain new photographs.
