@@ -91,7 +91,7 @@ const entries: DirectoryEntry[] = allVerifiedRivalries.filter((rivalry)=>getFull
    id:rivalry.id,
    title:note?.displayTitle ?? rivalry.title,
    sport:rivalry.sport,
-   schools:rivalry.schools.map(schoolIdentity).map(({ink,...school})=>school),
+   schools:rivalry.schools.map(schoolIdentity),
    searchTerms:[...rivalry.schools, rivalry.title, ...(note?.alternates ?? []), ...(extraRivalrySearchTerms[rivalry.id]??[])],
    nameNote:note?.label,
    featured:featuredIds.has(rivalry.id),
