@@ -2,7 +2,7 @@
 
 **Date prepared:** December 3, 2026  
 **Scope:** Eight representative revised Experience articles, drawn from 21 research stories across seven schools.  
-**Editorial policy:** [Founder-approved CTG editorial standard](../../../editorial/CTG_EDITORIAL_VOICE_AND_VISUAL_STANDARD.md)  
+**Editorial policy:** [Founder-approved CTG editorial standard](../../../docs/editorial/CTG_EDITORIAL_VOICE_AND_VISUAL_STANDARD.md)  
 **Publication status: NOT APPROVED; no release or production actions authorized.**
 
 ## Recommended reading path
