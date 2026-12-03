@@ -25,7 +25,7 @@ This index tracks the private research and fixture-only review work on
 | Tennessee | 62 | 0 | `tennessee/` | Source review complete; author self-review only | 3/3 first drafts | Fixture preview and regression checks passed |
 | Texas | 63 | 0 | `texas/` | Source review complete; author self-review only; archival follow-up remains | 3/3 first drafts | Offline fixture regression passed |
 | Vanderbilt | 65 | 0 | `vanderbilt/` | Direct source review complete; official Athletics sources only; author self-review only | 3/3 first drafts | Offline fixture regression passed |
-| Penn State | 27 | 0 | `penn-state/` | Not started | 0/3 | Pending |
+| Penn State | 27 | 0 | `penn-state/` | Desktop Copilot supplied 3 first drafts; initial independent review filed Dec. 3; revisions and complete source ledgers required | 0/3 checked into GitHub | Pending |
 | Iowa | 18 | 0 | `iowa/` | Not started | 0/3 | Pending |
 | Wisconsin | 32 | 0 | `wisconsin/` | Not started | 0/3 | Pending |
 | Clemson | 2 | 0 | `clemson/` | Not started | 0/3 | Pending |
@@ -82,3 +82,9 @@ not counted until a complete article and claim-level citations are checked in.
   disputed history must remain qualified or be excluded.
 - No privileged production database credential was used. The public client key
   was used only for GET inventory reads; no writes or migrations were attempted.
+
+## Desktop Copilot handoff — December 3, 2026
+
+- Founder supplied a Penn State research manuscript containing three complete article drafts (White Out, Blue Band/Floating Lions, Nittany Lion Shrine). The manuscript is **not yet checked into GitHub**, so the counted repository drafts remain **0/3**. Do not mistake its availability in chat for durable repository storage.
+- Initial independent fact/editorial review is saved at [Penn State initial review](penn-state/INDEPENDENT_INITIAL_REVIEW_2026-12-03.md). Outcome: **revise and retain all three**; the White Out 2004 Iowa reference needs correction and exact claim-level source ledgers are missing.
+- Next desktop Copilot task: revise the Penn State research package and export separate, downloadable Markdown files, then complete Iowa research. ChatGPT to review these before branch integration. No production modification or new images authorized.
