@@ -2480,5 +2480,401 @@
         "checkedOn": "2026-12-02"
       }
     }
+  },
+  "arkansas-state": {
+    "profile": {
+      "context": "A-State primary brand colors",
+      "first": {
+        "name": "Scarlet",
+        "hex": "#CC092F"
+      },
+      "second": {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      "explanation": "A-State Standards Manual explicitly gives the web HEX value for Scarlet and identifies Black as its companion school color. The HEX column is used because its separate print RGB value differs.",
+      "source": {
+        "title": "Arkansas State University Standards Manual, p. 20",
+        "href": "https://www.astate.edu/a/global-initiatives/international/_agent-resources/Documents/STATE%20Standards%20Manual.pdf#page=20",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "buffalo": {
+    "profile": {
+      "context": "University primary brand colors",
+      "first": {
+        "name": "UB Blue",
+        "hex": "#005BBB"
+      },
+      "second": {
+        "name": "Hayes Hall White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "The university identifies UB Blue and Hayes Hall White as its primary colors.",
+      "source": {
+        "title": "University at Buffalo Brand Colors",
+        "href": "https://www.buffalo.edu/brand/creative/color/color-palette.html",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "coastal-carolina": {
+    "profile": {
+      "context": "University primary digital colors",
+      "first": {
+        "name": "Teal",
+        "hex": "#006F71"
+      },
+      "second": {
+        "name": "Bronze",
+        "hex": "#A27752"
+      },
+      "explanation": "Coastal Carolina’s brand guide identifies Teal and Bronze as the university primary colors and gives these digital hex values.",
+      "source": {
+        "title": "Coastal Carolina University Brand Guide 2024, p. 5",
+        "href": "https://www.coastal.edu/media/2024siteassets/contentassets/documents/universitymarketingandcommunication/Coastal_Carolina_University_Brand_Guide_2024.pdf#page=5",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "delaware": {
+    "profile": {
+      "context": "University primary digital colors",
+      "first": {
+        "name": "Delaware Blue",
+        "hex": "#00539F"
+      },
+      "second": {
+        "name": "Delaware Yellow-Gold",
+        "hex": "#FFD200"
+      },
+      "explanation": "The university guide specifies Delaware Blue and Delaware Yellow-Gold for its primary palette. The companion signage guide confirms the Yellow-Gold name.",
+      "source": {
+        "title": "University of Delaware Brand Style Guide, p. 26",
+        "href": "https://www.udel.edu/content/dam/udelImages/ocm/style-guide/brand-style-guide.pdf#page=26",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "eastern-michigan": {
+    "profile": {
+      "context": "Athletics digital reproduction colors",
+      "first": {
+        "name": "Green",
+        "hex": "#006633"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Eastern Michigan Athletics identifies this traditional green-and-white pair and explicitly labels its green for web use. The central campus brand publishes a separate Green (#046A38); these values are scoped to Athletics.",
+      "source": {
+        "title": "Eastern Michigan Athletics Branding Style Guide, p. 5",
+        "href": "https://emueagles.com/documents/download/2013/8/27/Branding_StyleGuide_011413.pdf#page=5",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "hawaii": {
+    "profile": {
+      "context": "Mountain West digital reproduction values for the Athletics pair",
+      "first": {
+        "name": "Green",
+        "hex": "#154734"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "These are the Mountain West guide’s digital reproduction values for Hawaiʻi Athletics. The Mānoa campus brand guide publishes a separate campus web green (#024731); the two contexts should remain distinct.",
+      "source": {
+        "title": "Mountain West Brand Guidelines, p. 29",
+        "href": "https://s3.amazonaws.com/sidearm.sites/mountainwest.sidearmsports.com/documents/2026/7/28/Mountain_West_Brand_Guidelines_0625.pdf#page=29",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "jacksonville-state": {
+    "profile": {
+      "context": "University primary school colors",
+      "first": {
+        "name": "Red",
+        "hex": "#CA2026"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Jacksonville State identifies red and white as its school colors. The university style guide specifies these digital values and includes gray as an additional brand color.",
+      "source": {
+        "title": "Jacksonville State University Style Guide, p. 17",
+        "href": "https://www.jsu.edu/marketingservices/styleguide/style_guide.pdf#page=17",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "james-madison": {
+    "profile": {
+      "context": "University primary colors",
+      "first": {
+        "name": "JMU Purple",
+        "hex": "#450084"
+      },
+      "second": {
+        "name": "JMU Gold",
+        "hex": "#CBB677"
+      },
+      "explanation": "JMU’s identity guide gives these RGB values for its purple-and-gold primary color pair.",
+      "source": {
+        "title": "James Madison University Color",
+        "href": "https://www.jmu.edu/identity/our-style/color.shtml",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "missouri-state": {
+    "profile": {
+      "context": "University school colors",
+      "first": {
+        "name": "Maroon",
+        "hex": "#5E0009"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "University policy identifies maroon and white as the school colors. The current reference guide also includes black in the broader design palette.",
+      "source": {
+        "title": "Missouri State University Color Reference Guide 2026, p. 1",
+        "href": "https://brand.missouristate.edu/_Files/ColorReferenceGuide2026.pdf#page=1",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "north-texas": {
+    "profile": {
+      "context": "UNT Athletics primary digital colors",
+      "first": {
+        "name": "UNT Green",
+        "hex": "#00853E"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "The 2025 Athletics guide explicitly lists these primary HEX values. The UNT System publishes a different system green, so this pair is scoped to UNT Athletics.",
+      "source": {
+        "title": "UNT Athletics Branding Guide 2025, p. 14",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2025/8/19/UNT_Athletics_Branding_Guide_2025.pdf?timestamp=20250819081224#page=14",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "notre-dame": {
+    "profile": {
+      "context": "University primary institutional colors",
+      "first": {
+        "name": "ND Blue",
+        "hex": "#0C2340"
+      },
+      "second": {
+        "name": "ND Metallic Gold",
+        "hex": "#AE9142"
+      },
+      "explanation": "The university’s brand page identifies blue and metallic gold as its primary institutional pair. Athletics uses standard Dome Gold (#C99700) in its own context; the story preserves that distinction.",
+      "source": {
+        "title": "University of Notre Dame Colors",
+        "href": "https://onmessage.nd.edu/university-branding/colors/",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    "story": {
+      "context": "Notre Dame Athletics Dome Gold pairing",
+      "first": {
+        "name": "ND Blue",
+        "hex": "#0C2340"
+      },
+      "second": {
+        "name": "Dome Gold",
+        "hex": "#C99700"
+      },
+      "explanation": "Notre Dame Athletics specifies standard Dome Gold for its Athletics context; the university’s institutional metallic gold is a separate value.",
+      "source": {
+        "title": "Notre Dame Athletics Colors, Color Values and Brand Color Ratios",
+        "href": "https://onmessage.nd.edu/athletics-branding/colors/",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "old-dominion": {
+    "profile": {
+      "context": "University heritage color pair",
+      "first": {
+        "name": "Monarch Blue",
+        "hex": "#043657"
+      },
+      "second": {
+        "name": "Silver Reign",
+        "hex": "#828A8F"
+      },
+      "explanation": "The university brand guide identifies Monarch Blue and Silver Reign within its campus palette. Hudson Blue is another university primary; the silver is the Athletics gray/metallic companion in some applications.",
+      "source": {
+        "title": "Old Dominion University Brand Guidelines, p. 38",
+        "href": "https://www.odu.edu/sites/default/files/2025/documents/ODU%20Brand%20Guidelines%20-%20Final%20FY%2026%20Forward-Focused%201.pdf#page=38",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "sacramento-state": {
+    "profile": {
+      "context": "University primary colors",
+      "first": {
+        "name": "Sac State Green",
+        "hex": "#043927"
+      },
+      "second": {
+        "name": "Sac State Gold",
+        "hex": "#C4B581"
+      },
+      "explanation": "Sacramento State names green and gold as its university colors. The alumni brand book and Big West handbook reproduce these digital values.",
+      "source": {
+        "title": "Sac State Alumni Association Brand Book, p. 14",
+        "href": "https://www.csus.edu/experience/alumni-association/about-us/_internal/_documents/ssaa-brand-book.pdf#page=14",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "sam-houston-state": {
+    "profile": {
+      "context": "University primary digital colors",
+      "first": {
+        "name": "SHSU Orange",
+        "hex": "#F56423"
+      },
+      "second": {
+        "name": "SHSU White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "The university brand guide identifies orange and white as its primary digital colors and gives these values.",
+      "source": {
+        "title": "Sam Houston State University Brand Guidelines, p. 24",
+        "href": "https://www.shsu.edu/offices-departments/integrated-marketing-communications/documents/sam-houston_brand-guidelines-web.pdf#page=24",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "temple": {
+    "profile": {
+      "context": "University school colors",
+      "first": {
+        "name": "Temple Cherry",
+        "hex": "#9E1B34"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "Temple’s logo guide specifies web Cherry and identifies Cherry and White as the school pair.",
+      "source": {
+        "title": "Temple University Logo Usage Guide, p. 2",
+        "href": "https://news.temple.edu/sites/news/files/images/logousagetempleuniv.pdf#page=2",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "uconn": {
+    "profile": {
+      "context": "University primary colors",
+      "first": {
+        "name": "Navy Blue",
+        "hex": "#000E2F"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "These are two of UConn’s three campus primary colors. The Quick Brand Guide also identifies gray.",
+      "source": {
+        "title": "University of Connecticut Accessible Color Combinations",
+        "href": "https://brand.uconn.edu/visual-identity/uconn-accessible-color-combinations/",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "umass": {
+    "profile": {
+      "context": "UMass Athletics primary colors",
+      "first": {
+        "name": "UMass Maroon",
+        "hex": "#881C1C"
+      },
+      "second": {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      "explanation": "The Athletics guide lists maroon and white as its primary colors. The campus palette also uses black.",
+      "source": {
+        "title": "University of Massachusetts Athletics Brand Guide, p. 1",
+        "href": "https://www.umass.edu/university-relations/media/449/download#page=1",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "wake-forest": {
+    "profile": {
+      "context": "University primary colors",
+      "first": {
+        "name": "Old Gold",
+        "hex": "#9E7E38"
+      },
+      "second": {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      "explanation": "The university brand guide identifies Old Gold and black as primary colors. Athletics uses a separate gold (#CEB888); the story distinguishes the two contexts.",
+      "source": {
+        "title": "Wake Forest University Brand Guide, Color, Patterns and Papers",
+        "href": "https://brand.wfu.edu/our-brand-identity/color-patterns-papers/",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  },
+  "army": {
+    "profile": {
+      "context": "Army West Point athletics colors (founder-approved secondary reference)",
+      "first": {
+        "name": "Army Black",
+        "hex": "#000000"
+      },
+      "second": {
+        "name": "Army Gold",
+        "hex": "#D4BF91"
+      },
+      "explanation": "At the founder’s direction, CTG uses the Black, Gold and Gray Army West Point athletics palette listed by U.S. Team Colors. That nonofficial secondary source says the HEX values are confirmed by the Black Knights’ SVG logo and recommends consulting the institution for commercial use. CTG labels this as a founder-approved secondary reference, not an official digital standard. The separate U.S. Army enterprise gold #FFCC01 applies to military-branch branding and is not used here for Army West Point sports.",
+      "source": {
+        "title": "U.S. Team Colors, Army West Point Colors",
+        "href": "https://usteamcolors.com/army-west-point-colors/",
+        "checkedOn": "2026-12-03",
+        "label": "Secondary reference (not official)",
+        "authority": "secondary"
+      },
+      "supportingSources": [
+        {
+          "title": "Army West Point Athletics, 2015 brand identity announcement",
+          "href": "https://goarmywestpoint.com/news/2015/4/13/Army_West_Point_Athletics_Unveils_Brand_Identity"
+        },
+        {
+          "title": "Army West Point Athletics, 2015 color one-sheet",
+          "href": "https://goarmywestpoint.com/documents/download/2015/4/13/rebrandonesheet.pdf"
+        }
+      ],
+      "additionalColors": [
+        {
+          "name": "Army Gray",
+          "hex": "#B2B4B3"
+        }
+      ]
+    }
   }
 }

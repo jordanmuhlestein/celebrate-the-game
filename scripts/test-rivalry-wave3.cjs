@@ -69,7 +69,7 @@ test("historical and 2026 schedule pauses cannot be presented as ongoing annual 
   assert.doesNotMatch(pairs, /\*\*[A-Za-z]/, "card JSX does not interpret Markdown emphasis");
 });
 
-test("seven university-sourced palettes and existing Army hold are preserved", () => {
+test("seven university-sourced palettes and the founder-approved Army secondary selection are preserved", () => {
   const expectedColors = {
     navy: "#00225B",
     smu: "#354CA1",
@@ -84,8 +84,10 @@ test("seven university-sourced palettes and existing Army hold are preserved", (
     assert.match(colors[slug].profile.source.href, /^https:\/\//, slug);
     assert.equal(colors[slug].profile.source.checkedOn, "2026-12-01");
   }
-  assert.equal(colors.army, undefined, "Army institutional gold HEX remains unverified");
-  assert.match(colorGuard, /COLOR_REVIEW_HOLDS = \[[^\]]*"army"/);
+  assert.equal(colors.army?.profile?.first?.hex, "#000000");
+  assert.equal(colors.army?.profile?.second?.hex, "#D4BF91");
+  assert.equal(colors.army?.profile?.additionalColors?.[0]?.hex, "#B2B4B3");
+  assert.doesNotMatch(colorGuard, /COLOR_REVIEW_HOLDS = \[[^\]]*"army"/);
 });
 
 test("Wave 3 feature keeps production database and deployment protection untouched", () => {

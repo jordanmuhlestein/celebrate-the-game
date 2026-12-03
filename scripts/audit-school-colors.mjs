@@ -4,7 +4,7 @@
  *
  * This script never writes to Supabase and never prints credentials. It uses
  * the same public read-only credentials as the Next.js app, if available.
- * Without them, it still validates the four reviewed palettes offline.
+ * Without them, it still validates the source-reviewed registry offline.
  */
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -30,7 +30,7 @@ function parseStoredNames(raw) {
     : null;
 }
 function selection(entry) {
-  return {context: entry.context, colors: [entry.first, entry.second], explanation: entry.explanation, source: entry.source};
+  return {context: entry.context, colors: [entry.first, entry.second, ...(entry.additionalColors ?? [])], explanation: entry.explanation, source: entry.source};
 }
 function checkRegistry() {
   const problems = [];
@@ -39,6 +39,9 @@ function checkRegistry() {
       if (!palette || typeof palette !== "object") {problems.push(`${slug}/${context}: invalid palette`); continue;}
       for (const side of ["first", "second"]) {
         if (!palette[side]?.name || !normalizeHex(palette[side]?.hex)) problems.push(`${slug}/${context}/${side}: missing name or valid hex`);
+      }
+      for (const [index, color] of (palette.additionalColors ?? []).entries()) {
+        if (!color?.name || !normalizeHex(color?.hex)) problems.push(`${slug}/${context}/additionalColors/${index}: missing name or valid hex`);
       }
       if (!palette.source?.href?.startsWith("https://") || !palette.source?.title || !/^\d{4}-\d\d-\d\d$/.test(palette.source?.checkedOn ?? "")) {
         problems.push(`${slug}/${context}: incomplete or missing source`);
@@ -106,7 +109,6 @@ const rows = (schools ?? []).map((school) => {
       if (dbNames?.[index]?.toLowerCase() !== entry.profile[pos].name.toLowerCase()) differences.push(`Profile ${pos} name differs from SchoolColors`);
     }
   } else {
-    if (["army", "troy", "tulsa"].includes(slug)) differences.push("Unresolved conflicting name/hex: swatches withheld in public presentation");
     differences.push("No university-source-verified registry entry");
   }
   return {
@@ -129,7 +131,7 @@ const output = {
   repository: "celebrate-the-game",
   scope: "Color values and names; no historic color codes are inferred",
   sourcesInCode: {
-    schoolProfileAndStory: "Reviewed registry for sourced schools; existing Supabase school record for other non-held schools; known mislabeled imports held for review",
+    schoolProfileAndStory: "Source-reviewed registry for all 138 roster schools; unregistered future additions fall back to stored school record",
     navbar: "The school's profile selection on both the profile and article",
     otherSchoolCardsAndExperiences: "Shared profile-palette resolver is used on school directory cards, conference member cards and experience-page color surfaces",
   },
@@ -139,7 +141,7 @@ const output = {
   sourceVerifiedSchoolCount: schools ? rows.filter((r) => registry[r.slug]).length : Object.keys(registry).length,
   needsSourceResearchCount: schools ? rows.filter((r) => !registry[r.slug]).length : null,
   schools: rows,
-  note: "Two-swatch selections are not claims of exactly two official school colors. Three unresolved reversed records are withheld from live presentation; other unreviewed records still need independent provenance checks.",
+  note: "Two-swatch selections are not claims of exactly two official school colors. The source-reviewed registry covers all 138 roster slugs. Army West Point uses the founder-approved U.S. Team Colors secondary athletics palette, labeled nonofficial; the Army enterprise gold is excluded from sports colors. Other source-context distinctions remain documented per school.",
 };
 console.log(JSON.stringify(output, null, 2));
 if (!schools) console.error(`Live audit incomplete: ${databaseMessage}`);

@@ -1,0 +1,11 @@
+# The five-dollar invitation
+
+In September 1998, five dollars would buy an Aggie a maroon T-shirt for a game still weeks away. The visitors coming to College Station on Oct. 10 were Nebraska fans, who had quite a reputation for wearing red. Texas A&M students had been paying attention. Imagine giving another school's fans a compliment by trying to do, in your own color, the very thing they did so well.
+
+The student newspaper, [The Battalion](https://newspaper.library.tamu.edu/lccn/sn86088544/1998-09-25/ed-1/seq-1/), reported that the Class of 2000 had started the project. Kyle Valentine, the class president, gave the paper a goal of 15,000 shirts. Fans would be able to buy them around Kyle Field at the North Texas game, giving them a head start on getting dressed for Nebraska. The organizers now [put the tally at 31,000](https://maroonout.tamu.edu/history/) before the Cornhuskers came to town. Somebody had a good deal more work to do than the original shopping list suggested.
+
+Where did that particular color come from? One [Athletics account](https://12thman.com/news/2012/11/03/am-debuts-special-black-uniforms) credits a late-1920s jersey order that came back maroon instead of red. There’s a wrinkle in the fabric. In 2016, [Texas Aggie magazine](https://newspaper.library.tamu.edu/lccn/sn84009780/2016-09-01/ed-1/seq-67.pdf) pointed to a 1918 alumni magazine already pairing maroon with white. It also notes that both red and maroon turned up in the early 1920s. The college’s first formal decision about its colors is still an open question.
+
+White has a job of its own at Kyle Field. Long before the shirt sale, fans had something to wave. Texas A&M [credits four students](https://12thman.tamu.edu/) with creating the 12th Man towel in 1985. Rusty Riley and Kyle Harris led the effort with help from Gary and Larry Leach. Together the two traditions make quite a picture. The maroon is what you put on before leaving home. The white towel is what you get to set in motion once you arrive.
+
+The shirts have work to do beyond football, too. Today the [student organization](https://maroonout.tamu.edu/) uses the proceeds to support scholarships and campus traditions. For something that started with a tip of the hat to visitors in red, that five-dollar invitation has traveled a long way.

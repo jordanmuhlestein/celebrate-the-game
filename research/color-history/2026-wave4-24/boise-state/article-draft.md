@@ -1,0 +1,11 @@
+# The halftime when Boise voted on a song
+
+Boise State had a new name, a $200 prize on offer and three finalists for a new fight song. There was just one complication. Somebody had put the old song on the ballot, too.
+
+At a football game in Boise on Sept. 21, 1974, fans got to hear all four choices at halftime. The Bronco Athletic Association had offered the prize. Ten entries had come in from five states, some from as far away as Massachusetts, according to [Boise State’s Special Collections and Archives](https://www.boisestate.edu/archives/2018/12/07/fight-song-competition/). Now the people in the stands would have a say about what they would be singing there.
+
+Where you sat mattered to at least one listener. In the next week’s [student newspaper, *The Arbiter*](https://scholarworks.boisestate.edu/student_newspapers/1730/), a columnist who had been at the Chico State game had a question. If students were supposed to help decide, why had the choir and band performed the new songs toward the press box side of the stadium? Half a century later, you can still tell which side of the field that writer wanted the musicians to face.
+
+The old song had come from a student in the first place. In 1940, Eldred Renk wrote “Orange and Blue” for Boise Junior College. Even then the colors had a history. Students had picked them in the junior college’s first academic year, 1932–33, [university archivist Cheryl Oestreicher recalled](https://www.boisestate.edu/library/2024/01/23/oestreicher-shares-universitys-history-with-boise-community/). You can follow the growing school through [the versions of Renk’s song](https://www.boisestate.edu/archives/2019/04/02/fight-song/). Try fitting the initials for Boise Junior College into a cheer. Then try Boise College. Then Boise State University. Orange and blue worked for all three.
+
+The old song won. The words have changed since that halftime, but Boise State still sings the colors Renk put in the title. Today visitors know to look down at the [blue football field](https://www.boisestate.edu/about/boise-states-blue-turf/), which made its debut in 1986. For another way to find Boise State’s colors, listen to the band. And spare a thought for the students who wanted the music pointed their way.

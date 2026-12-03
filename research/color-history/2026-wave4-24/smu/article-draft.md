@@ -1,0 +1,11 @@
+# How to cheer, starting with the left foot
+
+If you wanted to cheer for SMU in its first football season, it helped to know your left from your right. The students had a yell for marching, and the directions in their little red book were quite particular. You started on the left foot. The letter S belonged on that foot, too. A few pages farther along came something even a visitor with two left feet could manage: a song for the red and blue.
+
+[SMU’s Bridwell Library](https://bridwell.omeka.net/exhibits/show/smucentennial/cheer) preserves the cheer book among the papers of Kate Warnick. Three football players and the words “Year One” appear on its cover. Inside, blue letters set out the [schedule for 1915](https://digitalcollections.smu.edu/digital/collection/perkins/id/12), beginning with TCU in Fort Worth. Before the reader gets much farther, there are three different ways to say rah. The difference between the Nine, the Fifteen and the Three is precisely what a child counting the rahs would guess.
+
+Where did the colors come from? SMU’s [Hyer Society](https://www.smu.edu/-/media/site/provost/saes/academic-enrichment/honorsandscholars/scholarsden/hyer/2024/2024-hyer-society-ceremony-program-draft.pdf) credits Robert Stewart Hyer, the university’s founding president, with choosing Harvard’s crimson and Yale’s blue. The booklet can’t tell us who made that choice. What it gives us is a chance to see what Dallas students could do with a pair of colors once they had them.
+
+Open to [pages six and seven](https://digitalcollections.smu.edu/digital/collection/perkins/id/15). On the left, there’s a school song to a familiar railroad tune, with a promise of loyalty to blue and crimson. On the facing page, another song asks the crowd to cheer for red and blue and for the teams that play under the school flag. You could walk in knowing a tune from somewhere else and walk out knowing who to sing it for.
+
+SMU still introduces its colors to newcomers [by way of a song](https://www.smu.edu/admission/experience/spirit-traditions), the Pony Battle Cry. A visiting fan who learns the colors that way has something in common with the people who first cheered for this Dallas school. As for which foot to start on, page three is still there if you need it.

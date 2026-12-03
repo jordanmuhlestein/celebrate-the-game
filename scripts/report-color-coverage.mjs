@@ -11,7 +11,7 @@ import { dirname } from 'node:path';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const registry = JSON.parse(readFileSync(resolve(root, 'lib/verifiedSchoolColorPalettes.json'), 'utf8'));
-const holdSlugs = new Set(['army','troy','tulsa']);
+const holdSlugs = new Set();
 // Heuristics identify strong label/value contradictions for human review only.
 // These are not replacements for checking current university brand sources.
 function suspiciousNameHex(name, hex) {
@@ -49,7 +49,7 @@ const rows = input.schools.map(school => {
     return warning ? `${index ? 'second' : 'first'}: ${warning}` : null;
   }).filter(Boolean);
   const state = reviewed ? 'source-reviewed' : holdSlugs.has(slug) ? 'on-hold: invalid import' : 'unverified stored values';
-  return {slug, school: school.school, state, warnings, displayed: reviewed ? {context:reviewed.context,first,second,source:reviewed.source.href} : holdSlugs.has(slug) ? null : {first, second}, reviewNeeded:!reviewed};
+  return {slug, school: school.school, state, warnings, displayed: reviewed ? {context:reviewed.context,first,second,additionalColors:reviewed.additionalColors ?? [],source:reviewed.source.href} : holdSlugs.has(slug) ? null : {first, second}, reviewNeeded:!reviewed};
 });
 console.log(JSON.stringify({
   inputCheckedAt: input.checkedAt,

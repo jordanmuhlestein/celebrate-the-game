@@ -81,7 +81,7 @@ test("four additional verified palettes use authoritative source values", () => 
     assert.match(p.source.href, /^https:\/\//);
     assert.equal(p.source.checkedOn, "2026-12-01");
   }
-  assert.equal(palettes.army, undefined, "original Army color safety hold remains");
+  assert.deepEqual([palettes.army.profile.first.hex, palettes.army.profile.second.hex], ["#000000", "#D4BF91"]);
   assert.equal(palettes.tulsa.profile.first.hex, "#003595");
   assert.equal(palettes.troy.profile.first.hex, "#910039");
 });

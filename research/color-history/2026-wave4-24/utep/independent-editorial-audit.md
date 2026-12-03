@@ -1,0 +1,14 @@
+# UTEP | Independent factual audit
+
+Read the candidate, then reopened the source pages and compared the chronology, ceremony and actual color instructions.
+
+| Claim | Independent disposition |
+|---|---|
+| Miner Pick before graduation | UTEP’s [commencement instructions](https://www.utep.edu/commencement/students/photography.html) specifically say alumni volunteers, association board members and advancement staff present pins to candidates in line before entering the Don Haskins Center. No color specified for the commencement pin. Requested a direct link in the opening paragraph. |
+| Meaning of gold, orange and silver lapel pins | [Student Affairs](https://www.utep.edu/student-affairs/traditions/), “Pick Lapel Pin,” confirms first day of classes at Texas Western Gold Rush, orange earned for leadership and silver celebrating pride. The text presents owning multiple pins as a possibility. Gold is a pin color here. |
+| Sequence of school colors | [Miner Welcome](https://www.utep.edu/student-affairs/minerwelcome/miner-traditions.html), “University Colors/Song,” gives original orange and white, 1980 addition of blue and 1999 darker blue plus silver accent in a new athletic logo. The 1980 date is properly sourced to institutional recollection. No claim of a witnessed vote. |
+| Period color printing and seal | Directly read [Board docket](https://www.utsystem.edu/sites/default/files/offices/board-of-regents/board-meetings/dockets/11-1011-1999.pdf#page=45), PDF page 45, EP-7. Marks list orange 172, blue 282, silver 877 or alternate Cool Gray 5 and white. Seal uses orange 166, black and white. Submission is prospective regarding regental approval. Candidate accurately attributes printing guidance to the docket without calling it signed minutes. |
+| Current reproduction colors | [Brand guide, p. 20](https://www.utep.edu/marketing-and-communications/_files/docs/visual-brand-guide.pdf?100223=#page=20), identifies orange #FF8200, blue #041E42, silver #B1B3B3; the silver has an accent role. Uppercase “_Files” variant redirects to the current guide landing page in the web reader; recommended lowercase path to the author. [Athletics communications](https://utepminers.com/sports/2020/7/30/athletic-communications.aspx) confirms Pantone 151 C, 282 C and Cool Gray 5 C. Its conference line is outdated. The dossier appropriately uses the separate 2026 Mountain West sheet. |
+| Picks Up gesture | [Admissions](https://www.utep.edu/admissions/life-at-utep/spirit-and-traditions/) instructs thumb and pinkie, arm moving down from beside ear. Its sentence about the early seal is truncated; no founding date asserted from it. |
+
+No historical correction to the article’s chronology required. Requested citation and table-format corrections. No borrowed imagery or third-party quotation in the article. The earliest orange-and-white adoption and 1980 decision record remain archive questions; both can remain open for this feature.

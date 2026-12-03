@@ -1,0 +1,13 @@
+# Five shades short of the Golden Dome
+
+Ryan Grooms had a sample of the color his boss wanted. The trouble was that it was on top of a building. In 2010, Notre Dame tried five shades of gold on its football helmets. Athletic director Jack Swarbrick wanted a closer match to the Golden Dome above the university’s Main Building. Grooms, the head football equipment manager, got the assignment. [Notre Dame Athletics’ account](https://fightingirish.com/news/2011/10/19/gold-returns-to-the-notre-dame-football-helmets)
+
+Yellow would have been a perfectly good answer to an earlier question. In November 1887, a reader asked the campus publication, the *Notre Dame Scholastic*, what the college colors were. The editors answered in a little column called Local Items, alongside news about storm windows and students going to South Bend for overcoats. They called the colors Madonna blue and papal yellow, honoring Mary and the head of the Catholic Church. Even then, the editors placed the choice many years in the past. They gave no date. [The answer on page 156](https://archives.nd.edu/Scholastic/VOL_0021/VOL_0021_ISSUE_0010.pdf#page=12)
+
+Ten years later the same paper had a correction to make. An earlier notice made it sound as though the committee buying team uniforms could change the school colors. The editors assured readers it had no such power. This time they called the colors sky blue and gold. [The correction on page 471](https://archives.nd.edu/Scholastic/VOL_0030/VOL_0030_ISSUE_0028.pdf#page=15)
+
+By the time Grooms took on the helmet job, student managers knew plenty about gold. On Monday evenings before a game, they stripped and buffed helmets. Over a base coat went paint containing bits of gold saved when the Dome was gilded again in 2007. The students were already putting a little of the building on the field. Getting the two surfaces to *look* alike was the hard part. [The university’s account](https://stories.nd.edu/stories/tradition-2011/)
+
+The search went through more than a dozen versions. In October 2011, the Irish wore the new finish against Southern California. The specialist who applied it still used flakes from the Dome. The managers gave up the weekly paint job and kept the work of inspecting helmets, cleaning them and rubbing out scuffs. [Postgame report](https://fightingirish.com/news/2011/10/23/monogram-club-musings-usc-edition)
+
+Look for that gold on skates, too. At Chicago’s Soldier Field in February 2013, Notre Dame’s hockey players wore helmets with the same bright finish. The final coat even held flakes from the Dome. [Notre Dame hockey’s account](https://fightingirish.com/news/2013/02/20/irish-travel-to-western-michigan-for-crucial-ccha-series)

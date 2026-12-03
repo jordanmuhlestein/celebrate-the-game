@@ -1,0 +1,15 @@
+# University of Louisville | Independent editorial audit
+
+**Reviewed** · November 30, 2026. Separate reviewer, draft and packet at `6d3ed84ee9052864db622ab5185e2ae44923371c`. Pass for research handoff with origin documentation hold. Source IDs refer to the dossier.
+
+| Claim | Status | Evidence reopened and scope |
+|---|---|---|
+| Louisville’s September 2006 announcement asked Cardinals supporters to wear black at the Nov. 2 West Virginia game and called it Black Out Thursday. | Verified | L6 directly gives the announced opponent, date, name, nationally televised setting and black clothing request. The article's scene is an invitation. No crowd compliance or game outcome claimed. |
+| Ellen Patterson proposed formal adoption of cardinal and black in 1913. | Qualified | L1 expressly credits Patterson, calls it a suggestion and supplies 1913. Do not imply her proposal was the origin of the pair or that a surviving adoption resolution has been seen. |
+| The *World Almanac* was listing scarlet and black by the 1909 edition. | Qualified, independently corroborated at secondary level | L5 gives scarlet/black for editions 1909–31 and cardinal/black for 1934–35. A spring 2021 [Louisville Historical League article by Stephen W. Brown, “UL: From the Red & Black to the Cardinals,” pp. 15–16](https://img1.wsimg.com/blobby/go/0cf30637-bef7-4bfc-852b-7201c5d2d094/downloads/LHLNewsletter%20Spring%20REV.%202021%20Email.pdf?ver=1621469208244) reports 1901 newspaper color evidence and 1908 black robes with red-lined hoods. It argues the colors preceded the nickname and suggests an unproven local athletic club connection. The author's underlying clippings and the 1909 almanac page were not inspected. The earlier color association is appropriately qualified in the article. |
+| Campus Cardinal Red #AD0000 and Athletics Cardinal Red #C9001F. Both guides use #000000 for black. | Verified | L1’s primary table and L2’s primary palette p. 5 show the red values. Both give black #000000. Campus also has a secondary Patterson Red table. The article retains the date of the Athletics manual and avoids applying future digital specifications to the 2006 promotion. |
+| Original adoption record, precise nickname origin and original newspaper or almanac objects | Inaccessible | L1 and L5 do not show original records. The historical league report supplies useful new source leads. L7 starts too late to be first-hand evidence of the 1913 question. |
+
+**Editorial disposition** · No corrective rewrite required. Add the local history article as a dossier lead if useful. The caption “The school’s name for its red now carries the name of its bird” is a word association. Avoid elaborating on causality between the bird, Patterson’s recommendation and the origin of “cardinal” as a color name.
+
+**Gate** · Proceed. The contemporaneous invitation makes this a verifiable story of fans as participants. The origin issue is framed as chronological uncertainty and the reds are distinguished by context.

@@ -72,13 +72,15 @@ test("publication caveats protect tragedy, schedules and distinct trophy origins
   assert.match(get("valley-trophy-fresno-san-jose").backgroundNote,/2029/);
   assert.equal(get("valley-trophy-fresno-san-jose").status,"Intermittent");
 });
-test("new source-linked palette values preserve the old Army hold",()=>{
+test("new source-linked palette values use founder-approved Army athletics colors",()=>{
   const checks={"louisville":"#AD0000","marshall":"#00AC3E","east-carolina":"#592A8A","louisiana-monroe":"#840029","fresno-state":"#C41230","san-jose-state-":"#0055A2","uab":"#1A5632","memphis":"#00498F","georgia-state":"#0039A6","arkansas":"#9D2235"};
   for(const [slug,hex] of Object.entries(checks)){
     assert.equal(palettes[slug]?.profile?.first?.hex,hex,slug);
     assert.ok(palettes[slug].profile.source.href.startsWith("https://"));
   }
-  assert.equal(palettes.army,undefined);
+  assert.deepEqual([palettes.army.profile.first.hex,palettes.army.profile.second.hex],["#000000","#D4BF91"]);
+  assert.equal(palettes.army.profile.additionalColors[0].hex,"#B2B4B3");
+  assert.equal(palettes.army.profile.source.authority,"secondary");
   assert.equal(palettes.tulsa.profile.first.hex,"#003595");
 });
 test("Wave 5 discovery stays read-only and previous forty stories remain available",()=>{

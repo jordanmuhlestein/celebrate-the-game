@@ -1,5 +1,8 @@
 # Celebrate The Game — School Color Source Audit and Reconciliation
 
+> **Current status, Dec. 2, 2026:** The Nov. 28 audit below is a historical baseline and has been superseded by the 138-school release audit in [`CTG_COLOR_COVERAGE_138_RELEASE_2026-12-02.md`](./CTG_COLOR_COVERAGE_138_RELEASE_2026-12-02.md).
+
+
 **Prepared:** November 28, 2026
 **Base:** The user's `CTG_Source_For_ChatGPT.zip` snapshot with the separately delivered adaptive-navbar patch applied.
 **Production state:** No production, Supabase or GitHub changes have been made.

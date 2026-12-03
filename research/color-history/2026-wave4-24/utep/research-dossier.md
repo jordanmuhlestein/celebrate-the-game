@@ -1,0 +1,21 @@
+# The University of Texas at El Paso | Research dossier
+
+## What changes when silver joins the mark
+
+| Evidence | Locator, observation and limit |
+|---|---|
+| [Division of Student Affairs traditions](https://www.utep.edu/student-affairs/traditions/), undated, “Pick Lapel Pin” | Gold pick distributed at Texas Western Gold Rush on the first day of classes; orange earned for leadership and silver denotes UTEP pride. These are contemporary pin meanings. The gold pin is not evidence of a former school gold; ceremonial pick colors and the university palette have different jobs. |
+| [UTEP Commencement, “Miner Pick Lapel Pin”](https://www.utep.edu/commencement/students/photography.html), undated | Official ceremony directions identify Alumni Association board, alumni volunteers and advancement staff giving candidates pins as they line up for the Don Haskins Center. Page specifies no pin color. Do not assign one or claim each graduate received all three. |
+| [UTEP Student Affairs, Miner Traditions](https://www.utep.edu/student-affairs/minerwelcome/miner-traditions.html), “University Colors/Song,” and [Athletics traditions](https://utepminers.com/sports/2017/6/7/trads-history-traditions-schoolcolors-html.aspx) | Institutional recollection identifies orange and white before adding blue in 1980. Both describe darker blue and silver accent in new 1999 Athletics logo. These accounts are related. No original earliest selection minutes or 1980 resolution inspected. |
+| [UT System Board of Regents docket, Nov. 11, 1999](https://www.utsystem.edu/sites/default/files/offices/board-of-regents/board-meetings/dockets/11-1011-1999.pdf#page=45), El Paso, EP-7, and attachment dated Aug. 24, 1999 | Read the item submitted for ratification and the attached full-color identification sheet. It specifies orange 172, blue 282, metallic silver 877, alternate Cool Gray 5 and white. University seal separately specifies orange 166, process black and white. Legal counsel and the executive vice chancellor had approved the submission. This is a contemporary docket and proposed ratification, not signed evidence of a vote. Confirms specifics of the marks, not all applications in 1999. The seal’s 166 and marks’ 172 are period ink references; no historical hex inferred. |
+| [UTEP Admissions, “Picks Up!”](https://www.utep.edu/admissions/life-at-utep/spirit-and-traditions/), undated | Instructions describe thumb and pinkie and downward motion from beside the ear. Text alludes to an early seal but truncates its date. No adoption date used. |
+
+## University and Athletics values
+
+[UTEP Visual Brand and Editorial Style Guide](https://www.utep.edu/marketing-and-communications/_files/docs/visual-brand-guide.pdf?100223=#page=20), v1.1 January 2024, p. 20. UTEP Orange **#FF8200**, RGB 255/130/0, PMS 151 C, CMYK 0/54/100/0; UTEP Blue **#041E42**, RGB 4/30/66, PMS 282 C, CMYK 100/72/0/73; UTEP Silver **#B1B3B3**, RGB 177/179/179, PMS Cool Gray 5 C, CMYK 28/21/18/1. Silver is official with an accent role. White is used in layouts. Present orange 151 C differs from the documented 1999 reproduction inks.
+
+[Athletics Strategic Communications](https://utepminers.com/sports/2020/7/30/athletic-communications.aspx), institutional quick facts, lists orange 151 C, dark blue 282 C and silver Cool Gray 5 C. University guide p. 18 applies those three colors to the reproduced Paydirt Pete mark. [2026 Mountain West school-specific sheet](https://s3.amazonaws.com/sidearm.sites/mountainwest.sidearmsports.com/documents/2026/6/29/MW_Brand_Guidelines.pdf#page=37) lists orange and blue for conference applications. Omitting silver there does not revoke its role in UTEP’s own marks. This is El Paso, distinct from UT Austin and its burnt orange.
+
+## Archive and rights queue
+
+Request original 1980 action, earlier campus publications naming official orange and white, and 1999 ratifying minutes before claiming a specific vote or ceremony. Seek first adoption or pin-maker records separately. The regents’ archival exhibit and athletics marks are rights-sensitive; seek UTEP licensing approval for any use of marks and separate photographer permission for pin or commencement photographs. No images saved for publication.

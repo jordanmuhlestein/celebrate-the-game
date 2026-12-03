@@ -71,8 +71,8 @@ test("rivalry top color bars name both schools with contrast-safe text and a lin
 });
 
 test("unverified rival color swatches fall back instead of being asserted as official", () => {
-  assert.match(page, /opponentPalette\.verification === "institutional-source"/);
-  assert.match(page, /profilePalette\.verification === "institutional-source"/);
+  assert.match(page, /isReviewedColorSelection\(opponentPalette\)/);
+  assert.match(page, /isReviewedColorSelection\(profilePalette\)/);
 });
 
 test("only vetted rivalry stories are displayed; old unreviewed leads stay unpublished", () => {

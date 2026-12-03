@@ -1,0 +1,12 @@
+# Memphis independent factual review
+
+Separate reviewer (UConn researcher) read the candidate and checked its claims against the university's published sources. The contemporary yearbook record and later basketball account establish different things.
+
+| Material claim | Verification |
+|---|---|
+| Normal school and first game | [Women's basketball guide](https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gotigersgo.com/documents/2015/4/3/14-15wbkbguide_complete_WEB.pdf#page=114), PDF leaf 114, columns “The Start of It All” onward. Opened and extracted page text. Two-year teachers’ school; December 1913 practice; January 1914 win at Whitehaven. [Alumni chronology](https://alumni.memphis.edu/s/1728/images/gid2/editor_documents/uofmtraditionsbook.pdf), 1914 entry, likewise identifies Whitehaven High School and 24–0. Reserve intercollegiate for Union in 1920. |
+| Photograph | [1917 DeSoto](https://digitalcommons.memphis.edu/speccoll-ua-year/79/) catalog confirms title and year. Full PDF access was unsuccessful. The basketball guide’s “Bring on the Pictures” identifies 1917, Mrs. Caldwell and Miss King; it credits an earlier dissertation for the history. The manuscript appropriately attributes this to Athletics and makes no claim about a uniform’s hue. First yearbook 1916 per institutional archive series. |
+| Student choice and Civil War interpretation | [Campus history](https://www.memphis.edu/about/umhistory.php), first two paragraphs; [revised campus brand book](https://www.memphis.edu/communications/brand/pdfs/uofm_brand-guidelines_v3_06.06.26.pdf#page=28), primary colors. Confirm Sept. 10 opening and first-year choice as institutional accounts. Campus history qualifies reunion symbolism as tradition. No primary testimony from the selectors verified. No claim all people experienced reunion the same way. |
+| Color specifications | June 2026 campus manual primary blue #00498F and gray #9C9EA1; Brister Blue and Mynders Gray secondary. The earlier athletics licensing references have different production dates and uses. Maintain the current university table and leave uniform specifications pending verification by Athletics. |
+
+No reconstructed dialogue or unlicensed image. The first game documented against a school must not be called the first college-versus-college game. No new factual change to the manuscript required. Owner-ready for text review with the photographed team's original caption and the 1912 minutes still on the archive list.

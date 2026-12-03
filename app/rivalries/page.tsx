@@ -7,7 +7,7 @@ import { final36RivalriesB } from "@/lib/rivalries/final36PairsB";
 import { pilotRivalries } from "@/lib/rivalries/verifiedPilots";
 import { expandedRivalries } from "@/lib/rivalries/expandedPairs";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
-import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
+import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
 import { readableTextOn } from "@/lib/schoolCardTheme";
 import styles from "./page.module.css";
 
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 function identity(slug: string) {
   const profile = getSchoolColorPresentation(slug, {}).profile;
-  const color = profile.verification === "institutional-source" && profile.first.hex
+  const color = isReviewedColorSelection(profile) && profile.first.hex
     ? profile.first.hex
     : "#234448";
   return {

@@ -45,6 +45,7 @@ import { oklahomaStateColorStory } from "./colorStories/oklahoma-state";
 import { cincinnatiColorStory } from "./colorStories/cincinnati";
 import { ucfColorStory } from "./colorStories/ucf";
 import { westVirginiaColorStory } from "./colorStories/west-virginia";
+import { newWaveStories } from "./colorStories/newWaveStories";
 
 export interface SchoolColorStorySource {
   publisher: string;
@@ -56,7 +57,7 @@ export interface SchoolColorStorySource {
 export interface SchoolColorStorySection {
   id: string;
   marker?: string;
-  title: string;
+  title?: string;
   paragraphs: ReactNode[];
 }
 
@@ -1286,6 +1287,7 @@ const schoolColorStories: Record<string, SchoolColorStory> = {
   [southCarolinaColorStory.schoolSlug]: southCarolinaColorStory,
   [tennesseeColorStory.schoolSlug]: tennesseeColorStory,
   [vanderbiltColorStory.schoolSlug]: vanderbiltColorStory,
+  ...Object.fromEntries(newWaveStories.map((story) => [story.schoolSlug, story])),
 };
 
 export function getSchoolColorStory(
