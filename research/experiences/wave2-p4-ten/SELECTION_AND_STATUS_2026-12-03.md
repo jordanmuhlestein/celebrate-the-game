@@ -32,3 +32,11 @@
 - Vanderbilt Dore Alley updated in a separate current-context story `vanderbilt/vanderbilt-star-walk_EDITORIAL_REVISION_2026-12-03.md` using the Nov 28 2026 Star Walk game-day announcement.
 - **No app code/fixture production record, image/media rights assumption, Supabase write, Vercel deployment, merge, or live publication** for this new group. Existing SEC fixture modules are left unchanged and PR #37 remains draft.
 - **Next gate:** independent claim-level/source review and founder editorial review, then safe preview work and explicit publish authorization, including verification that paragraph formatting is actually live.
+
+## Post-draft source review and founder packet checkpoint — December 3, 2026
+
+- **30/30 articles underwent material-claim and editorial source rechecks.** Ten school-level reviews and [full 30-story review matrix](POST_AUDIT_30_STORY_REVIEW_MATRIX_2026-12-03.md) committed.
+- **9 targeted revision manuscripts** saved to handle precise research and interpretation issues: Florida State Osceola and Unconquered; Georgia Tech Ramblin Wreck and Whistle; North Carolina Old Well; Nebraska sellouts; Oregon The Duck; USC Spirit of Troy; Vanderbilt Star Walk/Dore Alley. Original research retained for change tracking.
+- **10 clean founder samples** now prepared (one per school, all 300–500 words, paragraph-separated, no metadata in story body). [Founder packet](FOUNDER_APPROVAL_PACKET_AFTER_SOURCE_AUDIT_2026-12-03.md) requests editorial-direction approval and explicitly does NOT request production publication.
+- **Editorial gate:** No independent-person blind audit and no per-sentence original-document certification. Tribal perspective for FSU, Oregon Disney-related IP, remaining disputed archival origins, and current game-day schedules are flagged for publication approval.
+- **Engineering status:** No code changes, fixture edits, school image files, app preview deployments, merge, Supabase insert or public release performed in Wave 2. PR #37 stays draft. Before launch, confirm PR #40 paragraph rendering status and test live browser page/mobile card layout; no date/word-count card descriptions.
