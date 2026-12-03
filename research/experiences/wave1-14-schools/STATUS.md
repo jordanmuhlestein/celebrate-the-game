@@ -25,7 +25,7 @@ This index tracks the private research and fixture-only review work on
 | Tennessee | 62 | 0 | `tennessee/` | Source review complete; author self-review only | 3/3 first drafts | Fixture preview and regression checks passed |
 | Texas | 63 | 0 | `texas/` | Source review complete; author self-review only; archival follow-up remains | 3/3 first drafts | Offline fixture regression passed |
 | Vanderbilt | 65 | 0 | `vanderbilt/` | Direct source review complete; official Athletics sources only; author self-review only | 3/3 first drafts | Offline fixture regression passed |
-| Penn State | 27 | 0 | `penn-state/` | White Out revised draft archived with source package and bounded independent review; Blue Band and Shrine drafts remain external | 1/3 checked into GitHub | Pending |
+| Penn State | 27 | 0 | `penn-state/` | White Out and Blue Band packages archived with bounded independent reviews; Lion Shrine draft still external | 2/3 checked into GitHub | Pending |
 | Iowa | 18 | 0 | `iowa/` | Not started | 0/3 | Pending |
 | Wisconsin | 32 | 0 | `wisconsin/` | Not started | 0/3 | Pending |
 | Clemson | 2 | 0 | `clemson/` | Not started | 0/3 | Pending |
@@ -94,3 +94,9 @@ not counted until a complete article and claim-level citations are checked in.
 - Preserved **five verbatim desktop Copilot White Out documents** in `penn-state/WHITE_OUT_*.md`: publication candidate, dossier, source ledger, self-review, and author-prepared audit queue.
 - Added `penn-state/WHITE_OUT_INDEPENDENT_REVIEW_2026-12-03.md`: core dates, results and attendance verified against official Penn State historical notes; bounded review requests editorial/source refinements and notes a separate, unofficial 2004 Iowa effort mentioned in secondary reporting.
 - White Out currently **1/3 Penn State research packages checked into GitHub**; remaining Blue Band and Nittany Lion Shrine are only present in external desktop Copilot drafts, not committed. None is approved for publication or released to Supabase.
+
+### Blue Band archival checkpoint (December 3, 2026)
+
+- Preserved the desktop Copilot Blue Band and Floating Lions publication candidate, research dossier, source ledger, self-review and author audit queue in `penn-state/BLUE_BAND_*.md`.
+- Added `penn-state/BLUE_BAND_INDEPENDENT_REVIEW_2026-12-03.md`. Core chronology and named people verified against Penn State institutional history and Centre County secondary reporting; editorial enhancement via a documented 2026 multigenerational band-family story recommended. No release authorization.
+- Penn State now has **2/3** of its desired Experience research packages committed to the branch; the Nittany Lion Shrine package is next.
