@@ -110,3 +110,35 @@ test("all 138 canonical school profiles resolve in isolated fixture mode without
     assert.equal(found.conferences, null, `Do not invent conference membership for ${slug}`);
   }
 });
+
+test("Wave 2 ten-school Experiences are complete, readable, and entirely offline", async () => {
+  const { fixtureTables } = loadTypeScript("lib/preview/fixtures.ts");
+  const wave = fixtureTables.experiences.filter((row) => row.experience_id >= 10001 && row.experience_id <= 10030);
+  assert.equal(wave.length, 30);
+  assert.equal(new Set(wave.map((row) => row.experience_slug)).size, 30);
+  const targetSchools = [
+    "south-carolina", "tennessee", "texas", "vanderbilt", "florida-state",
+    "georgia-institute-of-technology", "north-carolina", "nebraska", "oregon", "usc",
+  ];
+  for (const slug of targetSchools) {
+    const school = fixtureTables.schools.find((item) => item.SchoolSlug === slug);
+    assert.ok(school, `Missing Wave 2 school ${slug}`);
+    const rows = wave.filter((row) => row.school_id === school.SchoolID);
+    assert.equal(rows.length, 3, `Expected three Experiences for ${slug}`);
+    assert.ok(rows.every((row) => row.schools.SchoolSlug === slug));
+  }
+  for (const row of wave) {
+    const wordCount = (row.full_description.match(/\\b[\\p{L}\\p{N}’'-]+\\b/gu) || []).length;
+    assert.ok(wordCount >= 300 && wordCount <= 500, `Bad length: ${row.experience_slug} (${wordCount})`);
+    assert.ok(row.full_description.split(/\\n\\s*\\n/).length >= 3, `Missing paragraphs in ${row.experience_slug}`);
+    assert.ok(row.short_description.length >= 55 && row.short_description.length <= 190, `Bad teaser: ${row.experience_slug}`);
+    assert.doesNotMatch(row.short_description, /\\b\\d{3,4} words\\b|\\bDecember 3, 2026\\b|research draft/i);
+    assert.doesNotMatch(row.full_description.slice(0, 90), /\\b\\d+ words\\b|research draft/i);
+    assert.ok(row.source_url.startsWith("https://"), `Missing official source for ${row.experience_slug}`);
+    assert.equal(row.image_url, null);
+  }
+  const { supabase } = loadTypeScript("lib/preview/fixture-client.ts");
+  const { data: detail } = supabase.from("experiences").select().eq("experience_slug", "oregon-the-duck").single();
+  assert.ok(detail && detail.full_description.includes("Puddles"));
+  assert.throws(() => supabase.from("experiences").insert([{ experience_slug: "unauthorized" }]), /read-only fixture/);
+});
