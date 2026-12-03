@@ -23,3 +23,12 @@
 - No automatic merge of PR #37, production Supabase data entry, image copying, or release without a review gate. The research branch has branch-specific Vercel deployment suppression already verified in `vercel.json`.
 - Avoid card teasers containing date/word-count/editorial metadata. The first sentence of published story must be narrative prose, and the published cards need readable human descriptions.
 - Check paragraph rendering: published long-form story should show true separate paragraphs, not one unbroken block; PR #40 remains pending branch-rule check reconciliation.
+
+## Work checkpoint, December 3, 2026
+
+- **30/30 research manuscripts committed**, three per school: twelve existing SEC pilot stories consolidated in standalone full-length Markdown (five extended to reach 300–500 words), eighteen new stories for Florida State, Georgia Tech, North Carolina, Nebraska, Oregon and USC.
+- **30/30 first-pass reviews recorded** at [initial 30-story fact/editorial review](INITIAL_30_STORY_EDITORIAL_AND_FACT_REVIEW_2026-12-03.md). The review is substantive but bounded and is not an independent human or complete per-claim archival sign-off. Elevated exceptions: Florida State cultural interpretation, Georgia Tech whistle date, Oregon naming/IP, Vanderbilt Star Walk current versus Dore Alley history.
+- **Founder reading packet**: [ten highlighted articles and all 30 source drafts](FOUNDER_REVIEW_AND_30_STORY_INDEX_2026-12-03.md).
+- Vanderbilt Dore Alley updated in a separate current-context story `vanderbilt/vanderbilt-star-walk_EDITORIAL_REVISION_2026-12-03.md` using the Nov 28 2026 Star Walk game-day announcement.
+- **No app code/fixture production record, image/media rights assumption, Supabase write, Vercel deployment, merge, or live publication** for this new group. Existing SEC fixture modules are left unchanged and PR #37 remains draft.
+- **Next gate:** independent claim-level/source review and founder editorial review, then safe preview work and explicit publish authorization, including verification that paragraph formatting is actually live.
