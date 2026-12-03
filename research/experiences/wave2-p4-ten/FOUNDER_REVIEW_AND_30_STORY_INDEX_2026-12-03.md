@@ -1,8 +1,10 @@
 # Celebrate The Game — Power Four Experiences: 10-school Reading Packet
 
-**Prepared December 3, 2026.** The 30 publication-candidate stories are original 300–500 word narratives. Four SEC school packages build on original fixture pilots in draft PR #37; six others were newly researched this turn.
+**Prepared and source-rechecked December 3, 2026.** The 30 publication-candidate stories are original 300–500 word narratives. Four SEC school packages build on original fixture pilots in draft PR #37; six others were newly researched this turn.
 
 **Editorial status:** First drafts and preliminary fact checks completed; NOT independent archival-certified or publication approved. No photographs/media or live database changes made for this wave.
+
+**Update:** The nine corrected stories now point to their latest revised copies, including Vanderbilt Star Walk. For concise, reader-facing samples and school-specific review questions, use [post-audit founder packet](FOUNDER_APPROVAL_PACKET_AFTER_SOURCE_AUDIT_2026-12-03.md).
 
 ## Ten representative reads (one per school)
 
@@ -10,11 +12,11 @@
 2. **Tennessee — [Vol Navy](tennessee/tennessee-vol-navy_RESEARCH_AND_CANDIDATE.md)**
 3. **Texas — [Bevo](texas/texas-bevo_RESEARCH_AND_CANDIDATE.md)**
 4. **Vanderbilt — [Star Walk / Dore Alley](vanderbilt/vanderbilt-star-walk_EDITORIAL_REVISION_2026-12-03.md)**
-5. **Florida State — [Osceola and Renegade](florida-state/osceola-and-renegade_RESEARCH_AND_CANDIDATE.md)**
+5. **Florida State — [Osceola and Renegade](florida-state/osceola-and-renegade_POST_AUDIT_REVISION_2026-12-03.md)**
 6. **Georgia Tech — [Freshman Cake Race](georgia-institute-of-technology/freshman-cake-race_RESEARCH_AND_CANDIDATE.md)**
 7. **North Carolina — [Rameses](north-carolina/rameses_RESEARCH_AND_CANDIDATE.md)**
 8. **Nebraska — [Blackshirts](nebraska/blackshirts_RESEARCH_AND_CANDIDATE.md)**
-9. **Oregon — [The Duck](oregon/the-duck_RESEARCH_AND_CANDIDATE.md)**
+9. **Oregon — [The Duck](oregon/the-duck_POST_AUDIT_REVISION_2026-12-03.md)**
 10. **USC — [Traveler](usc/traveler_RESEARCH_AND_CANDIDATE.md)**
 
 ## All 30 completed research candidates
@@ -45,39 +47,39 @@
 
 ### Florida State
 
-- [Osceola and Renegade](florida-state/osceola-and-renegade_RESEARCH_AND_CANDIDATE.md)
+- [Osceola and Renegade](florida-state/osceola-and-renegade_POST_AUDIT_REVISION_2026-12-03.md)
 - [Sod Cemetery](florida-state/sod-cemetery_RESEARCH_AND_CANDIDATE.md)
-- [Unconquered](florida-state/unconquered-statue_RESEARCH_AND_CANDIDATE.md)
+- [Unconquered](florida-state/unconquered-statue_POST_AUDIT_REVISION_2026-12-03.md)
 
 ### Georgia Tech
 
-- [Ramblin’ Wreck](georgia-institute-of-technology/ramblin-wreck_RESEARCH_AND_CANDIDATE.md)
+- [Ramblin’ Wreck](georgia-institute-of-technology/ramblin-wreck_POST_AUDIT_REVISION_2026-12-03.md)
 - [Freshman Cake Race](georgia-institute-of-technology/freshman-cake-race_RESEARCH_AND_CANDIDATE.md)
-- [The Whistle](georgia-institute-of-technology/the-whistle_RESEARCH_AND_CANDIDATE.md)
+- [The Whistle](georgia-institute-of-technology/the-whistle_POST_AUDIT_REVISION_2026-12-03.md)
 
 ### North Carolina
 
 - [Rameses](north-carolina/rameses_RESEARCH_AND_CANDIDATE.md)
-- [Old Well](north-carolina/old-well_RESEARCH_AND_CANDIDATE.md)
+- [Old Well](north-carolina/old-well_POST_AUDIT_REVISION_2026-12-03.md)
 - [Carolina Argyle](north-carolina/carolina-argyle_RESEARCH_AND_CANDIDATE.md)
 
 ### Nebraska
 
 - [Tunnel Walk](nebraska/tunnel-walk_RESEARCH_AND_CANDIDATE.md)
 - [Blackshirts](nebraska/blackshirts_RESEARCH_AND_CANDIDATE.md)
-- [Sea of Red](nebraska/memorial-stadium-sellouts_RESEARCH_AND_CANDIDATE.md)
+- [Sea of Red](nebraska/memorial-stadium-sellouts_POST_AUDIT_REVISION_2026-12-03.md)
 
 ### Oregon
 
 - [Shout](oregon/shout_RESEARCH_AND_CANDIDATE.md)
-- [The Duck](oregon/the-duck_RESEARCH_AND_CANDIDATE.md)
+- [The Duck](oregon/the-duck_POST_AUDIT_REVISION_2026-12-03.md)
 - [Motorcycle Entrance](oregon/motorcycle-entrance_RESEARCH_AND_CANDIDATE.md)
 
 ### USC
 
 - [Traveler](usc/traveler_RESEARCH_AND_CANDIDATE.md)
 - [Tommy Trojan](usc/tommy-trojan_RESEARCH_AND_CANDIDATE.md)
-- [Spirit of Troy](usc/spirit-of-troy_RESEARCH_AND_CANDIDATE.md)
+- [Spirit of Troy](usc/spirit-of-troy_POST_AUDIT_REVISION_2026-12-03.md)
 
 ## Historical exceptions for editor review
 
@@ -97,3 +99,9 @@ The founder should examine a few representative and exception cases for warmth a
 - [Ten-school selection and scope](SELECTION_AND_STATUS_2026-12-03.md)
 
 **Cheer for your team. Respect your opponent. Celebrate the game.**
+
+## Post-audit review record
+
+- [Full 30-story source recheck matrix](POST_AUDIT_30_STORY_REVIEW_MATRIX_2026-12-03.md)
+- [Clean representative founder samples](FOUNDER_APPROVAL_PACKET_AFTER_SOURCE_AUDIT_2026-12-03.md)
+- Earlier unmodified manuscripts remain in GitHub for traceable history. Latest revised versions, where any, supersede them for reading and future release staging.
