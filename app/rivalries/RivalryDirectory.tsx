@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, type CSSProperties } from "react";
+import { useState, type CSSProperties } from "react";
 import styles from "./page.module.css";
 
 export type DirectoryEntry = {
@@ -32,10 +32,10 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
   const [search, setSearch] = useState("");
   const [sport, setSport] = useState("all");
   const featured = entries.filter((item) => item.featured);
-  const results = useMemo(() => entries.filter((entry) =>
+  const results = entries.filter((entry) =>
     (sport === "all" || (sport === "football" ? entry.sport.toLowerCase().includes("football") : !entry.sport.toLowerCase().includes("football")))
     && matches(search, entry)
-  ).sort((a,b) => a.schools.map(x=>x.shortName).join(" ").localeCompare(b.schools.map(x=>x.shortName).join(" "))), [entries, search, sport]);
+  ).sort((a,b) => a.schools.map(x=>x.shortName).join(" ").localeCompare(b.schools.map(x=>x.shortName).join(" ")));
 
   return (
     <>
@@ -67,7 +67,7 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
           ))}
         </div>
       </section>
-      <div className={styles.messageBand}><span aria-hidden="true">✦</span><p>A great rivalry gives you every reason to love your team—and one more reason to appreciate somebody else's.</p><span aria-hidden="true">✦</span></div>
+      <div className={styles.messageBand}><span aria-hidden="true">✦</span><p>A great rivalry gives you every reason to love your team—and one more reason to appreciate somebody else&apos;s.</p><span aria-hidden="true">✦</span></div>
       <section className={styles.section} aria-labelledby="directory-heading">
         <div className={styles.sectionHead}>
           <div>
