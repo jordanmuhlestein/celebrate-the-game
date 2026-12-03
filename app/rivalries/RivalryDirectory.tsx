@@ -16,7 +16,9 @@ export type DirectoryEntry = {
 type DirectoryProps = { entries: DirectoryEntry[] };
 const normalize = (value: string) => value.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
 const matches = (search: string, entry: DirectoryEntry) => {
-  const words = normalize(search).split(" ").filter(Boolean);
+  // Treat ordinary matchup joiners as separators, not required school/rivalry keywords.
+  const joiners = new Set(["vs", "versus", "v", "against", "and"]);
+  const words = normalize(search).split(" ").filter((word) => word && !joiners.has(word));
   if (!words.length) return true;
   const haystack = normalize([entry.title, entry.nameNote, ...entry.searchTerms,
     ...entry.schools.flatMap((school) => [school.name, school.shortName, school.slug, ...school.searchTerms]),
