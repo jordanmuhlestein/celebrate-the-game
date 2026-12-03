@@ -128,12 +128,12 @@ test("Wave 2 ten-school Experiences are complete, readable, and entirely offline
     assert.ok(rows.every((row) => row.schools.SchoolSlug === slug));
   }
   for (const row of wave) {
-    const wordCount = (row.full_description.match(/\\b[\\p{L}\\p{N}’'-]+\\b/gu) || []).length;
+    const wordCount = (row.full_description.match(/\b[\p{L}\p{N}’'-]+\b/gu) || []).length;
     assert.ok(wordCount >= 300 && wordCount <= 500, `Bad length: ${row.experience_slug} (${wordCount})`);
-    assert.ok(row.full_description.split(/\\n\\s*\\n/).length >= 3, `Missing paragraphs in ${row.experience_slug}`);
+    assert.ok(row.full_description.split(/\n\s*\n/).length >= 3, `Missing paragraphs in ${row.experience_slug}`);
     assert.ok(row.short_description.length >= 55 && row.short_description.length <= 190, `Bad teaser: ${row.experience_slug}`);
-    assert.doesNotMatch(row.short_description, /\\b\\d{3,4} words\\b|\\bDecember 3, 2026\\b|research draft/i);
-    assert.doesNotMatch(row.full_description.slice(0, 90), /\\b\\d+ words\\b|research draft/i);
+    assert.doesNotMatch(row.short_description, /\b\d{3,4} words\b|\bDecember 3, 2026\b|research draft/i);
+    assert.doesNotMatch(row.full_description.slice(0, 90), /\b\d+ words\b|research draft/i);
     assert.ok(row.source_url.startsWith("https://"), `Missing official source for ${row.experience_slug}`);
     assert.equal(row.image_url, null);
   }
