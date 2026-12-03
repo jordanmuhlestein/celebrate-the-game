@@ -146,3 +146,11 @@ not counted until a complete article and claim-level citations are checked in.
 - Read [Batch B founder review packet](BATCH_B_FOUNDER_REVIEW_PACKET_2026-12-03.md) for eight linked samples, documented key sources, targeted founder questions and exact publication boundaries.
 - These are editorial-direction samples. The **21-story publication gate remains open**: comprehensive claim-by-claim archival audit for all revisions, full coverage of remaining 13 stories, owner approval, licensed imagery and safe fixture/deployment testing are still outstanding.
 - **No live release or database work**, no merge of draft PR #37, and no change to approved BYU photo assets.
+
+## Founder editorial approval and next implementation gate — December 3, 2026
+
+- Founder explicitly **approved the eight representative article samples and moving forward**. Approval is recorded at [Batch B founder editorial approval](BATCH_B_FOUNDER_EDITORIAL_APPROVAL_2026-12-03.md). This approves editorial direction, **not production release**.
+- Added [material-claim source checks for the remaining 13 articles](BATCH_B_REMAINING_13_SOURCE_VERIFICATION_2026-12-03.md): central dates/names/source distinctions corroborated, with unresolved archival questions labeled; no complete per-sentence certification or separate-person audit implied.
+- Created [21-story research-to-fixture handoff manifest](BATCH_B_FIXTURE_HANDOFF_MANIFEST_2026-12-03.json), with proposed school IDs/slugs, source manuscript paths, media-rights blocks, and publication gates.
+- Created [safe fixture implementation checklist](BATCH_B_SAFE_FIXTURE_IMPLEMENTATION_GATE_2026-12-03.md) grounded in the branch's existing `experiencePilots.ts`, `fixtures.ts`, and `scripts/test-preview-fixtures.cjs`. **Runnable Batch B fixtures not yet implemented; no Batch B build/visual testing done.**
+- Before production: check canonical IDs and schema, implement & run fixture-only tests, complete archival/final claim-level validation, founder inspect hosted or local preview, separate publish approval, photo/music rights. PR #37 stays draft and unmerged.
