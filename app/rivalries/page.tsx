@@ -43,7 +43,7 @@ const shortNames: Record<string,string> = {
  "east-carolina":"East Carolina","north-texas":"North Texas","uab":"UAB","florida-atlantic":"Florida Atlantic",
  "florida-international":"FIU","south-alabama":"South Alabama","troy":"Troy","louisiana-tech":"Louisiana Tech","uconn":"UConn",
  "umass":"UMass","wyoming":"Wyoming","colorado-state":"Colorado State","baylor":"Baylor","texas-tech":"Texas Tech",
- "duke":"Duke","sacramento-state":"Sacramento State","ohio":"Ohio",
+ "duke":"Duke","ohio":"Ohio",
 };
 const mascots: Record<string,string> = {
  "brigham-young":"Cougars BYU","utah":"Utes","alabama":"Crimson Tide Bama","auburn":"Tigers","michigan":"Wolverines","ohio-state":"Buckeyes OSU",
@@ -109,7 +109,7 @@ export default function RivalryStoriesPage() {
      <Link className={styles.back} href="/schools">← Explore all schools</Link>
      <p className={styles.eyebrow}>Celebrate The Game · Shared histories</p>
      <h1>Great rivals. <em>Shared traditions.</em></h1>
-     <p className={styles.heroDescription}>There is more than one side to every Saturday. Discover the people, traditions and stories that make even the other team's colors worth getting to know.</p>
+     <p className={styles.heroDescription}>There is more than one side to every Saturday. Discover the people, traditions and stories that make even the other team&apos;s colors worth getting to know.</p>
      <div className={styles.heroStats}><span><strong>40</strong> featured rivalries</span><span aria-hidden="true" className={styles.statDot}>✦</span><span><strong>{entries.length}</strong> full-length stories</span></div>
     </div>
    </header>
