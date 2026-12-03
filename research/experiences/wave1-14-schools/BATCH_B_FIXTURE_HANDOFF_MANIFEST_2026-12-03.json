@@ -1,0 +1,238 @@
+{
+  "schema_version": "1",
+  "prepared": "2026-12-03",
+  "scope": "research-only; not runnable fixtures",
+  "records": [
+    {
+      "school_slug": "penn-state",
+      "school_id": 27,
+      "experience_slug": "penn-state-white-out",
+      "title": "White Out",
+      "source_markdown": "research/experiences/wave1-14-schools/penn-state/WHITE_OUT_POST_AUDIT_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "penn-state",
+      "school_id": 27,
+      "experience_slug": "penn-state-blue-band-floating-lions",
+      "title": "Blue Band and Floating Lions",
+      "source_markdown": "research/experiences/wave1-14-schools/penn-state/BLUE_BAND_POST_AUDIT_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "penn-state",
+      "school_id": 27,
+      "experience_slug": "penn-state-nittany-lion-shrine",
+      "title": "Nittany Lion Shrine",
+      "source_markdown": "research/experiences/wave1-14-schools/penn-state/LION_SHRINE_FOUNDER_REVIEW_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "sample-approved",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "iowa",
+      "school_id": 18,
+      "experience_slug": "iowa-kinnick-wave",
+      "title": "Kinnick Wave",
+      "source_markdown": "research/experiences/wave1-14-schools/iowa/KINNICK_WAVE_FOUNDER_REVIEW_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "sample-approved",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "iowa",
+      "school_id": 18,
+      "experience_slug": "iowa-swarm",
+      "title": "Swarm",
+      "source_markdown": "research/experiences/wave1-14-schools/iowa/SWARM_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "iowa",
+      "school_id": 18,
+      "experience_slug": "iowa-hawkeye-marching-band",
+      "title": "Hawkeye Marching Band",
+      "source_markdown": "research/experiences/wave1-14-schools/iowa/HAWKEYE_MARCHING_BAND_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "wisconsin",
+      "school_id": 32,
+      "experience_slug": "wisconsin-jump-around",
+      "title": "Jump Around",
+      "source_markdown": "research/experiences/wave1-14-schools/wisconsin/JUMP_AROUND_FOUNDER_REVIEW_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "sample-approved",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "wisconsin",
+      "school_id": 32,
+      "experience_slug": "wisconsin-fifth-quarter",
+      "title": "Fifth Quarter",
+      "source_markdown": "research/experiences/wave1-14-schools/wisconsin/FIFTH_QUARTER_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "wisconsin",
+      "school_id": 32,
+      "experience_slug": "wisconsin-bucky-badger",
+      "title": "Bucky Badger",
+      "source_markdown": "research/experiences/wave1-14-schools/wisconsin/BUCKY_BADGER_FOUNDER_REVIEW_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "sample-approved",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "clemson",
+      "school_id": 2,
+      "experience_slug": "clemson-the-hill",
+      "title": "The Hill",
+      "source_markdown": "research/experiences/wave1-14-schools/clemson/THE_HILL_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "clemson",
+      "school_id": 2,
+      "experience_slug": "clemson-howards-rock",
+      "title": "Howard's Rock",
+      "source_markdown": "research/experiences/wave1-14-schools/clemson/HOWARDS_ROCK_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "clemson",
+      "school_id": 2,
+      "experience_slug": "clemson-tiger-rag",
+      "title": "Tiger Rag",
+      "source_markdown": "research/experiences/wave1-14-schools/clemson/TIGER_RAG_FOUNDER_REVIEW_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "sample-approved",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "virginia-tech",
+      "school_id": 14,
+      "experience_slug": "virginia-tech-enter-sandman",
+      "title": "Enter Sandman",
+      "source_markdown": "research/experiences/wave1-14-schools/virginia-tech/ENTER_SANDMAN_FOUNDER_REVIEW_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "sample-approved",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "virginia-tech",
+      "school_id": 14,
+      "experience_slug": "virginia-tech-skipper-cannon",
+      "title": "Skipper cannon",
+      "source_markdown": "research/experiences/wave1-14-schools/virginia-tech/SKIPPER_CANNON_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "virginia-tech",
+      "school_id": 14,
+      "experience_slug": "virginia-tech-hokiebird",
+      "title": "HokieBird",
+      "source_markdown": "research/experiences/wave1-14-schools/virginia-tech/HOKIEBIRD_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "boise-state",
+      "school_id": 111,
+      "experience_slug": "boise-state-the-blue",
+      "title": "The Blue",
+      "source_markdown": "research/experiences/wave1-14-schools/boise-state/THE_BLUE_FOUNDER_REVIEW_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "sample-approved",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "boise-state",
+      "school_id": 111,
+      "experience_slug": "boise-state-bronco-walk",
+      "title": "Bronco Walk",
+      "source_markdown": "research/experiences/wave1-14-schools/boise-state/BRONCO_WALK_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "boise-state",
+      "school_id": 111,
+      "experience_slug": "boise-state-blue-thunder",
+      "title": "Blue Thunder",
+      "source_markdown": "research/experiences/wave1-14-schools/boise-state/BLUE_THUNDER_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "appalachian-state",
+      "school_id": 122,
+      "experience_slug": "appalachian-state-yosef",
+      "title": "Yosef",
+      "source_markdown": "research/experiences/wave1-14-schools/appalachian-state/YOSEF_FOUNDER_REVIEW_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "sample-approved",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "appalachian-state",
+      "school_id": 122,
+      "experience_slug": "appalachian-state-the-rock",
+      "title": "The Rock",
+      "source_markdown": "research/experiences/wave1-14-schools/appalachian-state/THE_ROCK_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    },
+    {
+      "school_slug": "appalachian-state",
+      "school_id": 122,
+      "experience_slug": "appalachian-state-mountaineer-walk",
+      "title": "Mountaineer Walk",
+      "source_markdown": "research/experiences/wave1-14-schools/appalachian-state/MOUNTAINEER_WALK_EDITORIAL_REVISION_2026-12-03.md",
+      "media_rights": "none",
+      "editorial_direction": "consistent-with-approved-direction",
+      "historical_certification": "pending",
+      "publication": "blocked"
+    }
+  ]
+}
