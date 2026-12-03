@@ -26,7 +26,7 @@ This index tracks the private research and fixture-only review work on
 | Texas | 63 | 0 | `texas/` | Source review complete; author self-review only; archival follow-up remains | 3/3 first drafts | Offline fixture regression passed |
 | Vanderbilt | 65 | 0 | `vanderbilt/` | Direct source review complete; official Athletics sources only; author self-review only | 3/3 first drafts | Offline fixture regression passed |
 | Penn State | 27 | 0 | `penn-state/` | Three complete source packages archived; preliminary independent reviews filed; final revisions required | 3/3 checked into GitHub | Pending |
-| Iowa | 18 | 0 | `iowa/` | Not started | 0/3 | Pending |
+| Iowa | 18 | 0 | `iowa/` | Kinnick Wave desktop draft and evidence package archived; independent review pending | 1/3 checked into GitHub | Pending |
 | Wisconsin | 32 | 0 | `wisconsin/` | Not started | 0/3 | Pending |
 | Clemson | 2 | 0 | `clemson/` | Not started | 0/3 | Pending |
 | Virginia Tech | 14 | 0 | `virginia-tech/` | Not started | 0/3 | Pending |
@@ -107,3 +107,8 @@ not counted until a complete article and claim-level citations are checked in.
 - All three Penn State story packages (White Out, Blue Band/Floating Lions, Nittany Lion Shrine) are now durably committed, **3/3 research packages completed**, but **0/3 independently cleared for publication**. No fixture or production record added for Penn State yet.
 - Shrine review found duplicated source links in the ledger; refine 1904 Princeton conception vs. 1907 *The Lemon* printed advocacy; confirm spelling variance for Warneke assistant. Final polishing/auditing remains open across Penn State.
 - Next desktop Copilot research: **Iowa**, one Experience at a time, starting with the Kinnick Wave. Do not merge/deploy/modify database or obtain new photographs.
+
+### Kinnick Wave archive (December 3, 2026)
+
+- Archived five unmodified desktop Copilot documents as `iowa/KINNICK_WAVE_*.md`, including the publication candidate, research dossier, ledger, self-review, and audit queue.
+- This is **1/3 Iowa research packages saved**, **0/3 independently cleared**. Remaining Iowa leads include football entrance/Swarm and Hawkeye Marching Band. No fixture, production database record, or publication change occurred.
