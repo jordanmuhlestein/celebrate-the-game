@@ -49,3 +49,11 @@
 - CI initial run: lint/types/build and no production database references in offline build passed. A new test incorrectly expected an insert method to throw; the offline client actually omits that method entirely. Corrected in commit `409f76d4ec32282b9c7f5fd7d33db3131c23705b` and rerun. CI results still pending at the moment of this record.
 - No Wave 2 production Supabase writes or schema changes; no hosted preview, live publication, images, audio, or Vercel deployment for this batch.
 - **Next gate:** green PR #42 validation, visual verification including ten school discovery lists and 30 article pages, independent final source assessment, founder release approval, and protected-branch paragraph-fix reconciliation before any SQL release.
+
+## Production release completion — December 3, 2026
+
+- **Published all 30 Wave 2 Experience articles to production**, IDs **322–351**, with three active articles for each of ten Power Four schools. No existing Experience rows modified; no image assets imported. See the [full production release and verification report](PRODUCTION_PUBLICATION_VERIFICATION_2026-12-03.md).
+- The global GitHub ruleset was **preserved**. The missing two checks were caused by path filters on existing visual/source workflows; [PR #40](https://github.com/jordanmuhlestein/celebrate-the-game/pull/40) updated the triggers, then all four checks passed and PR #40 merged normally. Vercel production deployment of `7a056f39e20f44140e5893d37c75edde65671737` is **READY**.
+- Live HTML checks: Yosef paragraph fix; Florida State Osceola, Oregon Duck and USC Spirit of Troy each return 200 with multiple paragraphs; Florida State and Oregon profile discovery lists link to all three new stories.
+- Verified database totals **138 schools, 47 covered, 91 uncovered, 227 active Experiences**. Sequence reached 351.
+- **Draft PR #42 remains unmerged**, preserving the offline preview as a research artifact; it was not used to publish production content. Any further source corrections should be tracked explicitly and applied to approved content only.
