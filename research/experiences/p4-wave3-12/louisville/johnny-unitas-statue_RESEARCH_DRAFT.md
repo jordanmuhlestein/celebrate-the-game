@@ -4,7 +4,7 @@
 
 Not every famous athlete remains close to the university where his story began. At Louisville, a bronze Johnny Unitas has looked over the football field for decades. The statue celebrates the former Cardinal quarterback, but its own journey around the stadium makes an unexpectedly good story about giving supporters a closer look at their history.
 
-Lousiville's stadium opened in 1998, and a statue of Unitas stood near the field as a recognizable landmark. The university's account says the sculpture was unveiled that September with Unitas present. A large athlete rendered in bronze can make a powerful impression from a distance, but in its original location, many ordinary fans could not get near enough for a good view.
+Louisville's stadium opened in 1998, and a statue of Unitas stood near the field as a recognizable landmark. The university's account says the sculpture was unveiled that September with Unitas present. A large athlete rendered in bronze can make a powerful impression from a distance, but in its original location, many ordinary fans could not get near enough for a good view.
 
 A stadium expansion eventually presented an opportunity. In 2017, Louisville Athletics announced that the statue would move to the Norton Terrace at the elevated south end. The expansion required a change to the end-zone layout, but the university also wanted visitors to be able to see and photograph the sculpture more easily.
 
