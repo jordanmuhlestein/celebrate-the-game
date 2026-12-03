@@ -154,3 +154,10 @@ not counted until a complete article and claim-level citations are checked in.
 - Created [21-story research-to-fixture handoff manifest](BATCH_B_FIXTURE_HANDOFF_MANIFEST_2026-12-03.json), with proposed school IDs/slugs, source manuscript paths, media-rights blocks, and publication gates.
 - Created [safe fixture implementation checklist](BATCH_B_SAFE_FIXTURE_IMPLEMENTATION_GATE_2026-12-03.md) grounded in the branch's existing `experiencePilots.ts`, `fixtures.ts`, and `scripts/test-preview-fixtures.cjs`. **Runnable Batch B fixtures not yet implemented; no Batch B build/visual testing done.**
 - Before production: check canonical IDs and schema, implement & run fixture-only tests, complete archival/final claim-level validation, founder inspect hosted or local preview, separate publish approval, photo/music rights. PR #37 stays draft and unmerged.
+
+## Production publication checkpoint — December 3, 2026
+
+- **All 21 Batch B stories inserted into production `public.experiences`** in one successful PostgreSQL transaction. Verified IDs 301–321, 3 active rows for each of the seven schools, source links, zero new images, and no overwrites of existing Experience rows. [Release audit](BATCH_B_PRODUCTION_PUBLICATION_2026-12-03.md).
+- **Important release caveat:** The public site's existing generic Experience page reads these records but currently renders full descriptions as a single continuous paragraph. A tested, two-file fix is [PR #40](https://github.com/jordanmuhlestein/celebrate-the-game/pull/40), where GitHub Actions and Vercel preview checks passed, but protected-branch merge returned **405 / 2 of 4 required status checks expected**. No bypass attempted. A live visual/HTTP check could not be completed in this environment.
+- **PR #37 remains draft and unmerged**; its full seven-school fixture implementation was not created or merged. The content publication used the existing live DB-backed rendering path rather than waiting for fixture development.
+- Further site-level formatting and original-archive validation remain follow-ups. This is a successful **content/data release**, not yet a fully verified presentation release.
