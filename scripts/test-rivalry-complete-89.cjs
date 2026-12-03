@@ -57,15 +57,18 @@ test("all twelve founding rivalry stories preserve their original shared canonic
   }
 });
 
-test("full article resolver and directory expose 89 stories, with no short-only remainder", () => {
+test("full article resolver and curated directory expose all 95 stories with no short-only remainder", () => {
   const resolver = read("lib/rivalries/fullArticles.ts");
   const library = read("app/rivalries/page.tsx");
   const articlePage = read("app/rivalries/[id]/page.tsx");
   const school = read("app/schools/[slug]/page.tsx");
   assert.match(resolver, /\.\.\.featuresShortOnly12/);
   assert.match(resolver, /\.\.\.featuresFinal36B/);
-  assert.match(library, /restoredClassics\.map/);
-  assert.match(library, /restoredClassics\.length \+ newIds\.size \+ waveFiveIds\.size \+ olderFeatures\.length/);
+  assert.match(resolver, /\.\.\.featuresCurated/);
+  assert.match(library, /allVerifiedRivalries\.filter/);
+  assert.match(library, /getFullRivalryArticle\(rivalry\.id\)/);
+  assert.match(library, /<RivalryDirectory entries=\{entries\}\/>/);
+  assert.equal(Object.keys(articles).length + Object.keys(JSON.parse(read("lib/rivalries/featuresCurated.json"))).length, 95);
   assert.doesNotMatch(library, /earlierSnapshots|additional short histories|Explore 77/);
   assert.match(articlePage, /generateStaticParams/);
   assert.match(school, /getFullRivalryArticle\(rivalry\.id\)/);

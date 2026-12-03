@@ -84,10 +84,12 @@ test("new source-linked palette values use founder-approved Army athletics color
   assert.equal(palettes.tulsa.profile.first.hex,"#003595");
 });
 test("Wave 5 discovery stays read-only and previous forty stories remain available",()=>{
-  assert.match(directory,/waveFiveRivalries\.map/);
-  assert.match(directory,/olderFeatures\.map/);
+  const interactive = read("app/rivalries/RivalryDirectory.tsx");
+  assert.match(registry,/\.\.\.waveFiveRivalries/);
+  assert.match(directory,/allVerifiedRivalries\.filter/);
   assert.match(directory,/getFullRivalryArticle/);
-  assert.match(directory,/restoredClassics\.map/);
+  assert.match(interactive,/results\.map/);
+  assert.match(interactive,/href=\{\`\/rivalries\/\$\{entry\.id\}\`\}/);
   assert.doesNotMatch(directory,/earlierSnapshots\.map/);
   assert.doesNotMatch(directory,/<Image|<img|\.insert\(|\.update\(/);
   assert.equal(JSON.parse(read("vercel.json")).git.deploymentEnabled["feature/ctg-rivalry-wave5-2026-12-01"],false);

@@ -6,6 +6,7 @@ import featuresWaveFive from "./featuresWaveFive.json";
 import featuresFinal36A from "./featuresFinal36A.json";
 import featuresFinal36B from "./featuresFinal36B.json";
 import featuresShortOnly12 from "./featuresShortOnly12.json";
+import featuresCurated from "./featuresCurated.json";
 
 export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = {
   ...featuresWaveOne,
@@ -16,6 +17,7 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36A,
   ...featuresFinal36B,
   ...featuresShortOnly12,
+  ...featuresCurated,
 };
 
 export function getFullRivalryArticle(id: string): readonly string[] | null {
