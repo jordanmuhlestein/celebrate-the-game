@@ -130,3 +130,12 @@ not counted until a complete article and claim-level citations are checked in.
 - **Disposition: 19 REVISE, 2 HOLD, 0 publication-approved**. Holds are Wisconsin Bucky Badger (1949 artist's surname conflict) and Appalachian State Yosef (misleading title, stereotype/identity context).
 - Saved seven school-level files `{school}/BATCH_B_SOURCE_AND_EDITORIAL_REVIEW_2026-12-03.md`, plus a complete 21-story matrix. These files contain material claim rechecks and specific remaining blockers; they are **not** a complete contemporary-archive review or independent-person editorial approval.
 - No publication, new media, live database write, PR merge, fixture integration or Vercel deployment authorized or performed by this review.
+
+## Batch B revisions checkpoint — December 3, 2026
+
+- **21/21 revised editorial candidate manuscripts committed**: three Penn State *post-audit* revisions plus three updated manuscripts per Iowa, Wisconsin, Clemson, Virginia Tech, Boise State and Appalachian State. Index: [21 revised stories](BATCH_B_21_STORY_REVISION_INDEX_2026-12-03.md).
+- All 21 revised article bodies were mechanically checked to remain within 300–500 words. Earlier manuscripts and source audits are preserved intact.
+- Bucky Badger’s 1949 student surname is now supported by Wisconsin university archives and alumni reporting as **Carolyn 'Connie' Conrad**, while the Wisconsin Athletics **'Conrard'** discrepancy remains documented for transparency.
+- Yosef’s historically inaccurate 'yearbook typo' headline was replaced with **'The Freshman Who Never Existed'**; its new story discusses Appalachian community pride alongside historical stereotypes.
+- Other reviews' concrete changes were addressed in tracked separate files (see revision index); unresolved archival, contemporary operational and secondary corroboration questions remain.
+- **Review status: Revisions completed, 0/21 publication-cleared.** No separate-person independent reviewer/founder approval, no fixtures, no DB writes, no Vercel deployment, no PR merge. Future status should distinguish completion of the editorial repair pass from full historical certification.
