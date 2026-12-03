@@ -123,3 +123,10 @@ not counted until a complete article and claim-level citations are checked in.
 - `iowa/KINNICK_WAVE_INDEPENDENT_REVIEW_2026-12-03.md` records the preliminary independent check of the previously supplied Wave story.
 - **Research drafts are not independently publication-cleared**. New stories have condensed working evidence sections rather than all five separate publication documents; original period archival verification and full separate independent story-level fact checks remain to do. Do not mislabel source-rich drafts as independently audited or publication-ready.
 - No preview fixture work was added for these schools. No production Supabase changes, Vercel deployment, merges, or new media rights assumed. Keep PR #37 draft.
+
+## Batch B review checkpoint — December 3, 2026
+
+- Conducted a **bounded source-reopening and editorial review** of all **21** article candidates (18 Iowa/new-school including Kinnick Wave, and 3 Penn State editorial revisions). Review scope and reviewer independence are explained in `BATCH_B_21_STORY_REVIEW_MATRIX_2026-12-03.md`.
+- **Disposition: 19 REVISE, 2 HOLD, 0 publication-approved**. Holds are Wisconsin Bucky Badger (1949 artist's surname conflict) and Appalachian State Yosef (misleading title, stereotype/identity context).
+- Saved seven school-level files `{school}/BATCH_B_SOURCE_AND_EDITORIAL_REVIEW_2026-12-03.md`, plus a complete 21-story matrix. These files contain material claim rechecks and specific remaining blockers; they are **not** a complete contemporary-archive review or independent-person editorial approval.
+- No publication, new media, live database write, PR merge, fixture integration or Vercel deployment authorized or performed by this review.
