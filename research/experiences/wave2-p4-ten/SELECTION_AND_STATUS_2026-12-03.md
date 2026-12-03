@@ -40,3 +40,12 @@
 - **10 clean founder samples** now prepared (one per school, all 300–500 words, paragraph-separated, no metadata in story body). [Founder packet](FOUNDER_APPROVAL_PACKET_AFTER_SOURCE_AUDIT_2026-12-03.md) requests editorial-direction approval and explicitly does NOT request production publication.
 - **Editorial gate:** No independent-person blind audit and no per-sentence original-document certification. Tribal perspective for FSU, Oregon Disney-related IP, remaining disputed archival origins, and current game-day schedules are flagged for publication approval.
 - **Engineering status:** No code changes, fixture edits, school image files, app preview deployments, merge, Supabase insert or public release performed in Wave 2. PR #37 stays draft. Before launch, confirm PR #40 paragraph rendering status and test live browser page/mobile card layout; no date/word-count card descriptions.
+
+## Release preparation checkpoint — December 3, 2026
+
+- Founder instructed: **“OK. Great. Move forward.”** Proceeded with release preparation and safe preview, not unconditional production publication.
+- **30/30 release-staging article records** created as ten school-scoped JSON files under `release-staging/`. All were mechanically validated: three per school, 30 distinct slugs, HTTPS sources, 303–437 story words, 3+ paragraph boundaries, clean human-centered teasers, no image assets, and **publication_status=blocked**.
+- [Draft PR #42](https://github.com/jordanmuhlestein/celebrate-the-game/pull/42) contains all 30 **offline/read-only preview fixtures**, the standalone long-form paragraph rendering patch (from tested PR #40), and fixture QA tests. Its dedicated branch disables automatic Vercel deployment and is **not** merged.
+- CI initial run: lint/types/build and no production database references in offline build passed. A new test incorrectly expected an insert method to throw; the offline client actually omits that method entirely. Corrected in commit `409f76d4ec32282b9c7f5fd7d33db3131c23705b` and rerun. CI results still pending at the moment of this record.
+- No Wave 2 production Supabase writes or schema changes; no hosted preview, live publication, images, audio, or Vercel deployment for this batch.
+- **Next gate:** green PR #42 validation, visual verification including ten school discovery lists and 30 article pages, independent final source assessment, founder release approval, and protected-branch paragraph-fix reconciliation before any SQL release.
