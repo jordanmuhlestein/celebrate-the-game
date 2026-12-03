@@ -1,0 +1,17 @@
+# Syracuse University | Independent editorial audit
+
+**Reviewed** · November 30, 2026. Separate reviewer, packet at `1c24b3211b0aaf396c135ca730559feab7a58ebb`. Pass for research handoff with original petition and numerical Athletics palette held. Source IDs refer to the dossier.
+
+| Claim | Status | Evidence reopened and scope |
+|---|---|---|
+| New Student Convocation explains the Class of 1890 petition for orange. | Verified as modern university teaching | S2’s “Orange” section credits members of the Class of 1890 with petitioning and gives the year of adoption. A fresh text index returned this exact section. The session held no original petition sheet or minutes. |
+| Earlier pink and pea green, a rose tint with azure/blue, and orange adopted in 1890. | Qualified | S1, S2 and S3 match the principal sequence. S3 more precisely distinguishes rose tint and azure from later plain pink and blue. S4 tells that intermediate shift in its orientation retrospective. Draft’s broad “a rose color with blue” accommodates the two labels without forcing a specific shade chronology. |
+| The Aug. 5, 1966 orientation issue introduced first-year readers to the orange beanie and retold the old colors story. | Verified through indexed original-page text | S4, page C-1. The nearly 60 MB PDF exceeds direct web-rendering limits. A source-specific indexed search and reopened transcript directly returned the section that says beanie wear distinguishes freshmen and uses the orange of the beanie to tell the 1872-to-1890 history. It documents storytelling and the beanie in 1966. It remains retrospective evidence for the adoption. |
+| Syracuse Athletics announced in May 2004 that Orange replaced Orangemen and Orangewomen. | Verified | S5 is the dated contemporary announcement and explicitly states the uniform athletics nickname change. S4’s sports pages already used “Orange” and “Orangemen” before the 2004 announcement; the latter formalized the shared name. |
+| The 2004 identity announcement applied to all 21 Athletics teams and specified a brighter orange and dark blue accent. | Verified as plans announced | S5 names all 21 teams and says the new palette would use a brighter orange compared with the prior version and dark blue as accent. It gives no digital swatch at that point. |
+| Syracuse Orange #F76900, design blue #000E54, and orange historically as the sole school color. | Verified within cited scope | S6 “University Color Palette” gives the two hex values. S1–S3 explain the institution’s official historical orange. S5’s design discussion establishes historical Athletics use of blue. No current department-specific hex table was inspected. |
+| First collegiate use of a single color, precise adoption mechanics or a compulsory 1966 tradition across all students. | Unsupported or inaccessible at claimed scope | S1–S4 make variants of the uniqueness claim. Cross-school verification is absent and the draft omits it. The period excerpt has enough specificity for its own description of freshman wear without imposing a present-day universal practice. |
+
+**Editorial disposition** · No factual rewrite needed. In the dossier, preserve the verified 1966 page locator, add the direct-render limit and describe the evidence as readable via source-specific indexing. The draft’s quiet distinction between a formal nickname change and earlier historical uses of Orange is correct.
+
+**Gate** · Proceed. The orientation publication gives the story a dated student voice and supplies evidence about how a color was taught across generations.

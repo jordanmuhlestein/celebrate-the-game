@@ -57,10 +57,7 @@ export default async function SchoolColorHistoryPage({
 
   const colorPresentation = getSchoolColorPresentation(slug, school);
   const storyPalette = colorPresentation.story;
-  const primaryColor = storyPalette.first.hex;
-  const secondaryColor = storyPalette.second.hex;
-  const primaryName = storyPalette.first.name;
-  const secondaryName = storyPalette.second.name;
+  const displayedColors = [storyPalette.first, storyPalette.second, ...(storyPalette.additionalColors ?? [])];
   const royalFeature = story.royalFeature;
   const relatedStories = (story.relatedSchoolSlugs ?? [])
     .map(getSchoolColorStory)
@@ -88,24 +85,25 @@ export default async function SchoolColorHistoryPage({
           </header>
 
           <figure className={styles.colorFigure}>
-            <div className={styles.colorPair} aria-hidden="true">
-              <div
-                className={styles.colorRegion}
-                style={{
-                  backgroundColor: primaryColor || "var(--warm-ivory)",
-                }}
-              />
-              <div
-                className={styles.colorRegion}
-                style={{
-                  backgroundColor: secondaryColor || "var(--warm-ivory)",
-                }}
-              />
+            <div
+              className={styles.colorPair}
+              aria-hidden="true"
+              style={{ gridTemplateColumns: `repeat(${displayedColors.length}, minmax(0, 1fr))` }}
+            >
+              {displayedColors.map((color) => (
+                <div
+                  className={styles.colorRegion}
+                  key={color.name}
+                  style={{ backgroundColor: color.hex || "var(--warm-ivory)" }}
+                />
+              ))}
             </div>
             <figcaption>
-              <div className={styles.colorLabels}>
-                <span>{primaryName}</span>
-                <span>{secondaryName}</span>
+              <div
+                className={styles.colorLabels}
+                style={{ gridTemplateColumns: `repeat(${displayedColors.length}, minmax(0, 1fr))` }}
+              >
+                {displayedColors.map((color) => <span key={color.name}>{color.name}</span>)}
               </div>
               <div className={styles.paletteContext}>
               <p className={styles.paletteContextTitle}>{storyPalette.context}</p>
@@ -113,44 +111,54 @@ export default async function SchoolColorHistoryPage({
                 {storyPalette.explanation}{" "}
                 {storyPalette.source && (
                   <a href={storyPalette.source.href} className={styles.paletteSource}>
-                    Official color reference
+                    {storyPalette.source.label ?? "Official color reference"}
                   </a>
                 )}
+                {storyPalette.supportingSources?.map((source) => (
+                  <a key={source.href} href={source.href} className={styles.paletteSource}>
+                    {source.title}
+                  </a>
+                ))}
               </p>
               </div>
             </figcaption>
           </figure>
 
-          <ol
-            className={styles.moments}
-            aria-label={`Selected moments in ${school.SchoolName} color history`}
-          >
-            {story.milestones.map((moment) => (
-              <li className={styles.moment} key={moment.date}>
-                <span className={styles.momentDate}>{moment.date}</span>
-                <p className={styles.momentLabel}>{moment.label}</p>
-              </li>
-            ))}
-          </ol>
+          {story.milestones.length > 0 && (
+            <ol
+              className={styles.moments}
+              aria-label={`Selected moments in ${school.SchoolName} color history`}
+            >
+              {story.milestones.map((moment) => (
+                <li className={styles.moment} key={moment.date}>
+                  <span className={styles.momentDate}>{moment.date}</span>
+                  <p className={styles.momentLabel}>{moment.label}</p>
+                </li>
+              ))}
+            </ol>
+          )}
 
           <div className={styles.story}>
             {story.sections.map((section) => (
               <div key={section.id}>
                 <section
                   className={styles.storySection}
-                  aria-labelledby={`${section.id}-title`}
+                  aria-labelledby={section.title ? `${section.id}-title` : undefined}
+                  aria-label={!section.title ? story.title : undefined}
                   id={section.id}
                 >
                   {section.marker && (
                     <p className={styles.sectionMarker}>{section.marker}</p>
                   )}
                   <div className={styles.sectionContent}>
-                    <h2
-                      className={styles.sectionTitle}
-                      id={`${section.id}-title`}
-                    >
-                      {section.title}
-                    </h2>
+                    {section.title && (
+                      <h2
+                        className={styles.sectionTitle}
+                        id={`${section.id}-title`}
+                      >
+                        {section.title}
+                      </h2>
+                    )}
                     <div className={styles.storyBody}>
                       {section.paragraphs.map((paragraph, index) => (
                         <p key={`${section.id}-paragraph-${index}`}>

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
-import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
+import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
 import { getPilotRivalriesForSchool, externalRivalrySchools, pilotSchools } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import SchoolColorsSection from "./SchoolColorsSection";
@@ -76,15 +76,15 @@ export default async function SchoolPage({
           slug,
           name: pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug,
           externalUrl: externalRivalrySchools[slug]?.url,
-          color: palette.verification === "institutional-source" ? palette.first.hex : null,
+          color: isReviewedColorSelection(palette) ? palette.first.hex : null,
         };
       }),
-      sourceSchoolColor: profilePalette.verification === "institutional-source" ? firstColor : null,
-      sourceColorName: profilePalette.verification === "institutional-source" ? profilePalette.first.name : null,
-      opponentSchoolColor: opponentPalette.verification === "institutional-source"
+      sourceSchoolColor: isReviewedColorSelection(profilePalette) ? firstColor : null,
+      sourceColorName: isReviewedColorSelection(profilePalette) ? profilePalette.first.name : null,
+      opponentSchoolColor: isReviewedColorSelection(opponentPalette)
         ? opponentPalette.first.hex
         : null,
-      opponentColorName: opponentPalette.verification === "institutional-source"
+      opponentColorName: isReviewedColorSelection(opponentPalette)
         ? opponentPalette.first.name
         : null,
       paragraphs: rivalry.paragraphs,
@@ -171,9 +171,18 @@ export default async function SchoolPage({
                   {profilePalette.second.name}
                 </span>
               )}
+              {profilePalette.additionalColors?.map((color) => color.hex && (
+                <span className={styles.paletteChip} key={color.name}>
+                  <span className={styles.paletteSwatch} style={{ backgroundColor: color.hex }} aria-hidden="true" />
+                  {color.name}
+                </span>
+              ))}
             </div>
-            {profilePalette.verification !== "institutional-source" && (
+            {profilePalette.verification === "site-record-unverified" && (
               <p className={styles.paletteReview}>School-color source verification is in progress.</p>
+            )}
+            {profilePalette.verification === "founder-approved-secondary-source" && (
+              <p className={styles.paletteReview}>Army athletics colors use a founder-approved secondary reference; no official digital standard is claimed.</p>
             )}
           </div>
           {snapshot.length > 0 && (

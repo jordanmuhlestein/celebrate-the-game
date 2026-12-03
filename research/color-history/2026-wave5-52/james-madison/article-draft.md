@@ -1,0 +1,11 @@
+# One color from each society
+
+At the new school for women in Harrisonburg, Virginia, two literary societies chose colors. The Lee Society took gray and gold. The Lanier Society took violet and white. The university’s [first-fifty-years timeline](https://www.lib.jmu.edu/wp-content/uploads/2018/07/Timeline1st50yrsnonScript.pdf#page=25) describes them as the students’ first organizations, formed early in the school’s first year. When the school needed a pair of its own in 1909, it took one from each society, as [James Madison University’s centennial history](https://www.jmu.edu/centennialcelebration/purple_gold.shtml) tells it. The school wore Lanier’s violet with Lee’s gold.
+
+If you had to find cloth for the next pennant, there was a wrinkle. The university says that purple was easier to obtain for pennants and other decorations. In time it took violet’s place. It makes for a refreshingly ordinary turn in a story about a school’s identity. Two societies helped choose a pair, and someone had to find the materials to keep making it.
+
+The students soon made something else that would outlast their first year. The [1910 *Schoolma’am*](https://commons.lib.jmu.edu/allyearbooks/4/), now digitized by the university library, preserves the first installment of a yearbook with a name fit for a school training teachers. The [centennial timeline](https://www.jmu.edu/centennialcelebration/_files/timeline1st-50yrs.pdf#page=26) describes the color decision in that opening year. The yearbook and timeline preserve different parts of the story. Together they make it easier to picture a small institution whose students were inventing the things later classes would inherit.
+
+Today, if a visitor wants to join in, purple is easy to come by. JMU’s [international student guide](https://www.jmu.edu/global/isss/_files/guidebook.pdf#page=8) describes the campus custom of wearing it on Fridays. The university’s [brand guide](https://www.jmu.edu/identity/our-style/color.shtml) gives purple and gold named digital swatches. A student opening a laptop to design a poster can reach for them without spending the afternoon looking for the right cloth.
+
+The Friday custom takes only a shirt. The original choice required reaching into two different societies. James Madison’s colors started with the idea that each had something worth carrying into the rest of the school.

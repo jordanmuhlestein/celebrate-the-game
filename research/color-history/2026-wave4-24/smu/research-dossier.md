@@ -1,0 +1,17 @@
+# Southern Methodist University | Dallas
+
+## Evidence ledger
+
+- Bridwell Library, Kate Warnick papers, box 573A. [S.M.U. Cheer Book, 1915–16](https://digitalcollections.smu.edu/digital/collection/perkins/id/17). Inspected six digitized spreads. [Exhibition](https://bridwell.omeka.net/exhibits/show/smucentennial/cheer) dates production to late September or early October 1915. Red cover with three players, ball and Year One lettering. The printed schedule starts October 9 at Fort Worth against TCU. It records plans, not results. [Cover](https://digitalcollections.smu.edu/digital/collection/perkins/id/11) · [Schedule](https://digitalcollections.smu.edu/digital/collection/perkins/id/12)
+- Pages 2–3 explicitly count three sets of rahs and give the choreography for the March Slogan. Pages 4–5 move from yells into songs. Page 6 sets school lyrics naming blue and crimson to a railroad tune. Facing page 7 uses red and blue for the flag and teams. Page 8 ends the lyrics. Evidence of contemporary wording and print, without establishing a vote or actual crowd performance. [Pp. 2–3](https://digitalcollections.smu.edu/digital/collection/perkins/id/13) · [Pp. 6–7](https://digitalcollections.smu.edu/digital/collection/perkins/id/15)
+- April 21, 2024 [Hyer Society luncheon program](https://www.smu.edu/-/media/site/provost/saes/academic-enrichment/honorsandscholars/scholarsden/hyer/2024/2024-hyer-society-ceremony-program-draft.pdf), p. 1 biography credits founding president Hyer with choosing Harvard crimson and Yale blue. No recorded vote or date. The undated [regalia registry](https://intercollegiate-registry.org/southern-methodist-university/) instead credits students in 1915 and football success without a primary adoption citation. Seek trustee, student council and Hyer papers before treating either as a documented decision.
+- [SMU admissions, spirit and traditions](https://www.smu.edu/admission/experience/spirit-traditions), undated, school-colors question uses Pony Battle Cry. No claim that this song was printed in the early booklet.
+- [ACC history](https://theacc.com/sports/2026/1/30/GEN_0130265701.aspx) identifies SMU’s 2024 admission. Conference provenance only.
+
+## Scope-specific specifications
+
+[University Brand Center](https://www.smu.edu/brand/color-palette), undated, first two primary blocks. Blue #354CA1, RGB 53/76/161, PMS 286. Red #CC0035, RGB 204/0/53, PMS 186. Secondary yellow, teal, salmon, black. [Athletics licensing](https://smumustangs.com/sports/2016/6/8/ot-smu-licensing-html), official colors table, and [August 2025 updated licensing sheet](https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/smumustangs.com/documents/2025/8/24/SMU_Art_Sheet_2025_Update.pdf), p. 1, give red #D70000, RGB 215/0/0, Pantone 186 C and blue #0033A1, RGB 0/51/161, Pantone 286 C. Primary CMYK red 0/100/85/3 and blue 100/65/0/3 match across guides. White secondary and black tertiary for licensed marks. The [earlier sheet](https://smumustangs.com/documents/download/2025/5/2/SMUArtSheet.pdf), top red panel inspected enlarged, lists historical digital red #A80000. Updated sheet resolves apparent discrepancy. No digital value assigned to early fabric or ink; first uniform appearance unresolved.
+
+## Visual lead
+
+Cheer book cover or pp. 6–7. The [catalog](https://digitalcollections.smu.edu/digital/api/singleitem/collection/perkins/id/17) requests Bridwell Special Collections credit and directs high-resolution inquiries to bridsc@smu.edu. No clearance inferred; link only. No images supplied.

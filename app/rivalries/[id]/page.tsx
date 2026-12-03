@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
+import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
 import { readableTextOn } from "@/lib/schoolCardTheme";
 import { fullRivalryArticles, getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { allVerifiedRivalries, pilotSchools, externalRivalrySchools } from "@/lib/rivalries/verifiedPilots";
@@ -32,7 +32,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
 
   const schools = rivalry.schools.map((slug) => {
     const palette = getSchoolColorPresentation(slug, {}).profile;
-    const hex = palette.verification === "institutional-source" ? palette.first.hex : null;
+    const hex = isReviewedColorSelection(palette) ? palette.first.hex : null;
     const background = hex ?? "#234448";
     return {
       slug,

@@ -43,13 +43,14 @@ test("every story is accessible from either university via one canonical article
   assert.match(article, /rivalry\.sources\.map/);
 });
 
-test("verified colors are retained and Army maintains a neutral fallback", () => {
+test("verified color palettes include founder-approved secondary Army athletics colors", () => {
   assert.equal(colors.tulsa.profile.first.hex, "#003595");
   assert.equal(colors.tulsa.profile.second.hex, "#D0B787");
   assert.equal(colors.troy.profile.first.hex, "#910039");
   assert.equal(colors.troy.profile.second.hex, "#000000");
-  assert.equal(colors.army, undefined);
-  assert.match(article, /palette\.verification === "institutional-source"/);
+  assert.deepEqual([colors.army.profile.first.hex, colors.army.profile.second.hex], ["#000000", "#D4BF91"]);
+  assert.equal(colors.army.profile.additionalColors[0].hex, "#B2B4B3");
+  assert.match(article, /isReviewedColorSelection\(palette\)/);
   const vercel = JSON.parse(read("vercel.json"));
   assert.equal(vercel.git.deploymentEnabled["feature/ctg-rivalries-waves1-3-articles-readonly-2026-12-01"], false);
 });

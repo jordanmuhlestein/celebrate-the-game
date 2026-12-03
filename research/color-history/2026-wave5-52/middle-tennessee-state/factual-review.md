@@ -1,0 +1,3 @@
+# Factual source recheck — Middle Tennessee State University
+
+Independent-review correction implemented and rechecked December 2, 2026. MTSU Athletics says the 1912 committee consisted of two faculty members, Jeanette Moore King and Tommie Reynolds, and student leader Q.M. Smith. Its traditions page supports the timing, selection, rationale and student clothing context. The revision removes an unsupported inference that the school opened without colors and treats the “Red Raiders” anecdote as Sarver’s recollection. Original appointment records remain unlocated; do not project today’s “royal blue” shade backward.

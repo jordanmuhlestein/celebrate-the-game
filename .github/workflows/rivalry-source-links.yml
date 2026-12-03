@@ -5,6 +5,7 @@ on:
     branches: [main, "fix/ctg-published-rivalries-audit-2026-12-01", "feature/ctg-rivalries-all-138-integration-2026-12-01"]
     paths:
       - 'lib/rivalries/**'
+      - 'lib/verifiedSchoolColorPalettes.json'
       - 'research/rivalries/short-only-12/**'
       - 'scripts/audit-rivalry-sources.mjs'
       - '.github/workflows/rivalry-source-links.yml'
@@ -26,7 +27,7 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: '22'
-      - name: Check institutional source links without modifying any site data
+      - name: Check rivalry and school-color source links without modifying site data
         run: node scripts/audit-rivalry-sources.mjs
       - name: Summarize exceptions for manual review
         if: always()

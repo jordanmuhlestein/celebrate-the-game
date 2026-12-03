@@ -15,11 +15,8 @@ export default function SchoolColorsSection({
   palette,
   storyTeaser,
 }: SchoolColorsSectionProps) {
-  const primary = palette.first.hex ?? "";
-  const secondary = palette.second.hex ?? "";
-  const hasColorValues = Boolean(primary || secondary);
-  const primaryName = palette.first.name;
-  const secondaryName = palette.second.name;
+  const displayedColors = [palette.first, palette.second, ...(palette.additionalColors ?? [])];
+  const hasColorValues = displayedColors.some((color) => Boolean(color.hex));
   const teaserIntroduction = storyTeaser?.introduction.trim();
 
   return (
@@ -34,36 +31,34 @@ export default function SchoolColorsSection({
 
       {hasColorValues ? (
         <>
-          <div className={styles.colorShowcase} aria-hidden="true">
-            <div
-              className={styles.colorRegion}
-              style={{
-                backgroundColor: primary || "var(--ctg-warm-ivory)",
-              }}
-            />
-            <div
-              className={styles.colorRegion}
-              style={{
-                backgroundColor: secondary || "var(--ctg-warm-ivory)",
-              }}
-            />
+          <div
+            className={styles.colorShowcase}
+            aria-hidden="true"
+            style={{ gridTemplateColumns: `repeat(${displayedColors.length}, minmax(0, 1fr))` }}
+          >
+            {displayedColors.map((color) => (
+              <div
+                className={styles.colorRegion}
+                key={color.name}
+                style={{ backgroundColor: color.hex || "var(--ctg-warm-ivory)" }}
+              />
+            ))}
           </div>
 
-          <div className={styles.colorNames}>
-            <div
-              className={styles.colorNameItem}
-              role="group"
-              aria-label={`First displayed school color: ${primaryName}`}
-            >
-              <p className={styles.colorName}>{primaryName}</p>
-            </div>
-            <div
-              className={styles.colorNameItem}
-              role="group"
-              aria-label={`Second displayed school color: ${secondaryName}`}
-            >
-              <p className={styles.colorName}>{secondaryName}</p>
-            </div>
+          <div
+            className={styles.colorNames}
+            style={{ gridTemplateColumns: `repeat(${displayedColors.length}, minmax(0, 1fr))` }}
+          >
+            {displayedColors.map((color, index) => (
+              <div
+                className={styles.colorNameItem}
+                role="group"
+                aria-label={`Color ${index + 1}: ${color.name}`}
+                key={color.name}
+              >
+                <p className={styles.colorName}>{color.name}</p>
+              </div>
+            ))}
           </div>
 
           <div className={styles.paletteContext}>
@@ -72,9 +67,14 @@ export default function SchoolColorsSection({
               {palette.explanation}{" "}
               {palette.source && (
                 <a href={palette.source.href} className={styles.paletteSource}>
-                  Official color reference
+                  {palette.source.label ?? "Official color reference"}
                 </a>
               )}
+              {palette.supportingSources?.map((source) => (
+                <a key={source.href} href={source.href} className={styles.paletteSource}>
+                  {source.title}
+                </a>
+              ))}
             </p>
           </div>
 

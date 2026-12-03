@@ -88,7 +88,9 @@ test("all 14 added university palettes have sources and Troy is no longer on col
   assert.equal(palettes.troy.profile.source.href,
     "https://www.troy.edu/about-us/offices-departments/office-marketing-communication/all-ways-real-always-troy.html");
   assert.doesNotMatch(colorPresentation, /COLOR_REVIEW_HOLDS = \[[^\]]*"troy"/);
-  assert.match(colorPresentation, /COLOR_REVIEW_HOLDS = \["army"\]/);
+  assert.doesNotMatch(colorPresentation, /COLOR_REVIEW_HOLDS = \[[^\]]*"army"/);
+  assert.match(palettes.army.profile.context, /founder-approved secondary reference/);
+  assert.equal(palettes.army.profile.source.authority, "secondary");
 });
 
 test("do not push research into Supabase or permit auto-deployment of the feature branch", () => {

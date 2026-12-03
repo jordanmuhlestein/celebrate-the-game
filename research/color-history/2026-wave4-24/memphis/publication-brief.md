@@ -1,0 +1,3 @@
+# Memphis | Publication brief
+
+Open with the missing practice-game score, then give Whitehaven its place as the first recorded opponent from another school. Distinguish that early game from later intercollegiate play; follow the normal school’s founders’ colors into the second yearbook. End with the coach and manager. A visiting family gets to remember people who organized women’s basketball before college schedules reflected their work. Target 300–500 words. The Civil War account belongs to the school’s transmitted tradition, not to an invented student speaker. Do not colorize the team picture or merge early teams’ rosters.

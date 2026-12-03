@@ -1,0 +1,11 @@
+# The Kent State laundry story
+
+Kent State Athletics tells a story about a batch of basketball uniforms that went to the laundry in one set of colors and came back in another. Its [traditions page](https://kentstatesports.com/sports/2022/8/3/kent-state-traditions) calls it a legend. Orange turned to gold, the story goes, and the players and students liked the result. If a team had to be surprised by what came out of the wash, there are worse surprises.
+
+Even Kent State’s own accounts disagree about what went in. A [university magazine quiz](https://www.kent.edu/magazine/recap-so-you-think-you-know-kent-state) says orange and blue. An [earlier centennial account](https://www-s3-live.kent.edu/s3fs-root/s3fs-public/file/2009-02_KentStateMagazine_0.pdf#page=18) names orange and purple. Neither tells us which specific uniform a student could take out of a box to settle the question. What the accounts remember in common is that the colors that stayed were blue and gold.
+
+The nickname had a separate decision behind it. Athletics describes a contest in the late 1920s that led to Golden Flashes. Hurricane and warrior names were among the other possibilities, as was a reference to the silver foxes the school had used for an earlier team name. Anyone who has tried to name a new club knows how much can fit into a short list of suggestions.
+
+For a reader who wants to chase the story beyond the retellings, the [university’s archives](https://www.kent.edu/alumni-and-giving/kent-state-memories-and-spirit) point to issues of the student newspaper dating to 1926 and editions of the *Chestnut Burr* yearbook going back to 1914. Those are places to look for evidence of when students began describing particular uniforms as blue and gold.
+
+The school’s [brand guide](https://www.kent.edu/brand/swatches) now gives exact values to anyone making the next sign or graphic. [Kent State dates blue and gold’s official adoption to 1925](https://www.kent.edu/today/news/100-years-ago-kent-state-happy-anniversary-rock), after the earlier orange-and-blue period. That date gives the present pair a firmer timeline than the laundry legend can provide. Kent State has kept both pieces of its history in circulation.

@@ -12,20 +12,28 @@ export type ColorSource = {
   title: string;
   href: string;
   checkedOn: string;
+  label?: string;
+  authority?: "institutional" | "secondary";
 };
 export type ColorSelection = {
   context: string;
   first: DisplayColor;
   second: DisplayColor;
+  additionalColors?: DisplayColor[];
   explanation: string;
   source: ColorSource | null;
-  verification: "institutional-source" | "site-record-unverified";
+  supportingSources?: { title: string; href: string }[];
+  verification:
+    | "institutional-source"
+    | "founder-approved-secondary-source"
+    | "site-record-unverified";
 };
 
 type VerifiedSelection = Omit<ColorSelection, "verification"> & {
   source: ColorSource;
   first: { name: string; hex: string };
   second: { name: string; hex: string };
+  additionalColors?: { name: string; hex: string }[];
 };
 type ReviewedSchool = {
   profile: VerifiedSelection;
@@ -35,7 +43,7 @@ type ReviewedSchool = {
 // Clear label/value conflicts whose current exact digital swatches are still
 // being verified. Avoid presenting obviously reversed imports as school colors.
 // Remove a slug only after it has a documented registry entry.
-export const COLOR_REVIEW_HOLDS = ["army"] as const;
+export const COLOR_REVIEW_HOLDS = [] as const;
 const colorReviewHoldSlugs = new Set<string>(COLOR_REVIEW_HOLDS);
 
 function pendingVerification(): ColorSelection {
@@ -51,7 +59,7 @@ function pendingVerification(): ColorSelection {
 }
 
 // A single source of truth for both the profile and the article display.
-const reviewed: Record<string, ReviewedSchool> = verifiedPalettes;
+const reviewed = verifiedPalettes as unknown as Record<string, ReviewedSchool>;
 
 export type StoredSchoolColors = {
   PrimaryColor?: string | null;
@@ -71,8 +79,22 @@ function asSelection(value: VerifiedSelection): ColorSelection {
     ...value,
     first: { ...value.first, hex: validColorHex(value.first.hex) },
     second: { ...value.second, hex: validColorHex(value.second.hex) },
-    verification: "institutional-source",
+    additionalColors: value.additionalColors?.map((color) => ({
+      ...color,
+      hex: validColorHex(color.hex),
+    })),
+    verification:
+      value.source.authority === "secondary"
+        ? "founder-approved-secondary-source"
+        : "institutional-source",
   };
+}
+
+export function isReviewedColorSelection(selection: ColorSelection): boolean {
+  return (
+    selection.verification === "institutional-source" ||
+    selection.verification === "founder-approved-secondary-source"
+  );
 }
 
 function fromStoredRecord(stored: StoredSchoolColors): ColorSelection {

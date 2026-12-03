@@ -50,7 +50,7 @@ const originalErrors = {
 };
 const badRecord = {PrimaryColor:'#FFCC00',SecondaryColor:'#000000',SchoolColors:'Black and Gold'};
 
-test('25 new sourced profiles replace bad or ambiguous data with reviewed names and exact values',()=>{
+test('previously sourced profiles replace bad or ambiguous data with reviewed names and exact values',()=>{
   assert.equal(Object.keys(originalErrors).length,25);
   assert.ok(Object.keys(registry).length >= 36, "Previous reviewed palette coverage must remain");
   for (const [slug,expected] of Object.entries(originalErrors)) {
@@ -71,8 +71,18 @@ test('sourced Utah athletic colors and BYU/ASU/Arizona profile colors remain acc
   assert.deepEqual([utah.story.first.hex,utah.story.second.hex],['#BE0000','#FFFFFF']);
 });
 
-test('known unresolved reversed label/hex records are withheld rather than misrepresented',()=>{
-  assert.deepEqual([...COLOR_REVIEW_HOLDS].sort(),['army']);
+test('Army uses the founder-approved secondary athletics palette with provenance disclosed',()=>{
+  assert.deepEqual([...COLOR_REVIEW_HOLDS],[]);
+  const colors = getSchoolColorPresentation('army',badRecord);
+  assert.deepEqual([colors.profile.first.name,colors.profile.first.hex,colors.profile.second.name,colors.profile.second.hex],['Army Black','#000000','Army Gold','#D4BF91']);
+  assert.deepEqual(colors.profile.additionalColors,[{name:'Army Gray',hex:'#B2B4B3'}]);
+  assert.match(colors.profile.explanation,/nonofficial secondary source/i);
+  assert.equal(colors.profile.verification,'founder-approved-secondary-source');
+  assert.equal(colors.profile.source?.href,'https://usteamcolors.com/army-west-point-colors/');
+  assert.equal(colors.profile.source?.label,'Secondary reference (not official)');
+});
+
+test('any future explicitly held palette stays withheld rather than misrepresented',()=>{
   for (const slug of COLOR_REVIEW_HOLDS) {
     const colors = getSchoolColorPresentation(slug,badRecord);
     assert.equal(colors.profile.first.hex,null,slug);
