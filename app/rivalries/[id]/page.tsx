@@ -77,7 +77,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
           </a>
         ) : (
           <Link key={school.slug} href={"/schools/" + school.slug}
-            className={styles.schoolPanel} style={{ backgroundColor: school.background, color: school.foreground }}>
+            className={styles.schoolPanel} style={{ backgroundColor: school.background, color: school.foreground, ["--rivalry-secondary" as string]: school.secondary }}>
             <span className={styles.panelLabel}>{school.name}</span>
             <span className={styles.panelHint}>Explore this school</span>
           </Link>
