@@ -1,6 +1,6 @@
 # Rowdy the Roadrunner: San Antonio's Mascot Election
 
-**School ID:** 87. **Proposed slug:** utsa-rowdy-roadrunner. **Word count:** 296. **Status:** Draft requiring editorial audit before release.
+**School ID:** 87. **Proposed slug:** utsa-rowdy-roadrunner. **Word count:** 314. **Status:** Draft requiring editorial audit before release.
 
 ## Original article
 
@@ -14,7 +14,7 @@ UTSA's official mascot biography is intentionally fantastical. It jokingly credi
 
 For families discovering UTSA, this is an easy place to begin. Younger children may simply enjoy a goofy blue-and-orange bird. Older visitors can learn that student decisions, even contentious ones, can shape a university's identity for decades.
 
-The roadrunner also connects the university to the landscape outside its classrooms. Mascots often work best when they tell visitors something about the place as well as the team.
+The roadrunner also connects the university to the landscape outside its classrooms. That makes Rowdy a reminder of San Antonio's setting, not just a character designed for a stadium. Mascots often work best when they tell visitors something about the place as well as the team.
 
 If you attend a Roadrunners game, look for Rowdy and remember those students from 1977. They couldn't have known every cheer or football game that would follow. They were simply choosing a mascot, and their choice became a familiar friend to generations of fans.
 
