@@ -15,6 +15,21 @@ for (const file of files) {
     sources.get(url).add(file);
   }
 }
+// School-color palette sources are part of the same source-link diagnostic.
+// This keeps Army's founder-approved secondary source visible alongside the
+// institutional school-color references without implying equal authority.
+const colorPalettes = JSON.parse(readFileSync("lib/verifiedSchoolColorPalettes.json", "utf8"));
+for (const [slug, contexts] of Object.entries(colorPalettes)) {
+  for (const [kind, palette] of Object.entries(contexts)) {
+    const references = [palette.source, ...(palette.supportingSources ?? [])].filter(Boolean);
+    for (const reference of references) {
+      const url = reference.href;
+      if (!url.startsWith("https://")) throw new Error("Unexpected source URL in " + slug + "/" + kind);
+      if (!sources.has(url)) sources.set(url, new Set());
+      sources.get(url).add("lib/verifiedSchoolColorPalettes.json:" + slug + "/" + kind);
+    }
+  }
+}
 // Include founder-review candidates in the diagnostic without publishing them.
 // These Markdown source URLs are not part of the live full-article registry.
 const reviewDir = "research/rivalries/short-only-12/features";
