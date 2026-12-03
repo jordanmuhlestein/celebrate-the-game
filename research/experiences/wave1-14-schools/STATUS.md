@@ -25,13 +25,13 @@ This index tracks the private research and fixture-only review work on
 | Tennessee | 62 | 0 | `tennessee/` | Source review complete; author self-review only | 3/3 first drafts | Fixture preview and regression checks passed |
 | Texas | 63 | 0 | `texas/` | Source review complete; author self-review only; archival follow-up remains | 3/3 first drafts | Offline fixture regression passed |
 | Vanderbilt | 65 | 0 | `vanderbilt/` | Direct source review complete; official Athletics sources only; author self-review only | 3/3 first drafts | Offline fixture regression passed |
-| Penn State | 27 | 0 | `penn-state/` | Three complete source packages archived; preliminary independent reviews filed; final revisions required | 3/3 checked into GitHub | Pending |
-| Iowa | 18 | 0 | `iowa/` | Kinnick Wave desktop draft and evidence package archived; independent review pending | 1/3 checked into GitHub | Pending |
-| Wisconsin | 32 | 0 | `wisconsin/` | Not started | 0/3 | Pending |
-| Clemson | 2 | 0 | `clemson/` | Not started | 0/3 | Pending |
-| Virginia Tech | 14 | 0 | `virginia-tech/` | Not started | 0/3 | Pending |
-| Boise State | 111 | 0 | `boise-state/` | Not started | 0/3 | Pending |
-| Appalachian State | 122 | 0 | `appalachian-state/` | Not started | 0/3 | Pending |
+| Penn State | 27 | 0 | `penn-state/` | 3/3 source packages preserved; 3 further editorial revisions committed; final independent clearance pending | 3/3 + revised drafts | Pending |
+| Iowa | 18 | 0 | `iowa/` | Kinnick Wave preserved and preliminarily reviewed; Swarm and Hawkeye Marching Band original drafts added | 3/3 research drafts | Pending |
+| Wisconsin | 32 | 0 | `wisconsin/` | 3 original drafts with working source ledgers and audit queues; final verification pending | 3/3 research drafts | Pending |
+| Clemson | 2 | 0 | `clemson/` | 3 original drafts with working source ledgers and audit queues; final verification pending | 3/3 research drafts | Pending |
+| Virginia Tech | 14 | 0 | `virginia-tech/` | 3 original drafts with working source ledgers and audit queues; final verification pending | 3/3 research drafts | Pending |
+| Boise State | 111 | 0 | `boise-state/` | 3 original drafts with working source ledgers and audit queues; final verification pending | 3/3 research drafts | Pending |
+| Appalachian State | 122 | 0 | `appalachian-state/` | 3 original drafts with working source ledgers and audit queues; final verification pending | 3/3 research drafts | Pending |
 | BYU | 37 | 6 | `byu/` | Inventory complete; source review pending | 0/3 | Pending |
 | Auburn | 52 | 6 | `auburn/` | Inventory complete; source review pending | 0/3 | Pending |
 | Colorado | 39 | 6 | `colorado/` | Inventory complete; source review pending | 0/3 | Pending |
@@ -112,3 +112,14 @@ not counted until a complete article and claim-level citations are checked in.
 
 - Archived five unmodified desktop Copilot documents as `iowa/KINNICK_WAVE_*.md`, including the publication candidate, research dossier, ledger, self-review, and audit queue.
 - This is **1/3 Iowa research packages saved**, **0/3 independently cleared**. Remaining Iowa leads include football entrance/Swarm and Hawkeye Marching Band. No fixture, production database record, or publication change occurred.
+
+## Batch B checkpoint — December 3, 2026
+
+**Research manuscript milestone achieved for all seven selected schools** (Penn State revisions plus Iowa, Wisconsin, Clemson, Virginia Tech, Boise State and Appalachian State).
+
+- **17 new original 300–500-word manuscripts** committed in `{school}/{STORY}_RESEARCH_AND_CANDIDATE.md`: Iowa 2; Wisconsin, Clemson, Virginia Tech, Boise State and Appalachian State 3 each. Existing Kinnick Wave draft completes Iowa's three.
+- **3 revised Penn State manuscripts** committed in `penn-state/*_EDITORIAL_REVISION_2026-12-03.md`; original drafts, source packs and reviews preserved.
+- `BATCH_B_RESEARCH_INDEX_2026-12-03.md` is the index, source status and audit queue for the batch.
+- `iowa/KINNICK_WAVE_INDEPENDENT_REVIEW_2026-12-03.md` records the preliminary independent check of the previously supplied Wave story.
+- **Research drafts are not independently publication-cleared**. New stories have condensed working evidence sections rather than all five separate publication documents; original period archival verification and full separate independent story-level fact checks remain to do. Do not mislabel source-rich drafts as independently audited or publication-ready.
+- No preview fixture work was added for these schools. No production Supabase changes, Vercel deployment, merges, or new media rights assumed. Keep PR #37 draft.
