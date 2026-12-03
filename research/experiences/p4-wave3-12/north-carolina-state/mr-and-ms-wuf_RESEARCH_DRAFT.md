@@ -2,7 +2,7 @@
 
 **Research draft; NOT publication approved.** December 3, 2026. Article 388 words.
 
-Two college mascots getting married sounds like a scene somebody invented for a cartoon. At NC State, it actually happened. Mr. and Ms. Wuf, the two costumed wolves who cheer for the Wolfpack, were united during a basketball pregame ceremony at Reynolds Coliseum in 1981. The officiant was the Wake Forest Demon Deacon, a visitor from another North Carolina school. College sports can be wonderfully strange.
+Two college mascots getting married sounds like a scene somebody invented for a cartoon. At NC State, it actually happened. Mr. and Ms. Wuf, the two costumed wolves who cheer for the Wolfpack, were united during halftime of a basketball game at Reynolds Coliseum in 1981. The officiant was the Wake Forest Demon Deacon, a visitor from another North Carolina school. College sports can be wonderfully strange.
 
 The wedding did not create the wolf mascot from scratch. NC State's historical account says students had worn wolf costumes at sporting events during the 1950s and 1960s. When the university expanded women's athletics in 1975, a female wolf character joined the cheerleading tradition. A few years later, somebody recognized that a pair of wolves ought to have names and perhaps a story of their own.
 
@@ -10,7 +10,7 @@ The Mr. Wuf name came from an actual student performer's imagination. Scott Jose
 
 That account is an irresistible glimpse of what mascot work looked like before elaborate professionally manufactured costumes became common. A student's mother helped create the look; the university supplied some pieces; the performer supplied the enthusiasm. No marketing department could have predicted that a family sewing project would become part of the school's folklore.
 
-The 1981 wedding took place before a game against Wake Forest, with the rival school's own mascot conducting the ceremony at midcourt. It is one of the nicest possible reminders that opponents can help make one another's traditions more memorable. The Demon Deacon was not there to spoil the occasion.
+The 1981 wedding took place at halftime against Wake Forest, with the rival school's own mascot conducting the ceremony at midcourt. It is one of the nicest possible reminders that opponents can help make one another's traditions more memorable. The Demon Deacon was not there to spoil the occasion.
 
 Later generations of students have worn the costumes and continued the wolves' public roles. Mr. and Ms. Wuf appear with the team at sporting events and other university gatherings. Their performances can be spirited without the characters ever needing to speak.
 
