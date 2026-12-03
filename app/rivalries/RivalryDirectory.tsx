@@ -8,7 +8,7 @@ export type DirectoryEntry = {
   id: string;
   title: string;
   sport: string;
-  schools: { slug: string; name: string; shortName: string; primary: string; secondary: string; searchTerms: readonly string[] }[];
+  schools: { slug: string; name: string; shortName: string; primary: string; secondary: string; ink: string; searchTerms: readonly string[] }[];
   searchTerms: readonly string[];
   nameNote?: string;
   featured: boolean;
@@ -24,7 +24,7 @@ const matches = (search: string, entry: DirectoryEntry) => {
   return words.every((word) => haystack.includes(word));
 };
 const teamStyle = (school: DirectoryEntry["schools"][number]): CSSProperties & { "--stripe-color": string } => ({
-  backgroundColor: school.primary, "--stripe-color": school.secondary,
+  backgroundColor: school.primary, color: school.ink, "--stripe-color": school.secondary,
 });
 export default function RivalryDirectory({ entries }: DirectoryProps) {
   const [search, setSearch] = useState("");
