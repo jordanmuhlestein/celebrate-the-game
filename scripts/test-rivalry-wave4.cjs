@@ -102,12 +102,15 @@ test("a beautiful accessible shared story directory lists every feature with zer
   const directory = read("app/rivalries/page.tsx");
   const css = read("app/rivalries/page.module.css");
   assert.match(registry, /\.\.\.waveFourRivalries/);
-  assert.match(directory, /olderFeatures\.map/);
-  assert.match(directory, /restoredClassics\.map/);
+  const interactive = read("app/rivalries/RivalryDirectory.tsx");
+  assert.match(directory, /allVerifiedRivalries\.filter/);
+  assert.match(directory, /<RivalryDirectory entries=\{entries\}\/>/);
+  assert.match(interactive, /featured\.map/);
+  assert.match(interactive, /results\.map/);
   assert.doesNotMatch(directory, /earlierSnapshots\.map/);
   assert.match(directory, /getFullRivalryArticle/);
   assert.match(directory, /readableTextOn/);
-  assert.match(directory, /href=\{"\/rivalries\/" \+ rivalry\.id\}/);
+  assert.match(interactive, /href=\{\`\/rivalries\/\$\{entry\.id\}\`\}/);
   assert.match(directory, /href="\/schools"/);
   assert.match(css, /@media\(max-width:670px\)/);
   assert.match(css, /prefers-reduced-motion/);
