@@ -81,7 +81,7 @@ jobs:
           # The curated collection replaces the earlier research-wave heading.
           # Assert real content, the selected feature count, and the searchable directory.
           curl --silent --show-error --fail http://127.0.0.1:3000/rivalries > /tmp/ctg-rivalry-index.html
-          for heading in "40 Featured Rivalries" "Explore All Rivalries" "The Milk Can" "Farmageddon" "Red River Shootout"; do
+          for heading in "Featured Rivalries" "Explore All Rivalries" "The Milk Can" "Farmageddon" "Red River Shootout"; do
             if ! grep -Fq "$heading" /tmp/ctg-rivalry-index.html; then
               echo "Curated Rivalries page missing: $heading" >&2
               exit 1

@@ -63,9 +63,9 @@ export const rivalryNameNotes: Readonly<Record<string, RivalryNameNote>> = {
       "Golden Hat",
       "Governor's Cup"
     ],
-    "history": "Previously called the Red River Shootout; renamed the Red River Rivalry in 2005, Red River Showdown in 2014, and restored to Red River Rivalry in 2023.",
+    "history": "The Texas–Oklahoma game was long called the Red River Shootout. Its official name became Red River Rivalry in 2005, Red River Showdown in 2014, and Red River Rivalry again in 2023.",
     "source": "https://texaslonghorns.com/news/2023/7/17/football-learfield-unveils-new-name-of-tradition-rich-cotton-bowl-meeting-between-oklahoma-and-texas",
-    "label": "Also known as: Red River Shootout"
+    "label": "Former names: Red River Shootout (until 2005); Red River Showdown (2014–2022)"
   },
   "oregon-state-rivalry": {
     "displayTitle": "Oregon–Oregon State",
@@ -74,9 +74,9 @@ export const rivalryNameNotes: Readonly<Record<string, RivalryNameNote>> = {
       "Oregon Civil War",
       "Oregon State Civil War"
     ],
-    "history": "Oregon and Oregon State jointly discontinued the 'Civil War' name for their athletic contests in June 2020. We preserve it here as a historical search term, not the current title.",
+    "history": "The Oregon–Oregon State series was once called the Civil War. Both universities discontinued that name for their athletics contests on June 26, 2020; the rivalry itself continues.",
     "source": "https://goducks.com/news/2020/6/26/general-uo-osu-series-no-longer-to-reference-civil-war",
-    "label": "Formerly called: Civil War"
+    "label": "Formerly: Civil War (through June 2020)"
   },
   "missouri-kansas": {
     "displayTitle": "Border Showdown",
@@ -85,9 +85,9 @@ export const rivalryNameNotes: Readonly<Record<string, RivalryNameNote>> = {
       "Kansas Missouri Border War",
       "Border Showdown Reunited"
     ],
-    "history": "Kansas and Missouri formally changed the all-sports name from 'Border War' to 'Border Showdown' in October 2004. The earlier name remains recognizable and searchable; the rivalry also has a difficult border-history context.",
+    "history": "The Kansas–Missouri athletic rivalry was formerly known as the Border War. The universities adopted the Border Showdown name on October 4, 2004.",
     "source": "https://mutigers.com/news/2004/10/04/mizzou-kansas-rivalry-to-take-on-new-name",
-    "label": "Historically called: Border War"
+    "label": "Formerly: Border War (renamed October 2004)"
   },
   "florida-georgia": {
     "displayTitle": "Florida–Georgia",
@@ -98,9 +98,9 @@ export const rivalryNameNotes: Readonly<Record<string, RivalryNameNote>> = {
       "Florida Georgia Cocktail Party",
       "Outdoor Cocktail Party"
     ],
-    "history": "The Jacksonville matchup has long carried the unofficial nickname 'World's Largest Outdoor Cocktail Party.' The universities asked broadcasters to stop promoting that name in 2006; CTG preserves it as a historic fan term without presenting it as the official current name.",
+    "history": "The Florida–Georgia game was long nicknamed the World's Largest Outdoor Cocktail Party. In 2006, the universities asked broadcasters to stop using that nickname; it had not been a formal game title.",
     "source": "https://www.washingtonpost.com/archive/sports/2006/05/17/florida-and-georgia-no-more-outdoor-cocktail-party/62c0f90e-62f0-43d5-9ff7-0701b0585b63/",
-    "label": "Longtime nickname: World's Largest Outdoor Cocktail Party"
+    "label": "Historic nickname: World's Largest Outdoor Cocktail Party (official promotion ended 2006)"
   },
   "clean-old-fashioned-hate": {
     "displayTitle": "Clean, Old-Fashioned Hate",

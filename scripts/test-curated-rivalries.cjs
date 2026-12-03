@@ -52,10 +52,45 @@ test("school-colored cards use primary plus vertically striped verified secondar
  assert.match(index,/profile\.second\.hex/);
  assert.match(directory,/--stripe-color/);
  assert.match(css,/\.featuredTeam::before/);
- assert.match(css,/width:9px/);
+ assert.match(css,/width:18px/);
+ assert.match(css,/left:14px/);
+ assert.match(css,/right:14px/);
  assert.doesNotMatch(css,/\.featuredTeam::before[^}]*skew\(/);
 });
 test("research branch has automated deployments disabled", () => {
  const v=JSON.parse(read("vercel.json"));
  assert.equal(v.git.deploymentEnabled["feature/ctg-rivalries-curated40-2026-12-03"],false);
+ assert.equal(v.git.deploymentEnabled["feature/ctg-rivalries-card-polish-names-2026-12-03"],false);
+});
+
+test("featured title is unnumbered, centered and visually uniform without legacy-name badges", () => {
+ assert.match(directory, /<h2 id="featured-heading">Featured Rivalries<\/h2>/);
+ assert.doesNotMatch(directory, /40 Featured Rivalries|styles\.alternateName/);
+ assert.match(css, /\.featuredBody\{[^}]*align-items:center;[^}]*text-align:center;/);
+ assert.match(css, /\.featuredBody h3\{[^}]*justify-content:center;[^}]*text-align:center;/);
+ assert.match(css, /\.featuredLink\{[^}]*margin-top:auto;/);
+ assert.match(css, /\.featuredGrid\{[^}]*display:grid;/);
+});
+test("renamed rivalries include dates in their headers, article text, and sources", () => {
+ const article = read("app/rivalries/[id]/page.tsx");
+ const articleCSS = read("app/rivalries/[id]/page.module.css");
+ assert.match(article,/nameNote\?\.label/);
+ assert.match(article,/nameNote\?\.history/);
+ assert.match(articleCSS,/width:24px/);
+ assert.match(articleCSS,/right:18px/);
+ for(const [id,oldName,year,file] of [
+  ["red-river-rivalry","Red River Shootout","2005","lib/rivalries/featuresWaveFour.json"],
+  ["oregon-state-rivalry","Civil War","2020","lib/rivalries/featuresWaveOne.json"],
+  ["missouri-kansas","Border War","2004","lib/rivalries/featuresFinal36B.json"],
+  ["florida-georgia","World's Largest Outdoor Cocktail Party","2006","lib/rivalries/featuresCurated.json"],
+ ]) {
+  const n=legacy[id];
+  assert.ok(n.label?.includes(oldName), id+" header label");
+  assert.ok(n.label?.includes(year), id+" header year");
+  assert.ok(n.history?.includes(year), id+" sourced context year");
+  const full=JSON.parse(read(file))[id].join(" ");
+  assert.ok(full.includes(oldName), id+" article historic name");
+  assert.ok(full.includes(year), id+" article year");
+  assert.ok(full.trim().split(/\s+/).length >= 300, id+" article length");
+ }
 });

@@ -65,15 +65,14 @@
 .featuredCard:hover{transform:translateY(-3px);box-shadow:0 12px 24px #173d2523}
 .featuredTeams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-height:76px}
 .featuredThree{grid-template-columns:repeat(3,minmax(0,1fr))}
-.featuredTeam{position:relative;min-width:0;display:flex;align-items:center;justify-content:center;padding:14px 13px;isolation:isolate}
+.featuredTeam{position:relative;min-width:0;display:flex;align-items:center;justify-content:center;padding:14px 36px;isolation:isolate}
 .featuredTeam span{position:relative;z-index:1;display:block;font:700 clamp(.82rem,1.15vw,1rem)/1.25 Georgia,serif;text-align:center;text-wrap:balance;overflow-wrap:anywhere}
-.featuredTeam::before{content:"";position:absolute;top:0;bottom:0;left:7px;width:9px;background:var(--stripe-color);z-index:0}
-.featuredTeam.lastTeam::before{left:auto;right:7px}
+.featuredTeam::before{content:"";position:absolute;top:0;bottom:0;left:14px;width:18px;background:var(--stripe-color);z-index:0}
+.featuredTeam.lastTeam::before{left:auto;right:14px}
 .featuredTeam+.featuredTeam{border-left:2px solid #fffdf8}
-.featuredBody{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:16px 18px 18px;gap:8px}
-.featuredBody h3{font:700 clamp(1.14rem,1.65vw,1.52rem)/1.22 Georgia,serif;margin:0;color:#1e402e}
-.alternateName{background:#edf0e6;border-radius:7px;padding:5px 9px;font-size:.77rem;line-height:1.45;color:#3b5847;margin:0;overflow-wrap:anywhere}
-.featuredLink{color:#23623a;margin-top:auto;font-weight:750;font-size:.83rem;text-decoration:underline;text-decoration-color:#91aa90;text-underline-offset:5px}
+.featuredBody{display:flex;flex:1;flex-direction:column;align-items:center;text-align:center;padding:18px 18px 20px;gap:10px;min-height:124px}
+.featuredBody h3{display:flex;align-items:center;justify-content:center;min-height:2.6em;width:100%;font:700 clamp(1.14rem,1.65vw,1.52rem)/1.22 Georgia,serif;margin:0;color:#1e402e;text-align:center;text-wrap:balance}
+.featuredLink{color:#23623a;align-self:center;margin-top:auto;font-weight:750;font-size:.83rem;text-decoration:underline;text-decoration-color:#91aa90;text-underline-offset:5px}
 .searchControls{display:grid;grid-template-columns:minmax(0,1fr) 160px;column-gap:14px;row-gap:7px;margin:27px 0 10px;align-items:end}
 .searchLabel,.sportLabel{font-weight:750;color:#2e513b;font-size:.85rem}
 .searchInput,.sportSelect{display:block;width:100%;min-height:50px;padding:12px 14px;border:1.5px solid #abbca6;background:#fffefa;border-radius:10px;color:#193c2d;font:inherit;font-size:.93rem}

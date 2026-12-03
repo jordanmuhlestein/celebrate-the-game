@@ -43,10 +43,10 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
         <div className={styles.sectionHead}>
           <div>
             <p className={styles.kicker}>A celebrated collection, not a ranking</p>
-            <h2 id="featured-heading">40 Featured Rivalries</h2>
+            <h2 id="featured-heading">Featured Rivalries</h2>
             <p className={styles.sectionDescription}>From century-old traditions to unforgettable trophy games, these matchups help us appreciate both sides of college football.</p>
           </div>
-          <span className={styles.edition}>40 SHARED STORIES</span>
+          <span className={styles.edition}>STORIES WORTH SHARING</span>
         </div>
         <div className={styles.featuredGrid}>
           {featured.map((entry) => (
@@ -60,7 +60,6 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
               </div>
               <div className={styles.featuredBody}>
                 <h3>{entry.title}</h3>
-                {entry.nameNote && <p className={styles.alternateName}>{entry.nameNote}</p>}
                 <span className={styles.featuredLink}>Discover the story <span aria-hidden="true">→</span></span>
               </div>
             </Link>

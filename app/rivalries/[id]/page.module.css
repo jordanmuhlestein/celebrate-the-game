@@ -40,7 +40,8 @@
 
 /* Both institutional colors shown without logos; historic names are informative, not endorsements. */
 .schoolPanel{position:relative;isolation:isolate}
-.schoolPanel::before{content:"";position:absolute;inset:0 auto 0 9px;width:12px;background:var(--rivalry-secondary);z-index:0}
-.schoolPanel:last-child::before{left:auto;right:9px}
+.schoolPanel::before{content:"";position:absolute;inset:0 auto 0 18px;width:24px;background:var(--rivalry-secondary);z-index:0}
+.schoolPanel:last-child::before{left:auto;right:18px}
 .schoolPanel>*{position:relative;z-index:1}
 .historicalName{display:inline-block;background:#e7ebdf;border-radius:7px;padding:8px 12px;color:#345643;font-size:.89rem;font-weight:700;margin:17px 0 0}
+@media (max-width: 600px) { .schoolPanel { padding-inline: 44px; min-height: 160px; } .panelLabel { font-size: .92rem; } }
