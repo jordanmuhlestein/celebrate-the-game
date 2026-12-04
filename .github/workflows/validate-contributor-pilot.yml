@@ -50,3 +50,35 @@ jobs:
         working-directory: contributor-pilot
       - name: Verify pilot server security boundaries
         run: node --test scripts/test-phase2-pilot-boundaries.cjs
+
+  main-site:
+    name: Verify main CTG app remains isolated
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CTG_PREVIEW_FIXTURES: "1"
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Node.js 22
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install main site dependencies
+        run: npm ci
+      - name: Lint main site
+        run: npm run lint
+      - name: Generate main site types
+        run: npx next typegen
+      - name: Type-check main site
+        run: npx tsc --noEmit
+      - name: Run regression tests
+        run: node --test scripts/test-*.cjs
+      - name: Verify fixture-only main site build
+        run: npm run build
+      - name: Inspect fixture isolation
+        run: node scripts/check-fixture-build.mjs
