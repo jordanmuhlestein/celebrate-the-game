@@ -8,7 +8,7 @@ type SendParams = { subject: string; text: string; idempotencyKey: string };
 export function mailIsConfigured(env: NodeJS.ProcessEnv = process.env) {
   return env.CTG_EDITOR_NOTIFICATIONS_ENABLED === "1" &&
     env.VERCEL_ENV === "production" &&
-    Boolean(env.CTG_EDITOR_RESEND_API_KEY?.startsWith("re_")) &&
+    Boolean((env.CTG_EDITOR_RESEND_API_KEY || env.RESEND_API_KEY)?.startsWith("re_")) &&
     Boolean(env.CTG_EDITOR_EMAIL_TO && FROM_DOMAIN.test(env.CTG_EDITOR_EMAIL_TO)) &&
     Boolean(env.CTG_EDITOR_EMAIL_FROM && FROM_DOMAIN.test(env.CTG_EDITOR_EMAIL_FROM));
 }
@@ -22,7 +22,7 @@ export async function sendEditorialEmail({ subject, text, idempotencyKey }: Send
       method: "POST",
       signal: controller.signal,
       headers: {
-        Authorization: `Bearer ${process.env.CTG_EDITOR_RESEND_API_KEY}`,
+        Authorization: `Bearer ${(process.env.CTG_EDITOR_RESEND_API_KEY || process.env.RESEND_API_KEY)}`,
         "Content-Type": "application/json",
         "Idempotency-Key": idempotencyKey,
       },
