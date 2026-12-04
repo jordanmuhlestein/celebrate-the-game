@@ -7,18 +7,18 @@ return <main className={styles.page}>
  <header className={styles.aboutIntro}><div className={styles.shell}><div className={styles.aboutGrid}>
    <div><p className={styles.eyebrow}>Our story & our promise</p>
     <h1 className={styles.headline} style={{textAlign:"left",fontSize:"clamp(2.8rem,5vw,4.7rem)"}}>Every school has a story. Every fan belongs.</h1>
-    <p className={styles.aboutLead}>There's something wonderful about being a college sports fan. The traditions. The rivalries. The marching bands. The colors. The people who fill stadiums and arenas, generation after generation, because they love being part of something special.</p></div>
+    <p className={styles.aboutLead}>There&apos;s something wonderful about being a college sports fan. The traditions. The rivalries. The marching bands. The colors. The people who fill stadiums and arenas, generation after generation, because they love being part of something special.</p></div>
    <div className={styles.aboutArt} aria-hidden="true"><span>Cheer. Respect. Celebrate.</span></div>
  </div></div></header>
  <section className={styles.section}><div className={styles.shell}><div className={styles.aboutProse}>
   <p>I grew up surrounded by that love of college sports. My parents taught me to appreciate the stories behind the teams and, even more importantly, to respect the people wearing the other colors.</p>
   <p>Those lessons stayed with me.</p>
   <p>I created Celebrate The Game to help fans discover and appreciate the remarkable traditions, histories, cultures, and experiences that make every university special.</p>
-  <p>Come here to celebrate your own school. Discover a rivalry. Learn about a tradition you've never experienced. Find a place you'd love to visit. Maybe learn something wonderful about a team you've cheered against your entire life.</p>
-  <p>And bring your family. There's plenty to discover together.</p>
+  <p>Come here to celebrate your own school. Discover a rivalry. Learn about a tradition you&apos;ve never experienced. Find a place you&apos;d love to visit. Maybe learn something wonderful about a team you&apos;ve cheered against your entire life.</p>
+  <p>And bring your family. There&apos;s plenty to discover together.</p>
   <p><strong>This is a place for everyone who loves college sports—and everyone who might discover that they do.</strong></p>
-  <Link className={styles.storyLink} href="/about/founders-story"><p className={styles.eyebrow}>A note from the founder</p><h2>There's More to Love Than the Final Score</h2><p>My love of college sports began with my parents, grew through experiences at Duke, BYU, and Ohio State, and eventually became a dream of helping people enjoy the game together.</p><p>I'd love to share that story with you.</p><span>Read my story ↗</span></Link>
+  <Link className={styles.storyLink} href="/about/founders-story"><p className={styles.eyebrow}>A note from the founder</p><h2>There&apos;s More to Love Than the Final Score</h2><p>My love of college sports began with my parents, grew through experiences at Duke, BYU, and Ohio State, and eventually became a dream of helping people enjoy the game together.</p><p>I&apos;d love to share that story with you.</p><span>Read my story ↗</span></Link>
  </div></div></section>
- <section className={styles.invitation}><h2>Cheer for your team. Respect your opponent. Celebrate the game.</h2><p>You're welcome here. Start with the school you love, then discover something wonderful about another.</p><Link href="/schools">Explore the schools ↗</Link></section>
+ <section className={styles.invitation}><h2>Cheer for your team. Respect your opponent. Celebrate the game.</h2><p>You&apos;re welcome here. Start with the school you love, then discover something wonderful about another.</p><Link href="/schools">Explore the schools ↗</Link></section>
  </main>
 }

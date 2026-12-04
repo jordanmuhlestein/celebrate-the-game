@@ -22,7 +22,7 @@ export default async function ExperiencesPage(){
   <header className={styles.aboutIntro}><div className={styles.shell}>
    <p className={styles.eyebrow}>Your collegiate field guide</p>
    <h1 className={styles.sectionHeading} style={{maxWidth:730,fontSize:"clamp(2.8rem,5vw,4.8rem)"}}>Step into a tradition.</h1>
-   <p className={styles.intro}>From the first notes of a marching band to the favorite snack shared with family, every campus has moments worth experiencing. Wherever you are, you're invited.</p>
+   <p className={styles.intro}>From the first notes of a marching band to the favorite snack shared with family, every campus has moments worth experiencing. Wherever you are, you&apos;re invited.</p>
    <Link className={styles.backLink} href="/schools">Explore traditions by school ↗</Link>
   </div></header>
   <section className={styles.section}><div className={styles.shell}>

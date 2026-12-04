@@ -17,8 +17,9 @@ async function findSchools():Promise<SchoolChoice[]>{
     return (data??[]).map(s=>({slug:s.SchoolSlug,name:s.SchoolName,nickname:s.Nickname??"",aliases:(s.school_aliases??[]).map(a=>a.alias)}));
   }catch(error){console.error("Homepage schools unavailable",error);return [];}
 }
+async function getDailyIndex():Promise<number>{return Math.floor(Date.now()/86400000)}
 export default async function HomePage(){
- const schools=await findSchools();
+ const [schools, dayIndex]=await Promise.all([findSchools(),getDailyIndex()]);
  return <main className={styles.page}>
   <header className={styles.hero}>
    <div className={styles.shell}>
@@ -48,7 +49,7 @@ export default async function HomePage(){
   </div></section>
   <section className={styles.section+" "+styles.sectionAlt} aria-label="Daily editorial discoveries"><div className={styles.shell}>
     <p className={styles.eyebrow}>Today’s collegiate field guide</p><h2 className={styles.sectionHeading}>Something wonderful to discover.</h2><p className={styles.intro}>A new lead story each day, and a little more to explore whenever curiosity strikes.</p>
-    <DailySpotlight dayIndex={Math.floor(Date.now()/86400000)}/>
+    <DailySpotlight dayIndex={dayIndex}/>
   </div></section>
   <section className={styles.invitation}><p className={styles.eyebrow}>You belong here</p><h2>More joy. More discovery. More respect.</h2><p>Celebrate your school. Learn about your rivals. Make memories with the people you love. There’s room for all of us in this wonderful world of college sports.</p><Link href="/about">Get to know our story ↗</Link></section>
  </main>
