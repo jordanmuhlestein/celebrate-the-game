@@ -30,7 +30,7 @@ export default function ModerationPilot() {
         <span className={styles.eyebrow}>CTG · PRIVATE WORKFLOW CONCEPT</span>
         <h1>Contributor <em>Review</em></h1>
         <p>A quiet, focused weekly workspace for reviewing the best stories our community shares.</p>
-        <p className={styles.motto}>Protect editorial quality. Protect the founder's time.</p>
+        <p className={styles.motto}>Protect editorial quality. Protect the founder&apos;s time.</p>
       </header>
       <div className={styles.previewNotice} role="status">
         <strong>Synthetic preview — not a secure editor login.</strong> The three entries below are fictional. Decisions are only held in this browser session and are never published or stored. This route returns 404 outside read-only fixture mode.
