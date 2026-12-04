@@ -6,6 +6,7 @@ on:
       - main
       - feature/ctg-contributor-portal-private-pilot-2026-12-03
       - feature/ctg-contributor-portal-phase2-2026-12-03
+      - release/ctg-editor-protected-2026-12-04
     paths:
       - "contributor-pilot/**"
       - "supabase/migrations/**"
