@@ -144,6 +144,25 @@ create trigger ctg_reviews_append_only
   before update or delete on ctg_contributions.editorial_reviews
   for each row execute function ctg_contributions.reject_evidence_mutation();
 
+-- Reject a rights review referring to an asset of another submission.
+-- This guards against accidental cross-submission approval association.
+create or replace function ctg_contributions.guard_review_asset()
+returns trigger language plpgsql security invoker set search_path = '' as $
+begin
+  if new.asset_id is not null and not exists (
+    select 1 from ctg_contributions.submission_assets a
+    where a.id = new.asset_id and a.submission_id = new.submission_id
+  ) then
+    raise exception 'The reviewed asset does not belong to this submission';
+  end if;
+  return new;
+end;
+$;
+drop trigger if exists ctg_review_asset_integrity on ctg_contributions.editorial_reviews;
+create trigger ctg_review_asset_integrity
+  before insert on ctg_contributions.editorial_reviews
+  for each row execute function ctg_contributions.guard_review_asset();
+
 -- Defense in depth. Production publication MUST also be performed by a
 -- server-authorized human reviewer in a separate reviewed application service.
 create or replace function ctg_contributions.guard_publication()
