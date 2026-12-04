@@ -56,7 +56,7 @@ export default function EditorDashboard(){
  useEffect(()=>{
    if(!token)return;
    let active=true;
-   void fetchQueue(token).catch(e=>{if(active)setMessage(e instanceof Error?e.message:"Unable to load queue.");});
+   queueMicrotask(()=>{void fetchQueue(token).catch(e=>{if(active)setMessage(e instanceof Error?e.message:"Unable to load queue.");});});
    return ()=>{active=false;};
  },[token,fetchQueue]);
 
