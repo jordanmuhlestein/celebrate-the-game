@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { supabase } from "@/lib/supabase";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
+import ConferencePilotPage from "./ConferencePilotPage";
+import { getConferencePilot } from "@/lib/conferences/pilotMemberships";
 
 export default async function ConferencePage({
   params,
@@ -9,6 +10,12 @@ export default async function ConferencePage({
 }) {
 const { slug } = await params;
 
+const pilot = getConferencePilot(slug);
+if (pilot) {
+  return <ConferencePilotPage conference={pilot} />;
+}
+
+const { supabase } = await import("@/lib/supabase");
 const { data } = await supabase
   .from("conferences")
   .select("*")
