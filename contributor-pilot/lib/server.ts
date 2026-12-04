@@ -12,13 +12,21 @@ export class PublicError extends Error {
 }
 export function assertPilotEnabled() {
   const p=process.env;
+  const publicIntakeOnly=p.CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY==="1";
+  const expires=p.CTG_CONTRIBUTOR_INVITE_EXPIRES_AT;
+  if(publicIntakeOnly && (p.VERCEL_ENV!=="preview" ||
+     p.CTG_CONTRIBUTOR_PHOTOS_ENABLED==="1" ||
+     p.NEXT_PUBLIC_CTG_PILOT_PHOTOS==="1" ||
+     !expires || !Number.isFinite(Date.parse(expires)) || Date.now()>=Date.parse(expires))){
+    throw new PublicError(503,"The invited contributor pilot is not currently accepting submissions.");
+  }
   if (p.CTG_CONTRIBUTOR_PILOT_ENABLED !== "1" ||
       p.CTG_CONTRIBUTOR_TARGET !== "development" ||
       p.NEXT_PUBLIC_CTG_DEV_SUPABASE_URL !== DEV_URL ||
       p.VERCEL_ENV === "production" ||
       p.CTG_PREVIEW_FIXTURES === "1" || p.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1" ||
       !p.CTG_CONTRIBUTOR_DEV_SERVICE_ROLE_KEY ||
-      !p.NEXT_PUBLIC_CTG_DEV_SUPABASE_ANON_KEY) {
+      (!publicIntakeOnly && !p.NEXT_PUBLIC_CTG_DEV_SUPABASE_ANON_KEY)) {
     throw new PublicError(503,"The private contributor pilot is not configured.");
   }
 }
@@ -29,6 +37,7 @@ export function serviceClient():SupabaseClient {
   });
 }
 export function publicClient():SupabaseClient {
+  if(process.env.CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY==="1")throw new PublicError(404,"Not found.");
   assertPilotEnabled();
   return createClient(DEV_URL,process.env.NEXT_PUBLIC_CTG_DEV_SUPABASE_ANON_KEY!,{
     auth:{persistSession:false,autoRefreshToken:false},
@@ -45,6 +54,11 @@ export function assertSameOrigin(req:NextRequest){
   }
 }
 export function verifyInvite(code:string){
+  if(process.env.CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY==="1"){
+    const expires=process.env.CTG_CONTRIBUTOR_INVITE_EXPIRES_AT;
+    if(!expires || !Number.isFinite(Date.parse(expires)) || Date.now()>=Date.parse(expires))
+      throw new PublicError(403,"This pilot invitation has expired.");
+  }
   const expected=process.env.CTG_CONTRIBUTOR_INVITE_SHA256;
   if(!expected || !/^[a-f0-9]{64}$/.test(expected) ||
     typeof code!=="string" || code.length<20 || code.length>120) {
@@ -71,6 +85,7 @@ export function visitorDigest(req:NextRequest){
   return createHmac("sha256",salt).update(ip).digest("hex");
 }
 export async function requireFounder(req:NextRequest){
+  if(process.env.CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY==="1")throw new PublicError(404,"Not found.");
   assertPilotEnabled();
   const token=req.headers.get("authorization")?.match(/^Bearer ([A-Za-z0-9_.\-]+)$/)?.[1];
   if(!token)throw new PublicError(401,"Google sign-in is required.");

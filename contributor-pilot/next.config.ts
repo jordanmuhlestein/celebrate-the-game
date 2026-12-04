@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 if (process.env.VERCEL_ENV === "production") {
   throw new Error("The isolated CTG contributor pilot may never deploy as Vercel Production.");
 }
+if (process.env.CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY === "1" &&
+    (process.env.VERCEL_ENV !== "preview" || process.env.CTG_CONTRIBUTOR_PHOTOS_ENABLED === "1")) {
+  throw new Error("The public invitation surface must be a photo-disabled Vercel Preview only.");
+}
 if (process.env.CTG_PREVIEW_FIXTURES === "1" ||
     process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1") {
   throw new Error("Writable contributor pilot may not run in the legacy read-only fixture build.");

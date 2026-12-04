@@ -5,6 +5,7 @@ import { requireFounder,assertSameOrigin,serviceClient,PublicError,
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
 export async function GET(req:NextRequest){
+  if(process.env.CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY==="1")return Response.json({error:"Not found."},{status:404,headers:noStore});
   try{
     const editor=await requireFounder(req);
     const {data,error}=await serviceClient().rpc("ctg_pilot_editor_queue",{p_limit:70});
@@ -14,6 +15,7 @@ export async function GET(req:NextRequest){
   }catch(e){return responseError(e);}
 }
 export async function POST(req:NextRequest){
+  if(process.env.CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY==="1")return Response.json({error:"Not found."},{status:404,headers:noStore});
   try{
     assertSameOrigin(req);
     const editor=await requireFounder(req);

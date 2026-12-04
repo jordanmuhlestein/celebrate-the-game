@@ -39,6 +39,7 @@ export async function POST(req:NextRequest){
     let rightsHolder:string|undefined;
     let creditPref:string|undefined;
     if(hasPhoto){
+      if(process.env.CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY==="1")throw new PublicError(403,"Photograph submissions are not available in this invited pilot.");
       if(process.env.CTG_CONTRIBUTOR_PHOTOS_ENABLED!=="1"){
         throw new PublicError(403,"Photo uploads remain closed pending photo-license approval.");
       }
