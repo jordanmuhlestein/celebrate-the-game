@@ -43,7 +43,7 @@ export default async function HomePage(){
     <div className={styles.doorGrid}>
       <Link href="/schools" className={styles.door}><span className={styles.doorIcon} aria-hidden="true">⌕</span><h3>Find your school</h3><p>Get to know your own colors, history, traditions, and the community behind them.</p><span>Explore schools ↗</span></Link>
       <Link href="/rivalries" className={styles.door}><span className={styles.doorIcon} aria-hidden="true">⚑</span><h3>Explore a rivalry</h3><p>Great rivals make great stories. Discover both sides of college sports’ greatest matchups.</p><span>Explore rivalries ↗</span></Link>
-      <Link href="/schools" className={styles.door}><span className={styles.doorIcon} aria-hidden="true">✦</span><h3>Experience a tradition</h3><p>From unforgettable entrances to favorite game-day treats, virtually step into the experience.</p><span>Discover traditions ↗</span></Link>
+      <Link href="/experiences" className={styles.door}><span className={styles.doorIcon} aria-hidden="true">✦</span><h3>Experience a tradition</h3><p>From unforgettable entrances to favorite game-day treats, virtually step into the experience.</p><span>Discover traditions ↗</span></Link>
     </div>
   </div></section>
   <section className={styles.section+" "+styles.sectionAlt} aria-label="Daily editorial discoveries"><div className={styles.shell}>
