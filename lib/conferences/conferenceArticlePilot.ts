@@ -1,7 +1,8 @@
 import type { ConferenceArticle } from "./conferenceArticles";
 import { conferenceArticleExtensions } from "./conferenceArticleExtensions";
 
-export const conferenceArticlePilot: Record<string, ConferenceArticle[]> = {
+export const conferenceArticlePilot: Record<string, ConferenceArticle[]> =
+{
   "acc": [
     {
       "slug": "a-conference-began-with-bylaws-newspaper-names-and-a-200-bill",
@@ -22,6 +23,10 @@ export const conferenceArticlePilot: Record<string, ConferenceArticle[]> = {
         {
           "label": "ACC welcomes Cal, SMU and Stanford",
           "url": "https://theacc.com/news/2024/8/2/welcomes-cal-and-stanford.aspx"
+        },
+        {
+          "label": "Duke University account of Eddie Cameron",
+          "url": "https://100.duke.edu/story/eddie-cameron/"
         }
       ],
       "wordCount": 302
@@ -178,6 +183,18 @@ export const conferenceArticlePilot: Record<string, ConferenceArticle[]> = {
         {
           "label": "Mountain West chronology",
           "url": "https://themw.com/sports/2026/5/28/chronology.aspx"
+        },
+        {
+          "label": "Utah Athletics history: two No. 1 picks",
+          "url": "https://static.utahutes.com/custompages/uteathletics_com/utah/history.html"
+        },
+        {
+          "label": "NFL No. 1 draft selections",
+          "url": "https://www.nfl.com/news/nfl-draft-no-1-selections-09000d5d8289a4c0"
+        },
+        {
+          "label": "NBA draft history",
+          "url": "https://www.nba.com/news/history-draft"
         }
       ],
       "wordCount": 342
@@ -280,6 +297,10 @@ export const conferenceArticlePilot: Record<string, ConferenceArticle[]> = {
         {
           "label": "Army’s first conference win",
           "url": "https://theamerican.org/news/2024/9/7/football-army-wins-its-conference-opener-with-24-7-victory-at-florida-atlantic.aspx"
+        },
+        {
+          "label": "Army’s 2024 season: program-record 12 wins",
+          "url": "https://goarmywestpoint.com/news/2024/12/29/football-wins-independence-bowl-becomes-first-12-win-team-in-school-history"
         }
       ],
       "wordCount": 337

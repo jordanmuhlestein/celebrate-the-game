@@ -1,6 +1,7 @@
 import type { ConferenceArticle } from "./conferenceArticles";
 
-export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> = {
+export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> =
+{
   "cusa": [
     {
       "slug": "twelve-schools-at-the-start",
@@ -52,7 +53,7 @@ export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> = 
       "paragraphs": [
         "Some football traditions begin with a band stepping through a tunnel. Others begin with someone checking the calendar and realizing the game is on Tuesday.",
         "Conference USA’s 2026 release calls the upcoming season the fourth year of Weekday CUSA. It schedules 18 October league matchups on midweek evenings, with television distribution shared by CBS Sports Network and ESPN platforms. That is a different kind of appointment from the familiar Saturday routine. For some students, it can mean heading to class before kickoff; for some families, rearranging dinner; and for fans in other time zones, planning around a game that arrives during the workweek.",
-        "There is a useful bit of suspense in the numbers, too. In the previous season’s 18 midweek contests, nine were decided by one possession, and seven by three points or fewer, according to the conference. A close game does not promise a close finish next time; it does explain why one more drive can keep people watching past the hour they meant to go to bed.",
+        "There is a useful bit of suspense in the numbers, too. In the previous season’s 18 midweek contests, nine were decided by one possession, and seven by three points or fewer, according to the conference. One ended in overtime: Western Kentucky edged Louisiana Tech, 28-27, on Oct. 21, 2025. A close game does not promise a close finish next time; it does explain why one more drive can keep people watching past the hour they meant to go to bed.",
         "The schedule was designed for television distribution, but the stadium experience remains local. A Tuesday or Wednesday opponent still comes to a real campus, where a student section, a marching band, and a visiting family make the night their own. The changing weekday gives fans another way to meet schools beyond their usual Saturday route.",
         "For a new follower, Weekday CUSA offers a small invitation: pick one game and learn the place attached to it. Find out where the school sits on the map, what its fans call themselves, and what the home crowd does when the team needs one more stop. A conference calendar can become a travel guide for the imagination.",
         "The workweek may be busy, but a football game has a way of becoming the evening’s main event. In CUSA, the next chapter can arrive before Saturday does."
@@ -61,9 +62,13 @@ export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> = 
         {
           "label": "2026 revised schedule and Weekday CUSA details",
           "url": "https://conferenceusa.com/news/2026/4/29/fb-cusa-releases-revised-2026-football-schedule.aspx"
+        },
+        {
+          "label": "WKU’s 28-27 overtime win at Louisiana Tech",
+          "url": "https://conferenceusa.com/news/2025/10/27/football-fb-october-27-players-of-the-week.aspx"
         }
       ],
-      "wordCount": 310
+      "wordCount": 324
     }
   ],
   "mac": [
@@ -107,6 +112,10 @@ export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> = 
         {
           "label": "MAC anniversary preview",
           "url": "https://getsomemaction.com/news/2019/11/4/miami-at-ohio-on-nov-6th-highlights-college-footballs-150th-anniversary.aspx"
+        },
+        {
+          "label": "NCAA football history",
+          "url": "https://www.ncaa.com/news/football/article/college-football-national-championship-history"
         }
       ],
       "wordCount": 304
@@ -175,6 +184,10 @@ export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> = 
         {
           "label": "App State athletics archive",
           "url": "https://appstatesports.com/sports/football/schedule/2022"
+        },
+        {
+          "label": "App State’s 2007 Michigan game recap",
+          "url": "https://appstatesports.com/news/2007/9/1/1544638.aspx"
         }
       ],
       "wordCount": 302
@@ -392,6 +405,10 @@ export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> = 
         {
           "label": "Official SEC women's sports history",
           "url": "https://www.secsports.com/news/2022/02/overview-of-womens-sports-in-the-sec"
+        },
+        {
+          "label": "SEC history of women’s athletics",
+          "url": "https://www.secsports.com/news/2020/04/history-of-womens-athletics-in-the-sec"
         }
       ],
       "wordCount": 323
@@ -461,7 +478,7 @@ export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> = 
       "title": "The visitors came to teach football",
       "paragraphs": [
         "Notre Dame's football beginning reads like a campus invitation. In 1887, Michigan traveled to South Bend to teach the young Notre Dame students the rules and play a game.",
-        "The Irish athletic history records Nov. 23 as the date. Michigan won 8-0. The game ended without a second half, according to Notre Dame's account. It was an unusual first chapter: the visitors arrived not simply as opponents but as teachers of a sport still taking shape on campus.",
+        "The Irish athletic history records Nov. 23 as the date. A contemporary student-magazine account says that, because time was short, only part of one inning was played; Michigan won 8-0. It was an unusual first chapter: the visitors arrived not simply as opponents but as teachers of a sport still taking shape on campus.",
         "The story is specific to Notre Dame, but it also offers a glimpse of how college football spread. Students and coaches carried the game from one campus to another, learning rules and arranging contests. Notre Dame's earliest opponent helped introduce football; in the decades that followed, the Irish built a schedule that reached far beyond nearby schools.",
         "Football independence became a defining part of that schedule. In 2013, Notre Dame joined the ACC for most of its other sports while keeping football independent. The arrangement included recurring games against ACC opponents, giving the Irish regular meetings with a conference while leaving the football team outside its standings. In 2020, during the pandemic-disrupted season, Notre Dame played as a full ACC football member and reached the conference championship game. The school described that season as an exception in a program whose previous 132 years had been independent.",
         "By 2026, the schedule again included opponents from several leagues. The football team could travel to Wisconsin's Lambeau Field, host familiar names, and finish in Syracuse, according to its announced slate. Independence did not mean playing alone; it meant building a particular set of connections without joining a football conference.",
@@ -483,9 +500,13 @@ export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> = 
         {
           "label": "Notre Dame 2026 schedule",
           "url": "https://fightingirish.com/news/2026/01/23/irish-announce-2026-football-schedule"
+        },
+        {
+          "label": "Notre Dame Archives: contemporary account of the first game",
+          "url": "https://125.nd.edu/moments/first-game-in-notre-dame-football-history/"
         }
       ],
-      "wordCount": 312
+      "wordCount": 317
     },
     {
       "slug": "uconn-s-two-independent-chapters",
@@ -535,6 +556,10 @@ export const conferenceArticleExtensions: Record<string, ConferenceArticle[]> = 
         {
           "label": "UConn's 2026 season preview",
           "url": "https://uconnhuskies.com/news/2026/9/2/football-huskies-kick-off-2026-saturday-against-lafayette"
+        },
+        {
+          "label": "UConn football media guide: conference timeline",
+          "url": "https://uconnhuskies.com/documents/download/2018/6/27/17_m_footbl_media_guide.pdf#page=61"
         }
       ],
       "wordCount": 339
