@@ -123,6 +123,24 @@ create table if not exists ctg_contributions.submission_events (
 create index if not exists ctg_events_submission_idx
   on ctg_contributions.submission_events (submission_id, occurred_at desc);
 
+-- Intake must always enter the moderation queue rather than inserting
+-- directly as approved, published or spam-cleared.
+create or replace function ctg_contributions.guard_submission_intake()
+returns trigger language plpgsql security invoker set search_path = '' as $
+begin
+  if new.status <> 'received' or new.published_at is not null
+      or new.affiliation_verified_at is not null or new.affiliation_verified_by is not null
+      or new.spam_flag then
+    raise exception 'New submissions must enter the unverified received queue';
+  end if;
+  return new;
+end;
+$;
+drop trigger if exists ctg_intake_initial_status on ctg_contributions.contributor_submissions;
+create trigger ctg_intake_initial_status
+  before insert on ctg_contributions.contributor_submissions
+  for each row execute function ctg_contributions.guard_submission_intake();
+
 -- Audit records and license statements cannot be silently overwritten.
 create or replace function ctg_contributions.reject_evidence_mutation()
 returns trigger language plpgsql security invoker set search_path = '' as $$
