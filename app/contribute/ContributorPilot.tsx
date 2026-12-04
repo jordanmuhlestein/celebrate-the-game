@@ -111,7 +111,7 @@ export default function ContributorPilot() {
                 </label>
                 <label className={styles.checkbox}><input type="checkbox" checked={ownsRights} onChange={(e) => setOwnsRights(e.target.checked)} />I am the photographer or have the necessary rights and authority to license this image. *</label>
                 <label className={styles.checkbox}><input type="checkbox" checked={webLicense} onChange={(e) => setWebLicense(e.target.checked)} />I would grant CTG a nonexclusive license to publish this image on its website, with reasonable editorial cropping and resizing. *</label>
-                <label className={styles.checkbox}><input type="checkbox" checked={promoLicense} onChange={(e) => setPromoLicense(e.target.checked)} />I would also allow use in CTG's related social media and promotional communications. (Optional.)</label>
+                <label className={styles.checkbox}><input type="checkbox" checked={promoLicense} onChange={(e) => setPromoLicense(e.target.checked)} />I would also allow use in CTG&apos;s related social media and promotional communications. (Optional.)</label>
                 <label className={styles.field}>Preferred photo credit
                   <select value={credit} onChange={(e) => setCredit(e.target.value)}>
                     <option value="name">Credit my name</option><option value="organization">Credit a verified organization</option><option value="none">No public name credit</option>
