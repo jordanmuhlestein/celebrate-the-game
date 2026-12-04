@@ -27,16 +27,16 @@ export default async function HomePage(){
     <p className={styles.subheading}>There’s something wonderful about loving your team. And something even better about discovering what makes another team special.</p>
     <p className={styles.motto}>Cheer for your team. Respect your opponent. Celebrate the game.</p>
    </div>
-   <div className={styles.heroArtwork} role="img" aria-label="An original collegiate illustration of families and fans walking through a vibrant autumn campus toward a stadium on game day">
-    <span className={styles.imageCaption}>An imagined college town. A welcome for every fan.</span>
-   </div>
-  </header>
   <div className={styles.searchSection}><div className={styles.searchCard}>
     <p className={styles.eyebrow}>Your journey starts here</p><h2 className={styles.searchTitle}>First, find your school.</h2>
     <SchoolFinder schools={schools}/>
     <p className={styles.searchHint}>Search by school, nickname, or abbreviation — every school belongs here.</p>
     <Link className={styles.searchLink} href="/schools">Or browse all schools ↗</Link>
   </div></div>
+   <div className={styles.heroArtwork} role="img" aria-label="An original collegiate illustration of families and fans walking through a vibrant autumn campus toward a stadium on game day">
+    <span className={styles.imageCaption}>An imagined college town. A welcome for every fan.</span>
+   </div>
+  </header>
   <section className={styles.section} aria-labelledby="doors-heading"><div className={styles.shell}>
     <p className={styles.eyebrow}>So much worth discovering</p><h2 id="doors-heading" className={styles.sectionHeading}>Three ways to fall in love with the game.</h2>
     <p className={styles.intro}>Start with the school you love. Stay for the stories, traditions, and people that make every university worth knowing.</p>
