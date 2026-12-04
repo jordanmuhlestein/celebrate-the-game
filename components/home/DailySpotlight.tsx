@@ -1,23 +1,50 @@
 "use client";
-import {useState} from "react";
+import { useState } from "react";
 import Link from "next/link";
+import type { SpotlightFeature, SpotlightSchool } from "@/lib/home/dailySpotlight";
 import styles from "@/app/WelcomeHome.module.css";
-const features=[
- {title:"Why we wear the colors",category:"The colors we wear",description:"A school’s colors can carry a century of memories. Discover a remarkable collegiate history.",href:"/schools/oregon-state/colors"},
- {title:"Army–Navy: more than a game",category:"Great rivalries",description:"Two proud academies, a shared tradition, and a rivalry rich with meaning.",href:"/rivalries/army-navy"},
- {title:"The Cougar Walk",category:"Game-day experiences",description:"Come closer to the crowd, the band, and a tradition that brings fans together.",href:"/experiences/cougar-walk"},
- {title:"The Battle for the Milk Can",category:"Great rivalries",description:"Fresno State, Boise State, and a trophy that celebrates two communities.",href:"/rivalries/fresno-boise-milk-can"},
- {title:"What makes Duke blue?",category:"The colors we wear",description:"The story behind a set of colors recognizable far beyond Durham.",href:"/schools/duke/colors"},
- {title:"The Old Oaken Bucket",category:"Great rivalries",description:"A special tradition shared by Indiana and Purdue.",href:"/rivalries/old-oaken-bucket"},
- {title:"The CougarTail",category:"Game-day experiences",description:"Part enormous maple bar, part beloved game-day ritual. Come hungry.",href:"/experiences/cougartail"},
- {title:"The Iron Bowl",category:"Great rivalries",description:"Two proud Alabama universities and a rivalry worth understanding from both sides.",href:"/rivalries/iron-bowl"}
-];
-export default function DailySpotlight({dayIndex}:{dayIndex:number}){
- const [offset,setOffset]=useState(0);
- const current=((dayIndex+offset)%features.length+features.length)%features.length;
- const lead=features[current],others=[features[(current+2)%features.length],features[(current+5)%features.length]];
- return <><div className={styles.spotlightGrid}>
-  <article className={styles.featureLead}><p className={styles.eyebrow}>{lead.category} · Today’s feature</p><h3>{lead.title}</h3><p>{lead.description}</p><Link href={lead.href}>Read the story ↗</Link></article>
-  <div className={styles.featureRail}>{others.map(f=><article key={f.href} className={styles.featureSmall}><p className={styles.eyebrow}>{f.category}</p><h3>{f.title}</h3><p>{f.description}</p><Link href={f.href}>Discover this story ↗</Link></article>)}</div>
- </div><button type="button" className={styles.discoverButton} onClick={()=>setOffset(n=>(n+1)%features.length)}>Discover another story ↻</button></>
+
+function SchoolPanel({ school }: { school: SpotlightSchool }) {
+  return <div className={styles.spotlightSchoolPanel} style={{ backgroundColor: school.primary, color: school.ink }}>
+    <span className={styles.spotlightSchoolLabel}>{school.label}</span>
+    <span aria-hidden="true" className={styles.spotlightSecondaryTriangle} style={{ backgroundColor: school.secondary }} />
+    <span aria-hidden="true" className={styles.spotlightSecondaryEdge} style={{ backgroundColor: school.secondary }} />
+  </div>;
+}
+function Palette({ feature, compact = false }: { feature: SpotlightFeature; compact?: boolean }) {
+  const label = feature.schools.map(s => `${s.label}: ${s.primaryName} and ${s.secondaryName}`).join("; ");
+  return <div role="img" aria-label={label} className={compact ? styles.spotlightVisualCompact : styles.spotlightVisualLarge}>
+    {feature.schools.map(s => <SchoolPanel school={s} key={s.slug} />)}
+    {feature.schools.length === 2 && <span className={styles.spotlightVs} aria-hidden="true">vs.</span>}
+  </div>;
+}
+export default function DailySpotlight({ dayIndex, features }: { dayIndex: number; features: SpotlightFeature[] }) {
+  const [offset, setOffset] = useState(0);
+  if (!features.length) return null;
+  const current = ((dayIndex + offset) % features.length + features.length) % features.length;
+  const lead = features[current];
+  const others = [features[(current + 2) % features.length], features[(current + 5) % features.length]];
+  return <>
+    <div className={styles.spotlightGrid}>
+      <article className={styles.featureLead}>
+        <Palette feature={lead} />
+        <div className={styles.spotlightLeadCopy}>
+          <p className={styles.eyebrow}>{lead.category} · Today&apos;s feature</p>
+          <h3>{lead.title}</h3><p>{lead.description}</p>
+          <Link href={lead.href}>Read the story ↗</Link>
+        </div>
+      </article>
+      <div className={styles.featureRail}>
+        {others.map(feature => <article className={styles.featureSmall} key={feature.href}>
+          <Palette feature={feature} compact />
+          <div className={styles.spotlightSmallCopy}>
+            <p className={styles.eyebrow}>{feature.category}</p>
+            <h3>{feature.title}</h3><p>{feature.description}</p>
+            <Link href={feature.href}>Discover this story ↗</Link>
+          </div>
+        </article>)}
+      </div>
+    </div>
+    <button type="button" className={styles.discoverButton} onClick={() => setOffset(n => (n + 1) % features.length)}>Discover another story ↻</button>
+  </>;
 }

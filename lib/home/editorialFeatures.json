@@ -1,0 +1,114 @@
+[
+  {
+    "title": "Why we wear the colors",
+    "category": "The colors we wear",
+    "description": "A school’s colors can carry a century of memories. Discover a remarkable collegiate history.",
+    "href": "/schools/oregon-state/colors",
+    "schools": [
+      {
+        "slug": "oregon-state",
+        "label": "Oregon State"
+      }
+    ]
+  },
+  {
+    "title": "Army–Navy: more than a game",
+    "category": "Great rivalries",
+    "description": "Two proud academies, a shared tradition, and a rivalry rich with meaning.",
+    "href": "/rivalries/army-navy",
+    "schools": [
+      {
+        "slug": "army",
+        "label": "Army"
+      },
+      {
+        "slug": "navy",
+        "label": "Navy"
+      }
+    ]
+  },
+  {
+    "title": "The Cougar Walk",
+    "category": "Game-day experiences",
+    "description": "Come closer to the crowd, the band, and a tradition that brings fans together.",
+    "href": "/experiences/cougar-walk",
+    "schools": [
+      {
+        "slug": "brigham-young",
+        "label": "BYU"
+      }
+    ]
+  },
+  {
+    "title": "The Battle for the Milk Can",
+    "category": "Great rivalries",
+    "description": "Fresno State, Boise State, and a trophy that celebrates two communities.",
+    "href": "/rivalries/fresno-boise-milk-can",
+    "schools": [
+      {
+        "slug": "fresno-state",
+        "label": "Fresno State"
+      },
+      {
+        "slug": "boise-state",
+        "label": "Boise State"
+      }
+    ]
+  },
+  {
+    "title": "What makes Duke blue?",
+    "category": "The colors we wear",
+    "description": "The story behind a set of colors recognizable far beyond Durham.",
+    "href": "/schools/duke/colors",
+    "schools": [
+      {
+        "slug": "duke",
+        "label": "Duke"
+      }
+    ]
+  },
+  {
+    "title": "The Old Oaken Bucket",
+    "category": "Great rivalries",
+    "description": "A special tradition shared by Indiana and Purdue.",
+    "href": "/rivalries/old-oaken-bucket",
+    "schools": [
+      {
+        "slug": "indiana",
+        "label": "Indiana"
+      },
+      {
+        "slug": "purdue",
+        "label": "Purdue"
+      }
+    ]
+  },
+  {
+    "title": "The CougarTail",
+    "category": "Game-day experiences",
+    "description": "Part enormous maple bar, part beloved game-day ritual. Come hungry.",
+    "href": "/experiences/cougartail",
+    "schools": [
+      {
+        "slug": "brigham-young",
+        "label": "BYU"
+      }
+    ]
+  },
+  {
+    "title": "The Iron Bowl",
+    "category": "Great rivalries",
+    "description": "Two proud Alabama universities and a rivalry worth understanding from both sides.",
+    "href": "/rivalries/iron-bowl",
+    "schools": [
+      {
+        "slug": "alabama",
+        "label": "Alabama"
+      },
+      {
+        "slug": "auburn",
+        "label": "Auburn"
+      }
+    ]
+  }
+]
