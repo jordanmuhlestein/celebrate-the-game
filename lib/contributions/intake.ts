@@ -40,7 +40,8 @@ export function requireIntakeConfiguration(env: NodeJS.ProcessEnv = process.env,
   }
   const origin = env.CTG_CONTRIBUTE_SITE_ORIGIN;
   const dbUrl = env.CTG_CONTRIBUTE_DB_URL;
-  const secret = env.CTG_CONTRIBUTE_DB_SECRET_KEY;
+  // Vercel Sensitive variables cannot be renamed in place; accept the saved key's name.
+  const secret = env.CTG_CONTRIBUTE_DB_SECRET_KEY ?? env.CTG_CONRIBUTE_DB_SECRET_KEY;
   const rateSecret = env.CTG_CONTRIBUTE_RATE_SECRET;
   if (!origin || !CANONICAL_ORIGINS.includes(origin) ||
       !dbUrl || dbUrl !== `https://${CONTRIBUTORS_REF}.supabase.co` ||
