@@ -94,6 +94,7 @@ export function text(value:unknown,label:string,max:number,required=false):strin
   return clean || null;
 }
 export function validateContribution(data:Record<string,unknown>){
+  if(data.mission_attested!==true)throw new PublicError(400,"Please accept CTG's truthful and respectful contributor promise.");
   const kind=text(data.kind,"type",20,true);
   if(!["story","photo","correction"].includes(kind||""))throw new PublicError(400,"Select a contribution type.");
   const school_name=text(data.school_name,"school name",160,true)!;

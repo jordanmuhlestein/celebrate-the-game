@@ -199,3 +199,10 @@
   .queueItem { align-items: flex-start; flex-direction: column; }
   .status { text-align: left; }
 }
+
+.missionPromise{background:#f8f6ef;border:1px solid #d6c99e;border-left:5px solid #d5a14a;border-radius:12px;padding:22px 26px;margin:19px 0 29px}
+.missionEyebrow{font-size:.75rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#815e26;margin:0 0 10px}
+.missionPromise h2{font:normal clamp(1.5rem,2.7vw,1.9rem)/1.25 Georgia,serif;color:#234448;margin:0 0 11px}
+.missionPromise p:not(.missionEyebrow){line-height:1.65;color:#4f5d52;margin:0 0 10px}
+.missionPromise p:last-child{margin-bottom:0}
+@media(max-width:620px){.missionPromise{padding:17px 18px}}

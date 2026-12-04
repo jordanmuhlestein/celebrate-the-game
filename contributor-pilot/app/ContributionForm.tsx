@@ -16,6 +16,7 @@ export default function ContributionForm(){
  const [error,setError]=useState("");
  const [receipt,setReceipt]=useState<string|null>(null);
  const [updates,setUpdates]=useState(false);
+ const [missionAgreed,setMissionAgreed]=useState(false);
  const [invite,setInvite]=useState("");
 
  async function submit(e:FormEvent<HTMLFormElement>){
@@ -27,12 +28,14 @@ export default function ContributionForm(){
    form.set("kind",kind);
    form.set("invite",invite);
    form.set("email_updates_opt_in",String(updates));
+   form.set("mission_attested",String(missionAgreed));
    if(kind==="photo"&&!photosEnabled)throw new Error("Photo uploads are not yet enabled for this pilot.");
    const r=await fetch("/api/submit",{method:"POST",body:form,cache:"no-store"});
    const payload=await r.json();
    if(!r.ok)throw new Error(payload.error||"Unable to record this submission.");
    setReceipt(payload.statusUrl);
    formElement.reset();
+   setMissionAgreed(false);
   }catch(x){setError(x instanceof Error?x.message:"Unable to complete submission.");}
   finally{setSaving(false);}
  }
@@ -44,6 +47,12 @@ export default function ContributionForm(){
     <p className={styles.motto}>Cheer for your team. Respect your opponent. Celebrate the game.</p>
    </header>
    <div className={styles.previewNotice}>This is an invitation-only development pilot. Submissions are stored privately for editorial evaluation. Nothing can be published automatically.</div>
+   <aside className={styles.missionPromise} aria-labelledby="pilot-contributor-promise">
+    <p className={styles.missionEyebrow}>The spirit of every CTG contribution</p>
+    <h2 id="pilot-contributor-promise">Celebrate generously. Tell the truth. Respect everyone.</h2>
+    <p>We welcome joyful traditions, firsthand memories, helpful corrections, and honest accounts of difficult history. Share what you know, include sources when you can, and treat players, coaches, officials, fans, teams, schools, and conferences with fairness and care.</p>
+    <p>Cheer for your school without tearing down another. Personal attacks, put-downs, and deliberately misleading claims don&apos;t belong here. We&apos;re here to celebrate what makes college sports special—and the people who make it so.</p>
+   </aside>
    {receipt ? <section className={styles.panel} role="status">
      <h2>Thank you for sharing!</h2>
      <p>Your contribution is now in our private review queue. Please save your tracking link; there is no account to create.</p>
@@ -113,9 +122,10 @@ export default function ContributionForm(){
          <label className={styles.field}>Email address <input name="contributor_email" type="email" maxLength={254}/></label>
          <label className={styles.checkbox}><input type="checkbox" checked={updates} onChange={e=>setUpdates(e.target.checked)}/>You may use this email to request more information. (Automatic email updates are not yet enabled.)</label>
        </div>
+       <label className={styles.checkbox}><input type="checkbox" name="mission_attested" checked={missionAgreed} onChange={e=>setMissionAgreed(e.target.checked)} required />I will share truthfully and respectfully, in the spirit of Celebrate The Game.</label>
        {error&&<p role="alert" style={{color:"#9b3b2b"}}>{error}</p>}
        <div className={styles.actions}>
-         <button className={styles.primaryButton} type="submit" disabled={saving||kind==="photo"&&!photosEnabled}>{saving?"Submitting privately…":"Send to the private review queue →"}</button>
+         <button className={styles.primaryButton} type="submit" disabled={saving||!missionAgreed||kind==="photo"&&!photosEnabled}>{saving?"Submitting privately…":"Send to the private review queue →"}</button>
          <span className={styles.hint}>Every contribution requires human editorial review before publication.</span>
        </div>
       </div>

@@ -56,3 +56,16 @@ test("service-only RPCs reject browser roles",()=>{
  assert.match(sql,/security definer set search_path = ''/);
  assert.match(sql,/intake_rate_windows/);
 });
+
+test("pilot enforces the founder-approved respectful and truthful contributor promise",()=>{
+ const form=read("contributor-pilot/app/ContributionForm.tsx");
+ const route=read("contributor-pilot/app/api/submit/route.ts");
+ const policy=read("contributor-pilot/lib/server.ts");
+ assert.match(form,/Celebrate generously\. Tell the truth\. Respect everyone\./);
+ assert.match(form,/honest accounts of difficult history/);
+ assert.match(form,/Personal attacks, put-downs/);
+ assert.match(form,/mission_attested/);
+ assert.match(form,/!missionAgreed/);
+ assert.match(route,/fields\.mission_attested=form\.get\("mission_attested"\)==="true"/);
+ assert.match(policy,/data\.mission_attested!==true/);
+});

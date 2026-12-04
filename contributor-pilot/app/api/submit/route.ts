@@ -28,6 +28,7 @@ export async function POST(req:NextRequest){
       fields[key]=form.get(key);
     }
     fields.email_updates_opt_in=form.get("email_updates_opt_in")==="true";
+    fields.mission_attested=form.get("mission_attested")==="true";
     const payload=validateContribution(fields);
     const rawPhoto=form.get("photo");
     const hasPhoto=rawPhoto instanceof File && rawPhoto.size>0;
