@@ -10,7 +10,7 @@ export default function StatusView(){
  useEffect(()=>{
   const params=new URLSearchParams(window.location.hash.replace(/^#/,""));
   const token=params.get("token");
-  if(!token){setError("This page needs a private tracking link.");setBusy(false);return;}
+  if(!token){queueMicrotask(()=>{setError("This page needs a private tracking link.");setBusy(false);});return;}
   // Fragment tokens are not sent in HTTP requests; preserve the private link for bookmarking.
   void fetch("/api/status",{method:"POST",headers:{"content-type":"application/json"},
     body:JSON.stringify({token}),cache:"no-store"})
