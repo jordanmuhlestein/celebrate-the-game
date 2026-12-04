@@ -47,6 +47,9 @@ test("intake fails closed unless fully configured on production and isolated fro
     assert.throws(() => f.requireIntakeConfiguration(environment(settings)));
   }
   assert.equal(f.requireIntakeConfiguration(environment()).origin, "https://celebratethegame.org");
+  const compatible = environment({ CTG_CONTRIBUTE_DB_SECRET_KEY: undefined, CTG_CONRIBUTE_DB_SECRET_KEY: "sb_secret_" + "b".repeat(36) });
+  assert.doesNotThrow(() => f.requireIntakeConfiguration(compatible));
+  assert.throws(() => f.requireIntakeConfiguration({ ...compatible, CTG_CONRIBUTE_DB_SECRET_KEY: undefined }));
 });
 test("same-origin check denies cross-site requests", () => {
   const f = loadIntake();
