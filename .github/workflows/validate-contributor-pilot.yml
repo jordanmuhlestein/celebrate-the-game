@@ -1,0 +1,52 @@
+name: Validate contributor pilot
+
+on:
+  pull_request:
+    branches:
+      - main
+      - feature/ctg-contributor-portal-private-pilot-2026-12-03
+    paths:
+      - "contributor-pilot/**"
+      - "supabase/migrations/**"
+      - ".github/workflows/validate-contributor-pilot.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pilot:
+    name: Isolated pilot build and auth-boundary tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      CTG_CONTRIBUTOR_PILOT_ENABLED: "0"
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Node.js 22
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: contributor-pilot/package-lock.json
+      - name: Install locked pilot dependencies
+        run: npm ci
+        working-directory: contributor-pilot
+      - name: Lint pilot
+        run: npm run lint
+        working-directory: contributor-pilot
+      - name: Generate Next.js types
+        run: npx next typegen
+        working-directory: contributor-pilot
+      - name: Type-check pilot
+        run: npx tsc --noEmit
+        working-directory: contributor-pilot
+      - name: Build pilot with writes disabled and no secrets
+        run: npm run build
+        working-directory: contributor-pilot
+      - name: Verify pilot server security boundaries
+        run: node --test scripts/test-phase2-pilot-boundaries.cjs
