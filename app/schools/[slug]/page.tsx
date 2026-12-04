@@ -10,6 +10,7 @@ import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
 import SchoolExperienceDiscovery from "@/components/experiences/SchoolExperienceDiscovery";
 import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
 import styles from "./SchoolProfileOpening.module.css";
+import ContributionLinks from "@/components/contributions/ContributionLinks";
 
 export default async function SchoolPage({
   params,
@@ -209,6 +210,7 @@ export default async function SchoolPage({
           photoCoverById={photoCovers}
         />
         <SchoolRivalriesSection schoolName={school.SchoolName} cards={rivalryCards} />
+        <ContributionLinks schoolName={school.SchoolName} sourcePath={"/schools/" + slug} context="school" />
 
         {extraSchoolInfo.length > 0 && (
           <details className={styles.moreAbout}>

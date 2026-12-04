@@ -6,6 +6,7 @@ import ExperienceGallery from "@/components/experiences/ExperienceGallery";
 import { byuExperiencePilots, type ExperiencePhoto } from "@/lib/experiences/byuPilots";
 import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
 import styles from "./ExperiencePage.module.css";
+import ContributionLinks from "@/components/contributions/ContributionLinks";
 
 export default async function ExperiencePage({
   params,
@@ -204,6 +205,7 @@ export default async function ExperiencePage({
             </div>
           </section>
         )}
+        <ContributionLinks schoolName={school?.SchoolName} sourcePath={"/experiences/" + slug} />
         <p className={styles.feedback}>
           <Link href={`/feedback?page=${encodeURIComponent(`/experiences/${slug}`)}`}>Suggest a correction or improvement</Link>
         </p>

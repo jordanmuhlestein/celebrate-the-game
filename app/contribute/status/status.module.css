@@ -1,0 +1,11 @@
+.page{background:#f4f0e6;min-height:calc(100vh - 110px);color:#234448;padding:clamp(50px,7vw,100px) 20px}
+.shell{max-width:730px;margin:0 auto}
+.eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#9a742d}
+.page h1{font:normal clamp(2.3rem,5vw,3.6rem)/1.13 Georgia,'Times New Roman',serif;letter-spacing:-.03em;margin:12px 0 16px}
+.intro{line-height:1.7;color:#50645c;font-size:1.07rem;margin-bottom:29px}
+.card{padding:clamp(25px,4vw,37px);background:#fff;border:1px solid #e0d7c4;border-left:5px solid #d5a14a;border-radius:13px;box-shadow:0 9px 24px #23444814}
+.card h2{font:normal clamp(1.6rem,3vw,2.2rem)/1.25 Georgia,'Times New Roman',serif;color:#234448;margin:12px 0}
+.card p{line-height:1.6;color:#516359}
+.card p.fine{font-size:.87rem}
+.card a{display:inline-flex;color:#234448;font-weight:800;text-underline-offset:4px;margin-top:12px}
+.card a:focus-visible{outline:3px solid #d5a14a;outline-offset:3px}

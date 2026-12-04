@@ -7,6 +7,7 @@ import { fullRivalryArticles, getFullRivalryArticle } from "@/lib/rivalries/full
 import { rivalryNameNotes } from "@/lib/rivalries/featuredCollection";
 import { allVerifiedRivalries, pilotSchools, externalRivalrySchools } from "@/lib/rivalries/verifiedPilots";
 import styles from "./page.module.css";
+import ContributionLinks from "@/components/contributions/ContributionLinks";
 
 type ArticlePageProps = { params: Promise<{ id: string }> };
 
@@ -102,6 +103,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
           ))}
         </ul>
       </aside>
+      <ContributionLinks sourcePath={"/rivalries/" + id} />
       <footer className={styles.footer}>
         <p>Cheer for your team. Respect your opponent. Celebrate the game.</p>
         <Link href="/rivalries" className={styles.indexLink}>Explore more rivalry stories</Link>
