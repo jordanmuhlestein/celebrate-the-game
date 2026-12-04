@@ -14,6 +14,10 @@ export const supabase = {
   },
 };
 
+export function getSupabase() {
+  return supabase;
+}
+
 class FixtureQuery implements PromiseLike<{ data: FixtureRow[]; error: null }> {
   private rows: FixtureRow[];
 
