@@ -37,9 +37,9 @@ export default async function ConferencesPage() {
           titleAccent="conferences."
           description="The leagues bring schools together. Explore their histories and the campuses, communities, and traditions that make each one distinct."
           primaryCount={conferenceList.length}
-          primaryLabel="Conferences to explore"
+          primaryLabel="Leagues and categories"
           secondaryCount={totalSchools}
-          secondaryLabel="Member schools in our guide"
+          secondaryLabel="Schools in our guide"
           alternateHref="/schools"
           alternateLabel="Browse every school"
         />
