@@ -18,11 +18,11 @@
 .cardContent { display: flex; flex: 1; flex-direction: column; padding: 22px 20px 20px; min-width: 0; }
 .cardEyebrow { margin: 0; color: #6c7061; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
 .cardIdentity { display: flex; align-items: center; min-width: 0; gap: 16px; margin: 19px 0 13px; }
-.conferenceMark { position: relative; display: flex; flex: 0 0 104px; align-items: center; justify-content: center; width: 104px; height: 87px; overflow: hidden; border-radius: 7px; padding: 6px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.3rem, 2vw, 1.88rem); font-weight: 800; letter-spacing: -0.045em; text-align: center; line-height: 1.08; overflow-wrap: anywhere; }
+.conferenceMark { position: relative; display: flex; flex: 0 0 104px; align-items: center; justify-content: center; width: 104px; height: 87px; overflow: hidden; border-radius: 7px; padding: 6px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(0.9rem, 1.2vw, 1.2rem); font-weight: 800; letter-spacing: -0.045em; text-align: center; line-height: 1.08; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .conferenceMark span:first-child { position: relative; z-index: 1; }
 .conferenceMarkNeutral { border: 1px solid #d4dad4; background: #f4f0e6; color: #234448; }
 .conferenceMarkStripe { position: absolute; bottom: 0; left: 0; right: 0; height: 6px; }
-.cardIdentity h3 { margin: 0; min-width: 0; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.2rem, 1.55vw, 1.49rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.18; overflow-wrap: anywhere; }
+.cardIdentity h3 { margin: 0; min-width: 0; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.05rem, 1.35vw, 1.35rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.18; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .description { margin: 0; color: #536365; font-size: 0.9rem; line-height: 1.64; }
 .details { display: flex; justify-content: space-between; align-items: end; gap: 14px; margin-top: auto; padding-top: 23px; }
 .schoolCount, .founded { display: flex; align-items: baseline; flex-wrap: wrap; gap: 7px; }
