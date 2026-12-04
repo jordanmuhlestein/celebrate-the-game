@@ -1,7 +1,7 @@
 -- CELEBRATE THE GAME: PHASE 1 PRIVATE CONTRIBUTION FOUNDATION
--- DRAFT, NOT AN EXECUTED MIGRATION. Run ONLY against a separately approved,
--- verified isolated Supabase development branch/project after security review.
--- Never apply against the production project.
+-- Applied to the dedicated CTG Development project on December 3, 2026.
+-- Production remains unchanged; apply there only after separate authorization.
+-- This file tracks the Supabase-issued migration version 20261204031033.
 -- The schema is intentionally outside the exposed Data API schemas.
 
 create schema if not exists ctg_contributions;
