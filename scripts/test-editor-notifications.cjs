@@ -27,6 +27,7 @@ const configured = () => ({
 test("email delivery is strictly opt-in, production-only and requires verified-form sender fields", () => {
   const m = load({});
   assert.equal(m.mailIsConfigured(configured()), true);
+  assert.equal(m.mailIsConfigured({ ...configured(), CTG_EDITOR_RESEND_API_KEY: undefined, RESEND_API_KEY: "re_" + "y".repeat(20) }), true);
   for (const diff of [
     { VERCEL_ENV: "preview" }, { VERCEL_ENV: undefined },
     { CTG_EDITOR_NOTIFICATIONS_ENABLED: "0" },
