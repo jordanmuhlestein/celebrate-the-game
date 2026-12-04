@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { readableTextOn } from "@/lib/schoolCardTheme";
 import type { ConferencePilot, ConferenceInstitution } from "@/lib/conferences/pilotMemberships";
-import { conferenceArticlePilot } from "@/lib/conferences/conferenceArticlePilot";
+import { conferenceArticleDirectory } from "@/lib/conferences/conferenceArticlePilot";
 import styles from "./ConferencePilotPage.module.css";
 
 function InstitutionCard({ institution }: { institution: ConferenceInstitution }) {
@@ -91,10 +91,10 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
                 <span className={styles.storyNumber}>Story {index + 1}</span>
                 <h3>{story.title}</h3>
                 <p>{story.summary}</p>
-                {conferenceArticlePilot[conference.slug]?.find((article) => article.title === story.title) && (
+                {conferenceArticleDirectory[conference.slug]?.find((article) => article.title === story.title) && (
                   <Link
                     className={styles.storyLink}
-                    href={`/conferences/${conference.slug}/stories/${conferenceArticlePilot[conference.slug].find((article) => article.title === story.title)?.slug}`}
+                    href={`/conferences/${conference.slug}/stories/${conferenceArticleDirectory[conference.slug].find((article) => article.title === story.title)?.slug}`}
                   >
                     Read the story draft <span aria-hidden="true">→</span>
                   </Link>

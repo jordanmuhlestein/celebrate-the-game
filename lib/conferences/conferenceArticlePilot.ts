@@ -1,4 +1,5 @@
 import type { ConferenceArticle } from "./conferenceArticles";
+import { conferenceArticleExtensions } from "./conferenceArticleExtensions";
 
 export const conferenceArticlePilot: Record<string, ConferenceArticle[]> = {
   "acc": [
@@ -286,6 +287,11 @@ export const conferenceArticlePilot: Record<string, ConferenceArticle[]> = {
   ]
 };
 
+export const conferenceArticleDirectory: Record<string, ConferenceArticle[]> = {
+  ...conferenceArticlePilot,
+  ...conferenceArticleExtensions,
+};
+
 export function getConferenceArticle(conferenceSlug: string, articleSlug: string): ConferenceArticle | undefined {
-  return conferenceArticlePilot[conferenceSlug]?.find((article) => article.slug === articleSlug);
+  return conferenceArticleDirectory[conferenceSlug]?.find((article) => article.slug === articleSlug);
 }
