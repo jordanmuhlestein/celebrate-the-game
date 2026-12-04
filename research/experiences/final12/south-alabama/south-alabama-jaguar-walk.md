@@ -1,27 +1,27 @@
-# Jaguar Football: A Campus Welcomes Its Team
+# Jaguar Prowl: The Early Years of a Mobile Team Walk
 
-School ID: 131. Slug: `south-alabama-jaguar-walk`. Word count: 321. Status: research draft pending independent audit.
+School ID: 131. Slug: `south-alabama-jaguar-prowl`. Word count: 321. Status: research draft pending independent audit.
 
 ## Story
 
-College football gives students a chance to watch classmates represent their university in a way few other activities can. At South Alabama, the excitement of a home game brings families, graduates and current students together in Mobile to welcome the Jaguars.
+South Alabama football is a relatively young addition to the college landscape, and its early supporters built traditions that helped make the new program feel like home. One of them was the Jaguar Prowl, a team arrival that invited fans to greet the players before they entered the stadium.
 
-The university's official traditions history begins long before its modern football program, with the adoption of the Jaguar mascot in 1965. Football itself arrived decades later, giving the campus new opportunities to gather, establish game-day customs and introduce visiting fans to South Alabama.
+South Alabama Athletics documented the procession during the 2010 season, when the Jaguars were still playing at Ladd-Peebles Stadium in Mobile. A September game-day announcement described the Prowl passing through a stadium parking area, giving tailgating supporters a chance to welcome the team. Similar arrangements appeared in later schedules.
 
-The approach to a home game is more than a trip to a stadium. Groups of supporters wear red, white and blue, meet friends, listen to school music and look for familiar faces. Those simple actions build a sense of community that lasts beyond any particular result.
+The significance is not an exact minute on a calendar. It's that a new program was finding ways to bring students, families and alumni together. A team walking past supporters may be ordinary, but for someone attending their first college game it can become a memorable introduction.
 
-For a youngster attending a first game, the size of the field and the crowd may be impressive enough. A mascot appearance can add a little humor; hearing a band can make the afternoon feel like a celebration. Families often remember those first experiences far more vividly than the exact score.
+Imagine a youngster watching players pass just a few feet away. The athletes who will soon appear distant on the field are suddenly people walking through a neighborhood of fans. A wave can make a new university feel personal, and the band or cheering nearby adds excitement without needing a scoreboard.
 
-Mobile is a distinctive host city. Located near the Gulf Coast, it has its own food, history and community traditions. A college sports visitor who takes time to learn about the place may leave with new respect for the people who call it home.
+The Prowl also belongs to a particular chapter of South Alabama history. The program later moved to its on-campus Hancock Whitney Stadium, which opened in 2020. A description from the Ladd-Peebles era should not be mistaken for directions to an event at the modern stadium.
 
-There is room for supporters of both teams in that appreciation. A spirited home crowd can cheer loudly for its Jaguars while treating visiting fans with warmth and courtesy. Those qualities make travel to college games rewarding for everyone.
+For visitors, that change creates an opportunity to ask how a school develops its traditions. Football programs don't inherit everything on the first day. Supporters contribute ideas and build memories over time.
 
-Precise pregame activities and any team-walk arrangements should be checked in current South Alabama Athletics guidance; the university's older traditions overview isn't a fixed schedule. The meaningful part is the gathering itself.
+The most important lesson is hospitality. A good pregame tradition can welcome students to a contest while leaving visiting fans free to appreciate the atmosphere.
 
-If you follow South Alabama remotely, imagine the excitement as people arrive from across the region, reconnect and begin another afternoon of football together.
+The Jaguar Prowl's early history reminds us that even a young university football program can develop rituals worth preserving in its family album.
 
 ## Official source
 
-https://usajaguars.com/sports/2010/6/30/GEN_0630101424
+https://usajaguars.com/news/2010/9/28/FB_0928104934.aspx
 
 No unlicensed images, audio, logos or song lyrics added.
