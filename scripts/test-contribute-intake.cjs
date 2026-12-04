@@ -9,11 +9,11 @@ function loadIntake(env = {}) {
   const code = ts.transpileModule(read("lib/contributions/intake.ts"), {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
   }).outputText;
-  const module = { exports: {} };
+  const holder = { exports: {} };
   new Function("module", "exports", "require", "process", code)(
-    module, module.exports, (name) => name === "server-only" ? {} : require(name), { env },
+    holder, holder.exports, (name) => name === "server-only" ? {} : require(name), { env },
   );
-  return module.exports;
+  return holder.exports;
 }
 function environment(extra = {}) {
   return {

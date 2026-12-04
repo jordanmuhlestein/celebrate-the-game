@@ -22,8 +22,10 @@ export default function PrivateStatus() {
     // Hash fragments never leave the browser in an HTTP request or server log.
     const token = new URLSearchParams(window.location.hash.slice(1)).get("token") || "";
     if (!/^[A-Za-z0-9_-]{40,60}$/.test(token)) {
-      setError("This tracking link is missing or invalid.");
-      setLoading(false);
+      void Promise.resolve().then(() => {
+        setError("This tracking link is missing or invalid.");
+        setLoading(false);
+      });
       return;
     }
     const controller = new AbortController();
@@ -55,7 +57,7 @@ export default function PrivateStatus() {
         <h2>{labels[status.status] || "Under editorial review"}</h2>
         <p>Every submission is evaluated privately. Approval for drafting does not mean the contribution has been published.</p>
         <p className={styles.fine}>Tracking links expire after 30 days. Your personal information is never shown here.</p>
-      </> : <p>We couldn't check this contribution.</p>}
+      </> : <p>We couldn&apos;t check this contribution.</p>}
     <Link href="/contribute">Return to the Contribute page</Link>
   </div>;
 }

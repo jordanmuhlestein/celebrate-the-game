@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-unused-vars */
 // Used only in read-only fixture builds by the Next.js module alias.
 // None of the production database client, credential variables, or write
 // operations can be imported into the fixture build output.
