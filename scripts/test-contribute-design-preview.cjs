@@ -5,20 +5,22 @@ const { readFileSync } = require("node:fs");
 const path = require("node:path");
 function read(relative) { return readFileSync(path.resolve(__dirname, "..", relative), "utf8"); }
 
-test("CTG contributor design preview is first-party, unindexed, and visibly disabled", () => {
+test("first-party contributor preview remains unindexed and disabled without explicit production gates", () => {
   const page = read("app/contribute/page.tsx");
   const form = read("app/contribute/ContributionPreviewForm.tsx");
   assert.match(page, /robots:\s*\{\s*index:\s*false/);
   assert.match(page, /Design preview/);
   assert.match(page, /Nothing you enter will be saved or sent/);
-  assert.match(form, /type="submit" disabled/);
+  assert.match(page, /intakeEnabled = false/);
+  assert.match(page, /requireIntakeConfiguration\(\)/);
   assert.match(form, /event\.preventDefault\(\)/);
+  assert.match(form, /disabled=\{!intakeEnabled \|\| kind === "photo"/);
   assert.match(form, /No submission, upload, storage, or email is connected/);
-  assert.doesNotMatch(form, /\bfetch\(|\.insert\(|\.rpc\(|action=|formAction=|sendBeacon\(/);
-  assert.doesNotMatch(page, /createClient|supabase|fetch\(/i);
+  assert.match(form, /fetch\("\/api\/contribute"/);
+  assert.doesNotMatch(page, /createClient|fetch\(/);
 });
 
-test("form offers stories, corrections, and deferred photographs with explicit expectations", () => {
+test("form offers stories, corrections, and gated photographs with optional accountless identity", () => {
   const form = read("app/contribute/ContributionPreviewForm.tsx");
   assert.match(form, /value: "story"/);
   assert.match(form, /value: "correction"/);
@@ -27,19 +29,21 @@ test("form offers stories, corrections, and deferred photographs with explicit e
   assert.match(form, /aria-pressed=/);
   assert.match(form, /key=\{"school-" \+ school\}/);
   assert.match(form, /name="article_url"/);
-  assert.match(form, /No account to share|need an account to share/);
+  assert.match(form, /need an account to share/);
   assert.match(form, /Photo contributions will open in a later phase/);
   assert.doesNotMatch(form, /type="file"/);
+  assert.match(form, /mission_attested: agrees/);
 });
 
-test("phase 3 branch prevents auto preview deployments and keeps existing site navigation unchanged", () => {
+test("phase 3 preview cannot deploy automatically, and existing site navigation remains unchanged", () => {
   const config = JSON.parse(read("vercel.json"));
   assert.equal(config.git.deploymentEnabled["feature/ctg-contribute-ui-review-2026-12-03"], false);
+  assert.equal(config.git.deploymentEnabled["feature/ctg-contribute-integration-phase3-2026-12-04"], false);
   const nav = read("components/Navbar.tsx");
   assert.doesNotMatch(nav, /href: "\/contribute"/);
 });
 
-test("the contributor promise states CTG's truth and respect standard without erasing difficult history", () => {
+test("mission promise welcomes difficult history without denigrating players or schools", () => {
   const page = read("app/contribute/page.tsx");
   assert.match(page, /Celebrate generously\. Tell the truth\. Respect everyone\./);
   assert.match(page, /honest\s+accounts of difficult history/);
@@ -51,3 +55,12 @@ test("the contributor promise states CTG's truth and respect standard without er
   assert.match(page, /aria-labelledby="contribute-community-promise"/);
 });
 
+test("fixture builds replace every new contributor API with a deny-all implementation", () => {
+  const config = read("next.config.ts");
+  assert.match(config, /"@\/lib\/contributions\/intake": contributorStub/);
+  assert.match(config, /config\.resolve\.alias\["@\/lib\/contributions\/intake"\]/);
+  const stub = read("lib/contributions/fixture-intake.ts");
+  assert.match(stub, /const disabled = \(\): never/);
+  assert.match(stub, /export function contributionDb/);
+  assert.doesNotMatch(stub, /supabase-js|supabase\.co|sb_secret_/i);
+});
