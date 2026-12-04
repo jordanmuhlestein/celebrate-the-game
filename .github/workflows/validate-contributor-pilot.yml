@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - feature/ctg-contributor-portal-private-pilot-2026-12-03
+      - feature/ctg-contributor-portal-phase2-2026-12-03
     paths:
       - "contributor-pilot/**"
       - "supabase/migrations/**"
@@ -45,11 +46,24 @@ jobs:
       - name: Type-check pilot
         run: npx tsc --noEmit
         working-directory: contributor-pilot
-      - name: Build pilot with writes disabled and no secrets
+      - name: Build public invited-fan pilot without secrets
         run: npm run build
         working-directory: contributor-pilot
+        env:
+          CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY: "1"
+          VERCEL_ENV: "preview"
+          CTG_CONTRIBUTOR_PHOTOS_ENABLED: "0"
+          NEXT_PUBLIC_CTG_PILOT_PHOTOS: "0"
+      - name: Assert unauthenticated visitors cannot reach editorial routes
+        run: node scripts/test-public-pilot-http.cjs
+        env:
+          CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY: "1"
+          VERCEL_ENV: "preview"
+          CTG_CONTRIBUTOR_PHOTOS_ENABLED: "0"
+          NEXT_PUBLIC_CTG_PILOT_PHOTOS: "0"
+          CTG_CONTRIBUTOR_PILOT_ENABLED: "0"
       - name: Verify pilot server security boundaries
-        run: node --test scripts/test-phase2-pilot-boundaries.cjs
+        run: node --test scripts/test-phase2-pilot-boundaries.cjs scripts/test-invited-fan-public-boundaries.cjs
 
   main-site:
     name: Verify main CTG app remains isolated
