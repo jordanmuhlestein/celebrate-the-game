@@ -181,6 +181,8 @@
   text-align: left;
 }
 .queueItem:hover, .queueItem[aria-expanded="true"] { border-color: #b48a3f; }
+.queueItem[aria-pressed="true"] { border-color: #b48a3f; background: #f8f5e9; box-shadow: inset 4px 0 var(--brass); }
+.reviewResult { border-left: 4px solid var(--brass); background: #f8f6ef; padding: 12px 15px; border-radius: 6px; color: var(--ink); }
 .queueItem > span:first-child { display: flex; flex-direction: column; gap: 7px; }
 .queueItem small { color: var(--muted); }
 .status { text-align: right; color: #74521b; font-size: .81rem; font-weight: 700; }
