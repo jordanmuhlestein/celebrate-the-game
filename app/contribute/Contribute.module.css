@@ -91,3 +91,15 @@
 .missionPromise p:not(.missionEyebrow){margin:0 0 10px;line-height:1.67;color:#41554c;font-size:.94rem}
 .missionPromise p:last-child{margin-bottom:0}
 @media(max-width:650px){.missionPromise{padding:19px 18px}.missionPromise h3{font-size:1.47rem}}
+
+
+/* Phase 3 private pilot states: no styles create a writable pathway. */
+.trap{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
+.submissionError{color:#9b352a!important;border-left:3px solid #b94c37;padding:10px 12px;background:#fff3ef;margin-bottom:14px!important}
+.receipt{padding:35px;border-radius:13px;background:#f6f6ee;border:1px solid #d9e1d6;color:#234448}
+.receiptMark{display:inline-grid;place-items:center;border-radius:50%;height:47px;width:47px;background:#234448;color:#fff;font-size:1.6rem}
+.receipt h2{font:normal 2.2rem/1.2 Georgia,serif;margin:15px 0 12px}
+.receipt p{line-height:1.65;color:#485d51;margin:0 0 18px}
+.receiptLink{display:inline-block;border-radius:7px;padding:12px 18px;background:#234448;color:white;font-weight:800;text-decoration:none}
+.resetButton{display:block;margin-top:18px;border:0;background:transparent;color:#234448;text-decoration:underline;font-weight:700;cursor:pointer;padding:8px 0}
+.receiptLink:focus-visible,.resetButton:focus-visible{outline:3px solid #d5a14a;outline-offset:3px}

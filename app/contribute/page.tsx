@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import ContributionPreviewForm from "./ContributionPreviewForm";
+import { requireIntakeConfiguration } from "@/lib/contributions/intake";
 import styles from "./Contribute.module.css";
 
 export const metadata: Metadata = {
@@ -11,6 +12,8 @@ export const metadata: Metadata = {
 };
 
 export default function ContributePage() {
+  let intakeEnabled = false;
+  try { requireIntakeConfiguration(); intakeEnabled = true; } catch { /* fail-closed visual preview */ }
   return (
     <main className={styles.page}>
       <header className={styles.hero}>
@@ -79,11 +82,11 @@ export default function ContributePage() {
                 </p>
               </aside>
               <div className={styles.previewNotice} role="status">
-                <strong>Design preview</strong>
-                <span>Try out the form below. Nothing you enter will be saved or sent. Submissions will open after the private pilot and safety review.</span>
+                <strong>{intakeEnabled ? "Invitation-only contributor pilot" : "Design preview"}</strong>
+                <span>{intakeEnabled ? "We are testing with a small invited group. Your submission enters our private moderation queue; nothing is published automatically." : "Try out the form below. Nothing you enter will be saved or sent. Submissions will open after the private pilot and safety review."}</span>
               </div>
               <Suspense fallback={<p className={styles.loading}>Preparing the contribution form…</p>}>
-                <ContributionPreviewForm />
+                <ContributionPreviewForm intakeEnabled={intakeEnabled} />
               </Suspense>
             </div>
             <aside className={styles.sidebar}>
