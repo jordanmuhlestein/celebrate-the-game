@@ -18,7 +18,7 @@ export default function EditorDashboard(){
  const [items,setItems]=useState<Submission[]>([]);
  const [selected,setSelected]=useState<string|null>(null);
  const [notes,setNotes]=useState("");
- const [filter,setFilter]=useState("all");
+ const [filter,setFilter]=useState("inbox");
  const [loading,setLoading]=useState(false);
  const [message,setMessage]=useState("");
  const url=process.env.NEXT_PUBLIC_CTG_DEV_SUPABASE_URL;
@@ -84,13 +84,24 @@ export default function EditorDashboard(){
      });
      const result=await response.json();
      if(!response.ok)throw new Error(result.error||"Unable to record review.");
+     const nextItem=visible.find(i=>i.id!==selected);
      await fetchQueue(token);
-     setMessage("Editorial decision recorded privately. Nothing was published.");
-     setSelected(null);setNotes("");
+     setSelected(nextItem?.id||null);
+     setNotes("");
+     setMessage(nextItem
+       ?"Decision saved privately. Next submission is ready below. Nothing was published."
+       :"Decision saved privately. You have reached the end of this view. Nothing was published.");
    }catch(x){setMessage(x instanceof Error?x.message:"Review failed.");}
    finally{setLoading(false);}
  }
- const visible=items.filter(i=>filter==="all"||i.status===filter);
+ const inInbox=(status:string)=>status==="received"||status==="ready_for_review";
+ const pendingCount=items.filter(i=>inInbox(i.status)).length;
+ const visible=items
+   .filter(i=>filter==="all"||(filter==="inbox"?inInbox(i.status):i.status===filter))
+   .sort((a,b)=>{
+     const rank=(i:Submission)=>inInbox(i.status)?0:(i.status==="research"||i.status==="needs_information"?1:2);
+     return rank(a)-rank(b)||Date.parse(a.received_at)-Date.parse(b.received_at);
+   });
  const current=items.find(i=>i.id===selected);
  return <main className={styles.page}>
    <header className={styles.hero}>
@@ -116,28 +127,29 @@ export default function EditorDashboard(){
        <button type="button" className={styles.secondaryButton} onClick={()=>void fetchQueue(token).catch(x=>setMessage(String(x)))}>Refresh queue</button>
      </div>
      <div className={styles.stats}>
-       <div><strong>{items.length}</strong><span>In review queue</span></div>
-       <div><strong>{items.filter(i=>i.status==="received").length}</strong><span>New contributions</span></div>
+       <div><strong>{pendingCount}</strong><span>Awaiting your review</span></div>
+       <div><strong>{items.filter(i=>i.status==="research"||i.status==="needs_information").length}</strong><span>Needs follow-up</span></div>
        <div><strong>{items.filter(i=>i.status==="approved_for_draft").length}</strong><span>Ready for drafting</span></div>
      </div>
-     {message&&<p role="status" className={styles.previewNotice}>{message}{message.includes("not approved")&&userId&&<span> Your account ID is <code>{userId}</code>. It must be explicitly allowlisted server-side.</span>}</p>}
+     {message&&!selected&&<p role="status" className={styles.previewNotice}>{message}{message.includes("not approved")&&userId&&<span> Your account ID is <code>{userId}</code>. It must be explicitly allowlisted server-side.</span>}</p>}
      <section className={styles.panel}>
        <div className={styles.sectionTitle}><span className={styles.step}>01</span>
         <div><h2>Private moderation queue</h2><p>Review the most promising submissions first; don&apos;t let the queue become another full-time job.</p></div>
        </div>
        <label className={styles.field}>Filter review status
          <select value={filter} onChange={e=>setFilter(e.target.value)}>
-           <option value="all">All submissions</option><option value="received">New</option>
+           <option value="inbox">Awaiting review</option><option value="all">All submissions</option><option value="received">New</option><option value="ready_for_review">Ready for review</option>
            <option value="research">Needs research</option>
            <option value="needs_information">Needs information</option>
            <option value="approved_for_draft">Approved for draft only</option>
            <option value="declined">Declined</option>
          </select>
        </label>
+       <p className={styles.hint}>{visible.length} submission{visible.length===1?"":"s"} in this view. Unreviewed items come first, oldest first.</p>
        <div className={styles.queue} style={{marginTop:16}}>
          {visible.length===0&&<p>No submissions in this view.</p>}
          {visible.map(item=><button type="button" key={item.id} className={styles.queueItem}
-           onClick={()=>{setSelected(item.id);setNotes("");}} aria-expanded={selected===item.id}>
+           onClick={()=>{setSelected(item.id);setNotes("");setMessage("");}} aria-expanded={selected===item.id} aria-pressed={selected===item.id}>
            <span><strong>{item.title||item.school_name}</strong>
              <small>{item.school_name} · {item.kind} · {new Date(item.received_at).toLocaleDateString()}</small></span>
            <span className={styles.status}>{item.status.replaceAll("_"," ")}</span>
@@ -159,12 +171,14 @@ export default function EditorDashboard(){
          <label className={styles.field}>Private editorial notes
            <textarea value={notes} onChange={e=>setNotes(e.target.value)} maxLength={3000} rows={3} placeholder="What should we verify, and why?"/>
          </label>
+         <p className={styles.hint}>Notes are saved when you choose a review action; switching submissions discards unsaved notes.</p>
          <div className={styles.actions}>
-          <button disabled={loading} type="button" className={styles.primaryButton} onClick={()=>void decide("approve_draft")}>Approve for draft</button>
+          <button disabled={loading} type="button" className={styles.primaryButton} onClick={()=>void decide("approve_draft")}>{loading?"Saving…":"Approve for draft"}</button>
           <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("research")}>Needs research</button>
           <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("request_information")}>Request information</button>
           <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("decline")}>Decline</button>
          </div>
+         {message&&<p role="status" aria-live="polite" className={styles.reviewResult}>{message}</p>}
          <p className={styles.hint}>Draft approval is not publication. Published CTG stories remain unchanged.</p>
        </section>}
      </section>
