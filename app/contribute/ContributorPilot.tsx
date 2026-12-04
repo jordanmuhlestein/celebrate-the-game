@@ -43,7 +43,7 @@ export default function ContributorPilot() {
       <div className={styles.hero}>
         <span className={styles.eyebrow}>CELEBRATE THE GAME · COMMUNITY</span>
         <h1>Every School Has a Story. <em>Help Us Tell It.</em></h1>
-        <p>Maybe it is a tradition your family never misses, an image that captures an unforgettable afternoon, or a little-known piece of campus history. We'd love to hear what makes your school special.</p>
+        <p>Maybe it is a tradition your family never misses, an image that captures an unforgettable afternoon, or a little-known piece of campus history. We&apos;d love to hear what makes your school special.</p>
         <p className={styles.motto}>Cheer for your team. Respect your opponent. Celebrate the game.</p>
       </div>
 
@@ -54,7 +54,7 @@ export default function ContributorPilot() {
       <section className={styles.panel} aria-labelledby="contribution-heading">
         <div className={styles.sectionTitle}>
           <span className={styles.step}>01</span>
-          <div><h2 id="contribution-heading">What would you like to share?</h2><p>Choose a path. We'll only ask questions relevant to your contribution.</p></div>
+          <div><h2 id="contribution-heading">What would you like to share?</h2><p>Choose a path. We&apos;ll only ask questions relevant to your contribution.</p></div>
         </div>
         <div className={styles.options}>
           {options.map((option) => (
@@ -122,7 +122,7 @@ export default function ContributorPilot() {
             )}
             <div className={styles.identity}>
               <h3>A little about you <small>(optional)</small></h3>
-              <p>You don't need an account. University affiliations will be checked before any submission is described as official.</p>
+              <p>You don&apos;t need an account. University affiliations will be checked before any submission is described as official.</p>
               <label className={styles.field}>How are you connected to this school?
                 <select value={identity} onChange={(e) => setIdentity(e.target.value as Identity)}>
                   <option value="">Prefer not to say</option><option value="fan">Fan</option><option value="alumnus">Alumnus / alumna</option><option value="student">Student</option><option value="school">University representative</option><option value="photographer">Photographer</option><option value="other">Other</option>
