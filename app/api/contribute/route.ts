@@ -1,4 +1,5 @@
 import type { NextRequest } from "next/server";
+import { notifyNewContribution } from "@/lib/contributions/editor-notifications";
 import {
   contributionDb, failure, newStatusToken, noStore, readSmallJson,
   requireIntakeConfiguration, requireSameOrigin, validateTextContribution,
@@ -24,6 +25,8 @@ export async function POST(req: NextRequest) {
     if (error || !data?.id) {
       throw new IntakeError(503, "We couldn't record your contribution right now.");
     }
+    // Best-effort alert after durable DB insert; a mail outage never fails the submission.
+    await notifyNewContribution(data.id);
     // The status token is returned only to the contributor; it stays out of query strings.
     return Response.json({ received: true, statusUrl: "/contribute/status#token=" + encodeURIComponent(token) },
       { status: 201, headers: noStore });
