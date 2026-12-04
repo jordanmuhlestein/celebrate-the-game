@@ -133,3 +133,12 @@ test("school and article CTAs use first-party links but stay gated on live produ
   assert.equal(config.git.deploymentEnabled["feature/ctg-contribute-integration-phase3-2026-12-04"], false);
   assert.equal(config.git.deploymentEnabled["release/ctg-contributor-text-beta-2026-12-04"], false);
 });
+
+test("private receipt status stays available when intake is paused (but previews still fail closed)", () => {
+  const f = loadIntake();
+  const paused = environment({ CTG_CONTRIBUTE_INTAKE_ENABLED: "0" });
+  assert.throws(() => f.requireIntakeConfiguration(paused));
+  assert.equal(f.requireIntakeConfiguration(paused, { allowPaused: true }).origin, "https://celebratethegame.org");
+  assert.throws(() => f.requireIntakeConfiguration({ ...paused, VERCEL_ENV: "preview" }, { allowPaused: true }));
+  assert.match(read("app/api/contribute/status/route.ts"), /allowPaused: true/);
+});

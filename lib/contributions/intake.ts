@@ -29,9 +29,9 @@ export function failure(error: unknown) {
   );
 }
 
-export function requireIntakeConfiguration(env: NodeJS.ProcessEnv = process.env) {
+export function requireIntakeConfiguration(env: NodeJS.ProcessEnv = process.env, options: { allowPaused?: boolean } = {}) {
   // A writable Vercel preview or development-to-production crossover is never allowed.
-  if (env.CTG_CONTRIBUTE_INTAKE_ENABLED !== "1" ||
+  if ((env.CTG_CONTRIBUTE_INTAKE_ENABLED !== "1" && !options.allowPaused) ||
       env.CTG_CONTRIBUTE_MODE !== "public_beta" ||
       env.VERCEL_ENV !== "production" ||
       env.CTG_PREVIEW_FIXTURES === "1" ||

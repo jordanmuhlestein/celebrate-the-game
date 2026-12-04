@@ -9,7 +9,8 @@ export const dynamic = "force-dynamic";
 
 export async function POST(req: NextRequest) {
   try {
-    const config = requireIntakeConfiguration();
+    // Contributors can check a private receipt even if new intake is paused.
+    const config = requireIntakeConfiguration(process.env, { allowPaused: true });
     requireSameOrigin(req, config);
     const body = await readSmallJson(req);
     if (typeof body.token !== "string" || !/^[A-Za-z0-9_-]{40,60}$/.test(body.token)) {

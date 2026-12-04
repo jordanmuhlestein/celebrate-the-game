@@ -171,6 +171,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
             <span>CTG may contact me at the email provided if additional details are needed. (Automated emails are not yet enabled.)</span>
           </label>
         </div>
+        <p className={styles.privacyNote}>Please do not share private details about children or anyone else. Your optional email is used only to follow up about this contribution, not for newsletters. We review submissions privately and may independently research, edit, or credit approved stories; you retain ownership of your original work.</p>
         <div className={styles.sectionDivider} />
         <label className={styles.checkLabel}>
           <input type="checkbox" checked={agrees} onChange={(event) => setAgrees(event.target.checked)} required={intakeEnabled} />
