@@ -69,3 +69,17 @@ test("pilot enforces the founder-approved respectful and truthful contributor pr
  assert.match(route,/fields\.mission_attested=form\.get\("mission_attested"\)==="true"/);
  assert.match(policy,/data\.mission_attested!==true/);
 });
+
+test("stable founder editor hostname requires explicit opt-in and exact same-origin requests",()=>{
+ const server=read("contributor-pilot/lib/server.ts");
+ assert.match(server,/const EDITOR_HOST_ORIGIN="https:\/\/editor\.celebratethegame\.org"/);
+ assert.match(server,/CTG_CONTRIBUTOR_EDITOR_ORIGIN===EDITOR_HOST_ORIGIN/);
+ assert.match(server,/process\.env\.CTG_CONTRIBUTOR_PILOT_ORIGIN/);
+ assert.match(server,/new URL\(req\.url\)\.origin!==origin/);
+ assert.match(server,/!accepted\.includes\(origin\)/);
+ assert.match(server,/sec-fetch-site/);
+ assert.match(server,/=== "cross-site"/);
+ // Private Google identity and per-user allowlist remain mandatory on both hosts.
+ assert.match(server,/await publicClient\(\)\.auth\.getUser\(token\)/);
+ assert.match(server,/permitted\.includes\(user\.id\)/);
+});
