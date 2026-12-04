@@ -1,6 +1,6 @@
 # Panther Walk: A Team Parade Through Atlanta
 
-School ID: 125. Slug: `georgia-state-panther-walk`. Word count: 298. Status: draft; editorial audit pending.
+School ID: 125. Slug: `georgia-state-panther-walk`. Word count: 321. Status: draft; editorial audit pending.
 
 ## Story
 
@@ -17,6 +17,8 @@ Musicians, cheerleaders and fans help shape the atmosphere. Their participation 
 You needn't cheer for Georgia State to appreciate the welcome. A traveling fan can enjoy the music and the excitement while still hoping the Panthers' opponent has a wonderful game.
 
 If you explore Georgia State remotely, imagine the Panthers crossing the plaza, with downtown Atlanta around them. The game will soon become about the score. For a few minutes beforehand, it is about people meeting one another and wishing the students well.
+
+A good welcome also leaves space for visiting families to experience the place with curiosity and respect, no matter which colors they wear.
 
 ## Official source
 
