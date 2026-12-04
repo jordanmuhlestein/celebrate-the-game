@@ -2,6 +2,8 @@ import { conferenceStoryExtensions } from "./conferenceStoryExtensions";
 
 export type MembershipKind = "full" | "football-only" | "affiliate" | "independent";
 
+export type ConferenceStoryTheme = "Origins" | "Moments" | "Community" | "Traditions" | "Evolution";
+
 export type ConferenceInstitution = {
   name: string;
   href: string;
@@ -26,7 +28,7 @@ export type ConferencePilot = {
   directorySummary?: string;
   foundedYear?: number | null;
   footballCount?: number;
-  stories: { title: string; summary: string }[];
+  stories: { title: string; summary: string; theme: ConferenceStoryTheme }[];
   affiliateCount?: number;
   fullMembers: ConferenceInstitution[];
   affiliates: ConferenceInstitution[];
@@ -61,9 +63,9 @@ export const conferencePilots: Record<string, ConferencePilot> = {
     introduction: "From a 1953 meeting near Greensboro to a league that now spans the country, the ACC is a gathering of distinct campuses, traditions and sports. Its roster includes Notre Dame in every conference-sponsored sport except football.",
     footballCount: 17,
     stories: [
-      { title: "A conference began with bylaws, newspaper names and a $200 bill", summary: "Seven schools, a naming debate and a modest shared expense started a league whose map would one day stretch far beyond its first footprint." },
-      { title: "The ACC held a women’s basketball tournament before anyone else", summary: "A 1978 championship in Charlottesville connects an early crowd of 2,750 to the tournament’s much larger modern stages." },
-      { title: "The ACC added three campuses and crossed the country", summary: "Cal, SMU and Stanford joined in 2024, while Notre Dame shows why conference membership and football participation are not the same count." },
+      { title: "A conference began with bylaws, newspaper names and a $200 bill", theme: "Origins", summary: "Seven schools, a naming debate and a modest shared expense started a league whose map would one day stretch far beyond its first footprint." },
+      { title: "The ACC held a women’s basketball tournament before anyone else", theme: "Moments", summary: "A 1978 championship in Charlottesville connects an early crowd of 2,750 to the tournament’s much larger modern stages." },
+      { title: "The ACC added three campuses and crossed the country", theme: "Evolution", summary: "Cal, SMU and Stanford joined in 2024, while Notre Dame shows why conference membership and football participation are not the same count." },
     ],
     fullMembers: [
       school("Boston College", "boston-college"), school("California", "cal"), school("Clemson", "clemson"),
@@ -88,9 +90,9 @@ export const conferencePilots: Record<string, ConferencePilot> = {
     historySource: "https://pac-12.com/sports/2024/6/15/about.aspx",
     introduction: "The Pac-12’s new chapter brings nine full members together across the West, carrying a long conference history into a different map. Gonzaga is a full member without football, and sport-specific affiliates add still more paths into the league.",
     stories: [
-      { title: "Washington State won a Rose Bowl before it joined the conference", summary: "A 1916 win over Brown remains in the league’s archive, alongside a chronology that places Washington State’s membership a year later." },
-      { title: "Gonzaga joined a football conference without football", summary: "Gonzaga’s full membership is a vivid reminder that a conference can bring institutions together across sports." },
-      { title: "Two schools kept the Pac-12 name moving", summary: "Oregon State and Washington State maintained the league through its transition before seven new full members arrived in 2026." },
+      { title: "Washington State won a Rose Bowl before it joined the conference", theme: "Moments", summary: "A 1916 win over Brown remains in the league’s archive, alongside a chronology that places Washington State’s membership a year later." },
+      { title: "Gonzaga joined a football conference without football", theme: "Evolution", summary: "Gonzaga’s full membership is a vivid reminder that a conference can bring institutions together across sports." },
+      { title: "Two schools kept the Pac-12 name moving", theme: "Evolution", summary: "Oregon State and Washington State maintained the league through its transition before seven new full members arrived in 2026." },
     ],
     affiliateCount: 12,
     fullMembers: [
@@ -126,9 +128,9 @@ export const conferencePilots: Record<string, ConferencePilot> = {
     historySource: "https://themw.com/sports/2026/5/28/chronology.aspx",
     introduction: "The Mountain West brings together a broad western map and a membership model that reaches beyond football. Its 2026–27 roster includes ten full institutions, eight football programs and sport-specific affiliates whose seasons add new routes through the region.",
     stories: [
-      { title: "Denver hosted a women’s basketball first at mountain time", summary: "In 2012, the Women’s Final Four arrived in the Mountain Time Zone for the first time, according to the conference’s history." },
-      { title: "One Utah school picked first in two pro drafts", summary: "Alex Smith and Andrew Bogut made Utah the first pick in two major pro drafts in 2005, a rare double in the conference chronology." },
-      { title: "A conference can have a football roster and a wider family", summary: "Ten full members and four sport affiliates make the current Mountain West larger than its football standings." },
+      { title: "Denver hosted a women’s basketball first at mountain time", theme: "Moments", summary: "In 2012, the Women’s Final Four arrived in the Mountain Time Zone for the first time, according to the conference’s history." },
+      { title: "One Utah school picked first in two pro drafts", theme: "Community", summary: "Alex Smith and Andrew Bogut made Utah the first pick in two major pro drafts in 2005, a rare double in the conference chronology." },
+      { title: "A conference can have a football roster and a wider family", theme: "Evolution", summary: "Ten full members and four sport affiliates make the current Mountain West larger than its football standings." },
     ],
     fullMembers: [
       school("Air Force", "air-force"), school("Hawai‘i", "hawaii"), school("Nevada", "nevada-reno"),
@@ -157,9 +159,9 @@ export const conferencePilots: Record<string, ConferencePilot> = {
     historySource: "https://theamerican.org/news/2026/11/19/general-james-madison-to-join-american-conference-on-july-1-2027.aspx",
     introduction: "The American Conference’s current name arrived with a 2025 identity refresh, but its institutions carry many different histories. Wichita State is a full member without football; Army and Navy compete in the league in football only.",
     stories: [
-      { title: "A familiar conference name found a new voice", summary: "The 2025 identity gives the league a new public name while its own history records earlier chapters dating to 1979 and 2013." },
-      { title: "Tulane’s season turned on a fourth quarter in Dallas", summary: "A year after going 2–10, Tulane finished 12–2 with a conference title and a 46–45 Cotton Bowl comeback over USC." },
-      { title: "Navy and Army joined the same football league a decade apart", summary: "Navy entered in 2015 and Army in 2024, bringing distinct service academy histories into the same football conference." },
+      { title: "A familiar conference name found a new voice", theme: "Evolution", summary: "The 2025 identity gives the league a new public name while its own history records earlier chapters dating to 1979 and 2013." },
+      { title: "Tulane’s season turned on a fourth quarter in Dallas", theme: "Moments", summary: "A year after going 2–10, Tulane finished 12–2 with a conference title and a 46–45 Cotton Bowl comeback over USC." },
+      { title: "Navy and Army joined the same football league a decade apart", theme: "Evolution", summary: "Navy entered in 2015 and Army in 2024, bringing distinct service academy histories into the same football conference." },
     ],
     fullMembers: [
       school("UAB", "uab"), school("Charlotte", "charlotte"), school("East Carolina", "east-carolina"),

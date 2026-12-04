@@ -41,7 +41,7 @@
 .editorial > p:last-child { margin-bottom: 0; }
 .storyGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
 .storyCard { display: flex; flex-direction: column; min-height: 220px; padding: 20px; border: 1px solid #e1e5dc; border-radius: 13px; background: #fff; }
-.storyNumber { color: #78653e; font-size: .69rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+.storyTheme { color: #78653e; font-size: .69rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
 .storyCard h3 { margin: 13px 0 8px; color: #234448; font: 700 1.25rem/1.2 Georgia, "Times New Roman", serif; }
 .storyCard p { margin: 0; color: #536365; font-size: .92rem; line-height: 1.6; }
 .storyLink { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 17px; color: #235458; font-size: .84rem; font-weight: 800; text-decoration: underline; text-decoration-color: #b99a62; text-underline-offset: 4px; }
