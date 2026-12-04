@@ -81,7 +81,7 @@ export default function ContributionForm(){
        </label>
        {kind==="photo"&&<fieldset className={styles.photoBox}>
          <legend>Photograph and permission</legend>
-         {!photosEnabled&&<p className={styles.hint}><strong>Photo uploads are not yet accepting submissions.</strong> We're completing licensing approval and scanning safeguards first.</p>}
+         {!photosEnabled&&<p className={styles.hint}><strong>Photo uploads are not yet accepting submissions.</strong> We&apos;re completing licensing approval and scanning safeguards first.</p>}
          <label className={styles.field}>Choose an original JPEG, PNG or WebP (up to 4 MB) *
           <input type="file" name="photo" accept="image/jpeg,image/png,image/webp" disabled={!photosEnabled} required={photosEnabled}/>
          </label>
