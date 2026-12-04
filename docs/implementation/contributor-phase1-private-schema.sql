@@ -126,7 +126,7 @@ create index if not exists ctg_events_submission_idx
 -- Intake must always enter the moderation queue rather than inserting
 -- directly as approved, published or spam-cleared.
 create or replace function ctg_contributions.guard_submission_intake()
-returns trigger language plpgsql security invoker set search_path = '' as $
+returns trigger language plpgsql security invoker set search_path = '' as $$
 begin
   if new.status <> 'received' or new.published_at is not null
       or new.affiliation_verified_at is not null or new.affiliation_verified_by is not null
@@ -135,7 +135,7 @@ begin
   end if;
   return new;
 end;
-$;
+$$;
 drop trigger if exists ctg_intake_initial_status on ctg_contributions.contributor_submissions;
 create trigger ctg_intake_initial_status
   before insert on ctg_contributions.contributor_submissions
@@ -165,7 +165,7 @@ create trigger ctg_reviews_append_only
 -- Reject a rights review referring to an asset of another submission.
 -- This guards against accidental cross-submission approval association.
 create or replace function ctg_contributions.guard_review_asset()
-returns trigger language plpgsql security invoker set search_path = '' as $
+returns trigger language plpgsql security invoker set search_path = '' as $$
 begin
   if new.asset_id is not null and not exists (
     select 1 from ctg_contributions.submission_assets a
@@ -175,7 +175,7 @@ begin
   end if;
   return new;
 end;
-$;
+$$;
 drop trigger if exists ctg_review_asset_integrity on ctg_contributions.editorial_reviews;
 create trigger ctg_review_asset_integrity
   before insert on ctg_contributions.editorial_reviews
