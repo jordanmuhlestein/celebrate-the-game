@@ -1,27 +1,27 @@
-# The Jaguar in Mobile: A School Finds Its Symbol
+# Hancock Whitney Stadium: The Day Football Came Home to Campus
 
-School ID: 131. Slug: `south-alabama-mobile-jaguar-history`. Word count: 326. Status: research draft pending independent audit.
+School ID: 131. Slug: `south-alabama-hancock-whitney-stadium`. Word count: 340. Status: research draft pending independent audit.
 
 ## Story
 
-What should a new university choose as its athletic mascot? At South Alabama, the answer came early: in 1965, the school's Board of Trustees selected the Jaguar. The choice gave a growing institution in Mobile a symbol that would become familiar across generations of students and athletes.
+For its first eleven seasons, South Alabama football played away from the university's main campus at Ladd-Peebles Stadium. In September 2020, the Jaguars opened a new home of their own: Hancock Whitney Stadium, built on campus in Mobile.
 
-A jaguar is an impressive animal, associated with strength and agility. But there is a distinction between admiring a species and turning it into a sports personality. Real jaguars have their own ecological roles and need appropriate care; the university's costumed mascot gives fans a friendly, imaginative version of the animal.
+The university's facilities history dates the first game to September 12, 2020, against Tulane. The stadium, completed after construction began in 2018, was designed to bring the college football experience closer to classrooms, students and the people who spend their days at South Alabama. For many alumni and supporters, that change was as meaningful as any single result.
 
-South Alabama's official history includes the story of Mischka, a live jaguar brought to campus in the late 1960s. Students helped name the animal in 1969. It's a vivid reminder of how differently institutions sometimes approached mascot traditions in earlier eras.
+The opening game didn't end the way the Jaguars hoped. Tulane won 27–24, coming from behind in the closing part of the game. But a stadium's first night is bigger than its final score. A new building begins gathering stories as soon as its doors open, including moments of joy and disappointment.
 
-The school's athletics program developed over time, adding teams and facilities that offered new ways for students to gather. The Jaguar symbol became one point of continuity, recognizable whether the occasion was a basketball game, baseball outing or football Saturday.
+The on-campus setting offers a different kind of connection. Students can associate the stadium with familiar roads and university places rather than treating the game as an outing to an unrelated venue. Families attending for the first time get to see the campus where their team studies and trains.
 
-For a child meeting South Alabama for the first time, the animal is an easy conversation starter. What does a jaguar look like? Where do jaguars live? Why did the university choose that particular creature? Those questions can connect a sports visit to curiosity about wildlife and geography.
+The stadium's design includes a videoboard, lighting and areas intended to make game days comfortable and lively. Those features are useful, but the real atmosphere comes from people: students cheering, musicians performing and parents pointing out familiar faces to children.
 
-The city around the university adds another layer of identity. Mobile's Gulf Coast setting, historic neighborhoods and community gatherings are part of what visitors can discover when they travel to see the Jaguars.
+There's also a distinctly Mobile story here. The city is part of the Gulf Coast, with neighborhoods and traditions that help make a trip to South Alabama different from visiting any other school. A football weekend can be the start of exploring that culture.
 
-For alumni, a familiar mascot may bring back the university they remember; for current students, it helps define the one they are still creating. Both groups can share an affection for the symbol while recognizing that traditions change.
+Visiting supporters can appreciate the university's new home without changing their own loyalties. The best stadiums make room for everyone to enjoy the event.
 
-If you visit South Alabama, look beyond the mascot costume for the people and place behind it. The best school symbols invite discovery rather than ending the conversation.
+When you watch a game at Hancock Whitney Stadium, remember its first night in 2020. A home becomes special not because a team wins every game there, but because people return and build memories together.
 
 ## Official source
 
-https://usajaguars.com/sports/2010/6/30/GEN_0630101424
+https://usajaguars.com/facilities/hancock-whitney-stadium/1
 
 No unlicensed images, audio, logos or song lyrics added.
