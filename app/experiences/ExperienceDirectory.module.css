@@ -1,0 +1,14 @@
+/* Experience cards carry each school's reviewed primary and secondary palette. */
+.card{display:flex;flex-direction:column;min-width:0;min-height:270px;border:1px solid #e3ddd0;border-radius:14px;overflow:hidden;background:#fff;text-decoration:none;color:#253632;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #233a3520}
+.card:focus-visible{outline:3px solid #976a20;outline-offset:4px}
+.schoolBanner{height:92px;position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;padding:13px 24px 18px;overflow:hidden}
+.bannerSchool{position:relative;z-index:2;max-width:78%;text-align:center;font-family:Georgia,"Times New Roman",serif;font-size:clamp(1rem,1.5vw,1.28rem);font-weight:bold;line-height:1.18;text-shadow:0 1px 2px #0002}
+.secondaryTriangle{position:absolute;right:0;top:0;bottom:5px;width:30%;clip-path:polygon(100% 0,100% 100%,0 100%);z-index:1}
+.secondaryRule{position:absolute;left:0;right:0;bottom:0;height:5px}
+.cardBody{display:flex;flex:1;flex-direction:column;padding:21px 23px 22px}
+.cardBody h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:clamp(1.35rem,2vw,1.65rem);line-height:1.25;color:#234448;margin:0 0 12px}
+.cardBody p{line-height:1.65;margin:0 0 20px;color:#46554f}
+.cardLink{margin-top:auto;font-weight:800;color:#956414}
+@media(max-width:760px){.card{min-height:220px}.schoolBanner{height:80px}.bannerSchool{font-size:1.1rem}.cardBody{padding:20px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
