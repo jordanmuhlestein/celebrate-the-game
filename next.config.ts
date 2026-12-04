@@ -21,6 +21,7 @@ if (
 }
 
 const fixtureModule = "./lib/preview/fixture-client.ts";
+const contributorStub = "./lib/contributions/fixture-intake.ts";
 
 const nextConfig: NextConfig = {
   experimental: {
@@ -28,9 +29,10 @@ const nextConfig: NextConfig = {
   },
   env: { NEXT_PUBLIC_CTG_FIXTURE_MODE: fixturePreview ? "1" : "0" },
   ...(fixturePreview && {
-    turbopack: { resolveAlias: { "@/lib/supabase": fixtureModule } },
+    turbopack: { resolveAlias: { "@/lib/supabase": fixtureModule, "@/lib/contributions/intake": contributorStub } },
     webpack(config) {
       config.resolve.alias["@/lib/supabase"] = resolve(fixtureModule);
+      config.resolve.alias["@/lib/contributions/intake"] = resolve(contributorStub);
       return config;
     },
     async headers() {
