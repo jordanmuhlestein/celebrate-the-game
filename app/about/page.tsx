@@ -12,6 +12,7 @@ return <main className={styles.page}>
    <figure className={styles.aboutPhoto}>
     <Image src="/images/founder-family-about.webp" alt="The founder with two of his children enjoying a BYU game, with stadium food nearby" width={800} height={1000} sizes="(max-width: 760px) 90vw, 40vw" priority className={styles.aboutPhotoImage} />
     <figcaption className={styles.aboutPhotoCaption}>Some of my favorite college sports memories involve my family, a good game, and something delicious from the concession stand.</figcaption>
+    <div className={styles.founderIdentity}><strong>Jordan Muhlestein</strong><span>Founder, Celebrate The Game</span><span>Orem, Utah</span></div>
    </figure>
  </div></div></header>
  <section className={styles.section}><div className={styles.shell}><div className={styles.aboutProse}>

@@ -33,3 +33,10 @@
 .founderStoryPhotoImage{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
 .founderStoryPhoto figcaption{border-left:3px solid #d5a14a;padding:10px 14px;margin-top:12px;color:#52615a;font:italic .93rem/1.6 Georgia,'Times New Roman',serif}
 @media(max-width:760px){.aboutPhoto{max-width:520px;width:100%;margin:0 auto}.founderStoryPhoto{margin:2rem 0 2.35rem}}
+
+/* Founder identity: introduced on About and credited on the long-form feature. */
+.founderIdentity{display:flex;flex-direction:column;gap:2px;padding:11px 10px 10px;border-top:1px solid #e8e2d8;color:#234448;font-size:.91rem;line-height:1.45}
+.founderIdentity strong{font-family:Georgia,"Times New Roman",serif;font-size:1.19rem}
+.founderIdentity span{color:#54625d}
+.storyByline{font-size:.92rem;font-weight:700;letter-spacing:.02em;color:#234448;margin:12px 0 20px}
+.storyByline span{font-weight:400;color:#66766e}

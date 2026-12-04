@@ -11,6 +11,7 @@ export default function FounderStory(){return <main className={styles.storyPage}
   <Link href="/about" className={styles.backLink}>← About Celebrate The Game</Link>
   <p className={styles.eyebrow} style={{marginTop:40}}>A note from the founder</p>
   <h1 className={styles.storyTitle}>There&apos;s More to Love Than the Final Score</h1>
+  <p className={styles.storyByline}>By Jordan Muhlestein <span>· Orem, Utah</span></p>
   <p className={styles.storyDeck}>Family traditions. Great rivalries. A lifetime of wonderful stories—and a simple invitation to enjoy the game together.</p>
   <div className={styles.storyBody}>{story.split(/\n\n/).map((part, i) => part.startsWith("## ") ? <h2 key={i}>{part.slice(3)}</h2> : <Fragment key={i}>
     <p>{renderInline(part)}</p>
