@@ -20,7 +20,7 @@ export default function StatusView(){
  },[]);
  return <main className={styles.page}>
   <header className={styles.hero}><span className={styles.eyebrow}>CTG · PRIVATE SUBMISSION STATUS</span>
-    <h1>Your school's story <em>matters.</em></h1>
+    <h1>Your school&apos;s story <em>matters.</em></h1>
     <p>Thank you for helping fans appreciate the people, places and traditions behind college sports.</p>
   </header>
   <section className={styles.panel}>
