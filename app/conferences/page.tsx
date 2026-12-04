@@ -1,10 +1,13 @@
 import Link from "next/link";
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 import DirectoryIntro from "@/components/DirectoryIntro";
 import pageStyles from "@/components/DirectoryPage.module.css";
 import ConferencesDirectory from "./ConferencesDirectory";
 
+export const dynamic = "force-dynamic";
+
 export default async function ConferencesPage() {
+  const supabase = getSupabase();
   const { data: conferences, error } = await supabase
     .from("conferences")
     .select("ConferenceID, ConferenceName, ConferenceAbbreviation, ConferenceSlug, ConferencePrimaryColor, ConferenceSecondaryColor, FoundedYear, ConferenceDescription")

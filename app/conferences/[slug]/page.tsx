@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { supabase } from "@/lib/supabase";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
+import { getSupabase } from "@/lib/supabase";
 
 export default async function ConferencePage({
   params,
@@ -8,6 +8,8 @@ export default async function ConferencePage({
   params: Promise<{ slug: string }>;
 }) {
 const { slug } = await params;
+
+const supabase = getSupabase();
 
 const { data } = await supabase
   .from("conferences")

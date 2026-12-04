@@ -1,10 +1,13 @@
 import Link from "next/link";
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 import DirectoryIntro from "@/components/DirectoryIntro";
 import pageStyles from "@/components/DirectoryPage.module.css";
 import SchoolsDirectory from "./SchoolsDirectory";
 
+export const dynamic = "force-dynamic";
+
 export default async function SchoolsPage() {
+  const supabase = getSupabase();
   const { data: schools, error } = await supabase
     .from("schools")
     .select(`

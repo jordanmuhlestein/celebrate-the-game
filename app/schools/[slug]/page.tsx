@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
 import { getPilotRivalriesForSchool, externalRivalrySchools, pilotSchools } from "@/lib/rivalries/verifiedPilots";
@@ -18,6 +18,7 @@ export default async function SchoolPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const supabase = getSupabase();
   const { data: school } = await supabase
     .from("schools")
     .select(`

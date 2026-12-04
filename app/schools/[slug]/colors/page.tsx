@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
 import styles from "./SchoolColorStory.module.css";
 
@@ -41,6 +41,7 @@ export default async function SchoolColorHistoryPage({
     notFound();
   }
 
+  const supabase = getSupabase();
   const { data: school, error } = await supabase
     .from("schools")
     .select("SchoolName, PrimaryColor, SecondaryColor, SchoolColors")
