@@ -5,11 +5,11 @@ const { readFileSync } = require("node:fs");
 const path = require("node:path");
 function read(relative) { return readFileSync(path.resolve(__dirname, "..", relative), "utf8"); }
 
-test("first-party contributor preview remains unindexed and disabled without explicit production gates", () => {
+test("first-party contributor page disables intake without production gates", () => {
   const page = read("app/contribute/page.tsx");
   const form = read("app/contribute/ContributionPreviewForm.tsx");
   assert.match(page, /robots:\s*\{\s*index:\s*true/);
-  assert.match(page, /Design preview/);
+  assert.match(page, /Contributions are temporarily unavailable/);
   assert.match(page, /Nothing you enter will be sent or saved/);
   assert.match(page, /intakeEnabled = false/);
   assert.match(page, /requireIntakeConfiguration\(\)/);

@@ -28,7 +28,7 @@ function environment(extra = {}) {
     ...extra,
   };
 }
-test("intake fails closed unless fully configured on production and isolated from main and pilot databases", () => {
+test("intake fails closed unless fully configured on production and isolated from core school data", () => {
   const f = loadIntake();
   for (const settings of [
     { CTG_CONTRIBUTE_INTAKE_ENABLED: "0" },
@@ -99,7 +99,7 @@ test("public beta needs no invitations, yet private receipts stay hashed and fra
   assert.doesNotMatch(api, /verifyPilotInvitation/);
 });
 test("rate-limit input uses Vercel-normalized IP headers, not a visitor-supplied value", () => {
-  const f = loadIntake();
+  const f = loadIntake({ VERCEL_ENV: "production" });
   const req = { headers: new Headers({ "x-vercel-forwarded-for": "198.51.100.2" }) };
   assert.match(f.visitorDigest(req, "s".repeat(40)), /^[a-f0-9]{64}$/);
   assert.throws(() => f.visitorDigest({ headers: new Headers() }, "s".repeat(40)));
@@ -131,4 +131,5 @@ test("school and article CTAs use first-party links but stay gated on live produ
   assert.match(links, /URLSearchParams/);
   const config = JSON.parse(read("vercel.json"));
   assert.equal(config.git.deploymentEnabled["feature/ctg-contribute-integration-phase3-2026-12-04"], false);
+  assert.equal(config.git.deploymentEnabled["release/ctg-contributor-text-beta-2026-12-04"], false);
 });
