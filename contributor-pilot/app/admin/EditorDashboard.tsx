@@ -1,0 +1,174 @@
+"use client";
+import {useCallback,useEffect,useMemo,useState} from "react";
+import {createClient} from "@supabase/supabase-js";
+import styles from "../theme.module.css";
+
+type Photo={id:string;filename:string;scan_status:string;mime_type:string};
+type Submission={
+ id:string;kind:string;school_name:string;title:string|null;
+ description:string;evidence_notes:string|null;contributor_name:string|null;
+ contributor_email:string|null;proposed_correction_url:string|null;
+ status:string;received_at:string;photo_count:number;photos:Photo[];
+};
+
+export default function EditorDashboard(){
+ const [token,setToken]=useState("");
+ const [email,setEmail]=useState("");
+ const [userId,setUserId]=useState("");
+ const [items,setItems]=useState<Submission[]>([]);
+ const [selected,setSelected]=useState<string|null>(null);
+ const [notes,setNotes]=useState("");
+ const [filter,setFilter]=useState("all");
+ const [loading,setLoading]=useState(false);
+ const [message,setMessage]=useState("");
+ const url=process.env.NEXT_PUBLIC_CTG_DEV_SUPABASE_URL;
+ const key=process.env.NEXT_PUBLIC_CTG_DEV_SUPABASE_ANON_KEY;
+ const client=useMemo(()=>url && key?createClient(url,key,{auth:{detectSessionInUrl:true,flowType:"pkce"}}):null,[url,key]);
+
+ const fetchQueue=useCallback(async (jwt:string)=>{
+   if(!jwt)return;
+   const response=await fetch("/api/editor",{headers:{Authorization:`Bearer ${jwt}`},cache:"no-store"});
+   const body=await response.json();
+   if(!response.ok)throw new Error(body.error||"Unable to load private editorial queue.");
+   setItems(body.submissions||[]);
+   setMessage("");
+ },[]);
+
+ useEffect(()=>{
+   if(!client)return;
+   let active=true;
+   void client.auth.getSession().then(({data})=>{
+     if(active&&data.session){
+       setToken(data.session.access_token);
+       setEmail(data.session.user.email||"");
+       setUserId(data.session.user.id);
+     }
+   });
+   const {data:listener}=client.auth.onAuthStateChange((_event,session)=>{
+     if(!active)return;
+     setToken(session?.access_token||"");
+     setEmail(session?.user.email||"");
+     setUserId(session?.user.id||"");
+   });
+   return ()=>{active=false;listener.subscription.unsubscribe();};
+ },[client]);
+
+ useEffect(()=>{
+   if(!token)return;
+   let active=true;
+   void fetchQueue(token).catch(e=>{if(active)setMessage(e instanceof Error?e.message:"Unable to load queue.");});
+   return ()=>{active=false;};
+ },[token,fetchQueue]);
+
+ async function signIn(){
+   if(!client)return;
+   setMessage("");
+   const {error}=await client.auth.signInWithOAuth({
+     provider:"google",
+     options:{redirectTo:window.location.origin+"/admin"}
+   });
+   if(error)setMessage(error.message);
+ }
+ async function signOut(){
+   await client?.auth.signOut();
+   setItems([]);setToken("");setEmail("");setUserId("");setSelected(null);
+ }
+ async function decide(action:string){
+   if(!selected||!token||loading)return;
+   setLoading(true);setMessage("");
+   try{
+     const response=await fetch("/api/editor",{
+       method:"POST",cache:"no-store",
+       headers:{"content-type":"application/json",Authorization:`Bearer ${token}`},
+       body:JSON.stringify({id:selected,action,notes})
+     });
+     const result=await response.json();
+     if(!response.ok)throw new Error(result.error||"Unable to record review.");
+     await fetchQueue(token);
+     setMessage("Editorial decision recorded privately. Nothing was published.");
+     setSelected(null);setNotes("");
+   }catch(x){setMessage(x instanceof Error?x.message:"Review failed.");}
+   finally{setLoading(false);}
+ }
+ const visible=items.filter(i=>filter==="all"||i.status===filter);
+ const current=items.find(i=>i.id===selected);
+ return <main className={styles.page}>
+   <header className={styles.hero}>
+     <span className={styles.eyebrow}>CELEBRATE THE GAME · EDITORIAL</span>
+     <h1>Contributor <em>Review</em></h1>
+     <p>A private, welcoming place to review stories that fans and schools share.</p>
+     <p className={styles.motto}>AI may assist later; every editorial decision remains yours.</p>
+   </header>
+   <div className={styles.previewNotice}>
+     Private development dashboard. This pilot does not publish or edit live CTG content. Submitted photos remain in private quarantine until a separate safety and rights review.
+   </div>
+   {!client&&<section className={styles.panel}><h2>Google sign-in needs configuration</h2><p>Connect the isolated development Supabase project and its public browser key to this pilot app. Never enter a service-role key in the browser.</p></section>}
+   {client&&!token&&<section className={styles.panel}>
+      <h2>Founder sign-in</h2>
+      <p>Use your approved Google account. CTG verifies the session on the server and checks a private editor-ID allowlist.</p>
+      <button type="button" className={styles.primaryButton} onClick={signIn}>Continue with Google</button>
+      <p className={styles.hint}>The Google OAuth provider and its redirect URL must first be enabled in the development Supabase project.</p>
+   </section>}
+   {token&&<div>
+     <div className={styles.actions} style={{margin:"20px 0"}}>
+       <span>Signed in as <strong>{email||"Google account"}</strong></span>
+       <button type="button" className={styles.secondaryButton} onClick={signOut}>Sign out</button>
+       <button type="button" className={styles.secondaryButton} onClick={()=>void fetchQueue(token).catch(x=>setMessage(String(x)))}>Refresh queue</button>
+     </div>
+     <div className={styles.stats}>
+       <div><strong>{items.length}</strong><span>In review queue</span></div>
+       <div><strong>{items.filter(i=>i.status==="received").length}</strong><span>New contributions</span></div>
+       <div><strong>{items.filter(i=>i.status==="approved_for_draft").length}</strong><span>Ready for drafting</span></div>
+     </div>
+     {message&&<p role="status" className={styles.previewNotice}>{message}{message.includes("not approved")&&userId&&<span> Your account ID is <code>{userId}</code>. It must be explicitly allowlisted server-side.</span>}</p>}
+     <section className={styles.panel}>
+       <div className={styles.sectionTitle}><span className={styles.step}>01</span>
+        <div><h2>Private moderation queue</h2><p>Review the most promising submissions first; don't let the queue become another full-time job.</p></div>
+       </div>
+       <label className={styles.field}>Filter review status
+         <select value={filter} onChange={e=>setFilter(e.target.value)}>
+           <option value="all">All submissions</option><option value="received">New</option>
+           <option value="research">Needs research</option>
+           <option value="needs_information">Needs information</option>
+           <option value="approved_for_draft">Approved for draft only</option>
+           <option value="declined">Declined</option>
+         </select>
+       </label>
+       <div className={styles.queue} style={{marginTop:16}}>
+         {visible.length===0&&<p>No submissions in this view.</p>}
+         {visible.map(item=><button type="button" key={item.id} className={styles.queueItem}
+           onClick={()=>{setSelected(item.id);setNotes("");}} aria-expanded={selected===item.id}>
+           <span><strong>{item.title||item.school_name}</strong>
+             <small>{item.school_name} · {item.kind} · {new Date(item.received_at).toLocaleDateString()}</small></span>
+           <span className={styles.status}>{item.status.replaceAll("_"," ")}</span>
+         </button>)}
+       </div>
+       {current&&<section className={styles.reviewDetail}>
+         <div className={styles.sectionTitle}><span className={styles.step}>02</span>
+          <div><h2>{current.title||current.school_name}</h2><p>{current.school_name} · {current.kind}</p></div>
+         </div>
+         <p>{current.description}</p>
+         <p><strong>Sources / memories:</strong> {current.evidence_notes||"None provided"}</p>
+         {current.proposed_correction_url&&<p><a href={current.proposed_correction_url} target="_blank" rel="noreferrer">Read the article being corrected</a></p>}
+         <p><strong>Contributor:</strong> {current.contributor_name||"Not provided"} {current.contributor_email&&` · ${current.contributor_email}`}</p>
+         {current.photo_count>0&&<div>
+           <h3>Private photographs ({current.photo_count})</h3>
+           {current.photos.map(p=><p key={p.id}><strong>{p.filename}</strong> · {p.scan_status} · Not available for public display</p>)}
+           <p className={styles.hint}>A separate image-scanning and rights-verification workflow must clear each photo before any display or publication.</p>
+         </div>}
+         <label className={styles.field}>Private editorial notes
+           <textarea value={notes} onChange={e=>setNotes(e.target.value)} maxLength={3000} rows={3} placeholder="What should we verify, and why?"/>
+         </label>
+         <div className={styles.actions}>
+          <button disabled={loading} type="button" className={styles.primaryButton} onClick={()=>void decide("approve_draft")}>Approve for draft</button>
+          <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("research")}>Needs research</button>
+          <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("request_information")}>Request information</button>
+          <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("decline")}>Decline</button>
+         </div>
+         <p className={styles.hint}>Draft approval is not publication. Published CTG stories remain unchanged.</p>
+       </section>}
+     </section>
+   </div>}
+   {message&&!token&&<p role="alert" className={styles.previewNotice}>{message}</p>}
+ </main>;
+}
