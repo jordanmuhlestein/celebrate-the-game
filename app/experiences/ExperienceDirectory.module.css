@@ -12,3 +12,19 @@
 .cardLink{margin-top:auto;font-weight:800;color:#956414}
 @media(max-width:760px){.card{min-height:220px}.schoolBanner{height:80px}.bannerSchool{font-size:1.1rem}.cardBody{padding:20px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.filters{display:flex;flex-wrap:wrap;gap:14px;align-items:end;background:#f8f6f0;border:1px solid #e3ddd0;border-radius:12px;padding:17px 20px;margin:22px 0 15px}
+.filterField{display:flex;flex-direction:column;gap:7px;min-width:220px;flex:1 1 260px}
+.filterField label{font-size:.77rem;font-weight:800;letter-spacing:.06em;color:#344942}
+.filterField input,.filterField select{appearance:auto;width:100%;border:1px solid #bdb6a8;border-radius:7px;background:white;color:#233332;padding:11px 12px;font:inherit;min-height:46px}
+.filterField input:focus-visible,.filterField select:focus-visible,.clearButton:focus-visible,.moreButton:focus-visible,.emptyState button:focus-visible{outline:3px solid #976a20;outline-offset:3px}
+.clearButton,.moreButton,.emptyState button{background:#234448;color:#fff;border:0;border-radius:7px;min-height:46px;padding:10px 18px;font:inherit;font-weight:800;cursor:pointer}
+.clearButton{background:transparent;color:#234448;border:1px solid #234448}
+.resultCount{font-size:.9rem;color:#53625c;margin:4px 0 19px}
+.moreWrap{text-align:center;margin-top:27px}
+.moreButton{padding:13px 29px}
+.emptyState{background:#f8f6f0;border:1px solid #e3ddd0;border-radius:12px;padding:30px}
+.emptyState h3{font:normal 1.7rem Georgia,"Times New Roman",serif;color:#234448;margin:0 0 10px}
+.emptyState p{line-height:1.6}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.filters{padding:14px}.filterField{min-width:180px}}
