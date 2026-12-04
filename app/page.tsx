@@ -1,248 +1,55 @@
-import CTGWordmark from "@/components/CTGWordmark";
 import Link from "next/link";
-
-export default function HomePage() {
-  return (
-    <main
-      style={{
-        maxWidth: "1100px",
-        margin: "0 auto",
-        padding: "40px 20px",
-        overflowWrap: "anywhere",
-      }}
-    >
-      <div
-  style={{
-    textAlign: "center",
-    marginBottom: "60px",
-    paddingTop: "40px",
-  }}
->
-  <div
-    role="img"
-    aria-label="Celebrate The Game"
-    style={{ width: "min(100%, 580px)", margin: "0 auto 24px" }}
-  >
-    <CTGWordmark onLightBackground />
-  </div>
-
-  <div
-    style={{
-      width: "120px",
-      height: "4px",
-      backgroundColor: "var(--ctg-heritage-teal)",
-      margin: "0 auto 24px",
-      borderRadius: "999px",
-    }}
-  />
-
-  <p
-    style={{
-      fontSize: "1.4rem",
-      fontWeight: "600",
-      color: "#444",
-      maxWidth: "800px",
-      margin: "0 auto",
-      lineHeight: "1.6",
-    }}
-  >
-    Cheer for your team. Respect your opponent.
-    Celebrate the game.
-  </p>
-</div>
-
-      <div
-  style={{
-    backgroundColor: "var(--ctg-warm-ivory)",
-    borderLeft: "6px solid var(--ctg-heritage-teal)",
-    padding: "36px",
-    borderRadius: "12px",
-    marginBottom: "50px",
-    boxShadow: "0 2px 10px rgba(0,0,0,0.05)",
-  }}
->
-  <h2
-    style={{
-      marginTop: 0,
-      color: "var(--ctg-heritage-teal)",
-      fontSize: "1.75rem",
-    }}
-  >
-    Our Mission
-  </h2>
-
-  <p
-    style={{
-      lineHeight: "1.9",
-      fontSize: "1.1rem",
-      color: "#333",
-    }}
-  >
-    Celebrate The Game is a growing project dedicated
-    to joyful, respectful fandom in college sports.
-    We believe every school, team, rivalry,
-    tradition, and game day experience has something
-    worth celebrating. Whether you&apos;re preparing for a
-    road trip, learning about a rival, introducing a
-    child to college sports, or simply exploring the
-    history and culture of the game, our goal is to
-    help fans cheer passionately for their team while
-    appreciating the people, traditions, and communities
-    that make college athletics special.
-  </p>
-<div
-  style={{
-    display: "flex",
-    justifyContent: "center",
-    gap: "40px",
-    marginBottom: "50px",
-    flexWrap: "wrap",
-  }}
-><p>  </p>
-  <div>
-    <strong>138</strong>
-    <br />
-    Schools
-  </div>
-
-  <div>
-    <strong>11</strong>
-    <br />
-    Conferences
-  </div>
-
-  <div>
-    <strong>20+</strong>
-    <br />
-    Rivalries
-  </div>
-</div>
-  <p
-    style={{
-      textAlign: "center",
-      fontWeight: "700",
-      fontSize: "1.2rem",
-      color: "var(--ctg-heritage-teal)",
-      marginTop: "30px",
-    }}
-  >
-    Cheer for your team. Respect your opponent.
-    Celebrate the game.
-  </p>
-  
-</div>
-
-      <div
-        style={{
-          display: "grid",
-          gridTemplateColumns:
-            "repeat(auto-fit, minmax(min(100%, 300px), 1fr))",
-          gap: "20px",
-          marginBottom: "50px",
-        }}
-      >
-        <Link
-          href="/schools"
-          style={{
-            textDecoration: "none",
-            color: "inherit",
-          }}
-        >
-          <div
-            style={{
-  border: "1px solid #d7d7d7",
-  borderRadius: "14px",
-  padding: "32px",
-  boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
-  height: "100%",
-  transition: "all 0.2s ease",
-  backgroundColor: "#FFFFFF",
-}}
-          >
-            <h2
-  style={{
-    color: "var(--ctg-heritage-teal)",
-    marginBottom: "16px",
-  }}
->
-  Schools Directory
-</h2>
-
-            <p>
-              Explore schools across college football.
-              Learn about traditions, rivalries, campus
-              landmarks, histories, colors, and visitor
-              information.
-            </p>
-          </div>
-        </Link>
-
-        <Link
-          href="/conferences"
-          style={{
-            textDecoration: "none",
-            color: "inherit",
-          }}
-        >
-          <div
-            style={{
-              border: "1px solid #ddd",
-              borderRadius: "12px",
-              padding: "24px",
-              boxShadow:
-                "0 2px 8px rgba(0,0,0,0.1)",
-              height: "100%",
-            }}
-          >
-            <h2
-  style={{
-    color: "var(--ctg-heritage-teal)",
-    marginBottom: "16px",
-  }}
->
-  Conferences Directory
-</h2>
-
-            <p>
-              Browse conferences, discover member schools,
-              and learn about the unique identities and
-              traditions of each league.
-            </p>
-          </div>
-        </Link>
-      </div>
-
-      <div
-  style={{
-    marginTop: "60px",
-    textAlign: "center",
-  }}
->
-  <h2
-    style={{
-      color: "var(--ctg-heritage-teal)",
-      marginBottom: "30px",
-    }}
-  >
-    Explore College Sports
-  </h2>
-
-  <div
-    style={{
-      display: "grid",
-      gridTemplateColumns:
-        "repeat(auto-fit, minmax(min(100%, 220px), 1fr))",
-      gap: "20px",
-    }}
-  >
-    <div>School Histories</div>
-    <div>Rivalries</div>
-    <div>Traditions</div>
-    <div>Campus Landmarks</div>
-    <div>Visitor Information</div>
-    <div>Conference Memberships</div>
-  </div>
-</div>
-    </main>
-  );
+import type { Metadata } from "next";
+import { fixtureTables } from "@/lib/preview/fixtures";
+import SchoolFinder from "@/components/home/SchoolFinder";
+import DailySpotlight from "@/components/home/DailySpotlight";
+import styles from "./WelcomeHome.module.css";
+export const dynamic = "force-dynamic";
+export const metadata: Metadata = { title: "Welcome Home | Celebrate The Game", description: "Every school has a story. Every fan belongs. Find your school, explore a rivalry, and experience traditions that make college sports worth celebrating." };
+type SchoolChoice={slug:string;name:string;nickname:string;aliases:string[]};
+async function findSchools():Promise<SchoolChoice[]>{
+  const fixture=process.env.CTG_PREVIEW_FIXTURES==="1" || process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE==="1";
+  if(fixture) return fixtureTables.schools.map(s=>({slug:s.SchoolSlug,name:s.SchoolName,nickname:s.Nickname??"",aliases:s.school_aliases?.map(a=>a.alias)??[]}));
+  try{
+    const {supabase}=await import("@/lib/supabase");
+    const {data,error}=await supabase.from("schools").select("SchoolName,SchoolSlug,Nickname,school_aliases(alias)").order("SchoolName");
+    if(error) throw error;
+    return (data??[]).map(s=>({slug:s.SchoolSlug,name:s.SchoolName,nickname:s.Nickname??"",aliases:(s.school_aliases??[]).map(a=>a.alias)}));
+  }catch(error){console.error("Homepage schools unavailable",error);return [];}
+}
+export default async function HomePage(){
+ const schools=await findSchools();
+ return <main className={styles.page}>
+  <header className={styles.hero}>
+   <div className={styles.shell}>
+    <p className={styles.eyebrow} style={{textAlign:"center"}}>Welcome to Celebrate The Game</p>
+    <h1 className={styles.headline}>Every school has a story.<br/>Every fan belongs.</h1>
+    <p className={styles.subheading}>There’s something wonderful about loving your team. And something even better about discovering what makes another team special.</p>
+    <p className={styles.motto}>Cheer for your team. Respect your opponent. Celebrate the game.</p>
+   </div>
+   <div className={styles.heroArtwork} role="img" aria-label="An original collegiate illustration of families and fans walking through a vibrant autumn campus toward a stadium on game day">
+    <span className={styles.imageCaption}>An imagined college town. A welcome for every fan.</span>
+   </div>
+  </header>
+  <div className={styles.searchSection}><div className={styles.searchCard}>
+    <p className={styles.eyebrow}>Your journey starts here</p><h2 className={styles.searchTitle}>First, find your school.</h2>
+    <SchoolFinder schools={schools}/>
+    <p className={styles.searchHint}>Search by school, nickname, or abbreviation — every school belongs here.</p>
+    <Link className={styles.searchLink} href="/schools">Or browse all schools ↗</Link>
+  </div></div>
+  <section className={styles.section} aria-labelledby="doors-heading"><div className={styles.shell}>
+    <p className={styles.eyebrow}>So much worth discovering</p><h2 id="doors-heading" className={styles.sectionHeading}>Three ways to fall in love with the game.</h2>
+    <p className={styles.intro}>Start with the school you love. Stay for the stories, traditions, and people that make every university worth knowing.</p>
+    <div className={styles.doorGrid}>
+      <Link href="/schools" className={styles.door}><span className={styles.doorIcon} aria-hidden="true">⌕</span><h3>Find your school</h3><p>Get to know your own colors, history, traditions, and the community behind them.</p><span>Explore schools ↗</span></Link>
+      <Link href="/rivalries" className={styles.door}><span className={styles.doorIcon} aria-hidden="true">⚑</span><h3>Explore a rivalry</h3><p>Great rivals make great stories. Discover both sides of college sports’ greatest matchups.</p><span>Explore rivalries ↗</span></Link>
+      <Link href="/schools" className={styles.door}><span className={styles.doorIcon} aria-hidden="true">✦</span><h3>Experience a tradition</h3><p>From unforgettable entrances to favorite game-day treats, virtually step into the experience.</p><span>Discover traditions ↗</span></Link>
+    </div>
+  </div></section>
+  <section className={styles.section+" "+styles.sectionAlt} aria-label="Daily editorial discoveries"><div className={styles.shell}>
+    <p className={styles.eyebrow}>Today’s collegiate field guide</p><h2 className={styles.sectionHeading}>Something wonderful to discover.</h2><p className={styles.intro}>A new lead story each day, and a little more to explore whenever curiosity strikes.</p>
+    <DailySpotlight dayIndex={Math.floor(Date.now()/86400000)}/>
+  </div></section>
+  <section className={styles.invitation}><p className={styles.eyebrow}>You belong here</p><h2>More joy. More discovery. More respect.</h2><p>Celebrate your school. Learn about your rivals. Make memories with the people you love. There’s room for all of us in this wonderful world of college sports.</p><Link href="/about">Get to know our story ↗</Link></section>
+ </main>
 }
