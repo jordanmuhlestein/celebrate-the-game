@@ -1,6 +1,6 @@
 # Red Wolf Walk: Through the Heart of Tailgate City
 
-School ID: 129. Slug: `arkansas-state-red-wolf-walk`. Word count: 289. Status: draft; editorial audit pending.
+School ID: 129. Slug: `arkansas-state-red-wolf-walk`. Word count: 322. Status: draft; editorial audit pending.
 
 ## Story
 
@@ -15,6 +15,8 @@ The music makes the arrival special. A drumbeat can be heard before the team app
 For someone visiting Jonesboro, Tailgate City also offers a chance to learn about the people behind the red-and-black colors. A conversation about where a family traveled from can become more memorable than a play in the second quarter.
 
 If you're planning to see the walk, check the latest home-game schedule because kickoff times change. If you're watching from afar, picture the welcome already happening before the broadcast begins. This is Arkansas State turning the act of arriving into a celebration of belonging.
+
+If the game is close or the weather turns, that welcoming moment remains part of the afternoon. It reminds supporters that the effort deserves encouragement before anyone knows how the story will end.
 
 ## Official source
 
