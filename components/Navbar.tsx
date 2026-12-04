@@ -10,6 +10,7 @@ const navigationLinks = [
   { href: "/", label: "Home" },
   { href: "/schools", label: "Schools" },
   { href: "/rivalries", label: "Rivalries" },
+  { href: "/experiences", label: "Experiences" },
   { href: "/conferences", label: "Conferences" },
   { href: "/about", label: "About" },
   { href: "/feedback", label: "Feedback" },

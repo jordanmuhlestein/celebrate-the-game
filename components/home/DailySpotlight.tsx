@@ -1,0 +1,50 @@
+"use client";
+import { useState } from "react";
+import Link from "next/link";
+import type { SpotlightFeature, SpotlightSchool } from "@/lib/home/dailySpotlight";
+import styles from "@/app/WelcomeHome.module.css";
+
+function SchoolPanel({ school }: { school: SpotlightSchool }) {
+  return <div className={styles.spotlightSchoolPanel} style={{ backgroundColor: school.primary, color: school.ink }}>
+    <span className={styles.spotlightSchoolLabel}>{school.label}</span>
+    <span aria-hidden="true" className={styles.spotlightSecondaryTriangle} style={{ backgroundColor: school.secondary }} />
+    <span aria-hidden="true" className={styles.spotlightSecondaryEdge} style={{ backgroundColor: school.secondary }} />
+  </div>;
+}
+function Palette({ feature, compact = false }: { feature: SpotlightFeature; compact?: boolean }) {
+  const label = feature.schools.map(s => `${s.label}: ${s.primaryName} and ${s.secondaryName}`).join("; ");
+  return <div role="img" aria-label={label} className={compact ? styles.spotlightVisualCompact : styles.spotlightVisualLarge}>
+    {feature.schools.map(s => <SchoolPanel school={s} key={s.slug} />)}
+    {feature.schools.length === 2 && <span className={styles.spotlightVs} aria-hidden="true">vs.</span>}
+  </div>;
+}
+export default function DailySpotlight({ dayIndex, features }: { dayIndex: number; features: SpotlightFeature[] }) {
+  const [offset, setOffset] = useState(0);
+  if (!features.length) return null;
+  const current = ((dayIndex + offset) % features.length + features.length) % features.length;
+  const lead = features[current];
+  const others = [features[(current + 2) % features.length], features[(current + 5) % features.length]];
+  return <>
+    <div className={styles.spotlightGrid}>
+      <article className={styles.featureLead}>
+        <Palette feature={lead} />
+        <div className={styles.spotlightLeadCopy}>
+          <p className={styles.eyebrow}>{lead.category} · Today&apos;s feature</p>
+          <h3>{lead.title}</h3><p>{lead.description}</p>
+          <Link href={lead.href}>Read the story ↗</Link>
+        </div>
+      </article>
+      <div className={styles.featureRail}>
+        {others.map(feature => <article className={styles.featureSmall} key={feature.href}>
+          <Palette feature={feature} compact />
+          <div className={styles.spotlightSmallCopy}>
+            <p className={styles.eyebrow}>{feature.category}</p>
+            <h3>{feature.title}</h3><p>{feature.description}</p>
+            <Link href={feature.href}>Discover this story ↗</Link>
+          </div>
+        </article>)}
+      </div>
+    </div>
+    <button type="button" className={styles.discoverButton} onClick={() => setOffset(n => (n + 1) % features.length)}>Discover another story ↻</button>
+  </>;
+}
