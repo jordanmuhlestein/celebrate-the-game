@@ -40,3 +40,11 @@ The available project-edit API does not expose the connected project's Git Produ
 ## Rollback
 
 Preserve working deployment `dpl_CgfYbpn4fcmqNHAN5nNmADxBEkKQ` and its Preview source/credentials. If the new release fails, reassign `editor.celebratethegame.org` to the previously tested protected deployment, confirm SSO and OAuth callbacks, and validate the founder queue before resuming normal work. Never redirect private traffic to `celebratethegame.org`.
+
+## Editor-only release branch and fail-closed production gate
+
+A frozen release-source branch, `release/ctg-editor-protected-2026-12-04`, was created at the currently working editor SHA `8359e06b...`. It does not by itself become Vercel Production or inherit branch-scoped Preview secrets.
+
+Draft PR #71 additionally proposes a **fail-closed** production guard. For Vercel Production, `assertPilotEnabled` requires a new editor-only toggle `CTG_EDITOR_PRODUCTION_ENABLED=1`, the exact `CTG_CONTRIBUTOR_EDITOR_ORIGIN=https://editor.celebratethegame.org`, and disabled photo flags, **in addition to** all its existing checks for the dedicated contributor database and pilot enablement. Until the new flag and other credentials exist in a separate editor Production environment, the application continues to deny production access. No production secrets exist on this Vercel project as of the latest inspected environment-variable metadata.
+
+**Do not select the release branch as the Vercel Production Branch yet.** First review and merge the guard change into the editor release source, complete required CI and security tests, set up Production-scoped configuration, and stage a production build without domain promotion. A new release-branch push without these prerequisites would produce a nonworking deployment. The configured permanent domain currently points to the protected old Preview branch, which must stay assigned until the hardened release passes final verification.
