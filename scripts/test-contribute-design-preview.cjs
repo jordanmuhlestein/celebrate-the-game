@@ -35,12 +35,13 @@ test("form offers stories, corrections, and gated photographs with optional acco
   assert.match(form, /mission_attested: agrees/);
 });
 
-test("phase 3 preview cannot deploy automatically, and existing site navigation remains unchanged", () => {
+test("fixture-only preview stays isolated while Contribute replaces Feedback in navigation", () => {
   const config = JSON.parse(read("vercel.json"));
   assert.equal(config.git.deploymentEnabled["feature/ctg-contribute-ui-review-2026-12-03"], false);
   assert.equal(config.git.deploymentEnabled["feature/ctg-contribute-integration-phase3-2026-12-04"], false);
   const nav = read("components/Navbar.tsx");
-  assert.doesNotMatch(nav, /href: "\/contribute"/);
+  assert.match(nav, /href: "\/contribute", label: "Contribute"/);
+  assert.doesNotMatch(nav, /href: "\/feedback", label: "Feedback"/);
 });
 
 test("mission promise welcomes difficult history without denigrating players or schools", () => {

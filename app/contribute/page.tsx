@@ -22,7 +22,7 @@ export default function ContributePage() {
         <div className={styles.shell}>
           <div className={styles.heroGrid}>
             <div>
-              <p className={styles.eyebrow}>Every fan has something to share</p>
+              <p className={styles.eyebrow}>Every fan has something to contribute</p>
               <h1 className={styles.heroTitle}>
                 Every school has a story.<br />
                 <em>Help us tell it.</em>
@@ -33,8 +33,9 @@ export default function ContributePage() {
                 Or maybe you spotted something we can get right.
               </p>
               <p className={styles.heroInvitation}>
-                Your knowledge can help fans appreciate the schools they love—and
-                discover something wonderful about the ones they cheer against.
+                A campus tradition, a family memory, an archival discovery, or a thoughtful
+                correction can help build a movement where fans celebrate the schools
+                they love—and discover something wonderful about the ones they cheer against.
               </p>
             </div>
             <div className={styles.heroNote} aria-label="Our promise to contributors">
@@ -66,7 +67,7 @@ export default function ContributePage() {
               <div className={styles.sectionIntro}>
                 <p className={styles.eyebrow}>A small story can mean a lot</p>
                 <h2>What would you like to share?</h2>
-                <p>Start with whatever you know. You don&apos;t need to be a historian, a university employee, or even a season-ticket holder to make a helpful contribution.</p>
+                <p>Every fan can help build Celebrate The Game. Start with whatever you know—a firsthand memory, a tradition, a historical source, or a correction. You don&apos;t need to be a historian, a university employee, or even a season-ticket holder to contribute something meaningful.</p>
               </div>
               <aside className={styles.missionPromise} aria-labelledby="contribute-community-promise">
                 <p className={styles.missionEyebrow}>The spirit of every CTG contribution</p>
