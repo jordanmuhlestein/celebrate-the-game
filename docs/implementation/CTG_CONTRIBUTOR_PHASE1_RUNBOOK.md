@@ -1,25 +1,25 @@
 # CTG Contributor Portal — Phase 1 security and deployment runbook
 
-**Status:** schema and server validation authored on PR #45, **not deployed**.
-**Production Supabase project:** do not change it under this work order.
-**Founder intent:** one-hour weekly review, founder-only approval, gradual multi-school pilot, and express photo-rights records.
+**Status:** Phase 1 private schema applied and smoke-tested against the isolated development project only. Public app intake remains disabled.
+**Production project:** `uvyojkqnuaxxellhomsp` — untouched.
+**Development project:** `wkgyajmdxygnbfwxdgrz` — ACTIVE_HEALTHY, quoted incremental project cost $0/month.
 
-## Important isolation boundary
+## Verified isolated development foundation
 
-This GitHub branch is deployment-suppressed. Existing Vercel fixture previews are read-only and intentionally reject all Supabase credentials. They cannot be used to test a writable submission API.
+CTG's separate Free development project was created in the same `us-east-1` region with no production data or credentials copied. The branch remains Vercel-deployment-suppressed, and existing fixture previews must remain read-only with no Supabase credentials.
 
-A separately isolated Supabase development project/branch is required for database and storage integration tests. Creating a Supabase development branch may incur hourly charges and **requires explicit cost authorization**. Initial attempted creation was rejected by Supabase's cost-approval gate; no development branch was created, and no production schema modifications were made.
+Applied the private schema only to the development project under migration `20261204031033_ctg_contributor_portal_private_foundation`. Its canonical portable SQL is checked in at `supabase/migrations/20261204031033_ctg_contributor_portal_private_foundation.sql`. Because the local CLI was unavailable, the filename reuses the migration version issued by Supabase's managed migration history. Reconcile migration history before a future CLI push. Do not auto-apply to the production project.
 
-Before database testing:
-1. Obtain the Supabase branch/project price and founder's cost approval.
-2. Create a new isolated environment using the authorized confirmation mechanism; verify its project reference is not the production reference.
-3. Copy no production user data, contributor information, Storage objects, or service credentials into it.
-4. Inspect the exact schema SQL in `docs/implementation/contributor-phase1-private-schema.sql`, perform peer/security review, then turn it into a CLI-created migration using `supabase migration new <description>`.
-5. Apply and verify **only** against that isolated environment. Run the SQL smoke test in `docs/implementation/contributor-phase1-smoke-test.sql` there. It uses synthetic records and rolls back all changes.
-6. Run Supabase security advisors and verify API schemas, privileges, Storage access, and a negative test using anonymous and ordinary authenticated clients.
-7. Record test output and approved project reference in the PR before considering any live write path.
+### Completed tests
 
-The SQL file is deliberately a **reviewed schema draft**, not an executable migration in `supabase/migrations`; it must not automatically apply in any deployment. A local CLI migration was not generated because Supabase CLI is not present in the available runtime.
+1. Confirmed development had zero contributor tables/buckets before migration.
+2. Verified five RLS-enabled private tables and a private 12 MiB JPEG/PNG/WebP quarantine bucket.
+3. Verified anonymous and normal authenticated roles lack schema usage and direct table privileges; server role retains schema usage.
+4. Ran transactional SQL smoke tests: blocked unreviewed publication, evidence tampering, unlicensed/unscanned photos, and republishing after license withdrawal.
+5. Verified all synthetic records rolled back: **zero rows** in all five contributor tables.
+6. Security advisors identified five informational no-policy RLS notices, expected for intentionally closed private tables. https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy
+
+See `docs/implementation/CTG_CONTRIBUTOR_ENVIRONMENTS_AND_UPGRADE.md` for target separation, server environment guard and future Pro upgrade strategy.
 
 ## Data boundaries
 
@@ -33,7 +33,7 @@ The SQL file is deliberately a **reviewed schema draft**, not an executable migr
 
 ## App integration — NOT yet implemented
 
-The server-only input and moderation validation library lives in `lib/contributions/serverPolicy.cjs`. It has no API endpoint and no connections to Supabase, mail, Auth, Vercel or published content. The forthcoming upload/intake workflow must:
+The server-only input and moderation validator lives in `lib/contributions/serverPolicy.cjs` and the fail-closed target guard in `lib/contributions/targetGuard.cjs`. It has no API endpoint and no connections to Supabase, mail, Auth, Vercel or published content. The forthcoming upload/intake workflow must:
 
 - Authenticate the founder via server-verified identity and an administrator allowlist; never trust unverified JWT user metadata.
 - Implement CSRF protection where sessions are used, size limits, submission throttling, bot defenses, strict evidence URL validation and clear abuse handling.
@@ -47,13 +47,13 @@ The server-only input and moderation validation library lives in `lib/contributi
 
 - `scripts/test-contributor-phase1.cjs` runs in the existing `node --test scripts/test-*.cjs` workflow.
 - Static unit tests exercise validation, rights requirements, status tokens and state transitions; SQL source assertions catch accidental exposure. These are **not substitutes for live database access tests**.
-- SQL smoke test, database role checks, browser checks and end-to-end upload attacks remain **blocked until isolated database is available**.
+- SQL smoke tests and database privilege checks passed. Browser, authenticated-service and end-to-end image-upload abuse tests remain to be built in Phase 2.
 - No navigation changes, production migrations, real forms, community recruitment or public upload endpoints are authorized in Phase 1.
 - A later PR should implement a private, authenticated founder dashboard and real intake while retaining an explicit off-by-default feature flag.
 
 ## Verification and release decisions
 
 **Phase 1 deliverable:** reviewable backend foundation + static tests.  
-**Phase 1 not achieved yet:** deployment and dynamic verification in an isolated database, until cost authorization.  
+**Phase 1 verified in dev:** private migration, bucket, privileges, transactional publication and license guards. Live submissions, authenticated reviews and real uploads are separate Phase 2 work.  
 **Phase 2:** wire private pilot forms, upload flow, tracking and protected founder review against the approved isolated environment.  
 **Public launch:** requires separate founder approval, a security pass, finalized license terms and successful 10–15-person pilot.
