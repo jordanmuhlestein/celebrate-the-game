@@ -4,7 +4,7 @@ import {
   assertPilotEnabled,assertSameOrigin,verifyInvite,visitorDigest,newStatusToken,
   serviceClient,validateContribution,detectImageType,PublicError,
   responseError,noStore,text
-} from "@/lib/server";
+} from "../../../lib/server";
 
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
