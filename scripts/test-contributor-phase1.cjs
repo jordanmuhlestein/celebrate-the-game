@@ -85,6 +85,8 @@ test("photo quarantine is private and requires license and human review", () => 
   assert.match(schema,/photo_license_revoked/);
   assert.match(schema,/rights_approved/);
   assert.match(schema,/Human editorial approval is required/);
+  assert.match(schema,/New submissions must enter the unverified received queue/);
+  assert.match(schema,/ctg_review_asset_integrity/);
   assert.match(schema,/append-only/);
 });
 test("no live intake route or public uploads are introduced by this phase", () => {
