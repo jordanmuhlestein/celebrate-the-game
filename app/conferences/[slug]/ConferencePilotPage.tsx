@@ -86,9 +86,9 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
           <h2 id="stories-heading">{conference.isCategory ? "Two programs, two histories." : "A conference is made of people and places."}</h2>
           <p>Each story offers a different way into the league’s history, places, and people. Follow a link for the full feature and its sources.</p>
           <div className={styles.storyGrid}>
-            {conference.stories.map((story, index) => (
+            {conference.stories.map((story) => (
               <article className={styles.storyCard} key={story.title}>
-                <span className={styles.storyNumber}>Story {index + 1}</span>
+                <span className={styles.storyTheme}>{story.theme}</span>
                 <h3>{story.title}</h3>
                 <p>{story.summary}</p>
                 {conferenceArticleDirectory[conference.slug]?.find((article) => article.title === story.title) && (

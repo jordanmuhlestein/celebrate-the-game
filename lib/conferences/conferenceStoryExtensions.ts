@@ -29,9 +29,9 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     introduction: "Conference USA began with twelve schools in Chicago and has repeatedly welcomed new neighbors. Its current ten full members stretch from Delaware to New Mexico, with affiliate programs adding separate paths through selected sports.",
     directorySummary: "Ten full members span from Delaware to New Mexico, with sport-specific affiliates listed separately.",
     stories: [
-      { title: "Twelve schools at the start", summary: "The 1995 charter roster connected campuses across a wide map; today's ten full members and selected-sport affiliates carry that changing story forward." },
-      { title: "Jacksonville State finds its lane", summary: "In CUSA's first season sponsoring women's bowling, Jacksonville State won the 2024 NCAA title while all four national finalists came from the conference." },
-      { title: "A Tuesday night on the CUSA calendar", summary: "Weekday CUSA gives fall football a midweek rhythm, with close games and campuses hosting fans outside the usual Saturday routine." },
+      { title: "Twelve schools at the start", theme: "Origins", summary: "The 1995 charter roster connected campuses across a wide map; today's ten full members and selected-sport affiliates carry that changing story forward." },
+      { title: "Jacksonville State finds its lane", theme: "Moments", summary: "In CUSA's first season sponsoring women's bowling, Jacksonville State won the 2024 NCAA title while all four national finalists came from the conference." },
+      { title: "A Tuesday night on the CUSA calendar", theme: "Traditions", summary: "Weekday CUSA gives fall football a midweek rhythm, with close games and campuses hosting fans outside the usual Saturday routine." },
     ],
     fullMembers: [
       school("Delaware", "delaware"),
@@ -61,9 +61,9 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     introduction: "Five schools formed the MAC in Columbus in 1946. The conference's Great Lakes map and long schedule now include twelve full members, while selected-sport affiliates add separate relationships beyond that roster.",
     directorySummary: "A Great Lakes conference with twelve full members and sport-specific affiliates listed separately.",
     stories: [
-      { title: "Five schools, one conference", summary: "Ohio, Butler, Cincinnati, Wayne State and Western Reserve gathered in Columbus in 1946 to begin the league's shared schedule." },
-      { title: "A 53-yard answer to college football’s anniversary", summary: "Miami's Sam Sloman made a late 53-yard field goal against Ohio in their 2019 meeting, played on college football's 150th anniversary." },
-      { title: "A Final Four leaves a court behind", summary: "The MAC helped host the 2024 Women's Final Four in Cleveland, where a renovated community court and mural extended the weekend beyond the arena." },
+      { title: "Five schools, one conference", theme: "Origins", summary: "Ohio, Butler, Cincinnati, Wayne State and Western Reserve gathered in Columbus in 1946 to begin the league's shared schedule." },
+      { title: "A 53-yard answer to college football’s anniversary", theme: "Moments", summary: "Miami's Sam Sloman made a late 53-yard field goal against Ohio in their 2019 meeting, played on college football's 150th anniversary." },
+      { title: "A Final Four leaves a court behind", theme: "Community", summary: "The MAC helped host the 2024 Women's Final Four in Cleveland, where a renovated community court and mural extended the weekend beyond the arena." },
     ],
     fullMembers: [
       school("Akron", "akron"),
@@ -95,9 +95,9 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     introduction: "The Sun Belt's 2026 map brings fourteen full members together across nine contiguous states. Three school-specific stories show how a league's shared label can connect distinct basketball, football and campus histories.",
     directorySummary: "Fourteen full members across nine contiguous states; exact current digital color values remain unverified.",
     stories: [
-      { title: "The conference’s first season reached the Final Four", summary: "The Sun Belt's early basketball history reached a national stage in the conference's first season, connecting a new league to a memorable tournament run." },
-      { title: "A Saturday that traveled across the country", summary: "In September 2022, App State, Georgia Southern and Marshall each beat nationally known opponents on the same Saturday." },
-      { title: "Louisiana Tech comes home to a familiar map", summary: "Louisiana Tech returned to the Sun Belt in 2026 after earlier membership from 1991 to 2001, bringing old neighbors back onto the schedule." },
+      { title: "The conference’s first season reached the Final Four", theme: "Origins", summary: "The Sun Belt's early basketball history reached a national stage in the conference's first season, connecting a new league to a memorable tournament run." },
+      { title: "A Saturday that traveled across the country", theme: "Moments", summary: "In September 2022, App State, Georgia Southern and Marshall each beat nationally known opponents on the same Saturday." },
+      { title: "Louisiana Tech comes home to a familiar map", theme: "Evolution", summary: "Louisiana Tech returned to the Sun Belt in 2026 after earlier membership from 1991 to 2001, bringing old neighbors back onto the schedule." },
     ],
     fullMembers: [
       school("Appalachian State", "appalachian-state"),
@@ -132,9 +132,9 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     directorySummary: "Eighteen full members carry a conference name that grew beyond its original head count.",
     foundedYear: 1896,
     stories: [
-      { title: "A number that became a name", summary: "A 19th-century organizing meeting became a conference whose familiar name remained after membership grew from ten to eighteen." },
-      { title: "A permanent date with Pasadena", summary: "The Big Ten and Tournament of Roses agreed to a permanent bowl affiliation in 1946; Michigan's 1947 game began that arrangement." },
-      { title: "The first fall of Big Ten women's championships", summary: "The conference's first women's championships arrived in 1981, following a decision to affiliate women's programs with the league." },
+      { title: "A number that became a name", theme: "Evolution", summary: "A 19th-century organizing meeting became a conference whose familiar name remained after membership grew from ten to eighteen." },
+      { title: "A permanent date with Pasadena", theme: "Traditions", summary: "The Big Ten and Tournament of Roses agreed to a permanent bowl affiliation in 1946; Michigan's 1947 game began that arrangement." },
+      { title: "The first fall of Big Ten women's championships", theme: "Origins", summary: "The conference's first women's championships arrived in 1981, following a decision to affiliate women's programs with the league." },
     ],
     fullMembers: [
       school("Illinois", "illinois"),
@@ -173,9 +173,9 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     directorySummary: "Sixteen full members across ten states and four time zones; current branding incorporates school colors.",
     foundedYear: 1994,
     stories: [
-      { title: "The first game was a close one", summary: "Kansas State beat Texas Tech 21-14 in Manhattan on Aug. 31, 1996, opening the conference's football history." },
-      { title: "Two trophies, one first season", summary: "Kansas led the first Big 12 women's basketball regular season in 1997; Colorado won the postseason tournament." },
-      { title: "A title game returns", summary: "After a six-season pause, the Big 12 championship game returned in 2017 with Oklahoma defeating TCU." },
+      { title: "The first game was a close one", theme: "Origins", summary: "Kansas State beat Texas Tech 21-14 in Manhattan on Aug. 31, 1996, opening the conference's football history." },
+      { title: "Two trophies, one first season", theme: "Moments", summary: "Kansas led the first Big 12 women's basketball regular season in 1997; Colorado won the postseason tournament." },
+      { title: "A title game returns", theme: "Evolution", summary: "After a six-season pause, the Big 12 championship game returned in 2017 with Oklahoma defeating TCU." },
     ],
     fullMembers: [
       school("Arizona", "arizona"),
@@ -212,9 +212,9 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     directorySummary: "Sixteen full members; formed in 1932, with competition beginning in 1933.",
     foundedYear: 1932,
     stories: [
-      { title: "A conference takes shape in Knoxville", summary: "Thirteen schools reorganized as the SEC in December 1932; its first full presidents' meeting and first champions followed in 1933." },
-      { title: "Kentucky serves the first women's title", summary: "Kentucky won the SEC's first championship in a women's sport, volleyball, in 1979." },
-      { title: "The first December championship", summary: "Alabama beat Florida 28-21 in the first SEC Championship Game at Legion Field in 1992." },
+      { title: "A conference takes shape in Knoxville", theme: "Origins", summary: "Thirteen schools reorganized as the SEC in December 1932; its first full presidents' meeting and first champions followed in 1933." },
+      { title: "Kentucky serves the first women's title", theme: "Moments", summary: "Kentucky won the SEC's first championship in a women's sport, volleyball, in 1979." },
+      { title: "The first December championship", theme: "Moments", summary: "Alabama beat Florida 28-21 in the first SEC Championship Game at Legion Field in 1992." },
     ],
     fullMembers: [
       school("Alabama", "alabama"),
@@ -252,9 +252,9 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     programCountLabel: "Independent FBS programs",
     foundedYear: null,
     stories: [
-      { title: "Independent is a schedule, not a conference", summary: "The 2026 NCAA standings group Notre Dame and UConn as independent, but their schedules and non-football affiliations are different." },
-      { title: "The visitors came to teach football", summary: "Notre Dame's football history began in 1887 when Michigan came to South Bend to introduce the game and play the first contest." },
-      { title: "UConn's two independent chapters", summary: "UConn moved from FBS independence into the Big East and American, then returned to independence while other sports rejoined the Big East." },
+      { title: "Independent is a schedule, not a conference", theme: "Evolution", summary: "The 2026 NCAA standings group Notre Dame and UConn as independent, but their schedules and non-football affiliations are different." },
+      { title: "The visitors came to teach football", theme: "Origins", summary: "Notre Dame's football history began in 1887 when Michigan came to South Bend to introduce the game and play the first contest." },
+      { title: "UConn's two independent chapters", theme: "Evolution", summary: "UConn moved from FBS independence into the Big East and American, then returned to independence while other sports rejoined the Big East." },
     ],
     fullMembers: [
       independent("Notre Dame", "notre-dame"),
