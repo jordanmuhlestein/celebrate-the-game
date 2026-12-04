@@ -1,0 +1,58 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- static Node checks are intentionally CommonJS. */
+"use strict";
+const test=require("node:test");
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const path=require("node:path");
+const root=path.resolve(__dirname,"..");
+const read=p=>fs.readFileSync(path.join(root,p),"utf8");
+
+test("main CTG fixture safety configuration remains untouched",()=>{
+ const next=read("next.config.ts");
+ assert.match(next,/Fixture mode requires a build environment without database credentials/);
+ assert.match(next,/NEXT_PUBLIC_CTG_FIXTURE_MODE/);
+ const config=JSON.parse(read("vercel.json"));
+ assert.equal(config.git.deploymentEnabled["feature/ctg-contributor-portal-phase2-2026-12-03"],false);
+});
+test("pilot may target only CTG development database",()=>{
+ const cfg=read("contributor-pilot/next.config.ts");
+ const server=read("contributor-pilot/lib/server.ts");
+ assert.match(server,/wkgyajmdxygnbfwxdgrz/);
+ assert.match(cfg,/wkgyajmdxygnbfwxdgrz/);
+ assert.match(server,/VERCEL_ENV === "production"/);
+ assert.match(server,/CTG_CONTRIBUTOR_PILOT_ENABLED !== "1"/);
+ assert.match(server,/CTG_CONTRIBUTOR_DEV_SERVICE_ROLE_KEY/);
+ assert.doesNotMatch(server,/uvyojkqnuaxxellhomsp/);
+});
+test("editorial review API verifies a Google identity and private allowlist",()=>{
+ const source=read("contributor-pilot/lib/server.ts");
+ assert.match(source,/auth\.getUser\(token\)/);
+ assert.match(source,/user\.identities\?\.some\(i=>i\.provider==="google"\)/);
+ assert.match(source,/CTG_CONTRIBUTOR_EDITOR_IDS/);
+ const route=read("contributor-pilot/app/api/editor/route.ts");
+ assert.match(route,/await requireFounder\(req\)/);
+ assert.doesNotMatch(route,/published/);
+});
+test("uploads remain gated, private, and unscanned",()=>{
+ const route=read("contributor-pilot/app/api/submit/route.ts");
+ assert.match(route,/CTG_CONTRIBUTOR_PHOTOS_ENABLED/);
+ assert.match(route,/ctg-contributions-quarantine/);
+ assert.match(route,/ctg_pilot_attach_photo/);
+ assert.match(route,/detectImageType/);
+ assert.match(route,/verifyInvite\(invite\)/);
+ assert.doesNotMatch(route,/getPublicUrl|createSignedUrl/);
+});
+test("production content and main app navigation remain unmodified",()=>{
+ const route=read("app/contribute/page.tsx");
+ assert.match(route,/NEXT_PUBLIC_CTG_FIXTURE_MODE/);
+ const cfg=read("contributor-pilot/next.config.ts");
+ assert.match(cfg,/may never deploy as Vercel Production/);
+});
+test("service-only RPCs reject browser roles",()=>{
+ const sql=read("supabase/migrations/20261204031938_ctg_pilot_private_rpc_facade.sql");
+ for(const name of ["enqueue","attach_photo","get_status","editor_queue","editor_decide"]){
+  assert.match(sql,new RegExp("revoke all on function public\\.ctg_pilot_"+name));
+ }
+ assert.match(sql,/security definer set search_path = ''/);
+ assert.match(sql,/intake_rate_windows/);
+});
