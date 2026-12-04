@@ -5,7 +5,7 @@ const assert=require("node:assert/strict");
 const path=require("node:path");
 const port=31057;
 const base="http://127.0.0.1:"+port;
-const proc=spawn("npm",["run","start","--","-p",String(port)],{
+const proc=spawn(process.execPath,["node_modules/next/dist/bin/next","start","-p",String(port)],{
  cwd:path.resolve(__dirname,"../contributor-pilot"),
  env:{...process.env,CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY:"1",CTG_CONTRIBUTOR_PILOT_ENABLED:"0",VERCEL_ENV:"preview"},
  stdio:["ignore","pipe","pipe"]

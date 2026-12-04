@@ -55,7 +55,7 @@ jobs:
           CTG_CONTRIBUTOR_PHOTOS_ENABLED: "0"
           NEXT_PUBLIC_CTG_PILOT_PHOTOS: "0"
       - name: Assert unauthenticated visitors cannot reach editorial routes
-        run: node scripts/test-public-pilot-http.cjs
+        run: node scripts/check-public-pilot-http.cjs
         env:
           CTG_CONTRIBUTOR_PUBLIC_INTAKE_ONLY: "1"
           VERCEL_ENV: "preview"
