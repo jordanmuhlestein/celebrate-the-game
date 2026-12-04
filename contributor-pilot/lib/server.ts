@@ -15,7 +15,14 @@ export function assertPilotEnabled() {
   if (p.CTG_CONTRIBUTOR_PILOT_ENABLED !== "1" ||
       p.CTG_CONTRIBUTOR_TARGET !== "development" ||
       p.NEXT_PUBLIC_CTG_DEV_SUPABASE_URL !== DEV_URL ||
-      p.VERCEL_ENV === "production" ||
+      // Production requires a *separate* explicit release gate. Never infer that
+      // a Vercel Production build, by itself, authorizes editor database access.
+      (p.VERCEL_ENV === "production" && (
+        p.CTG_EDITOR_PRODUCTION_ENABLED !== "1" ||
+        p.CTG_CONTRIBUTOR_EDITOR_ORIGIN !== "https://editor.celebratethegame.org" ||
+        p.CTG_CONTRIBUTOR_PHOTOS_ENABLED === "1" ||
+        p.NEXT_PUBLIC_CTG_PILOT_PHOTOS === "1"
+      )) ||
       p.CTG_PREVIEW_FIXTURES === "1" || p.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1" ||
       !p.CTG_CONTRIBUTOR_DEV_SERVICE_ROLE_KEY ||
       !p.NEXT_PUBLIC_CTG_DEV_SUPABASE_ANON_KEY) {
