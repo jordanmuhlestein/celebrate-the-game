@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { readableTextOn } from "@/lib/schoolCardTheme";
 import { validColorHex } from "@/lib/schoolColorPresentation";
+import { getConferencePilot } from "@/lib/conferences/pilotMemberships";
 import styles from "./ConferencesDirectory.module.css";
 
 type Conference = {
@@ -28,17 +29,18 @@ export default function ConferencesDirectory({
           <p className={styles.kicker}>A place for every tradition</p>
           <h2 id="conference-list-heading" className={styles.heading}>The conference directory</h2>
         </div>
-        <p className={styles.results}><strong>{conferences.length}</strong> conferences in the guide</p>
+        <p className={styles.results}><strong>{conferences.length}</strong> entries in the guide</p>
       </div>
       <div className={styles.listHeading}>
-        <p>Browse the conferences <span aria-hidden="true">—</span> A to Z</p>
-        <span>Explore the member schools behind every league.</span>
+        <p>Browse the conference guides <span aria-hidden="true">—</span> A to Z</p>
+        <span>Explore the member schools behind every league, plus the FBS Independents category.</span>
       </div>
       <div className={styles.grid}>
         {conferences.map((conference) => {
-          const first = validColorHex(conference.ConferencePrimaryColor) ?? "#234448";
-          const second = validColorHex(conference.ConferenceSecondaryColor) ?? "#D5A14A";
-          const count = schoolCounts[conference.ConferenceID] ?? 0;
+          const pilot = getConferencePilot(conference.ConferenceSlug);
+          const first = validColorHex(pilot?.colors.primary ?? conference.ConferencePrimaryColor) ?? "#234448";
+          const second = validColorHex(pilot?.colors.secondary ?? conference.ConferenceSecondaryColor) ?? "#D5A14A";
+          const count = pilot?.fullMembers.length ?? schoolCounts[conference.ConferenceID] ?? 0;
           return (
             <Link key={conference.ConferenceID} href={`/conferences/${conference.ConferenceSlug}`} className={styles.card}>
               <div className={styles.cardRail} aria-hidden="true">
@@ -56,7 +58,7 @@ export default function ConferencesDirectory({
                 </div>
                 <p className={styles.description}>{conference.ConferenceDescription || "Discover the schools and traditions of this conference."}</p>
                 <div className={styles.details}>
-                  <div className={styles.schoolCount}><strong>{count}</strong><span>Member {count === 1 ? "school" : "schools"}</span></div>
+                  <div className={styles.schoolCount}><strong>{count}</strong><span>{pilot ? "Full institutions" : `Member ${count === 1 ? "school" : "schools"}`}</span></div>
                   {conference.FoundedYear != null && conference.FoundedYear > 0 && (
                     <div className={styles.founded}><span>Founded</span><strong>{conference.FoundedYear}</strong></div>
                   )}
