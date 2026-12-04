@@ -30,3 +30,9 @@ Related: GitHub Issue #48; draft PR #46 (isolated development contributor pilot)
 ## Acceptance / rollout
 
 After founder approves the visual page: implement school/article entry points and a vetted backend bridge on separate, testable changes; invite a small group of 8–15 testers, confirm moderation fits ~one hour a week, and release in stages without automatic publication.
+
+## Mission-aligned contributor promise
+
+The page presents a prominent contributor promise immediately above the design preview form: **“Celebrate generously. Tell the truth. Respect everyone.”** It welcomes joyful traditions, firsthand memories, thoughtful corrections and honestly described difficult history, while explicitly rejecting personal attacks, put-downs and deliberately misleading claims. The guidance applies equally to players, coaches, officials, fans, teams, schools and conferences. This is intended as welcoming editorial guidance, not an attempt to erase historically difficult but sourced truths.
+
+When Phase 3 submission intake is enabled, carry this promise into the actual submission form and editor-facing moderation instructions. Publication remains an editorial decision; none of the preview actions write to a database.

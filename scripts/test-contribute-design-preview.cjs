@@ -38,3 +38,16 @@ test("phase 3 branch prevents auto preview deployments and keeps existing site n
   const nav = read("components/Navbar.tsx");
   assert.doesNotMatch(nav, /href: "\/contribute"/);
 });
+
+test("the contributor promise states CTG's truth and respect standard without erasing difficult history", () => {
+  const page = read("app/contribute/page.tsx");
+  assert.match(page, /Celebrate generously\. Tell the truth\. Respect everyone\./);
+  assert.match(page, /honest\s+accounts of difficult history/);
+  assert.match(page, /firsthand memories, helpful corrections/);
+  assert.match(page, /players, coaches, officials, fans, teams, schools, and conferences/);
+  assert.match(page, /Cheer for your school without tearing down another/);
+  assert.match(page, /Personal attacks, put-downs/);
+  assert.match(page, /deliberately misleading claims/);
+  assert.match(page, /aria-labelledby="contribute-community-promise"/);
+});
+

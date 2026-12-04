@@ -63,6 +63,21 @@ export default function ContributePage() {
                 <h2>What would you like to share?</h2>
                 <p>Start with whatever you know. You don&apos;t need to be a historian, a university employee, or even a season-ticket holder to make a helpful contribution.</p>
               </div>
+              <aside className={styles.missionPromise} aria-labelledby="contribute-community-promise">
+                <p className={styles.missionEyebrow}>The spirit of every CTG contribution</p>
+                <h3 id="contribute-community-promise">Celebrate generously. Tell the truth. Respect everyone.</h3>
+                <p>
+                  We welcome joyful traditions, firsthand memories, helpful corrections, and honest
+                  accounts of difficult history. Share what you know, include sources when you can,
+                  and treat players, coaches, officials, fans, teams, schools, and conferences with
+                  fairness and care.
+                </p>
+                <p>
+                  Cheer for your school without tearing down another. Personal attacks, put-downs,
+                  and deliberately misleading claims don&apos;t belong here. We&apos;re here to celebrate
+                  what makes college sports special—and the people who make it so.
+                </p>
+              </aside>
               <div className={styles.previewNotice} role="status">
                 <strong>Design preview</strong>
                 <span>Try out the form below. Nothing you enter will be saved or sent. Submissions will open after the private pilot and safety review.</span>
