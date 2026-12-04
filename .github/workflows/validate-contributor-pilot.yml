@@ -10,6 +10,7 @@ on:
       - "contributor-pilot/**"
       - "supabase/migrations/**"
       - ".github/workflows/validate-contributor-pilot.yml"
+      - "docs/contributor/FOUNDER_WEEKLY_MODERATION.md"
   workflow_dispatch:
 
 permissions:
