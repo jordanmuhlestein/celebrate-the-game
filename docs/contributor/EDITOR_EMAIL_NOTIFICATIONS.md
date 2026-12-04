@@ -11,7 +11,7 @@
 
 ## Email sender configuration (production environment only)
 Resend is the proposed email delivery service, not a configured/approved account yet. Verify sender domain ownership and review pricing/limits before activation. Configure these as **Vercel Production environment** variables on the public `celebrate-the-game` project. Do not paste secrets in issues, commits, pull requests or this chat:
-- `CTG_EDITOR_RESEND_API_KEY`: private Resend API key, never `NEXT_PUBLIC_`.
+- `RESEND_API_KEY`: private key created by the Vercel Resend Marketplace integration; alternatively `CTG_EDITOR_RESEND_API_KEY` can be set manually. Never use `NEXT_PUBLIC_`.
 - `CTG_EDITOR_EMAIL_FROM`: a plain address such as `notifications@verified.example.org` (the actual domain must be verified by the provider).
 - `CTG_EDITOR_EMAIL_TO`: the founder's preferred private recipient address.
 - `CTG_EDITOR_NOTIFICATIONS_ENABLED=1`: set **only after** dry-run verification, sender verification and founder approval.
