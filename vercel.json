@@ -26,7 +26,8 @@
       "feature/ctg-contribute-ui-review-2026-12-03": false,
       "feature/ctg-contribute-integration-phase3-2026-12-04": false,
       "release/ctg-contributor-text-beta-2026-12-04": false,
-      "feature/ctg-contribute-navigation-footer-2026-12-04": false
+      "feature/ctg-contribute-navigation-footer-2026-12-04": false,
+    "fix/contribute-submit-button-state-2026-12-04": false
     }
   }
 }
