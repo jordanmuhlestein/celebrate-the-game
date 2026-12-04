@@ -13,7 +13,7 @@ async function getExperiences():Promise<Experience[]>{
    const {supabase}=await import("@/lib/supabase");
    const {data,error}=await supabase.from("experiences").select("experience_slug,experience_name,short_description,schools(SchoolName)").order("experience_name");
    if(error)throw error;
-   return (data??[]).filter(x=>x.experience_slug).map(x=>({slug:x.experience_slug,name:x.experience_name,description:x.short_description??"",school:(Array.isArray(x.schools)?x.schools[0]?.SchoolName:x.schools?.SchoolName)??""}));
+   return (data??[]).filter(x=>x.experience_slug).map(x=>{const school=x.schools as unknown as {SchoolName:string}|{SchoolName:string}[]|null;return {slug:x.experience_slug,name:x.experience_name,description:x.short_description??"",school:(Array.isArray(school)?school[0]?.SchoolName:school?.SchoolName)??""};});
  }catch(error){console.error("Unable to load experiences",error);return []}
 }
 export default async function ExperiencesPage(){
