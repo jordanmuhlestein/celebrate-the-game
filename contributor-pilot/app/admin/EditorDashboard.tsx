@@ -111,14 +111,14 @@ export default function EditorDashboard(){
      <p className={styles.motto}>AI may assist later; every editorial decision remains yours.</p>
    </header>
    <div className={styles.previewNotice}>
-     Private development dashboard. This pilot does not publish or edit live CTG content. Submitted photos remain in private quarantine until a separate safety and rights review.
+     Private editorial workspace. Review decisions are saved for CTG editors only; no submission is automatically published or used to change live CTG stories. Photo submissions remain private until separate safety and rights reviews are complete.
    </div>
-   {!client&&<section className={styles.panel}><h2>Google sign-in needs configuration</h2><p>Connect the isolated development Supabase project and its public browser key to this pilot app. Never enter a service-role key in the browser.</p></section>}
+   {!client&&<section className={styles.panel}><h2>Google sign-in needs configuration</h2><p>Connect the dedicated contributor Supabase project and its publishable browser key to this editor app. Never enter a secret or service-role key in the browser.</p></section>}
    {client&&!token&&<section className={styles.panel}>
       <h2>Founder sign-in</h2>
       <p>Use your approved Google account. CTG verifies the session on the server and checks a private editor-ID allowlist.</p>
       <button type="button" className={styles.primaryButton} onClick={signIn}>Continue with Google</button>
-      <p className={styles.hint}>The Google OAuth provider and its redirect URL must first be enabled in the development Supabase project.</p>
+      <p className={styles.hint}>Google sign-in requires an authorized account and an approved redirect URL in the dedicated contributor Supabase project.</p>
    </section>}
    {token&&<div>
      <div className={styles.actions} style={{margin:"20px 0"}}>
