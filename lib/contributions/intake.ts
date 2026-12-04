@@ -1,9 +1,13 @@
 import "server-only";
-import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
+import { createHash, createHmac, randomBytes } from "node:crypto";
+import { isIP } from "node:net";
 import { createClient } from "@supabase/supabase-js";
 import type { NextRequest } from "next/server";
 
-const CTG_DEV_REF = "wkgyajmdxygnbfwxdgrz";
+const CONTENT_REF = "uvyojkqnuaxxellhomsp";
+// An isolated contributor-only project: the former private pilot, now reserved
+// for text-only contribution intake. Never use the CTG content database.
+const CONTRIBUTORS_REF = "wkgyajmdxygnbfwxdgrz";
 const CANONICAL_ORIGINS = ["https://celebratethegame.org", "https://www.celebratethegame.org"];
 const MAX_BODY_BYTES = 18000;
 
@@ -28,7 +32,7 @@ export function failure(error: unknown) {
 export function requireIntakeConfiguration(env: NodeJS.ProcessEnv = process.env) {
   // A writable Vercel preview or development-to-production crossover is never allowed.
   if (env.CTG_CONTRIBUTE_INTAKE_ENABLED !== "1" ||
-      env.CTG_CONTRIBUTE_MODE !== "pilot" ||
+      env.CTG_CONTRIBUTE_MODE !== "public_beta" ||
       env.VERCEL_ENV !== "production" ||
       env.CTG_PREVIEW_FIXTURES === "1" ||
       env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1") {
@@ -38,17 +42,16 @@ export function requireIntakeConfiguration(env: NodeJS.ProcessEnv = process.env)
   const dbUrl = env.CTG_CONTRIBUTE_DB_URL;
   const secret = env.CTG_CONTRIBUTE_DB_SECRET_KEY;
   const rateSecret = env.CTG_CONTRIBUTE_RATE_SECRET;
-  const inviteHash = env.CTG_CONTRIBUTE_INVITE_SHA256;
   if (!origin || !CANONICAL_ORIGINS.includes(origin) ||
-      !dbUrl || !/^https:\/\/[a-z0-9]{20}\.supabase\.co$/.test(dbUrl) ||
-      dbUrl.includes(CTG_DEV_REF) ||
+      !dbUrl || dbUrl !== `https://${CONTRIBUTORS_REF}.supabase.co` ||
+      dbUrl.includes(CONTENT_REF) ||
       dbUrl === env.NEXT_PUBLIC_SUPABASE_URL ||
+      env.CTG_CONTRIBUTE_REPURPOSED_DB_APPROVED !== "1" ||
       !secret || secret.length < 30 ||
-      !rateSecret || rateSecret.length < 32 ||
-      !inviteHash || !/^[0-9a-f]{64}$/.test(inviteHash)) {
+      !rateSecret || rateSecret.length < 32) {
     throw new IntakeError(503, "Contributor intake is not safely configured.");
   }
-  return { origin, dbUrl, secret, rateSecret, inviteHash };
+  return { origin, dbUrl, secret, rateSecret };
 }
 type Config = ReturnType<typeof requireIntakeConfiguration>;
 
@@ -61,22 +64,12 @@ export function requireSameOrigin(req: NextRequest, config: Config) {
   }
 }
 
-export function verifyPilotInvitation(invitation: unknown, hash: string) {
-  if (typeof invitation !== "string" || invitation.length < 20 || invitation.length > 120 ||
-      !/^[a-f0-9]{64}$/.test(hash)) {
-    throw new IntakeError(403, "A valid private pilot invitation is required.");
-  }
-  const actual = createHash("sha256").update(invitation).digest();
-  if (!timingSafeEqual(actual, Buffer.from(hash, "hex"))) {
-    throw new IntakeError(403, "The private pilot invitation could not be verified.");
-  }
-}
-
 export function visitorDigest(req: NextRequest, secret: string) {
-  // Hosted requests use Vercel-normalized IP headers; raw IPs are never stored.
-  const ip = req.headers.get("x-real-ip")?.trim()
-    || req.headers.get("x-forwarded-for")?.split(",").at(-1)?.trim();
-  if (!ip || ip.length > 120) {
+  // Vercel overwrites X-Forwarded-For, and provides its own forwarding
+  // header. Never use a visitor-provided value or persist the raw address.
+  const forwarded = req.headers.get("x-vercel-forwarded-for") || req.headers.get("x-forwarded-for");
+  const ip = forwarded?.split(",").at(-1)?.trim();
+  if (process.env.VERCEL_ENV !== "production" || !ip || !isIP(ip)) {
     throw new IntakeError(503, "Submission rate limiting is temporarily unavailable.");
   }
   return createHmac("sha256", secret).update(ip).digest("hex");
@@ -160,6 +153,9 @@ export function validateTextContribution(raw: Record<string, unknown>) {
   if (school_name.length < 2) throw new IntakeError(400, "Please tell us which school.");
   const description = field(raw.description, "story", 6000, true)!;
   if (description.length < 5) throw new IntakeError(400, "Please add a little more detail.");
+  const evidenceNotes = field(raw.evidence_notes, "sources", 4000);
+  const linkCount = ((description + " " + (evidenceNotes || "")).match(/https?:\/\//gi) || []).length;
+  if (linkCount > 5) throw new IntakeError(400, "Please include no more than five links per contribution.");
   const email = field(raw.contributor_email, "email", 254);
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     throw new IntakeError(400, "Please enter a valid email.");
@@ -176,7 +172,7 @@ export function validateTextContribution(raw: Record<string, unknown>) {
     school_name,
     title: field(raw.title, "title", 180),
     description,
-    evidence_notes: field(raw.evidence_notes, "sources", 4000),
+    evidence_notes: evidenceNotes,
     proposed_correction_url: kind === "correction" ? articleUrl(raw.proposed_correction_url) : null,
     contributor_role: role,
     contributor_name: field(raw.contributor_name, "name", 160),

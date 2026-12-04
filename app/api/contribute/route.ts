@@ -2,7 +2,7 @@ import type { NextRequest } from "next/server";
 import {
   contributionDb, failure, newStatusToken, noStore, readSmallJson,
   requireIntakeConfiguration, requireSameOrigin, validateTextContribution,
-  verifyPilotInvitation, visitorDigest, IntakeError,
+  visitorDigest, IntakeError,
 } from "@/lib/contributions/intake";
 
 export const runtime = "nodejs";
@@ -13,7 +13,6 @@ export async function POST(req: NextRequest) {
     const config = requireIntakeConfiguration();
     requireSameOrigin(req, config);
     const body = await readSmallJson(req);
-    verifyPilotInvitation(body.invite, config.inviteHash);
     const payload = validateTextContribution(body);
     const { token, tokenHash } = newStatusToken();
     const { data, error } = await contributionDb(config).rpc("ctg_pilot_enqueue", {

@@ -18,13 +18,13 @@ function loadIntake(env = {}) {
 function environment(extra = {}) {
   return {
     CTG_CONTRIBUTE_INTAKE_ENABLED: "1",
-    CTG_CONTRIBUTE_MODE: "pilot", VERCEL_ENV: "production",
+    CTG_CONTRIBUTE_MODE: "public_beta", VERCEL_ENV: "production",
     CTG_CONTRIBUTE_SITE_ORIGIN: "https://celebratethegame.org",
-    CTG_CONTRIBUTE_DB_URL: "https://abcdefghijabcdefghij.supabase.co",
+    CTG_CONTRIBUTE_DB_URL: "https://wkgyajmdxygnbfwxdgrz.supabase.co",
     NEXT_PUBLIC_SUPABASE_URL: "https://otherprojectproject.supabase.co",
     CTG_CONTRIBUTE_DB_SECRET_KEY: "sb_secret_" + "a".repeat(36),
     CTG_CONTRIBUTE_RATE_SECRET: "a".repeat(64),
-    CTG_CONTRIBUTE_INVITE_SHA256: "f".repeat(64),
+    CTG_CONTRIBUTE_REPURPOSED_DB_APPROVED: "1",
     ...extra,
   };
 }
@@ -32,17 +32,17 @@ test("intake fails closed unless fully configured on production and isolated fro
   const f = loadIntake();
   for (const settings of [
     { CTG_CONTRIBUTE_INTAKE_ENABLED: "0" },
-    { CTG_CONTRIBUTE_MODE: "public" },
+    { CTG_CONTRIBUTE_MODE: "pilot" },
     { VERCEL_ENV: "preview" },
     { VERCEL_ENV: undefined },
     { CTG_PREVIEW_FIXTURES: "1" },
     { NEXT_PUBLIC_CTG_FIXTURE_MODE: "1" },
     { CTG_CONTRIBUTE_DB_SECRET_KEY: undefined },
     { CTG_CONTRIBUTE_SITE_ORIGIN: "https://attacker.test" },
-    { CTG_CONTRIBUTE_DB_URL: "https://wkgyajmdxygnbfwxdgrz.supabase.co" },
+    { CTG_CONTRIBUTE_DB_URL: "https://uvyojkqnuaxxellhomsp.supabase.co" },
     { CTG_CONTRIBUTE_DB_URL: "https://otherprojectproject.supabase.co" },
     { CTG_CONTRIBUTE_RATE_SECRET: undefined },
-    { CTG_CONTRIBUTE_INVITE_SHA256: undefined },
+    { CTG_CONTRIBUTE_REPURPOSED_DB_APPROVED: undefined },
   ]) {
     assert.throws(() => f.requireIntakeConfiguration(environment(settings)));
   }
@@ -85,21 +85,24 @@ test("validation accepts only text with mission consent, safe CTG links, and opt
     "https://celebratethegame.org/",
   ]) assert.throws(() => f.validateTextContribution({ ...correction, proposed_correction_url: url }));
 });
-test("invites and receipt tokens are hashed; status never placed in query strings", () => {
+test("public beta needs no invitations, yet private receipts stay hashed and fragments-only", () => {
   const f = loadIntake();
-  const { createHash } = require("node:crypto");
-  const code = "example-invitation-" + "x".repeat(32);
-  const digest = createHash("sha256").update(code).digest("hex");
-  assert.doesNotThrow(() => f.verifyPilotInvitation(code, digest));
-  assert.throws(() => f.verifyPilotInvitation("wrong-invitation-" + "y".repeat(32), digest));
   const receipt = f.newStatusToken();
   assert.match(receipt.token, /^[A-Za-z0-9_-]{40,60}$/);
   assert.equal(receipt.tokenHash, f.statusHash(receipt.token));
   const api = read("app/api/contribute/route.ts");
+  const form = read("app/contribute/ContributionPreviewForm.tsx");
   assert.match(api, /\/contribute\/status#token=/);
   assert.match(read("app/api/contribute/status/route.ts"), /ctg_pilot_get_status/);
   assert.match(api, /ctg_pilot_enqueue/);
-  assert.match(api, /verifyPilotInvitation/);
+  assert.doesNotMatch(form, /name="invite"|data.get\("invite"\)/);
+  assert.doesNotMatch(api, /verifyPilotInvitation/);
+});
+test("rate-limit input uses Vercel-normalized IP headers, not a visitor-supplied value", () => {
+  const f = loadIntake();
+  const req = { headers: new Headers({ "x-vercel-forwarded-for": "198.51.100.2" }) };
+  assert.match(f.visitorDigest(req, "s".repeat(40)), /^[a-f0-9]{64}$/);
+  assert.throws(() => f.visitorDigest({ headers: new Headers() }, "s".repeat(40)));
 });
 test("no photo upload or server secret leaks to the front end", () => {
   const api = read("app/api/contribute/route.ts");

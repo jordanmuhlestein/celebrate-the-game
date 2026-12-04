@@ -60,7 +60,6 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
         email_updates_opt_in: updates,
         mission_attested: agrees,
         website_url: String(data.get("website_url") || ""),
-        invite: String(data.get("invite") || ""),
       };
       const response = await fetch("/api/contribute", {
         method: "POST", headers: { "Content-Type": "application/json" },
@@ -114,10 +113,6 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
           <div><h3>Tell us about it</h3><p>Just the essentials to start. Details and sources are always appreciated.</p></div>
         </div>
         <div className={styles.fields}>
-          {intakeEnabled && <label className={styles.field}>
-            <span>Private pilot invitation code <b aria-hidden="true">*</b></span>
-            <input name="invite" type="text" minLength={20} maxLength={120} required autoComplete="off" />
-          </label>}
           <label className={styles.field}>
             <span>School or university <b aria-hidden="true">*</b></span>
             <input key={"school-" + school} type="text" name="school_name" defaultValue={school} placeholder="e.g., Boise State University" minLength={2} maxLength={160} required autoComplete="off" />
@@ -191,7 +186,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
           {intakeEnabled ? busy ? "Sending privately…" : kind === "photo" ? "Photos coming later" : "Send to the private review queue" : "Submissions opening after the pilot"}
           <span aria-hidden="true">↗</span>
         </button>
-        <small className={styles.noSend}>{intakeEnabled ? "Private invited pilot only · No automatic publication." : "Design preview only · No submission, upload, storage, or email is connected."}</small>
+        <small className={styles.noSend}>{intakeEnabled ? "Public beta · Human editorial review required · No automatic publication." : "Design preview only · No submission, upload, storage, or email is connected."}</small>
       </footer>
     </form>
   );

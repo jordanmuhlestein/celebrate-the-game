@@ -7,9 +7,11 @@ import styles from "./Contribute.module.css";
 
 export const metadata: Metadata = {
   title: "Help Tell the Story | Celebrate The Game",
-  description: "Share the college traditions, memories, and helpful corrections that make every school worth celebrating. Design preview: submissions are not open yet.",
-  robots: { index: false, follow: false },
+  description: "Share college traditions, firsthand memories, and helpful corrections. Tell the story truthfully and respectfully with Celebrate The Game.",
+  robots: { index: true, follow: true },
 };
+
+export const dynamic = "force-dynamic";
 
 export default function ContributePage() {
   let intakeEnabled = false;
@@ -82,8 +84,8 @@ export default function ContributePage() {
                 </p>
               </aside>
               <div className={styles.previewNotice} role="status">
-                <strong>{intakeEnabled ? "Invitation-only contributor pilot" : "Design preview"}</strong>
-                <span>{intakeEnabled ? "We are testing with a small invited group. Your submission enters our private moderation queue; nothing is published automatically." : "Try out the form below. Nothing you enter will be saved or sent. Submissions will open after the private pilot and safety review."}</span>
+                <strong>{intakeEnabled ? "Community contributions are open" : "Contributions are temporarily unavailable"}</strong>
+                <span>{intakeEnabled ? "Share a tradition, memory, or correction. Your submission enters our private moderation queue, and nothing publishes without editorial approval." : "You may explore the form, but submissions are currently paused. Nothing you enter will be sent or saved."}</span>
               </div>
               <Suspense fallback={<p className={styles.loading}>Preparing the contribution form…</p>}>
                 <ContributionPreviewForm intakeEnabled={intakeEnabled} />

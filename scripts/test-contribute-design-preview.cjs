@@ -8,9 +8,9 @@ function read(relative) { return readFileSync(path.resolve(__dirname, "..", rela
 test("first-party contributor preview remains unindexed and disabled without explicit production gates", () => {
   const page = read("app/contribute/page.tsx");
   const form = read("app/contribute/ContributionPreviewForm.tsx");
-  assert.match(page, /robots:\s*\{\s*index:\s*false/);
+  assert.match(page, /robots:\s*\{\s*index:\s*true/);
   assert.match(page, /Design preview/);
-  assert.match(page, /Nothing you enter will be saved or sent/);
+  assert.match(page, /Nothing you enter will be sent or saved/);
   assert.match(page, /intakeEnabled = false/);
   assert.match(page, /requireIntakeConfiguration\(\)/);
   assert.match(form, /event\.preventDefault\(\)/);
