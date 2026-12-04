@@ -1,6 +1,6 @@
 # Panther Pregame: Atlanta's Gathering Before Kickoff
 
-School ID: 125. Slug: `georgia-state-panther-pregame`. Word count: 296. Status: draft; editorial audit pending.
+School ID: 125. Slug: `georgia-state-panther-pregame`. Word count: 318. Status: draft; editorial audit pending.
 
 ## Story
 
@@ -17,6 +17,8 @@ Pregame celebrations can also encourage better conversations between opponents. 
 Current information matters for a visit, since parking, entry and activities can vary. The heart of the experience is much simpler than a schedule: people arrive as separate groups and spend a little time feeling part of one event.
 
 When Georgia State hosts football, Panther Pregame helps transform an ordinary stadium entrance into an Atlanta gathering worth remembering.
+
+The friendships made there may last longer than the game's highlights, making the gathering an important part of Georgia State's football identity.
 
 ## Official source
 
