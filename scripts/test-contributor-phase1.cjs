@@ -20,7 +20,7 @@ test("valid story is normalized without untrusted status/approval fields", () =>
   assert.equal(got.email_updates_opt_in, false);
 });
 test("requires actual evidence content", () => {
-  assert.throws(() => validateSubmission({...sample, description:"   "}), /required/);
+  assert.throws(() => validateSubmission({...sample, description:"   "}), /invalid length/);
   assert.throws(() => validateSubmission({...sample, school_name:"A"}), /short/);
   assert.throws(() => validateSubmission({...sample, description:"x".repeat(6001)}), /length/);
 });
