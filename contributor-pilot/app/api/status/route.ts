@@ -1,6 +1,6 @@
 import { NextRequest } from "next/server";
 import { assertPilotEnabled,assertSameOrigin,hashStatusToken,serviceClient,
-  PublicError,responseError,noStore } from "@/lib/server";
+  PublicError,responseError,noStore } from "../../../lib/server";
 
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
