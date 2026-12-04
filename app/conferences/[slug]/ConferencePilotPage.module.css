@@ -44,6 +44,8 @@
 .storyNumber { color: #78653e; font-size: .69rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
 .storyCard h3 { margin: 13px 0 8px; color: #234448; font: 700 1.25rem/1.2 Georgia, "Times New Roman", serif; }
 .storyCard p { margin: 0; color: #536365; font-size: .92rem; line-height: 1.6; }
+.storyLink { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 17px; color: #235458; font-size: .84rem; font-weight: 800; text-decoration: underline; text-decoration-color: #b99a62; text-underline-offset: 4px; }
+.storyLink:focus-visible { outline: 3px solid #d5a14a; outline-offset: 4px; }
 @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .member { align-items: flex-start; flex-direction: column; } .memberType { align-self: flex-start; } }
 @media (max-width: 850px) { .storyGrid { grid-template-columns: 1fr; } .storyCard { min-height: 0; } }
 @media (max-width: 480px) { .shell { width: min(100% - 24px, 1180px); } .hero { border-radius: 15px; } .swatches div { flex: 1 1 140px; min-height: 82px; } }
