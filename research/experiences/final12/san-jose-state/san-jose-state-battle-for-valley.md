@@ -1,6 +1,6 @@
 # Battle for the Valley: Two Schools, Two California Stories
 
-School ID: 118. Slug: `san-jose-state-battle-for-valley`. Word count: 296. Status: draft, independent factual audit pending.
+School ID: 118. Slug: `san-jose-state-battle-for-valley`. Word count: 321. Status: draft, independent factual audit pending.
 
 ## Story
 
@@ -17,6 +17,8 @@ College rivalries also connect people across decades. Parents may remember games
 The rivalry is sporting, not personal. Both universities deserve respect, whatever happens on the field. Fans can cheer for the Spartans or Bulldogs without turning that pride into hostility.
 
 If you're watching a Battle for the Valley, look beyond the scoreboard for the contrasting school colors, visiting fans and shared excitement. The game is a competition, but the two California stories are worth celebrating together.
+
+Some of those conversations take place across family dinner tables where people support opposite schools but remain connected by affection for California and college sports.
 
 ## Official source
 
