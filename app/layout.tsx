@@ -3,7 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import { SchoolBrandAccentProvider } from "@/components/SchoolBrandAccent";
-import FeedbackButton from "@/components/FeedbackButton";
+import SiteFooter from "@/components/SiteFooter";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,13 +32,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Navbar />
           {children}
         </SchoolBrandAccentProvider>
-        {process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1" ? (
+        {process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1" && (
           <p style={{ margin: 0, padding: "12px 20px", textAlign: "center", background: "var(--ctg-warm-ivory)", color: "var(--ctg-heritage-teal)" }}>
             Read-only preview with sample data
           </p>
-        ) : (
-          <FeedbackButton />
         )}
+        <SiteFooter />
       </body>
     </html>
   );

@@ -13,7 +13,7 @@ const navigationLinks = [
   { href: "/experiences", label: "Experiences" },
   { href: "/conferences", label: "Conferences" },
   { href: "/about", label: "About" },
-  { href: "/feedback", label: "Feedback" },
+  { href: "/contribute", label: "Contribute" },
 ];
 
 function currentSchoolSlug(pathname: string): string | null {
