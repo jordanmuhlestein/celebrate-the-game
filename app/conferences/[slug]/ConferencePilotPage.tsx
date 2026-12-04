@@ -12,12 +12,14 @@ function InstitutionCard({ institution }: { institution: ConferenceInstitution }
         <h3>{isExternal ? <a href={institution.href} target="_blank" rel="noopener noreferrer">{institution.name}</a> : <Link href={institution.href}>{institution.name}</Link>}</h3>
         <p>{institution.scope}</p>
       </div>
-      <span className={styles.memberType}>{institution.kind === "football-only" ? "Football-only" : institution.kind === "affiliate" ? "Sport affiliate" : "Full member"}</span>
+          <span className={styles.memberType}>{institution.kind === "independent" ? "Independent FBS program" : institution.kind === "football-only" ? "Football-only" : institution.kind === "affiliate" ? "Sport affiliate" : "Full member"}</span>
     </li>
   );
 }
 
 export default function ConferencePilotPage({ conference }: { conference: ConferencePilot }) {
+  const primaryColor = conference.colors?.primary ?? "#234448";
+  const secondaryColor = conference.colors?.secondary ?? "#C69647";
   const footballOnlyCount = conference.affiliates.filter((institution) => institution.kind === "football-only").length;
   const secondMetric = footballOnlyCount > 0
     ? { count: footballOnlyCount, label: "Football-only members" }
@@ -30,42 +32,42 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
           : null;
 
   return (
-    <main className={styles.page} style={{ "--conference-primary": conference.colors.primary, "--conference-secondary": conference.colors.secondary } as CSSProperties}>
+    <main className={styles.page} style={{ "--conference-primary": primaryColor, "--conference-secondary": secondaryColor } as CSSProperties}>
       <div className={styles.shell}>
         <Link href="/conferences" className={styles.back}>← All conferences</Link>
         <header className={styles.hero}>
-          <div className={styles.heroRail} aria-hidden="true"><span /><span /></div>
-          <p className={styles.kicker}>Conference field guide</p>
+          {conference.colors && <div className={styles.heroRail} aria-hidden="true"><span /><span /></div>}
+          <p className={styles.kicker}>{conference.isCategory ? "Football category" : "Conference field guide"}</p>
           <h1>{conference.name}</h1>
           <p className={styles.intro}>{conference.introduction}</p>
           <p className={styles.membershipNote}>{conference.membershipNote}</p>
           <p className={styles.motto}>Cheer for your team. Respect your opponent. Celebrate the game.</p>
           <div className={styles.metrics}>
-            <div><strong>{conference.fullMembers.length}</strong><span>Full institutions</span></div>
+            <div><strong>{conference.fullMembers.length}</strong><span>{conference.programCountLabel ?? "Full institutions"}</span></div>
             {secondMetric && <div><strong>{secondMetric.count}</strong><span>{secondMetric.label}</span></div>}
           </div>
         </header>
 
         <section className={styles.identity} aria-labelledby="identity-heading">
           <div>
-            <p className={styles.kicker}>Current brand identity</p>
-            <h2 id="identity-heading">The colors you’ll see</h2>
+            <p className={styles.kicker}>{conference.colors ? "Current brand identity" : "Identity note"}</p>
+            <h2 id="identity-heading">{conference.colors ? "The colors you’ll see" : conference.isCategory ? "No shared conference palette" : "No single conference palette"}</h2>
             <p>{conference.colorNote}</p>
           </div>
-          <div className={styles.swatches} aria-label={`${conference.shortName} colors`}>
+          {conference.colors && <div className={styles.swatches} aria-label={`${conference.shortName} colors`}>
             <div style={{ background: conference.colors.primary, color: readableTextOn(conference.colors.primary) }}><span>{conference.colorsVerified ? "Primary" : "Provisional primary"}</span><code>{conference.colors.primary}</code></div>
             <div style={{ background: conference.colors.secondary, color: readableTextOn(conference.colors.secondary) }}><span>{conference.colorsVerified ? "Secondary" : "Provisional secondary"}</span><code>{conference.colors.secondary}</code></div>
             {conference.colors.accent && <div style={{ background: conference.colors.accent, color: readableTextOn(conference.colors.accent) }}><span>Accent</span><code>{conference.colors.accent}</code></div>}
-          </div>
+          </div>}
           <div className={styles.sourceLinks}>
-            <a href={conference.colorSource} target="_blank" rel="noopener noreferrer">Official branding source ↗</a>
-            <a href={conference.historySource} target="_blank" rel="noopener noreferrer">Official conference history ↗</a>
+            {conference.colorSource && <a href={conference.colorSource} target="_blank" rel="noopener noreferrer">{conference.colors ? "Color evidence source" : "Brand identity source"} ↗</a>}
+            <a href={conference.historySource} target="_blank" rel="noopener noreferrer">{conference.isCategory ? "Background and current classification" : "Official conference history"} ↗</a>
           </div>
         </section>
 
         <section className={styles.roster} aria-labelledby="members-heading">
           <div className={styles.sectionHeading}>
-            <div><p className={styles.kicker}>Membership in 2026–27</p><h2 id="members-heading">The institutions</h2></div>
+            <div><p className={styles.kicker}>{conference.isCategory ? "2026 FBS football classification" : "Membership in 2026–27"}</p><h2 id="members-heading">{conference.isCategory ? "The programs" : "The institutions"}</h2></div>
             <a href={conference.membershipSource} target="_blank" rel="noopener noreferrer">Verify against the conference ↗</a>
           </div>
           <ul className={styles.grid}>{conference.fullMembers.map((institution) => <InstitutionCard key={institution.name} institution={institution} />)}</ul>
@@ -79,8 +81,8 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
         </section>
 
         <section className={styles.editorial} aria-labelledby="stories-heading">
-          <p className={styles.kicker}>The stories behind the league</p>
-          <h2 id="stories-heading">A conference is made of people and places.</h2>
+          <p className={styles.kicker}>{conference.isCategory ? "Separate football journeys" : "The stories behind the league"}</p>
+          <h2 id="stories-heading">{conference.isCategory ? "Two programs, two histories." : "A conference is made of people and places."}</h2>
           <p>Three original, sourced feature drafts are ready for editorial review. The cards below preview the stories; publication remains a separate step.</p>
           <div className={styles.storyGrid}>
             {conference.stories.map((story, index) => (

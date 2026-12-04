@@ -1,4 +1,6 @@
-export type MembershipKind = "full" | "football-only" | "affiliate";
+import { conferenceStoryExtensions } from "./conferenceStoryExtensions";
+
+export type MembershipKind = "full" | "football-only" | "affiliate" | "independent";
 
 export type ConferenceInstitution = {
   name: string;
@@ -11,14 +13,18 @@ export type ConferencePilot = {
   slug: string;
   name: string;
   shortName: string;
-  colors: { primary: string; secondary: string; accent?: string };
+  colors: { primary: string; secondary: string; accent?: string } | null;
   colorsVerified: boolean;
   colorNote: string;
+  colorSource?: string;
   membershipNote: string;
   membershipSource: string;
-  colorSource: string;
   historySource: string;
   introduction: string;
+  isCategory?: boolean;
+  programCountLabel?: string;
+  directorySummary?: string;
+  foundedYear?: number | null;
   footballCount?: number;
   stories: { title: string; summary: string }[];
   affiliateCount?: number;
@@ -170,5 +176,5 @@ export const conferencePilots: Record<string, ConferencePilot> = {
 };
 
 export function getConferencePilot(slug: string): ConferencePilot | undefined {
-  return conferencePilots[slug];
+  return conferencePilots[slug] ?? conferenceStoryExtensions[slug];
 }
