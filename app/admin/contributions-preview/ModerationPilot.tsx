@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { pilotSubmissions, type PilotSubmission, type SubmissionStatus } from "@/lib/contributions/pilotData";
+import { pilotSubmissions, type SubmissionStatus } from "@/lib/contributions/pilotData";
 import styles from "@/app/contribute/ContributorPilot.module.css";
 
 const choices = ["All", "Ready for review", "Needs review", "Needs information"] as const;
