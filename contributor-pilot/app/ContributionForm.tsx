@@ -20,9 +20,10 @@ export default function ContributionForm(){
 
  async function submit(e:FormEvent<HTMLFormElement>){
   e.preventDefault();
+  const formElement=e.currentTarget;
   setSaving(true);setError("");
   try{
-   const form=new FormData(e.currentTarget);
+   const form=new FormData(formElement);
    form.set("kind",kind);
    form.set("invite",invite);
    form.set("email_updates_opt_in",String(updates));
@@ -31,7 +32,7 @@ export default function ContributionForm(){
    const payload=await r.json();
    if(!r.ok)throw new Error(payload.error||"Unable to record this submission.");
    setReceipt(payload.statusUrl);
-   e.currentTarget.reset();
+   formElement.reset();
   }catch(x){setError(x instanceof Error?x.message:"Unable to complete submission.");}
   finally{setSaving(false);}
  }
