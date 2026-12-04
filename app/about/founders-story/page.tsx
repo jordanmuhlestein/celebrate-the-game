@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import styles from "../../WelcomeHome.module.css";
 export const metadata:Metadata={title:"There's More to Love Than the Final Score | Celebrate The Game",description:"A personal note from the founder about family, traditions, rivalry, and finding more joy in college sports."};
@@ -10,7 +12,17 @@ export default function FounderStory(){return <main className={styles.storyPage}
   <p className={styles.eyebrow} style={{marginTop:40}}>A note from the founder</p>
   <h1 className={styles.storyTitle}>There&apos;s More to Love Than the Final Score</h1>
   <p className={styles.storyDeck}>Family traditions. Great rivalries. A lifetime of wonderful stories—and a simple invitation to enjoy the game together.</p>
-  <div className={styles.storyBody}>{story.split(/\n\n/).map((part,i)=>part.startsWith("## ")?<h2 key={i}>{part.slice(3)}</h2>:<p key={i}>{renderInline(part)}</p>)}</div>
+  <div className={styles.storyBody}>{story.split(/\n\n/).map((part, i) => part.startsWith("## ") ? <h2 key={i}>{part.slice(3)}</h2> : <Fragment key={i}>
+    <p>{renderInline(part)}</p>
+    {part.startsWith("If there's one thing my children have taught me about attending sporting events") && <figure className={styles.founderStoryPhoto}>
+      <Image src="/images/founder-basketball.webp" alt="The founder wearing an Ohio State hat, alongside two of his children at a college basketball game" width={1050} height={700} sizes="(max-width: 760px) 94vw, 760px" className={styles.founderStoryPhotoImage} />
+      <figcaption>A BYU shirt and an Ohio State hat. Sometimes having two teams to cheer for is twice the fun.</figcaption>
+    </figure>}
+    {part === "I love watching them discover the sport for themselves." && <figure className={styles.founderStoryPhoto}>
+      <Image src="/images/founder-football.webp" alt="The founder and two of his children smiling in the crowded stands at a BYU football game" width={1050} height={700} sizes="(max-width: 760px) 94vw, 760px" className={styles.founderStoryPhotoImage} />
+      <figcaption>The best part of sharing college sports with my children is watching them discover their own reasons to love the game.</figcaption>
+    </figure>}
+  </Fragment>)}</div>
   <div className={styles.decorativeRule} aria-hidden="true" />
   <Link href="/schools" className={styles.backLink}>Find a school worth discovering ↗</Link>
  </article></main>}

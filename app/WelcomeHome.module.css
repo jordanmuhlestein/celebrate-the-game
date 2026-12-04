@@ -24,3 +24,12 @@
 .spotlightVisualCompact .spotlightVs{width:29px;height:29px;font-size:.7rem;border-width:2px}
 @media(max-width:760px){.spotlightVisualLarge{min-height:160px}.spotlightLeadCopy{padding:23px 27px 28px}.spotlightVisualCompact{height:66px}.spotlightVisualCompact .spotlightSchoolLabel{font-size:clamp(.8rem,2vw,1rem)}}
 @media(max-width:480px){.spotlightSchoolLabel{font-size:clamp(1.03rem,4vw,1.3rem)}.spotlightVisualCompact .spotlightSchoolLabel{font-size:.92rem}}
+
+/* Real founder-provided photography, with an editorial rather than filtered treatment. */
+.aboutPhoto{margin:0;padding:9px;background:#fff;border:1px solid #ded4c3;border-radius:14px;box-shadow:0 16px 36px #23444824;overflow:hidden}
+.aboutPhotoImage{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:7px}
+.aboutPhotoCaption{padding:13px 10px 7px;color:#53625c;font:italic .92rem/1.55 Georgia,'Times New Roman',serif}
+.founderStoryPhoto{margin:2.4rem 0 2.7rem;padding:0;border:0}
+.founderStoryPhotoImage{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
+.founderStoryPhoto figcaption{border-left:3px solid #d5a14a;padding:10px 14px;margin-top:12px;color:#52615a;font:italic .93rem/1.6 Georgia,'Times New Roman',serif}
+@media(max-width:760px){.aboutPhoto{max-width:520px;width:100%;margin:0 auto}.founderStoryPhoto{margin:2rem 0 2.35rem}}
