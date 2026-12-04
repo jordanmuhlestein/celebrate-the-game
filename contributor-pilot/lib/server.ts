@@ -34,10 +34,17 @@ export function publicClient():SupabaseClient {
     auth:{persistSession:false,autoRefreshToken:false},
   });
 }
+// The stable founder-only hostname is opt-in. The existing working Preview
+// branch alias remains valid during DNS/OAuth cutover. Both values must be
+// exact origins: no wildcard hostnames, scheme downgrades, or cross-origin POSTs.
+const EDITOR_HOST_ORIGIN="https://editor.celebratethegame.org";
 export function assertSameOrigin(req:NextRequest){
   const origin=req.headers.get("origin");
-  const allowed=process.env.CTG_CONTRIBUTOR_PILOT_ORIGIN;
-  if(!allowed||!origin||allowed!==origin || new URL(req.url).origin!==allowed){
+  const branchOrigin=process.env.CTG_CONTRIBUTOR_PILOT_ORIGIN;
+  const editorOrigin=process.env.CTG_CONTRIBUTOR_EDITOR_ORIGIN===EDITOR_HOST_ORIGIN
+    ? EDITOR_HOST_ORIGIN : null;
+  const accepted=[branchOrigin,editorOrigin].filter((value):value is string=>Boolean(value));
+  if(!origin || new URL(req.url).origin!==origin || !accepted.includes(origin)){
     throw new PublicError(403,"Request origin not authorized for the pilot.");
   }
   if(req.headers.get("sec-fetch-site") === "cross-site"){
