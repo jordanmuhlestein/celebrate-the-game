@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Node's built-in test runner and server-only CommonJS policy module. */
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert/strict");
