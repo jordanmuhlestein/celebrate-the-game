@@ -11,8 +11,7 @@ export default function StatusView(){
   const params=new URLSearchParams(window.location.hash.replace(/^#/,""));
   const token=params.get("token");
   if(!token){setError("This page needs a private tracking link.");setBusy(false);return;}
-  // Remove the secret from the address bar after reading it.
-  window.history.replaceState(null,"",window.location.pathname);
+  // Fragment tokens are not sent in HTTP requests; preserve the private link for bookmarking.
   void fetch("/api/status",{method:"POST",headers:{"content-type":"application/json"},
     body:JSON.stringify({token}),cache:"no-store"})
    .then(async r=>{const body=await r.json();if(!r.ok)throw new Error(body.error||"Not found");setReceipt(body);})
