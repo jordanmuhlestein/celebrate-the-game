@@ -123,7 +123,7 @@ export default function EditorDashboard(){
      {message&&<p role="status" className={styles.previewNotice}>{message}{message.includes("not approved")&&userId&&<span> Your account ID is <code>{userId}</code>. It must be explicitly allowlisted server-side.</span>}</p>}
      <section className={styles.panel}>
        <div className={styles.sectionTitle}><span className={styles.step}>01</span>
-        <div><h2>Private moderation queue</h2><p>Review the most promising submissions first; don't let the queue become another full-time job.</p></div>
+        <div><h2>Private moderation queue</h2><p>Review the most promising submissions first; don&apos;t let the queue become another full-time job.</p></div>
        </div>
        <label className={styles.field}>Filter review status
          <select value={filter} onChange={e=>setFilter(e.target.value)}>
