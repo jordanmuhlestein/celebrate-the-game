@@ -41,7 +41,8 @@ export default async function SchoolPage({
   const { data: experiences } = await supabase
     .from("experiences")
     .select("*")
-    .eq("school_id", school.SchoolID);
+    .eq("school_id", school.SchoolID)
+    .eq("active_flag", true);
 
   const { data: schoolExperiencePhotos } = experiences?.length
     ? await supabase
