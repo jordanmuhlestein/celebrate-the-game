@@ -56,6 +56,9 @@ jobs:
       - name: Verify founder queue prioritization and filters
         run: node --test scripts/test-editor-queue.cjs
         working-directory: contributor-pilot
+      - name: Verify Vercel public/editor deployment gates
+        run: node --test scripts/test-vercel-deployment-policy.cjs
+        working-directory: contributor-pilot
 
   main-site:
     name: Verify main CTG app remains isolated
