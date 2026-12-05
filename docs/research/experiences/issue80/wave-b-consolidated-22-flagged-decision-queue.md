@@ -6,7 +6,7 @@ Prepared December 5, 2026. Exactly 22 holds across the five research batches tha
 
 Founder approved **archiving all three off-campus commercial entries** for future *Around Campus* storytelling. The complete original 27-field rows for **#24 Dreamland BBQ, #114 Aggieville Game Day, and #288 Oxford Square Game-Day Experience** are preserved in [the JSON archive](./wave-b-around-campus-three-archived-records-2026-12-05.json), and a guarded atomic production deletion removed exactly these three records. All three live URLs now show "Experience not found"; directory listings omit them. No associated photos existed. Current production: **498 active Experiences; 344 with database sources, 154 without; 0 short-only**. The old URL routes currently return HTTP 200 with not-found body, not a genuine HTTP 404. This technical issue predates this archive decision.
 
-**Seventeen** of the original 22 editorial holds remain for decision or correction. The founder approved retaining #279 Rupp Arena and #163 Pearl Street Stampede under distinct off-campus exceptions. The historic 22-item table below records the original research audit; three archived entries, Rupp Arena, and Pearl Street Stampede are **resolved**, not live holds.
+**Eight** of the original 22 editorial holds still need an initial decision or correction direction; another **nine** have founder-approved factual directions and full unpublished drafts. The founder approved retaining #279 Rupp Arena and #163 Pearl Street Stampede under distinct off-campus exceptions. The historic 22-item table below records the original research audit; three archived entries, Rupp Arena, and Pearl Street Stampede are **resolved**, not live holds.
 
 ## Founder decision 2 — Official athletic home venues approved December 5, 2026
 
@@ -19,6 +19,14 @@ Founder explicitly approved **keeping official university athletic home venues a
 The founder selected **A**: retain **official university-sponsored traditions even when held off campus**. **Colorado Pearl Street Stampede** (#163, downtown Boulder) stays published, because the Golden Buffalo Marching Band's university-led celebration is genuinely connected to CU rather than merely a commercial downtown destination. Together with founder decision #2 (off-campus athletic home venues), this resolves the campus-first scope exceptions without admitting independent restaurants and shopping districts. Preserving the article did not require a database change. A [fingerprinted conditional institutional source candidate](./wave-b-colorado-pearl-street-stampede-source-candidate.json) is staged but **not published**; event branding (2026 SLAMpede), scheduling and exact participant claims need final source-to-copy checking.
 
 **Next group:** nine objectively verifiable naming, capacity and geography corrections. Preserve article URLs and historical former names in any revised story. Do not publish corrections until editorial and release authorization.
+
+## Founder decision 4 — Nine factual correction directions approved; full drafts ready
+
+Founder chose **A** on Dec. 5, 2026, approving the editorial directions for **#32 Kansas Hawk Walk, #130 Texas Tech Galaxy Stadium, #136 Arizona Casino Del Sol Stadium, #138 Arizona McKale Center at ALKEME Arena / ZonaZoo, #177 WVU Hope Coliseum, #201 TAMU Academic Plaza and Bonfire Memorial, #251 Florida Swamp capacity, #267 Florida Tower Hill Arena within O'Connell Center, #280 Kentucky Cat Walk**.
+
+All nine full 300–500-word articles (3,051 words total) and corresponding short summaries, why-it-matters text, visitor guidance and official source URLs are in the [consolidated draft package](./wave-b-nine-factual-corrections-approved-direction-release-candidate.md) and [fingerprinted staged manifest](./wave-b-nine-factual-corrections-staged-manifest.json). An official Arizona facility source corrected an additional 1929 error: **stadium opened in 1928**. Fresh read-only production preflight verified **9 of 9 original title/slug/source-null/content-fingerprint guards matched**, zero mismatch IDs. **All existing URL slugs preserved.**
+
+**Status: approved factual direction / drafts staged only.** The full new copy has not received independent human factual review or separate production release authorization. No live data or site code changed. **Eight historical/operational holds await founder direction** (IDs #8, #21, #115, #117, #187, #191, #199, #286). The nine factual stories are ready for a later guarded release after final review.
 
 ## Campus-first scope decisions — 5
 
