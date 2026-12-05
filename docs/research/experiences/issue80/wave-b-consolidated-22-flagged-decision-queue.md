@@ -6,7 +6,7 @@ Prepared December 5, 2026. Exactly 22 holds across the five research batches tha
 
 Founder approved **archiving all three off-campus commercial entries** for future *Around Campus* storytelling. The complete original 27-field rows for **#24 Dreamland BBQ, #114 Aggieville Game Day, and #288 Oxford Square Game-Day Experience** are preserved in [the JSON archive](./wave-b-around-campus-three-archived-records-2026-12-05.json), and a guarded atomic production deletion removed exactly these three records. All three live URLs now show "Experience not found"; directory listings omit them. No associated photos existed. Current production: **498 active Experiences; 344 with database sources, 154 without; 0 short-only**. The old URL routes currently return HTTP 200 with not-found body, not a genuine HTTP 404. This technical issue predates this archive decision.
 
-**Eight** of the original 22 editorial holds still need an initial decision or correction direction; another **nine** have founder-approved factual directions and full unpublished drafts. The founder approved retaining #279 Rupp Arena and #163 Pearl Street Stampede under distinct off-campus exceptions. The historic 22-item table below records the original research audit; three archived entries, Rupp Arena, and Pearl Street Stampede are **resolved**, not live holds.
+**All 17 remaining story correction directions have now been approved by the founder and complete 300–500-word drafts prepared.** No unresolved editorial-direction holds remain; all 17 full revised articles remain unpublished pending final copy acceptance and guarded production-release authorization. The founder approved retaining #279 Rupp Arena and #163 Pearl Street Stampede under distinct off-campus exceptions. The historic 22-item table below records the original research audit; three archived entries, Rupp Arena, and Pearl Street Stampede are **resolved**, not live holds.
 
 ## Founder decision 2 — Official athletic home venues approved December 5, 2026
 
@@ -28,7 +28,15 @@ All nine full 300–500-word articles (3,051 words total) and corresponding shor
 
 **Status: approved factual direction / drafts staged only.** The full new copy has not received independent human factual review or separate production release authorization. No live data or site code changed. **Eight historical/operational holds await founder direction** (IDs #8, #21, #115, #117, #187, #191, #199, #286). The nine factual stories are ready for a later guarded release after final review.
 
-## Next founder approval: Eight history and visitor-policy qualifications
+## Founder decision 5 — Eight history and visitor-policy directions approved, full drafts staged December 5, 2026
+
+Founder selected **A** and approved all eight remaining correction *directions*. Complete source-checked articles for #8 ROC, #21 Rammer Jammer, #115 Wildcat Walk and Catwalk, #117 EMAW, #187 LSU Tailgating, #191 MSU Cowbell, #199 Texas A&M Corps Step-Off, and #286 Ole Miss Lyceum are available in the [eight-story editorial release candidate](./wave-b-eight-history-operations-approved-direction-release-candidate.md) and [fingerprinted staging manifest](./wave-b-eight-history-operations-staged-manifest.json).
+
+**Read-only Supabase preflight:** 8/8 originals matched IDs, titles, original URL slugs, source-null metadata, unchanged Why-it-matters and visitor guidance, and content fingerprints. **No production changes**. All 8 texts are 300–500 words; official university sources were reopened for material facts. Independent human factual review has not occurred. User authorization is for editorial direction and publication **preparation**, not to publish the exact eight drafts.
+
+**All 17 previously flagged story corrections:** [single publication review index](./wave-b-17-corrections-release-review-index.md); nine factual and eight historical/operations full drafts, 5,766 words total, all existing URL slugs preserved. The next release milestone requires full-copy acceptance and separate guarded production authorization.
+
+## Historical research notes — eight resolved directions (retain for audit)
 
 All remaining decision-requiring Experience articles are #8 BYU ROC, #21 Alabama Rammer Jammer, #115 Kansas State Wildcat Walk, #117 Kansas State EMAW, #187 LSU Tailgating, #191 Mississippi State Cowbells, #199 Texas A&M Corps Step-Off, and #286 Ole Miss Lyceum. Five complete first-pass source-backed draft texts already exist in [earlier three-story corrections](./wave-b-three-priority-corrections-drafts.md) (#21) and [next40 five-story corrections](./wave-b-next40-five-correction-drafts.md) (#8,#187,#191,#199); three remaining (#115,#117,#286) require preparation after editorial direction.
 
