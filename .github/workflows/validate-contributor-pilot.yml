@@ -53,6 +53,9 @@ jobs:
         working-directory: contributor-pilot
       - name: Verify pilot server security boundaries
         run: node --test scripts/test-phase2-pilot-boundaries.cjs
+      - name: Verify founder queue prioritization and filters
+        run: node --test scripts/test-editor-queue.cjs
+        working-directory: contributor-pilot
 
   main-site:
     name: Verify main CTG app remains isolated
