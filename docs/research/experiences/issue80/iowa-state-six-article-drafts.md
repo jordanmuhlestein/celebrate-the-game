@@ -117,13 +117,13 @@ If the Victory Bell returns to a public place, Iowa State will have another chap
 
 ---
 
-## #111: Jack Trice Plaza and Breaking Barriers — proposed retitle (360 words)
+## #111: Jack Trice Plaza and Breaking Barriers (360 words)
 
 **Current slug:** `jack-trice-legacy-plaza`  
 **Proposed source_name:** Iowa State University memorial records  
 **Proposed source_url:** https://www.fpm.iastate.edu/maps/memorials/marker.asp?id=58-02  
 **Supporting source:** https://cyclones.com/news/2023/4/21/athletics-isu-nationwide-elevate-relationship-during-100-year-commemoration-of-jack-trice  
-**Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
+**Status:** Founder approved title and two-memorial scope on 2026-12-05, retaining existing slug. Full article text remains pending founder approval, independent human factual review, and separate publication authorization.
 
 A memorial can change the way someone sees a football stadium. At Iowa State, the places honoring Jack Trice ask visitors to remember a student whose life was short but whose story continues to shape the university.
 
