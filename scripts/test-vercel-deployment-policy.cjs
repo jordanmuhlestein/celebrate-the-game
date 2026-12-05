@@ -9,8 +9,11 @@ const config = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "vercel.jso
 
 test("public site auto-deploys only approved main merges", () => {
   const rules = config.git?.deploymentEnabled;
-  assert.deepEqual(rules, { main: true, "**": false },
-    "Explicit allow-only main; deny any unspecified branch, including slash-containing names");
+  assert.equal(rules.main, true, "main remains the only automatic public release");
+  assert.equal(rules["**"], false, "all other branches are denied");
+  for (const [branch, enabled] of Object.entries(rules)) {
+    if (branch !== "main") assert.equal(enabled, false, `Legacy rule ${branch} must not create a deployment`);
+  }
   const allowed = ["main"];
   const blocked = [
     "feature/ctg-founder-analytics-phase1-prototype-2026-12-05",
