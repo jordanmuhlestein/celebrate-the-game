@@ -48,13 +48,13 @@ A fine stadium is not just a place to count points. It is a gathering place wher
 
 ---
 
-## #43 — Bill and Eva Williams Bear Habitat (proposed correction) (348 words)
+## #43 — Bill and Eva Williams Bear Habitat (editorial title approved; publication pending) (348 words)
 
 **Experience slug:** `judge-baylor-bear-habitat`  
 **Suggested source_name:** Baylor Bear Habitat — Baylor University  
 **Suggested source_url:** https://bearhabitat.web.baylor.edu/  
 **Additional primary source:** https://bearhabitat.web.baylor.edu/news/story/2026/grounds-improvement-projects-habitat-are-underway  
-**Status:** DRAFT — unapproved and not independently human-audited
+**Status:** Founder approved corrected title and editorial direction on 2026-12-05; full text still requires review, independent human factual audit, and separate release approval. Keep existing slug to preserve links.
 
 A visitor exploring Baylor might reasonably expect to find a bear on a T-shirt, a flag or a football helmet. The surprise comes when the university's mascot tradition turns into an encounter with actual American black bears. At the Bill and Eva Williams Bear Habitat, Baylor's school spirit shares space with animal care, education and the sometimes unpredictable schedule of two very real residents.
 
@@ -66,7 +66,7 @@ The bears also have their own priorities, which do not always match a visitor's 
 
 There is a generous lesson in that uncertainty. We can be enthusiastic about Baylor's traditions while respecting the living creatures at the center of this one. A campus mascot can inspire a roar in the stadium. Two actual bears invite something quieter: patience, care and wonder.
 
-And if the bears decide that a particular afternoon is better spent out of sight? That, too, is a perfectly reasonable decision for a bear.
+Sometimes the best way to celebrate the bears is to give them the care and space they need. That's a tradition worth cheering for, too.
 
 ---
 
