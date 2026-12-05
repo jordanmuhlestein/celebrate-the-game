@@ -208,3 +208,7 @@
 .missionPromise p:not(.missionEyebrow){line-height:1.65;color:#4f5d52;margin:0 0 10px}
 .missionPromise p:last-child{margin-bottom:0}
 @media(max-width:620px){.missionPromise{padding:17px 18px}}
+
+.queueControls { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 14px; margin-bottom: 18px; }
+.queueControls > * { min-width: 0; }
+@media (max-width: 620px) { .queueControls { grid-template-columns: 1fr; } }
