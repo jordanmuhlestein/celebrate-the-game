@@ -1,0 +1,173 @@
+{
+  "issue": 80,
+  "at": "2026-12-05",
+  "published": false,
+  "description": "15 primary citation candidates for Arizona, UCF, Colorado. Three held rows #136, #138 and #163 excluded; no database write authorization. Additional claim audit and a publication gate required.",
+  "entries": [
+    {
+      "id": 137,
+      "school": "Arizona",
+      "existing_title": "Bear Down Motto & Button Salmon Legacy",
+      "slug": "arizona-bear-down-legacy",
+      "source_url": "https://arizonawildcats.com/sports/2013/4/18/208236191",
+      "source_name": "Arizona — Official Source",
+      "baseline_fingerprint": "ecb7b192c36df12505e14476ea03fdc4",
+      "source_fit": "Official history documents John Button Salmon 1926 death and Bear Down battle cry; verify nuance of final words according to university account.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 139,
+      "school": "Arizona",
+      "existing_title": "Territorial Cup Rivalry",
+      "slug": "arizona-territorial-cup-rivalry",
+      "source_url": "https://arizonawildcats.com/news/2026/11/23/football-no-16-arizona-to-host-arizona-state-for-100th-territorial-cup",
+      "source_name": "Arizona — Official Source",
+      "baseline_fingerprint": "1b8017ddef2ea98fb37d0c10b6a2cc9d",
+      "source_fit": "Official 2026 rivalry release confirms Arizona-ASU Territorial Cup; no specific dates/scores in existing copy.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 140,
+      "school": "Arizona",
+      "existing_title": "Old Main",
+      "slug": "arizona-old-main",
+      "source_url": "https://www.arizona.edu/campus-life/visit",
+      "source_name": "Arizona — Official Source",
+      "baseline_fingerprint": "62838c22d0743f6363ff095b68a2127e",
+      "source_fit": "University official visitor guide: Old Main campus center opened 1891; architectural/history preserved. Construction began 1887 so don't conflate with opening.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 141,
+      "school": "Arizona",
+      "existing_title": "Wilbur and Wilma Wildcat Tradition",
+      "slug": "arizona-wilbur-wilma-tradition",
+      "source_url": "https://www.arizona.edu/campus-life/spirit-traditions",
+      "source_name": "Arizona — Official Source",
+      "baseline_fingerprint": "7827efa2ac75ec80c79b3b0cd450858f",
+      "source_fit": "University confirms mascots Wilbur first appeared 1959 and Wilma in 1986; 1986 football halftime wedding. Family-friendly costume history.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 154,
+      "school": "UCF",
+      "existing_title": "Bounce House",
+      "slug": "ucf-bounce-house",
+      "source_url": "https://www.ucf.edu/news/a-tribute-to-20-years-of-the-bounce-house/",
+      "source_name": "UCF — Official Source",
+      "baseline_fingerprint": "fa70b4d40e4db97d86593ee6dd29ef0a",
+      "source_fit": "Official 2026 UCF story verifies 20th football season, current full name Acrisure Bounce House, nicknamed Bounce House. Existing short nickname can remain but story should include sponsor name when expanded.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 155,
+      "school": "UCF",
+      "existing_title": "Spirit Splash",
+      "slug": "ucf-spirit-splash",
+      "source_url": "https://osi.ucf.edu/programming-agencies/homecoming/homecoming-events-2025/",
+      "source_name": "UCF — Official Source",
+      "baseline_fingerprint": "953a831946df4fc52522b814becf54d9",
+      "source_fit": "UCF Homecoming 2026 event page confirms students at Reflecting Pond, duck and university cheer groups. No invariant annual attendance promise.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 156,
+      "school": "UCF",
+      "existing_title": "Knight Walk & March to Victory",
+      "slug": "ucf-knight-walk-march-to-victory",
+      "source_url": "https://ucfknights.com/pregame-key-events-and-points-of-interest",
+      "source_name": "UCF — Official Source",
+      "baseline_fingerprint": "8e75de33a0a4e39c0edeb7606934cb39",
+      "source_fit": "Current-ish official Athletics pregame guide lists both distinct events and Knightro/marching band, current times/route vary by season.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 157,
+      "school": "UCF",
+      "existing_title": "Charge On Tradition",
+      "slug": "ucf-charge-on-tradition",
+      "source_url": "https://www.ucf.edu/pegasus/behind-charge-on-commercial/",
+      "source_name": "UCF — Official Source",
+      "baseline_fingerprint": "82f4f56548459a3a5780620df3628d67",
+      "source_fit": "UCF 2019 University Magazine confirms phrase in 1998 fight song and later rallying cry across sports and school life; distinguish slogan from 2009 formal song title.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 158,
+      "school": "UCF",
+      "existing_title": "Pegasus Palooza & The Knighting",
+      "slug": "ucf-pegasus-palooza-knighting",
+      "source_url": "https://palooza.sswb.ucf.edu/fall-palooza-26/",
+      "source_name": "UCF — Official Source",
+      "baseline_fingerprint": "d1a00c8089426d2d25225ebeda9b5e0b",
+      "source_fit": "Official Fall Palooza 2026 program presents The Knighting as campus official new-student welcome in Addition Financial Arena. Confirm 2026 newer 'Fall Palooza' use under Pegasus Palooza umbrella; do not say mandatory for all without current evidence.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 159,
+      "school": "UCF",
+      "existing_title": "Addition Financial Arena",
+      "slug": "ucf-addition-financial-arena",
+      "source_url": "https://ucfknights.com/facilities/addition-financial-arena",
+      "source_name": "UCF — Official Source",
+      "baseline_fingerprint": "4b01cbcf8a2a94ec391b7947c61310b5",
+      "source_fit": "UCF Athletics official 2007 arena on-campus north Knights Plaza, men's and women's basketball, Knightmare student section.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 161,
+      "school": "Colorado",
+      "existing_title": "Ralphie Run",
+      "slug": "colorado-ralphie-run",
+      "source_url": "https://www.colorado.edu/alumni/2026/04/15/top-10-cu-boulder-traditions-bring-buffs-together",
+      "source_name": "Colorado — Official Source",
+      "baseline_fingerprint": "d45683846d4d37ad2424e6c9c7c10f25",
+      "source_fit": "University Alumni 2026 history Ralphie run started 1967, live buffalo led by student handlers; 2026 athletics game-day shows active.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 162,
+      "school": "Colorado",
+      "existing_title": "Folsom Field",
+      "slug": "colorado-folsom-field",
+      "source_url": "https://cubuffs.com/facilities/folsom-field/1",
+      "source_name": "Colorado — Official Source",
+      "baseline_fingerprint": "4235b5218f06236e751a43e639c0614f",
+      "source_fit": "University Athletics official on-campus stadium since 1924, renamed after Fred Folsom 1944; current venue still Folsom Field.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 164,
+      "school": "Colorado",
+      "existing_title": "Ralphie's Road Pregame Festival",
+      "slug": "colorado-ralphies-road",
+      "source_url": "https://cubuffs.com/news/2026/8/13/RalphiesRoad",
+      "source_name": "Colorado — Official Source",
+      "baseline_fingerprint": "990babe0c80866e90c2b5076733558fd",
+      "source_fit": "Official Colorado Athletics announced Ralphie's Road **new in Aug. 2026**, on Colorado Avenue just outside stadium; current draft calling it a longstanding tradition would be wrong, but existing body only says 'serves'. Note inaugurated 2026 in future copy.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 165,
+      "school": "Colorado",
+      "existing_title": "Golden Buffalo Marching Band",
+      "slug": "colorado-golden-buffalo-marching-band",
+      "source_url": "https://www.colorado.edu/coloradan/2026/11/09/golden-buffalo-marching-band-soundtrack-folsom-field",
+      "source_name": "Colorado — Official Source",
+      "baseline_fingerprint": "6cb4e277c7a46217b02fcc50a0d139dc",
+      "source_fit": "Official Nov 2026 Alumni story documents band at Folsom and music traditions, 118 year history. Don't freeze membership totals.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    },
+    {
+      "id": 166,
+      "school": "Colorado",
+      "existing_title": "Old Main & Norlin Quad",
+      "slug": "colorado-old-main-norlin-quad",
+      "source_url": "https://www.colorado.edu/today/2001/04/11/university-colorado-125th-anniversary-celebration-be-april-20-norlin-quad",
+      "source_name": "Colorado — Official Source",
+      "baseline_fingerprint": "aacc0f807e3d185b4698ad2b5b48771e",
+      "source_fit": "Official CU historical campus event places Old Main first 1876 building and Norlin Quad center of historic campus. Note 2025 Old Main renovation in progress if visitor access mentioned.",
+      "publication_status": "UNAPPROVED RESEARCH CANDIDATE"
+    }
+  ]
+}
