@@ -1,0 +1,41 @@
+{
+  "archived_at": "2026-12-05",
+  "project": "Celebrate The Game",
+  "reason": "Founder elected campus-first Experience coverage and explicitly requested removal of Crown Burger from live University of Utah listings, reserving local-food highlights for a possible future feature.",
+  "status": "ARCHIVE COPY OF REMOVED RECORD - NOT A LIVE PUBLICATION OR VERIFIED FOOD RECOMMENDATION",
+  "record": {
+    "experience_id": 4,
+    "school_id": 48,
+    "experience_name": "Crown Burger",
+    "experience_slug": "crown-burger",
+    "sport_scope": "Campus",
+    "experience_type": "Food",
+    "short_description": "Classic Salt Lake City game-day food stop.",
+    "full_description": "A long-standing favorite in Salt Lake City, Crown Burger has become a popular stop for many Utah fans before and after games. Known for its signature pastrami burgers and local reputation, the restaurant offers visitors a chance to experience a piece of the community that surrounds the university. Fans often gather with family and friends to discuss upcoming games or revisit memorable moments after the final whistle. The restaurant provides a combination of local flavor and game-day tradition that helps connect athletics with the broader culture of the city.",
+    "why_it_matters": "Celebrate The Game is not only about stadiums and arenas. It is also about the places where fans gather. Crown Burger represents the local side of Utah fandom and shows how college sports become woven into everyday community life. It provides a simple but authentic connection to the people and traditions that support the university.",
+    "audience_type": "All Fans",
+    "featured_flag": true,
+    "active_flag": true,
+    "first_year": null,
+    "location_name": null,
+    "source_name": null,
+    "source_url": null,
+    "image_url": null,
+    "tags": null,
+    "ctg_rating": 2,
+    "display_order": 4,
+    "created_at": "2026-11-15T18:26:52.903442+00:00",
+    "updated_at": "2026-11-15T18:26:52.903442+00:00",
+    "content_id": "C0334",
+    "visitor_tip": "Expect larger crowds on football Saturdays. Consider visiting slightly before or after peak meal times.",
+    "best_time_to_experience": "Year-round",
+    "icon_emoji": "🍔",
+    "official_url": null
+  },
+  "editorial_research_reference": "docs/research/experiences/issue80/wave-b-utah-two-corrected-drafts.md",
+  "cautions": [
+    "Former copy implies Crown Burger is a customary Utah game-day fan gathering; this had not been substantiated by researched sources.",
+    "Do not reinsert as a campus Experience. If local-food features are launched later, independently verify venue, current operation and sourcing, and use the revised local-food feature draft instead.",
+    "Preserve original slug for reference; restoration requires a deliberate data/release plan."
+  ]
+}
