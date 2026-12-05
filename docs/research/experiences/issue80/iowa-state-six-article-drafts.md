@@ -26,7 +26,7 @@ A visit to Jack Trice Stadium offers all the ordinary pleasures of football: the
 
 ---
 
-## #107: Cyclone Tailgating (360 words)
+## #107: Cyclone Tailgating (351 words)
 
 **Current slug:** `cyclone-tailgating`  
 **Proposed source_name:** Iowa State university/athletics institutional history  
@@ -34,17 +34,17 @@ A visit to Jack Trice Stadium offers all the ordinary pleasures of football: the
 **Supporting source:** https://cyclones.com/sports/2015/3/2/priority_parking  
 **Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
 
-Long before the first play at Jack Trice Stadium, the parking areas around Iowa State can already feel like a neighborhood reunion. Cardinal-and-gold clothes appear, chairs unfold, and people begin the happy business of seeing who has arrived. A football game may last only a few hours; for many Cyclone supporters, the day starts much earlier.
+In Ames, football Saturday begins well before the ball is kicked. Around Jack Trice Stadium, cardinal-and-gold flags appear above parked vehicles, friends unfold chairs and families find one another in the bustle. Iowa State tailgating has the appealing feel of a neighborhood meeting that happens to take place beside a football stadium.
 
-Tailgating has its own rhythm. Someone checks the weather. Somebody else tries to remember which row the family used last time. Friends gather around food and conversation, and a child discovers that there are almost as many interesting things to see outside the stadium as inside. You do not have to know the team's entire history to understand why these hours matter. The ritual makes room for people who come for the community as much as for the contest.
+The university's own game-day policies give this scene a distinctive geography. Donor parking lots, public grass lots and the RV Village create different ways to gather near Jack Trice Stadium. Some fans arrive with elaborate arrangements, while others bring little more than a cooler, a couple of chairs and the happy expectation of seeing people they know. Even a modest tailgate becomes a tradition when it is repeated with good company.
 
-The layout around Jack Trice Stadium gives the gathering a distinctive Ames setting. Iowa State Athletics maintains rules for parking areas, accessible access, vehicle sizes, grills and pedestrian routes. Those rules are practical, and they are an important part of a good visit: an enjoyable tailgate should never interfere with emergency lanes or the space another fan needs to arrive safely.
+Tailgating also depends on cooperation. Iowa State Athletics asks fans to keep emergency lanes open, respect the space associated with their parking permits and leave room for people to travel safely through the lots. Grills, canopies and other equipment have specific rules. These are not interruptions to the fun: they are part of what allows a large gathering of people to feel welcoming rather than overwhelming.
 
-A visitor might notice how quickly a sprawling lot becomes a collection of small communities. Some groups have been gathering for years. Others have friends and relatives visiting for the first time. A conversation that begins with the game can move to a favorite professor, an unforgettable winter in Ames or the first time somebody brought a child to the stadium. Those are stories that deserve a place in college sports, too.
+The university makes another distinction that visitors should know. Some free parking is available farther from the stadium, including central-campus and Research Park areas, but its published policy prohibits tailgating at those free locations. Being able to park near Iowa State is not the same as being permitted to set up a tailgate there. For current parking arrangements and permitted activities, follow the latest Cyclones Athletics guide rather than a saved map from a previous season.
 
-Because the university regularly updates game-day policies, parking availability and permitted tailgating areas, travelers should check the current Cyclones Athletics guide before making plans. It is better to be pleasantly surprised by a new convenience than to discover too late that last season's map has changed.
+The best part is not necessarily what is being cooked or who brought the largest television. It may be a conversation about a memorable professor, a child's first football game or a late-autumn afternoon in Ames that someone has been telling stories about for years.
 
-Tailgating is sometimes described as something to do before the main event. At Iowa State, as at many beloved football campuses, it can be one of the main events: an open-air reminder that sport is also a reason for people to make time for one another.
+The gatherings outside Jack Trice Stadium are part of the college experience because they give supporters room to make their own memories. The stadium holds the contest, but the hours before it help turn a game into a day worth sharing.
 
 ---
 
