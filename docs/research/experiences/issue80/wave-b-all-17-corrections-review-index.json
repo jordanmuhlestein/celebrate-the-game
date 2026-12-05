@@ -41,7 +41,7 @@
       "expected_old_title": "Wildcat Walk",
       "proposed_title": "Wildcat Walk and Catwalk",
       "preserved_existing_slug": "kansas-state-wildcat-walk",
-      "word_count": 334,
+      "word_count": 356,
       "primary_institutional_source": "https://www.kstatesports.com/news/2026/8/13/k-state-introduces-new-vip-experiences-to-football-ticket-buyers",
       "expected_original_fingerprint": "39e5bcc836f148f0b58c9858573280b8",
       "category": "history-and-operations"
@@ -179,7 +179,7 @@
   ],
   "totals": {
     "records": 17,
-    "word_count": 5766,
+    "word_count": 5788,
     "retained_slugs": 17,
     "factual": 9,
     "historical": 8
