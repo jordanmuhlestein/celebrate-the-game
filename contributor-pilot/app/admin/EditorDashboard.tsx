@@ -19,6 +19,8 @@ export default function EditorDashboard(){
  const [selected,setSelected]=useState<string|null>(null);
  const [notes,setNotes]=useState("");
  const [filter,setFilter]=useState("inbox");
+ const [search,setSearch]=useState("");
+ const [sortOrder,setSortOrder]=useState("recommended");
  const [loading,setLoading]=useState(false);
  const [message,setMessage]=useState("");
  const [showChecklist,setShowChecklist]=useState(true);
@@ -99,6 +101,9 @@ export default function EditorDashboard(){
  }
  const inInbox=(status:string)=>status==="received"||status==="ready_for_review";
  const pendingCount=items.filter(i=>inInbox(i.status)).length;
+ const followUpCount=items.filter(i=>i.status==="research"||i.status==="needs_information").length;
+ const approvedCount=items.filter(i=>i.status==="approved_for_draft").length;
+ const countFor=(value:string)=>value==="inbox"?pendingCount:value==="follow_up"?followUpCount:value==="approved_for_draft"?approvedCount:items.length;
  // Transparent, deterministic priorities; no AI decisions or private data sent elsewhere.
  const now=queueRefreshedAt;
  const priority=(i:Submission)=>{
@@ -116,9 +121,14 @@ export default function EditorDashboard(){
    if(priority(i)===2)return "Ready for review";
    return "New submission";
  };
+ const query=search.trim().toLocaleLowerCase();
  const visible=items
-   .filter(i=>filter==="all"||(filter==="inbox"?inInbox(i.status):i.status===filter))
-   .sort((a,b)=>priority(a)-priority(b)||Date.parse(a.received_at)-Date.parse(b.received_at));
+   .filter(i=>filter==="all"||(filter==="inbox"?inInbox(i.status):filter==="follow_up"?
+     (i.status==="research"||i.status==="needs_information"):i.status===filter))
+   .filter(i=>!query||[i.school_name,i.title||"",i.kind].some(value=>value.toLocaleLowerCase().includes(query)))
+   .sort((a,b)=>sortOrder==="oldest"?Date.parse(a.received_at)-Date.parse(b.received_at):
+     sortOrder==="newest"?Date.parse(b.received_at)-Date.parse(a.received_at):
+     priority(a)-priority(b)||Date.parse(a.received_at)-Date.parse(b.received_at));
  function chooseItem(id:string){
    if(id===selected)return;
    if(notes.trim()&&!window.confirm("Discard unsaved notes for this submission?"))return;
@@ -158,18 +168,43 @@ export default function EditorDashboard(){
        <div className={styles.sectionTitle}><span className={styles.step}>01</span>
         <div><h2>Private moderation queue</h2><p>Review the most promising submissions first; don&apos;t let the queue become another full-time job.</p></div>
        </div>
+       <div className={styles.filters} aria-label="Quick review filters">
+         {[
+           {value:"inbox",label:"Awaiting review"},
+           {value:"follow_up",label:"Needs follow-up"},
+           {value:"approved_for_draft",label:"Approved for draft"},
+           {value:"all",label:"All"}
+         ].map(option=><button key={option.value} type="button" className={styles.filter}
+           aria-pressed={filter===option.value} onClick={()=>setFilter(option.value)}>
+           {option.label} ({countFor(option.value)})
+         </button>)}
+       </div>
+       <div className={styles.queueControls}>
+         <label className={styles.field}>Find a contribution
+           <input type="search" autoComplete="off" value={search} onChange={e=>setSearch(e.target.value)}
+             placeholder="Search school, title, or type" aria-label="Search private submissions"/>
+         </label>
+         <label className={styles.field}>Sort submissions
+           <select value={sortOrder} onChange={e=>setSortOrder(e.target.value)}>
+             <option value="recommended">Recommended priorities</option>
+             <option value="oldest">Oldest first</option>
+             <option value="newest">Newest first</option>
+           </select>
+         </label>
+       </div>
        <label className={styles.field}>Filter review status
          <select value={filter} onChange={e=>setFilter(e.target.value)}>
-           <option value="inbox">Awaiting review</option><option value="all">All submissions</option><option value="received">New</option><option value="ready_for_review">Ready for review</option>
+           <option value="inbox">Awaiting review</option><option value="follow_up">Needs follow-up</option><option value="all">All submissions</option><option value="received">New</option><option value="ready_for_review">Ready for review</option>
            <option value="research">Needs research</option>
            <option value="needs_information">Needs information</option>
            <option value="approved_for_draft">Approved for draft only</option>
            <option value="declined">Declined</option>
          </select>
        </label>
-       <p className={styles.hint}>{visible.length} submission{visible.length===1?"":"s"} in this view. Older items (14+ days) and corrections are highlighted first; otherwise review-ready items and new submissions follow. Oldest first within each priority. You choose every decision.</p>
+       <p role="status" className={styles.hint}>{visible.length} of {items.length} loaded submission{items.length===1?"":"s"} shown. Search and counts only cover this private queue response (up to 70 items). {sortOrder==="recommended"?"Recommended puts items 14+ days old first, then corrections, review-ready and new submissions.":"Your selected date sort overrides recommended priorities."} You choose every decision.</p>
+       {selected&&!visible.some(i=>i.id===selected)&&<p className={styles.hint}>The open review is outside the current filters. You can finish it below, or select another submission. Unsaved notes will be protected.</p>}
        <div className={styles.queue} style={{marginTop:16}}>
-         {visible.length===0&&<p>No submissions in this view.</p>}
+         {visible.length===0&&<p>No submissions match this view. Try another filter or clear the search.</p>}
          {visible.map(item=><button type="button" key={item.id} className={styles.queueItem}
            onClick={()=>chooseItem(item.id)} aria-expanded={selected===item.id} aria-pressed={selected===item.id}>
            <span><strong>{item.title||item.school_name}</strong>
@@ -209,7 +244,7 @@ export default function EditorDashboard(){
          <label className={styles.field}>Private editorial notes
            <textarea value={notes} onChange={e=>setNotes(e.target.value)} maxLength={3000} rows={3} placeholder="What should we verify, and why?"/>
          </label>
-         <p className={styles.hint}>Notes are saved when you choose a review action; switching submissions discards unsaved notes.</p>
+         <p className={styles.hint}>Notes are saved when you choose a review action; switching submissions asks before discarding unsaved notes.</p>
          <div className={styles.actions}>
           <button disabled={loading} type="button" className={styles.primaryButton} onClick={()=>void decide("approve_draft")}>{loading?"Saving…":"Approve for draft"}</button>
           <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("research")}>Needs research</button>
