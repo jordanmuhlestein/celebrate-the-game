@@ -2,6 +2,8 @@
 
 2026-12-05 research checkpoint. Based on primary Arkansas Athletics and university sources; original prose is prepared for independent factual/editorial review and founder approval. **Not inserted into Supabase, merged into main or deployed.** Visitor instructions intentionally omit time-sensitive prices/timings.
 
+
+**Editorial authorization:** On 2026-12-05 the founder explicitly approved ALL 17 Wave A full article drafts via a consolidated approval and delegated detailed editorial review, rather than individually reviewing the last 14. Publication still requires a separate release decision, and the source audit must clearly preserve any unresolved facts. The approved story text remains unchanged in this status-only update.
 ---
 
 ## #222: Donald W. Reynolds Razorback Stadium (361 words)
@@ -10,7 +12,7 @@
 **Suggested source_name:** Arkansas Athletics — official institutional history  
 **Suggested source_url:** https://arkansasrazorbacks.com/facility/dwrrs/  
 **Other primary link:** https://arkansasrazorbacks.com/donald-w-reynolds-razorback-stadium/  
-**Status:** EDITORIAL DRAFT — NO INDEPENDENT HUMAN AUDIT OR FOUNDER APPROVAL
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 In Fayetteville, a football Saturday has a way of gathering an entire university into one place. The bands, the voices, the familiar red shirts and the people looking for old friends all converge around Donald W. Reynolds Razorback Stadium. It is a place where Arkansas fans have been making memories for generations, even though the building has changed considerably along the way.
 
@@ -34,7 +36,7 @@ That is what Donald W. Reynolds Razorback Stadium offers: a place for old storie
 **Suggested source_name:** Arkansas Athletics — official institutional history  
 **Suggested source_url:** https://arkansasrazorbacks.com/whats-new-at-razorback-stadium-in-2026/  
 **Other primary link:** https://arkansasrazorbacks.com/gameday-experience/  
-**Status:** EDITORIAL DRAFT — NO INDEPENDENT HUMAN AUDIT OR FOUNDER APPROVAL
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 Before the Razorbacks take the field, there is another arrival worth watching. Fans gather near the stadium to greet the football team on its way in, turning an ordinary walk from the bus into a little parade of shared anticipation. At Arkansas, that welcome is the Hog Walk.
 
@@ -58,7 +60,7 @@ The Hog Walk is not a prediction of what comes next. It is a welcome. Whatever t
 **Suggested source_name:** Arkansas Athletics — official institutional history  
 **Suggested source_url:** https://arkansasrazorbacks.com/facility/bud-walton-arena/  
 **Other primary link:** https://arkansasrazorbacks.com/sport/m-baskbl/mens-basketball-quick-facts/  
-**Status:** EDITORIAL DRAFT — NO INDEPENDENT HUMAN AUDIT OR FOUNDER APPROVAL
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 You can learn a great deal about college basketball by watching a crowd before the ball is even tipped. At Arkansas, Bud Walton Arena gives the Razorback community a place to gather close to the court, grow louder together and add another evening to the school's long basketball story.
 
@@ -82,7 +84,7 @@ Bud Walton Arena reminds us that a memorable basketball home is built twice: onc
 **Suggested source_name:** Senior Walk — University of Arkansas Office of the Registrar  
 **Suggested source_url:** https://registrar.uark.edu/graduation/senior-walk.php  
 **Other primary link:** https://brand.uark.edu/editorial-style-and-usage/editorial-guide.php  
-**Status:** EDITORIAL DRAFT — NO INDEPENDENT HUMAN AUDIT OR FOUNDER APPROVAL
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 At the University of Arkansas, a remarkable piece of school history is written into the ground. Walk across campus and you may pass lines of names set into the sidewalks, a record of students who came to Fayetteville and later carried their education into the world. This is Senior Walk, one of the university's most distinctive traditions.
 
@@ -104,7 +106,7 @@ If you're on campus before a Razorback game, take time to look down. A universit
 **Suggested source_name:** Razorback Marching Band — University of Arkansas  
 **Suggested source_url:** https://bands.uark.edu/about/rmb/  
 **Other primary link:** https://arkansasrazorbacks.com/gameday-experience/  
-**Status:** EDITORIAL DRAFT — NO INDEPENDENT HUMAN AUDIT OR FOUNDER APPROVAL
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 A college football game has a soundtrack, and at Arkansas much of it is supplied by students carrying brass, woodwinds, drums and flags. The Razorback Marching Band helps turn a stadium full of individual spectators into a crowd that knows when to rise, when to sing and when to find the beat together.
 
