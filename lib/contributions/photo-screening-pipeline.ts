@@ -2,6 +2,7 @@ import "server-only";
 
 import { inspectPhotoBytes, type AllowedPhotoMime } from "./photo-file-validation";
 import { moderateScreenedImage, type ImageModerationDecision } from "./photo-moderation";
+import { decodeAndSanitizePhoto } from "./photo-image-sanitizer";
 
 /**
  * Scanner orchestration. Inert until explicitly called by a trusted backend.
@@ -110,6 +111,9 @@ export async function screenPhotoCandidate(
 }
 
 /** Optional provider adapter: specialized precheck must have happened upstream. */
+/** Production decoder adapter; invoke only after malware and specialized checks. */
+export const trustedImageDecoder = decodeAndSanitizePhoto;
+
 export function createGeneralModerationAdapter(apiKey: string) {
   return (safeImage: Buffer, mime: "image/jpeg" | "image/webp") =>
     moderateScreenedImage(safeImage, mime,
