@@ -6,7 +6,13 @@ Prepared December 5, 2026. Exactly 22 holds across the five research batches tha
 
 Founder approved **archiving all three off-campus commercial entries** for future *Around Campus* storytelling. The complete original 27-field rows for **#24 Dreamland BBQ, #114 Aggieville Game Day, and #288 Oxford Square Game-Day Experience** are preserved in [the JSON archive](./wave-b-around-campus-three-archived-records-2026-12-05.json), and a guarded atomic production deletion removed exactly these three records. All three live URLs now show "Experience not found"; directory listings omit them. No associated photos existed. Current production: **498 active Experiences; 344 with database sources, 154 without; 0 short-only**. The old URL routes currently return HTTP 200 with not-found body, not a genuine HTTP 404. This technical issue predates this archive decision.
 
-**Nineteen** of the original 22 editorial holds remain for decision or correction (including #163 Pearl Street Stampede and #279 Rupp Arena). The historic 22-item table below is retained unchanged as the original research audit; the three archived rows are **resolved**, not live holds.
+**Eighteen** of the original 22 editorial holds remain for decision or correction (including #163 Pearl Street Stampede). Founder separately approved retaining #279 Rupp Arena as an eligible official off-campus athletic home venue. The historic 22-item table below is retained as the original research audit; three archived rows and Rupp Arena are **resolved**, not live holds.
+
+## Founder decision 2 — Official athletic home venues approved December 5, 2026
+
+Founder explicitly approved **keeping official university athletic home venues as core Experiences regardless of whether they are physically on campus**, citing UCLA's Rose Bowl as the example. Retain Kentucky's **Rupp Arena** (#279; downtown Lexington) and comparable official school home stadiums and arenas. This is distinct from off-campus restaurants and commercial visitor districts; no additional individual approval is needed for a legitimate athletic home venue. The Rupp article already states it is downtown, so its text and slug remain unchanged. Its primary source is [UK Athletics' Rupp Arena facility record](https://ukathletics.com/facilities/rupp-arena/); an [unpublished source candidate](./wave-b-rupp-arena-off-campus-official-venue-source-candidate.json) is staged for a future guarded citation release. **No production change** needed.
+
+**Next founder question:** the CU Boulder Golden Buffalo Marching Band's official Pearl Street Stampede (#163) is held downtown and is not an athletic home venue. Scope of official university-sponsored off-campus celebrations needs separate decision.
 
 ## Campus-first scope decisions — 5
 
