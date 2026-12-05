@@ -21,6 +21,8 @@ export default function EditorDashboard(){
  const [filter,setFilter]=useState("inbox");
  const [loading,setLoading]=useState(false);
  const [message,setMessage]=useState("");
+ const [showChecklist,setShowChecklist]=useState(true);
+ const [queueRefreshedAt,setQueueRefreshedAt]=useState(0);
  const url=process.env.NEXT_PUBLIC_CTG_DEV_SUPABASE_URL;
  const key=process.env.NEXT_PUBLIC_CTG_DEV_SUPABASE_ANON_KEY;
  const client=useMemo(()=>url && key?createClient(url,key,{auth:{detectSessionInUrl:true,flowType:"pkce"}}):null,[url,key]);
@@ -31,6 +33,7 @@ export default function EditorDashboard(){
    const body=await response.json();
    if(!response.ok)throw new Error(body.error||"Unable to load private editorial queue.");
    setItems(body.submissions||[]);
+   setQueueRefreshedAt(Date.now());
    setMessage("");
  },[]);
 
@@ -96,12 +99,31 @@ export default function EditorDashboard(){
  }
  const inInbox=(status:string)=>status==="received"||status==="ready_for_review";
  const pendingCount=items.filter(i=>inInbox(i.status)).length;
+ // Transparent, deterministic priorities; no AI decisions or private data sent elsewhere.
+ const now=queueRefreshedAt;
+ const priority=(i:Submission)=>{
+   if(!inInbox(i.status))return 4;
+   const age=now-Date.parse(i.received_at);
+   if(Number.isFinite(age)&&age>=14*86400000)return 0; // Do not strand old submissions.
+   if(i.kind==="correction")return 1;
+   if(i.status==="ready_for_review")return 2;
+   return 3;
+ };
+ const priorityLabel=(i:Submission)=>{
+   if(!inInbox(i.status))return "";
+   if(priority(i)===0)return "Older item · prioritize";
+   if(priority(i)===1)return "Correction · review first";
+   if(priority(i)===2)return "Ready for review";
+   return "New submission";
+ };
  const visible=items
    .filter(i=>filter==="all"||(filter==="inbox"?inInbox(i.status):i.status===filter))
-   .sort((a,b)=>{
-     const rank=(i:Submission)=>inInbox(i.status)?0:(i.status==="research"||i.status==="needs_information"?1:2);
-     return rank(a)-rank(b)||Date.parse(a.received_at)-Date.parse(b.received_at);
-   });
+   .sort((a,b)=>priority(a)-priority(b)||Date.parse(a.received_at)-Date.parse(b.received_at));
+ function chooseItem(id:string){
+   if(id===selected)return;
+   if(notes.trim()&&!window.confirm("Discard unsaved notes for this submission?"))return;
+   setSelected(id);setNotes("");setMessage("");
+ }
  const current=items.find(i=>i.id===selected);
  return <main className={styles.page}>
    <header className={styles.hero}>
@@ -145,13 +167,14 @@ export default function EditorDashboard(){
            <option value="declined">Declined</option>
          </select>
        </label>
-       <p className={styles.hint}>{visible.length} submission{visible.length===1?"":"s"} in this view. Unreviewed items come first, oldest first.</p>
+       <p className={styles.hint}>{visible.length} submission{visible.length===1?"":"s"} in this view. Older items (14+ days) and corrections are highlighted first; otherwise review-ready items and new submissions follow. Oldest first within each priority. You choose every decision.</p>
        <div className={styles.queue} style={{marginTop:16}}>
          {visible.length===0&&<p>No submissions in this view.</p>}
          {visible.map(item=><button type="button" key={item.id} className={styles.queueItem}
-           onClick={()=>{setSelected(item.id);setNotes("");setMessage("");}} aria-expanded={selected===item.id} aria-pressed={selected===item.id}>
+           onClick={()=>chooseItem(item.id)} aria-expanded={selected===item.id} aria-pressed={selected===item.id}>
            <span><strong>{item.title||item.school_name}</strong>
-             <small>{item.school_name} · {item.kind} · {new Date(item.received_at).toLocaleDateString()}</small></span>
+             <small>{item.school_name} · {item.kind} · {new Date(item.received_at).toLocaleDateString()}</small>
+             {priorityLabel(item)&&<small><strong>{priorityLabel(item)}</strong></small>}</span>
            <span className={styles.status}>{item.status.replaceAll("_"," ")}</span>
          </button>)}
        </div>
@@ -168,6 +191,21 @@ export default function EditorDashboard(){
            {current.photos.map(p=><p key={p.id}><strong>{p.filename}</strong> · {p.scan_status} · Not available for public display</p>)}
            <p className={styles.hint}>A separate image-scanning and rights-verification workflow must clear each photo before any display or publication.</p>
          </div>}
+         <div>
+           <button type="button" className={styles.secondaryButton} aria-expanded={showChecklist} onClick={()=>setShowChecklist(!showChecklist)}>
+             {showChecklist?"Hide":"Show"} editorial checklist
+           </button>
+           {showChecklist&&<div className={styles.receipt} aria-label="Editorial review checklist">
+             <strong>Before deciding</strong>
+             <ul>
+               <li>Check the school, dates, claims and available sources; distinguish memories from documented history.</li>
+               <li>Does it celebrate the game with kindness and respect for every school?</li>
+               <li>Flag possible duplicates, missing permission or attribution for further review.</li>
+               <li>Keep people&apos;s private details out of editorial notes and public stories.</li>
+             </ul>
+             <p className={styles.hint}>A checklist is guidance, not a certification. Draft approval never publishes content.</p>
+           </div>}
+         </div>
          <label className={styles.field}>Private editorial notes
            <textarea value={notes} onChange={e=>setNotes(e.target.value)} maxLength={3000} rows={3} placeholder="What should we verify, and why?"/>
          </label>
