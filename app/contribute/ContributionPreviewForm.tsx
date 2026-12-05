@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import styles from "./Contribute.module.css";
+import PhotoContributionDraft from "./PhotoContributionDraft";
 
 type Kind = "story" | "correction" | "photo";
 const kinds: { value: Kind; title: string; summary: string; symbol: string }[] = [
@@ -122,6 +123,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
               <strong>Photo contributions will open in a later phase.</strong>
               <p>We&apos;re completing image screening and clear rights permissions first. Your photographs will remain yours. When this opens, you&apos;ll grant permission for each photograph individually, choose your preferred credit, and retain your copyright. CTG will use contributed photos only for its website&apos;s editorial and educational storytelling—not advertising, marketing, merchandise, resale, or promotional social posts.</p>
               <p>Every image must pass automated screening before it can be shown to our founder for review. We apply additional safeguards for children and other identifiable people. Nothing can be uploaded here yet.</p>
+              <PhotoContributionDraft />
             </div>
           ) : (
             <>
