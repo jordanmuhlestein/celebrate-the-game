@@ -2,7 +2,7 @@
 
 Date: 2026-12-05. Proposed authorial drafts, **not** founder-approved or published; no live changes. Both exact 2025/26 official naming announcements researched. Preserve existing slugs; avoid implying CTG endorses named sponsors. These are original 300–500-word visitor stories with source candidates; independent human factual review remains outstanding.
 
-## Experience #136 — Casino Del Sol Stadium and Bear Down (349 words)
+## Experience #136 — Casino Del Sol Stadium and Bear Down (350 words)
 
 **Preserve slug:** arizona-arizona-stadium-bear-down  
 **Primary source:** https://arizonawildcats.com/news/2025/11/17/football-arizona-athletics-and-casino-del-sol-announce-transformative-60-million-plus-stadium-naming-rights-partnership  
@@ -17,7 +17,7 @@ The phrase Bear Down goes back even further in the hearts of Wildcats. In 1926, 
 
 Today the words appear throughout Arizona's athletic world. They connect a parent's memories of earlier games with the excitement of a child seeing their first football crowd. The band, the mascots and the many voices in red and blue add their own chapters every season.
 
-A visitor might know the stadium by its older name or its newer one. Both can lead to a conversation about the people behind the place. The Jones family is not part of this story, nor is a sponsor the whole story: the name matters, but the campus and its traditions matter more. What stays constant is the sense that a university comes together to make something joyful.
+A visitor might know the stadium by its older name or its newer one. Both can lead to a conversation about the people behind the place. The name matters, but so do the lives and traditions that have filled the stadium for generations. A sponsor's sign is only one part of that continuing story. What stays constant is the sense that a university comes together to make something joyful.
 
 For current parking, entrances and game-day arrangements, follow Arizona Athletics' official information. For the more enduring lesson, listen to the words the crowd has carried across generations: Bear Down.
 
