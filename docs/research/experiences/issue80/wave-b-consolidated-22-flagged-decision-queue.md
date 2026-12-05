@@ -2,6 +2,12 @@
 
 Prepared December 5, 2026. Exactly 22 holds across the five research batches that covered all 157 initially unsourced active Experiences. Source details below trace to institutional/athletics research. **No publication or deletion authorized by this research.** Founder retains final edit rights; original article slugs remain unchanged. 133 citation-only candidates are separate and still unpublished. Human independent factual audit is outstanding.
 
+## Founder decision 1 — Completed December 5, 2026
+
+Founder approved **archiving all three off-campus commercial entries** for future *Around Campus* storytelling. The complete original 27-field rows for **#24 Dreamland BBQ, #114 Aggieville Game Day, and #288 Oxford Square Game-Day Experience** are preserved in [the JSON archive](./wave-b-around-campus-three-archived-records-2026-12-05.json), and a guarded atomic production deletion removed exactly these three records. All three live URLs now show "Experience not found"; directory listings omit them. No associated photos existed. Current production: **498 active Experiences; 344 with database sources, 154 without; 0 short-only**. The old URL routes currently return HTTP 200 with not-found body, not a genuine HTTP 404. This technical issue predates this archive decision.
+
+**Nineteen** of the original 22 editorial holds remain for decision or correction (including #163 Pearl Street Stampede and #279 Rupp Arena). The historic 22-item table below is retained unchanged as the original research audit; the three archived rows are **resolved**, not live holds.
+
 ## Campus-first scope decisions — 5
 
 | ID | School / published Experience | Problem and recommended approach | Primary evidence |
