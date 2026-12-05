@@ -16,7 +16,10 @@
     "labelNeedsReview": 125,
     "seasonalLinks": 9,
     "distinctSlugs": 135,
-    "foundBaseline": 135
+    "foundBaseline": 135,
+    "generic_label_fixes_proposed": 125,
+    "label_refinement_status": "125 school-specific neutral descriptive labels staged for final review (not literal official page headings)",
+    "seasonal_links_reopened": "9 of 9 candidate URLs successfully opened and were from relevant institutional sites; event-date-specific claims still require contextual care"
   },
   "records": [
     {
@@ -32,7 +35,10 @@
       "current_title": "Ute Walk",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": true,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Utah Athletics — 2025 Ute Walk and The Arrival",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page.",
+      "seasonal_source_note": "Official school source is dated and documents a particular season or event; only evergreen history/tradition facts can be cited, not guaranteed current logistics."
     },
     {
       "experience_id": 2,
@@ -47,7 +53,9 @@
       "current_title": "Block U",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Utah — History of the Block U",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page."
     },
     {
       "experience_id": 5,
@@ -62,7 +70,9 @@
       "current_title": "Holy War",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Utah — Utah–BYU Rival Right Tradition",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page."
     },
     {
       "experience_id": 7,
@@ -77,7 +87,9 @@
       "current_title": "Y Mountain",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Brigham Young University — Y Mountain",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 10,
@@ -92,7 +104,9 @@
       "current_title": "Marriott Center",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Brigham Young University — Marriott Center",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 11,
@@ -107,7 +121,9 @@
       "current_title": "Script Ohio",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Ohio State Marching Band — Script Ohio Tradition",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page."
     },
     {
       "experience_id": 12,
@@ -122,7 +138,9 @@
       "current_title": "Skull Session",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Ohio State News — Skull Session 2026",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page."
     },
     {
       "experience_id": 13,
@@ -137,7 +155,9 @@
       "current_title": "The Game",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Ohio State Athletics — Ohio State–Michigan Rivalry History",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page."
     },
     {
       "experience_id": 14,
@@ -152,7 +172,9 @@
       "current_title": "The Oval",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Ohio State University Libraries — The Oval Walking Tour",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page."
     },
     {
       "experience_id": 15,
@@ -167,7 +189,9 @@
       "current_title": "TBDBITL",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "The Ohio State University — Marching Band",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page."
     },
     {
       "experience_id": 16,
@@ -182,7 +206,9 @@
       "current_title": "Tunnel Entrance",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Michigan — Tunnel Entrance",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 17,
@@ -197,7 +223,9 @@
       "current_title": "The Diag",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Michigan — The Diag",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 18,
@@ -212,7 +240,9 @@
       "current_title": "The Game",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Michigan — The Game",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 19,
@@ -227,7 +257,9 @@
       "current_title": "Maize Rage",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Michigan — Maize Rage",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 20,
@@ -242,7 +274,9 @@
       "current_title": "Michigan Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Michigan — Michigan Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 22,
@@ -257,7 +291,9 @@
       "current_title": "Denny Chimes",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Alabama — Denny Chimes",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 23,
@@ -272,7 +308,9 @@
       "current_title": "Iron Bowl",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Alabama — Iron Bowl",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 25,
@@ -287,7 +325,9 @@
       "current_title": "Bryant-Denny Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Alabama — Bryant-Denny Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 26,
@@ -302,7 +342,9 @@
       "current_title": "LaVell Edwards Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Brigham Young University — LaVell Edwards Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 27,
@@ -317,7 +359,9 @@
       "current_title": "Rock Chalk Chant",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kansas — Rock Chalk Chant",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 28,
@@ -332,7 +376,9 @@
       "current_title": "Allen Fieldhouse",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kansas — Allen Fieldhouse",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 29,
@@ -347,7 +393,10 @@
       "current_title": "David Booth Kansas Memorial Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": true,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kansas — David Booth Kansas Memorial Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication.",
+      "seasonal_source_note": "Official school source is dated and documents a particular season or event; only evergreen history/tradition facts can be cited, not guaranteed current logistics."
     },
     {
       "experience_id": 30,
@@ -362,7 +411,9 @@
       "current_title": "Phog Allen Statue",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kansas — Phog Allen Statue",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 31,
@@ -377,7 +428,9 @@
       "current_title": "Booth Family Hall of Athletics",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kansas — Booth Family Hall of Athletics",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 34,
@@ -392,7 +445,9 @@
       "current_title": "Nippert Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Cincinnati — Nippert Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 35,
@@ -407,7 +462,9 @@
       "current_title": "Bearcat Mascot Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Cincinnati — Bearcat Mascot Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 36,
@@ -422,7 +479,9 @@
       "current_title": "Down the Drive",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Cincinnati — Down the Drive",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 37,
@@ -437,7 +496,9 @@
       "current_title": "Fifth Third Arena",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Cincinnati — Fifth Third Arena",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 38,
@@ -452,7 +513,9 @@
       "current_title": "Victory Bell",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Cincinnati — Victory Bell",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 39,
@@ -467,7 +530,9 @@
       "current_title": "Cincinnati Campus Game Day Experience",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Cincinnati — Cincinnati Campus Game Day Experience",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 47,
@@ -482,7 +547,9 @@
       "current_title": "Mountain America Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Arizona State University — Mountain America Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 48,
@@ -497,7 +564,9 @@
       "current_title": "A Mountain",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Arizona State University — A Mountain",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 49,
@@ -512,7 +581,9 @@
       "current_title": "Sun Devil Walk",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Arizona State University — Sun Devil Walk",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 50,
@@ -527,7 +598,9 @@
       "current_title": "Inferno Student Section",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Arizona State University — Inferno Student Section",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 51,
@@ -542,7 +615,9 @@
       "current_title": "Territorial Cup Rivalry",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Arizona State University — Territorial Cup Rivalry",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 52,
@@ -557,7 +632,9 @@
       "current_title": "Forks Up Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Arizona State University — Forks Up Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 112,
@@ -572,7 +649,9 @@
       "current_title": "Bill Snyder Family Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Kansas State University — Bill Snyder Family Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 113,
@@ -587,7 +666,9 @@
       "current_title": "Wabash Cannonball",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Kansas State University — Wabash Cannonball",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 116,
@@ -602,7 +683,9 @@
       "current_title": "Bramlage Coliseum",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Kansas State University — Bramlage Coliseum",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 118,
@@ -617,7 +700,9 @@
       "current_title": "Boone Pickens Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Oklahoma State University — Boone Pickens Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 119,
@@ -632,7 +717,9 @@
       "current_title": "Sea of Orange",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Oklahoma State University — Sea of Orange",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 120,
@@ -647,7 +734,9 @@
       "current_title": "Homecoming and Harvest Carnival",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Oklahoma State University — Homecoming and Harvest Carnival",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 121,
@@ -662,7 +751,9 @@
       "current_title": "The Walk",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Oklahoma State University — The Walk",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 122,
@@ -677,7 +768,9 @@
       "current_title": "Gallagher-Iba Arena",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Oklahoma State University — Gallagher-Iba Arena",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 123,
@@ -692,7 +785,9 @@
       "current_title": "Paddle People Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Oklahoma State University — Paddle People Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 124,
@@ -707,7 +802,9 @@
       "current_title": "Amon G. Carter Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Christian University — Amon G. Carter Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 125,
@@ -722,7 +819,9 @@
       "current_title": "Riff Ram Chant",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Christian University — Riff Ram Chant",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 126,
@@ -737,7 +836,9 @@
       "current_title": "Frog Walk",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Christian University — Frog Walk",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 127,
@@ -752,7 +853,9 @@
       "current_title": "Frog Horn Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Christian University — Frog Horn Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 128,
@@ -767,7 +870,9 @@
       "current_title": "Frog Fountain",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Christian University — Frog Fountain",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 129,
@@ -782,7 +887,9 @@
       "current_title": "Schollmaier Arena",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Christian University — Schollmaier Arena",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 131,
@@ -797,7 +904,9 @@
       "current_title": "Masked Rider Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Tech University — Masked Rider Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 132,
@@ -812,7 +921,9 @@
       "current_title": "Carol of Lights",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Tech University — Carol of Lights",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 133,
@@ -827,7 +938,10 @@
       "current_title": "Raider Walk",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": true,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Tech University — Raider Walk",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication.",
+      "seasonal_source_note": "Official school source is dated and documents a particular season or event; only evergreen history/tradition facts can be cited, not guaranteed current logistics."
     },
     {
       "experience_id": 134,
@@ -842,7 +956,9 @@
       "current_title": "Goin' Band from Raiderland",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Tech University — Goin' Band from Raiderland",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 135,
@@ -857,7 +973,9 @@
       "current_title": "United Supermarkets Arena",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas Tech University — United Supermarkets Arena",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 137,
@@ -872,7 +990,9 @@
       "current_title": "Bear Down Motto & Button Salmon Legacy",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Arizona — Bear Down Motto & Button Salmon Legacy",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 139,
@@ -887,7 +1007,9 @@
       "current_title": "Territorial Cup Rivalry",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Arizona — Territorial Cup Rivalry",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 140,
@@ -902,7 +1024,9 @@
       "current_title": "Old Main",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Arizona — Old Main",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 141,
@@ -917,7 +1041,9 @@
       "current_title": "Wilbur and Wilma Wildcat Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Arizona — Wilbur and Wilma Wildcat Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 154,
@@ -932,7 +1058,9 @@
       "current_title": "Bounce House",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Central Florida — Bounce House",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 155,
@@ -947,7 +1075,9 @@
       "current_title": "Spirit Splash",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Central Florida — Spirit Splash",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 156,
@@ -962,7 +1092,9 @@
       "current_title": "Knight Walk & March to Victory",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Central Florida — Knight Walk & March to Victory",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 157,
@@ -977,7 +1109,9 @@
       "current_title": "Charge On Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Central Florida — Charge On Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 158,
@@ -992,7 +1126,9 @@
       "current_title": "Pegasus Palooza & The Knighting",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Central Florida — Pegasus Palooza & The Knighting",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 159,
@@ -1007,7 +1143,9 @@
       "current_title": "Addition Financial Arena",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Central Florida — Addition Financial Arena",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 161,
@@ -1022,7 +1160,9 @@
       "current_title": "Ralphie Run",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Colorado — Ralphie Run",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 162,
@@ -1037,7 +1177,9 @@
       "current_title": "Folsom Field",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Colorado — Folsom Field",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 163,
@@ -1052,7 +1194,9 @@
       "current_title": "Pearl Street Stampede",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Colorado Boulder — Golden Buffalo Marching Band",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page."
     },
     {
       "experience_id": 164,
@@ -1067,7 +1211,9 @@
       "current_title": "Ralphie's Road Pregame Festival",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Colorado — Ralphie's Road Pregame Festival",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 165,
@@ -1082,7 +1228,9 @@
       "current_title": "Golden Buffalo Marching Band",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Colorado — Golden Buffalo Marching Band",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 166,
@@ -1097,7 +1245,9 @@
       "current_title": "Old Main & Norlin Quad",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Colorado — Old Main & Norlin Quad",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 167,
@@ -1112,7 +1262,9 @@
       "current_title": "TDECU Stadium & Cougar Walk",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Houston — TDECU Stadium & Cougar Walk",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 168,
@@ -1127,7 +1279,9 @@
       "current_title": "Cougar Pride Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Houston — Cougar Pride Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 169,
@@ -1142,7 +1296,9 @@
       "current_title": "Fertitta Center",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Houston — Fertitta Center",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 170,
@@ -1157,7 +1313,9 @@
       "current_title": "Frontier Fiesta",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Houston — Frontier Fiesta",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 171,
@@ -1172,7 +1330,9 @@
       "current_title": "Shasta Mascot Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Houston — Shasta Mascot Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 172,
@@ -1187,7 +1347,9 @@
       "current_title": "Cougar Red Friday",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Houston — Cougar Red Friday",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 173,
@@ -1202,7 +1364,9 @@
       "current_title": "Mountaineer Field at Milan Puskar Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "West Virginia University — Mountaineer Field at Milan Puskar Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 174,
@@ -1217,7 +1381,9 @@
       "current_title": "Country Roads Sing-Along",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "West Virginia University — Country Roads Sing-Along",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 175,
@@ -1232,7 +1398,9 @@
       "current_title": "The Mountaineer Mascot Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "West Virginia University — The Mountaineer Mascot Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 176,
@@ -1247,7 +1415,9 @@
       "current_title": "Mountaineer Mantrip",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "West Virginia University — Mountaineer Mantrip",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 178,
@@ -1262,7 +1432,9 @@
       "current_title": "Woodburn Circle",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "West Virginia University — Woodburn Circle",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 179,
@@ -1277,7 +1449,9 @@
       "current_title": "Jordan-Hare Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Auburn University — Jordan-Hare Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 180,
@@ -1292,7 +1466,9 @@
       "current_title": "War Eagle Flight",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Auburn University — War Eagle Flight",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 181,
@@ -1307,7 +1483,9 @@
       "current_title": "Toomer's Corner Rolling",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Auburn University — Toomer's Corner Rolling",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 182,
@@ -1322,7 +1500,10 @@
       "current_title": "Tiger Walk",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": true,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Auburn University — Tiger Walk",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication.",
+      "seasonal_source_note": "Official school source is dated and documents a particular season or event; only evergreen history/tradition facts can be cited, not guaranteed current logistics."
     },
     {
       "experience_id": 183,
@@ -1337,7 +1518,9 @@
       "current_title": "Neville Arena",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Auburn University — Neville Arena",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 184,
@@ -1352,7 +1535,9 @@
       "current_title": "Samford Hall",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Auburn University — Samford Hall",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 185,
@@ -1367,7 +1552,9 @@
       "current_title": "Tiger Stadium (Death Valley)",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Louisiana State University — Tiger Stadium (Death Valley)",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 186,
@@ -1382,7 +1569,9 @@
       "current_title": "Mike the Tiger Habitat",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Louisiana State University — Mike the Tiger Habitat",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 188,
@@ -1397,7 +1586,9 @@
       "current_title": "Victory Hill",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Louisiana State University — Victory Hill",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 189,
@@ -1412,7 +1603,9 @@
       "current_title": "Golden Band from Tigerland",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Louisiana State University — Golden Band from Tigerland",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 190,
@@ -1427,7 +1620,9 @@
       "current_title": "Memorial Tower & Parade Ground",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Louisiana State University — Memorial Tower & Parade Ground",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 192,
@@ -1442,7 +1637,9 @@
       "current_title": "The Junction",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Mississippi State University — The Junction",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 193,
@@ -1457,7 +1654,9 @@
       "current_title": "Davis Wade Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Mississippi State University — Davis Wade Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 194,
@@ -1472,7 +1671,10 @@
       "current_title": "Dudy Noble Field & Left Field Lounge",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": true,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Mississippi State University — Dudy Noble Field & Left Field Lounge",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication.",
+      "seasonal_source_note": "Official school source is dated and documents a particular season or event; only evergreen history/tradition facts can be cited, not guaranteed current logistics."
     },
     {
       "experience_id": 195,
@@ -1487,7 +1689,9 @@
       "current_title": "Cowbell Yell",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Mississippi State University — Cowbell Yell",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 196,
@@ -1502,7 +1706,9 @@
       "current_title": "Drill Field",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Mississippi State University — Drill Field",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 197,
@@ -1517,7 +1723,10 @@
       "current_title": "Midnight Yell Practice",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": true,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas A&M University — Midnight Yell Practice",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication.",
+      "seasonal_source_note": "Official school source is dated and documents a particular season or event; only evergreen history/tradition facts can be cited, not guaranteed current logistics."
     },
     {
       "experience_id": 198,
@@ -1532,7 +1741,9 @@
       "current_title": "Kyle Field",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas A&M University — Kyle Field",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 200,
@@ -1547,7 +1758,9 @@
       "current_title": "Aggie Band March-In",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas A&M University — Aggie Band March-In",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 202,
@@ -1562,7 +1775,9 @@
       "current_title": "Aggie Ring Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "Texas A&M University — Aggie Ring Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 215,
@@ -1577,7 +1792,9 @@
       "current_title": "Calling the Hogs",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Arkansas — Calling the Hogs",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 252,
@@ -1592,7 +1809,9 @@
       "current_title": "Gator Walk",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Florida — Gator Walk",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 266,
@@ -1607,7 +1826,9 @@
       "current_title": "Florida Traditions",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Florida — Florida Traditions",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 268,
@@ -1622,7 +1843,9 @@
       "current_title": "Century Tower",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Florida — Century Tower",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 270,
@@ -1637,7 +1860,9 @@
       "current_title": "Florida Gators Tailgating Culture",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Florida — Florida Gators Tailgating Culture",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 271,
@@ -1652,7 +1877,9 @@
       "current_title": "Sanford Stadium & Between the Hedges",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Georgia — Sanford Stadium & Between the Hedges",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 272,
@@ -1667,7 +1894,9 @@
       "current_title": "Dawg Walk",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Georgia — Dawg Walk",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 273,
@@ -1682,7 +1911,9 @@
       "current_title": "Uga Mascot Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Georgia — Uga Mascot Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 274,
@@ -1697,7 +1928,9 @@
       "current_title": "Chapel Bell Celebrations",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Georgia — Chapel Bell Celebrations",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 275,
@@ -1712,7 +1945,9 @@
       "current_title": "Georgia Redcoat Marching Band",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Georgia — Georgia Redcoat Marching Band",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 276,
@@ -1727,7 +1962,9 @@
       "current_title": "North Campus & The Arch",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Georgia — North Campus & The Arch",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 277,
@@ -1742,7 +1979,9 @@
       "current_title": "Kroger Field",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kentucky — Kroger Field",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 278,
@@ -1757,7 +1996,10 @@
       "current_title": "Big Blue Madness",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": true,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kentucky — Big Blue Madness",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication.",
+      "seasonal_source_note": "Official school source is dated and documents a particular season or event; only evergreen history/tradition facts can be cited, not guaranteed current logistics."
     },
     {
       "experience_id": 279,
@@ -1772,7 +2014,9 @@
       "current_title": "Kentucky Basketball at Rupp Arena",
       "source_name_needs_editorial_label_review": false,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kentucky Athletics — Rupp Arena",
+      "source_label_note": "Existing specific name retained; still check that it accurately describes the linked page."
     },
     {
       "experience_id": 281,
@@ -1787,7 +2031,9 @@
       "current_title": "Kentucky Wildcats Marching Band",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kentucky — Kentucky Wildcats Marching Band",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 282,
@@ -1802,7 +2048,9 @@
       "current_title": "Memorial Hall & Historic Campus",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Kentucky — Memorial Hall & Historic Campus",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 283,
@@ -1817,7 +2065,9 @@
       "current_title": "The Grove",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Mississippi (Ole Miss) — The Grove",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 284,
@@ -1832,7 +2082,10 @@
       "current_title": "Vaught-Hemingway Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": true,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Mississippi (Ole Miss) — Vaught-Hemingway Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication.",
+      "seasonal_source_note": "Official school source is dated and documents a particular season or event; only evergreen history/tradition facts can be cited, not guaranteed current logistics."
     },
     {
       "experience_id": 285,
@@ -1847,7 +2100,9 @@
       "current_title": "Walk of Champions",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Mississippi (Ole Miss) — Walk of Champions",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 287,
@@ -1862,7 +2117,9 @@
       "current_title": "Pride of the South Marching Band",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Mississippi (Ole Miss) — Pride of the South Marching Band",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 289,
@@ -1877,7 +2134,9 @@
       "current_title": "Faurot Field at Memorial Stadium & The Rock M",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Missouri — Faurot Field at Memorial Stadium & The Rock M",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 290,
@@ -1892,7 +2151,10 @@
       "current_title": "Tiger Walk",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": true,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Missouri — Tiger Walk",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication.",
+      "seasonal_source_note": "Official school source is dated and documents a particular season or event; only evergreen history/tradition facts can be cited, not guaranteed current logistics."
     },
     {
       "experience_id": 291,
@@ -1907,7 +2169,9 @@
       "current_title": "Homecoming Tradition",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Missouri — Homecoming Tradition",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 292,
@@ -1922,7 +2186,9 @@
       "current_title": "Mizzou Marching Band",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Missouri — Mizzou Marching Band",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 293,
@@ -1937,7 +2203,9 @@
       "current_title": "Jesse Hall & The Columns",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Missouri — Jesse Hall & The Columns",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 294,
@@ -1952,7 +2220,9 @@
       "current_title": "Mizzou Arena",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Missouri — Mizzou Arena",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 295,
@@ -1967,7 +2237,9 @@
       "current_title": "Gaylord Family–Oklahoma Memorial Stadium",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Oklahoma — Gaylord Family–Oklahoma Memorial Stadium",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 296,
@@ -1982,7 +2254,9 @@
       "current_title": "The Sooner Schooner",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Oklahoma — The Sooner Schooner",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 297,
@@ -1997,7 +2271,9 @@
       "current_title": "The Walk of Champions",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Oklahoma — The Walk of Champions",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 298,
@@ -2012,7 +2288,9 @@
       "current_title": "The Pride of Oklahoma Marching Band",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Oklahoma — The Pride of Oklahoma Marching Band",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 299,
@@ -2027,7 +2305,9 @@
       "current_title": "Owen Field Pregame Traditions",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Oklahoma — Owen Field Pregame Traditions",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     },
     {
       "experience_id": 300,
@@ -2042,7 +2322,9 @@
       "current_title": "Bizzell Memorial Library & South Oval",
       "source_name_needs_editorial_label_review": true,
       "requires_current_season_recheck": false,
-      "editorial_status": "SOURCE_CANDIDATE_ONLY"
+      "editorial_status": "SOURCE_CANDIDATE_ONLY",
+      "proposed_descriptive_source_name": "University of Oklahoma — Bizzell Memorial Library & South Oval",
+      "source_label_note": "Editorial descriptive label, NOT verbatim title of official linked page. Check exact page title when refining for publication."
     }
   ]
 }
