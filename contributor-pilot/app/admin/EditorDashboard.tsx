@@ -2,6 +2,7 @@
 import {useCallback,useEffect,useMemo,useState} from "react";
 import {createClient} from "@supabase/supabase-js";
 import styles from "../theme.module.css";
+import {isInbox,queuePriorityLabel,filterAndSortQueue} from "../../lib/editor-queue";
 
 type Photo={id:string;filename:string;scan_status:string;mime_type:string};
 type Submission={
@@ -99,36 +100,11 @@ export default function EditorDashboard(){
    }catch(x){setMessage(x instanceof Error?x.message:"Review failed.");}
    finally{setLoading(false);}
  }
- const inInbox=(status:string)=>status==="received"||status==="ready_for_review";
- const pendingCount=items.filter(i=>inInbox(i.status)).length;
+ const pendingCount=items.filter(i=>isInbox(i.status)).length;
  const followUpCount=items.filter(i=>i.status==="research"||i.status==="needs_information").length;
  const approvedCount=items.filter(i=>i.status==="approved_for_draft").length;
  const countFor=(value:string)=>value==="inbox"?pendingCount:value==="follow_up"?followUpCount:value==="approved_for_draft"?approvedCount:items.length;
- // Transparent, deterministic priorities; no AI decisions or private data sent elsewhere.
- const now=queueRefreshedAt;
- const priority=(i:Submission)=>{
-   if(!inInbox(i.status))return 4;
-   const age=now-Date.parse(i.received_at);
-   if(Number.isFinite(age)&&age>=14*86400000)return 0; // Do not strand old submissions.
-   if(i.kind==="correction")return 1;
-   if(i.status==="ready_for_review")return 2;
-   return 3;
- };
- const priorityLabel=(i:Submission)=>{
-   if(!inInbox(i.status))return "";
-   if(priority(i)===0)return "Older item · prioritize";
-   if(priority(i)===1)return "Correction · review first";
-   if(priority(i)===2)return "Ready for review";
-   return "New submission";
- };
- const query=search.trim().toLocaleLowerCase();
- const visible=items
-   .filter(i=>filter==="all"||(filter==="inbox"?inInbox(i.status):filter==="follow_up"?
-     (i.status==="research"||i.status==="needs_information"):i.status===filter))
-   .filter(i=>!query||[i.school_name,i.title||"",i.kind].some(value=>value.toLocaleLowerCase().includes(query)))
-   .sort((a,b)=>sortOrder==="oldest"?Date.parse(a.received_at)-Date.parse(b.received_at):
-     sortOrder==="newest"?Date.parse(b.received_at)-Date.parse(a.received_at):
-     priority(a)-priority(b)||Date.parse(a.received_at)-Date.parse(b.received_at));
+ const visible=filterAndSortQueue(items,filter,search,sortOrder,queueRefreshedAt);
  function chooseItem(id:string){
    if(id===selected)return;
    if(notes.trim()&&!window.confirm("Discard unsaved notes for this submission?"))return;
@@ -209,7 +185,7 @@ export default function EditorDashboard(){
            onClick={()=>chooseItem(item.id)} aria-expanded={selected===item.id} aria-pressed={selected===item.id}>
            <span><strong>{item.title||item.school_name}</strong>
              <small>{item.school_name} · {item.kind} · {new Date(item.received_at).toLocaleDateString()}</small>
-             {priorityLabel(item)&&<small><strong>{priorityLabel(item)}</strong></small>}</span>
+             {queuePriorityLabel(item,queueRefreshedAt)&&<small><strong>{queuePriorityLabel(item,queueRefreshedAt)}</strong></small>}</span>
            <span className={styles.status}>{item.status.replaceAll("_"," ")}</span>
          </button>)}
        </div>
