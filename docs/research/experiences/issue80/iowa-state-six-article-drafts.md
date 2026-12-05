@@ -48,25 +48,26 @@ The gatherings outside Jack Trice Stadium are part of the college experience bec
 
 ---
 
-## #108: Cyclone Spirit Walk (358 words)
+## #108: Cyclone Walk and Spirit Rally — approved title, research draft (361 words)
 
-**Current slug:** `spirit-walk`  
-**Proposed source_name:** Iowa State university/athletics institutional history  
-**Proposed source_url:** https://cyclones.com/news/2013/8/29/205754471  
-**Supporting source:** https://cyclones.com/news/2009/9/1/1568732  
-**Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
+**Current slug (retain):** `spirit-walk`  
+**Founder-approved title:** Cyclone Walk and Spirit Rally  
+**Proposed source_name:** Iowa State Athletics — Cyclone Football Gameday Enhancements (Sept. 3, 2026)  
+**Proposed source_url:** https://cyclones.com/news/2026/9/3/cyclone-football-gameday-enhancements-and-information  
+**Supporting historic sources:** https://cyclones.com/news/2009/9/1/1568732 and https://cyclones.com/news/2013/8/29/205754471  
+**Status:** Founder approved title and editorial direction on 2026-12-05. Full story still unapproved for publication; no live changes.
 
-A football team can arrive at a stadium quietly, almost unnoticed, or it can find a crowd of familiar voices waiting to say hello. Iowa State's Cyclone Spirit Walk belongs to that second kind of game-day welcome. In university athletics accounts from the late 2000s and early 2010s, students, band members, spirit squads and fans assembled to greet the players before home games at Jack Trice Stadium.
+Before a football game at Jack Trice Stadium, one of the best moments can happen before the players ever reach the field. Iowa State fans gather to welcome the team as it arrives, and the marching band, Spirit Squad and Cy help turn the approach to the stadium into a celebration. In Iowa State's 2026 game-day information, the gathering is called the Spirit Rally and Cyclone Walk.
 
-There is something appealing about the simplicity of the idea. Before the numbers on the scoreboard matter, before the opening kickoff and the tension of the first drive, the team walks past people who have chosen to turn up simply to offer encouragement. The players are still making their way to work. The fans are already making the day feel special.
+The idea is as simple as it is generous. The players are headed to prepare for a game. Supporters come to say hello, offer encouragement and create the kind of sound that tells a team it has a community behind it. A student may wave to someone they have followed all season. A child may discover that a player is a person who can smile back, not just a distant figure on a screen.
 
-Iowa State Athletics published route and timing instructions for the Spirit Walk in 2009 and again in 2013. Those accounts describe a pregame gathering near the stadium and the Jacobson athletic complex, with the marching band and spirit squad helping welcome the team. They document the existence of the tradition, but they are historical sources, not a dependable schedule for a present-day home game.
+This welcome has older roots. Iowa State Athletics published information about a Cyclone Spirit Walk in 2009 and 2013, describing fans, marching band members and spirit squads gathering along the team's pregame route. Those older accounts used the name Spirit Walk and detailed routes that changed over time. The 2026 announcement uses Cyclone Walk and Spirit Rally. Together they document a long-running approach to welcoming the team, though the sources do not establish an exact date when the terminology changed or prove that every part of the event remained identical.
 
-That distinction matters to anyone thinking of attending. Stadium surroundings, team arrival routes, security plans and pregame events can change over time. This story celebrates the documented Cyclone Spirit Walk without promising that a particular route, hour or gathering spot will be used in 2026. Visitors should confirm current arrangements with Iowa State Athletics before planning their day around it.
+The school's 2026 announcement located the gathering on the north side of Jack Trice Stadium. That is evidence for a specific season and game, not a permanent promise about every future Saturday. Game-day schedules, arrival routes and event locations can shift. Visitors hoping to attend should consult the latest Cyclones Athletics information before making a plan.
 
-Even so, the enduring appeal is easy to understand. A student can spot a player whose season they have followed. An alumnus can remember standing in the same kind of crowd years earlier. A young fan can discover that a team is made up of people close enough to wave at, not just distant figures under stadium lights.
+Even without memorizing a time or a route, it is easy to understand what makes the walk special. Fans of every age get to participate in a small tradition of support, and newcomers can see how much care a campus community brings to its teams.
 
-A welcoming walk is not about predicting victory or dismissing the opponent. It is a few minutes of gratitude and enthusiasm before the game begins. Whatever comes next on the field, the people lining the route have already given the Cyclones a very Iowa State kind of send-off.
+Whatever the game brings, the welcome has already accomplished something worthwhile. It has given the Cyclones a reminder that they're playing for people who are glad to see them.
 
 ---
 
