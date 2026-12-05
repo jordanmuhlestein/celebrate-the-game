@@ -2,7 +2,7 @@
 
 **Snapshot:** December 5, 2026; production Supabase read-only. This ledger has *all 157 currently active Experience records without stored source URLs*. No database entries were changed while building this tracker. It intentionally excludes already sourced MUSS (#3) and removed Crown Burger (#4). **Statuses are research-only, not proof of independent human factual review or publication authorization.**
 
-**Current status:** 68 institutional citation candidates identified and staged; 10 records flagged for specific title/factual/current-status/campus-scope decisions; 79 records not yet audited. Staging a source URL does not make a record sourced in production.
+**Current status (next-40 checkpoint):** **101** institutional citation candidates identified and staged; **15** records held for title/factual/current-status/campus-scope decisions; **2** BYU original photo pilots already display multiple code-backed sources despite null database metadata; **39** records not yet audited. Staging a source URL does not make a record sourced in production.
 
 ## Coverage by school and Experience
 
@@ -11,11 +11,11 @@
 | 1 | University of Utah | Ute Walk | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://utahutes.com/news/2025/9/1/general-game-week-fan-guide-presented-by-utah-360-football-season-opener-on-saturday) |
 | 2 | University of Utah | Block U | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://attheu.utah.edu/students/at-120-years-old-block-u-is-essential-part-of-university-history/) |
 | 5 | University of Utah | Holy War | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://attheu.utah.edu/events/utah-byu-kicks-off-rival-right-civility/) |
-| 6 | Brigham Young University | Cougar Walk | NOT_YET_AUDITED | — |
-| 7 | Brigham Young University | Y Mountain | NOT_YET_AUDITED | — |
-| 8 | Brigham Young University | ROC | NOT_YET_AUDITED | — |
-| 9 | Brigham Young University | CougarTail | NOT_YET_AUDITED | — |
-| 10 | Brigham Young University | Marriott Center | NOT_YET_AUDITED | — |
+| 6 | Brigham Young University | Cougar Walk | CODE_SOURCED_PILOT | [Multiple displayed pilot sources](https://github.com/jordanmuhlestein/celebrate-the-game/blob/main/lib/experiences/byuPilots.ts) |
+| 7 | Brigham Young University | Y Mountain | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://magazine.byu.edu/article/an-ode-to-the-y/) |
+| 8 | Brigham Young University | ROC | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://byucougars.com/sports/roc) |
+| 9 | Brigham Young University | CougarTail | CODE_SOURCED_PILOT | [Multiple displayed pilot sources](https://github.com/jordanmuhlestein/celebrate-the-game/blob/main/lib/experiences/byuPilots.ts) |
+| 10 | Brigham Young University | Marriott Center | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://byucougars.com/venue-policies) |
 | 11 | Ohio State University | Script Ohio | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://tbdbitl.osu.edu/marching-band/traditions) |
 | 12 | Ohio State University | Skull Session | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://news.osu.edu/ohio-states-skull-session-livestream-returns-for-2026/) |
 | 13 | Ohio State University | The Game | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://ohiostatebuckeyes.com/news/2025/11/25/football-ohio-state-michigan-renew-rivalry-on-saturday) |
@@ -31,7 +31,7 @@
 | 23 | University of Alabama | Iron Bowl | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://parents.sl.ua.edu/posts/resources/2025/campus-lingo/) |
 | 24 | University of Alabama | Dreamland BBQ | HOLD_EDITORIAL_OR_SCOPE | — |
 | 25 | University of Alabama | Bryant-Denny Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://rolltide.com/sports/2016/6/10/facilities-bryant-denny-html) |
-| 26 | Brigham Young University | LaVell Edwards Stadium | NOT_YET_AUDITED | — |
+| 26 | Brigham Young University | LaVell Edwards Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://byucougars.com/lavell-edwards-stadium) |
 | 27 | University of Kansas | Rock Chalk Chant | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://kuathletics.com/sports/2024/4/11/traditions) |
 | 28 | University of Kansas | Allen Fieldhouse | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://kuathletics.com/news/2024/10/18/general-a-complete-breakdown-of-allen-fieldhouse-upgrades) |
 | 29 | University of Kansas | David Booth Kansas Memorial Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://kuathletics.com/news/2026/1/22/kansas-football-announces-2026-season-tickets-on-sale) |
@@ -92,40 +92,40 @@
 | 164 | University of Colorado | Ralphie's Road Pregame Festival | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://cubuffs.com/news/2026/8/13/RalphiesRoad) |
 | 165 | University of Colorado | Golden Buffalo Marching Band | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.colorado.edu/coloradan/2026/11/09/golden-buffalo-marching-band-soundtrack-folsom-field) |
 | 166 | University of Colorado | Old Main & Norlin Quad | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.colorado.edu/today/2001/04/11/university-colorado-125th-anniversary-celebration-be-april-20-norlin-quad) |
-| 167 | University of Houston | TDECU Stadium & Cougar Walk | NOT_YET_AUDITED | — |
-| 168 | University of Houston | Cougar Pride Tradition | NOT_YET_AUDITED | — |
-| 169 | University of Houston | Fertitta Center | NOT_YET_AUDITED | — |
-| 170 | University of Houston | Frontier Fiesta | NOT_YET_AUDITED | — |
-| 171 | University of Houston | Shasta Mascot Tradition | NOT_YET_AUDITED | — |
-| 172 | University of Houston | Cougar Red Friday | NOT_YET_AUDITED | — |
-| 173 | West Virginia University | Mountaineer Field at Milan Puskar Stadium | NOT_YET_AUDITED | — |
-| 174 | West Virginia University | Country Roads Sing-Along | NOT_YET_AUDITED | — |
-| 175 | West Virginia University | The Mountaineer Mascot Tradition | NOT_YET_AUDITED | — |
-| 176 | West Virginia University | Mountaineer Mantrip | NOT_YET_AUDITED | — |
-| 177 | West Virginia University | WVU Coliseum | NOT_YET_AUDITED | — |
-| 178 | West Virginia University | Woodburn Circle | NOT_YET_AUDITED | — |
-| 179 | Auburn University | Jordan-Hare Stadium | NOT_YET_AUDITED | — |
-| 180 | Auburn University | War Eagle Flight | NOT_YET_AUDITED | — |
-| 181 | Auburn University | Toomer's Corner Rolling | NOT_YET_AUDITED | — |
-| 182 | Auburn University | Tiger Walk | NOT_YET_AUDITED | — |
-| 183 | Auburn University | Neville Arena | NOT_YET_AUDITED | — |
-| 184 | Auburn University | Samford Hall | NOT_YET_AUDITED | — |
-| 185 | Louisiana State University | Tiger Stadium (Death Valley) | NOT_YET_AUDITED | — |
-| 186 | Louisiana State University | Mike the Tiger Habitat | NOT_YET_AUDITED | — |
-| 187 | Louisiana State University | LSU Tailgating Culture | NOT_YET_AUDITED | — |
-| 188 | Louisiana State University | Victory Hill | NOT_YET_AUDITED | — |
-| 189 | Louisiana State University | Golden Band from Tigerland | NOT_YET_AUDITED | — |
-| 190 | Louisiana State University | Memorial Tower & Parade Ground | NOT_YET_AUDITED | — |
-| 191 | Mississippi State University | Cowbell Tradition | NOT_YET_AUDITED | — |
-| 192 | Mississippi State University | The Junction | NOT_YET_AUDITED | — |
-| 193 | Mississippi State University | Davis Wade Stadium | NOT_YET_AUDITED | — |
-| 194 | Mississippi State University | Dudy Noble Field & Left Field Lounge | NOT_YET_AUDITED | — |
-| 195 | Mississippi State University | Cowbell Yell | NOT_YET_AUDITED | — |
-| 196 | Mississippi State University | Drill Field | NOT_YET_AUDITED | — |
-| 197 | Texas A&M University | Midnight Yell Practice | NOT_YET_AUDITED | — |
-| 198 | Texas A&M University | Kyle Field | NOT_YET_AUDITED | — |
-| 199 | Texas A&M University | Corps of Cadets Step-Off | NOT_YET_AUDITED | — |
-| 200 | Texas A&M University | Aggie Band March-In | NOT_YET_AUDITED | — |
+| 167 | University of Houston | TDECU Stadium & Cougar Walk | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://uhcougars.com/sports/2018/6/12/TDECU-Stadium-FAQ-html) |
+| 168 | University of Houston | Cougar Pride Tradition | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.uh.edu/about/history/index.php) |
+| 169 | University of Houston | Fertitta Center | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://uhcougars.com/sports/2018/6/12/facilities-facilities-html) |
+| 170 | University of Houston | Frontier Fiesta | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.uh.edu/fiesta/) |
+| 171 | University of Houston | Shasta Mascot Tradition | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.uh.edu/about/history/index.php) |
+| 172 | University of Houston | Cougar Red Friday | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.uh.edu/dsa/crf/index.php) |
+| 173 | West Virginia University | Mountaineer Field at Milan Puskar Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://wvusports.com/news/2025/8/4/fans-share-their-personal-mountaineer-football-experiences) |
+| 174 | West Virginia University | Country Roads Sing-Along | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://wvusports.com/sports/2017/8/2/country-roads) |
+| 175 | West Virginia University | The Mountaineer Mascot Tradition | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://mountaineer.wvu.edu/history/) |
+| 176 | West Virginia University | Mountaineer Mantrip | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://seasontickets.wvusports.com/) |
+| 177 | West Virginia University | WVU Coliseum | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://wvusports.com/news/2025/9/25/general-hope-coliseum) |
+| 178 | West Virginia University | Woodburn Circle | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://stories.wvu.edu/icon) |
+| 179 | Auburn University | Jordan-Hare Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://auburntigers.com/jordan-hare-stadium) |
+| 180 | Auburn University | War Eagle Flight | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.auburn.edu/wareagle/see-wareagle.php) |
+| 181 | Auburn University | Toomer's Corner Rolling | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://auburn.edu/about/traditions/) |
+| 182 | Auburn University | Tiger Walk | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://auburntigers.com/news/2026/09/09/auburn-athletics-introduces-football-gameday-enhancements-for-2026-season) |
+| 183 | Auburn University | Neville Arena | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://auburntigers.com/neville-arena-basketball) |
+| 184 | Auburn University | Samford Hall | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://auburn.edu/administration/facilities/webapps/buildings/profile.php?bldg=aa_x0304) |
+| 185 | Louisiana State University | Tiger Stadium (Death Valley) | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://lsusports.net/facilities/tiger-stadium) |
+| 186 | Louisiana State University | Mike the Tiger Habitat | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.lsu.edu/mikethetiger/hours.php) |
+| 187 | Louisiana State University | LSU Tailgating Culture | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://lsusports.net/gameday/tailgating-parking) |
+| 188 | Louisiana State University | Victory Hill | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://lsusports.net/news/2026/09/11/football-returns-to-death-valley-for-matchup-with-louisiana-tech) |
+| 189 | Louisiana State University | Golden Band from Tigerland | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.lsu.edu/cmda/bands/athletic/index.php) |
+| 190 | Louisiana State University | Memorial Tower & Parade Ground | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://unlimited.lsu.edu/rotc/about/history.php) |
+| 191 | Mississippi State University | Cowbell Tradition | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://hailstate.com/sports/2017/5/15/football-gameday-a-z) |
+| 192 | Mississippi State University | The Junction | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.msstate.edu/about/traditions/junction) |
+| 193 | Mississippi State University | Davis Wade Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://hailstate.com/news/2026/9/1/football-whats-new-at-davis-wade-stadium-in-2026-plus-key-dates-to-know) |
+| 194 | Mississippi State University | Dudy Noble Field & Left Field Lounge | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://hailstate.com/news/2026/10/22/baseball-diamond-dawgs-reveal-full-2027-schedule) |
+| 195 | Mississippi State University | Cowbell Yell | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www4.msstate.edu/state-spotlight/2026/09/cowbell-yell) |
+| 196 | Mississippi State University | Drill Field | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.admissions.msstate.edu/student-experience/traditions) |
+| 197 | Texas A&M University | Midnight Yell Practice | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://12thman.com/news/2023/08/29/2023-football-gameday-information-know-before-you-go) |
+| 198 | Texas A&M University | Kyle Field | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://12thman.com/facilities/kyle-field) |
+| 199 | Texas A&M University | Corps of Cadets Step-Off | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://corps.tamu.edu/event/btho-kentucky/) |
+| 200 | Texas A&M University | Aggie Band March-In | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://corps.tamu.edu/fightin-texas-aggie-band/) |
 | 201 | Texas A&M University | Academic Plaza & Bonfire Memorial | NOT_YET_AUDITED | — |
 | 202 | Texas A&M University | Aggie Ring Tradition | NOT_YET_AUDITED | — |
 | 215 | University of Arkansas | Calling the Hogs | NOT_YET_AUDITED | — |
@@ -174,6 +174,14 @@
 - **Campus-first scope**: Alabama Dreamland BBQ #24 and Kansas State Aggieville #114 are off-campus commercial/entertainment entries; Colorado Pearl Street Stampede #163 is university-sponsored but downtown. Founder only authorized removing Utah Crown Burger specifically; **do not auto-delete these three**.
 - **Historical/current-operation**: K-State Wildcat Walk #115 has older official evidence, current operation not verified; EMAW slogan #117 warrants gendered historical context.
 
+## New holds from the next 40
+
+- **BYU #8 ROC**: expand historically inaccurate basketball-only description to multisport ROC (Roar of Cougars).
+- **WVU #177 WVU Coliseum**: official rename to **Hope Coliseum**, September 2025; retain historical context and existing URL.
+- **LSU #187 Tailgating**: remove unsupported promise of live bands/performers in tailgating areas, contrary to venue policy.
+- **Mississippi State #191 Cowbell Tradition**: clarify Davis Wade-specific permitted periods and Humphrey Coliseum basketball prohibition.
+- **Texas A&M #199 Corps Step-Off**: avoid permanent claim that cadets march toward or into Kyle Field; distinguish Corps March-In from Aggie Band.
+
 ## Audit package index
 
 - [Utah and Ohio State first 10 source triage](./wave-b-first-10-source-evidence.md); [8 staged source candidates](./wave-b-eight-source-candidates.json).
@@ -181,5 +189,6 @@
 - [Oklahoma State, TCU, Texas Tech — 18 articles](./wave-b-osu-tcu-ttu-18-source-ledger.md); [17 staged sources](./wave-b-osu-tcu-ttu-17-source-candidates.json).
 - [Arizona, UCF, Colorado — 18 articles](./wave-b-arizona-ucf-colorado-18-ledger.md); [15 staged sources](./wave-b-arizona-ucf-colorado-15-candidates.json).
 - [Three priority story rewrite drafts](./wave-b-three-priority-corrections-drafts.md); [Two Arizona venue-name story drafts](./wave-b-arizona-two-venue-rename-drafts.md).
+- [Next 40 (BYU, Houston, WVU, Auburn, LSU, Mississippi State, Texas A&M) source/claim ledger](./wave-b-next40-byu-houston-wvu-auburn-lsu-msu-tamu-ledger.md); [33 newly staged source candidates](./wave-b-next40-33-source-candidates.json); [five correction drafts](./wave-b-next40-five-correction-drafts.md).
 
-**Next procedure:** independently check staged links and exact published body claims one final time, prepare small guarded release groups with immutable production fingerprints, secure publication authorization for each group, and keep high-risk holds excluded. Then start 79 currently unexamined records. All article URLs and the richer code-based BYU pilots must remain intact. Local-food and off-campus suggestions should be scoped separately from the campus-first Experience directory.
+**Next procedure:** independently check staged links and exact published body claims one final time, prepare small guarded release groups with immutable production fingerprints, secure publication authorization for each group, and keep high-risk holds excluded. Then start 39 currently unexamined records. All article URLs and the richer code-based BYU pilots must remain intact. Local-food and off-campus suggestions should be scoped separately from the campus-first Experience directory.
