@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import Image from "next/image";
 import { supabase } from "@/lib/supabase";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
@@ -18,9 +19,10 @@ export default async function ExperiencePage({
     .from("experiences")
     .select(`*, schools (SchoolID, SchoolName, SchoolSlug, PrimaryColor, SecondaryColor, SchoolColors)`)
     .eq("experience_slug", slug)
+    .eq("active_flag", true)
     .single();
 
-  if (!experience) return <main className={styles.page}><p>Experience not found.</p></main>;
+  if (!experience) notFound();
 
   const school = experience.schools;
   const theme = getSchoolCardTheme(school?.SchoolSlug ?? "", {
@@ -31,7 +33,7 @@ export default async function ExperiencePage({
 
   const [{ data: databasePhotos }, { data: relatedExperiences }] = await Promise.all([
     supabase.from("experience_photos").select("*").eq("experience_id", experience.experience_id).order("sort_order"),
-    supabase.from("experiences").select("*").eq("school_id", experience.school_id).neq("experience_id", experience.experience_id).order("display_order"),
+    supabase.from("experiences").select("*").eq("school_id", experience.school_id).eq("active_flag", true).neq("experience_id", experience.experience_id).order("display_order"),
   ]);
 
   const relatedIds = (relatedExperiences ?? []).map((item) => item.experience_id);
