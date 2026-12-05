@@ -27,6 +27,13 @@ with checks as (
     not has_function_privilege('anon','public.ctg_pilot_safe_photo_preview(uuid)','EXECUTE')
     and not has_function_privilege('authenticated','public.ctg_pilot_safe_photo_preview(uuid)','EXECUTE')
     and has_function_privilege('service_role','public.ctg_pilot_safe_photo_preview(uuid)','EXECUTE')
+  union all select 'Worker photo promotion RPC is service-role only',
+    has_function_privilege('service_role','public.ctg_pilot_promote_scanned_photo(uuid,text,text,text,text,timestamptz)','EXECUTE')
+    and not has_function_privilege('anon','public.ctg_pilot_promote_scanned_photo(uuid,text,text,text,text,timestamptz)','EXECUTE')
+    and not has_function_privilege('authenticated','public.ctg_pilot_promote_scanned_photo(uuid,text,text,text,text,timestamptz)','EXECUTE')
+  union all select 'Worker photo promotion RPC uses caller permissions',
+    (select not prosecdef from pg_proc
+      where oid='public.ctg_pilot_promote_scanned_photo(uuid,text,text,text,text,timestamptz)'::regprocedure)
   union all select 'Founder preview RPC does not bypass RLS',
     (select not prosecdef from pg_proc
      where oid='public.ctg_pilot_safe_photo_preview(uuid)'::regprocedure)
