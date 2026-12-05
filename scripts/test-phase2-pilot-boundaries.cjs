@@ -46,7 +46,13 @@ test("production content and main app navigation remain unmodified",()=>{
  const route=read("app/contribute/page.tsx");
  assert.match(route,/NEXT_PUBLIC_CTG_FIXTURE_MODE/);
  const cfg=read("contributor-pilot/next.config.ts");
- assert.match(cfg,/may never deploy as Vercel Production/);
+ assert.match(cfg,/Only a separately configured, photo-disabled CTG founder editor can build as Vercel Production/);
+ assert.match(cfg,/CTG_EDITOR_PRODUCTION_ENABLED/);
+ assert.match(cfg,/CTG_CONTRIBUTOR_PILOT_ENABLED/);
+ assert.match(cfg,/CTG_CONTRIBUTOR_TARGET !== "development"/);
+ assert.match(cfg,/CTG_CONTRIBUTOR_PHOTOS_ENABLED !== "0"/);
+ assert.match(cfg,/NEXT_PUBLIC_CTG_PILOT_PHOTOS !== "0"/);
+ assert.match(cfg,/CTG_CONTRIBUTOR_EDITOR_ORIGIN !== "https:\/\/editor\.celebratethegame\.org"/);
 });
 test("service-only RPCs reject browser roles",()=>{
  const sql=read("supabase/migrations/20261204031938_ctg_pilot_private_rpc_facade.sql");
