@@ -1,6 +1,5 @@
 import "server-only";
 
-import { randomUUID } from "node:crypto";
 import {
   CTG_PHOTO_BUCKET,
   CTG_PHOTO_MAX_BYTES,
@@ -54,7 +53,7 @@ export function preparePrivatePhotoIntent(args: {
   }
   validatePhotoFileMetadata(args.declaredMime, args.reportedSize);
   const permission = validatePhotoConsent(args.permission);
-  const photoId = args.photoId ?? randomUUID();
+  const photoId = args.photoId ?? permission.photoId;
   if (!SUBMISSION_UUID.test(photoId) || permission.photoId !== photoId) {
     throw new Error("Photograph permission must match the exact upload.");
   }
