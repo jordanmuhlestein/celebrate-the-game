@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-05",
+  "issue": 80,
+  "stage": "Eight source-only citations second checked against complete current live story and direct institution pages; pending founder publication authorization",
+  "independent_human_factual_review": false,
+  "source_note": "Primary institutional sources corroborate essential subject matter; visitor impressions and changing access guidance are CTG copy, not guaranteed by the source.",
+  "records": [
+    {
+      "id": 2,
+      "slug": "block-u",
+      "title": "Block U",
+      "fp": "97a94a60f987832e0efab4dea9beb1a0",
+      "school_id": 48,
+      "source_url": "https://attheu.utah.edu/students/at-120-years-old-block-u-is-essential-part-of-university-history/",
+      "source_name": "University of Utah — Block U History"
+    },
+    {
+      "id": 7,
+      "slug": "y-mountain",
+      "title": "Y Mountain",
+      "fp": "652e5576d1ee4157f0c2afcf9cbff46d",
+      "school_id": 37,
+      "source_url": "https://magazine.byu.edu/article/an-ode-to-the-y/",
+      "source_name": "BYU Magazine — An Ode to the Y"
+    },
+    {
+      "id": 11,
+      "slug": "script-ohio",
+      "title": "Script Ohio",
+      "fp": "1df7a97628b1c6f94f25c366ee68c248",
+      "school_id": 25,
+      "source_url": "https://tbdbitl.osu.edu/marching-band/traditions",
+      "source_name": "Ohio State Marching Band — Traditions"
+    },
+    {
+      "id": 14,
+      "slug": "oval",
+      "title": "The Oval",
+      "fp": "863cda1eae4251a0b2161f4e2802f4db",
+      "school_id": 25,
+      "source_url": "https://library.osu.edu/walking-tour/oval",
+      "source_name": "Ohio State University Libraries — The Oval"
+    },
+    {
+      "id": 17,
+      "slug": "the-diag",
+      "title": "The Diag",
+      "fp": "e4c80f41d9341a0848d398fb303ee9d7",
+      "school_id": 20,
+      "source_url": "https://tour.umich.edu/text-based/tours/diag/",
+      "source_name": "University of Michigan — Campus Tour: Diag"
+    },
+    {
+      "id": 22,
+      "slug": "denny-chimes",
+      "title": "Denny Chimes",
+      "fp": "f6dc7e2d1fc1a5177053ae1c2dd1fcfc",
+      "school_id": 50,
+      "source_url": "https://dennychimes.ua.edu/about/",
+      "source_name": "University of Alabama — Denny Chimes"
+    },
+    {
+      "id": 27,
+      "slug": "rock-chalk-chant",
+      "title": "Rock Chalk Chant",
+      "fp": "24ac59af46185e845e2e908fa82e3368",
+      "school_id": 42,
+      "source_url": "https://kuathletics.com/sports/2024/4/11/traditions",
+      "source_name": "Kansas Athletics — Traditions"
+    },
+    {
+      "id": 30,
+      "slug": "phog-allen-statue",
+      "title": "Phog Allen Statue",
+      "fp": "709f7d5b8ab2bec59dad62dc9ad82900",
+      "school_id": 42,
+      "source_url": "https://places.ku.edu/artwork/phog-allen",
+      "source_name": "University of Kansas — Phog Allen Statue"
+    }
+  ]
+}
