@@ -222,3 +222,20 @@ test("real image sanitizer rejects malformed pixels and mismatched MIME", async 
   await assert.rejects(sanitizer.decodeAndSanitizePhoto(
     Buffer.from([255,216,255,224,0,0,0,0]),"image/jpeg"));
 });
+
+test("pipeline uses real sanitizer only after approved preliminary checks", async () => {
+  const sharp=require("sharp");
+  const calls=[];
+  const source=await sharp({create:{width:28,height:17,channels:3,background:"#234448"}}).png().toBuffer();
+  const deps=checks(calls);
+  deps.decodeAndSanitize=async (image,mime)=>{
+    calls.push("sanitize");
+    return pipeline.trustedImageDecoder(image,mime);
+  };
+  const result=await pipeline.screenPhotoCandidate(source,"image/png",deps,"trusted-test");
+  assert.deepEqual(calls,["malware","specialized","sanitize","general"]);
+  assert.equal(result.previewMime,"image/webp");
+  assert.equal(result.previewWidth,28);
+  assert.equal(result.previewHeight,17);
+  assert.equal((await sharp(result.preview).metadata()).exif,undefined);
+});
