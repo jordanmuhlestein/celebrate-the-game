@@ -12,7 +12,7 @@ Research draft date: 2026-12-05. Current production rows 41–46 each have a sho
 **Suggested source_name:** The Baylor Line — Student Gameday, Baylor University  
 **Suggested source_url:** https://studentgameday.web.baylor.edu/get-involved/baylor-line  
 **Additional primary source:** https://news.web.baylor.edu/news/story/2020/baylor-university-announces-plans-running-baylor-line  
-**Status:** DRAFT — unapproved and not independently human-audited
+**Status:** FOUNDER EDITORIAL APPROVAL recorded on 2026-12-05: approved article text as written. Independent human factual review, source/link checks, and separate publication approval remain outstanding.
 
 Before the football team takes the field at McLane Stadium, a river of gold gets there first. Baylor students in matching jerseys hurry across the turf, gather into a tunnel, and give the Bears a welcome that feels less like an introduction than a reunion. It is the Baylor Line, a tradition that tells first-year students they have a place in the story before they have even finished their first semester.
 
