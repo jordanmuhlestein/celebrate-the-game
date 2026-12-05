@@ -1,0 +1,20 @@
+{
+  "issue": 80,
+  "recorded_date": "2026-12-05",
+  "decision": "Founder approved keeping officially university-sponsored off-campus traditions as core CTG Experiences, including Colorado Pearl Street Stampede. Applies to authentic university-organized campus-community traditions, not merely commercial venues.",
+  "status": "STAGED_SOURCE_ONLY_NOT_PUBLISHED",
+  "experience": {
+    "id": 163,
+    "title": "Pearl Street Stampede",
+    "slug": "colorado-pearl-street-stampede",
+    "expected_fingerprint": "59b93e9786f5f3d3fe989b674510dc77",
+    "source_name": "University of Colorado Boulder — Golden Buffalo Marching Band",
+    "source_url": "https://www.colorado.edu/music/ensembles/bands/golden-buffalo-marching-band"
+  },
+  "audit_cautions": [
+    "Official Golden Buffalo Marching Band and university spirit tradition held in downtown Boulder. Distinguish the event from independent commercial businesses.",
+    "University schedules and the 2026 SLAMpede branding have evolved; verify current event name, dates, and presence of mascots/student-athletes before attaching a source that purports to verify all details.",
+    "Do not promise a parade before every individual home game or a fixed route. Review exact current copy before citation release."
+  ],
+  "release_guard": "No production update without final source-to-claim verification, unchanged ID/slug/active state/content fingerprint, and a separately authorized guarded release."
+}
