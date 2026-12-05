@@ -151,3 +151,45 @@ test("private staging rejects photo ID mismatch, invalid mime and promotional ri
   assert.throws(() => upload.preparePrivatePhotoIntent({...base,permission:{...consent(),ctgPromotion:true}}));
   assert.throws(() => upload.preparePrivatePhotoIntent({...base,reportedSize: 11*1024*1024}));
 });
+
+test("malware rejection stops specialized and general image processing", async () => {
+  const calls=[];
+  const deps=checks(calls);
+  deps.malwareCheck=async()=>{ calls.push("malware"); return "blocked"; };
+  await assert.rejects(pipeline.screenPhotoCandidate(
+    validPng,"image/png",deps,"trusted-v1"), /cannot be presented/);
+  assert.deepEqual(calls,["malware"]);
+});
+test("scanner exceptions cannot become clean photos", async () => {
+  const calls=[];
+  const deps=checks(calls);
+  deps.illegalContentCheck=async()=>{
+    calls.push("specialized");
+    throw new Error("provider unavailable");
+  };
+  await assert.rejects(pipeline.screenPhotoCandidate(
+    validPng,"image/png",deps,"trusted-v1"),/provider unavailable/);
+  assert.deepEqual(calls,["malware","specialized"]);
+});
+test("metadata stripping failure blocks moderation and founder preview", async () => {
+  const calls=[];
+  const deps=checks(calls);
+  deps.decodeAndSanitize=async()=>{calls.push("sanitize");return {
+    preview:validJpeg,previewMime:"image/jpeg",decoded:true,metadataRemoved:false,
+    width:1,height:1
+  }};
+  await assert.rejects(pipeline.screenPhotoCandidate(
+    validPng,"image/png",deps,"trusted-v1"),/cannot be presented/);
+  assert.deepEqual(calls,["malware","specialized","sanitize"]);
+});
+test("sanitized derivative with a false image signature is rejected before AI", async () => {
+  const calls=[];
+  const deps=checks(calls);
+  deps.decodeAndSanitize=async()=>{calls.push("sanitize");return {
+    preview:Buffer.from("malformed"),previewMime:"image/jpeg",decoded:true,
+    metadataRemoved:true,width:1,height:1
+  }};
+  await assert.rejects(pipeline.screenPhotoCandidate(
+    validPng,"image/png",deps,"trusted-v1"),/cannot be presented/);
+  assert.deepEqual(calls,["malware","specialized","sanitize"]);
+});
