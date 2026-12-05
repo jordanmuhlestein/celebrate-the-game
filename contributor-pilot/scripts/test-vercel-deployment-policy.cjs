@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Node CommonJS regression test fixture. */
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert/strict");
