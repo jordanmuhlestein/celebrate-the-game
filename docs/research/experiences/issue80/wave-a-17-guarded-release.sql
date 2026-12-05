@@ -233,10 +233,10 @@ The Razorback Marching Band does something quietly important: it gives a large c
        AND e.full_description IS NULL
        AND e.source_url IS NULL
        AND e.official_url IS NULL
-       AND md5(coalesce(e.experience_name,'') || E'\\x1f'
-               || coalesce(e.short_description,'') || E'\\x1f'
-               || coalesce(e.full_description,'') || E'\\x1f'
-               || coalesce(e.source_name,'') || E'\\x1f'
+       AND md5(coalesce(e.experience_name,'') || E'\x1f'
+               || coalesce(e.short_description,'') || E'\x1f'
+               || coalesce(e.full_description,'') || E'\x1f'
+               || coalesce(e.source_name,'') || E'\x1f'
                || coalesce(e.source_url,'')) = p.old_fingerprint
     RETURNING e.experience_id
   )
