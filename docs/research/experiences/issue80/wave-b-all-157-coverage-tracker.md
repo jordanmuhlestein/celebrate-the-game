@@ -2,7 +2,7 @@
 
 **Snapshot:** December 5, 2026; production Supabase read-only. This ledger has *all 157 currently active Experience records without stored source URLs*. No database entries were changed while building this tracker. It intentionally excludes already sourced MUSS (#3) and removed Crown Burger (#4). **Statuses are research-only, not proof of independent human factual review or publication authorization.**
 
-**Current status (founder decisions 1–4):** Among 157 original unsourced records, **135** source-only citation candidates are staged, **9** full factual-correction articles have approved directions and are staged, **8** history/operations articles await founder direction, **2** BYU pilot pages already display source citations in code, and **3** off-campus commercial experiences have been archived/removed. **0 unaudited.** Live production remains **498 Experiences**, **154** database-source-null (135 + 9 + 8 + 2). The nine corrections have not been published. Staging a source URL does not make a record sourced in production.
+**Current status (founder decisions 1–5):** All 157 original source-gap records have been reviewed. **135** citation-only source candidates are staged, **9** founder-approved factual correction directions have complete draft articles, **8** founder-approved historical/operational correction directions have complete draft articles, **2** BYU photo pilot pages already display multiple code-backed sources, and **3** off-campus commercial entries have been archived and removed. **ZERO** articles remain unaudited or without an editorial correction direction. Current production still has **498 active Experiences**, with **154 database citation-null** (135 + 9 + 8 + 2). **All 17 revised articles remain unpublished** pending final copy acceptance and a separately authorized guarded release.
 
 ## Coverage by school and Experience
 
@@ -13,7 +13,7 @@
 | 5 | University of Utah | Holy War | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://attheu.utah.edu/events/utah-byu-kicks-off-rival-right-civility/) |
 | 6 | Brigham Young University | Cougar Walk | CODE_SOURCED_PILOT | [Multiple displayed pilot sources](https://github.com/jordanmuhlestein/celebrate-the-game/blob/main/lib/experiences/byuPilots.ts) |
 | 7 | Brigham Young University | Y Mountain | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://magazine.byu.edu/article/an-ode-to-the-y/) |
-| 8 | Brigham Young University | ROC | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://byucougars.com/sports/roc) |
+| 8 | Brigham Young University | ROC | HISTORY_DRAFT_STAGED_DIRECTION_APPROVED | [Source for hold](https://byucougars.com/sports/roc) |
 | 9 | Brigham Young University | CougarTail | CODE_SOURCED_PILOT | [Multiple displayed pilot sources](https://github.com/jordanmuhlestein/celebrate-the-game/blob/main/lib/experiences/byuPilots.ts) |
 | 10 | Brigham Young University | Marriott Center | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://byucougars.com/venue-policies) |
 | 11 | Ohio State University | Script Ohio | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://tbdbitl.osu.edu/marching-band/traditions) |
@@ -26,7 +26,7 @@
 | 18 | University of Michigan | The Game | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://mgoblue.com/sports/2026/11/23/michigan-monday-game-12-at-ohio-state) |
 | 19 | University of Michigan | Maize Rage | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://mgoblue.com/sports/2017/6/16/facilities-crisler-information) |
 | 20 | University of Michigan | Michigan Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://mgoblue.com/sports/2017/6/16/facilities-michigan-stadium-html) |
-| 21 | University of Alabama | Rammer Jammer | HOLD_EDITORIAL_OR_SCOPE | — |
+| 21 | University of Alabama | Rammer Jammer | HISTORY_DRAFT_STAGED_DIRECTION_APPROVED | — |
 | 22 | University of Alabama | Denny Chimes | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://dennychimes.ua.edu/about/) |
 | 23 | University of Alabama | Iron Bowl | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://parents.sl.ua.edu/posts/resources/2025/campus-lingo/) |
 | 24 | University of Alabama | Dreamland BBQ | ARCHIVED_AROUND_CAMPUS | — |
@@ -53,9 +53,9 @@
 | 112 | Kansas State University | Bill Snyder Family Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.kstatesports.com/news/2009/7/20/5583e65be4b06b726e665603_131478115769813575) |
 | 113 | Kansas State University | Wabash Cannonball | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.k-state.edu/about/who-we-are/traditions/) |
 | 114 | Kansas State University | Aggieville Game Day | ARCHIVED_AROUND_CAMPUS | — |
-| 115 | Kansas State University | Wildcat Walk | HOLD_EDITORIAL_OR_SCOPE | — |
+| 115 | Kansas State University | Wildcat Walk | HISTORY_DRAFT_STAGED_DIRECTION_APPROVED | — |
 | 116 | Kansas State University | Bramlage Coliseum | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.kstatesports.com/sports/2015/6/19/_131476205118409978?id=211) |
-| 117 | Kansas State University | EMAW Tradition | HOLD_EDITORIAL_OR_SCOPE | — |
+| 117 | Kansas State University | EMAW Tradition | HISTORY_DRAFT_STAGED_DIRECTION_APPROVED | — |
 | 118 | Oklahoma State University | Boone Pickens Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://okstate.com/sports/2015/6/18/GEN_0618155302) |
 | 119 | Oklahoma State University | Sea of Orange | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://okstate.com/news/2021/11/10/football-fans-encouraged-to-wear-black-clothing-for-blackoutbps) |
 | 120 | Oklahoma State University | Homecoming and Harvest Carnival | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://okstate.com/news/2026/10/20/cowboy-football-oklahoma-state-hosts-colorado-for-105th-homecoming-game) |
@@ -112,11 +112,11 @@
 | 184 | Auburn University | Samford Hall | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://auburn.edu/administration/facilities/webapps/buildings/profile.php?bldg=aa_x0304) |
 | 185 | Louisiana State University | Tiger Stadium (Death Valley) | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://lsusports.net/facilities/tiger-stadium) |
 | 186 | Louisiana State University | Mike the Tiger Habitat | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.lsu.edu/mikethetiger/hours.php) |
-| 187 | Louisiana State University | LSU Tailgating Culture | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://lsusports.net/gameday/tailgating-parking) |
+| 187 | Louisiana State University | LSU Tailgating Culture | HISTORY_DRAFT_STAGED_DIRECTION_APPROVED | [Source for hold](https://lsusports.net/gameday/tailgating-parking) |
 | 188 | Louisiana State University | Victory Hill | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://lsusports.net/news/2026/09/11/football-returns-to-death-valley-for-matchup-with-louisiana-tech) |
 | 189 | Louisiana State University | Golden Band from Tigerland | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.lsu.edu/cmda/bands/athletic/index.php) |
 | 190 | Louisiana State University | Memorial Tower & Parade Ground | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://unlimited.lsu.edu/rotc/about/history.php) |
-| 191 | Mississippi State University | Cowbell Tradition | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://hailstate.com/sports/2017/5/15/football-gameday-a-z) |
+| 191 | Mississippi State University | Cowbell Tradition | HISTORY_DRAFT_STAGED_DIRECTION_APPROVED | [Source for hold](https://hailstate.com/sports/2017/5/15/football-gameday-a-z) |
 | 192 | Mississippi State University | The Junction | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.msstate.edu/about/traditions/junction) |
 | 193 | Mississippi State University | Davis Wade Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://hailstate.com/news/2026/9/1/football-whats-new-at-davis-wade-stadium-in-2026-plus-key-dates-to-know) |
 | 194 | Mississippi State University | Dudy Noble Field & Left Field Lounge | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://hailstate.com/news/2026/10/22/baseball-diamond-dawgs-reveal-full-2027-schedule) |
@@ -124,7 +124,7 @@
 | 196 | Mississippi State University | Drill Field | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.admissions.msstate.edu/student-experience/traditions) |
 | 197 | Texas A&M University | Midnight Yell Practice | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://12thman.com/news/2023/08/29/2023-football-gameday-information-know-before-you-go) |
 | 198 | Texas A&M University | Kyle Field | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://12thman.com/facilities/kyle-field) |
-| 199 | Texas A&M University | Corps of Cadets Step-Off | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://corps.tamu.edu/event/btho-kentucky/) |
+| 199 | Texas A&M University | Corps of Cadets Step-Off | HISTORY_DRAFT_STAGED_DIRECTION_APPROVED | [Source for hold](https://corps.tamu.edu/event/btho-kentucky/) |
 | 200 | Texas A&M University | Aggie Band March-In | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://corps.tamu.edu/fightin-texas-aggie-band/) |
 | 201 | Texas A&M University | Academic Plaza & Bonfire Memorial | FACT_DRAFT_STAGED_DIRECTION_APPROVED | [Primary evidence](https://president.tamu.edu/communications/2026/10/presidents-monthly-update-october-2026.html) |
 | 202 | Texas A&M University | Aggie Ring Tradition | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://www.aggienetwork.com/ring/) |
@@ -150,7 +150,7 @@
 | 283 | University of Mississippi (Ole Miss) | The Grove | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemisssports.com/sports/2018/7/20/trads-the-grove-html) |
 | 284 | University of Mississippi (Ole Miss) | Vaught-Hemingway Stadium | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemisssports.com/news/2026/9/10/football-unveils-2026-gameday-enhancements-adjustments) |
 | 285 | University of Mississippi (Ole Miss) | Walk of Champions | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemisssports.com/sports/2018/7/20/trads-the-grove-html) |
-| 286 | University of Mississippi (Ole Miss) | The Lyceum | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://web20.olemiss.edu/news/wordpress/um-advisory-committee-history-context-submits-final-report/) |
+| 286 | University of Mississippi (Ole Miss) | The Lyceum | HISTORY_DRAFT_STAGED_DIRECTION_APPROVED | [Primary evidence](https://web20.olemiss.edu/news/wordpress/um-advisory-committee-history-context-submits-final-report/) |
 | 287 | University of Mississippi (Ole Miss) | Pride of the South Marching Band | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemiss.edu/music/ensembles/band/pride-of-the-south/) |
 | 288 | University of Mississippi (Ole Miss) | Oxford Square Game-Day Experience | ARCHIVED_AROUND_CAMPUS | [Primary evidence](https://egrove.olemiss.edu/cof_oxfsq/) |
 | 289 | University of Missouri | Faurot Field at Memorial Stadium & The Rock M | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://mutigers.com/memorial-stadiumfaurot-field) |
@@ -181,6 +181,11 @@
 - **LSU #187 Tailgating**: remove unsupported promise of live bands/performers in tailgating areas, contrary to venue policy.
 - **Mississippi State #191 Cowbell Tradition**: clarify Davis Wade-specific permitted periods and Humphrey Coliseum basketball prohibition.
 - **Texas A&M #199 Corps Step-Off**: avoid permanent claim that cadets march toward or into Kyle Field; distinguish Corps March-In from Aggie Band.
+
+## Eight founder-approved history and operations corrections — drafts staged, not published
+
+- **Dec. 5, 2026:** Founder approved eight remaining editorial correction *directions*. Complete articles, sources, and original URL protection are in [eight-story draft package](./wave-b-eight-history-operations-approved-direction-release-candidate.md) and [guarded manifest](./wave-b-eight-history-operations-staged-manifest.json). **All eight production baselines matched** preflight; no release attempted.
+- **Release overview:** [all 17 complete corrections — publication review index](./wave-b-17-corrections-release-review-index.md). All editorial directions are resolved; full-copy acceptance, independent human factual review if required, and production authorization remain separate.
 
 ## Nine founder-approved factual corrections — draft staged, not published
 
