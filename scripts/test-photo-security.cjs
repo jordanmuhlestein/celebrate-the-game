@@ -14,7 +14,7 @@ function load(name) {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 }
   }).outputText;
   const mod = { exports: {} };
-  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : id === "./photo-file-validation" ? load("photo-file-validation") : id === "./photo-moderation" ? load("photo-moderation") : require(id);
+  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : id === "./photo-file-validation" ? load("photo-file-validation") : id === "./photo-moderation" ? load("photo-moderation") : id === "./photo-permissions" ? load("photo-permissions") : require(id);
   vm.runInThisContext("(function(require,module,exports){" + js + "\n})",
     { filename })(localRequire, mod, mod.exports);
   cache.set(name, mod.exports);
@@ -124,4 +124,30 @@ test("flagged unlawful content never reaches decode or general moderation", asyn
 test("missing actual scanner dependencies always fails closed", async () => {
   await assert.rejects(pipeline.screenPhotoCandidate(validPng,"image/png",{},"v1"),
     /cannot be presented/);
+});
+
+const upload = load("photo-upload-intent");
+test("private staging never issues upload token or exposes public path", () => {
+  const intent = upload.preparePrivatePhotoIntent({
+    submissionId: "02222222-2222-4222-8222-222222222222",
+    declaredMime: "image/jpeg", reportedSize: 5000,
+    permission: consent(),
+  });
+  assert.equal(intent.photoId, consent().photoId);
+  assert.equal(intent.bucket, "ctg-fan-photo-quarantine");
+  assert.equal(intent.privateObjectPath,
+    "quarantine/02222222-2222-4222-8222-222222222222/01111111-1111-4111-8111-111111111111.jpg");
+  assert.equal(intent.status, "awaiting_scan");
+  assert.equal("uploadToken" in intent, false);
+  assert.equal("signedUrl" in intent, false);
+});
+test("private staging rejects photo ID mismatch, invalid mime and promotional rights", () => {
+  const base = {
+    submissionId: "02222222-2222-4222-8222-222222222222",
+    declaredMime: "image/jpeg", reportedSize: 5000, permission: consent(),
+  };
+  assert.throws(() => upload.preparePrivatePhotoIntent({...base,photoId:"03333333-3333-4333-8333-333333333333"}));
+  assert.throws(() => upload.preparePrivatePhotoIntent({...base,declaredMime:"image/svg+xml"}));
+  assert.throws(() => upload.preparePrivatePhotoIntent({...base,permission:{...consent(),ctgPromotion:true}}));
+  assert.throws(() => upload.preparePrivatePhotoIntent({...base,reportedSize: 11*1024*1024}));
 });
