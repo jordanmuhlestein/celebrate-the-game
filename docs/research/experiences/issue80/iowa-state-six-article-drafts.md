@@ -7,9 +7,9 @@
 ## #106: Jack Trice Stadium (346 words)
 
 **Current slug:** `jack-trice-stadium`  
-**Proposed source_name:** Iowa State university/athletics institutional history  
+**Proposed source_name:** Iowa State Athletics — Jack Trice Stadium 50-year history  
 **Proposed source_url:** https://cyclones.com/sports/2024/5/21/50-years-of-jack-trice-stadium  
-**Supporting source:** https://cyclones.com/news/2022/9/19/athletics-iowa-state-university-unveils-cytown-plans  
+**Supporting source:** https://digitalcollections.lib.iastate.edu/jacktrice/  
 **Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
 
 A stadium can tell you a great deal about a school before the first whistle. At Iowa State, the name above the football field is an invitation to ask a bigger question: Who was Jack Trice, and why did generations of Cyclones work to make sure his story would be remembered?
@@ -75,7 +75,7 @@ A welcoming walk is not about predicting victory or dismissing the opponent. It 
 **Current slug:** `hilton-coliseum`  
 **Proposed source_name:** Iowa State university/athletics institutional history  
 **Proposed source_url:** https://cyclones.com/news/2011/12/2/205341266?path=general  
-**Supporting source:** https://cycloneletterwinners.org/page/Traditions  
+**Supporting source:** https://cyclones.com/sports/2015/3/2/traditions2020  
 **Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
 
 Some basketball buildings are famous for the shape of their roof. Others become famous for the noise underneath it. Iowa State's Hilton Coliseum has a particular distinction: the people in the seats have helped turn its atmosphere into a phrase almost every Cyclone basketball fan knows — Hilton Magic.
@@ -99,7 +99,7 @@ Hilton Magic is not a guarantee about what will happen on the scoreboard. It is 
 **Current slug:** `iowa-state-victory-bell`  
 **Proposed source_name:** Iowa State university/athletics institutional history  
 **Proposed source_url:** https://isuspecialcollections.wordpress.com/2021/09/10/the-victory-bell/  
-**Supporting source:** https://cycloneletterwinners.org/page/Traditions  
+**Supporting source:** Further primary corroboration required; 2023 institutional archive is currently the definitive location-status record.  
 **Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
 
 There are many ways to announce a college football victory. Some schools use songs. Others celebrate with flags or a gathering in the center of campus. Iowa State has a more old-fashioned sound in its history: a bell whose story stretches back through the everyday life of the university, long before modern scoreboards.
