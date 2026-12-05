@@ -14,7 +14,7 @@ function load(name) {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true }
   }).outputText;
   const mod = { exports: {} };
-  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : id === "./photo-file-validation" ? load("photo-file-validation") : id === "./photo-moderation" ? load("photo-moderation") : id === "./photo-permissions" ? load("photo-permissions") : id === "./photo-image-sanitizer" ? load("photo-image-sanitizer") : require(id);
+  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : id === "./photo-file-validation" ? load("photo-file-validation") : id === "./photo-moderation" ? load("photo-moderation") : id === "./photo-permissions" ? load("photo-permissions") : id === "./photo-image-sanitizer" ? load("photo-image-sanitizer") : id === "./photo-screening-pipeline" ? load("photo-screening-pipeline") : require(id);
   vm.runInThisContext("(function(require,module,exports){" + js + "\n})",
     { filename })(localRequire, mod, mod.exports);
   cache.set(name, mod.exports);
@@ -317,4 +317,78 @@ test("provider readiness never leaks credentials in diagnostic blockers", () => 
     CTG_PHOTO_SPECIALIZED_API_KEY: secret,
   });
   assert.equal(JSON.stringify(r).includes(secret),false);
+});
+
+const privateWorker = load("photo-private-worker");
+test("private worker screens, archives private derivative, and promotes only after approval", async () => {
+  const sharp=require("sharp");
+  const original=await sharp({create:{width:18,height:12,channels:3,background:"#184a50"}}).png().toBuffer();
+  const originalHash=magic.inspectPhotoBytes(original,"image/png").sha256;
+  const photoId="01111111-1111-4111-8111-111111111111";
+  const steps=[],derivativePath=`safe/${photoId}/preview.webp`;
+  let stored;
+  const port={
+    claim:async()=>{steps.push("claim");return true;},
+    readOriginal:async()=>{steps.push("read");return original;},
+    hasMatchingLicense:async(_id,sha)=>{steps.push("license");return sha===originalHash;},
+    writeSafeDerivative:async(_id,bytes)=>{steps.push("write");stored=bytes;return derivativePath;},
+    completeSafe:async(_id,info)=>{steps.push("complete");assert.equal(info.derivativePath,derivativePath);return true;},
+    deleteSafeDerivative:async()=>{steps.push("delete");},
+    quarantine:async()=>{steps.push("quarantine");},
+  };
+  const scanner=checks(steps);
+  scanner.decodeAndSanitize=async (b,m)=>{steps.push("sanitize");return pipeline.trustedImageDecoder(b,m);};
+  const result=await privateWorker.processPrivatePhotoJob(
+    {photoId,originalSha256:originalHash,declaredMime:"image/png"},port,scanner,"test-scanner");
+  assert.equal(result,"screened");
+  assert.ok(Buffer.isBuffer(stored));
+  assert.deepEqual(steps,["claim","read","malware","specialized","sanitize","general","license","write","complete"]);
+});
+test("private worker quarantines and deletes sanitized derivative when promotion fails", async () => {
+  const sharp=require("sharp");
+  const original=await sharp({create:{width:12,height:10,channels:3,background:"blue"}}).png().toBuffer();
+  const photoId="01111111-1111-4111-8111-111111111111";
+  const originalSha256=magic.inspectPhotoBytes(original,"image/png").sha256;
+  const calls=[];
+  const port={
+    claim:async()=>true, readOriginal:async()=>original,
+    hasMatchingLicense:async()=>true,
+    writeSafeDerivative:async()=>`safe/${photoId}/thumb.webp`,
+    completeSafe:async()=>false,
+    deleteSafeDerivative:async()=>{calls.push("delete");},
+    quarantine:async()=>{calls.push("quarantine");},
+  };
+  const deps=checks([]);
+  deps.decodeAndSanitize=pipeline.trustedImageDecoder;
+  const result=await privateWorker.processPrivatePhotoJob(
+    {photoId,originalSha256,declaredMime:"image/png"},port,deps,"trusted-test");
+  assert.equal(result,"quarantined");
+  assert.deepEqual(calls,["delete","quarantine"]);
+});
+test("private worker rejects tampered original fingerprints and missing license", async () => {
+  const sharp=require("sharp");
+  const original=await sharp({create:{width:11,height:9,channels:3,background:"red"}}).png().toBuffer();
+  const photoId="01111111-1111-4111-8111-111111111111";
+  const calls=[];
+  const port={
+    claim:async()=>true,readOriginal:async()=>original,
+    hasMatchingLicense:async()=>{calls.push("license");return false;},
+    writeSafeDerivative:async()=>{calls.push("write");return "bad";},
+    completeSafe:async()=>{calls.push("complete");return true;},
+    deleteSafeDerivative:async()=>{calls.push("delete");},
+    quarantine:async()=>{calls.push("quarantine");},
+  };
+  const deps=checks([]);
+  deps.decodeAndSanitize=pipeline.trustedImageDecoder;
+  const noLicense=await privateWorker.processPrivatePhotoJob(
+    {photoId,originalSha256:magic.inspectPhotoBytes(original,"image/png").sha256,declaredMime:"image/png"},
+    port,deps,"trusted-test");
+  assert.equal(noLicense,"quarantined");
+  assert.deepEqual(calls,["license","quarantine"]);
+  calls.length=0;
+  const tamper=await privateWorker.processPrivatePhotoJob(
+    {photoId,originalSha256:"f".repeat(64),declaredMime:"image/png"},
+    port,deps,"trusted-test");
+  assert.equal(tamper,"quarantined");
+  assert.deepEqual(calls,["quarantine"]);
 });
