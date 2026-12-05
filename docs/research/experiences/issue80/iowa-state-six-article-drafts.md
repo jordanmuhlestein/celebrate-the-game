@@ -116,7 +116,7 @@ If the Victory Bell returns to a public place, Iowa State will have another chap
 
 ---
 
-## #111: Remembering Jack Trice: the plaza and Breaking Barriers (proposed title) (368 words)
+## #111: Jack Trice Plaza and Breaking Barriers — proposed retitle (360 words)
 
 **Current slug:** `jack-trice-legacy-plaza`  
 **Proposed source_name:** Iowa State University memorial records  
@@ -124,19 +124,19 @@ If the Victory Bell returns to a public place, Iowa State will have another chap
 **Supporting source:** https://cyclones.com/news/2023/4/21/athletics-isu-nationwide-elevate-relationship-during-100-year-commemoration-of-jack-trice  
 **Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
 
-Some of the most important places on a college campus ask visitors to do something different from cheering. They ask us to remember. At Iowa State, memorials honoring Jack Trice invite students, alumni and football fans to think about a young athlete whose name came to stand for courage, loss and the responsibility to tell history accurately.
+A memorial can change the way someone sees a football stadium. At Iowa State, the places honoring Jack Trice ask visitors to remember a student whose life was short but whose story continues to shape the university.
 
-Trice was Iowa State's first Black athlete. He died in 1923 from injuries sustained during a football game against Minnesota. Decades later, students and supporters pressed for his legacy to receive a place of honor in the university's public landscape. Jack Trice Stadium was dedicated under his name in 1997, and the story has continued to inspire art, education and commemoration.
+Trice came to Ames in 1922 and became Iowa State's first Black athlete, competing in football and track. He studied animal husbandry and hoped to use his education to help Black farmers. In October 1923, he suffered severe injuries during a football game against Minnesota and died two days later. For decades, students and alumni worked to ensure that the university remembered his name and what his life represented.
 
-The current Experience title “Jack Trice Legacy Plaza” needs some care. Iowa State's own facilities records identify **Jack Trice Plaza**, a memorial site dedicated on Aug. 30, 1997, near the Olsen Building. Separately, the university unveiled **Breaking Barriers**, a major memorial artwork at Albaugh Family Plaza outside the stadium, as part of the lead-up to the hundredth anniversary of Trice's death. Both matter. They should not be blended into one invented place name.
+One result of that effort is Jack Trice Plaza, a memorial site northeast of the Olsen Building. Its plaque records a dedication on Aug. 30, 1997, and describes the relocation of a sculpture that earlier students helped bring to the stadium grounds. That same year, after years of advocacy, Cyclone Stadium became Jack Trice Stadium. The name on the building and the nearby memorial tell related parts of the same story: the university's community wanted Trice remembered by future generations.
 
-The newer work is especially moving because it makes the idea of following another person's footsteps something visitors can physically contemplate. But any article about this public art must distinguish the artwork's title and location from the earlier plaza and statue. Details of where a family should walk should come from the most current university map.
+A different memorial can be found at Albaugh Family Plaza outside the stadium. There, Iowa State dedicated a work called Breaking Barriers in 2022, ahead of the centennial of Trice's death. The newer artwork and the older Jack Trice Plaza are distinct places, with different names and histories. Visitors can appreciate both without treating them as one landmark.
 
-A visit need not become a solemn lecture to be meaningful. Parents might stop to tell children why the stadium carries Trice's name. Students might recognize the work of earlier classmates who fought to ensure the university remembered him. A visiting fan might discover that the institution's story extends far beyond the familiar names on the football roster.
+If you bring a child to an Iowa State game, these sites offer a chance to talk about why people choose to memorialize someone. The answer is not just that the person played football. It is that a community recognized a life, confronted a difficult part of its history and decided the story should stay visible.
 
-That is one of the gifts of campus memorials. They make room for humility alongside celebration. A game offers excitement for a few hours. A well-told story can stay with a visitor much longer.
+A few moments of reflection can fit naturally into a day of cheering. The crowd, the marching band and the game will still be there. The memorials add something quieter: a reason to look closely, ask questions and remember whose name is on the stadium.
 
-For now, this is a proposed editorial feature, not a final visitor guide: its title and exact focus require founder selection so the two memorial locations are not confused.
+Visitors should confirm current access and campus routes with Iowa State's maps before setting out.
 
 ---
 
