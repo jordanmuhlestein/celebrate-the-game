@@ -36,5 +36,11 @@
       "research/ctg-conference-storytelling-wave3-2026-12-04": false,
       "research/ctg-fbs-independents-storytelling-2026-12-04": false
     }
-  }
+  },
+  "crons": [
+    {
+      "path": "/api/cron/editor-digest",
+      "schedule": "0 16 * * 5"
+    }
+  ]
 }
