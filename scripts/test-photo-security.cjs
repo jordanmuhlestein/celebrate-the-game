@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Node's CommonJS test runner loads isolated TypeScript modules for regression tests. */
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
