@@ -2,6 +2,8 @@
 
 2026-12-05 research checkpoint. Written from primary institutional/athletics sources without accessing or editing production records. **No independent human fact-check, founder editorial approval, merge or deployment has occurred.** Current stories are still short-only. Proposed title corrections and any current operational claims are expressly on hold.
 
+
+**Editorial authorization:** On 2026-12-05 the founder explicitly approved ALL 17 Wave A full article drafts via a consolidated approval and delegated detailed editorial review, rather than individually reviewing the last 14. Publication still requires a separate release decision, and the source audit must clearly preserve any unresolved facts. The approved story text remains unchanged in this status-only update.
 ---
 
 ## #106: Jack Trice Stadium (346 words)
@@ -10,7 +12,7 @@
 **Proposed source_name:** Iowa State Athletics — Jack Trice Stadium 50-year history  
 **Proposed source_url:** https://cyclones.com/sports/2024/5/21/50-years-of-jack-trice-stadium  
 **Supporting source:** https://digitalcollections.lib.iastate.edu/jacktrice/  
-**Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 A stadium can tell you a great deal about a school before the first whistle. At Iowa State, the name above the football field is an invitation to ask a bigger question: Who was Jack Trice, and why did generations of Cyclones work to make sure his story would be remembered?
 
@@ -32,7 +34,7 @@ A visit to Jack Trice Stadium offers all the ordinary pleasures of football: the
 **Proposed source_name:** Iowa State university/athletics institutional history  
 **Proposed source_url:** https://cyclones.com/sports/2015/3/2/GEN_2014010120  
 **Supporting source:** https://cyclones.com/sports/2015/3/2/priority_parking  
-**Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 In Ames, football Saturday begins well before the ball is kicked. Around Jack Trice Stadium, cardinal-and-gold flags appear above parked vehicles, friends unfold chairs and families find one another in the bustle. Iowa State tailgating has the appealing feel of a neighborhood meeting that happens to take place beside a football stadium.
 
@@ -55,7 +57,7 @@ The gatherings outside Jack Trice Stadium are part of the college experience bec
 **Proposed source_name:** Iowa State Athletics — Cyclone Football Gameday Enhancements (Sept. 3, 2026)  
 **Proposed source_url:** https://cyclones.com/news/2026/9/3/cyclone-football-gameday-enhancements-and-information  
 **Supporting historic sources:** https://cyclones.com/news/2009/9/1/1568732 and https://cyclones.com/news/2013/8/29/205754471  
-**Status:** Founder approved title and editorial direction on 2026-12-05. Full story still unapproved for publication; no live changes.
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 Before a football game at Jack Trice Stadium, one of the best moments can happen before the players ever reach the field. Iowa State fans gather to welcome the team as it arrives, and the marching band, Spirit Squad and Cy help turn the approach to the stadium into a celebration. In Iowa State's 2026 game-day information, the gathering is called the Spirit Rally and Cyclone Walk.
 
@@ -77,7 +79,7 @@ Whatever the game brings, the welcome has already accomplished something worthwh
 **Proposed source_name:** Iowa State university/athletics institutional history  
 **Proposed source_url:** https://cyclones.com/news/2011/12/2/205341266?path=general  
 **Supporting source:** https://cyclones.com/sports/2015/3/2/traditions2020  
-**Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 Some basketball buildings are famous for the shape of their roof. Others become famous for the noise underneath it. Iowa State's Hilton Coliseum has a particular distinction: the people in the seats have helped turn its atmosphere into a phrase almost every Cyclone basketball fan knows — Hilton Magic.
 
@@ -101,7 +103,7 @@ Hilton Magic is not a guarantee about what will happen on the scoreboard. It is 
 **Proposed source_name:** Iowa State university/athletics institutional history  
 **Proposed source_url:** https://isuspecialcollections.wordpress.com/2021/09/10/the-victory-bell/  
 **Supporting source:** Further primary corroboration required; 2023 institutional archive is currently the definitive location-status record.  
-**Status:** Founder approved the historical-story direction and clear qualification of current status on 2026-12-05. Full final text, independent human factual review, and publication remain pending; existing slug and title retained.
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 There are many ways to announce a college football victory. Some schools use songs. Others celebrate with flags or a gathering in the center of campus. Iowa State has a more old-fashioned sound in its history: a bell whose story stretches back through the everyday life of the university, long before modern scoreboards.
 
@@ -123,7 +125,7 @@ If the Victory Bell returns to a public place, Iowa State will have another chap
 **Proposed source_name:** Iowa State University memorial records  
 **Proposed source_url:** https://www.fpm.iastate.edu/maps/memorials/marker.asp?id=58-02  
 **Supporting source:** https://cyclones.com/news/2023/4/21/athletics-isu-nationwide-elevate-relationship-during-100-year-commemoration-of-jack-trice  
-**Status:** Founder approved title and two-memorial scope on 2026-12-05, retaining existing slug. Full article text remains pending founder approval, independent human factual review, and separate publication authorization.
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 A memorial can change the way someone sees a football stadium. At Iowa State, the places honoring Jack Trice ask visitors to remember a student whose life was short but whose story continues to shape the university.
 
