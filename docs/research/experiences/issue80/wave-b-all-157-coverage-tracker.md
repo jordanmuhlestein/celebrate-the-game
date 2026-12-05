@@ -2,7 +2,7 @@
 
 **Snapshot:** December 5, 2026; production Supabase read-only. This ledger has *all 157 currently active Experience records without stored source URLs*. No database entries were changed while building this tracker. It intentionally excludes already sourced MUSS (#3) and removed Crown Burger (#4). **Statuses are research-only, not proof of independent human factual review or publication authorization.**
 
-**Current status (final 39 checkpoint):** **133** institutional citation candidates identified and staged; **22** records held for title/factual/current-status/campus-scope decisions; **2** BYU original photo pilots already display multiple code-backed sources despite null database metadata; **0** records remain unaudited. Staging a source URL does not make a record sourced in production.
+**Current status (founder decisions 1–2):** From the original 157 unsourced rows, **134** institution-backed citation candidates are staged (including Rupp Arena), **18** editorial/factual/scope holds remain, **3** off-campus commercial entries are archived and no longer live, **2** BYU pilot articles already display multiple code-backed references, and **0** records remain unaudited. Production currently has **498 active Experiences**, with **154** missing database source URLs (134 candidates + 18 holds + 2 code-cited pilots). Staging is not publication. Staging a source URL does not make a record sourced in production.
 
 ## Coverage by school and Experience
 
@@ -29,7 +29,7 @@
 | 21 | University of Alabama | Rammer Jammer | HOLD_EDITORIAL_OR_SCOPE | — |
 | 22 | University of Alabama | Denny Chimes | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://dennychimes.ua.edu/about/) |
 | 23 | University of Alabama | Iron Bowl | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://parents.sl.ua.edu/posts/resources/2025/campus-lingo/) |
-| 24 | University of Alabama | Dreamland BBQ | HOLD_EDITORIAL_OR_SCOPE | — |
+| 24 | University of Alabama | Dreamland BBQ | ARCHIVED_AROUND_CAMPUS | — |
 | 25 | University of Alabama | Bryant-Denny Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://rolltide.com/sports/2016/6/10/facilities-bryant-denny-html) |
 | 26 | Brigham Young University | LaVell Edwards Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://byucougars.com/lavell-edwards-stadium) |
 | 27 | University of Kansas | Rock Chalk Chant | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://kuathletics.com/sports/2024/4/11/traditions) |
@@ -52,7 +52,7 @@
 | 52 | Arizona State University | Forks Up Tradition | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://alumni.asu.edu/traditions) |
 | 112 | Kansas State University | Bill Snyder Family Stadium | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.kstatesports.com/news/2009/7/20/5583e65be4b06b726e665603_131478115769813575) |
 | 113 | Kansas State University | Wabash Cannonball | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.k-state.edu/about/who-we-are/traditions/) |
-| 114 | Kansas State University | Aggieville Game Day | HOLD_EDITORIAL_OR_SCOPE | — |
+| 114 | Kansas State University | Aggieville Game Day | ARCHIVED_AROUND_CAMPUS | — |
 | 115 | Kansas State University | Wildcat Walk | HOLD_EDITORIAL_OR_SCOPE | — |
 | 116 | Kansas State University | Bramlage Coliseum | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.kstatesports.com/sports/2015/6/19/_131476205118409978?id=211) |
 | 117 | Kansas State University | EMAW Tradition | HOLD_EDITORIAL_OR_SCOPE | — |
@@ -143,7 +143,7 @@
 | 276 | University of Georgia | North Campus & The Arch | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://alumni.uga.edu/pillars-of-the-arch/) |
 | 277 | University of Kentucky | Kroger Field | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://ukathletics.com/facilities/kroger-field/) |
 | 278 | University of Kentucky | Big Blue Madness | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://ukathletics.com/news/2026/09/18/2026-big-blue-madness-tickets-sold-out/) |
-| 279 | University of Kentucky | Kentucky Basketball at Rupp Arena | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://ukathletics.com/facilities/rupp-arena/) |
+| 279 | University of Kentucky | Kentucky Basketball at Rupp Arena | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://ukathletics.com/facilities/rupp-arena/) |
 | 280 | University of Kentucky | Wildcat Walk | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://ukathletics.com/football-gameday-information/) |
 | 281 | University of Kentucky | Kentucky Wildcats Marching Band | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://finearts.uky.edu/ukbands/athletic) |
 | 282 | University of Kentucky | Memorial Hall & Historic Campus | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://libguides.uky.edu/AnnRiceOHanlon/MemorialHall) |
@@ -152,7 +152,7 @@
 | 285 | University of Mississippi (Ole Miss) | Walk of Champions | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemisssports.com/sports/2018/7/20/trads-the-grove-html) |
 | 286 | University of Mississippi (Ole Miss) | The Lyceum | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://web20.olemiss.edu/news/wordpress/um-advisory-committee-history-context-submits-final-report/) |
 | 287 | University of Mississippi (Ole Miss) | Pride of the South Marching Band | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemiss.edu/music/ensembles/band/pride-of-the-south/) |
-| 288 | University of Mississippi (Ole Miss) | Oxford Square Game-Day Experience | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://egrove.olemiss.edu/cof_oxfsq/) |
+| 288 | University of Mississippi (Ole Miss) | Oxford Square Game-Day Experience | ARCHIVED_AROUND_CAMPUS | [Primary evidence](https://egrove.olemiss.edu/cof_oxfsq/) |
 | 289 | University of Missouri | Faurot Field at Memorial Stadium & The Rock M | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://mutigers.com/memorial-stadiumfaurot-field) |
 | 290 | University of Missouri | Tiger Walk | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://mutigers.com/news/2026/08/31/mizzou-athletics-announces-fan-experience-enhancements-operations-updates-for-football-game-days) |
 | 291 | University of Missouri | Homecoming Tradition | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://mizzouweekly.missouri.edu/archive/2011/33-4/homecoming-turns-100-was-mizzous-the-first-/index.php.html) |
@@ -181,6 +181,11 @@
 - **LSU #187 Tailgating**: remove unsupported promise of live bands/performers in tailgating areas, contrary to venue policy.
 - **Mississippi State #191 Cowbell Tradition**: clarify Davis Wade-specific permitted periods and Humphrey Coliseum basketball prohibition.
 - **Texas A&M #199 Corps Step-Off**: avoid permanent claim that cadets march toward or into Kyle Field; distinguish Corps March-In from Aggie Band.
+
+## Founder approvals and release staging
+
+- **Dec. 5, 2026:** Dreamland BBQ #24, Aggieville Game Day #114 and Oxford Square #288 archived and removed from production; full original records retained for Around Campus.
+- **Dec. 5, 2026:** Official university athletic home venues may remain core Experiences even when off campus, such as UK Rupp Arena and UCLA's Rose Bowl. Rupp #279 retained with its existing title and slug and [institutional source candidate](./wave-b-rupp-arena-off-campus-official-venue-source-candidate.json) staged. CU's Pearl Street Stampede is an unresolved separate off-campus university celebration question.
 
 ## Seven additional final-39 exceptions
 
