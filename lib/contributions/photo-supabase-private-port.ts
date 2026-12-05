@@ -1,7 +1,7 @@
 import "server-only";
 
 import { randomBytes } from "node:crypto";
-import { createClient } from "@supabase/supabase-js";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { inspectPhotoBytes } from "./photo-file-validation";
 import { evaluatePhotoProviderReadiness } from "./photo-provider-readiness";
 import type { PrivatePhotoJobPort } from "./photo-private-worker";
@@ -25,7 +25,67 @@ const MIME_EXTENSION = {
   "image/webp": "webp",
 } as const;
 
-type WorkerDb = ReturnType<typeof createClient>;
+
+type PhotoRow = {
+  photo_id: string;
+  submission_id: string | null;
+  object_path: string;
+  reported_mime_type: string;
+  reported_size_bytes: number;
+  screening_state: string;
+  screening_details: Record<string, unknown>;
+};
+type PhotoLicenseRow = {
+  photo_id: string;
+  photo_sha256: string;
+  website_editorial: boolean;
+  consent_attested: boolean;
+};
+type WithdrawalRow = { photo_id: string };
+
+type PhotoWorkerDatabase = {
+  public: {
+    Tables: {
+      ctg_photo_submissions: {
+        Row: PhotoRow;
+        Insert: PhotoRow;
+        Update: Partial<PhotoRow>;
+        Relationships: [];
+      };
+      ctg_photo_license_acceptances: {
+        Row: PhotoLicenseRow;
+        Insert: PhotoLicenseRow;
+        Update: Partial<PhotoLicenseRow>;
+        Relationships: [];
+      };
+      ctg_photo_rights_withdrawals: {
+        Row: WithdrawalRow;
+        Insert: WithdrawalRow;
+        Update: Partial<WithdrawalRow>;
+        Relationships: [];
+      };
+    };
+    Views: Record<string, never>;
+    Functions: {
+      ctg_pilot_promote_scanned_photo: {
+        Args: {
+          p_photo_id: string;
+          p_original_sha256: string;
+          p_derivative_path: string;
+          p_scanner_version: string;
+          p_moderation_model: string;
+          p_scanned_at: string;
+        };
+        Returns: boolean;
+      };
+    };
+    Enums: Record<string, never>;
+    CompositeTypes: Record<string, never>;
+  };
+};
+
+type WorkerDb = SupabaseClient<PhotoWorkerDatabase>;
+
 
 function bindOnePhotoJobPort(db: WorkerDb): PrivatePhotoJobPort {
   // One adapter per job. This prevents sharing a claimed-photo identity
@@ -171,7 +231,7 @@ export function createDevelopmentPrivatePhotoPort(
       !evaluatePhotoProviderReadiness(env).readyForPrivateIntegrationTest) {
     throw new Error("Private photograph worker integration is disabled.");
   }
-  const db = injectedClient ?? createClient(
+  const db = injectedClient ?? createClient<PhotoWorkerDatabase>(
     CONTRIBUTOR_PROJECT_URL, env.CTG_CONTRIBUTE_DB_SECRET_KEY,
     { auth: { persistSession: false, autoRefreshToken: false } },
   );
