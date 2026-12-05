@@ -1,0 +1,193 @@
+{
+  "project": "Celebrate The Game",
+  "issue": 80,
+  "date": "2026-12-05",
+  "branch": "research/issue80-experience-recovery-2026-12-05",
+  "status": "DIRECTION APPROVED; FULL COPY STAGED; NOT PUBLISHED",
+  "founder_approval": "Nine factual corrections and eight history/visitor operations correction directions approved. Complete new article text has not been approved for production release.",
+  "records": [
+    {
+      "experience_id": 8,
+      "expected_old_title": "ROC",
+      "proposed_title": "The ROC: Roar of Cougars",
+      "preserved_existing_slug": "roc",
+      "word_count": 337,
+      "primary_institutional_source": "https://byucougars.com/sports/roc",
+      "expected_original_fingerprint": "cc47b84eef2a4a82941180f85c8bbd10",
+      "category": "history-and-operations"
+    },
+    {
+      "experience_id": 21,
+      "expected_old_title": "Rammer Jammer",
+      "proposed_title": "Rammer Jammer",
+      "preserved_existing_slug": "rammer-jammer",
+      "word_count": 330,
+      "primary_institutional_source": "https://parents.sl.ua.edu/posts/resources/2025/campus-lingo/",
+      "expected_original_fingerprint": "d45de2c9dfab14d68f93caafa0aa6e68",
+      "category": "history-and-operations"
+    },
+    {
+      "experience_id": 32,
+      "expected_old_title": "Jayhawk Walk",
+      "proposed_title": "Hawk Walk",
+      "preserved_existing_slug": "jayhawk-walk",
+      "word_count": 334,
+      "primary_institutional_source": "https://kuathletics.com/news/2023/8/29/kansas-athletics-announces-gameday-enhancements-for-2023-football-season",
+      "expected_original_fingerprint": "3e2c2b2aed4fa991f42b38f8817f3f25",
+      "category": "factual"
+    },
+    {
+      "experience_id": 115,
+      "expected_old_title": "Wildcat Walk",
+      "proposed_title": "Wildcat Walk and Catwalk",
+      "preserved_existing_slug": "kansas-state-wildcat-walk",
+      "word_count": 334,
+      "primary_institutional_source": "https://www.kstatesports.com/news/2026/8/13/k-state-introduces-new-vip-experiences-to-football-ticket-buyers",
+      "expected_original_fingerprint": "39e5bcc836f148f0b58c9858573280b8",
+      "category": "history-and-operations"
+    },
+    {
+      "experience_id": 117,
+      "expected_old_title": "EMAW Tradition",
+      "proposed_title": "EMAW Tradition",
+      "preserved_existing_slug": "kansas-state-emaw-tradition",
+      "word_count": 340,
+      "primary_institutional_source": "https://www.kstatesports.com/sports/2015/6/30/_131476204106602871",
+      "expected_original_fingerprint": "8c545f061e8b51ae67a6968cc9bfad95",
+      "category": "history-and-operations"
+    },
+    {
+      "experience_id": 130,
+      "expected_old_title": "Jones AT&T Stadium",
+      "proposed_title": "Galaxy Stadium",
+      "preserved_existing_slug": "texas-tech-jones-att-stadium",
+      "word_count": 364,
+      "primary_institutional_source": "https://texastech.com/news/2026/7/17/football-texas-tech-secures-landmark-naming-rights-agreement-with-galaxy",
+      "expected_original_fingerprint": "783724a3803fd4cdb0e6250bd92351db",
+      "category": "factual"
+    },
+    {
+      "experience_id": 136,
+      "expected_old_title": "Arizona Stadium & Bear Down Tradition",
+      "proposed_title": "Casino Del Sol Stadium and Bear Down",
+      "preserved_existing_slug": "arizona-arizona-stadium-bear-down",
+      "word_count": 350,
+      "primary_institutional_source": "https://arizonawildcats.com/sports/2026/7/14/Casino-Del-Sol-Stadium",
+      "expected_original_fingerprint": "2cc2a509e493dd982ec1c1761fcba9a2",
+      "category": "factual"
+    },
+    {
+      "experience_id": 138,
+      "expected_old_title": "McKale Center and ZonaZoo",
+      "proposed_title": "McKale Center and ZonaZoo",
+      "preserved_existing_slug": "arizona-mckale-center-zonazoo",
+      "word_count": 342,
+      "primary_institutional_source": "https://arizonawildcats.com/facilities/mckale-center-at-alkeme-arena/11",
+      "expected_original_fingerprint": "cb707c503ce160bfbdbdf46394b6e8df",
+      "category": "factual"
+    },
+    {
+      "experience_id": 177,
+      "expected_old_title": "WVU Coliseum",
+      "proposed_title": "Hope Coliseum",
+      "preserved_existing_slug": "wvu-coliseum",
+      "word_count": 334,
+      "primary_institutional_source": "https://wvusports.com/facilities/hope-coliseum/584",
+      "expected_original_fingerprint": "76f96680c28b26d0ba365314379e7cc5",
+      "category": "factual"
+    },
+    {
+      "experience_id": 187,
+      "expected_old_title": "LSU Tailgating Culture",
+      "proposed_title": "LSU Tailgating Culture",
+      "preserved_existing_slug": "lsu-tailgating-culture",
+      "word_count": 345,
+      "primary_institutional_source": "https://lsusports.net/gameday/tailgating-parking",
+      "expected_original_fingerprint": "b4d7d0e09fa7bf00d431ee2baf974e2c",
+      "category": "history-and-operations"
+    },
+    {
+      "experience_id": 191,
+      "expected_old_title": "Cowbell Tradition",
+      "proposed_title": "Cowbell Tradition",
+      "preserved_existing_slug": "msu-cowbell-tradition",
+      "word_count": 343,
+      "primary_institutional_source": "https://hailstate.com/sports/2017/5/15/football-gameday-a-z",
+      "expected_original_fingerprint": "bbe9351f3ef83a9197daa7f3965fd160",
+      "category": "history-and-operations"
+    },
+    {
+      "experience_id": 199,
+      "expected_old_title": "Corps of Cadets Step-Off",
+      "proposed_title": "Corps of Cadets Step-Off",
+      "preserved_existing_slug": "texas-am-corps-of-cadets-step-off",
+      "word_count": 337,
+      "primary_institutional_source": "https://corps.tamu.edu/event/btho-kentucky/",
+      "expected_original_fingerprint": "8685a79f53181821e9495a57e72e2d14",
+      "category": "history-and-operations"
+    },
+    {
+      "experience_id": 201,
+      "expected_old_title": "Academic Plaza & Bonfire Memorial",
+      "proposed_title": "Academic Plaza and Bonfire Memorial",
+      "preserved_existing_slug": "texas-am-academic-plaza-bonfire-memorial",
+      "word_count": 326,
+      "primary_institutional_source": "https://www.tamu.edu/campus-community/traditions/remembrance/bonfire-memorial.html",
+      "expected_original_fingerprint": "1f2c526f1233839029b70f66fc2f993d",
+      "category": "factual"
+    },
+    {
+      "experience_id": 251,
+      "expected_old_title": "The Swamp (Ben Hill Griffin Stadium)",
+      "proposed_title": "The Swamp (Ben Hill Griffin Stadium)",
+      "preserved_existing_slug": "florida-the-swamp-ben-hill-griffin-stadium",
+      "word_count": 335,
+      "primary_institutional_source": "https://floridagators.com/facilities/detail/1",
+      "expected_original_fingerprint": "f89605ae51b79ca2d4db4f6dae903907",
+      "category": "factual"
+    },
+    {
+      "experience_id": 267,
+      "expected_old_title": "Exactech Arena at the Stephen C. O'Connell Center",
+      "proposed_title": "Tower Hill Arena at the Stephen C. O'Connell Center",
+      "preserved_existing_slug": "florida-exactech-arena-oconnell-center",
+      "word_count": 331,
+      "primary_institutional_source": "https://floridagators.com/news/2026/11/11/tower-hill-insurance-makes-significant-investment-in-gator-athletics-with-naming-rights-to-tower-hill-arena",
+      "expected_original_fingerprint": "e3323504c0362274bde0b3fecc42e7f4",
+      "category": "factual"
+    },
+    {
+      "experience_id": 280,
+      "expected_old_title": "Wildcat Walk",
+      "proposed_title": "Cat Walk",
+      "preserved_existing_slug": "kentucky-wildcat-walk",
+      "word_count": 335,
+      "primary_institutional_source": "https://ukathletics.com/football-gameday-information/",
+      "expected_original_fingerprint": "9e7c01a60087da08513619f3104517f5",
+      "category": "factual"
+    },
+    {
+      "experience_id": 286,
+      "expected_old_title": "The Lyceum",
+      "proposed_title": "The Lyceum",
+      "preserved_existing_slug": "olemiss-the-lyceum",
+      "word_count": 349,
+      "primary_institutional_source": "https://egrove.olemiss.edu/slaveryresearchgroup/",
+      "expected_original_fingerprint": "c20aa514a69c9f56ad5cd799041a0b02",
+      "category": "history-and-operations"
+    }
+  ],
+  "totals": {
+    "records": 17,
+    "word_count": 5766,
+    "retained_slugs": 17,
+    "factual": 9,
+    "historical": 8
+  },
+  "verification": {
+    "live_original_baseline": "9/9 factual + 8/8 historical preflight checks matched, zero mismatches",
+    "direct_institutional_sources_checked": true,
+    "independent_human_fact_audit": false
+  },
+  "publication_gate": "No production writes authorized. Require founder full-copy acceptance plus production release approval; guarded atomic exact row checks, source revalidation, postrelease public QA, preserve media and all URL slugs."
+}
