@@ -1,0 +1,91 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const vm = require("node:vm");
+const ts = require("typescript");
+
+const cache = new Map();
+function load(name) {
+  if (cache.has(name)) return cache.get(name);
+  const filename = path.join(__dirname, "../lib/contributions", name + ".ts");
+  const js = ts.transpileModule(fs.readFileSync(filename, "utf8"), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const mod = { exports: {} };
+  const localRequire = (id) => id === "./photo-safety" ? load("photo-safety") : require(id);
+  vm.runInThisContext("(function(require,module,exports){" + js + "\n})",
+    { filename })(localRequire, mod, mod.exports);
+  cache.set(name, mod.exports);
+  return mod.exports;
+}
+const rights = load("photo-permissions");
+const gate = load("photo-safety");
+const magic = load("photo-file-validation");
+const moderation = load("photo-moderation");
+const consent = () => ({
+  photoId:"01111111-1111-4111-8111-111111111111",
+  permissionVersion: rights.PHOTO_PERMISSION_VERSION,
+  photographerName:"Photographer",creditPreference:"named",
+  photographerCredit:"Photographer",rightsDeclaration:"creator",
+  writtenAuthorizationConfirmed:false,websiteEditorial:true,
+  identifiableChildren:false,identifiablePeople:false,consentAttested:true
+});
+const passing = () => ({
+  verifiedFileSha256:"a".repeat(64),fileDecoded:true,
+  malwareScanPassed:true,aiModerationPassed:true,
+  illegalContentSafeguardsPassed:true,metadataStripped:true,
+  signedReviewDerivativePath:"safe/test/thumb.webp",
+  scannerVersion:"v1",scannedAt:new Date().toISOString()
+});
+
+test("per-image permission cannot silently include marketing use", () => {
+  assert.equal(rights.validatePhotoConsent(consent()).websiteEditorial,true);
+  for (const extra of [{ctgPromotion:false},{socialMedia:true}]) {
+    assert.throws(() => rights.validatePhotoConsent({...consent(),...extra}));
+  }
+  assert.match(rights.PHOTO_PERMISSION_COPY.requiredWebsite,/advertising/);
+});
+test("version, photographer authority and anonymous credits are enforced", () => {
+  assert.throws(() => rights.validatePhotoConsent({...consent(),permissionVersion:"v1"}));
+  assert.throws(() => rights.validatePhotoConsent({...consent(),rightsDeclaration:"authorized_agent"}));
+  assert.throws(() => rights.validatePhotoConsent({...consent(),creditPreference:"anonymous"}));
+  assert.equal(rights.validatePhotoConsent({...consent(),creditPreference:"anonymous",
+    photographerCredit:""}).photographerCredit,"");
+});
+test("license can be sealed only to a full SHA-256 image fingerprint", () => {
+  assert.throws(() => rights.sealPhotoConsent(consent(),"bad",new Date().toISOString()));
+  assert.equal(rights.sealPhotoConsent(consent(),"f".repeat(64),
+    new Date().toISOString()).uploadSha256,"f".repeat(64));
+});
+test("founder previews fail closed on missing or failed safeguards", () => {
+  assert.equal(gate.safeForFounderPreview("awaiting_scan",passing(),true),false);
+  assert.equal(gate.safeForFounderPreview("safe_for_review",passing(),false),false);
+  for (const key of ["fileDecoded","malwareScanPassed","aiModerationPassed",
+    "illegalContentSafeguardsPassed","metadataStripped"]) {
+    assert.equal(gate.safeForFounderPreview("safe_for_review",
+      {...passing(),[key]:false},true),false);
+  }
+  assert.equal(gate.safeForFounderPreview("safe_for_review",passing(),true),true);
+});
+test("file MIME is cross-checked against magic bytes", () => {
+  const png=Buffer.from([137,80,78,71,13,10,26,10,0,0]);
+  assert.equal(magic.inspectPhotoBytes(png,"image/png").mime,"image/png");
+  assert.throws(() => magic.inspectPhotoBytes(png,"image/jpeg"));
+  assert.throws(() => magic.inspectPhotoBytes(Buffer.from("bogus"),"image/png"));
+  assert.throws(() => gate.validatePhotoFileMetadata("image/svg+xml",20));
+});
+test("moderation requires an independent unlawful-content precheck", async () => {
+  await assert.rejects(moderation.moderateScreenedImage(
+    Buffer.from("test"),"image/png",
+    {illegalContentPrecheck:"missing",apiKey:"test"}),/has not cleared/);
+});
+test("moderation provider failures never become clean images", async () => {
+  const previous=globalThis.fetch;
+  try {
+    globalThis.fetch=async()=>({ok:false,status:503});
+    await assert.rejects(moderation.moderateScreenedImage(
+      Buffer.from("test"),"image/png",
+      {illegalContentPrecheck:"cleared",apiKey:"test"}),/unavailable/);
+  } finally {globalThis.fetch=previous;}
+});
