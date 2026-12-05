@@ -9,7 +9,7 @@ All **135** original source-only candidates were compared with the corresponding
 - **124 source-only candidates:** institutionally grounded, with 124/124 fresh read-only production fingerprint matches, staged for a distinct founder-approved guarded metadata release.
 - **11 holds:** existing copy is potentially incomplete, unqualified, misleading for visitors, or needs small editorial repair; no citation-only update prepared for these until content/claim issue resolved.
 - **8 earlier deep-reviewed records** retained with more precise labels.
-- **8 source replacements/refinements** proposed; three URLs were only accessible via authoritative university search-indexed text, and should be checked again before release.
+- **Seven changed source URLs plus one retained official URL with an improved label** were staged; a few URLs could be verified only via authoritative university search-indexed text when direct retrieval failed, so those should be checked again before release.
 - School-specific descriptive source labels have replaced generic “Official Source” placeholders in the proposed release manifests; these labels do not claim to reproduce the exact official webpage headline.
 - **9** season-specific candidate links were flagged for context. None of the staged citations promises that a dated football schedule, VIP route, event date, or visitor opening time is permanent.
 
@@ -29,7 +29,7 @@ All **135** original source-only candidates were compared with the corresponding
 | 194 | Mississippi State University | Dudy Noble Field & Left Field Lounge | Left Field Lounge source is primarily 2027 baseball schedule; CTG visitor tip says to explore Left Field Lounge without acknowledging assigned/private lounge spots. | Distinguish views of lounge from access inside private or ticketed areas and obtain direct facilities reference. |
 | 296 | University of Oklahoma | The Sooner Schooner | Sooner Schooner article identifies pioneer heritage and Land Run symbolism without acknowledging Native nations' history and 1889 displacement. | Research and add succinct respectful historical context before treating narrative as fully sourced. |
 
-## Eight strengthened source references
+## Seven source URL changes
 
 | ID | Experience | Replaced candidate | New university source |
 |---:|---|---|---|
