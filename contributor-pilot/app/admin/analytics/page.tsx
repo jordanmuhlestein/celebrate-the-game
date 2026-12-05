@@ -98,7 +98,7 @@ export default function FounderAnalyticsPage() {
     if (!client) return;
     setStatus("");
     const {error} = await client.auth.signInWithOAuth({
-      provider: "google", options: {redirectTo: window.location.origin + "/admin/analytics"}
+      provider: "google", options: {redirectTo: window.location.origin + "/admin"}
     });
     if (error) setStatus(error.message);
   }
