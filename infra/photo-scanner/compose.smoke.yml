@@ -1,0 +1,47 @@
+name: ctg-photo-malware-smoke
+
+# Manual, isolated ClamAV protocol verification only. Nothing is deployed.
+# The real worker, Supabase credentials, and visitor submissions are NOT mounted.
+services:
+  clamd:
+    image: clamav/clamav:stable
+    init: true
+    network_mode: none
+    restart: "no"
+    environment:
+      # This one-shot protocol test uses bundled definitions; production MUST
+      # enable and monitor freshclam updates with controlled network egress.
+      CLAMAV_NO_FRESHCLAMD: "true"
+    volumes:
+      - clamd_socket:/tmp
+    mem_limit: 4g
+    pids_limit: 256
+    security_opt:
+      - no-new-privileges:true
+
+  probe:
+    image: node:22-alpine
+    init: true
+    network_mode: none
+    restart: "no"
+    depends_on:
+      clamd:
+        condition: service_healthy
+    command: ["node", "/probe/probe-clamav-socket.mjs"]
+    environment:
+      CTG_CLAMD_SOCKET: /clamav/clamd.sock
+    volumes:
+      - clamd_socket:/clamav:ro
+      - ../../scripts/probe-clamav-socket.mjs:/probe/probe-clamav-socket.mjs:ro
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    mem_limit: 256m
+    pids_limit: 32
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  clamd_socket:
