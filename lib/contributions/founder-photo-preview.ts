@@ -2,7 +2,6 @@ import "server-only";
 
 import { timingSafeEqual } from "node:crypto";
 import { contributionDb, requireIntakeConfiguration } from "./intake";
-import { CTG_PHOTO_BUCKET } from "./photo-safety";
 
 export const CTG_SAFE_PHOTO_PREVIEW_BUCKET = "ctg-fan-photo-safe-previews" as const;
 const PHOTO_UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
@@ -81,10 +80,7 @@ export async function founderSafePhotoPreview(
     throw new PhotoPreviewDenied();
   }
 
-  // This method never signs CTG_PHOTO_BUCKET: raw originals must remain private.
-  if (CTG_SAFE_PHOTO_PREVIEW_BUCKET === CTG_PHOTO_BUCKET) {
-    throw new PhotoPreviewDenied();
-  }
+  // Only the literal safe-previews bucket is ever signed; originals remain private.
   const { data: signed, error: signError } = await db.storage
     .from(CTG_SAFE_PHOTO_PREVIEW_BUCKET)
     .createSignedUrl(path, 45);
