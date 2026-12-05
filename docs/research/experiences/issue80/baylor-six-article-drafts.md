@@ -18,7 +18,7 @@ Before the football team takes the field at McLane Stadium, a river of gold gets
 
 Look closely at those jerseys. Each one carries its wearer's expected graduation year and a nickname. Together they turn a new class into something visible: hundreds of individuals, each bringing a different story to Waco, standing shoulder to shoulder for a few remarkable minutes. After the team passes through the tunnel, the students head to their special seating section and help provide the soundtrack for the game.
 
-The Line began in 1970, but it did not originally look or operate exactly as it does today. It was created as a spirit organization for first-year men. Female students initially had a separate organization, the Baylor Sideline; the Line expanded to welcome all first-year students in 1994. In 2017, women who had missed the opportunity to run the Line during those earlier decades were invited back for a special run. Baylor's history is honest about this evolution, and the tradition is richer when we tell the whole story.
+The Line began in 1970, but it did not originally look or operate exactly as it does today. It was created as a spirit organization for first-year men. In 1971, Baylor formed a parallel spirit organization for women, the Baylor Sideline; the Line expanded to welcome all first-year students in 1994. In 2017, women who had missed the opportunity to run the Line during those earlier decades were invited back for a special run. Baylor's history is honest about this evolution, and the tradition is richer when we tell the whole story.
 
 There is another Baylor Line, too: the words of the university's school song, “That Good Old Baylor Line.” The song and the students' gathering are related expressions of belonging, but they are not the same thing. One is heard across generations; the other lets a new generation literally run into the picture.
 
@@ -100,7 +100,7 @@ That is the charm of “Sic 'em, Bears.” It turns a few curled fingers and a f
 **Additional primary source:** https://magazine.web.baylor.edu/news/story/2024/6-highlights-foster-pavilions-inaugural-season  
 **Status:** DRAFT — unapproved and not independently human-audited
 
-A new basketball building has a curious job. It must be ready for tipoff on opening night, yet somehow feel like the kind of place where families have already spent a lifetime cheering together. Baylor's Foster Pavilion began taking on that challenge in January 2024, when the Bears welcomed basketball into their new home along the Brazos River.
+A new basketball building has a curious job. It must be ready for tipoff on opening night, yet somehow feel like the kind of place where families have already spent a lifetime cheering together. Baylor's Paul and Alejandra Foster Pavilion began taking on that challenge in January 2024, when the Bears welcomed basketball into their new home along the Brazos River.
 
 The men's team opened the pavilion on Jan. 2, 2024, against Cornell. The next day, the women's team played its first game in the building against TCU. Those were two distinct inaugural nights, each with its own crowd and memories, and together they marked the start of a shared new chapter for Baylor basketball. For decades the Ferrell Center had been the familiar basketball home. Moving into Foster Pavilion did not erase those earlier afternoons and evenings; it gave the memories somewhere new to grow.
 
