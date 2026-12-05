@@ -6,7 +6,7 @@ Research draft date: 2026-12-05. Current production rows 41–46 each have a sho
 
 ---
 
-## #41 — Baylor Line (343 words)
+## #41 — Baylor Line (346 words)
 
 **Experience slug:** `baylor-line`  
 **Suggested source_name:** The Baylor Line — Student Gameday, Baylor University  
@@ -92,7 +92,7 @@ That is the charm of “Sic 'em, Bears.” It turns a few curled fingers and a f
 
 ---
 
-## #45 — Foster Pavilion (357 words)
+## #45 — Foster Pavilion (360 words)
 
 **Experience slug:** `foster-pavilion`  
 **Suggested source_name:** Foster Pavilion — Baylor Athletics  
