@@ -24,6 +24,14 @@
 | 280 | Wildcat Walk | Cat Walk | `kentucky-wildcat-walk` | 335 | [Primary source](https://ukathletics.com/football-gameday-information/) |
 | 286 | The Lyceum | The Lyceum | `olemiss-the-lyceum` | 349 | [Primary source](https://egrove.olemiss.edu/slaveryresearchgroup/) |
 
+## Latest guarded-release readiness (Dec. 5, 2026)
+
+- All **17/17** original rows matched read-only Supabase before any update, using exact ID, original slug, active state, source-null metadata and content fingerprints. The [full pre-release original-row snapshot](./wave-b-17-before-release-snapshot.json) is committed as a rollback/audit reference.
+- [Atomic 17-article guarded SQL script (NOT EXECUTED)](./wave-b-17-corrections-guarded-release.sql) stages the full new text, revised summaries, Why-it-matters, visitor guidance and canonical source metadata. It aborts if the exact 17 original rows do not match; existing slugs and photo/media fields are not modified.
+- Primary official references for the 17 revised stories were re-opened; the key historical, stadium naming, policy and venue claims checked out. This is AI-assisted source verification, **not independent human factual review**.
+- **Founder approval still needed:** explicit acceptance of the full 17 article texts and authorization to execute the guarded production release. Approval of editorial *directions* is already complete.
+- A different package contains **135** source-only metadata proposals, also read-only verified against current production (135/135), documented in the [normalized source manifest](./wave-b-135-source-only-reconciled-manifest.json) and [citation-quality checkpoint](./wave-b-135-source-only-qa-checkpoint.md). These are NOT part of the 17-story SQL and are not yet fully release-cleared.
+
 ## Full articles and release manifests
 
 - [Nine factual, naming and venue correction articles](./wave-b-nine-factual-corrections-approved-direction-release-candidate.md) — [complete protected nine-row manifest](./wave-b-nine-factual-corrections-staged-manifest.json).
