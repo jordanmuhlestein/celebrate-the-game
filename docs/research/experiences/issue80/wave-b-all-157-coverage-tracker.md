@@ -2,7 +2,7 @@
 
 **Snapshot:** December 5, 2026; production Supabase read-only. This ledger has *all 157 currently active Experience records without stored source URLs*. No database entries were changed while building this tracker. It intentionally excludes already sourced MUSS (#3) and removed Crown Burger (#4). **Statuses are research-only, not proof of independent human factual review or publication authorization.**
 
-**Current status (next-40 checkpoint):** **101** institutional citation candidates identified and staged; **15** records held for title/factual/current-status/campus-scope decisions; **2** BYU original photo pilots already display multiple code-backed sources despite null database metadata; **39** records not yet audited. Staging a source URL does not make a record sourced in production.
+**Current status (final 39 checkpoint):** **133** institutional citation candidates identified and staged; **22** records held for title/factual/current-status/campus-scope decisions; **2** BYU original photo pilots already display multiple code-backed sources despite null database metadata; **0** records remain unaudited. Staging a source URL does not make a record sourced in production.
 
 ## Coverage by school and Experience
 
@@ -126,45 +126,45 @@
 | 198 | Texas A&M University | Kyle Field | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://12thman.com/facilities/kyle-field) |
 | 199 | Texas A&M University | Corps of Cadets Step-Off | HOLD_EDITORIAL_OR_SCOPE | [Source for hold](https://corps.tamu.edu/event/btho-kentucky/) |
 | 200 | Texas A&M University | Aggie Band March-In | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://corps.tamu.edu/fightin-texas-aggie-band/) |
-| 201 | Texas A&M University | Academic Plaza & Bonfire Memorial | NOT_YET_AUDITED | — |
-| 202 | Texas A&M University | Aggie Ring Tradition | NOT_YET_AUDITED | — |
-| 215 | University of Arkansas | Calling the Hogs | NOT_YET_AUDITED | — |
-| 251 | University of Florida | The Swamp (Ben Hill Griffin Stadium) | NOT_YET_AUDITED | — |
-| 252 | University of Florida | Gator Walk | NOT_YET_AUDITED | — |
-| 266 | University of Florida | Florida Traditions | NOT_YET_AUDITED | — |
-| 267 | University of Florida | Exactech Arena at the Stephen C. O'Connell Center | NOT_YET_AUDITED | — |
-| 268 | University of Florida | Century Tower | NOT_YET_AUDITED | — |
-| 270 | University of Florida | Florida Gators Tailgating Culture | NOT_YET_AUDITED | — |
-| 271 | University of Georgia | Sanford Stadium & Between the Hedges | NOT_YET_AUDITED | — |
-| 272 | University of Georgia | Dawg Walk | NOT_YET_AUDITED | — |
-| 273 | University of Georgia | Uga Mascot Tradition | NOT_YET_AUDITED | — |
-| 274 | University of Georgia | Chapel Bell Celebrations | NOT_YET_AUDITED | — |
-| 275 | University of Georgia | Georgia Redcoat Marching Band | NOT_YET_AUDITED | — |
-| 276 | University of Georgia | North Campus & The Arch | NOT_YET_AUDITED | — |
-| 277 | University of Kentucky | Kroger Field | NOT_YET_AUDITED | — |
-| 278 | University of Kentucky | Big Blue Madness | NOT_YET_AUDITED | — |
-| 279 | University of Kentucky | Kentucky Basketball at Rupp Arena | NOT_YET_AUDITED | — |
-| 280 | University of Kentucky | Wildcat Walk | NOT_YET_AUDITED | — |
-| 281 | University of Kentucky | Kentucky Wildcats Marching Band | NOT_YET_AUDITED | — |
-| 282 | University of Kentucky | Memorial Hall & Historic Campus | NOT_YET_AUDITED | — |
-| 283 | University of Mississippi (Ole Miss) | The Grove | NOT_YET_AUDITED | — |
-| 284 | University of Mississippi (Ole Miss) | Vaught-Hemingway Stadium | NOT_YET_AUDITED | — |
-| 285 | University of Mississippi (Ole Miss) | Walk of Champions | NOT_YET_AUDITED | — |
-| 286 | University of Mississippi (Ole Miss) | The Lyceum | NOT_YET_AUDITED | — |
-| 287 | University of Mississippi (Ole Miss) | Pride of the South Marching Band | NOT_YET_AUDITED | — |
-| 288 | University of Mississippi (Ole Miss) | Oxford Square Game-Day Experience | NOT_YET_AUDITED | — |
-| 289 | University of Missouri | Faurot Field at Memorial Stadium & The Rock M | NOT_YET_AUDITED | — |
-| 290 | University of Missouri | Tiger Walk | NOT_YET_AUDITED | — |
-| 291 | University of Missouri | Homecoming Tradition | NOT_YET_AUDITED | — |
-| 292 | University of Missouri | Mizzou Marching Band | NOT_YET_AUDITED | — |
-| 293 | University of Missouri | Jesse Hall & The Columns | NOT_YET_AUDITED | — |
-| 294 | University of Missouri | Mizzou Arena | NOT_YET_AUDITED | — |
-| 295 | University of Oklahoma | Gaylord Family–Oklahoma Memorial Stadium | NOT_YET_AUDITED | — |
-| 296 | University of Oklahoma | The Sooner Schooner | NOT_YET_AUDITED | — |
-| 297 | University of Oklahoma | The Walk of Champions | NOT_YET_AUDITED | — |
-| 298 | University of Oklahoma | The Pride of Oklahoma Marching Band | NOT_YET_AUDITED | — |
-| 299 | University of Oklahoma | Owen Field Pregame Traditions | NOT_YET_AUDITED | — |
-| 300 | University of Oklahoma | Bizzell Memorial Library & South Oval | NOT_YET_AUDITED | — |
+| 201 | Texas A&M University | Academic Plaza & Bonfire Memorial | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://president.tamu.edu/communications/2026/10/presidents-monthly-update-october-2026.html) |
+| 202 | Texas A&M University | Aggie Ring Tradition | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://www.aggienetwork.com/ring/) |
+| 215 | University of Arkansas | Calling the Hogs | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://arkansasrazorbacks.com/traditions/) |
+| 251 | University of Florida | The Swamp (Ben Hill Griffin Stadium) | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://floridagators.com/facilities/detail/1) |
+| 252 | University of Florida | Gator Walk | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://floridagators.com/news/2026/4/8/football-orange-blue-game-presented-by-florida-victorious-what-you-need-to-know) |
+| 266 | University of Florida | Florida Traditions | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://floridagators.com/sports/2015/12/10/_traditions_) |
+| 267 | University of Florida | Exactech Arena at the Stephen C. O'Connell Center | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://floridagators.com/news/2026/11/11/tower-hill-insurance-makes-significant-investment-in-gator-athletics-with-naming-rights-to-tower-hill-arena) |
+| 268 | University of Florida | Century Tower | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://arts.ufl.edu/programs-schools/school-of-music/programs-applying/keyboard/carillon-studio/) |
+| 270 | University of Florida | Florida Gators Tailgating Culture | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://police.ufl.edu/how-do-i/football-game-day-information/) |
+| 271 | University of Georgia | Sanford Stadium & Between the Hedges | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://georgiadogs.com/sports/2023/7/11/facility-SanfordStadium) |
+| 272 | University of Georgia | Dawg Walk | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://georgiadogs.com/sports/2019/7/17/dawg-walk) |
+| 273 | University of Georgia | Uga Mascot Tradition | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://georgiadogs.com/sports/2017/6/16/uga?id=60) |
+| 274 | University of Georgia | Chapel Bell Celebrations | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://digilab.libs.uga.edu/scl/exhibits/show/covered_with_glory/chapel_bell) |
+| 275 | University of Georgia | Georgia Redcoat Marching Band | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://bands.uga.edu/redcoats) |
+| 276 | University of Georgia | North Campus & The Arch | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://alumni.uga.edu/pillars-of-the-arch/) |
+| 277 | University of Kentucky | Kroger Field | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://ukathletics.com/facilities/kroger-field/) |
+| 278 | University of Kentucky | Big Blue Madness | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://ukathletics.com/news/2026/09/18/2026-big-blue-madness-tickets-sold-out/) |
+| 279 | University of Kentucky | Kentucky Basketball at Rupp Arena | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://ukathletics.com/facilities/rupp-arena/) |
+| 280 | University of Kentucky | Wildcat Walk | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://ukathletics.com/football-gameday-information/) |
+| 281 | University of Kentucky | Kentucky Wildcats Marching Band | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://finearts.uky.edu/ukbands/athletic) |
+| 282 | University of Kentucky | Memorial Hall & Historic Campus | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://libguides.uky.edu/AnnRiceOHanlon/MemorialHall) |
+| 283 | University of Mississippi (Ole Miss) | The Grove | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemisssports.com/sports/2018/7/20/trads-the-grove-html) |
+| 284 | University of Mississippi (Ole Miss) | Vaught-Hemingway Stadium | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemisssports.com/news/2026/9/10/football-unveils-2026-gameday-enhancements-adjustments) |
+| 285 | University of Mississippi (Ole Miss) | Walk of Champions | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemisssports.com/sports/2018/7/20/trads-the-grove-html) |
+| 286 | University of Mississippi (Ole Miss) | The Lyceum | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://web20.olemiss.edu/news/wordpress/um-advisory-committee-history-context-submits-final-report/) |
+| 287 | University of Mississippi (Ole Miss) | Pride of the South Marching Band | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://olemiss.edu/music/ensembles/band/pride-of-the-south/) |
+| 288 | University of Mississippi (Ole Miss) | Oxford Square Game-Day Experience | HOLD_EDITORIAL_OR_SCOPE | [Primary evidence](https://egrove.olemiss.edu/cof_oxfsq/) |
+| 289 | University of Missouri | Faurot Field at Memorial Stadium & The Rock M | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://mutigers.com/memorial-stadiumfaurot-field) |
+| 290 | University of Missouri | Tiger Walk | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://mutigers.com/news/2026/08/31/mizzou-athletics-announces-fan-experience-enhancements-operations-updates-for-football-game-days) |
+| 291 | University of Missouri | Homecoming Tradition | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://mizzouweekly.missouri.edu/archive/2011/33-4/homecoming-turns-100-was-mizzous-the-first-/index.php.html) |
+| 292 | University of Missouri | Mizzou Marching Band | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://music.missouri.edu/ensemble/marching-mizzou) |
+| 293 | University of Missouri | Jesse Hall & The Columns | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://showme.missouri.edu/2022/a-century-as-jesse-hall/) |
+| 294 | University of Missouri | Mizzou Arena | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://mutigers.com/news/2026/10/29/athletics-announces-basketball-experience-operations-updates-for-mizzou-arena) |
+| 295 | University of Oklahoma | Gaylord Family–Oklahoma Memorial Stadium | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://soonersports.com/facilities/gaylord-family-oklahoma-memorial-stadium/21) |
+| 296 | University of Oklahoma | The Sooner Schooner | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://soonersports.com/sports/2023/10/24/sooner-traditions) |
+| 297 | University of Oklahoma | The Walk of Champions | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://soonersports.com/news/2025/11/28/football-game-primer-ou-vs-lsu) |
+| 298 | University of Oklahoma | The Pride of Oklahoma Marching Band | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://www.ou.edu/finearts/music/bands/pride) |
+| 299 | University of Oklahoma | Owen Field Pregame Traditions | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://soonersports.com/sports/2023/10/24/sooner-traditions) |
+| 300 | University of Oklahoma | Bizzell Memorial Library & South Oval | STAGED_SOURCE_CANDIDATE | [Primary evidence](https://libraries.ou.edu/visit-study/locations/bizzell-memorial-library) |
 
 ## Priority holds and founder decisions
 
@@ -182,6 +182,16 @@
 - **Mississippi State #191 Cowbell Tradition**: clarify Davis Wade-specific permitted periods and Humphrey Coliseum basketball prohibition.
 - **Texas A&M #199 Corps Step-Off**: avoid permanent claim that cadets march toward or into Kyle Field; distinguish Corps March-In from Aggie Band.
 
+## Seven additional final-39 exceptions
+
+- **Texas A&M #201:** Academic Plaza and Bonfire Memorial are separate sites; geography and remembrance need correction.
+- **Florida #251:** Ben Hill Griffin Stadium's official capacity is 88,548, contradicting current 'over 90,000' wording.
+- **Florida #267:** current **Tower Hill Arena**, within the Stephen C. O'Connell Center, replaces the old Exactech name (November 2026).
+- **Kentucky #279:** Rupp Arena is downtown but serves as official UK men's basketball home; determine campus-first exception for genuine university sports venues.
+- **Kentucky #280:** official team arrival is **Cat Walk**, not published 'Wildcat Walk'.
+- **Ole Miss #286:** Lyceum heritage story should acknowledge construction by enslaved workers, as the institution's research reports.
+- **Ole Miss #288:** Oxford Square is downtown commercial rather than a campus experience; earmark for future Around Campus discovery.
+
 ## Audit package index
 
 - [Utah and Ohio State first 10 source triage](./wave-b-first-10-source-evidence.md); [8 staged source candidates](./wave-b-eight-source-candidates.json).
@@ -189,6 +199,7 @@
 - [Oklahoma State, TCU, Texas Tech — 18 articles](./wave-b-osu-tcu-ttu-18-source-ledger.md); [17 staged sources](./wave-b-osu-tcu-ttu-17-source-candidates.json).
 - [Arizona, UCF, Colorado — 18 articles](./wave-b-arizona-ucf-colorado-18-ledger.md); [15 staged sources](./wave-b-arizona-ucf-colorado-15-candidates.json).
 - [Three priority story rewrite drafts](./wave-b-three-priority-corrections-drafts.md); [Two Arizona venue-name story drafts](./wave-b-arizona-two-venue-rename-drafts.md).
-- [Next 40 (BYU, Houston, WVU, Auburn, LSU, Mississippi State, Texas A&M) source/claim ledger](./wave-b-next40-byu-houston-wvu-auburn-lsu-msu-tamu-ledger.md); [33 newly staged source candidates](./wave-b-next40-33-source-candidates.json); [five correction drafts](./wave-b-next40-five-correction-drafts.md).
+- [Next 40 (BYU, Houston, WVU, Auburn, LSU, Mississippi State, Texas A&M) source/claim ledger](./wave-b-next40-byu-houston-wvu-auburn-lsu-msu-tamu-ledger.md); [33 staged source candidates](./wave-b-next40-33-source-candidates.json); [five correction drafts](./wave-b-next40-five-correction-drafts.md).
+- [Final 39 (TAMU, Arkansas, Florida, Georgia, Kentucky, Ole Miss, Missouri, Oklahoma) evidence ledger](./wave-b-final39-evidence-ledger.md); [32 staged source candidates](./wave-b-final39-32-source-candidates.json).
 
-**Next procedure:** independently check staged links and exact published body claims one final time, prepare small guarded release groups with immutable production fingerprints, secure publication authorization for each group, and keep high-risk holds excluded. Then start 39 currently unexamined records. All article URLs and the richer code-based BYU pilots must remain intact. Local-food and off-campus suggestions should be scoped separately from the campus-first Experience directory.
+**Next procedure:** independently check staged links and exact published body claims one final time, prepare small guarded release groups with immutable production fingerprints, secure publication authorization for each group, and keep high-risk holds excluded. All 157 records have now been assessed. Next consolidate 22 held records for founder approval, finalize claim-level URL checks for 133 source candidates, and release citations in guarded approved batches. All article URLs and the richer code-based BYU pilots must remain intact. Local-food and off-campus suggestions should be scoped separately from the campus-first Experience directory.
