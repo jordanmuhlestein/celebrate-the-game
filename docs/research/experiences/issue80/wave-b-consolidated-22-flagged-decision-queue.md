@@ -28,6 +28,14 @@ All nine full 300–500-word articles (3,051 words total) and corresponding shor
 
 **Status: approved factual direction / drafts staged only.** The full new copy has not received independent human factual review or separate production release authorization. No live data or site code changed. **Eight historical/operational holds await founder direction** (IDs #8, #21, #115, #117, #187, #191, #199, #286). The nine factual stories are ready for a later guarded release after final review.
 
+## Next founder approval: Eight history and visitor-policy qualifications
+
+All remaining decision-requiring Experience articles are #8 BYU ROC, #21 Alabama Rammer Jammer, #115 Kansas State Wildcat Walk, #117 Kansas State EMAW, #187 LSU Tailgating, #191 Mississippi State Cowbells, #199 Texas A&M Corps Step-Off, and #286 Ole Miss Lyceum. Five complete first-pass source-backed draft texts already exist in [earlier three-story corrections](./wave-b-three-priority-corrections-drafts.md) (#21) and [next40 five-story corrections](./wave-b-next40-five-correction-drafts.md) (#8,#187,#191,#199); three remaining (#115,#117,#286) require preparation after editorial direction.
+
+**Updated K-State discovery, December 5, 2026:** K-State Athletics' [August 13, 2026 VIP experiences announcement](https://www.kstatesports.com/news/2026/8/13/k-state-introduces-new-vip-experiences-to-football-ticket-buyers) explicitly promotes **"Catwalk with the Team"**, watching athletes exit the bus and walk to the stadium. Therefore a modern football team-arrival walk **exists**, reversing the earlier concern that there may be no current event. However, the documented historical name **"Wildcat Walk"** originated in 2006 and the exact current public event name/route are **not established as continuously unchanged** by the modern VIP announcement. Correct story should distinguish historical naming from current event without guaranteeing an obsolete schedule. Do not mislabel Kansas State's tradition based on similarly named Kansas or Kentucky events.
+
+**Recommended consolidated editorial direction:** Present BYU's ROC as multisport; describe Alabama Rammer Jammer accurately as an opponent-directed victory chant without endorsing taunts; distinguish K-State's historic Wildcat Walk from the 2026 advertised Catwalk/team arrival; explain EMAW's historic gendered wording thoughtfully; remove prohibited live-band promises from LSU tailgating; specify MSU cowbell permissions by venue/sport; distinguish Corps march-in from its 2026 campus route and Aggie Band role; and tell the Lyceum's enslaved-construction history honestly, respectfully and in age-appropriate language. Maintain all eight existing URLs. No publication until founder approval and separate guarded release checks.
+
 ## Campus-first scope decisions — 5
 
 | ID | School / published Experience | Problem and recommended approach | Primary evidence |
