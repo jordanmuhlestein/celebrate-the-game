@@ -1,0 +1,96 @@
+{
+  "purpose": "Eight well-supported Wave B source metadata proposals, NOT an approval or publication. IDs 3 and 4 are held for copy/source issues.",
+  "date": "2026-12-05",
+  "issue": 80,
+  "source_audit": "docs/research/experiences/issue80/wave-b-first-10-source-evidence.md",
+  "entries": [
+    {
+      "id": 1,
+      "slug": "ute-walk",
+      "title": "Ute Walk",
+      "expected_fingerprint": "aa98d2887b9098cd5a1bd99dc6ca1f9e",
+      "source_name": "University of Utah Athletics — 2025 Ute Walk and The Arrival",
+      "source_url": "https://utahutes.com/news/2025/9/1/general-game-week-fan-guide-presented-by-utah-360-football-season-opener-on-saturday",
+      "confidence": "CONDITIONAL primary-source corroboration; editorial release still requires final claim-level audit",
+      "article_change": "NONE",
+      "release_status": "NOT_PUBLISHED"
+    },
+    {
+      "id": 2,
+      "slug": "block-u",
+      "title": "Block U",
+      "expected_fingerprint": "97a94a60f987832e0efab4dea9beb1a0",
+      "source_name": "University of Utah — History of the Block U",
+      "source_url": "https://attheu.utah.edu/students/at-120-years-old-block-u-is-essential-part-of-university-history/",
+      "confidence": "CONDITIONAL primary-source corroboration; editorial release still requires final claim-level audit",
+      "article_change": "NONE",
+      "release_status": "NOT_PUBLISHED"
+    },
+    {
+      "id": 5,
+      "slug": "holy-war-utah",
+      "title": "Holy War",
+      "expected_fingerprint": "81c0280df82b6a732184abafad454a78",
+      "source_name": "University of Utah — Utah–BYU Rival Right Tradition",
+      "source_url": "https://attheu.utah.edu/events/utah-byu-kicks-off-rival-right-civility/",
+      "confidence": "CONDITIONAL primary-source corroboration; editorial release still requires final claim-level audit",
+      "article_change": "NONE",
+      "release_status": "NOT_PUBLISHED"
+    },
+    {
+      "id": 11,
+      "slug": "script-ohio",
+      "title": "Script Ohio",
+      "expected_fingerprint": "1df7a97628b1c6f94f25c366ee68c248",
+      "source_name": "Ohio State Marching Band — Script Ohio Tradition",
+      "source_url": "https://tbdbitl.osu.edu/marching-band/traditions",
+      "confidence": "CONDITIONAL primary-source corroboration; editorial release still requires final claim-level audit",
+      "article_change": "NONE",
+      "release_status": "NOT_PUBLISHED"
+    },
+    {
+      "id": 12,
+      "slug": "skull-session",
+      "title": "Skull Session",
+      "expected_fingerprint": "5d613c8c413c5f874187114decf7c84d",
+      "source_name": "Ohio State News — Skull Session 2026",
+      "source_url": "https://news.osu.edu/ohio-states-skull-session-livestream-returns-for-2026/",
+      "confidence": "CONDITIONAL primary-source corroboration; editorial release still requires final claim-level audit",
+      "article_change": "NONE",
+      "release_status": "NOT_PUBLISHED"
+    },
+    {
+      "id": 13,
+      "slug": "the-game-ohio-state",
+      "title": "The Game",
+      "expected_fingerprint": "08b53d74d6f8faaee73a1c18f93cad5b",
+      "source_name": "Ohio State Athletics — Ohio State–Michigan Rivalry History",
+      "source_url": "https://ohiostatebuckeyes.com/news/2025/11/25/football-ohio-state-michigan-renew-rivalry-on-saturday",
+      "confidence": "CONDITIONAL primary-source corroboration; editorial release still requires final claim-level audit",
+      "article_change": "NONE",
+      "release_status": "NOT_PUBLISHED"
+    },
+    {
+      "id": 14,
+      "slug": "oval",
+      "title": "The Oval",
+      "expected_fingerprint": "863cda1eae4251a0b2161f4e2802f4db",
+      "source_name": "Ohio State University Libraries — The Oval Walking Tour",
+      "source_url": "https://library.osu.edu/walking-tour/oval",
+      "confidence": "CONDITIONAL primary-source corroboration; editorial release still requires final claim-level audit",
+      "article_change": "NONE",
+      "release_status": "NOT_PUBLISHED"
+    },
+    {
+      "id": 15,
+      "slug": "tbdbitl",
+      "title": "TBDBITL",
+      "expected_fingerprint": "f60856db9d764fbbee755a4c14f796a5",
+      "source_name": "The Ohio State University — Marching Band",
+      "source_url": "https://tbdbitl.osu.edu/marching-band",
+      "confidence": "CONDITIONAL primary-source corroboration; editorial release still requires final claim-level audit",
+      "article_change": "NONE",
+      "release_status": "NOT_PUBLISHED"
+    }
+  ]
+}
