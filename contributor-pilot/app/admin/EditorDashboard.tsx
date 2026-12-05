@@ -22,6 +22,7 @@ export default function EditorDashboard(){
  const [loading,setLoading]=useState(false);
  const [message,setMessage]=useState("");
  const [showChecklist,setShowChecklist]=useState(true);
+ const [queueRefreshedAt,setQueueRefreshedAt]=useState(0);
  const url=process.env.NEXT_PUBLIC_CTG_DEV_SUPABASE_URL;
  const key=process.env.NEXT_PUBLIC_CTG_DEV_SUPABASE_ANON_KEY;
  const client=useMemo(()=>url && key?createClient(url,key,{auth:{detectSessionInUrl:true,flowType:"pkce"}}):null,[url,key]);
@@ -32,6 +33,7 @@ export default function EditorDashboard(){
    const body=await response.json();
    if(!response.ok)throw new Error(body.error||"Unable to load private editorial queue.");
    setItems(body.submissions||[]);
+   setQueueRefreshedAt(Date.now());
    setMessage("");
  },[]);
 
@@ -98,7 +100,7 @@ export default function EditorDashboard(){
  const inInbox=(status:string)=>status==="received"||status==="ready_for_review";
  const pendingCount=items.filter(i=>inInbox(i.status)).length;
  // Transparent, deterministic priorities; no AI decisions or private data sent elsewhere.
- const now=Date.now();
+ const now=queueRefreshedAt;
  const priority=(i:Submission)=>{
    if(!inInbox(i.status))return 4;
    const age=now-Date.parse(i.received_at);
