@@ -14,7 +14,7 @@ function load(name) {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 }
   }).outputText;
   const mod = { exports: {} };
-  const localRequire = (id) => id === "./photo-safety" ? load("photo-safety") : require(id);
+  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : require(id);
   vm.runInThisContext("(function(require,module,exports){" + js + "\n})",
     { filename })(localRequire, mod, mod.exports);
   cache.set(name, mod.exports);
