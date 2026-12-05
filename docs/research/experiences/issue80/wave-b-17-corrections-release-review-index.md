@@ -1,6 +1,6 @@
 # Issue #80 — Seventeen Experience corrections ready for publication review
 
-**December 5, 2026. Status: Staged only, NOT published.** Founder approved correction directions for all nine factual and eight historical/operational articles. Full draft text is prepared and source-checked against official university and athletics pages, but has not been independently human fact-checked or authorized for production release. All 17 original URLs must remain unchanged.
+**December 5, 2026. Status: PUBLISHED and VERIFIED.** Founder expressly authorized publishing all 17 exact corrected articles. The guarded atomic SQL succeeded for precisely 17 rows. All original article URLs were preserved. Source checks were AI-assisted; independent human fact-checking has not been performed.
 
 **17 original revised stories, 5,788 words in total; each is 300–500 words.** Live database baseline preflights: 9/9 factual plus 8/8 historical matched, zero mismatches.
 
@@ -24,7 +24,13 @@
 | 280 | Wildcat Walk | Cat Walk | `kentucky-wildcat-walk` | 335 | [Primary source](https://ukathletics.com/football-gameday-information/) |
 | 286 | The Lyceum | The Lyceum | `olemiss-the-lyceum` | 349 | [Primary source](https://egrove.olemiss.edu/slaveryresearchgroup/) |
 
-## Latest guarded-release readiness (Dec. 5, 2026)
+## Production publication result — December 5, 2026
+
+The [guarded release SQL](./wave-b-17-corrections-guarded-release.sql) was executed under explicit founder publication authorization after a fresh 17/17 preflight and original-row backup. The transaction committed and returned exactly 17 revised records, all with source_name/source_url present, title changes where planned, and unchanged slugs. Postcommit database: **498 active**, **361 sourced**, **137 database-unsourced**, **zero missing full stories**. Twelve corrected public Experience URLs returned HTTP 200 and included their “Sources and background” disclosures. Other five were verified through read-only DB postchecks. No website deployment or PR merge was required.
+
+The remaining **135 citation-only candidates** still require final source-to-claim and label checks before a separate guarded source-only publication. Two BYU photo pilot stories already render multiple citations through code. The published 17 still lack an independent *human* factual audit; do not represent that external review as complete.
+
+## Historical pre-release readiness (completed before release)
 
 - All **17/17** original rows matched read-only Supabase before any update, using exact ID, original slug, active state, source-null metadata and content fingerprints. The [full pre-release original-row snapshot](./wave-b-17-before-release-snapshot.json) is committed as a rollback/audit reference.
 - [Atomic 17-article guarded SQL script (NOT EXECUTED)](./wave-b-17-corrections-guarded-release.sql) stages the full new text, revised summaries, Why-it-matters, visitor guidance and canonical source metadata. It aborts if the exact 17 original rows do not match; existing slugs and photo/media fields are not modified.
