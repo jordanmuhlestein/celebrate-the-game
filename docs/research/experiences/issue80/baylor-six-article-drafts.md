@@ -32,7 +32,7 @@ For a visiting family, the jerseys and tunnel make a memorable scene. For a firs
 **Suggested source_name:** McLane Stadium — Baylor Athletics  
 **Suggested source_url:** https://baylorbears.com/facilities/mclane-stadium/30  
 **Additional primary source:** https://baylorbears.com/news/2024/9/2/football-bears-travel-to-face-no-12-13-utah-on-saturday  
-**Status:** DRAFT — unapproved and not independently human-audited
+**Status:** Founder approved the full article text as written on 2026-12-05. Independent human factual audit, source/link verification and separate production publication approval still pending.
 
 There are college football stadiums tucked into neighborhoods, stadiums perched on hills, and stadiums that seem to rise straight out of a university's memories. Baylor's McLane Stadium has its own kind of setting: a football home beside the Brazos River, with the city of Waco and the campus landscape sharing the view.
 
