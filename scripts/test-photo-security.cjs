@@ -284,3 +284,37 @@ test("specialized classifier fails closed on provider errors and incomplete resu
       validPng,"image/png",childOptions()),/Incomplete/);
   } finally {globalThis.fetch=originalFetch;}
 });
+
+const providerReadiness = load("photo-provider-readiness");
+test("private photo integrations stay blocked with no provider approvals", () => {
+  const result = providerReadiness.evaluatePhotoProviderReadiness({});
+  assert.equal(result.readyForPrivateIntegrationTest,false);
+  assert.ok(result.blockers.length>=6);
+  assert.ok(result.blockers.some(x=>x.includes("child-safety")));
+  assert.ok(result.blockers.some(x=>x.includes("reporting")));
+});
+test("provider readiness requires uploads disabled even when providers are provisioned", () => {
+  const configured = {
+    CTG_PHOTO_UPLOADS_ENABLED:"0",
+    CTG_PHOTO_SPECIALIZED_ACCESS_APPROVED:"1",
+    CTG_PHOTO_SPECIALIZED_API_KEY:"mock-nonsecret-key-not-live",
+    CTG_PHOTO_KNOWN_IMAGE_MATCHING_APPROVED:"1",
+    CTG_PHOTO_MALWARE_WORKER_VERIFIED:"1",
+    CTG_PHOTO_REPORTING_PROCEDURE_APPROVED:"1",
+    CTG_PHOTO_PRIVATE_WORKER_VERIFIED:"1",
+  };
+  const r=providerReadiness.evaluatePhotoProviderReadiness(configured);
+  assert.equal(r.readyForPrivateIntegrationTest,true);
+  const disallowed=providerReadiness.evaluatePhotoProviderReadiness({
+    ...configured,CTG_PHOTO_UPLOADS_ENABLED:"1",
+  });
+  assert.equal(disallowed.readyForPrivateIntegrationTest,false);
+  assert.ok(disallowed.blockers.some(x=>x.includes("disabled")));
+});
+test("provider readiness never leaks credentials in diagnostic blockers", () => {
+  const secret="this-is-a-test-secret-not-real";
+  const r=providerReadiness.evaluatePhotoProviderReadiness({
+    CTG_PHOTO_SPECIALIZED_API_KEY: secret,
+  });
+  assert.equal(JSON.stringify(r).includes(secret),false);
+});
