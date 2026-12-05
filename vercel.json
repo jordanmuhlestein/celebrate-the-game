@@ -34,7 +34,8 @@
       "feature/ctg-conference-story-detail-expansion-2026-12-04": false,
       "research/ctg-conference-storytelling-wave2-2026-12-04": false,
       "research/ctg-conference-storytelling-wave3-2026-12-04": false,
-      "research/ctg-fbs-independents-storytelling-2026-12-04": false
+      "research/ctg-fbs-independents-storytelling-2026-12-04": false,
+      "feature/founder-story-childhood-photos-2026-12-05": false
     }
   },
   "crons": [
