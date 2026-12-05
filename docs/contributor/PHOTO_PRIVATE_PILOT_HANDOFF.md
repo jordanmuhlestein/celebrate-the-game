@@ -47,6 +47,30 @@ Run `docs/contributor/photo-pilot-security-readiness.sql` to check the
 development configuration (13 assertions). This is necessary but not sufficient
 for production readiness.
 
+## Private worker integration (developer-only)
+
+- GitHub draft PR #74 now includes `photo-supabase-private-port.ts` and
+  `photo-private-worker.ts`. These are **not deployed**; no job scheduler, public
+  upload API, or external safety providers are connected.
+- The atomic service-role-only Postgres promotion function is documented in
+  `docs/contributor/photo-worker-private-rpc.sql` and applied **only** to the
+  isolated contributor development database. It was not applied to the CTG
+  school content project. This script must be reconciled into a canonical
+  migration before any other database receives it.
+- The port rejects all construction without founder-confirmed provider readiness,
+  explicit photo upload disablement, dedicated development project URL, secret,
+  and private port enable flag. Environment flags **cannot prove** provider
+  availability and must never be set on an unreviewed deployment.
+- Storage reads use the private quarantine bucket and server-verified original
+  paths; metadata and file signatures are checked before scanners. Sanitized
+  derivative writes use the private safe bucket with `upsert:false`.
+- The database RPC verifies unwithdrawn image-specific license, original SHA,
+  private safe object existence, scan state, age and evidence in a single
+  Postgres transaction. The private worker compensates for failures with preview
+  deletion and quarantine, with stalled-scan maintenance as fallback.
+- Regression tests use generated benign images and mock interfaces; they are
+  **not** equivalent to a real provider or a live end-to-end storage test.
+
 ## Secure founder-preview integration
 
 `lib/contributions/founder-photo-preview.ts` is a server-only helper, NOT a
