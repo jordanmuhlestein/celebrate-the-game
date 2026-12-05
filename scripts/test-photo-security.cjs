@@ -193,3 +193,32 @@ test("sanitized derivative with a false image signature is rejected before AI", 
     validPng,"image/png",deps,"trusted-v1"),/cannot be presented/);
   assert.deepEqual(calls,["malware","specialized","sanitize"]);
 });
+
+test("real image sanitizer creates a decoded, metadata-free WebP preview", async () => {
+  const sharp=require("sharp");
+  const sanitizer=load("photo-image-sanitizer");
+  const original=await sharp({create:{
+    width:110,height:70,channels:3,background:"#184a50"
+  }}).jpeg().toBuffer();
+  const cleaned=await sanitizer.decodeAndSanitizePhoto(original,"image/jpeg");
+  assert.equal(cleaned.previewMime,"image/webp");
+  assert.equal(cleaned.metadataRemoved,true);
+  assert.equal(cleaned.decoded,true);
+  assert.equal(cleaned.width,110);
+  assert.equal(cleaned.height,70);
+  const metadata=await sharp(cleaned.preview).metadata();
+  assert.equal(metadata.exif,undefined);
+  assert.equal(metadata.xmp,undefined);
+  assert.equal(metadata.iptc,undefined);
+  assert.equal(metadata.icc,undefined);
+});
+test("real image sanitizer rejects malformed pixels and mismatched MIME", async () => {
+  const sharp=require("sharp");
+  const sanitizer=load("photo-image-sanitizer");
+  const original=await sharp({create:{
+    width:10,height:10,channels:3,background:"red"
+  }}).png().toBuffer();
+  await assert.rejects(sanitizer.decodeAndSanitizePhoto(original,"image/jpeg"));
+  await assert.rejects(sanitizer.decodeAndSanitizePhoto(
+    Buffer.from([255,216,255,224,0,0,0,0]),"image/jpeg"));
+});
