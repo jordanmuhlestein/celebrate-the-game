@@ -2,7 +2,7 @@
 
 **Snapshot:** December 5, 2026; production Supabase read-only. This ledger has *all 157 currently active Experience records without stored source URLs*. No database entries were changed while building this tracker. It intentionally excludes already sourced MUSS (#3) and removed Crown Burger (#4). **Statuses are research-only, not proof of independent human factual review or publication authorization.**
 
-**Current status (founder decisions 1–2):** From the original 157 unsourced rows, **134** institution-backed citation candidates are staged (including Rupp Arena), **18** editorial/factual/scope holds remain, **3** off-campus commercial entries are archived and no longer live, **2** BYU pilot articles already display multiple code-backed references, and **0** records remain unaudited. Production currently has **498 active Experiences**, with **154** missing database source URLs (134 candidates + 18 holds + 2 code-cited pilots). Staging is not publication. Staging a source URL does not make a record sourced in production.
+**Current status (founder decisions 1–3):** From the original 157 initially unsourced records, **135** institutional citation candidates are staged (including Rupp Arena and Pearl Street Stampede), **17** editorial/factual/current-status holds remain, **3** off-campus commercial entries have been archived, **2** BYU photo pilots already display code-backed sources, and **0** records are unreviewed. Production retains **498 active Experiences**, with **154** missing stored database sources (135 candidates + 17 holds + 2 code-cited). Staging is not publication. Staging a source URL does not make a record sourced in production.
 
 ## Coverage by school and Experience
 
@@ -88,7 +88,7 @@
 | 159 | University of Central Florida | Addition Financial Arena | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://ucfknights.com/facilities/addition-financial-arena) |
 | 161 | University of Colorado | Ralphie Run | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.colorado.edu/alumni/2026/04/15/top-10-cu-boulder-traditions-bring-buffs-together) |
 | 162 | University of Colorado | Folsom Field | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://cubuffs.com/facilities/folsom-field/1) |
-| 163 | University of Colorado | Pearl Street Stampede | HOLD_EDITORIAL_OR_SCOPE | — |
+| 163 | University of Colorado | Pearl Street Stampede | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.colorado.edu/music/ensembles/bands/golden-buffalo-marching-band) |
 | 164 | University of Colorado | Ralphie's Road Pregame Festival | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://cubuffs.com/news/2026/8/13/RalphiesRoad) |
 | 165 | University of Colorado | Golden Buffalo Marching Band | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.colorado.edu/coloradan/2026/11/09/golden-buffalo-marching-band-soundtrack-folsom-field) |
 | 166 | University of Colorado | Old Main & Norlin Quad | STAGED_SOURCE_CANDIDATE | [Primary candidate](https://www.colorado.edu/today/2001/04/11/university-colorado-125th-anniversary-celebration-be-april-20-norlin-quad) |
@@ -186,6 +186,10 @@
 
 - **Dec. 5, 2026:** Dreamland BBQ #24, Aggieville Game Day #114 and Oxford Square #288 archived and removed from production; full original records retained for Around Campus.
 - **Dec. 5, 2026:** Official university athletic home venues may remain core Experiences even when off campus, such as UK Rupp Arena and UCLA's Rose Bowl. Rupp #279 retained with its existing title and slug and [institutional source candidate](./wave-b-rupp-arena-off-campus-official-venue-source-candidate.json) staged. CU's Pearl Street Stampede is an unresolved separate off-campus university celebration question.
+
+## Additional founder decision — downtown university-sponsored tradition
+
+- **Dec. 5, 2026:** Founder approved continuing **official university-sponsored off-campus traditions** as Experiences, beyond strictly off-campus athletic home venues. Colorado **Pearl Street Stampede** #163 remains live, with its [conditional source candidate](./wave-b-colorado-pearl-street-stampede-source-candidate.json) staged. Unlike independently owned shopping/restaurant destinations, this is a university-led school tradition. Verify season-specific branding and schedule before a citation or story update.
 
 ## Seven additional final-39 exceptions
 
