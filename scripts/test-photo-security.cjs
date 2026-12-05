@@ -14,7 +14,7 @@ function load(name) {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 }
   }).outputText;
   const mod = { exports: {} };
-  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : require(id);
+  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : id === "./photo-file-validation" ? load("photo-file-validation") : id === "./photo-moderation" ? load("photo-moderation") : require(id);
   vm.runInThisContext("(function(require,module,exports){" + js + "\n})",
     { filename })(localRequire, mod, mod.exports);
   cache.set(name, mod.exports);
@@ -89,4 +89,39 @@ test("moderation provider failures never become clean images", async () => {
       Buffer.from("test"),"image/png",
       {illegalContentPrecheck:"cleared",apiKey:"test"}),/unavailable/);
   } finally {globalThis.fetch=previous;}
+});
+
+const pipeline = load("photo-screening-pipeline");
+const validPng = Buffer.from([137,80,78,71,13,10,26,10,0,0]);
+const validJpeg = Buffer.from([255,216,255,224,0,0,0,0]);
+function checks(calls, legality="cleared") {
+  return {
+    malwareCheck: async () => { calls.push("malware"); return "clean"; },
+    illegalContentCheck: async () => { calls.push("specialized"); return legality; },
+    decodeAndSanitize: async () => {
+      calls.push("sanitize");
+      return {preview: validJpeg,previewMime:"image/jpeg",decoded:true,
+        metadataRemoved:true,width:1,height:1};
+    },
+    moderate: async () => { calls.push("general"); return {
+      status:"passed",model:"mock-moderation",categories:{},inspectedAt:new Date().toISOString()
+    }; },
+  };
+}
+test("specialized safety check precedes general AI moderation", async () => {
+  const calls=[];
+  const result=await pipeline.screenPhotoCandidate(validPng,"image/png",checks(calls),"trusted-v1");
+  assert.deepEqual(calls,["malware","specialized","sanitize","general"]);
+  assert.equal(result.originalMime,"image/png");
+});
+test("flagged unlawful content never reaches decode or general moderation", async () => {
+  const calls=[];
+  await assert.rejects(pipeline.screenPhotoCandidate(
+    validPng,"image/png",checks(calls,"quarantine"),"trusted-v1"),
+    /cannot be presented/);
+  assert.deepEqual(calls,["malware","specialized"]);
+});
+test("missing actual scanner dependencies always fails closed", async () => {
+  await assert.rejects(pipeline.screenPhotoCandidate(validPng,"image/png",{},"v1"),
+    /cannot be presented/);
 });
