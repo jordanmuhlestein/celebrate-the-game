@@ -4,6 +4,8 @@ Research draft date: 2026-12-05. Current production rows 41–46 each have a sho
 
 **Before publication:** verify each material claim against the primary sources and, when possible, a second independent institutional archive; confirm editorial tone; retain original short descriptions unless separately approved; verify URLs live and check historical renaming; obtain founder approval for all six. A source URL may support several paragraphs, but should not be misrepresented as comprehensive independent research.
 
+
+**Editorial authorization:** On 2026-12-05 the founder explicitly approved ALL 17 Wave A full article drafts via a consolidated approval and delegated detailed editorial review, rather than individually reviewing the last 14. Publication still requires a separate release decision, and the source audit must clearly preserve any unresolved facts. The approved story text remains unchanged in this status-only update.
 ---
 
 ## #41 — Baylor Line (346 words)
@@ -12,7 +14,7 @@ Research draft date: 2026-12-05. Current production rows 41–46 each have a sho
 **Suggested source_name:** The Baylor Line — Student Gameday, Baylor University  
 **Suggested source_url:** https://studentgameday.web.baylor.edu/get-involved/baylor-line  
 **Additional primary source:** https://news.web.baylor.edu/news/story/2020/baylor-university-announces-plans-running-baylor-line  
-**Status:** FOUNDER EDITORIAL APPROVAL recorded on 2026-12-05: approved article text as written. Independent human factual review, source/link checks, and separate publication approval remain outstanding.
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 Before the football team takes the field at McLane Stadium, a river of gold gets there first. Baylor students in matching jerseys hurry across the turf, gather into a tunnel, and give the Bears a welcome that feels less like an introduction than a reunion. It is the Baylor Line, a tradition that tells first-year students they have a place in the story before they have even finished their first semester.
 
@@ -32,7 +34,7 @@ For a visiting family, the jerseys and tunnel make a memorable scene. For a firs
 **Suggested source_name:** McLane Stadium — Baylor Athletics  
 **Suggested source_url:** https://baylorbears.com/facilities/mclane-stadium/30  
 **Additional primary source:** https://baylorbears.com/news/2024/9/2/football-bears-travel-to-face-no-12-13-utah-on-saturday  
-**Status:** Founder approved the full article text as written on 2026-12-05. Independent human factual audit, source/link verification and separate production publication approval still pending.
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 There are college football stadiums tucked into neighborhoods, stadiums perched on hills, and stadiums that seem to rise straight out of a university's memories. Baylor's McLane Stadium has its own kind of setting: a football home beside the Brazos River, with the city of Waco and the campus landscape sharing the view.
 
@@ -54,7 +56,7 @@ A fine stadium is not just a place to count points. It is a gathering place wher
 **Suggested source_name:** Baylor Bear Habitat — Baylor University  
 **Suggested source_url:** https://bearhabitat.web.baylor.edu/  
 **Additional primary source:** https://bearhabitat.web.baylor.edu/news/story/2026/grounds-improvement-projects-habitat-are-underway  
-**Status:** Founder approved corrected title and editorial direction on 2026-12-05; full text still requires review, independent human factual audit, and separate release approval. Keep existing slug to preserve links.
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 A visitor exploring Baylor might reasonably expect to find a bear on a T-shirt, a flag or a football helmet. The surprise comes when the university's mascot tradition turns into an encounter with actual American black bears. At the Bill and Eva Williams Bear Habitat, Baylor's school spirit shares space with animal care, education and the sometimes unpredictable schedule of two very real residents.
 
@@ -76,7 +78,7 @@ Sometimes the best way to celebrate the bears is to give them the care and space
 **Suggested source_name:** Traditions — About Baylor  
 **Suggested source_url:** https://about.web.baylor.edu/traditions  
 **Additional primary source:** https://magazine.web.baylor.edu/news/story/2024/icons-and-traditions  
-**Status:** DRAFT — unapproved and not independently human-audited
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 Every school has a way of making a room feel like home in an instant. At Baylor, one of the quickest is a raised hand, fingers curled into a claw, and a cheerful “Sic 'em, Bears!” It is small enough to fit between two people meeting for the first time and big enough to connect a full arena.
 
@@ -98,7 +100,7 @@ That is the charm of “Sic 'em, Bears.” It turns a few curled fingers and a f
 **Suggested source_name:** Foster Pavilion — Baylor Athletics  
 **Suggested source_url:** https://baylorbears.com/facilities/foster-pavilion/1358  
 **Additional primary source:** https://magazine.web.baylor.edu/news/story/2024/6-highlights-foster-pavilions-inaugural-season  
-**Status:** DRAFT — unapproved and not independently human-audited
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 A new basketball building has a curious job. It must be ready for tipoff on opening night, yet somehow feel like the kind of place where families have already spent a lifetime cheering together. Baylor's Paul and Alejandra Foster Pavilion began taking on that challenge in January 2024, when the Bears welcomed basketball into their new home along the Brazos River.
 
@@ -120,7 +122,7 @@ What is worth remembering is not just the opening date or the seating capacity. 
 **Suggested source_name:** History of Homecoming — Baylor University  
 **Suggested source_url:** https://homecoming.web.baylor.edu/welcome/history-homecoming  
 **Additional primary source:** https://www2.baylor.edu/baylorproud/2025/10/did-baylor-host-the-first-collegiate-homecoming-signs-point-to-yes-2/  
-**Status:** DRAFT — unapproved and not independently human-audited
+**Status:** FOUNDER EDITORIAL APPROVAL for full draft text granted 2026-12-05 (consolidated approval). Prior title/history directions remain binding. Independent factual/source verification and separate production release authorization remain outstanding.
 
 Imagine receiving a postcard from your old university asking you to come back for a visit. That invitation would be pleasant in any year. In the fall of 1909, when Baylor professors asked graduates to return to campus, it helped begin a tradition that would connect generations of alumni through stories, music, reunions and football.
 
