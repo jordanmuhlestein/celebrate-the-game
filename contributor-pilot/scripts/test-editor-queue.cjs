@@ -53,6 +53,11 @@ test("correction and aged-item labels are explainable",()=>{
   assert.equal(isInbox("ready_for_review"),true);
   assert.equal(isInbox("declined"),false);
 });
+test("age cutoff is inclusive at 14 days",()=>{
+  const edge={id:"boundary",kind:"story",school_name:"Navy",title:"Midshipmen",status:"received",received_at:daysAgo(14)};
+  assert.equal(queuePriorityLabel(edge,NOW),"Older item · prioritize");
+  assert.equal(queuePriorityLabel({...edge,received_at:daysAgo(13)},NOW),"New submission");
+});
 test("sorting does not reorder original authorized queue",()=>{
   const before=ids(fixture);
   filterAndSortQueue(fixture,"all","","newest",NOW);
