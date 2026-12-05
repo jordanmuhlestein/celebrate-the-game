@@ -5,13 +5,11 @@
  * Public photo intake must remain disabled until the storage and moderation
  * workflow passes review.
  */
-export const PHOTO_PERMISSION_VERSION = "ctg-photo-license-v1" as const;
+export const PHOTO_PERMISSION_VERSION = "ctg-photo-license-v2" as const;
 
 export const PHOTO_PERMISSION_COPY = {
   copyright: "You retain copyright in each photograph you submit. You are not transferring ownership to Celebrate The Game.",
-  requiredWebsite: "For this photograph, I grant Celebrate The Game a non-exclusive, royalty-free permission to store, review, edit for size/cropping/accessibility, and display it with appropriate credit on Celebrate The Game's website and related editorial pages. This permission does not authorize merchandise, resale, or unrelated advertising.",
-  optionalSocial: "Separately, I permit Celebrate The Game to share this photograph on its official social media accounts, with photographer credit where the platform permits.",
-  optionalPromotion: "Separately, I permit Celebrate The Game to use this photograph in non-merchandise promotional materials for Celebrate The Game, with appropriate photographer credit.",
+  requiredWebsite: "For this photograph, I grant Celebrate The Game a nonexclusive, worldwide, royalty-free license to privately store, screen, review, reproduce, crop, resize, and display it with my selected photographer credit on Celebrate The Game\'s website and related editorial or educational pages. I keep my copyright. CTG cannot use my photograph for advertising, marketing campaigns, endorsements, merchandise, resale, or sublicensing to third parties. This permission does not include use in promotional social media posts.",
   ownership: "I took this photograph, or I have written authority from its copyright owner to grant the permissions selected for this specific photograph.",
   people: "I understand that permission from the photographer does not replace any needed permission concerning identifiable people, especially children. I will disclose if identifiable children appear.",
   withdrawal: "If you need to report a rights concern or request removal, contact Celebrate The Game. Removal requests will be reviewed promptly; previously distributed copies may not be fully retrievable.",
@@ -26,8 +24,6 @@ export type PhotoConsentInput = {
   rightsDeclaration: "creator" | "authorized_agent";
   writtenAuthorizationConfirmed: boolean;
   websiteEditorial: true;
-  socialMedia: boolean;
-  ctgPromotion: boolean;
   identifiableChildren: boolean;
   identifiablePeople: boolean;
   consentAttested: true;
@@ -62,8 +58,8 @@ export function validatePhotoConsent(value: unknown): PhotoConsentInput {
       (input.rightsDeclaration === "authorized_agent" && input.writtenAuthorizationConfirmed !== true) ||
       typeof input.writtenAuthorizationConfirmed !== "boolean" ||
       input.websiteEditorial !== true ||
-      typeof input.socialMedia !== "boolean" ||
-      typeof input.ctgPromotion !== "boolean" ||
+      Object.prototype.hasOwnProperty.call(input, "socialMedia") ||
+      Object.prototype.hasOwnProperty.call(input, "ctgPromotion") ||
       input.consentAttested !== true) {
     throw new Error("Please complete the permission for this individual photograph.");
   }
@@ -83,8 +79,6 @@ export function validatePhotoConsent(value: unknown): PhotoConsentInput {
     rightsDeclaration: input.rightsDeclaration as "creator" | "authorized_agent",
     writtenAuthorizationConfirmed: input.writtenAuthorizationConfirmed as boolean,
     websiteEditorial: true,
-    socialMedia: input.socialMedia as boolean,
-    ctgPromotion: input.ctgPromotion as boolean,
     identifiableChildren: input.identifiableChildren as boolean,
     identifiablePeople: input.identifiablePeople as boolean,
     consentAttested: true,
