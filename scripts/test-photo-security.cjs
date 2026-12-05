@@ -14,7 +14,7 @@ function load(name) {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true }
   }).outputText;
   const mod = { exports: {} };
-  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : id === "./photo-file-validation" ? load("photo-file-validation") : id === "./photo-moderation" ? load("photo-moderation") : id === "./photo-permissions" ? load("photo-permissions") : require(id);
+  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : id === "./photo-file-validation" ? load("photo-file-validation") : id === "./photo-moderation" ? load("photo-moderation") : id === "./photo-permissions" ? load("photo-permissions") : id === "./photo-image-sanitizer" ? load("photo-image-sanitizer") : require(id);
   vm.runInThisContext("(function(require,module,exports){" + js + "\n})",
     { filename })(localRequire, mod, mod.exports);
   cache.set(name, mod.exports);
