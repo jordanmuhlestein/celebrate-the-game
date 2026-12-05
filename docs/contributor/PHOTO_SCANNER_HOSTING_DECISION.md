@@ -88,3 +88,21 @@ docker compose -f infra/photo-scanner/compose.smoke.yml down -v --remove-orphans
 The actual smoke workflow must pass with the **official container** before
 we claim genuine engine verification. This is still NOT a live production
 worker, deployment, or complete image-screening system.
+
+
+## Verified real-engine smoke-test result (December 5, 2026)
+
+[GitHub Actions run #47489806326](https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/47489806326)
+**completed successfully** on commit `74928dbcdd0ed89a0c239bddcfc4bffd9da27364`.
+The official `clamav/clamav:stable` container started, the isolated
+Node probe returned `PASS` for the generated benign PNG and an
+independent `FOUND` for the harmless EICAR antivirus test signature.
+Docker containers and their volumes were destroyed by the cleanup job;
+the workflow had read-only GitHub permissions and no provider secrets.
+
+This confirms **a genuine ClamAV engine + local socket + synthetic data**
+work together in an ephemeral CI environment. It **does not** verify
+production signature freshness, the deployment of a persistent worker,
+integration with real (approved) child-safety providers, malware
+detection efficacy beyond the EICAR test, or legal handling procedures.
+**Do not enable uploads or mark operational provider-readiness flags.**
