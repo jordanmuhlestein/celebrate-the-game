@@ -76,27 +76,25 @@ Bud Walton Arena reminds us that a memorable basketball home is built twice: onc
 
 ---
 
-## #225: Senior Walk (349 words)
+## #225: Senior Walk (365 words)
 
 **Current slug:** `arkansas-senior-walk`  
-**Suggested source_name:** Arkansas traditions — University/Arkansas Athletics  
-**Suggested source_url:** https://arkansasrazorbacks.com/welcome-student-athletes-2/  
-**Other primary link:** https://arkansasrazorbacks.com/facility/dwrrs/  
+**Suggested source_name:** Senior Walk — University of Arkansas Office of the Registrar  
+**Suggested source_url:** https://registrar.uark.edu/graduation/senior-walk.php  
+**Other primary link:** https://brand.uark.edu/editorial-style-and-usage/editorial-guide.php  
 **Status:** EDITORIAL DRAFT — NO INDEPENDENT HUMAN AUDIT OR FOUNDER APPROVAL
 
-Not every cherished college tradition happens in a stadium. At the University of Arkansas, one of the most moving is literally underfoot. As you walk across campus, you may notice names inscribed into the concrete sidewalks. They are the names of graduates, stretching across generations in a tradition known as Senior Walk.
+At the University of Arkansas, a remarkable piece of school history is written into the ground. Walk across campus and you may pass lines of names set into the sidewalks, a record of students who came to Fayetteville and later carried their education into the world. This is Senior Walk, one of the university's most distinctive traditions.
 
-The idea is wonderfully democratic. A university celebrates famous alumni in many ways, but Senior Walk gives a place to people whose names may never appear on a stadium scoreboard or a classroom building. They may have become teachers, engineers, parents, nurses, artists or people whose greatest work was done far from a public spotlight. Their time at Arkansas is still part of the campus story.
+It started with an idea from the Class of 1905: put the class members' names in the pavement. The Class of 1904 liked the idea enough to add its names, too. In 1930, the university added slabs representing graduating classes back to 1876, so the walk tells an older story than the custom itself. That is an important distinction. The first graduating class and the first class to establish Senior Walk are not the same.
 
-University accounts trace the practice to the early twentieth century, although older descriptions vary about the exact first class and how later classes were added. That is worth acknowledging rather than choosing a convenient anniversary and calling it certain. Whatever the precise starting point, the idea became an enduring ritual: students leave, but their names stay.
+The way the names reach the sidewalk has changed as well. Early classes pressed names into wet concrete by hand. Later, university workers used mechanical methods, and in 1986 they developed the Senior Sand Hog to engrave names in hardened concrete. The university's editorial guide is precise about that distinction: the names were impressed or engraved, not “etched” with acid. Even the vocabulary carries a little campus history.
 
-There is a special pleasure in watching how someone encounters the walk for the first time. A child might stop to sound out a name. An alumnus might search for a class year. Friends can find themselves smiling at the thought that ordinary paths between buildings carry so many lives. The sidewalks give a university the texture of a family album spread across the grounds.
+Senior Walk is expansive, but it is not a complete list of every person who has ever graduated. Some alumni did not participate when payment was required; others have chosen not to be included for privacy or other reasons. The Office of the Registrar explains eligibility, graduation-year placement and how to find a name. It is better to celebrate those who are recorded than to promise that everyone will be there.
 
-The number of names and total length of Senior Walk grow as new classes are honored, so a timeless article should not depend on a fixed total. The university's current visitor material is the right place to confirm accessible routes and any guidance for finding a particular graduation year.
+For visitors, the pleasure is in noticing ordinary lives made visible. A child might find a familiar surname. An alumnus might retrace the walk between classrooms and realize how many other people once made the same journey. The names belong to teachers, neighbors, scientists, artists, athletes and people whose accomplishments are known best to those who love them.
 
-For Arkansas fans visiting from another school, Senior Walk offers a gentle reminder that a university is more than its teams. The same campus that produces athletic traditions also holds generations of study, friendships, setbacks and achievements.
-
-If you have a little time before a game, look down. There may be a more interesting story in the pavement than you expected.
+If you're on campus before a Razorback game, take time to look down. A university's history is not only in a stadium or trophy case. Sometimes it is in the sidewalk, one name at a time.
 
 ---
 
