@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-05",
+  "issue": 80,
+  "founder_policy_approval": "A approved: official university athletic home venues are always eligible Experiences, including Rupp Arena and UCLA's Rose Bowl even when off campus. Unlike independent off-campus restaurants or shopping districts.",
+  "state": "SOURCE_STAGED_ONLY_NOT_PUBLISHED",
+  "record": {
+    "experience_id": 279,
+    "school_id": 55,
+    "experience_name": "Kentucky Basketball at Rupp Arena",
+    "experience_slug": "kentucky-rupp-arena-basketball",
+    "original_fingerprint": "dbe543617b186c8a71f6cbe8b0821b81",
+    "source_name": "University of Kentucky Athletics — Rupp Arena",
+    "source_url": "https://ukathletics.com/facilities/rupp-arena/",
+    "review_note": "UK Athletics identifies Rupp Arena at Central Bank Center as the official home of Kentucky men's basketball. CTG article already identifies downtown Lexington; no copy change required to honor founder campus-first policy exception. Current visitor parking and entry must be verified each season."
+  },
+  "release_requirements": "Final source URL check and guarded publication separately; preserve slug, body, active status; do not fill official_url from archival source automatically."
+}
