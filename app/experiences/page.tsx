@@ -40,6 +40,7 @@ async function getExperiences(): Promise<Experience[]> {
     const { data, error } = await supabase
       .from("experiences")
       .select("experience_slug,experience_name,short_description,schools(SchoolName,SchoolSlug,PrimaryColor,SecondaryColor,SchoolColors)")
+      .eq("active_flag", true)
       .order("experience_name");
     if (error) throw error;
     return (data ?? []).filter((item) => item.experience_slug).map((item) => {
