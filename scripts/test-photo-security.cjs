@@ -239,3 +239,48 @@ test("pipeline uses real sanitizer only after approved preliminary checks", asyn
   assert.equal(result.previewHeight,17);
   assert.equal((await sharp(result.preview).metadata()).exif,undefined);
 });
+
+const childSafety = load("photo-child-safety");
+const childOptions = () => ({ apiKey: "test-not-a-secret", organizationApproved: true });
+test("specialized child-safety model denies requests without organizational approval", async () => {
+  const originalFetch=globalThis.fetch;
+  let calls=0;
+  try {
+    globalThis.fetch=async()=>{calls++;throw Error("Network must never be contacted");};
+    await assert.rejects(childSafety.screenPotentialChildAbuseImage(validPng,"image/png",
+      {apiKey:"test-not-a-secret",organizationApproved:false}),/not configured/);
+    assert.equal(calls,0);
+  } finally {globalThis.fetch=originalFetch;}
+});
+test("specialized classifier blocks positives and accepts only full negative response", async () => {
+  const originalFetch=globalThis.fetch;
+  try {
+    for (const flagged of [false,true]) {
+      globalThis.fetch=async (_url,request)=>{
+        const payload=JSON.parse(request.body);
+        assert.equal(payload.model,"omni-moderation-csam-latest");
+        assert.equal(payload.input.length,1);
+        return {ok:true,json:async()=>({
+          model:"omni-moderation-csam-latest",
+          results:[{ flagged, categories:{"likely-csam":flagged,"likely-csam/gen-ai":false} }]
+        })};
+      };
+      assert.equal(await childSafety.screenPotentialChildAbuseImage(
+        validPng,"image/png",childOptions()),flagged?"quarantine":"cleared");
+    }
+  } finally {globalThis.fetch=originalFetch;}
+});
+test("specialized classifier fails closed on provider errors and incomplete results", async () => {
+  const originalFetch=globalThis.fetch;
+  try {
+    globalThis.fetch=async()=>({ok:false,status:403});
+    await assert.rejects(childSafety.screenPotentialChildAbuseImage(
+      validPng,"image/png",childOptions()),/unavailable/);
+    globalThis.fetch=async()=>({ok:true,json:async()=>({
+      model:"omni-moderation-csam-latest",
+      results:[{flagged:false,categories:{"likely-csam":false}}]
+    })});
+    await assert.rejects(childSafety.screenPotentialChildAbuseImage(
+      validPng,"image/png",childOptions()),/Incomplete/);
+  } finally {globalThis.fetch=originalFetch;}
+});
