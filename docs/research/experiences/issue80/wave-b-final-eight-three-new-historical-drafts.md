@@ -2,11 +2,11 @@
 
 Prepared December 5, 2026, under founder-approved editorial directions. Original 300–500-word draft copy is **staged only**, not an independently human-audited or published update. Official institutional sources are noted, with historical accounts carefully separated from 2026 current practice. Preserve every existing Experience slug and media assignment. Verify any source-specific route/visitor policy again before release.
 
-## #115 — Wildcat Walk and Catwalk (334 words)
+## #115 — Wildcat Walk and Catwalk (356 words)
 
 **Primary official source:** https://www.kstatesports.com/news/2026/8/13/k-state-introduces-new-vip-experiences-to-football-ticket-buyers
 
-**Additional sources:** https://www.kstatesports.com/documents/download/2019/3/12/2008_K_State_Football_Media_Guide.pdf
+**Additional sources:** https://www.kstatesports.com/documents/download/2019/3/12/2008_K_State_Football_Media_Guide.pdf ; https://www.k-state.edu/student-support/studentsupport/campus-safety/index.html
 
 **Editorial state:** Founder approved correction direction; this complete new draft is prepared for the release audit, NOT published.
 
@@ -16,7 +16,7 @@ Older Kansas State Athletics materials call the tradition the Wildcat Walk. That
 
 In August 2026, K-State Athletics advertised a special experience called “Catwalk with the Team.” It offered eligible ticket buyers an opportunity to see players stepping off the team bus and to walk behind the team as fans cheered them toward the stadium. The announcement helps establish that a football team-arrival tradition continues, while also showing that the modern event may be described differently from the older Wildcat Walk.
 
-It is important to distinguish cheering along a public viewing area from buying a special access experience. The university's 2026 Catwalk package was presented as a ticketed add-on with its own eligibility and participation rules. No one should assume that every part of the team's path is open to all visitors. Routes, arrival times and available access can vary by game and season.
+Kansas State also uses the name Wildcat Walk for a campus safety escort service, which is unrelated to the football team's arrival. It is important to distinguish cheering along a public viewing area from buying a special access experience. The university's 2026 Catwalk package was presented as a ticketed add-on with its own eligibility and participation rules. No one should assume that every part of the team's path is open to all visitors. Routes, arrival times and available access can vary by game and season.
 
 What stays familiar is the purpose of the gathering. Students, alumni and families want the players to hear that their school is behind them. A child might see a favorite player up close. A first-time visitor can appreciate the colors and excitement without knowing the whole football roster.
 
