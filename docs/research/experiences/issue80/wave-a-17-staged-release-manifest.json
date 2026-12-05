@@ -1,0 +1,333 @@
+{
+  "notice": "RESEARCH-STAGED RELEASE CANDIDATE ONLY. Publication NOT authorized in this checkpoint. Never write to Supabase or merge automatically.",
+  "issue": "https://github.com/jordanmuhlestein/celebrate-the-game/issues/80",
+  "branch": "research/issue80-experience-recovery-2026-12-05",
+  "generated_date": "2026-12-05",
+  "editorial_approval": "Founder approved all 17 draft texts collectively, without detailed line review, after individually approving Articles 1-2 and direction for four exceptions.",
+  "audit_status": "AI-assisted corroboration and primary URL retrieval done; no independent human fact-check completed; publish only after approved release gate.",
+  "write_safety": "Require active_flag=true, exact id+slug, null full_description/source_url, and expected_fingerprint for each row; abort transaction if affected count is not exactly 17. Preserve existing slugs and official_url null. Do not apply this JSON directly without guarded release validation.",
+  "entries": [
+    {
+      "experience_id": 41,
+      "slug": "baylor-line",
+      "expected_old_title": "Baylor Line",
+      "expected_old_short_description": "Baylor students create one of the most distinctive entrances in college football.",
+      "expected_fingerprint": "264793820252e94eb598df2597998810",
+      "approved_title": "Baylor Line",
+      "approved_short_description": "Baylor students create one of the most distinctive entrances in college football.",
+      "approved_full_description": "Before the football team takes the field at McLane Stadium, a river of gold gets there first. Baylor students in matching jerseys hurry across the turf, gather into a tunnel, and give the Bears a welcome that feels less like an introduction than a reunion. It is the Baylor Line, a tradition that tells first-year students they have a place in the story before they have even finished their first semester.\n\nLook closely at those jerseys. Each one carries its wearer's expected graduation year and a nickname. Together they turn a new class into something visible: hundreds of individuals, each bringing a different story to Waco, standing shoulder to shoulder for a few remarkable minutes. After the team passes through the tunnel, the students head to their special seating section and help provide the soundtrack for the game.\n\nThe Line began in 1970, but it did not originally look or operate exactly as it does today. It was created as a spirit organization for first-year men. In 1971, Baylor formed a parallel spirit organization for women, the Baylor Sideline; the Line expanded to welcome all first-year students in 1994. In 2017, women who had missed the opportunity to run the Line during those earlier decades were invited back for a special run. Baylor's history is honest about this evolution, and the tradition is richer when we tell the whole story.\n\nThere is another Baylor Line, too: the words of the university's school song, “That Good Old Baylor Line.” The song and the students' gathering are related expressions of belonging, but they are not the same thing. One is heard across generations; the other lets a new generation literally run into the picture.\n\nFor a visiting family, the jerseys and tunnel make a memorable scene. For a first-year student, they can mean something more enduring. The first home game is not just a chance to watch Baylor football. It is a chance to feel that the university has made room for you. And there are few better ways to celebrate a game than welcoming someone into it.",
+      "source_name": "Baylor University — The Baylor Line",
+      "source_url": "https://studentgameday.web.baylor.edu/get-involved/baylor-line",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://news.web.baylor.edu/news/story/2020/baylor-university-announces-plans-running-baylor-line"
+      ],
+      "story_word_count": 346,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 42,
+      "slug": "mclane-stadium",
+      "expected_old_title": "McLane Stadium",
+      "expected_old_short_description": "A scenic riverside stadium that showcases Baylor football and Baylor traditions.",
+      "expected_fingerprint": "5fb949c098c5ce2baec020723fe1dff9",
+      "approved_title": "McLane Stadium",
+      "approved_short_description": "A scenic riverside stadium that showcases Baylor football and Baylor traditions.",
+      "approved_full_description": "There are college football stadiums tucked into neighborhoods, stadiums perched on hills, and stadiums that seem to rise straight out of a university's memories. Baylor's McLane Stadium has its own kind of setting: a football home beside the Brazos River, with the city of Waco and the campus landscape sharing the view.\n\nThe stadium opened on Aug. 31, 2014, ushering in a new chapter for a program that had spent the previous 64 seasons at Floyd Casey Stadium. Baylor's first game in the new building was against SMU. The Bears won, but the result is only a small part of what the day represented: generations of fans were learning the paths, sounds and gathering places of a new home.\n\nLook for the grassy berm near the end of the field, the wide views across the stadium, and especially the Baylor Line. Before home football games, first-year students in gold jerseys run onto the field and form a tunnel for the team. The building may be new compared with many historic college stadiums, but it already carries a tradition that began decades before its first kickoff.\n\nPart of the pleasure of visiting a stadium is noticing the small habits that regulars hardly think about anymore. Where do friends meet before entering? Which stretch of the concourse offers the best view? What sound lets you know the team is nearly ready? At McLane, the riverbank setting makes the trip to the game part of the memory, not simply the distance between the parking space and the seat.\n\nBaylor's official athletics pages contain the current seating, accessibility, entry and parking rules. Those details can change with construction and the season, so a visitor should check the university's latest information before setting out. What does not change quite so quickly is the feeling of approaching a familiar place with people who love it.\n\nA fine stadium is not just a place to count points. It is a gathering place where a school becomes a community for an afternoon, and where even someone wearing another team's colors can learn why a particular patch of riverfront means so much to Baylor fans.",
+      "source_name": "Baylor Athletics — McLane Stadium",
+      "source_url": "https://baylorbears.com/facilities/mclane-stadium/30",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://baylorbears.com/news/2024/9/2/football-bears-travel-to-face-no-12-13-utah-on-saturday"
+      ],
+      "story_word_count": 356,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 43,
+      "slug": "judge-baylor-bear-habitat",
+      "expected_old_title": "Judge Baylor Bear Habitat",
+      "expected_old_short_description": "Home to Baylor's live bear mascots and one of the most popular campus attractions.",
+      "expected_fingerprint": "8c45ff9badead7cbd14e8f78299b732a",
+      "approved_title": "Bill and Eva Williams Bear Habitat",
+      "approved_short_description": "Explore Baylor's live bear mascot tradition and its commitment to bear care, education and conservation.",
+      "approved_full_description": "A visitor exploring Baylor might reasonably expect to find a bear on a T-shirt, a flag or a football helmet. The surprise comes when the university's mascot tradition turns into an encounter with actual American black bears. At the Bill and Eva Williams Bear Habitat, Baylor's school spirit shares space with animal care, education and the sometimes unpredictable schedule of two very real residents.\n\nBaylor's living-bear tradition reaches back to 1917. The habitat is now home to Judge Indy and Judge Belle, two American black bears who joined the Baylor family in 2023. Their names carry the university's affectionate “Judge” title, but the home itself is called the Bill and Eva Williams Bear Habitat. That distinction matters: it is a place dedicated to the bears and their welfare, not a building named “Judge Baylor.”\n\nFor students and families, the habitat offers a different pace from a stadium crowd. It invites curiosity: What does a black bear need to flourish? How do trained caregivers balance the university's long-standing traditions with modern animal-care standards? How can a live mascot teach visitors to appreciate wildlife rather than simply cheer for a logo? Baylor describes stewardship, education and conservation as central commitments of the habitat.\n\nThe bears also have their own priorities, which do not always match a visitor's itinerary. Baylor began a grounds-improvement project in 2026 and explained that Indy and Belle would spend some periods at an off-campus care center while work progressed. Weather, maintenance and the bears' needs may affect whether they can be seen. Anyone hoping for a visit should check the habitat's latest official updates, not assume that an advertised opening hour guarantees a bear appearance.\n\nThere is a generous lesson in that uncertainty. We can be enthusiastic about Baylor's traditions while respecting the living creatures at the center of this one. A campus mascot can inspire a roar in the stadium. Two actual bears invite something quieter: patience, care and wonder.\n\nSometimes the best way to celebrate the bears is to give them the care and space they need. That's a tradition worth cheering for, too.",
+      "source_name": "Baylor University — Bear Habitat",
+      "source_url": "https://bearhabitat.web.baylor.edu/",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://bearhabitat.web.baylor.edu/news/story/2026/grounds-improvement-projects-habitat-are-underway"
+      ],
+      "story_word_count": 348,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 44,
+      "slug": "sic-em-bears",
+      "expected_old_title": "Sic 'Em Bears Tradition",
+      "expected_old_short_description": "A signature Baylor cheer that unites fans across all sports.",
+      "expected_fingerprint": "1cc4b56cbfaa50ea5a9a45310190f014",
+      "approved_title": "Sic 'Em Bears Tradition",
+      "approved_short_description": "A signature Baylor cheer that unites fans across all sports.",
+      "approved_full_description": "Every school has a way of making a room feel like home in an instant. At Baylor, one of the quickest is a raised hand, fingers curled into a claw, and a cheerful “Sic 'em, Bears!” It is small enough to fit between two people meeting for the first time and big enough to connect a full arena.\n\nThe gesture has a history, and its beginnings were not quite the overnight success that its popularity today might suggest. Baylor's yell leaders introduced both the Bear Claw hand signal and the “Sic 'em, Bears” yell in 1960. They hoped to give fans a distinctive way to show their school spirit. Students and faculty were not immediately united in their enthusiasm, and the two traditions were used only intermittently in their early years.\n\nThen came a new period of Baylor football under head coach Grant Teaff, beginning in 1972. Baylor's official history credits that era with helping the cheer and hand signal become familiar symbols of pride. By the middle of the 1970s they were firmly rooted in campus culture. Today the Bear Claw is not confined to the final minute of a close game or the noise of a football Saturday. It appears when students gather, when alumni find one another far from Waco, and when the school song reaches its familiar conclusion.\n\nThe pleasure of a simple gesture is that it asks very little of the person making it. You do not need a perfect singing voice, a large sign or any knowledge of the playbook. You simply raise a hand, make the claw, and join in. Children can learn it in seconds. Alumni may find that their hands remember it even when the names of old classes and professors take a moment to return.\n\nOf course, a visiting fan is under no obligation to change allegiances. The fun is in understanding what the sign means to the people around you. It represents a community's shared vocabulary, formed gradually and handed down one student at a time.\n\nThat is the charm of “Sic 'em, Bears.” It turns a few curled fingers and a few words into a welcome that travels well beyond Baylor's campus.",
+      "source_name": "Baylor University — Traditions",
+      "source_url": "https://about.web.baylor.edu/traditions",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://magazine.web.baylor.edu/news/story/2024/icons-and-traditions"
+      ],
+      "story_word_count": 364,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 45,
+      "slug": "foster-pavilion",
+      "expected_old_title": "Foster Pavilion",
+      "expected_old_short_description": "The modern home of Baylor basketball and one of the newest gathering places on campus.",
+      "expected_fingerprint": "d1d30bada19c67c268bf0d1e3042ab35",
+      "approved_title": "Foster Pavilion",
+      "approved_short_description": "The modern home of Baylor basketball and one of the newest gathering places on campus.",
+      "approved_full_description": "A new basketball building has a curious job. It must be ready for tipoff on opening night, yet somehow feel like the kind of place where families have already spent a lifetime cheering together. Baylor's Paul and Alejandra Foster Pavilion began taking on that challenge in January 2024, when the Bears welcomed basketball into their new home along the Brazos River.\n\nThe men's team opened the pavilion on Jan. 2, 2024, against Cornell. The next day, the women's team played its first game in the building against TCU. Those were two distinct inaugural nights, each with its own crowd and memories, and together they marked the start of a shared new chapter for Baylor basketball. For decades the Ferrell Center had been the familiar basketball home. Moving into Foster Pavilion did not erase those earlier afternoons and evenings; it gave the memories somewhere new to grow.\n\nThe building, named for Paul and Alejandra Foster, seats about 7,500 for basketball. It was designed to bring the audience close to the action and to give a home-court crowd an unmistakable presence. But a building becomes a place through people, not architectural drawings. Students find their favorite section. Families learn which entrance works best. Fans discover that a familiar cheer sounds a little different under a new roof.\n\nThe pavilion's riverfront setting also ties basketball to a wider Baylor landscape. A visitor can experience the campus, the city and the game as parts of one outing rather than separate destinations. When players emerge and the crowd rises, it is easy to see why a new arena can quickly become a treasured place.\n\nA practical note for anyone planning a visit: tickets, entrances, permitted items and schedules can change. Baylor Athletics publishes current game-day instructions, and those should always take precedence over a timeless description like this one.\n\nWhat is worth remembering is not just the opening date or the seating capacity. It is the beginning of a thousand small rituals: the walk to the seats, the familiar face across the aisle, the excited child asking whether the noise can get any louder. At a place like Foster Pavilion, the answer is often yes.",
+      "source_name": "Baylor Athletics — Foster Pavilion",
+      "source_url": "https://baylorbears.com/facilities/foster-pavilion/1358",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://magazine.web.baylor.edu/news/story/2024/6-highlights-foster-pavilions-inaugural-season"
+      ],
+      "story_word_count": 360,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 46,
+      "slug": "baylor-homecoming",
+      "expected_old_title": "Baylor Homecoming",
+      "expected_old_short_description": "A long-standing Baylor celebration that brings generations together.",
+      "expected_fingerprint": "c131d83bee094ab783b726d6402da59f",
+      "approved_title": "Baylor Homecoming",
+      "approved_short_description": "A long-standing Baylor celebration that brings generations together.",
+      "approved_full_description": "Imagine receiving a postcard from your old university asking you to come back for a visit. That invitation would be pleasant in any year. In the fall of 1909, when Baylor professors asked graduates to return to campus, it helped begin a tradition that would connect generations of alumni through stories, music, reunions and football.\n\nThe organizers were wonderfully specific about their intentions. The invitation promised a chance to renew friendships and recover the Baylor spirit, and it reassured recipients that the gathering was not a fundraising appeal. Homecoming began on Nov. 24, 1909, with a band concert and reception. The celebration also featured reunions, a parade and a football game against Baylor's then-neighboring rival TCU. Baylor won that game 6–3, but the enduring idea had less to do with the score than with the people who came home.\n\nWas Baylor's 1909 gathering the very first collegiate homecoming? Historians have debated how to define that claim. Baylor has strong evidence for an early, recognizable football-centered homecoming, and university historians have made a careful case for its priority. Other institutions held their own alumni events and early homecomings, however. The most accurate story celebrates what Baylor did in 1909 without pretending that every possible historical definition has been settled.\n\nThe tradition also did not proceed as one unbroken annual series from the start. Celebrations were held intermittently for decades before becoming the regular reunion that later generations recognize. That makes the continuity of the idea, rather than an uninterrupted calendar, the heart of the story.\n\nBaylor Homecoming today has a way of making different eras share the same sidewalk. Students experiencing their first big fall weekend meet graduates who remember another stadium, another band arrangement, or a campus building that has since changed names. Parents bring children. Friends compare memories. Somewhere in the crowd, someone realizes that the best part of returning is discovering that there are still people who remember the same little things.\n\nThe beauty of Homecoming is that it gives a school a way to say two things at once: We remember you, and there is still room for you here. The game is part of the celebration. The reunion is what keeps bringing people back.",
+      "source_name": "Baylor University — Homecoming History",
+      "source_url": "https://homecoming.web.baylor.edu/welcome/history-homecoming",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://www2.baylor.edu/baylorproud/2025/10/did-baylor-host-the-first-collegiate-homecoming-signs-point-to-yes-2/"
+      ],
+      "story_word_count": 368,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 106,
+      "slug": "jack-trice-stadium",
+      "expected_old_title": "Jack Trice Stadium",
+      "expected_old_short_description": "One of the most unique venues in college football and the center of Cyclone game-day culture.",
+      "expected_fingerprint": "58e3c92afe8ba91b8ac3317662c903ae",
+      "approved_title": "Jack Trice Stadium",
+      "approved_short_description": "One of the most unique venues in college football and the center of Cyclone game-day culture.",
+      "approved_full_description": "A stadium can tell you a great deal about a school before the first whistle. At Iowa State, the name above the football field is an invitation to ask a bigger question: Who was Jack Trice, and why did generations of Cyclones work to make sure his story would be remembered?\n\nThe stadium opened in 1975 under a different name, Cyclone Stadium. It would not be dedicated as Jack Trice Stadium until 1997, following years of advocacy from students and alumni. Trice was Iowa State's first Black athlete. He died in 1923 after suffering injuries in a football game against Minnesota. His story belongs to the history of athletics, but also to the history of who had opportunities to participate and whose contributions were remembered.\n\nThat gives the name a weight beyond a typical commemorative sign. Fans approaching the stadium today pass through a setting shaped by students who insisted that Trice's memory deserved a prominent place. The university has continued to honor him through educational programs, public artwork and commemorations, including events marking the hundredth anniversary of his death.\n\nOf course, the stadium is also a place for the everyday joys of college football. On a home Saturday, cardinal and gold appear in every direction. Families arrive together, friends look for one another, and the sound of the crowd builds as kickoff approaches. Those gatherings matter because the stadium is not a museum sealed away from the present. It is a living place, where every season adds new memories to a much older story.\n\nVisitors can learn more by seeking out Iowa State's institutional accounts of Trice and the memorials near the stadium. Current parking, accessibility and gate arrangements belong to the university's latest game-day guide; they can change from year to year.\n\nA visit to Jack Trice Stadium offers all the ordinary pleasures of football: the anticipation, the cheers, the walk back to the car with a story to tell. It also offers something rarer. Every time fans say the stadium's name, they help keep one young man's life and legacy in the conversation.",
+      "source_name": "Iowa State Athletics — Jack Trice Stadium History",
+      "source_url": "https://cyclones.com/sports/2024/5/21/50-years-of-jack-trice-stadium",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://digitalcollections.lib.iastate.edu/jacktrice/"
+      ],
+      "story_word_count": 346,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 107,
+      "slug": "cyclone-tailgating",
+      "expected_old_title": "Cyclone Tailgating",
+      "expected_old_short_description": "Ames transforms into a sea of cardinal and gold hours before kickoff.",
+      "expected_fingerprint": "fd95d2d3e793b2f14ab19c10619080fa",
+      "approved_title": "Cyclone Tailgating",
+      "approved_short_description": "Ames transforms into a sea of cardinal and gold hours before kickoff.",
+      "approved_full_description": "In Ames, football Saturday begins well before the ball is kicked. Around Jack Trice Stadium, cardinal-and-gold flags appear above parked vehicles, friends unfold chairs and families find one another in the bustle. Iowa State tailgating has the appealing feel of a neighborhood meeting that happens to take place beside a football stadium.\n\nThe university's own game-day policies give this scene a distinctive geography. Donor parking lots, public grass lots and the RV Village create different ways to gather near Jack Trice Stadium. Some fans arrive with elaborate arrangements, while others bring little more than a cooler, a couple of chairs and the happy expectation of seeing people they know. Even a modest tailgate becomes a tradition when it is repeated with good company.\n\nTailgating also depends on cooperation. Iowa State Athletics asks fans to keep emergency lanes open, respect the space associated with their parking permits and leave room for people to travel safely through the lots. Grills, canopies and other equipment have specific rules. These are not interruptions to the fun: they are part of what allows a large gathering of people to feel welcoming rather than overwhelming.\n\nThe university makes another distinction that visitors should know. Some free parking is available farther from the stadium, including central-campus and Research Park areas, but its published policy prohibits tailgating at those free locations. Being able to park near Iowa State is not the same as being permitted to set up a tailgate there. For current parking arrangements and permitted activities, follow the latest Cyclones Athletics guide rather than a saved map from a previous season.\n\nThe best part is not necessarily what is being cooked or who brought the largest television. It may be a conversation about a memorable professor, a child's first football game or a late-autumn afternoon in Ames that someone has been telling stories about for years.\n\nThe gatherings outside Jack Trice Stadium are part of the college experience because they give supporters room to make their own memories. The stadium holds the contest, but the hours before it help turn a game into a day worth sharing.",
+      "source_name": "Iowa State Athletics — Football Gameday Policies",
+      "source_url": "https://cyclones.com/sports/2015/3/2/GEN_2014010120",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://cyclones.com/sports/2015/3/2/priority_parking"
+      ],
+      "story_word_count": 351,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 108,
+      "slug": "spirit-walk",
+      "expected_old_title": "Spirit Walk",
+      "expected_old_short_description": "Fans gather to cheer on the Cyclones as they arrive at Jack Trice Stadium.",
+      "expected_fingerprint": "95b1a2cf8394d6d543c8bddc4c121f3c",
+      "approved_title": "Cyclone Walk and Spirit Rally",
+      "approved_short_description": "Fans gather to cheer on the Cyclones as they arrive at Jack Trice Stadium.",
+      "approved_full_description": "Before a football game at Jack Trice Stadium, one of the best moments can happen before the players ever reach the field. Iowa State fans gather to welcome the team as it arrives, and the marching band, Spirit Squad and Cy help turn the approach to the stadium into a celebration. In Iowa State's 2026 game-day information, the gathering is called the Spirit Rally and Cyclone Walk.\n\nThe idea is as simple as it is generous. The players are headed to prepare for a game. Supporters come to say hello, offer encouragement and create the kind of sound that tells a team it has a community behind it. A student may wave to someone they have followed all season. A child may discover that a player is a person who can smile back, not just a distant figure on a screen.\n\nThis welcome has older roots. Iowa State Athletics published information about a Cyclone Spirit Walk in 2009 and 2013, describing fans, marching band members and spirit squads gathering along the team's pregame route. Those older accounts used the name Spirit Walk and detailed routes that changed over time. The 2026 announcement uses Cyclone Walk and Spirit Rally. Together they document a long-running approach to welcoming the team, though the sources do not establish an exact date when the terminology changed or prove that every part of the event remained identical.\n\nThe school's 2026 announcement located the gathering on the north side of Jack Trice Stadium. That is evidence for a specific season and game, not a permanent promise about every future Saturday. Game-day schedules, arrival routes and event locations can shift. Visitors hoping to attend should consult the latest Cyclones Athletics information before making a plan.\n\nEven without memorizing a time or a route, it is easy to understand what makes the walk special. Fans of every age get to participate in a small tradition of support, and newcomers can see how much care a campus community brings to its teams.\n\nWhatever the game brings, the welcome has already accomplished something worthwhile. It has given the Cyclones a reminder that they're playing for people who are glad to see them.",
+      "source_name": "Iowa State Athletics — 2026 Gameday Information",
+      "source_url": "https://cyclones.com/news/2026/9/3/cyclone-football-gameday-enhancements-and-information",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://cyclones.com/news/2009/9/1/1568732",
+        "https://cyclones.com/news/2013/8/29/205754471"
+      ],
+      "story_word_count": 361,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 109,
+      "slug": "hilton-coliseum",
+      "expected_old_title": "Hilton Coliseum",
+      "expected_old_short_description": "Experience the legendary atmosphere known as Hilton Magic.",
+      "expected_fingerprint": "d4dfe53de6b8435ceef650a15ae2a779",
+      "approved_title": "Hilton Coliseum",
+      "approved_short_description": "Experience the legendary atmosphere known as Hilton Magic.",
+      "approved_full_description": "Some basketball buildings are famous for the shape of their roof. Others become famous for the noise underneath it. Iowa State's Hilton Coliseum has a particular distinction: the people in the seats have helped turn its atmosphere into a phrase almost every Cyclone basketball fan knows — Hilton Magic.\n\nThe arena opened on Dec. 2, 1971. Iowa State's men welcomed Arizona and won the first game in their new home. Over the years, the building developed an identity that had less to do with its first score than with the crowds who returned, season after season, and made the place unmistakably their own.\n\nThe name “Hilton Magic” did not arrive with the original blueprints. Iowa State's Letterwinners Club traces the phrase to sportswriter Buck Turnbull, who used it following a dramatic home victory over highly ranked Missouri in February 1989. The expression caught on because it gave words to something supporters already felt: Hilton could be a difficult, exhilarating place to play when the crowd truly became part of the event.\n\nThe magic, of course, is not a supernatural force. It is a colorful way to describe students making noise, families leaning forward, players responding to the energy and a building whose history grows richer every season. The term is fun precisely because everyone understands that the fans still have to show up and the teams still have to play.\n\nA visitor who has never attended a game at Hilton might notice the anticipation building well before the opening tip. The court feels like the center of a shared gathering, and the people around it carry their own stories: a first college game, a memorable winter evening, or a parent introducing a child to Cyclone basketball.\n\nIt is easy to get caught up in the language of home-court advantage and forget the more generous idea behind it. A packed arena is a place where a school recognizes itself, where strangers find a reason to cheer together, and where even a visitor can admire the care people have for their team.\n\nHilton Magic is not a guarantee about what will happen on the scoreboard. It is a promise that the crowd will do its part to make the evening worth remembering.",
+      "source_name": "Iowa State Athletics — Hilton Coliseum History",
+      "source_url": "https://cyclones.com/news/2011/12/2/205341266?path=general",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://cyclones.com/sports/2015/3/2/traditions2020"
+      ],
+      "story_word_count": 370,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 110,
+      "slug": "iowa-state-victory-bell",
+      "expected_old_title": "Victory Bell",
+      "expected_old_short_description": "Celebrate Cyclone victories with one of Iowa State's most enduring traditions.",
+      "expected_fingerprint": "3b041b060ba67064e75bde01e76aa544",
+      "approved_title": "Iowa State Victory Bell",
+      "approved_short_description": "Discover the historic Iowa State Victory Bell, its football celebrations, and its uncertain present-day location.",
+      "approved_full_description": "There are many ways to announce a college football victory. Some schools use songs. Others celebrate with flags or a gathering in the center of campus. Iowa State has a more old-fashioned sound in its history: a bell whose story stretches back through the everyday life of the university, long before modern scoreboards.\n\nUniversity archives trace campus bells from a time when their job was to organize the school day. A bell could call students to meals, class, study or rest. As campus buildings and routines changed, the sound of a bell took on new meanings. At Iowa State, an old campus bell eventually became associated with football celebrations, and the ringing of the Victory Bell grew into a treasured part of Cyclone lore.\n\nThe tradition was not always located in one place. Iowa State's Special Collections recounts moves from earlier campus sites and describes a decision in 1975 to bring the bell near the new football stadium. The object became a way to connect a modern athletic event with the university's much older history. Its sound suggested that the whole campus, not just the stadium, had something to celebrate.\n\nHistorical accounts from the Letterwinners Club describe the bell being rung after Cyclone football victories in Ames. But there is an important present-day qualification. The university archives reported that the Victory Bell was put into storage during stadium-area construction in 2019 and, as of an October 2023 update, had not yet been assigned a new location. That means we should not tell a visitor to find the bell or expect to hear it ring after a 2026 game without fresher evidence.\n\nIn a way, that uncertainty is part of responsible storytelling. We can celebrate the history of a tradition without pretending that every detail remains exactly as it was in an old photograph. A school can treasure an object and still change how or where it is cared for.\n\nIf the Victory Bell returns to a public place, Iowa State will have another chapter to tell. Until current arrangements are verified, the best reason to remember it is the story it already holds: generations of students finding a way to let a shared moment ring across campus.",
+      "source_name": "Iowa State University Special Collections — The Victory Bell",
+      "source_url": "https://isuspecialcollections.wordpress.com/2021/09/10/the-victory-bell/",
+      "official_url": null,
+      "supporting_research_urls": [],
+      "story_word_count": 367,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 111,
+      "slug": "jack-trice-legacy-plaza",
+      "expected_old_title": "Jack Trice Legacy Plaza",
+      "expected_old_short_description": "Learn the inspiring story behind the stadium's namesake.",
+      "expected_fingerprint": "797ba3bffc0205a41c2cff05e4e135dd",
+      "approved_title": "Jack Trice Plaza and Breaking Barriers",
+      "approved_short_description": "Learn the inspiring story behind the stadium's namesake.",
+      "approved_full_description": "A memorial can change the way someone sees a football stadium. At Iowa State, the places honoring Jack Trice ask visitors to remember a student whose life was short but whose story continues to shape the university.\n\nTrice came to Ames in 1922 and became Iowa State's first Black athlete, competing in football and track. He studied animal husbandry and hoped to use his education to help Black farmers. In October 1923, he suffered severe injuries during a football game against Minnesota and died two days later. For decades, students and alumni worked to ensure that the university remembered his name and what his life represented.\n\nOne result of that effort is Jack Trice Plaza, a memorial site northeast of the Olsen Building. Its plaque records a dedication on Aug. 30, 1997, and describes the relocation of a sculpture that earlier students helped bring to the stadium grounds. That same year, after years of advocacy, Cyclone Stadium became Jack Trice Stadium. The name on the building and the nearby memorial tell related parts of the same story: the university's community wanted Trice remembered by future generations.\n\nA different memorial can be found at Albaugh Family Plaza outside the stadium. There, Iowa State dedicated a work called Breaking Barriers in 2022, ahead of the centennial of Trice's death. The newer artwork and the older Jack Trice Plaza are distinct places, with different names and histories. Visitors can appreciate both without treating them as one landmark.\n\nIf you bring a child to an Iowa State game, these sites offer a chance to talk about why people choose to memorialize someone. The answer is not just that the person played football. It is that a community recognized a life, confronted a difficult part of its history and decided the story should stay visible.\n\nA few moments of reflection can fit naturally into a day of cheering. The crowd, the marching band and the game will still be there. The memorials add something quieter: a reason to look closely, ask questions and remember whose name is on the stadium.\n\nVisitors should confirm current access and campus routes with Iowa State's maps before setting out.",
+      "source_name": "Iowa State University — Jack Trice Plaza Memorial",
+      "source_url": "https://www.fpm.iastate.edu/maps/memorials/marker.asp?id=58-02",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://cyclones.com/news/2023/4/21/athletics-isu-nationwide-elevate-relationship-during-100-year-commemoration-of-jack-trice"
+      ],
+      "story_word_count": 360,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 222,
+      "slug": "arkansas-donald-w-reynolds-razorback-stadium",
+      "expected_old_title": "Donald W. Reynolds Razorback Stadium",
+      "expected_old_short_description": "The centerpiece of Arkansas football combines SEC passion with scenic Ozark surroundings.",
+      "expected_fingerprint": "feea6e8016b4582e0f02e21f8a43c986",
+      "approved_title": "Donald W. Reynolds Razorback Stadium",
+      "approved_short_description": "The centerpiece of Arkansas football combines SEC passion with scenic Ozark surroundings.",
+      "approved_full_description": "In Fayetteville, a football Saturday has a way of gathering an entire university into one place. The bands, the voices, the familiar red shirts and the people looking for old friends all converge around Donald W. Reynolds Razorback Stadium. It is a place where Arkansas fans have been making memories for generations, even though the building has changed considerably along the way.\n\nThe Razorbacks began playing in the stadium in 1938. The structure that greeted those early crowds was not the same one visitors encounter now. Expansions and renovations added seats, improved concourses and reshaped the stadium for new generations. Major work completed before the 2001 season transformed much of the building, and another substantial project in 2018 reconstructed parts of the north end zone and surrounding football facilities.\n\nThat history is part of what makes a longtime college venue interesting. One family remembers an entrance that no longer looks the same. Another remembers the first visit with a grandparent. A student seeing the stadium for the first time inherits both sets of memories, even if they cannot yet name the people who made them.\n\nThere are pieces of history tucked into the building as well. Arkansas Athletics describes concourse areas honoring championships, outstanding players and bowl appearances. Those exhibits give someone arriving early an invitation to learn more about the university's athletic past. The point is not merely to list results; it is to recognize people and moments that supporters have cared about.\n\nThe surrounding campus and Fayetteville setting are part of the appeal. Fans heading toward the gates can hear the buildup of the day long before they settle into a seat. Inside, the call-and-response of a Razorback crowd makes it clear why families return.\n\nA good visitor checks the current Arkansas Athletics game-day guide for accessibility, entry rules and parking, because none of those should be frozen in an article about history. What can be described more confidently is the feeling that the stadium has a memory bigger than any single season.\n\nThat is what Donald W. Reynolds Razorback Stadium offers: a place for old stories to meet new ones, all under a sea of cardinal and white.",
+      "source_name": "Arkansas Athletics — Donald W. Reynolds Razorback Stadium",
+      "source_url": "https://arkansasrazorbacks.com/facility/dwrrs/",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://arkansasrazorbacks.com/donald-w-reynolds-razorback-stadium/"
+      ],
+      "story_word_count": 361,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 223,
+      "slug": "arkansas-hog-walk",
+      "expected_old_title": "Hog Walk",
+      "expected_old_short_description": "Fans welcome the football team before every home game in a signature Razorback tradition.",
+      "expected_fingerprint": "ef37323b9f2b1d4d6b534a1f6133d811",
+      "approved_title": "Hog Walk",
+      "approved_short_description": "Fans welcome Arkansas football players during the Hog Walk, a signature Razorback game-day tradition.",
+      "approved_full_description": "Before the Razorbacks take the field, there is another arrival worth watching. Fans gather near the stadium to greet the football team on its way in, turning an ordinary walk from the bus into a little parade of shared anticipation. At Arkansas, that welcome is the Hog Walk.\n\nThe idea is beautifully simple. The players are headed to work. The supporters are headed to the game. For a few minutes their paths cross, and everyone has a chance to say something encouraging. You can imagine a young fan carefully watching for a favorite jersey, a parent helping a child see over the crowd, and alumni grinning at the memory of doing the same thing years before.\n\nArkansas Athletics includes the Hog Walk among its official football game-day traditions. In 2026, the program places the team arrival near HogTown and Maple Street, the pregame gathering area with music, food and other activities. The band and spirit groups help make the surroundings feel festive long before the stadium gates become the center of attention.\n\nThe precise timing is not something to memorize from a historical article. Official Arkansas game-day pages have described slightly different arrival intervals and routes across seasons, and even across event-specific instructions. The best approach for a visitor is to check the athletics department's current game page, leave time for crowds, and enjoy the walk if it is scheduled for that day.\n\nThere is a second reason that the Hog Walk is worth remembering. It gives everyone a way to take part before the game becomes a contest. Not everyone has tickets near the field. Not everyone knows the intricacies of football strategy. But nearly anyone can offer a friendly cheer as a group of students passes.\n\nThose moments often become part of a family's lasting memories: the unexpected wave, the marching-band sound drifting toward the street, or the sense that a whole community has come out to say hello.\n\nThe Hog Walk is not a prediction of what comes next. It is a welcome. Whatever the scoreboard eventually says, the people lining the route have already helped make a good Arkansas Saturday.",
+      "source_name": "Arkansas Athletics — 2026 Football Gameday Information",
+      "source_url": "https://arkansasrazorbacks.com/whats-new-at-razorback-stadium-in-2026/",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://arkansasrazorbacks.com/gameday-experience/"
+      ],
+      "story_word_count": 354,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 224,
+      "slug": "arkansas-bud-walton-arena",
+      "expected_old_title": "Bud Walton Arena",
+      "expected_old_short_description": "One of the SEC's premier basketball venues provides a loud and passionate atmosphere.",
+      "expected_fingerprint": "8293a5ca6a1955f8be41545ec5361b3a",
+      "approved_title": "Bud Walton Arena",
+      "approved_short_description": "One of the SEC's premier basketball venues provides a loud and passionate atmosphere.",
+      "approved_full_description": "You can learn a great deal about college basketball by watching a crowd before the ball is even tipped. At Arkansas, Bud Walton Arena gives the Razorback community a place to gather close to the court, grow louder together and add another evening to the school's long basketball story.\n\nThe arena opened in November 1993, but its beginnings are really a story about a university imagining what came next. Arkansas had entered the Southeastern Conference earlier in the decade, and its basketball teams were playing in Barnhill Arena. According to Arkansas Athletics' own history, donor Bud Walton asked athletic director Frank Broyles what the program needed. A larger basketball home became the answer, and Walton helped make the new building possible.\n\nThe first men's season in Bud Walton Arena was memorable. Arkansas went unbeaten at home during that inaugural campaign, and the Razorbacks went on to win the national championship in 1994. The title belongs to the people who earned it, of course, but those early months gave fans a powerful set of memories to attach to the new building.\n\nSince then, the arena has become more than a list of games. It is a place where students find their voices, families pass down a favorite cheer, and visitors begin to understand why basketball occupies such a cherished place in Fayetteville. A home game can feel like a gathering of neighbors that happens to have a hardwood court at the center.\n\nEven the name offers a small lesson about university communities. An arena can come from a generous gift, but it becomes beloved through all the people who spend time there. No donor can manufacture the feeling of watching a grandchild see a packed basketball crowd for the first time, or the comfort of recognizing someone two rows over.\n\nThe university provides current tickets, seating and accessibility instructions; those details should be checked whenever a visitor plans an outing. The story of the building is more durable.\n\nBud Walton Arena reminds us that a memorable basketball home is built twice: once with concrete and steel, and again through the thousands of shared evenings that follow.",
+      "source_name": "Arkansas Athletics — Bud Walton Arena",
+      "source_url": "https://arkansasrazorbacks.com/facility/bud-walton-arena/",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://arkansasrazorbacks.com/sport/m-baskbl/mens-basketball-quick-facts/"
+      ],
+      "story_word_count": 355,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 225,
+      "slug": "arkansas-senior-walk",
+      "expected_old_title": "Senior Walk",
+      "expected_old_short_description": "Thousands of student names etched into campus sidewalks tell the story of Arkansas history.",
+      "expected_fingerprint": "a1c3ee640e7ac8140a18da62ccb49aa6",
+      "approved_title": "Senior Walk",
+      "approved_short_description": "Names impressed and engraved into campus sidewalks tell generations of Arkansas stories.",
+      "approved_full_description": "At the University of Arkansas, a remarkable piece of school history is written into the ground. Walk across campus and you may pass lines of names set into the sidewalks, a record of students who came to Fayetteville and later carried their education into the world. This is Senior Walk, one of the university's most distinctive traditions.\n\nIt started with an idea from the Class of 1905: put the class members' names in the pavement. The Class of 1904 liked the idea enough to add its names, too. In 1930, the university added slabs representing graduating classes back to 1876, so the walk tells an older story than the custom itself. That is an important distinction. The first graduating class and the first class to establish Senior Walk are not the same.\n\nThe way the names reach the sidewalk has changed as well. Early classes pressed names into wet concrete by hand. Later, university workers used mechanical methods, and in 1986 they developed the Senior Sand Hog to engrave names in hardened concrete. The university's editorial guide is precise about that distinction: the names were impressed or engraved, not “etched” with acid. Even the vocabulary carries a little campus history.\n\nSenior Walk is expansive, but it is not a complete list of every person who has ever graduated. Some alumni did not participate when payment was required; others have chosen not to be included for privacy or other reasons. The Office of the Registrar explains eligibility, graduation-year placement and how to find a name. It is better to celebrate those who are recorded than to promise that everyone will be there.\n\nFor visitors, the pleasure is in noticing ordinary lives made visible. A child might find a familiar surname. An alumnus might retrace the walk between classrooms and realize how many other people once made the same journey. The names belong to teachers, neighbors, scientists, artists, athletes and people whose accomplishments are known best to those who love them.\n\nIf you're on campus before a Razorback game, take time to look down. A university's history is not only in a stadium or trophy case. Sometimes it is in the sidewalk, one name at a time.",
+      "source_name": "University of Arkansas — Senior Walk",
+      "source_url": "https://registrar.uark.edu/graduation/senior-walk.php",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://brand.uark.edu/editorial-style-and-usage/editorial-guide.php"
+      ],
+      "story_word_count": 365,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "experience_id": 226,
+      "slug": "arkansas-razorback-marching-band",
+      "expected_old_title": "Razorback Marching Band",
+      "expected_old_short_description": "The Razorback Marching Band provides the soundtrack for Arkansas traditions and game-day atmosphere.",
+      "expected_fingerprint": "cc5282108b2430185011173bceca98e9",
+      "approved_title": "Razorback Marching Band",
+      "approved_short_description": "The Razorback Marching Band provides the soundtrack for Arkansas traditions and game-day atmosphere.",
+      "approved_full_description": "A college football game has a soundtrack, and at Arkansas much of it is supplied by students carrying brass, woodwinds, drums and flags. The Razorback Marching Band helps turn a stadium full of individual spectators into a crowd that knows when to rise, when to sing and when to find the beat together.\n\nThe band is much more than background music between plays. University of Arkansas Bands describes its role in pregame performances, Friday-night pep rallies in the outdoor Greek Theatre and the traditional formation of the Big A on the football field. The group also connects generations of musicians: former members return to perform in an alumni band during Homecoming.\n\nThat combination is one of the nicest features of a college marching program. The musicians are students balancing practice, classes, friendships and exams. Their work is also part of the memory that alumni carry for decades. A tune that was familiar to one class can suddenly make another class feel at home years later.\n\nThere is a great deal happening in a marching-band performance that a visitor may not notice at first. Players must listen to one another while moving, maintain their formation and keep an eye on the people around them. Percussion supplies a pulse, brass adds brilliant color, and the whole group makes a field feel like a stage. It is teamwork you can hear.\n\nFor families, the band can be the part of a football Saturday that everyone enjoys together. One person watches the drumline, another follows the formations and somebody else recognizes a familiar tune before anyone has said its name. None of that requires knowing the rules of the game.\n\nPerformance times, parade routes and event schedules change, so guests should look to the university's current game-day information for when and where to see the band. A story about its place in Arkansas tradition should not pretend that one particular timetable lasts forever.\n\nThe Razorback Marching Band does something quietly important: it gives a large crowd a shared voice. Whether the Hogs win or lose, the musicians have helped make the day unmistakably Arkansas. And long after the final whistle, those sounds have a way of staying with you.",
+      "source_name": "University of Arkansas Bands — Razorback Marching Band",
+      "source_url": "https://bands.uark.edu/about/rmb/",
+      "official_url": null,
+      "supporting_research_urls": [
+        "https://arkansasrazorbacks.com/gameday-experience/"
+      ],
+      "story_word_count": 365,
+      "editorial_approval": "Founder consolidated approval 2026-12-05",
+      "publication_state": "STAGED_ONLY_NOT_PUBLISHED"
+    }
+  ]
+}
