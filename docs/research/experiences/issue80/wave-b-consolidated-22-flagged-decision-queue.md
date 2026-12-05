@@ -34,7 +34,7 @@ Founder selected **A** and approved all eight remaining correction *directions*.
 
 **Read-only Supabase preflight:** 8/8 originals matched IDs, titles, original URL slugs, source-null metadata, unchanged Why-it-matters and visitor guidance, and content fingerprints. **No production changes**. All 8 texts are 300–500 words; official university sources were reopened for material facts. Independent human factual review has not occurred. User authorization is for editorial direction and publication **preparation**, not to publish the exact eight drafts.
 
-**All 17 previously flagged story corrections:** [single publication review index](./wave-b-17-corrections-release-review-index.md); nine factual and eight historical/operations full drafts, 5,766 words total, all existing URL slugs preserved. The next release milestone requires full-copy acceptance and separate guarded production authorization.
+**All 17 previously flagged story corrections:** [single publication review index](./wave-b-17-corrections-release-review-index.md); nine factual and eight historical/operations full drafts, 5,788 words total, all existing URL slugs preserved. The next release milestone requires full-copy acceptance and separate guarded production authorization.
 
 ## Historical research notes — eight resolved directions (retain for audit)
 
