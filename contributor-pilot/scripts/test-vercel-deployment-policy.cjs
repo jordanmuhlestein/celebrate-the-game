@@ -16,6 +16,10 @@ test("editor auto deploys only protected release branch", () => {
   }
 });
 test("public app does not automatically deploy editor release branch", () => {
-  assert.deepEqual(pub.git.deploymentEnabled,{main:true,"**":false});
+  assert.equal(pub.git.deploymentEnabled.main, true);
+  assert.equal(pub.git.deploymentEnabled["**"], false);
+  for (const [branch, enabled] of Object.entries(pub.git.deploymentEnabled)) {
+    if (branch !== "main") assert.equal(enabled, false, `Legacy branch rule ${branch} must be denied`);
+  }
   assert.equal(pub.crons.find(x=>x.path==="/api/cron/editor-digest").schedule,"0 16 * * 5");
 });
