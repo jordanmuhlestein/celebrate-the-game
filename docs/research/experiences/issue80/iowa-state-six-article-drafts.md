@@ -101,7 +101,7 @@ Hilton Magic is not a guarantee about what will happen on the scoreboard. It is 
 **Proposed source_name:** Iowa State university/athletics institutional history  
 **Proposed source_url:** https://isuspecialcollections.wordpress.com/2021/09/10/the-victory-bell/  
 **Supporting source:** Further primary corroboration required; 2023 institutional archive is currently the definitive location-status record.  
-**Status:** EDITORIAL DRAFT — NOT APPROVED / NOT PUBLISHED
+**Status:** Founder approved the historical-story direction and clear qualification of current status on 2026-12-05. Full final text, independent human factual review, and publication remain pending; existing slug and title retained.
 
 There are many ways to announce a college football victory. Some schools use songs. Others celebrate with flags or a gathering in the center of campus. Iowa State has a more old-fashioned sound in its history: a bell whose story stretches back through the everyday life of the university, long before modern scoreboards.
 
