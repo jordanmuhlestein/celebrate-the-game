@@ -21,5 +21,5 @@ test("public app does not automatically deploy editor release branch", () => {
   for (const [branch, enabled] of Object.entries(pub.git.deploymentEnabled)) {
     if (branch !== "main") assert.equal(enabled, false, `Legacy branch rule ${branch} must be denied`);
   }
-  assert.equal(pub.crons.find(x=>x.path==="/api/cron/editor-digest").schedule,"0 16 * * 5");
+  assert.equal(pub.crons, undefined, "Editor release must not acquire the public-site cron configuration");
 });
