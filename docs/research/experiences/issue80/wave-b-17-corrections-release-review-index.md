@@ -2,14 +2,14 @@
 
 **December 5, 2026. Status: Staged only, NOT published.** Founder approved correction directions for all nine factual and eight historical/operational articles. Full draft text is prepared and source-checked against official university and athletics pages, but has not been independently human fact-checked or authorized for production release. All 17 original URLs must remain unchanged.
 
-**17 original revised stories, 5,766 words in total; each is 300–500 words.** Live database baseline preflights: 9/9 factual plus 8/8 historical matched, zero mismatches.
+**17 original revised stories, 5,788 words in total; each is 300–500 words.** Live database baseline preflights: 9/9 factual plus 8/8 historical matched, zero mismatches.
 
 | ID | Previously published title | Draft title | Retained URL slug | Words | Institutional source |
 |---:|---|---|---|---:|---|
 | 8 | ROC | The ROC: Roar of Cougars | `roc` | 337 | [Primary source](https://byucougars.com/sports/roc) |
 | 21 | Rammer Jammer | Rammer Jammer | `rammer-jammer` | 330 | [Primary source](https://parents.sl.ua.edu/posts/resources/2025/campus-lingo/) |
 | 32 | Jayhawk Walk | Hawk Walk | `jayhawk-walk` | 334 | [Primary source](https://kuathletics.com/news/2023/8/29/kansas-athletics-announces-gameday-enhancements-for-2023-football-season) |
-| 115 | Wildcat Walk | Wildcat Walk and Catwalk | `kansas-state-wildcat-walk` | 334 | [Primary source](https://www.kstatesports.com/news/2026/8/13/k-state-introduces-new-vip-experiences-to-football-ticket-buyers) |
+| 115 | Wildcat Walk | Wildcat Walk and Catwalk | `kansas-state-wildcat-walk` | 356 | [Primary source](https://www.kstatesports.com/news/2026/8/13/k-state-introduces-new-vip-experiences-to-football-ticket-buyers) |
 | 117 | EMAW Tradition | EMAW Tradition | `kansas-state-emaw-tradition` | 340 | [Primary source](https://www.kstatesports.com/sports/2015/6/30/_131476204106602871) |
 | 130 | Jones AT&T Stadium | Galaxy Stadium | `texas-tech-jones-att-stadium` | 364 | [Primary source](https://texastech.com/news/2026/7/17/football-texas-tech-secures-landmark-naming-rights-agreement-with-galaxy) |
 | 136 | Arizona Stadium & Bear Down Tradition | Casino Del Sol Stadium and Bear Down | `arizona-arizona-stadium-bear-down` | 350 | [Primary source](https://arizonawildcats.com/sports/2026/7/14/Casino-Del-Sol-Stadium) |
@@ -36,6 +36,10 @@
 3. Preserve existing Experience URL slugs, all image/media assignments and unrelated rows. Make no automatic changes to `official_url` based on research provenance.
 4. Reopen official source URLs and compare key claims against the final complete draft; independent human fact-check has not occurred.
 5. After authorized transaction, verify all updated descriptions and sources in Supabase, sample live pages across schools and page rendering, and look for runtime errors.
+
+## Additional K-State naming safeguard
+
+K-State's separate [campus safety escort program](https://www.k-state.edu/student-support/studentsupport/campus-safety/index.html) is also called **Wildcat Walk**. This is **not** the football arrival, and the revised football article explicitly differentiates the two.
 
 ## Editorial caveats
 
