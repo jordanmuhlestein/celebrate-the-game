@@ -14,7 +14,7 @@ function load(name) {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true }
   }).outputText;
   const mod = { exports: {} };
-  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : id === "./photo-file-validation" ? load("photo-file-validation") : id === "./photo-moderation" ? load("photo-moderation") : id === "./photo-permissions" ? load("photo-permissions") : id === "./photo-image-sanitizer" ? load("photo-image-sanitizer") : id === "./photo-screening-pipeline" ? load("photo-screening-pipeline") : require(id);
+  const localRequire = (id) => id === "server-only" ? {} : id === "./photo-safety" ? load("photo-safety") : id === "./photo-file-validation" ? load("photo-file-validation") : id === "./photo-moderation" ? load("photo-moderation") : id === "./photo-permissions" ? load("photo-permissions") : id === "./photo-image-sanitizer" ? load("photo-image-sanitizer") : id === "./photo-screening-pipeline" ? load("photo-screening-pipeline") : id === "./photo-provider-readiness" ? load("photo-provider-readiness") : require(id);
   vm.runInThisContext("(function(require,module,exports){" + js + "\n})",
     { filename })(localRequire, mod, mod.exports);
   cache.set(name, mod.exports);
@@ -391,4 +391,170 @@ test("private worker rejects tampered original fingerprints and missing license"
     port,deps,"trusted-test");
   assert.equal(tamper,"quarantined");
   assert.deepEqual(calls,["quarantine"]);
+});
+
+const storagePort = load("photo-supabase-private-port");
+const photoPortEnv = () => ({
+  CTG_CONTRIBUTE_DB_URL:"https://wkgyajmdxygnbfwxdgrz.supabase.co",
+  CTG_CONTRIBUTE_DB_SECRET_KEY:"offline-test-service-key-padding-00000000000",
+  CTG_PHOTO_PRIVATE_PORT_ENABLED:"1",
+  CTG_PHOTO_UPLOADS_ENABLED:"0",
+  CTG_PHOTO_SPECIALIZED_ACCESS_APPROVED:"1",
+  CTG_PHOTO_SPECIALIZED_API_KEY:"offline-test-specialized-key-000",
+  CTG_PHOTO_KNOWN_IMAGE_MATCHING_APPROVED:"1",
+  CTG_PHOTO_MALWARE_WORKER_VERIFIED:"1",
+  CTG_PHOTO_REPORTING_PROCEDURE_APPROVED:"1",
+  CTG_PHOTO_PRIVATE_WORKER_VERIFIED:"1",
+});
+function photoPortFixture(original, {allowPromotion=true,badObjectPath=false}={}) {
+  const photoId="01111111-1111-4111-8111-111111111111";
+  const submissionId="02222222-2222-4222-8222-222222222222";
+  const sha=magic.inspectPhotoBytes(original,"image/png").sha256;
+  let state="awaiting_scan";
+  const objects=new Map(), calls=[];
+  const client={
+    from(table){
+      let operation="read",updateValue=null;
+      const filters={};
+      const q={
+        update(value){operation="update";updateValue=value;return q;},
+        select(){return q;},
+        eq(key,value){filters[key]=value;return q;},
+        limit(){return q;},
+        async maybeSingle(){
+          if(table==="ctg_photo_submissions" && operation==="update"){
+            if(state==="awaiting_scan" && filters.photo_id===photoId &&
+                filters.screening_state==="awaiting_scan"){
+              state="scanning";calls.push("claim");return {data:{photo_id:photoId},error:null};
+            }
+            return {data:null,error:null};
+          }
+          if(table==="ctg_photo_license_acceptances"){
+            calls.push("license");
+            return {data:filters.photo_id===photoId && filters.photo_sha256===sha ?
+              {photo_id:photoId}:null,error:null};
+          }
+          throw new Error("Unexpected private query: "+table);
+        },
+        async single(){
+          if(table==="ctg_photo_submissions") {
+            calls.push("read_record");
+            return {data:{
+              submission_id:submissionId,
+              object_path:badObjectPath?"other/untrusted.png":
+                `quarantine/${submissionId}/${photoId}.png`,
+              reported_mime_type:"image/png",
+              reported_size_bytes:original.length,
+              screening_state:state,
+            },error:null};
+          }
+          throw new Error("Unexpected single query: "+table);
+        },
+        then(resolve,reject){
+          if(table==="ctg_photo_rights_withdrawals")return Promise.resolve({data:[],error:null}).then(resolve,reject);
+          if(table==="ctg_photo_submissions" && operation==="update"){
+            if(filters.screening_state==="scanning" && updateValue.screening_state==="quarantined") {
+              state="quarantined";calls.push("quarantine");
+            }
+            return Promise.resolve({data:null,error:null}).then(resolve,reject);
+          }
+          return Promise.reject(new Error("Unexpected awaited query: "+table)).then(resolve,reject);
+        }
+      };
+      return q;
+    },
+    storage:{
+      from(bucket){
+        if(!["ctg-fan-photo-quarantine","ctg-fan-photo-safe-previews"].includes(bucket)) throw Error("Unexpected bucket");
+        return {
+          async download(path){
+            calls.push("download:"+bucket);
+            if(bucket!=="ctg-fan-photo-quarantine" || badObjectPath) return {data:null,error:Error("wrong path")};
+            assert.equal(path,`quarantine/${submissionId}/${photoId}.png`);
+            return {data:new Blob([Uint8Array.from(original)],{type:"image/png"}),error:null};
+          },
+          async upload(path,buffer,options){
+            calls.push("upload:"+bucket);
+            assert.equal(bucket,"ctg-fan-photo-safe-previews");
+            assert.equal(options.upsert,false);
+            assert.equal(options.contentType,"image/webp");
+            objects.set(path,buffer);
+            return {data:{path},error:null};
+          },
+          async remove(paths){
+            calls.push("remove:"+bucket);
+            assert.equal(bucket,"ctg-fan-photo-safe-previews");
+            for(const p of paths)objects.delete(p);
+            return {data:paths,error:null};
+          },
+        };
+      }
+    },
+    async rpc(name,args) {
+      calls.push("rpc:"+name);
+      assert.equal(name,"ctg_pilot_promote_scanned_photo");
+      assert.equal(args.p_photo_id,photoId);
+      assert.equal(args.p_original_sha256,sha);
+      assert.ok(objects.has(args.p_derivative_path));
+      assert.equal(state,"scanning");
+      if (allowPromotion)state="safe_for_review";
+      return {data:allowPromotion,error:null};
+    }
+  };
+  return {client,calls,objects,photoId,sha,getState:()=>state};
+}
+test("Supabase private photo adapter cannot be constructed without verified prerequisites", () => {
+  assert.throws(()=>storagePort.createDevelopmentPrivatePhotoPort({}),/disabled/);
+  assert.throws(()=>storagePort.createDevelopmentPrivatePhotoPort({
+    ...photoPortEnv(),CTG_CONTRIBUTE_DB_URL:"https://uvyojkqnuaxxellhomsp.supabase.co",
+  }),/disabled/);
+  assert.throws(()=>storagePort.createDevelopmentPrivatePhotoPort({
+    ...photoPortEnv(),CTG_PHOTO_UPLOADS_ENABLED:"1",
+  }),/disabled/);
+});
+test("private Supabase adapter uses only quarantined original, private derivative and atomic RPC", async () => {
+  const sharp=require("sharp");
+  const original=await sharp({create:{width:22,height:13,channels:3,background:"green"}}).png().toBuffer();
+  const fixture=photoPortFixture(original);
+  const port=storagePort.createDevelopmentPrivatePhotoPort(photoPortEnv(),fixture.client);
+  const deps=checks([]);
+  deps.decodeAndSanitize=pipeline.trustedImageDecoder;
+  assert.equal(await privateWorker.processPrivatePhotoJob(
+    {photoId:fixture.photoId,originalSha256:fixture.sha,declaredMime:"image/png"},
+    port,deps,"offline-fixture"),"screened");
+  assert.equal(fixture.getState(),"safe_for_review");
+  assert.equal(fixture.objects.size,1);
+  assert.deepEqual(fixture.calls,[
+    "claim","read_record","download:ctg-fan-photo-quarantine",
+    "license","upload:ctg-fan-photo-safe-previews",
+    "rpc:ctg_pilot_promote_scanned_photo",
+  ]);
+});
+test("private Supabase adapter deletes preview and quarantines if DB promotion refuses", async () => {
+  const sharp=require("sharp");
+  const original=await sharp({create:{width:14,height:14,channels:3,background:"orange"}}).png().toBuffer();
+  const fixture=photoPortFixture(original,{allowPromotion:false});
+  const port=storagePort.createDevelopmentPrivatePhotoPort(photoPortEnv(),fixture.client);
+  const deps=checks([]);
+  deps.decodeAndSanitize=pipeline.trustedImageDecoder;
+  assert.equal(await privateWorker.processPrivatePhotoJob(
+    {photoId:fixture.photoId,originalSha256:fixture.sha,declaredMime:"image/png"},
+    port,deps,"offline-fixture"),"quarantined");
+  assert.equal(fixture.getState(),"quarantined");
+  assert.equal(fixture.objects.size,0);
+  assert.ok(fixture.calls.includes("remove:ctg-fan-photo-safe-previews"));
+  assert.equal(fixture.calls.at(-1),"quarantine");
+});
+test("private Supabase adapter blocks injected object paths before downloading", async () => {
+  const sharp=require("sharp");
+  const original=await sharp({create:{width:9,height:9,channels:3,background:"purple"}}).png().toBuffer();
+  const fixture=photoPortFixture(original,{badObjectPath:true});
+  const port=storagePort.createDevelopmentPrivatePhotoPort(photoPortEnv(),fixture.client);
+  const deps=checks([]);
+  deps.decodeAndSanitize=pipeline.trustedImageDecoder;
+  assert.equal(await privateWorker.processPrivatePhotoJob(
+    {photoId:fixture.photoId,originalSha256:fixture.sha,declaredMime:"image/png"},
+    port,deps,"offline-fixture"),"quarantined");
+  assert.ok(!fixture.calls.some(x=>x.startsWith("download:")));
+  assert.equal(fixture.getState(),"quarantined");
 });
