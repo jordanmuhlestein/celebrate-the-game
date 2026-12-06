@@ -124,8 +124,11 @@ export async function GET(req: NextRequest) {
     const daily = rows(trendRaw).map(row => ({
       timestamp: String(row.timestamp || ""),
       pageviews: positiveCount(row.pageviews),
-    })).filter(row => !Number.isNaN(Date.parse(row.timestamp)))
-      .sort((a,b) => a.timestamp.localeCompare(b.timestamp));
+    })).filter(row => {
+      const time = Date.parse(row.timestamp);
+      // Aggregate includes the future UTC boundary as an empty bucket.
+      return Number.isFinite(time) && time <= todayStartUTC;
+    }).sort((a,b) => a.timestamp.localeCompare(b.timestamp));
     const response = {
       source: "vercel" as const,
       notice: "REAL DATA · Aggregated Vercel Web Analytics for the public website. Available reporting history: up to 30 days.",
