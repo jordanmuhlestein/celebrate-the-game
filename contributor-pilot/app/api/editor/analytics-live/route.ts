@@ -101,8 +101,12 @@ export async function GET(req: NextRequest) {
     if (!token) throw new PublicError(503, "Real analytics is not connected yet. Configure the private Vercel API token.");
 
     const now = new Date();
-    const since = new Date(now.getTime() - days * 86400_000).toISOString();
-    const until = now.toISOString();
+    // Vercel's count endpoint truncates "until" to the start of its UTC day.
+    // Use complete UTC calendar days, including today, so the current day's
+    // page views are not silently omitted from the summary cards.
+    const todayStartUTC = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+    const since = new Date(todayStartUTC - (days - 1) * 86400_000).toISOString();
+    const until = new Date(todayStartUTC + 86400_000).toISOString();
     const [totalRaw,schoolsRaw,experiencesRaw,trendRaw,pathsRaw,refsRaw,devicesRaw,countriesRaw] = await Promise.all([
       queryAnalytics(token,"count",since,until),
       queryAnalytics(token,"count",since,until,{filter:"startswith(requestPath, '/schools/')"}),
@@ -120,8 +124,11 @@ export async function GET(req: NextRequest) {
     const daily = rows(trendRaw).map(row => ({
       timestamp: String(row.timestamp || ""),
       pageviews: positiveCount(row.pageviews),
-    })).filter(row => !Number.isNaN(Date.parse(row.timestamp)))
-      .sort((a,b) => a.timestamp.localeCompare(b.timestamp));
+    })).filter(row => {
+      const time = Date.parse(row.timestamp);
+      // Aggregate includes the future UTC boundary as an empty bucket.
+      return Number.isFinite(time) && time <= todayStartUTC;
+    }).sort((a,b) => a.timestamp.localeCompare(b.timestamp));
     const response = {
       source: "vercel" as const,
       notice: "REAL DATA · Aggregated Vercel Web Analytics for the public website. Available reporting history: up to 30 days.",
