@@ -184,7 +184,7 @@ export default function FounderAnalyticsClient({ demoOnly }: { demoOnly: boolean
             <section className={styles.panel}><h3>Top schools</h3><p>Most explored school pages</p><RankedList items={displayData.schools}/></section></div>
           <div className={styles.twoWide}><section className={styles.panel}><h3>Top rivalries</h3><RankedList items={displayData.rivalries}/></section>
             <section className={styles.panel}><h3>Mission snapshot</h3>
-              {live ? <><div className={styles.placeholder}>Cross-school journeys are not measurable from aggregated page views.</div><p>We can rank popular schools, but cannot track an individual fan's visits across schools.</p></> :
+              {live ? <><div className={styles.placeholder}>Cross-school journeys are not measurable from aggregated page views.</div><p>We can rank popular schools, but cannot track an individual fan&apos;s visits across schools.</p></> :
                 <><div className={styles.highlight}>{displayData.discovery?.multiSchoolShare}%</div><p>Illustrative share of sessions exploring more than one school.</p><Link href="/admin/analytics" className={styles.note}>Founder-only dashboard prototype</Link></>}
             </section></div>
         </>}
