@@ -60,7 +60,12 @@ function provider(url,options) {
       ? {visitors:1,pageviews:filter?.includes("/schools/")?1:filter?.includes("/experiences/")?2:7}
       : {visitors:0,pageviews:0};
   }else if(by==="day"){
-    data=[{timestamp:"2026-12-06T00:00:00.000Z",visitors:1,pageviews:7}];
+    const now=new Date();
+    const utcStart=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());
+    data=[
+      {timestamp:new Date(utcStart).toISOString(),visitors:1,pageviews:7},
+      {timestamp:new Date(utcStart+86400000).toISOString(),visitors:0,pageviews:0}
+    ];
   }else if(by==="requestPath"){
     data=[
       {requestPath:"/schools/ohio-state",pageviews:1,visitors:1},
