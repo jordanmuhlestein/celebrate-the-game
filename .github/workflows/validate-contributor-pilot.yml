@@ -62,6 +62,9 @@ jobs:
       - name: Verify founder analytics preview safety
         run: node --test scripts/test-analytics-preview.cjs
         working-directory: contributor-pilot
+      - name: Verify founder authentication decisions for analytics
+        run: node --test scripts/test-analytics-founder-auth.cjs
+        working-directory: contributor-pilot
 
   main-site:
     name: Verify main CTG app remains isolated
