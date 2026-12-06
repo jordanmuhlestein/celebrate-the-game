@@ -51,7 +51,14 @@ function provider(url,options) {
   const count=u.pathname.endsWith("/count");
   let data;
   if(count){
-    data={visitors:1,pageviews:filter?.includes("/schools/")?1:filter?.includes("/experiences/")?2:7};
+    // Match Vercel's observed behavior: count truncates "until" to UTC midnight.
+    // The current day must be requested using the following UTC midnight.
+    const now = new Date();
+    const todayStartUTC = Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());
+    const includesToday = Date.parse(u.searchParams.get("until")) >= todayStartUTC + 86400000;
+    data=includesToday
+      ? {visitors:1,pageviews:filter?.includes("/schools/")?1:filter?.includes("/experiences/")?2:7}
+      : {visitors:0,pageviews:0};
   }else if(by==="day"){
     data=[{timestamp:"2026-12-06T00:00:00.000Z",visitors:1,pageviews:7}];
   }else if(by==="requestPath"){
@@ -100,8 +107,28 @@ test("live analytics respects founder auth, server-only token, actual provider s
       assert.equal(providerCalls.length,8);
       const since=Date.parse(providerCalls[0].searchParams.get("since"));
       const until=Date.parse(providerCalls[0].searchParams.get("until"));
-      assert.ok(until-since>=7*86400000-1000 && until-since<=7*86400000+1000);
+      assert.equal(until-since,7*86400000);
+      const now = new Date();
+      const todayStartUTC = Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());
+      assert.equal(until,todayStartUTC+86400000,"until must include the current UTC day");
+      assert.equal(since,todayStartUTC-6*86400000,"since must include exactly seven UTC calendar days");
+      assert.ok(providerCalls.every(call=>Date.parse(call.searchParams.get("until"))===until));
       assert.equal(JSON.stringify(j).includes("example-test-token"),false);
+    });
+    await t.test("30-day window uses inclusive current UTC day and reconciles page rankings",async()=>{
+      providerCalls=[];
+      const res=await route.GET(mockRequest("30"));const j=await res.json();
+      assert.equal(res.status,200);
+      assert.equal(j.summary[0].value,1);assert.equal(j.summary[1].value,7);
+      assert.equal(j.summary[2].value,1);assert.equal(j.summary[3].value,2);
+      assert.ok(j.schools[0].views<=j.summary[1].value);
+      const since=Date.parse(providerCalls[0].searchParams.get("since"));
+      const until=Date.parse(providerCalls[0].searchParams.get("until"));
+      const now=new Date();
+      const todayStartUTC=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());
+      assert.equal(since,todayStartUTC-29*86400000);
+      assert.equal(until,todayStartUTC+86400000);
+      assert.equal(until-since,30*86400000);
     });
     await t.test("rejects unretained 90 days without calling provider",async()=>{
       providerCalls=[];
