@@ -33,3 +33,6 @@
 .tabs button:focus-visible,.range select:focus-visible,.action:focus-visible,.back:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
 @media(max-width:800px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.twoWide{grid-template-columns:1fr}.masthead{flex-direction:column;align-items:flex-start}}
 @media(max-width:450px){.page{padding:12px 12px 60px}.kpis{gap:9px}.kpi{padding:15px}.kpi strong{font-size:1.55rem}.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.tabs button{font-size:.81rem}.range{width:100%;justify-content:space-between}.range select{flex:1}}
+
+.liveBanner{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;background:#f1f8f5;border:1px solid #b4d0c4;border-left:5px solid #287c70;padding:14px 19px;margin:20px 0;border-radius:9px;font-size:.89rem}
+.liveBanner strong{letter-spacing:.06em;color:#1f5e54}.liveBanner span{color:#365a53}
