@@ -101,8 +101,12 @@ export async function GET(req: NextRequest) {
     if (!token) throw new PublicError(503, "Real analytics is not connected yet. Configure the private Vercel API token.");
 
     const now = new Date();
-    const since = new Date(now.getTime() - days * 86400_000).toISOString();
-    const until = now.toISOString();
+    // Vercel's count endpoint truncates "until" to the start of its UTC day.
+    // Use complete UTC calendar days, including today, so the current day's
+    // page views are not silently omitted from the summary cards.
+    const todayStartUTC = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+    const since = new Date(todayStartUTC - (days - 1) * 86400_000).toISOString();
+    const until = new Date(todayStartUTC + 86400_000).toISOString();
     const [totalRaw,schoolsRaw,experiencesRaw,trendRaw,pathsRaw,refsRaw,devicesRaw,countriesRaw] = await Promise.all([
       queryAnalytics(token,"count",since,until),
       queryAnalytics(token,"count",since,until,{filter:"startswith(requestPath, '/schools/')"}),
