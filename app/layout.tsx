@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import Navbar from "@/components/Navbar";
 import { SchoolBrandAccentProvider } from "@/components/SchoolBrandAccent";
 import SiteFooter from "@/components/SiteFooter";
@@ -38,6 +39,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </p>
         )}
         <SiteFooter />
+        {process.env.VERCEL_ENV === "production" &&
+          process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE !== "1" &&
+          process.env.CTG_PREVIEW_FIXTURES !== "1" && <Analytics />}
       </body>
     </html>
   );
