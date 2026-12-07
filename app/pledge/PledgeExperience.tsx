@@ -120,6 +120,7 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
                 <Link href="/experiences">Experience a tradition</Link>
               </div>
               <p><Link href="/pledge/print" target="_blank" rel="noopener noreferrer">Print or save the pledge</Link></p>
+              <p><a href="/pledge/share-card" download="celebrate-the-game-pledge.png">Download a shareable pledge card</a></p>
               {!developmentEnabled && <button type="button" className={styles.reset} onClick={() => { setConfirmed(false); setSelected([]); }}>View the pledge again</button>}
             </section>
           )}
