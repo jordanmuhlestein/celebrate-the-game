@@ -57,3 +57,12 @@ The script starts a local-only development server, creates one synthetic pledge,
 - GitHub workflow `.github/workflows/pledge-visual-qa.yml` is now staged for read-only fixture desktop/mobile screenshots and a one-page PDF assertion. No successful run of this newly added workflow has been observed as of this note. Never supply database credentials to the fixture workflow.
 - Development Supabase privilege inspection confirmed all four public `ctg_pledge_*_dev` RPC functions deny `anon` and `authenticated` EXECUTE while allowing `service_role`. All three `ctg_pledge` tables have RLS enabled, with no public policies. Supabase's 'RLS enabled, no policy' informational notices for these intentionally private tables are expected; do not add public RLS policies to silence them.
 - No production migration, publishing, or new live website routes were authorized.
+
+## Canonical school-slug compatibility audit (December 7, 2026)
+
+- The read-only fixture directory has **102 distinct school entries**, not the full published school directory. It is a representative development sample only.
+- Three canonical slugs in those fixtures have historically unusual URL forms: `san-jose-state-`, `miami-(ohio)`, and `nevada---las-vegas`. The earlier browser/API regular expression and development database check incorrectly rejected them even though they appeared in the selector.
+- The development API now validates payload size and limits, then checks the **exact membership** of every requested slug in the trusted fixture directory. Never replace this allowlist with a permissive arbitrary-slug save.
+- The **development-only** database check constraint and restricted `public.ctg_pledge_set_teams_dev` RPC were aligned with canonical slug characters. All three unusual slugs were saved successfully in a rolled-back development transaction. `anon`/`authenticated` still have no EXECUTE permission; `service_role` retains permission. Development pledge/teams/rate tables remained empty afterward.
+- The local HTTP integration runner now tests all three odd slugs, and the static regression tests check that they remain recognized. **The extended HTTP runner has not yet been executed against the development server; current-commit CI is not yet verified.**
+- Do not modify existing school URLs to make them match a simplistic slug regex. A separately approved production data model must use the authoritative full school directory and validate slug membership consistently on the server and in storage.
