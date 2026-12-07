@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { fixtureTables } from "@/lib/preview/fixtures";
+import { pledgeSchoolCatalog } from "@/lib/pledge/schoolCatalog";
 import PledgeExperience from "./PledgeExperience";
 import { developmentPledgeEnabled } from "@/lib/pledge/development";
 
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 type SchoolOption = { slug: string; name: string };
 async function schoolOptions(): Promise<SchoolOption[]> {
   if (process.env.CTG_PREVIEW_FIXTURES === "1" || process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1" || developmentPledgeEnabled()) {
-    return fixtureTables.schools.map(s => ({ slug: s.SchoolSlug, name: s.SchoolName })).sort((a,b) => a.name.localeCompare(b.name));
+    return pledgeSchoolCatalog.map(s => ({ slug: s.slug, name: s.name }));
   }
   try {
     const { supabase } = await import("@/lib/supabase");
