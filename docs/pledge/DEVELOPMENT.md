@@ -66,3 +66,10 @@ The script starts a local-only development server, creates one synthetic pledge,
 - The **development-only** database check constraint and restricted `public.ctg_pledge_set_teams_dev` RPC were aligned with canonical slug characters. All three unusual slugs were saved successfully in a rolled-back development transaction. `anon`/`authenticated` still have no EXECUTE permission; `service_role` retains permission. Development pledge/teams/rate tables remained empty afterward.
 - The local HTTP integration runner now tests all three odd slugs, and the static regression tests check that they remain recognized. **The extended HTTP runner has not yet been executed against the development server; current-commit CI is not yet verified.**
 - Do not modify existing school URLs to make them match a simplistic slug regex. A separately approved production data model must use the authoritative full school directory and validate slug membership consistently on the server and in storage.
+
+## Downloadable pledge image (December 7, 2026; draft)
+
+- Added an original 1200×630 PNG keepsake endpoint at `/pledge/share-card`. It includes the exact approved four pledge sentences and CTG’s ivory, teal, and brass design; it contains no personal details, tracking, cookies, or uploaded assets.
+- The confirmation screen now offers **Download a shareable pledge card** alongside the printable document. Both remain optional.
+- Visual CI is configured to fetch the downloadable image, inspect PNG content type, attachment disposition, and dimensions, and include it in QA artifacts. This new image-rendering test is **pending verification**; do not describe it as passing until its new workflow run finishes successfully.
+- A new source regression check ensures the share image preserves the pledge text. Screenshots and future editorial review should confirm readability and visual quality before release.
