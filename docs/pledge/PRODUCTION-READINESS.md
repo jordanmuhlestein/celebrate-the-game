@@ -62,7 +62,7 @@
 
 ## Open approval questions (not blockers for this design draft)
 
-- Which canonical host will be required (`celebratethegame.org`, `www.celebratethegame.org`, or an explicit redirect-only arrangement)?
+- **Domain inspection completed:** Vercel project `celebrate-the-game` currently has one attached, verified custom domain, `celebratethegame.org`. The draft gate now recognizes only `https://celebratethegame.org`, not `www`. Any additional host/redirect needs a separate Vercel configuration review before enabling the production switch.
 - What user-facing deletion mechanism is appropriate if the receipt cookie is lost? How long should anonymous affirmations and favorite teams be retained?
 - Which rate/abuse thresholds are proportionate for shared family/campus connections?
 - Whether anonymous count includes staged canary records or test records; define a reviewable reset before launch.
@@ -81,3 +81,7 @@ The draft PR now includes:
 - Regression tests verify required production settings, HTTP Origin/Host/HTTPS checks, refusal of development credentials, no route wiring, and that SQL explicitly revokes browser roles and validates team slugs against live `public.schools`.
 
 **Important limitations:** A green lint/type/fixture CI run is not a production SQL review or a credential-backed staging integration. The proposed SQL and client adapter need independent security review and a disposable/staging database test before removing the SQL guard, generating a properly named Supabase CLI migration, or wiring any production route. Validate the canonical host with the founder before setting `CTG_PLEDGE_PROD_CANONICAL_ORIGIN`. Do not provision production secrets or switch in advance.
+
+### Verified Vercel domain (read-only inspection, December 7, 2026)
+
+The existing Vercel project `celebrate-the-game` lists `celebratethegame.org` as an attached and verified custom domain with no redirect. The `www` host was not present in the project-domain list. The staged pure production policy therefore accepts only exact `https://celebratethegame.org` for a future production-write Origin and Host. This was a configuration **read**, not a Vercel change or a launch approval.
