@@ -70,3 +70,14 @@
 ## Current work limits
 
 No production RPC, key, policy, table, SQL migration, feature switch, or live route has been enabled in this pass. This file is a release design document, **not** an approval to publish. A later launch requires the founder's explicit authorization.
+
+## Staged implementation artifacts (review only; December 7, 2026)
+
+The draft PR now includes:
+
+- `lib/pledge/production-policy.mjs`: a pure, runtime-testable, **off-by-default** environment and Origin policy. Requires Vercel production, the exact expected production Supabase project URL, a valid-looking server secret, a separate strong hash secret, an approved canonical HTTPS origin, and deliberate `CTG_PLEDGE_PROD_ENABLED=1`. Mismatch or missing values fail closed.
+- `lib/pledge/production.ts`: a `server-only` adapter that refuses to create a privileged Supabase client unless all policy conditions pass. **Neither this module nor its policy is imported by any live pledge route.** They are not a working production recording implementation yet.
+- `docs/pledge/PROPOSED-PRODUCTION-SCHEMA.sql`: intentionally **nonexecutable** production schema and RPC proposal. The file begins with `BEGIN` and a mandatory `RAISE EXCEPTION` guard so even accidental execution fails/rolls back. It is **not** in a Supabase migration folder and has not been applied anywhere.
+- Regression tests verify required production settings, HTTP Origin/Host/HTTPS checks, refusal of development credentials, no route wiring, and that SQL explicitly revokes browser roles and validates team slugs against live `public.schools`.
+
+**Important limitations:** A green lint/type/fixture CI run is not a production SQL review or a credential-backed staging integration. The proposed SQL and client adapter need independent security review and a disposable/staging database test before removing the SQL guard, generating a properly named Supabase CLI migration, or wiring any production route. Validate the canonical host with the founder before setting `CTG_PLEDGE_PROD_CANONICAL_ORIGIN`. Do not provision production secrets or switch in advance.
