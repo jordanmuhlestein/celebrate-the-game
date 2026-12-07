@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { developmentPledgeEnabled, devPledgeDb, hashReceipt, noStoreHeaders, RECEIPT_COOKIE, sameOrigin } from "@/lib/pledge/development";
-import { fixtureTables } from "@/lib/preview/fixtures";
+import { pledgeSchoolCatalog } from "@/lib/pledge/schoolCatalog";
 
 export const runtime = "nodejs";
 export async function POST(request: NextRequest) {
@@ -20,7 +20,7 @@ export async function POST(request: NextRequest) {
   if (!receipt || !/^[a-f0-9]{64}$/.test(receipt)) return NextResponse.json({ error: "Pledge receipt missing" }, { status: 401, headers: noStoreHeaders });
   const unique = [...new Set(slugs)];
   if (unique.length) {
-    const known = new Set(fixtureTables.schools.map(s => s.SchoolSlug));
+    const known = new Set(pledgeSchoolCatalog.map(s => s.slug));
     if (unique.some(slug => !known.has(slug))) return NextResponse.json({ error: "Unrecognized school" }, { status: 400, headers: noStoreHeaders });
   }
   const { data, error } = await devPledgeDb().rpc("ctg_pledge_set_teams_dev", { p_receipt_hash: hashReceipt(receipt), p_slugs: unique });
