@@ -44,6 +44,12 @@ export function rateHash(req: NextRequest): string {
 }
 export function sameOrigin(req: NextRequest): boolean {
   const origin = req.headers.get("origin");
-  return origin !== null && origin === req.nextUrl.origin;
+  const host = req.headers.get("host");
+  if (!origin || !host) return false;
+  // Next.js may normalize req.nextUrl.hostname to localhost in local development,
+  // even when the actual HTTP Host is 127.0.0.1. Compare the browser's Origin
+  // against the exact host receiving the request while retaining the URL scheme.
+  // Before enabling production writes, review the canonical-domain/proxy trust boundary.
+  return origin === `${req.nextUrl.protocol}//${host}`;
 }
 export const noStoreHeaders = { "Cache-Control": "no-store" };
