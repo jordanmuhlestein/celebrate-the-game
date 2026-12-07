@@ -38,11 +38,13 @@ We deliberately **do not** add development credentials to Vercel Preview: CTG's 
 
 For a trusted local checkout of this draft branch, privately set the four `CTG_PLEDGE_DEV_*` server-side values described above. Do not paste any secrets into a chat, commit them to GitHub, or upload a local `.env` file. In local development only, the optional school selector uses CTG's **representative fixture directory** because the development Supabase project does not contain the full `public.schools` table. This is a test substitute, not the final school directory for production.
 
-With Node.js 22+ and dependencies installed, execute:
+With Node.js 22+ and dependencies installed, create a **local-only** `.env.pledge.local` file containing the four named variables. CTG's `.gitignore` already excludes `.env*`. Verify it contains only development credentials; do not add or paste production values. Run:
 
 ```bash
-node scripts/check-pledge-development-http.mjs
+node --env-file=.env.pledge.local scripts/check-pledge-development-http.mjs
 ```
+
+Delete the local file when finished or keep it only in a trusted, unshared development directory. Never place the secrets in a GitHub issue, PR, CI log, or chat.
 
 The script starts a local-only development server, creates one synthetic pledge, checks successful and duplicate HTTP submission, 403 for missing/forged Origin, the HTTP-only receipt cookie, accurate counter, duplicate team selections, rejection of an unknown school, and replacement of favorites. It then invokes `public.ctg_pledge_cleanup_test_dev` with the server-only development key to delete the exact synthetic pledge and rate windows. The cleanup RPC is restricted to `service_role`, not browser callers, and is **development-only**. In case the test aborts before receiving a receipt, confirm the development database is clean; never carry its cleanup RPC into production.
 
