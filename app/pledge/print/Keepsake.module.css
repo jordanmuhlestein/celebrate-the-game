@@ -10,7 +10,6 @@
 .instructions { max-width: 600px; margin: 24px auto 0; font-size: .89rem; }
 @page { size: letter portrait; margin: .65in; }
 @media print {
-  :global(header), :global(footer), :global(nav) { display: none !important; }
   .page { padding: 0; min-height: 0; }
   .paper { width: 100%; max-width: none; min-height: 8.5in; padding: .7in .45in; border: 2px solid #b78a42; break-inside: avoid; }
   .pledge { font-size: 17pt; }
