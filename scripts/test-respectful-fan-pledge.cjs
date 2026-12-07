@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
@@ -18,7 +19,7 @@ test("production and fixture modes hard-disable the development database",()=>{
  assert.match(server,/NEXT_PUBLIC_CTG_FIXTURE_MODE !== "1"/);
  assert.match(server,/CTG_PLEDGE_DEV_WRITES_ENABLED === "1"/);
  assert.match(server,/wkgyajmdxygnbfwxdgrz/);
- assert.match(server,/httpOnly: true|export const RECEIPT_COOKIE/);
+ assert.match(read("app/api/pledge/route.ts"),/httpOnly: true/);
 });
 test("one-click path records only after successful server response; guest preview is non-recording",()=>{
  const ui=read("app/pledge/PledgeExperience.tsx");
