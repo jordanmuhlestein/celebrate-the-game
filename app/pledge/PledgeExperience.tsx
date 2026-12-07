@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import styles from "./PledgeExperience.module.css";
 
 const pledge = [
@@ -14,6 +14,8 @@ const pledge = [
 type SchoolOption = { slug: string; name: string };
 export default function PledgeExperience({ schools, developmentEnabled }: { schools: SchoolOption[]; developmentEnabled: boolean }) {
   const [confirmed, setConfirmed] = useState(false);
+  const confirmationHeadingRef = useRef<HTMLHeadingElement>(null);
+  const searchRef = useRef<HTMLInputElement>(null);
   const [saving, setSaving] = useState(false);
   const [problem, setProblem] = useState("");
   const [count, setCount] = useState<number | null>(null);
@@ -30,6 +32,12 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
       .catch(() => { /* Do not show a made-up public count. */ });
     return () => { active = false; };
   }, [developmentEnabled]);
+
+  // After a successful pledge, move focus to the new confirmation heading.
+  // Otherwise keyboard and screen-reader users lose the button that held focus.
+  useEffect(() => {
+    if (confirmed) confirmationHeadingRef.current?.focus();
+  }, [confirmed]);
 
   async function affirm() {
     if (!developmentEnabled) { setConfirmed(true); return; } // fixture: illustration only
@@ -81,25 +89,25 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
               {problem && <p role="alert" className={styles.error}>{problem}</p>}
             </div>
           ) : (
-            <section className={styles.confirmation} role="status" aria-live="polite">
-              <h2>Welcome to the team. Every team.</h2>
-              <p>Thank you for celebrating the game with us.</p>
+            <section className={styles.confirmation} aria-labelledby="pledge-confirmed-heading">
+              <h2 id="pledge-confirmed-heading" tabIndex={-1} ref={confirmationHeadingRef}>Welcome to the team. Every team.</h2>
+              <p role="status" aria-live="polite">Thank you for celebrating the game with us.</p>
               {!developmentEnabled && <p className={styles.previewNote}>This is a preview of the confirmation experience. No pledge was recorded.</p>}
               {schools.length > 0 && (
                 <div className={styles.teams}>
                   <h3>Favorite teams <span>(optional)</span></h3>
                   <p>Every fan belongs. Choose as many as you like, up to twelve.</p>
                   <label htmlFor="pledge-team-search">Find a school</label>
-                  <input id="pledge-team-search" value={search} onChange={e => setSearch(e.target.value)} placeholder="Search schools" autoComplete="off" />
-                  <div className={styles.selected} aria-label="Selected schools">
+                  <input id="pledge-team-search" ref={searchRef} value={search} onChange={e => setSearch(e.target.value)} placeholder="Search schools" autoComplete="off" />
+                  <div className={styles.selected} role="group" aria-label="Selected favorite teams">
                     {selected.map(slug => (
-                      <button type="button" key={slug} onClick={() => { setSelected(v => v.filter(s => s !== slug)); setTeamStatus(""); }}>
+                      <button type="button" key={slug} aria-label={`Remove ${schools.find(s => s.slug === slug)?.name ?? slug} from favorite teams`} onClick={() => { setSelected(v => v.filter(s => s !== slug)); setTeamStatus(""); searchRef.current?.focus(); }}>
                         {schools.find(s => s.slug === slug)?.name ?? slug} ×
                       </button>
                     ))}
                   </div>
-                  {selected.length < 12 && <div className={styles.results}>
-                    {matches.map(s => <button type="button" key={s.slug} onClick={() => { setSelected(v => [...v, s.slug]); setSearch(""); setTeamStatus(""); }}>+ {s.name}</button>)}
+                  {selected.length < 12 && <div className={styles.results} role="group" aria-label="Available schools">
+                    {matches.map(s => <button type="button" key={s.slug} aria-label={`Add ${s.name} to favorite teams`} onClick={() => { setSelected(v => [...v, s.slug]); setSearch(""); setTeamStatus(""); searchRef.current?.focus(); }}>+ {s.name}</button>)}
                   </div>}
                   {developmentEnabled && <button type="button" className={styles.teamSave} onClick={() => void saveTeams()} disabled={teamSaving}>{teamSaving ? "Saving..." : "Save favorite teams"}</button>}
                   {!developmentEnabled && <p className={styles.previewNote}>Team choices in this preview are not saved.</p>}
