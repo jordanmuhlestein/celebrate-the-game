@@ -2,38 +2,39 @@ const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-
-const root = path.resolve(__dirname, "..");
-const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
-
-test("the official pledge preserves all four approved sentences without extra pledge text", () => {
-  const component = read("app/pledge/PledgeExperience.tsx");
-  const exact = [
-    "I pledge to cheer for the teams I love and welcome every fan.",
-    "In victory or defeat, I will treat opponents and officials with kindness and respect.",
-    "I will honor what makes each team special.",
-    "I will celebrate the game.",
-  ];
-  for (const sentence of exact) assert.ok(component.includes('"' + sentence + '"'), sentence);
-  const pledgeMatch = component.match(/const pledge = \[([\s\S]*?)\] as const;/);
-  assert.ok(pledgeMatch, "pledge declaration");
-  const quotedSentences = [...pledgeMatch[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(quotedSentences, exact);
-  assert.equal(exact.join(" ").trim().split(/\s+/).length, 40);
+const read = (file) => fs.readFileSync(path.resolve(__dirname, "..", file), "utf8");
+test("exact final four-sentence, 40-word pledge is untouched", () => {
+ const source = read("app/pledge/PledgeExperience.tsx");
+ const expected = ["I pledge to cheer for the teams I love and welcome every fan.","In victory or defeat, I will treat opponents and officials with kindness and respect.","I will honor what makes each team special.","I will celebrate the game."];
+ const match = source.match(/const pledge = \[([\s\S]*?)\] as const;/);
+ assert.ok(match);
+ assert.deepEqual([...match[1].matchAll(/"([^"]+)"/g)].map(m=>m[1]),expected);
+ assert.equal(expected.join(" ").trim().split(/\s+/).length,40);
 });
-test("the prototype is explicitly non-recording and does not import live backend clients", () => {
-  const component = read("app/pledge/PledgeExperience.tsx");
-  assert.match(component, /setPreviewConfirmed\(true\)/);
-  assert.match(component, /does not record a pledge/);
-  assert.match(component, /No pledge was recorded/);
-  assert.doesNotMatch(component, /fetch\(|supabase|createClient|\.insert\(|localStorage|sessionStorage/);
+test("production and fixture modes hard-disable the development database",()=>{
+ const server=read("lib/pledge/development.ts");
+ assert.match(server,/VERCEL_ENV !== "production"/);
+ assert.match(server,/CTG_PREVIEW_FIXTURES !== "1"/);
+ assert.match(server,/NEXT_PUBLIC_CTG_FIXTURE_MODE !== "1"/);
+ assert.match(server,/CTG_PLEDGE_DEV_WRITES_ENABLED === "1"/);
+ assert.match(server,/wkgyajmdxygnbfwxdgrz/);
+ assert.match(server,/httpOnly: true|export const RECEIPT_COOKIE/);
 });
-test("the pledge has accessible page title and visible keyboard focus", () => {
-  const page = read("app/pledge/page.tsx");
-  const component = read("app/pledge/PledgeExperience.tsx");
-  const css = read("app/pledge/PledgeExperience.module.css");
-  assert.match(page, /PledgeExperience/);
-  assert.match(component, /<h1/);
-  assert.match(component, /aria-live="polite"/);
-  assert.match(css, /:focus-visible/);
+test("one-click path records only after successful server response; guest preview is non-recording",()=>{
+ const ui=read("app/pledge/PledgeExperience.tsx");
+ assert.match(ui,/method: "POST"/);
+ assert.match(ui,/!response.ok/);
+ assert.match(ui,/Design preview only. This button does not record a pledge/);
+ assert.match(ui,/No pledge was recorded/);
+ assert.match(ui,/aria-live="polite"/);
+ assert.match(read("app/pledge/PledgeExperience.module.css"),/:focus-visible/);
+});
+test("teams only follow affirmation and stay optional",()=>{
+ const ui=read("app/pledge/PledgeExperience.tsx");
+ const route=read("app/api/pledge/teams/route.ts");
+ assert.match(ui,/confirmed \?/);
+ assert.match(ui,/Favorite teams/);
+ assert.match(route,/Pledge receipt missing/);
+ assert.match(route,/Unrecognized school/);
+ assert.match(route,/ctg_pledge_set_teams_dev/);
 });
