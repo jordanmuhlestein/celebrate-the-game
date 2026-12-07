@@ -218,3 +218,23 @@ test("production configuration matrix is fail-closed and route remains unwired",
  const api = read("app/api/pledge/route.ts") + read("app/api/pledge/teams/route.ts");
  assert.doesNotMatch(api, /productionPledgeEnabled|productionPledgeDb/);
 });
+
+test("production SQL review proposal contains an execution-blocking guard and restricted grants", () => {
+ const sql = read("docs/pledge/PROPOSED-PRODUCTION-SCHEMA.sql");
+ assert.match(sql, /BEGIN;\s*DO \$blocked\$/);
+ assert.match(sql, /RAISE EXCEPTION/);
+ assert.match(sql, /NOT been approved for execution/);
+ assert.match(sql, /ROLLBACK|COMMIT/);
+ for (const name of ["affirmations", "favorite_schools", "rate_windows"]) {
+  assert.match(sql, new RegExp("CREATE TABLE ctg_pledge\\." + name));
+  assert.match(sql, new RegExp("ALTER TABLE ctg_pledge\\." + name + " ENABLE ROW LEVEL SECURITY"));
+ }
+ assert.match(sql, /CREATE FUNCTION public\.ctg_pledge_set_teams_prod/);
+ assert.match(sql, /FROM public\.schools AS s/);
+ assert.match(sql, /FOR SHARE OF s/);
+ assert.match(sql, /FOR UPDATE/);
+ assert.match(sql, /REVOKE ALL ON FUNCTION public\.ctg_pledge_set_teams_prod/);
+ assert.match(sql, /GRANT EXECUTE ON FUNCTION public\.ctg_pledge_set_teams_prod/);
+ assert.doesNotMatch(sql, /CREATE FUNCTION.*ctg_pledge_cleanup_test/);
+ assert.match(sql, /FROM PUBLIC, anon, authenticated/);
+});
