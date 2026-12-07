@@ -11,7 +11,9 @@ export async function POST(request: NextRequest) {
   let parsed: unknown;
   try { parsed = JSON.parse(raw); } catch { return NextResponse.json({ error: "Invalid JSON" }, { status: 400, headers: noStoreHeaders }); }
   const slugs = (parsed as { slugs?: unknown })?.slugs;
-  if (!Array.isArray(slugs) || slugs.length > 12 || slugs.some(s => typeof s !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s))) {
+  // Canonical school slugs can include punctuation (e.g. miami-(ohio)) or a trailing hyphen.
+  // The exact school-directory allowlist below, not a guessed URL regex, decides validity.
+  if (!Array.isArray(slugs) || slugs.length > 12 || slugs.some(s => typeof s !== "string" || s.length < 1 || s.length > 128)) {
     return NextResponse.json({ error: "Invalid school selection" }, { status: 400, headers: noStoreHeaders });
   }
   const receipt = request.cookies.get(RECEIPT_COOKIE)?.value;
