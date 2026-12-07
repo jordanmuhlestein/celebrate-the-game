@@ -90,6 +90,16 @@ try {
     body: JSON.stringify({ slugs: ["a-school-that-does-not-exist"] }),
   });
   assert.equal(invalidTeam.status, 400, "Unknown school must be rejected");
+  // Real school-directory URLs can contain punctuation or trailing hyphens.
+  // The API and development database must accept exact canonical fixture slugs.
+  const canonical = await fetch(base + "/api/pledge/teams", {
+    method: "POST",
+    headers: { Origin: base, Cookie: cookieHeader, "Content-Type": "application/json" },
+    body: JSON.stringify({ slugs: ["san-jose-state-", "miami-(ohio)", "nevada---las-vegas"] }),
+  });
+  assert.equal(canonical.status, 200, "Canonical punctuated school slugs must be accepted");
+  assert.equal((await canonical.json()).teams, 3);
+
   const replace = await fetch(base + "/api/pledge/teams", {
     method: "POST",
     headers: { Origin: base, Cookie: cookieHeader, "Content-Type": "application/json" },
