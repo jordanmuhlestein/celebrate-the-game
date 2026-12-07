@@ -19,6 +19,10 @@
   }
   .paper {
     box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     width: 100%;
     max-width: none;
     min-height: 9.4in;
@@ -29,7 +33,7 @@
     page-break-inside: avoid;
   }
   .rule { margin: .22in auto; }
-  .pledge { font-size: 16pt; line-height: 1.45; margin: .38in auto; }
+  .pledge { width: 100%; font-size: 16pt; line-height: 1.45; margin: .38in auto; }
   .pledge p { margin-bottom: .2in; }
   .paper h1 { font-size: 25pt; }
   .instructions { display: none; }
