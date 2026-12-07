@@ -1,0 +1,72 @@
+# Respectful Fan Pledge — production architecture proposal (NOT AUTHORIZED TO DEPLOY)
+
+**Status:** design/review only, December 7, 2026. The existing pledge code is in draft PR #89. **No production migrations, keys, environment changes, deployment, or merge are authorized by this document.**
+
+## Existing verified baseline
+
+- Development-only API and private Supabase project `wkgyajmdxygnbfwxdgrz` tested successfully, including anonymous pledge recording, repeat-submission handling, HTTP-only receipt cookie, rate limiting and optional school selections.
+- Production project ref `uvyojkqnuaxxellhomsp` already supplies the site's authoritative `public.schools` directory: 138 unique nonempty `SchoolSlug` values as of 2026-12-07. A read-only query verified the 138-school development snapshot exactly matches those public names/slugs.
+- Current `developmentPledgeEnabled()` returns **false** when `VERCEL_ENV=production`; every existing pledge read/write route returns 503 in production. Do not loosen this guard as a shortcut.
+- Read-only GitHub Actions validation on commit `c5cec107` passed 201 tests, fixture isolation, desktop/mobile capture, one-page print and shareable PNG.
+- Development DB public RPC functions use `SECURITY DEFINER` and restrict EXECUTE to `service_role`; their privileged design needs independent review before any production equivalent.
+
+## Proposed production design
+
+### 1. Explicit feature gating and rollback
+
+- Add a **new**, separate production module/config only after approval; never reuse `CTG_PLEDGE_DEV_*` variables, the development project, or `*_dev` SQL functions.
+- Production writes should require **every** condition: `VERCEL_ENV === "production"`, `CTG_PLEDGE_PROD_ENABLED === "1"`, nonfixture mode, exact expected production Supabase project URL, valid server-only production secret, separate strong hash secret, and an explicitly configured canonical site origin. Missing or mismatched values => read/write endpoint **503**, never falling back to fixtures or development.
+- **Default off** in Vercel production. A merge or deployment alone must never turn on pledge recording. Enable the switch only after founder explicitly authorizes launch and after backend migration and canary tests pass.
+- Keep a fast rollback: set `CTG_PLEDGE_PROD_ENABLED=0` and redeploy/restart the affected functions as required by Vercel; rollback/promote a known good deployment if necessary. Validate the disabled API after rollback.
+- Never add `NEXT_PUBLIC_` to service-role/hash keys. Use distinct secrets per environment and no secrets in GitHub Actions artifacts.
+
+### 2. Data model and privacy
+
+- Private schema `ctg_pledge` containing minimal `affirmations`, `favorite_schools`, `rate_windows` tables. Do not clone test records; start at zero.
+- `affirmations`: random receipt HMAC hash (unique), created_at, pledge version. No email, name, account ID, school authentication, user profile, raw IP address or raw receipt stored.
+- `favorite_schools`: receipt hash foreign key with `ON DELETE CASCADE`; 0–12 canonical `SchoolSlug` values per receipt; preserve published school URLs. Use a *live existence check* against current production `public.schools` within the server-authoritative write path to avoid stale snapshot approval. Consider a FK to a stable school ID only after reviewing existing schema/relationships.
+- `rate_windows`: keyed hourly HMAC bucket, attempt count, window_start; prune buckets older than 48 hours. If necessary schedule cleanup on existing free-tier-compatible infrastructure; do not introduce recurring compute costs without review.
+- Minimize retention. Suggested policy for founder approval: pledge and optional teams retained until a purge request or policy revision, rate-limiting hashes 48 hours; no personal contact data. Document whether receipt hashes can be deleted by users without identity verification and the implications of cookie loss before launch. Keep public pledge count labelled **online pledges recorded**, never unique verified humans.
+
+### 3. Database privileges and migration
+
+- Prepare a separate production migration, reviewed and testable on a disposable/staging DB **before** executing against production. Production schema does not exist by virtue of this draft.
+- Private pledge tables require RLS enabled and no anonymous/authenticated direct access. Only narrowly scoped server-side routines should touch private records.
+- If RPC functions in exposed `public` are required for PostgREST, revoke default `PUBLIC`, `anon`, `authenticated` EXECUTE for each signature, granting only `service_role`. Use fixed `search_path`, schema-qualified references, bounded inputs and database constraints. Prefer moving privileged functions into a non-exposed schema accessed through a server-only direct connection, where practical.
+- Record and test function-owner privileges, grants, RLS, cleanup behavior, duplicate race cases and 12-team maximum. Preserve owner/rollback migration instructions. **Never bring development-only `ctg_pledge_cleanup_test_dev` into production**.
+- In one atomic server/database operation, validate every selected school against **live** `public.schools` and replace favorites. Reject unknown schools even if supplied by a client using a stale list.
+
+### 4. HTTP, cookies, abuse and fail-closed controls
+
+- Require `HTTPS`, a fixed canonical site Origin allowlist (for example the approved `https://celebratethegame.org` origin; verify the actual canonical host/domain before launch), correct Host and no cross-site state-changing POSTs. Avoid relying solely on untrusted Host, `X-Forwarded-Host` or `X-Forwarded-For` to authorize or identify clients.
+- For deployed requests, only trust documented Vercel-provided client IP information in a verified proxy trust boundary. Review effects of NAT, shared campus Wi‑Fi, carrier NAT and privacy tools so rate limiting does not exclude families. Design for abuse resilience, but don't promise one pledge per unique person.
+- Use server-generated 256-bit receipt, HMAC at rest, secure HttpOnly SameSite=Lax cookie with appropriate expiry/domain. Handle double clicks and idempotency under concurrency; validate server requests size, content type, JSON schema and string bounds.
+- Count should be an anonymous aggregate, not a dump of individual receipts or team choices; use `Cache-Control: no-store` where appropriate. Neither log nor return secrets or receipt hashes.
+- Consider origin-specific CSRF and clickjacking tests, and avoid public user profile storage. Plan operational monitoring for repeated errors and rate-limit spikes without collecting raw IP addresses.
+
+### 5. School-directory integration
+
+- Existing `lib/pledge/schoolCatalog.ts` is an **exact but dated 138-school public-data snapshot** for fixture/local-development QA. Never treat this constant as the ultimate source of membership for production pledge writes.
+- Display live canonical schools in production (the pledge page already has a read-only `schools` query fallback). Validate each submitted slug again server-side against the same authoritative production directory, with a database transaction preventing unsupported slugs and inconsistent team replacement.
+- Keep legitimate existing punctuation in slugs, including `san-jose-state-`, `miami-(ohio)`, and `nevada---las-vegas`. Do not invent alternate URLs.
+
+### 6. Deployment and launch sequence (requires separate explicit approval)
+
+1. Founder approves final privacy wording, retention, deletion policy, abuse limits, and public copy. Confirm canonical domain and launch window.
+2. Independent code/security review of the proposed production SQL and secret/Origin/rate-limit handling.
+3. Apply/test migration to an isolated nonproduction staging database, verify grants/RLS with `anon` and service role; run full HTTP + accessibility + concurrency tests.
+4. Create reviewed production migration but **do not execute it** until founder authorizes. Configure server-only secrets safely in Vercel without echoing them; keep `CTG_PLEDGE_PROD_ENABLED=0`.
+5. Stage a production build without assigning the public domain, verify feature remains off and API responds 503; then run guarded canary once DB and explicit enable approval are obtained. Do not promote an unverified preview build.
+6. After explicit go/no-go approval, enable the production switch deliberately and verify a scoped canary pledge, counter, teams, cleanup, and metrics. Remove only agreed synthetic canary records using a reviewed one-off admin procedure.
+7. Monitor failures and abuse, and use the kill switch/rollback plan if problems emerge. Preserve unchanged site behavior while disabled.
+
+## Open approval questions (not blockers for this design draft)
+
+- Which canonical host will be required (`celebratethegame.org`, `www.celebratethegame.org`, or an explicit redirect-only arrangement)?
+- What user-facing deletion mechanism is appropriate if the receipt cookie is lost? How long should anonymous affirmations and favorite teams be retained?
+- Which rate/abuse thresholds are proportionate for shared family/campus connections?
+- Whether anonymous count includes staged canary records or test records; define a reviewable reset before launch.
+
+## Current work limits
+
+No production RPC, key, policy, table, SQL migration, feature switch, or live route has been enabled in this pass. This file is a release design document, **not** an approval to publish. A later launch requires the founder's explicit authorization.
