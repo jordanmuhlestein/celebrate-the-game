@@ -162,3 +162,59 @@ test("production launch remains explicitly off and separate from dev backend", (
  assert.match(design, /rollback/i);
  assert.match(design, /never.*development-only.*cleanup_test_dev/i);
 });
+
+test("production configuration matrix is fail-closed and route remains unwired", async () => {
+ const { pathToFileURL } = require("node:url");
+ const policy = await import(pathToFileURL(path.resolve(__dirname, "../lib/pledge/production-policy.mjs")).href);
+ const base = {
+  VERCEL: "1",
+  VERCEL_ENV: "production",
+  CTG_PLEDGE_PROD_ENABLED: "1",
+  CTG_PLEDGE_PROD_SUPABASE_URL: "https://uvyojkqnuaxxellhomsp.supabase.co",
+  CTG_PLEDGE_PROD_CANONICAL_ORIGIN: "https://celebratethegame.org",
+  CTG_PLEDGE_PROD_SERVICE_ROLE_KEY: "sb_secret_" + "x".repeat(40),
+  CTG_PLEDGE_PROD_HASH_SECRET: "h".repeat(64),
+ };
+ assert.equal(policy.productionPledgeConfigured({}), false);
+ assert.equal(policy.productionPledgeConfigured(base), true);
+ for (const key of ["VERCEL", "VERCEL_ENV", "CTG_PLEDGE_PROD_ENABLED", "CTG_PLEDGE_PROD_SUPABASE_URL",
+  "CTG_PLEDGE_PROD_CANONICAL_ORIGIN", "CTG_PLEDGE_PROD_SERVICE_ROLE_KEY", "CTG_PLEDGE_PROD_HASH_SECRET"]) {
+  const missing = { ...base };
+  delete missing[key];
+  assert.equal(policy.productionPledgeConfigured(missing), false, "Missing " + key + " must disable");
+ }
+ for (const override of [
+  { VERCEL: "0" },
+  { VERCEL_ENV: "preview" },
+  { VERCEL_ENV: "development" },
+  { CTG_PLEDGE_PROD_ENABLED: "0" },
+  { CTG_PREVIEW_FIXTURES: "1" },
+  { NEXT_PUBLIC_CTG_FIXTURE_MODE: "1" },
+  { CTG_PLEDGE_PROD_SUPABASE_URL: "https://wkgyajmdxygnbfwxdgrz.supabase.co" },
+  { CTG_PLEDGE_PROD_CANONICAL_ORIGIN: "https://evil.example" },
+  { CTG_PLEDGE_PROD_CANONICAL_ORIGIN: "http://celebratethegame.org" },
+  { CTG_PLEDGE_PROD_SERVICE_ROLE_KEY: "sb_publishable_example" },
+  { CTG_PLEDGE_PROD_HASH_SECRET: "short" },
+ ]) {
+  assert.equal(policy.productionPledgeConfigured({ ...base, ...override }), false, JSON.stringify(override));
+ }
+ const valid = { origin: "https://celebratethegame.org", host: "celebratethegame.org", protocol: "https:" };
+ assert.equal(policy.productionPledgeOriginAllowed(base, valid), true);
+ for (const bad of [
+  { ...valid, origin: null },
+  { ...valid, origin: "https://evil.example" },
+  { ...valid, host: "evil.example" },
+  { ...valid, host: "www.celebratethegame.org" },
+  { ...valid, protocol: "http:" },
+ ]) assert.equal(policy.productionPledgeOriginAllowed(base, bad), false);
+ assert.equal(policy.productionPledgeOriginAllowed({ ...base, CTG_PLEDGE_PROD_ENABLED: "0" }, valid), false);
+ assert.equal(policy.productionPledgeOriginAllowed(
+  { ...base, CTG_PLEDGE_PROD_CANONICAL_ORIGIN: "https://www.celebratethegame.org" },
+  { origin: "https://www.celebratethegame.org", host: "www.celebratethegame.org", protocol: "https:" },
+ ), true);
+ const adapter = read("lib/pledge/production.ts");
+ assert.match(adapter, /import "server-only"/);
+ assert.match(adapter, /if \(!productionPledgeEnabled\(\)\) throw new Error/);
+ const api = read("app/api/pledge/route.ts") + read("app/api/pledge/teams/route.ts");
+ assert.doesNotMatch(api, /productionPledgeEnabled|productionPledgeDb/);
+});
