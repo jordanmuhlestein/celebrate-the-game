@@ -23,8 +23,8 @@ POST /api/pledge creates a secure, HTTP-only, SameSite=Lax browser receipt if no
 GET /api/pledge returns a count only when development recording is enabled. No public user can fetch individual pledges. Team selections are optional and come after successful affirmation, with up to twelve distinct valid school slugs checked against the read-only directory.
 
 ## Remaining before release
-- Complete CI, browser accessibility/mobile checks, same-origin and repeated-click tests.
+- Complete latest CI, browser accessibility/mobile checks, and enabled-development HTTP checks for same-origin and repeated-click behavior. Fixture CI now exercises actual HTTP requests and ensures endpoints return 503 without writing.
 - Test live dev endpoints with private development credentials, then remove synthetic test records before any publication.
-- Review the share-card design and production migration separately.
+- The optional printable keepsake at `/pledge/print` is in draft (no personal information); review its typography and printing before launch. A downloadable social image card is not yet implemented; review that separately.
 - Add a production-specific, separately reviewed backend only after explicit owner authorization.
-- Add lifecycle cleanup for expired rate windows; avoid long-term retention of temporary anti-abuse hashes.
+- Add lifecycle cleanup for expired rate windows; avoid long-term retention of temporary anti-abuse hashes. The current rate windows are keyed by hourly HMACs and have no automatic deletion yet.
