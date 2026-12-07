@@ -31,3 +31,19 @@ GET /api/pledge returns a count only when development recording is enabled. No p
 
 ## Cleanup verification (development, December 7, 2026)
 The `public.ctg_pledge_record_dev` database function now prunes old `ctg_pledge.rate_windows` rows (48-hour cutoff) inside the existing transaction. A rolled-back transaction verified old-bucket removal, ordinary recording and duplicate protection. Anonymous function execution remains blocked, and zero test pledges were retained. This change was made only in development; a separately reviewed production migration would be required later.
+
+## Isolated live HTTP integration test (staged, not yet executed)
+
+We deliberately **do not** add development credentials to Vercel Preview: CTG's `next.config.ts` deliberately turns every Vercel Preview build into a no-database fixture build. The existing public Vercel project's no-preview deployment policy remains intact. No extra paid Vercel project is needed.
+
+For a trusted local checkout of this draft branch, privately set the four `CTG_PLEDGE_DEV_*` server-side values described above. Do not paste any secrets into a chat, commit them to GitHub, or upload a local `.env` file. In local development only, the optional school selector uses CTG's **representative fixture directory** because the development Supabase project does not contain the full `public.schools` table. This is a test substitute, not the final school directory for production.
+
+With Node.js 22+ and dependencies installed, execute:
+
+```bash
+node scripts/check-pledge-development-http.mjs
+```
+
+The script starts a local-only development server, creates one synthetic pledge, checks successful and duplicate HTTP submission, 403 for missing/forged Origin, the HTTP-only receipt cookie, accurate counter, duplicate team selections, rejection of an unknown school, and replacement of favorites. It then invokes `public.ctg_pledge_cleanup_test_dev` with the server-only development key to delete the exact synthetic pledge and rate windows. The cleanup RPC is restricted to `service_role`, not browser callers, and is **development-only**. In case the test aborts before receiving a receipt, confirm the development database is clean; never carry its cleanup RPC into production.
+
+This script **has not yet been run with live development credentials**. Its successful execution is a release prerequisite, alongside real browser/mobile visual QA. The safe fixture-mode HTTP smoke test already passes in CI without database credentials.
