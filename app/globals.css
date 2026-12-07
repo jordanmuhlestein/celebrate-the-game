@@ -208,6 +208,19 @@ body {
   .site-nav__links a { transition: none; }
 }
 
+/* The pledge keepsake prints by itself, without site navigation or footer.
+   Restrict these rules to the keepsake route, not other site printouts. */
+@media print {
+  body:has(main[data-pledge-keepsake]) {
+    display: block !important;
+    min-height: 0 !important;
+  }
+  body:has(main[data-pledge-keepsake]) .site-nav,
+  body:has(main[data-pledge-keepsake]) footer {
+    display: none !important;
+  }
+}
+
 .experience-page {
   min-width: 0;
   overflow-wrap: anywhere;
