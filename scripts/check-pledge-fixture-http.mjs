@@ -30,6 +30,11 @@ try {
   const html = await page.text();
   assert.match(html, /Take the Celebrate The Game Pledge/);
   assert.match(html, /I pledge to cheer for the teams I love and welcome every fan/);
+  // The read-only preview must expose all schools, including those absent
+  // from the older 102-school sample. No database credentials are used.
+  for (const name of ["Boise State University", "University of Notre Dame", "Wake Forest University"]) {
+    assert.ok(html.includes(name), "Complete preview school catalog is missing " + name);
+  }
   assert.match(html, /Design preview only/);
 
   const count = await fetch(base + "/api/pledge");
