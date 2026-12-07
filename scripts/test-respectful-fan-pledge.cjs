@@ -70,7 +70,7 @@ test("live development HTTP runner is explicit, localhost-only, and cleans up sy
  const options=read("app/pledge/page.tsx");
  const route=read("app/api/pledge/teams/route.ts");
  assert.match(options,/developmentPledgeEnabled\(\)/);
- assert.match(route,/fixtureTables\.schools/);
+ assert.match(route,/pledgeSchoolCatalog\.map/);
 });
 
 test("confirmation heading takes focus and team actions have accessible names", () => {
@@ -96,10 +96,10 @@ test("keepsake is isolated from site chrome and vertically centered in print", (
 
 test("canonical unusual school slugs rely on the exact directory allowlist", () => {
  const route = read("app/api/pledge/teams/route.ts");
- const fixtures = read("lib/preview/fixtures.ts");
+ const catalog = read("lib/pledge/schoolCatalog.ts");
  const integration = read("scripts/check-pledge-development-http.mjs");
  for (const slug of ["san-jose-state-", "miami-(ohio)", "nevada---las-vegas"]) {
-   assert.ok(fixtures.includes('slug: "' + slug + '"'), "Fixture should include " + slug);
+   assert.ok(catalog.includes('"slug": "' + slug + '"'), "Canonical catalog should include " + slug);
    assert.ok(integration.includes('"' + slug + '"'), "Integration should test " + slug);
  }
  assert.match(route, /unique\.some\(slug => !known\.has\(slug\)\)/);
@@ -124,4 +124,24 @@ test("shareable PNG card preserves all pledge sentences and requires no personal
  assert.match(ui, /Download a shareable pledge card/);
  const workflow = read(".github/workflows/pledge-visual-qa.yml");
  assert.match(workflow, /pledge-share-card\.png/);
+});
+
+test("pledge uses exact complete 138-school catalog in development and read-only previews", () => {
+ const source = read("lib/pledge/schoolCatalog.ts");
+ const match = source.match(/export const pledgeSchoolCatalog: readonly PledgeSchoolOption\[\] = (\[[\s\S]*\]);\s*$/);
+ assert.ok(match, "Complete development school catalog must be parseable");
+ const records = JSON.parse(match[1]);
+ assert.equal(records.length, 138);
+ const slugs = records.map(s => s.slug);
+ assert.equal(new Set(slugs).size, 138);
+ assert.ok(records.every(s => s.name && /^[a-z0-9][-a-z0-9()]{0,127}$/.test(s.slug)));
+ for (const slug of ["boise-state", "notre-dame", "wake-forest", "san-jose-state-", "miami-(ohio)", "nevada---las-vegas"]) {
+   assert.ok(slugs.includes(slug), "Missing canonical school " + slug);
+ }
+ const page = read("app/pledge/page.tsx");
+ const api = read("app/api/pledge/teams/route.ts");
+ assert.match(page, /pledgeSchoolCatalog\.map\(s => \(\{ slug: s\.slug, name: s\.name \}\)\)/);
+ assert.match(api, /pledgeSchoolCatalog\.map\(s => s\.slug\)/);
+ assert.match(page, /supabase\.from\("schools"\)/, "Live school directory must remain authoritative outside fixtures");
+ assert.doesNotMatch(api, /fixtureTables\.schools/);
 });
