@@ -317,6 +317,18 @@ test("HTTP fails closed without a trusted client identity or when the RPC fails"
   } finally { await unavailable.close(); }
 });
 
+test("invalid database counter responses fail closed instead of showing zero", async () => {
+  const db = { async rpc() { return { data: null, error: null }; } };
+  const harness = await startHarness({ db });
+  try {
+    const count = await fetch(harness.base + "/api/pledge");
+    assert.equal(count.status, 503, "Null counter must not masquerade as zero");
+    const post = await fetch(harness.base + "/api/pledge", { method: "POST", headers: json });
+    assert.equal(post.status, 503, "Null record result must not produce receipt");
+    assert.equal(post.headers.get("set-cookie"), null);
+  } finally { await harness.close(); }
+});
+
 test("proposed HTTP module is not wired to production pledge routes or to credentials", () => {
   const pledge = fs.readFileSync(path.resolve(__dirname, "../app/api/pledge/route.ts"), "utf8");
   const teams = fs.readFileSync(path.resolve(__dirname, "../app/api/pledge/teams/route.ts"), "utf8");
