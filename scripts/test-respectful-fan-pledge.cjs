@@ -72,3 +72,24 @@ test("live development HTTP runner is explicit, localhost-only, and cleans up sy
  assert.match(options,/developmentPledgeEnabled\(\)/);
  assert.match(route,/fixtureTables\.schools/);
 });
+
+test("confirmation heading takes focus and team actions have accessible names", () => {
+ const ui = read("app/pledge/PledgeExperience.tsx");
+ assert.match(ui, /confirmationHeadingRef\.current\?\.focus\(\)/);
+ assert.match(ui, /tabIndex=\{-1\} ref=\{confirmationHeadingRef\}/);
+ assert.match(ui, /aria-labelledby="pledge-confirmed-heading"/);
+ assert.match(ui, /role="status" aria-live="polite"/);
+ assert.match(ui, /aria-label=\{`Add \$\{s\.name\} to favorite teams`\}/);
+ assert.match(ui, /aria-label=\{`Remove \$\{schools\.find/);
+ assert.match(ui, /searchRef\.current\?\.focus\(\)/);
+});
+test("keepsake is isolated from site chrome and vertically centered in print", () => {
+ const css = read("app/pledge/print/Keepsake.module.css");
+ const globals = read("app/globals.css");
+ const page = read("app/pledge/print/page.tsx");
+ assert.match(page, /data-pledge-keepsake/);
+ assert.match(css, /@media print/);
+ assert.match(css, /justify-content: center/);
+ assert.match(css, /min-height: 9\.4in/);
+ assert.match(globals, /body:has\(main\[data-pledge-keepsake\]\) footer/);
+});
