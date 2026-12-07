@@ -1,0 +1,19 @@
+.page { background: #f4f0e6; min-height: 80vh; padding: 36px 16px; color: #234448; text-align: center; }
+.paper { background: #f4f0e6; max-width: 720px; padding: clamp(26px, 7vw, 76px) clamp(24px, 7vw, 65px); border: 2px solid #b78a42; margin: 0 auto; }
+.brand { text-transform: uppercase; font-size: .85rem; letter-spacing: .14em; font-weight: 700; }
+.rule { height: 2px; width: 55px; background: #b78a42; margin: 28px auto; }
+.paper h1 { font: 600 clamp(1.8rem, 4vw, 2.5rem)/1.2 Georgia,"Times New Roman",serif; margin: 0; }
+.pledge { margin: 44px auto; max-width: 530px; font: clamp(1.1rem, 2.4vw, 1.38rem)/1.55 Georgia,"Times New Roman",serif; }
+.pledge p { margin: 0 0 26px; }
+.pledge .last { font-weight: 700; margin-bottom: 0; }
+.motto { font-size: .8rem; letter-spacing: .02em; margin: 0; }
+.instructions { max-width: 600px; margin: 24px auto 0; font-size: .89rem; }
+@page { size: letter portrait; margin: .65in; }
+@media print {
+  :global(header), :global(footer), :global(nav) { display: none !important; }
+  .page { padding: 0; min-height: 0; }
+  .paper { width: 100%; max-width: none; min-height: 8.5in; padding: .7in .45in; border: 2px solid #b78a42; break-inside: avoid; }
+  .pledge { font-size: 17pt; }
+  .paper h1 { font-size: 27pt; }
+  .instructions { display: none; }
+}
