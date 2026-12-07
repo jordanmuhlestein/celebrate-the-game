@@ -39,3 +39,12 @@ test("teams only follow affirmation and stay optional",()=>{
  assert.match(route,/Unrecognized school/);
  assert.match(route,/ctg_pledge_set_teams_dev/);
 });
+
+test("read-only fixture builds alias out every pledge backend reference", () => {
+ const config = read("next.config.ts");
+ const stub = read("lib/pledge/fixture-development.ts");
+ assert.match(config, /"@\/lib\/pledge\/development": pledgeStub/);
+ assert.match(config, /config\.resolve\.alias\["@\/lib\/pledge\/development"\] = resolve\(pledgeStub\)/);
+ assert.match(stub, /developmentPledgeEnabled\(\): boolean \{ return false; \}/);
+ assert.doesNotMatch(stub, /@supabase\/supabase-js|createClient\(/);
+});
