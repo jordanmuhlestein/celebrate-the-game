@@ -13,7 +13,7 @@ const pledge = [
 ];
 export default function PledgeKeepsake() {
   return (
-    <main className={styles.page}>
+    <main className={styles.page} data-pledge-keepsake>
       <section className={styles.paper} aria-label="Printable Respectful Fan Pledge">
         <p className={styles.brand}>Celebrate The Game</p>
         <div className={styles.rule} aria-hidden="true" />
