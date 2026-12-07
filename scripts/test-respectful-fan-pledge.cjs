@@ -105,3 +105,23 @@ test("canonical unusual school slugs rely on the exact directory allowlist", () 
  assert.match(route, /unique\.some\(slug => !known\.has\(slug\)\)/);
  assert.match(route, /s\.length < 1 \|\| s\.length > 128/);
 });
+
+test("shareable PNG card preserves all pledge sentences and requires no personal data", () => {
+ const share = read("app/pledge/share-card/route.tsx");
+ const ui = read("app/pledge/PledgeExperience.tsx");
+ const expected = [
+  "I pledge to cheer for the teams I love and welcome every fan.",
+  "In victory or defeat, I will treat opponents and officials with kindness and respect.",
+  "I will honor what makes each team special.",
+  "I will celebrate the game.",
+ ];
+ for (const sentence of expected) assert.ok(share.includes('"' + sentence + '"'));
+ assert.match(share, /new ImageResponse/);
+ assert.match(share, /width: 1200, height: 630/);
+ assert.match(share, /Content-Disposition/);
+ assert.doesNotMatch(share, /NEXT_PUBLIC_|process\.env|createClient|cookies\(/);
+ assert.match(ui, /href="\/pledge\/share-card"/);
+ assert.match(ui, /Download a shareable pledge card/);
+ const workflow = read(".github/workflows/pledge-visual-qa.yml");
+ assert.match(workflow, /pledge-share-card\.png/);
+});
