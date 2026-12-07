@@ -63,12 +63,12 @@ test("printable keepsake preserves the approved wording without requiring an acc
 test("live development HTTP runner is explicit, localhost-only, and cleans up synthetic receipt", () => {
  const source=read("scripts/check-pledge-development-http.mjs");
  assert.match(source,/CTG_PLEDGE_DEV_WRITES_ENABLED/);
- assert.match(source,/127\\.0\\.0\\.1/);
+ assert.match(source,/127\.0\.0\.1/);
  assert.match(source,/ctg_pledge_cleanup_test_dev/);
  assert.match(source,/already_recorded/);
  assert.match(source,/Origin: "http:\/\/example.org"/);
  const options=read("app/pledge/page.tsx");
  const route=read("app/api/pledge/teams/route.ts");
- assert.match(options,/developmentPledgeEnabled\\(\\)/);
- assert.match(route,/fixtureTables\\.schools/);
+ assert.match(options,/developmentPledgeEnabled\(\)/);
+ assert.match(route,/fixtureTables\.schools/);
 });
