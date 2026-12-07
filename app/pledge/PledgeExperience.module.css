@@ -1,0 +1,71 @@
+.page {
+  background: var(--ctg-warm-ivory, #f4f0e6);
+  color: var(--ctg-heritage-teal, #234448);
+  min-height: 70vh;
+  padding: clamp(28px, 6vw, 72px) 16px;
+}
+.container {
+  max-width: 790px;
+  margin: 0 auto;
+}
+.frame {
+  border: 1px solid #c7b58e;
+  padding: clamp(30px, 7vw, 75px) clamp(20px, 7vw, 70px);
+  text-align: center;
+}
+.brand {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.rule {
+  display: block;
+  width: 52px;
+  height: 2px;
+  background: #a98036;
+  margin: 24px auto 28px;
+}
+.heading {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.85rem, 4vw, 2.6rem);
+  line-height: 1.17;
+  font-weight: 600;
+  text-wrap: balance;
+  margin: 0;
+}
+.pledge {
+  max-width: 560px;
+  margin: 40px auto;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.12rem, 2.2vw, 1.35rem);
+  line-height: 1.65;
+}
+.pledge p { margin: 0 0 22px; }
+.pledge .closing { font-weight: 700; margin-bottom: 0; }
+.action { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.button {
+  background: #234448;
+  color: white;
+  border: 2px solid #234448;
+  border-radius: 6px;
+  padding: 15px 28px;
+  font: inherit;
+  font-weight: 700;
+  min-height: 48px;
+  cursor: pointer;
+}
+.button:hover { background: #315a5d; }
+.button:focus-visible, .reset:focus-visible, .links a:focus-visible { outline: 3px solid #a98036; outline-offset: 4px; }
+.note { color: #445e5c; margin: 0; font-size: 0.88rem; }
+.previewNote { color: #5c5850; font-size: 0.83rem; margin: 0; }
+.confirmation { border-top: 1px solid #c7b58e; padding-top: 28px; }
+.confirmation h2 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 15px; }
+.confirmation p { margin: 0 0 15px; }
+.links { display: flex; flex-wrap: wrap; gap: 12px 20px; justify-content: center; margin: 26px 0; }
+.links a { color: #234448; font-weight: 700; text-underline-offset: 4px; }
+.reset { background: transparent; border: 0; text-decoration: underline; color: #234448; font: inherit; cursor: pointer; padding: 10px; }
+@media (prefers-reduced-motion: reduce) {
+  .button { transition: none; }
+}
