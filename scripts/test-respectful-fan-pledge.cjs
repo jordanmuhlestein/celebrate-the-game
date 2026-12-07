@@ -48,3 +48,14 @@ test("read-only fixture builds alias out every pledge backend reference", () => 
  assert.match(stub, /developmentPledgeEnabled\(\): boolean \{ return false; \}/);
  assert.doesNotMatch(stub, /@supabase\/supabase-js|createClient\(/);
 });
+
+test("printable keepsake preserves the approved wording without requiring an account", () => {
+ const print = read("app/pledge/print/page.tsx");
+ const css = read("app/pledge/print/Keepsake.module.css");
+ const ui = read("app/pledge/PledgeExperience.tsx");
+ const expected = ["I pledge to cheer for the teams I love and welcome every fan.","In victory or defeat, I will treat opponents and officials with kindness and respect.","I will honor what makes each team special.","I will celebrate the game."];
+ for (const sentence of expected) assert.ok(print.includes('"' + sentence + '"'));
+ assert.match(ui, /href="\/pledge\/print"/);
+ assert.match(css, /@media print/);
+ assert.match(print, /robots: \{ index: false, follow: false \}/);
+});
