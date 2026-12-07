@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 type SchoolOption = { slug: string; name: string };
 async function schoolOptions(): Promise<SchoolOption[]> {
-  if (process.env.CTG_PREVIEW_FIXTURES === "1" || process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1") {
+  if (process.env.CTG_PREVIEW_FIXTURES === "1" || process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1" || developmentPledgeEnabled()) {
     return fixtureTables.schools.map(s => ({ slug: s.SchoolSlug, name: s.SchoolName })).sort((a,b) => a.name.localeCompare(b.name));
   }
   try {
