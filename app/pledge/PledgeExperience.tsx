@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import styles from "./PledgeExperience.module.css";
 
 const pledge = [
@@ -11,8 +11,51 @@ const pledge = [
   "I will celebrate the game.",
 ] as const;
 
-export default function PledgeExperience() {
-  const [previewConfirmed, setPreviewConfirmed] = useState(false);
+type SchoolOption = { slug: string; name: string };
+export default function PledgeExperience({ schools, developmentEnabled }: { schools: SchoolOption[]; developmentEnabled: boolean }) {
+  const [confirmed, setConfirmed] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [problem, setProblem] = useState("");
+  const [count, setCount] = useState<number | null>(null);
+  const [search, setSearch] = useState("");
+  const [selected, setSelected] = useState<string[]>([]);
+  const [teamStatus, setTeamStatus] = useState("");
+  const [teamSaving, setTeamSaving] = useState(false);
+  useEffect(() => {
+    if (!developmentEnabled) return;
+    let active = true;
+    void fetch("/api/pledge", { cache: "no-store" })
+      .then(async r => { if (!r.ok) throw new Error("Counter unavailable"); return r.json(); })
+      .then((result: { count?: number }) => { if (active && typeof result.count === "number") setCount(result.count); })
+      .catch(() => { /* Do not show a made-up public count. */ });
+    return () => { active = false; };
+  }, [developmentEnabled]);
+
+  async function affirm() {
+    if (!developmentEnabled) { setConfirmed(true); return; } // fixture: illustration only
+    if (saving) return;
+    setSaving(true); setProblem("");
+    try {
+      const response = await fetch("/api/pledge", { method: "POST", cache: "no-store", headers: { "Content-Type": "application/json" } });
+      const result = await response.json();
+      if (!response.ok || !["recorded", "already_recorded"].includes(result.status)) throw new Error(result.error || "Please try again.");
+      if (typeof result.count === "number") setCount(result.count);
+      setConfirmed(true);
+    } catch (error) {
+      setProblem(error instanceof Error ? error.message : "Unable to record your pledge. Please try again.");
+    } finally { setSaving(false); }
+  }
+  async function saveTeams() {
+    if (teamSaving || !developmentEnabled) return;
+    setTeamSaving(true); setTeamStatus("");
+    try {
+      const r = await fetch("/api/pledge/teams", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ slugs: selected }) });
+      if (!r.ok) throw new Error("Could not save your favorite teams.");
+      setTeamStatus("Your favorite teams were saved.");
+    } catch (error) { setTeamStatus(error instanceof Error ? error.message : "Please try again."); }
+    finally { setTeamSaving(false); }
+  }
+  const matches = schools.filter(s => !selected.includes(s.slug) && (s.name.toLowerCase().includes(search.toLowerCase()) || s.slug.includes(search.toLowerCase()))).slice(0, 12);
 
   return (
     <main className={styles.page}>
@@ -28,29 +71,50 @@ export default function PledgeExperience() {
               </p>
             ))}
           </section>
-          {!previewConfirmed ? (
+          {!confirmed ? (
             <div className={styles.action}>
-              <button type="button" className={styles.button} onClick={() => setPreviewConfirmed(true)}>
-                I Take the Pledge
+              <button type="button" className={styles.button} onClick={() => void affirm()} disabled={saving}>
+                {saving ? "Recording..." : "I Take the Pledge"}
               </button>
               <p className={styles.note}>Free. Voluntary. No account required.</p>
-              <p className={styles.previewNote}>Design preview only. This button does not record a pledge.</p>
+              {!developmentEnabled && <p className={styles.previewNote}>Design preview only. This button does not record a pledge.</p>}
+              {problem && <p role="alert" className={styles.error}>{problem}</p>}
             </div>
           ) : (
             <section className={styles.confirmation} role="status" aria-live="polite">
               <h2>Welcome to the team. Every team.</h2>
               <p>Thank you for celebrating the game with us.</p>
-              <p className={styles.previewNote}>This is a preview of the confirmation experience. No pledge was recorded.</p>
+              {!developmentEnabled && <p className={styles.previewNote}>This is a preview of the confirmation experience. No pledge was recorded.</p>}
+              {schools.length > 0 && (
+                <div className={styles.teams}>
+                  <h3>Favorite teams <span>(optional)</span></h3>
+                  <p>Every fan belongs. Choose as many as you like, up to twelve.</p>
+                  <label htmlFor="pledge-team-search">Find a school</label>
+                  <input id="pledge-team-search" value={search} onChange={e => setSearch(e.target.value)} placeholder="Search schools" autoComplete="off" />
+                  <div className={styles.selected} aria-label="Selected schools">
+                    {selected.map(slug => (
+                      <button type="button" key={slug} onClick={() => { setSelected(v => v.filter(s => s !== slug)); setTeamStatus(""); }}>
+                        {schools.find(s => s.slug === slug)?.name ?? slug} ×
+                      </button>
+                    ))}
+                  </div>
+                  {selected.length < 12 && <div className={styles.results}>
+                    {matches.map(s => <button type="button" key={s.slug} onClick={() => { setSelected(v => [...v, s.slug]); setSearch(""); setTeamStatus(""); }}>+ {s.name}</button>)}
+                  </div>}
+                  {developmentEnabled && <button type="button" className={styles.teamSave} onClick={() => void saveTeams()} disabled={teamSaving}>{teamSaving ? "Saving..." : "Save favorite teams"}</button>}
+                  {!developmentEnabled && <p className={styles.previewNote}>Team choices in this preview are not saved.</p>}
+                  {teamStatus && <p role="status">{teamStatus}</p>}
+                </div>
+              )}
               <div className={styles.links}>
                 <Link href="/schools">Discover a school</Link>
                 <Link href="/rivalries">Explore a rivalry</Link>
                 <Link href="/experiences">Experience a tradition</Link>
               </div>
-              <button type="button" className={styles.reset} onClick={() => setPreviewConfirmed(false)}>
-                View the pledge again
-              </button>
+              {!developmentEnabled && <button type="button" className={styles.reset} onClick={() => { setConfirmed(false); setSelected([]); }}>View the pledge again</button>}
             </section>
           )}
+          {count !== null && <p className={styles.counter}>{count.toLocaleString()} online pledges recorded (development testing)</p>}
         </div>
       </div>
     </main>
