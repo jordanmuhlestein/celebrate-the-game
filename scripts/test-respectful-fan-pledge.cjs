@@ -145,3 +145,20 @@ test("pledge uses exact complete 138-school catalog in development and read-only
  assert.match(page, /supabase\.from\("schools"\)/, "Live school directory must remain authoritative outside fixtures");
  assert.doesNotMatch(api, /fixtureTables\.schools/);
 });
+
+test("production launch remains explicitly off and separate from dev backend", () => {
+ const gate = read("lib/pledge/development.ts");
+ const api = read("app/api/pledge/route.ts");
+ const teams = read("app/api/pledge/teams/route.ts");
+ const design = read("docs/pledge/PRODUCTION-READINESS.md");
+ assert.match(gate, /process\.env\.VERCEL_ENV !== "production"/);
+ assert.match(gate, /const DEVELOPMENT_REF = "wkgyajmdxygnbfwxdgrz"/);
+ assert.match(api, /if \(!developmentPledgeEnabled\(\)\)/);
+ assert.match(teams, /if \(!developmentPledgeEnabled\(\)\)/);
+ assert.doesNotMatch(api + teams, /CTG_PLEDGE_PROD_ENABLED|CTG_PLEDGE_PROD_SERVICE_ROLE_KEY/);
+ assert.match(design, /NOT AUTHORIZED TO DEPLOY/);
+ assert.match(design, /CTG_PLEDGE_PROD_ENABLED/);
+ assert.match(design, /live.*public\.schools/i);
+ assert.match(design, /rollback/i);
+ assert.match(design, /never.*development-only.*cleanup_test_dev/i);
+});
