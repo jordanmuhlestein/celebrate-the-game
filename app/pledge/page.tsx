@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { fixtureTables } from "@/lib/preview/fixtures";
 import PledgeExperience from "./PledgeExperience";
+import { developmentPledgeEnabled } from "@/lib/pledge/development";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -21,6 +22,6 @@ async function schoolOptions(): Promise<SchoolOption[]> {
 }
 export default async function PledgePage() {
   const fixture = process.env.CTG_PREVIEW_FIXTURES === "1" || process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1";
-  const developmentEnabled = !fixture && process.env.VERCEL_ENV !== "production" && process.env.CTG_PLEDGE_DEV_WRITES_ENABLED === "1";
+  const developmentEnabled = !fixture && developmentPledgeEnabled();
   return <PledgeExperience schools={await schoolOptions()} developmentEnabled={developmentEnabled} />;
 }
