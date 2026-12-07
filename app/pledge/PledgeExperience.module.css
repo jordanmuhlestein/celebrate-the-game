@@ -69,3 +69,20 @@
 @media (prefers-reduced-motion: reduce) {
   .button { transition: none; }
 }
+
+.button:disabled,.teamSave:disabled { opacity: 0.65; cursor: wait; }
+.error { color: #8b2525; font-weight: 600; margin: 8px 0; }
+.teams { text-align: left; margin: 36px auto 0; padding: 22px; max-width: 520px; border: 1px solid #c7b58e; border-radius: 5px; }
+.teams h3 { font-family: Georgia,"Times New Roman",serif; font-size: 1.3rem; margin: 0 0 8px; }
+.teams h3 span { font-family: Arial,sans-serif; font-size: .8rem; font-weight: normal; }
+.teams p { margin: 0 0 16px; }
+.teams label { display: block; font-weight: 700; margin-bottom: 6px; }
+.teams input { width: 100%; min-height: 44px; padding: 10px; border: 1px solid #6a7975; border-radius: 4px; background: white; color: #234448; }
+.teams input:focus-visible,.teams button:focus-visible { outline: 3px solid #a98036; outline-offset: 2px; }
+.selected { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.selected button { padding: 7px 10px; color: white; background: #234448; border: 0; border-radius: 4px; }
+.results { display: flex; flex-direction: column; max-height: 225px; overflow-y: auto; margin-top: 10px; border: 1px solid #d4c4a2; }
+.results button { padding: 8px 12px; text-align: left; border: 0; border-bottom: 1px solid #e4d9c4; background: transparent; color: #234448; cursor: pointer; }
+.results button:hover { background: #e8e0ce; }
+.teamSave { margin-top: 16px; min-height: 44px; padding: 9px 16px; border: 0; background: #234448; color: white; border-radius: 4px; font-weight: 700; cursor: pointer; }
+.counter { font-size: .82rem; color: #4c6460; margin: 30px 0 0; }
