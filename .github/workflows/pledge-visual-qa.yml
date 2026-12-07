@@ -71,6 +71,11 @@ jobs:
           "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage \
             --no-pdf-header-footer --print-to-pdf=out/pledge-qa/keepsake-print.pdf \
             http://127.0.0.1:3400/pledge/print >/dev/null 2>&1
+          curl -fsS -D /tmp/ctg-pledge-share.headers \
+            -o out/pledge-qa/pledge-share-card.png http://127.0.0.1:3400/pledge/share-card
+          grep -i '^content-type: image/png' /tmp/ctg-pledge-share.headers
+          grep -i '^content-disposition: attachment' /tmp/ctg-pledge-share.headers
+          file out/pledge-qa/pledge-share-card.png | grep -F 'PNG image data, 1200 x 630'
           for file in out/pledge-qa/*; do test -s "$file"; done
           if ! command -v pdfinfo >/dev/null 2>&1; then
             sudo apt-get update -qq
