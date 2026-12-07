@@ -100,6 +100,14 @@ try {
   assert.equal(canonical.status, 200, "Canonical punctuated school slugs must be accepted");
   assert.equal((await canonical.json()).teams, 3);
 
+  const newlyCovered = await fetch(base + "/api/pledge/teams", {
+    method: "POST",
+    headers: { Origin: base, Cookie: cookieHeader, "Content-Type": "application/json" },
+    body: JSON.stringify({ slugs: ["boise-state", "notre-dame", "wake-forest"] }),
+  });
+  assert.equal(newlyCovered.status, 200, "Schools formerly absent from preview fixtures must save");
+  assert.equal((await newlyCovered.json()).teams, 3);
+
   const replace = await fetch(base + "/api/pledge/teams", {
     method: "POST",
     headers: { Origin: base, Cookie: cookieHeader, "Content-Type": "application/json" },
