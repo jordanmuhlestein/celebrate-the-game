@@ -27,4 +27,7 @@ GET /api/pledge returns a count only when development recording is enabled. No p
 - Test live dev endpoints with private development credentials, then remove synthetic test records before any publication.
 - The optional printable keepsake at `/pledge/print` is in draft (no personal information); review its typography and printing before launch. A downloadable social image card is not yet implemented; review that separately.
 - Add a production-specific, separately reviewed backend only after explicit owner authorization.
-- Add lifecycle cleanup for expired rate windows; avoid long-term retention of temporary anti-abuse hashes. The current rate windows are keyed by hourly HMACs and have no automatic deletion yet.
+- Development recording now removes rate-limit hashes older than 48 hours on the next pledge submission. **Low-traffic caveat:** cleanup is opportunistic, not scheduled; dormant databases retain expired buckets until another submission. Review whether a scheduled cleanup is warranted when real traffic exists.
+
+## Cleanup verification (development, December 7, 2026)
+The `public.ctg_pledge_record_dev` database function now prunes old `ctg_pledge.rate_windows` rows (48-hour cutoff) inside the existing transaction. A rolled-back transaction verified old-bucket removal, ordinary recording and duplicate protection. Anonymous function execution remains blocked, and zero test pledges were retained. This change was made only in development; a separately reviewed production migration would be required later.
