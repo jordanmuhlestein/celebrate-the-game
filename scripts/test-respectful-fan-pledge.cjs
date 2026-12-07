@@ -93,3 +93,15 @@ test("keepsake is isolated from site chrome and vertically centered in print", (
  assert.match(css, /min-height: 9\.4in/);
  assert.match(globals, /body:has\(main\[data-pledge-keepsake\]\) footer/);
 });
+
+test("canonical unusual school slugs rely on the exact directory allowlist", () => {
+ const route = read("app/api/pledge/teams/route.ts");
+ const fixtures = read("lib/preview/fixtures.ts");
+ const integration = read("scripts/check-pledge-development-http.mjs");
+ for (const slug of ["san-jose-state-", "miami-(ohio)", "nevada---las-vegas"]) {
+   assert.ok(fixtures.includes('slug: "' + slug + '"'), "Fixture should include " + slug);
+   assert.ok(integration.includes('"' + slug + '"'), "Integration should test " + slug);
+ }
+ assert.match(route, /unique\.some\(slug => !known\.has\(slug\)\)/);
+ assert.match(route, /s\.length < 1 \|\| s\.length > 128/);
+});
