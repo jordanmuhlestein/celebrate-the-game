@@ -23,7 +23,7 @@ POST /api/pledge creates a secure, HTTP-only, SameSite=Lax browser receipt if no
 GET /api/pledge returns a count only when development recording is enabled. No public user can fetch individual pledges. Team selections are optional and come after successful affirmation, with up to twelve distinct valid school slugs checked against the read-only directory.
 
 ## Remaining before release
-- Complete latest CI, browser accessibility/mobile checks, and enabled-development HTTP checks for same-origin and repeated-click behavior. Fixture CI now exercises actual HTTP requests and ensures endpoints return 503 without writing.
+- Complete current-commit CI and an automated browser print/a11y check. The development HTTP integration and desktop/mobile visual interaction tests have passed as noted below. Fixture CI on an earlier commit verified endpoints return 503 without writing.
 - Test live dev endpoints with private development credentials, then remove synthetic test records before any publication.
 - The optional printable keepsake at `/pledge/print` is in draft (no personal information); review its typography and printing before launch. A downloadable social image card is not yet implemented; review that separately.
 - Add a production-specific, separately reviewed backend only after explicit owner authorization.
@@ -32,7 +32,7 @@ GET /api/pledge returns a count only when development recording is enabled. No p
 ## Cleanup verification (development, December 7, 2026)
 The `public.ctg_pledge_record_dev` database function now prunes old `ctg_pledge.rate_windows` rows (48-hour cutoff) inside the existing transaction. A rolled-back transaction verified old-bucket removal, ordinary recording and duplicate protection. Anonymous function execution remains blocked, and zero test pledges were retained. This change was made only in development; a separately reviewed production migration would be required later.
 
-## Isolated live HTTP integration test (staged, not yet executed)
+## Isolated live HTTP integration test (executed December 7, 2026)
 
 We deliberately **do not** add development credentials to Vercel Preview: CTG's `next.config.ts` deliberately turns every Vercel Preview build into a no-database fixture build. The existing public Vercel project's no-preview deployment policy remains intact. No extra paid Vercel project is needed.
 
@@ -48,4 +48,12 @@ Delete the local file when finished or keep it only in a trusted, unshared devel
 
 The script starts a local-only development server, creates one synthetic pledge, checks successful and duplicate HTTP submission, 403 for missing/forged Origin, the HTTP-only receipt cookie, accurate counter, duplicate team selections, rejection of an unknown school, and replacement of favorites. It then invokes `public.ctg_pledge_cleanup_test_dev` with the server-only development key to delete the exact synthetic pledge and rate windows. The cleanup RPC is restricted to `service_role`, not browser callers, and is **development-only**. In case the test aborts before receiving a receipt, confirm the development database is clean; never carry its cleanup RPC into production.
 
-This script **has not yet been run with live development credentials**. Its successful execution is a release prerequisite, alongside real browser/mobile visual QA. The safe fixture-mode HTTP smoke test already passes in CI without database credentials.
+**Executed successfully with real development-only credentials on December 7, 2026.** All HTTP assertions passed, and the script reported synthetic-receipt cleanup. Separate desktop and mobile browser pledges were also successfully recorded and independently cleaned up. The development database was then checked: 0 affirmations, 0 favorite-school rows, and 0 rate-window rows. The fixture smoke test passed in CI on an earlier commit; the latest changes have not yet generated a verified CI run.
+
+## Subsequent accessibility, print, and permissions checks (December 7, 2026)
+
+- Manual Edge keyboard test confirmed a visible focus outline on the pledge button. Desktop and mobile interactions passed, and Edge showed a one-page printable keepsake without site chrome after the print CSS correction. The 200% zoom screenshot was readable in the portion examined, but no full WCAG/screen-reader certification is claimed.
+- A later draft-only improvement moves focus to the confirmation heading, gives school-selection buttons explicit action labels, and returns focus to search after selection/removal. It also vertically centers the printed keepsake. These incremental changes have passed source-level checks but **still require current-commit browser/CI verification**.
+- GitHub workflow `.github/workflows/pledge-visual-qa.yml` is now staged for read-only fixture desktop/mobile screenshots and a one-page PDF assertion. No successful run of this newly added workflow has been observed as of this note. Never supply database credentials to the fixture workflow.
+- Development Supabase privilege inspection confirmed all four public `ctg_pledge_*_dev` RPC functions deny `anon` and `authenticated` EXECUTE while allowing `service_role`. All three `ctg_pledge` tables have RLS enabled, with no public policies. Supabase's 'RLS enabled, no policy' informational notices for these intentionally private tables are expected; do not add public RLS policies to silence them.
+- No production migration, publishing, or new live website routes were authorized.
