@@ -65,6 +65,7 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: node scripts/check-fixture-build.mjs
+      - run: node scripts/check-pledge-fixture-http.mjs
 
 # Production builds remain with the existing Vercel integration, where
 # Supabase environment variables are already configured securely.
