@@ -208,10 +208,14 @@ test("production configuration matrix is fail-closed and route remains unwired",
   { ...valid, protocol: "http:" },
  ]) assert.equal(policy.productionPledgeOriginAllowed(base, bad), false);
  assert.equal(policy.productionPledgeOriginAllowed({ ...base, CTG_PLEDGE_PROD_ENABLED: "0" }, valid), false);
+ // Only the verified Vercel apex domain is approved. www is not attached.
+ assert.equal(policy.productionPledgeConfigured(
+  { ...base, CTG_PLEDGE_PROD_CANONICAL_ORIGIN: "https://www.celebratethegame.org" },
+ ), false);
  assert.equal(policy.productionPledgeOriginAllowed(
   { ...base, CTG_PLEDGE_PROD_CANONICAL_ORIGIN: "https://www.celebratethegame.org" },
   { origin: "https://www.celebratethegame.org", host: "www.celebratethegame.org", protocol: "https:" },
- ), true);
+ ), false);
  const adapter = read("lib/pledge/production.ts");
  assert.match(adapter, /import "server-only"/);
  assert.match(adapter, /if \(!productionPledgeEnabled\(\)\) throw new Error/);
