@@ -107,12 +107,38 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
     pledgeSubmitRef.current = true;
     setSaving(true); setProblem("");
     try {
-      const response = await fetch("/api/pledge", { method: "POST", cache: "no-store", headers: { "Content-Type": "application/json" } });
-      const result = await response.json();
-      if (!response.ok || !["recorded", "already_recorded"].includes(result.status)) throw new Error(result.error || "Please try again.");
-      updateCount(result.count, result.status === "recorded");
-      setReceiptState("pledged");
-      setConfirmed(true);
+      const submit = async () => {
+        if (productionRecordingEnabled) {
+          // Recheck *inside* a same-origin Web Lock. Two open tabs that start
+          // without a receipt must not both create one during first signup.
+          const check = await fetch("/api/pledge/status", { cache: "no-store" });
+          if (!check.ok) throw new Error("We couldn't verify your pledge yet. Please try again.");
+          const current: { pledged?: unknown } = await check.json();
+          if (typeof current.pledged !== "boolean") throw new Error("Unable to verify pledge status");
+          if (current.pledged) {
+            setReceiptState("pledged");
+            return;
+          }
+        }
+        const response = await fetch("/api/pledge", {
+          method: "POST", cache: "no-store", headers: { "Content-Type": "application/json" },
+        });
+        const result = await response.json();
+        if (!response.ok || !["recorded", "already_recorded"].includes(result.status)) {
+          throw new Error(result.error || "Please try again.");
+        }
+        updateCount(result.count, result.status === "recorded");
+        setReceiptState("pledged");
+        setConfirmed(true);
+      };
+      // Progressive enhancement. The secure browser Web Locks API serializes
+      // first-time submissions across tabs, without persistent fingerprints.
+      // On older browsers, the receipt's SQL uniqueness still prevents retries.
+      if (productionRecordingEnabled && navigator.locks) {
+        await navigator.locks.request("ctg-pledge-submit", { mode: "exclusive" }, submit);
+      } else {
+        await submit();
+      }
     } catch (error) {
       setProblem(error instanceof Error ? error.message : "Unable to record your pledge. Please try again.");
     } finally { pledgeSubmitRef.current = false; setSaving(false); }
