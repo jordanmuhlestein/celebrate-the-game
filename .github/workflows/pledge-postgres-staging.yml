@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'docs/pledge/PROPOSED-PRODUCTION-SCHEMA.sql'
+      - 'docs/pledge/PROPOSED-HOURLY-RATE-RETENTION.sql'
       - 'scripts/check-pledge-postgres-staging.mjs'
       - 'scripts/check-pledge-postgrest-http.mjs'
       - '.github/workflows/pledge-postgres-staging.yml'
