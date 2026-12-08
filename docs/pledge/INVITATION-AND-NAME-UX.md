@@ -1,45 +1,40 @@
-# Respectful Fan Pledge — invitation and private-name experience
+# Respectful Fan Pledge — approved invitation and scoreboard experience
 
-**Approved direction (December 7, 2026):** Founder approves an optional name, visible only to the founder, with fully anonymous pledges still welcome. Founder also asks for a discoverable, gentle invitation on the main menu, homepage, and other pages' footers.
+**Current decisions (December 7, 2026):** The pledge is voluntary and anonymous. **Collect no names or email addresses.** The public pledge page shows an anonymous, stadium-style “Pledges Taken” scoreboard below the pledge commitment button. Draft PR #89 is **not merged or published**; public recording remains disabled.
 
-**Status:** Development-branch UI staged for review in draft PR #89; no public release, merge, or production write enabled.
+This document replaces the earlier optional-private-name concept. The former name field, name endpoint, name validator, and proposed production signer-name table/function have been removed from the draft. Any unused name structures in a development database are not used by the site and should be retired separately after review.
 
-## Recommended and now staged placements
+## Invitations
 
-**Main menu:** `The Pledge`, a short standard navigation link after Conferences and immediately before Contribute, with About last. Final approved order: Home → Schools → Rivalries → Experiences → Conferences → The Pledge → Contribute → About. Same priority and styling as other destinations; never a forced action. Mobile includes it in the existing accessible navigation drawer. The responsive menu breakpoint has been increased to avoid crowded desktop links at medium widths.
+**Main menu:** Home → Schools → Rivalries → Experiences → Conferences → **The Pledge** → **Contribute** → **About**. “The Pledge” is a standard navigation link, not a promotional or mandatory call to action.
 
-**Homepage:** After the daily editorial discovery section and before the closing About invitation, a welcoming editorial feature:
-- Eyebrow: “One simple promise”
-- Heading: “Bring your passion. Bring your kindness.”
-- Copy: “We love the teams we cheer for. And we can celebrate the people cheering for the other side, too. If that sounds like your kind of game day, we invite you to read the Respectful Fan Pledge.”
-- CTA: “Read and take the pledge”
-- Reassurance: “Always voluntary. Every fan is welcome.”
+**Homepage:** Place the invitation **after the Daily Spotlight**, before the closing About invitation. Its copy remains:
+- “One simple promise”
+- “Bring your passion. Bring your kindness.”
+- “We love the teams we cheer for. And we can celebrate the people cheering for the other side, too. If that sounds like your kind of game day, we invite you to read the Respectful Fan Pledge.”
+- “Read and take the pledge”
+- “Always voluntary. Every fan is welcome.”
 
-This preserves the three approved core routes (Schools, Rivalries, Experiences), the daily story feature, and the homepage About link. The pledge is an invitation, not a required fourth discovery door.
+**Footer:** A compact, gentle invitation on non-pledge pages: “A little more joy, together,” followed by a short message and “Read the pledge.” The regular footer includes “The Pledge.”
 
-**Universal footer:** A slim, quiet invitation, including the text “A little more joy, together” and “Everyone is invited to read our Respectful Fan Pledge” plus a “Read the pledge” link. It appears on existing site pages except `/pledge` and child pledge routes, where repeated invitations would be awkward. A standard “The Pledge” footer navigation link is also included. This uses the heritage teal and brass palette with readable mobile wrapping and keyboard focus styles.
+## Four locked scoreboard design decisions
 
-**Never:** modal/pop-up prompts, automatic pledge recording, required navigation gates, negative language about fans who don't pledge, required email capture, or repeated promotional interruptions while reading articles.
+1. **Classic stadium scoreboard**, not a flashy jumbotron. Heritage teal face, warm ivory illumination, thin brass trim; timeless collegiate styling.
+2. **Classic seven-segment digits.** The authentic segment shapes use quiet inset display treatment, not gambling/arcade aesthetics.
+3. **Below the commitment button.** Read the pledge → choose “I Take the Pledge” → celebrate community participation. In the signed state the scoreboard is shown directly after the thank-you heading, before optional school selections.
+4. **Gentle scoreboard illumination** when a recorded pledge increases the aggregate counter. Short CSS-only glow, no audio or strobing; `prefers-reduced-motion: reduce` disables all count transitions.
 
-## Name choice after the pledge
+The scoreboard title is **“Pledges Taken.”** It counts recorded pledge commitments, **not verified unique individuals**. No fanbase rankings or contest between schools. Favorite-school selections remain voluntary and are used only for aggregate reporting.
 
-The name step appears **after** the visitor has already taken the pledge, not on the initial pledge screen. It is marked “(optional)” and says that the name is visible only to the founder, never public. Anonymous pledges count equally.
+In a local read-only preview, the scoreboard displays dashes and states that no live total is available. It does not invent a count. In a development environment with intentionally enabled pledge writes, the existing read-only count endpoint supplies the aggregate; the page refreshes it every 45 seconds and increases it after a successful pledge. The future live score will use an approved production read-only aggregate endpoint, without exposing tables, receipts or service credentials to browsers.
 
-- An optional plain-text name (Unicode, max 80 characters / 256 UTF-8 bytes).
-- The visitor explicitly clicks “Save my name privately”; no implicit name collection or analytics name capture.
-- No email address, account, public profile, public roster, or automatic outreach.
-- A “Remove a saved name” action uses the same secure receipt cookie to clear a name without deleting the anonymous pledge. Because there is no email or account, removing a name after the receipt cookie has been lost needs a separately approved support/privacy process.
-- The names table is restricted to service-role server operations, with RLS enabled; the API never returns the actual name. The future founder dashboard must perform independent founder-only authentication and avoid public name exports.
-- Development-only storage and RPC are staged and have passed a save/replace/clear test inside a rolled-back transaction; the production proposal remains guarded and has not been executed.
+## Privacy and founder reporting
 
-## Dashboard recommendation
+- No name, email, account, school affiliation proof or contact list is required or collected.
+- Aggregate pledge counts, UTC trends and favorite-school totals belong in the protected founder's Pledge Insights dashboard; **no named-participants tab**.
+- Receipt cookies and rate-limit digests protect against accidental duplicates and trivial abuse; that does not prove each counted pledge is a separate human.
+- The existing printable/shareable pledge keepsake remains available without a personal profile.
 
-In the protected editorial app, add Pledge Insights with total pledges, daily and monthly counts, optional-school aggregates, and a **private named participants** panel (names and pledge dates only). Keep the school aggregate charts separate from individual names; do not connect individual favorite-school choices to identities or publish those associations without distinct consent. Do not create a new public `/admin` route merely to display names.
+## Release gate
 
-## Release readiness
-
-1. Run the full regression, fixture visual and disposable PostgreSQL/PostgREST suites on this draft branch.
-2. Visually review the homepage/menu/footer invitations and post-pledge optional name step for responsive/a11y usability. Founder has approved the direction, not yet a final production screenshot.
-3. Review independent editorial-app source/auth before implementing a private named-signer view.
-4. Resolve retention/deletion policy, hosted Supabase permissions, Vercel proxy trust boundary, and release security checklist.
-5. Obtain founder's explicit go/no-go approval before production migration, deployment, or recording enablement.
+No live recording, Supabase production migration, Vercel switch, or PR merge is approved by this design decision. Before release: review rate limits and retention of anonymous anti-abuse metadata; verify public scoreboard count is safe, efficient and truthful; test responsive rendering, keyboard accessibility, reduced motion and production authentication boundaries; obtain explicit founder launch approval.
