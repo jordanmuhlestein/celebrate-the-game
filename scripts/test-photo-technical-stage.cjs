@@ -145,4 +145,23 @@ test("development DB malware port requires isolated project, secret and independ
   assert.throws(()=>port.createDevelopmentMalwarePort({
     ...env,CTG_PHOTO_UPLOADS_ENABLED:"1",
   }),/disabled/);
+
+  const approved={
+    ...env,CTG_PHOTO_UPLOADS_ENABLED:"1",
+    CTG_PHOTO_LAUNCH_READY:"1",
+    CTG_PHOTO_PRIVATE_WORKER_VERIFIED:"1",
+    CTG_PHOTO_MALWARE_WORKER_VERIFIED:"1",
+    CTG_PHOTO_MANUAL_SAFETY_PROTOCOL_APPROVED:"1",
+    CTG_PHOTO_REPORTING_PROCEDURE_APPROVED:"1",
+    CTG_PHOTO_ABUSE_CONTROLS_VERIFIED:"1",
+    CTG_PHOTO_QUARANTINE_RETENTION_VERIFIED:"1",
+  };
+  assert.throws(()=>port.createDevelopmentMalwarePort({
+    ...approved,CTG_PHOTO_REPORTING_PROCEDURE_APPROVED:"0",
+  }),/disabled/);
+  const inertDb={};
+  const staged=port.createDevelopmentMalwarePort(approved,inertDb);
+  assert.equal(typeof staged.readQuarantinedOriginal,"function");
+  assert.equal(typeof staged.recordMalwareReceipt,"function");
+  assert.equal("publish" in staged,false);
 });
