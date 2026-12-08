@@ -27,6 +27,27 @@ const pledgeCountStub = "./lib/pledge/fixture-production-count.ts";
 const pledgeWriteStub = "./lib/pledge/fixture-production-write.ts";
 
 const nextConfig: NextConfig = {
+  // The American Conference's canonical route uses its established AAC slug.
+  // Keep older/editorial name-based links working after the 2025 rebrand.
+  async redirects() {
+    return [
+      {
+        source: "/conferences/american",
+        destination: "/conferences/aac",
+        permanent: true,
+      },
+      {
+        source: "/conferences/american-conference",
+        destination: "/conferences/aac",
+        permanent: true,
+      },
+      {
+        source: "/conferences/american-athletic-conference",
+        destination: "/conferences/aac",
+        permanent: true,
+      },
+    ];
+  },
   experimental: {
     agentFeedback: true,
   },
