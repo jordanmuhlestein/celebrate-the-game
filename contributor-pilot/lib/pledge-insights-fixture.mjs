@@ -19,13 +19,8 @@ export function samplePledgeInsights(asOf = new Date()) {
     [1,"duke"],[1,"byu"],[2,"ohio-state"],[3,"byu"],[4,"utah"],
     [5,"boise-state"],[7,"duke"],[8,"notre-dame"]
   ].map(([index, school_slug]) => ({receipt_hash:receipt(index),school_slug}));
-  const names = [
-    {receipt_hash:receipt(1),display_name:"Alex Example"},
-    {receipt_hash:receipt(3),display_name:"Taylor Example"},
-    {receipt_hash:receipt(6),display_name:"Morgan Example"},
-  ];
-  return { ...buildPledgeInsights({pledges,favoriteSchools,names,asOf:anchor}),
+  return { ...buildPledgeInsights({pledges,favoriteSchools,asOf:anchor}),
     source: "fictional-preview",
-    notice: "DESIGN PREVIEW ONLY — All pledge counts and names are fictional. No live Supabase data.",
+    notice: "DESIGN PREVIEW ONLY — All pledge counts and school statistics are fictional. No live Supabase data.",
   };
 }
