@@ -24,11 +24,11 @@ The current per-submission opportunistic delete may remain as a fallback but **m
 
 ## Shared household, campus and stadium connections — launch blocker
 
-The current SQL cap is **10 new pledges per verified network address per hour**. While protective against basic spam, it risks blocking genuine students, families, tailgaters and entire shared Wi-Fi networks. IP addresses do not identify individual people.
+**Approved starting policy (staged, not live): 250 new pledges per verified network address per hour.** The founder selected the higher shared-network limit to welcome fans on household, campus, school-assembly and stadium connections. An IP address is not a person, and multiple people can legitimately share one connection. A repeat submission from an existing receipt does not consume another allowance.
 
-**Recommendation for founder approval:** increase the starting limit substantially (a provisional 250 new receipts per verified network address per hour is a candidate, **not an approved threshold**), preserve per-receipt idempotency so retries cost no new attempt, and monitor aggregate `429` rates without collecting raw addresses. At large stadiums even 250 may be insufficient; if abuse becomes an issue, introduce risk-based protection rather than a tiny blanket cap that excludes enthusiastic communities. This is a tradeoff, not proof of unique fans or total bot resistance.
+The guarded production SQL and regression tests now use **250/hour** directly. The disposable PostgreSQL scenario tests 260 distinct receipts on one shared connection (250 recorded, 10 rate-limited), plus simultaneous genuine submissions and idempotent retries. The approved limit balances welcoming groups against basic abuse; it is not evidence that all 250 pledges represent different people. Very large school or stadium events may still exhaust the cap. Monitor aggregate `429` error rates without logging raw visitor IPs, and review the limit if legitimate groups are affected.
 
-Before launch, explicitly approve the threshold and message shown when many fans share a network. Run tests for both a busy legitimate connection and a scripted burst; only then change the guarded SQL and its matching concurrency assertions. Do not activate the current 10/hour limit as the final policy by accident.
+The limit is approved, **but no production recording is authorized**. Before launch, finish approval of the user-facing shared-connection error message and operational response to false positives. Do not introduce a separate low 10/hour limit in another code path.
 
 ## Deletion and user control — still needs a design decision
 
@@ -41,7 +41,7 @@ Options for future approval: receipt-cookie-authenticated withdrawal while the c
 - Confirm the production domain Host/Origin and trusted Vercel proxy behavior on an unassigned production-like canary.
 - Confirm all production SQL remains guarded/unexecuted until explicitly authorized.
 - Independently review security-definer function owners, PostgREST execute grants, RLS, private schema, cookie handling and SQL race tests.
-- Approve a shared-network limit and ensure the staged SQL and concurrency tests agree.
+- Verify the approved 250/hour shared-network cap in staged SQL, the deployment, and concurrency tests; approve the shared-connection error message and a way to respond to legitimate rate-limit reports.
 - Confirm scheduled expiry on an isolated hosted Supabase staging project, including an intentionally old bucket and evidence of successful pruning.
 - Approve clear copy saying what data is retained, the scoreboard's meaning and how deletion/withdrawal is handled.
 - Confirm no real or synthetic pledge has been published or counted before launch; obtain explicit final go/no-go approval.
