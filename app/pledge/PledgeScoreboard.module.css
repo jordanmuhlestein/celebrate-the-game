@@ -81,7 +81,8 @@
 }
 @media (max-width: 430px) {
   .frame { padding: 12px; }
-  .frameTop { font-size: 0.53rem; letter-spacing: 0.01em; }
+  .frameTop { font-size: clamp(0.53rem, 2.6vw, 0.62rem); letter-spacing: 0; gap: 5px; }
   .label { margin: 12px 0 9px; }
-  .frameBottom { letter-spacing: 0; font-size: 0.6rem; }
+  /* Let the inscription wrap rather than shrinking it into microtext. */
+  .frameBottom { letter-spacing: 0; font-size: 0.68rem; line-height: 1.45; }
 }
