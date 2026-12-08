@@ -7,9 +7,9 @@ import {
 } from "./production-policy.mjs";
 
 /**
- * Production-only adapter, intentionally NOT wired into /api/pledge routes.
- * Deployment, configuring environment variables, and merging this draft
- * cannot enable production recording until separately reviewed route changes.
+ * Production-only server adapter used by the staged production-write gate.
+ * Merging or deploying does not activate writes: production enable, count
+ * enable, and verified proxy switches must all be explicitly configured.
  */
 export function productionPledgeEnabled(): boolean {
   return productionPledgeConfigured(process.env);
