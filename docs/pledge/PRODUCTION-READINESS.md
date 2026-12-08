@@ -129,3 +129,14 @@ A fixture-specific server stub replaces the production readers and writers durin
 **Remaining before release:** validate the actual Vercel proxy/HTTPS behavior using a safe no-write canary, review the rate threshold (currently 10 attempts per IP-hour), decide privacy retention/deletion terms, independently review the migration, apply it in authorized isolated staging, inspect production secrets without exposing them, test end-to-end with a real isolated Supabase deployment, and obtain the founder's explicit authorization for the production migration, switches, and domain launch.
 
 Do **not** set the proxy-verification switch based only on documentation or simulated tests. Preserve draft status and leave production database untouched until approval.
+
+
+## Read-only production schema inspection and proxy canary preparation (December 7, 2026)
+
+The production `public.schools` directory was inspected without mutation: 138 records, 138 distinct slugs, 0 missing slugs, and **all 138 match** the proposed SQL favorite-school slug constraint. The table is a normal PostgreSQL table with RLS enabled. As of inspection there is **no** `ctg_pledge.affirmations` production table and neither the proposed production count nor recording RPC exists.
+
+A new `app/api/pledge/proxy-diagnostic/route.ts` is staged, returning only Boolean transport checks. It is HTTP 404 unless `CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED=1` is explicitly configured in Vercel preview or production, and it refuses to run when `CTG_PLEDGE_PROD_ENABLED=1`. It has no Supabase access and cannot record pledges or set receipt cookies. The `proxy-boundary.mjs` helper is shared with the production write adapter, so the tested single-IP validation is the same logic that would be used to derive an HMAC-based rate bucket.
+
+The planned live canary tests TLS forwarding, valid Vercel IP header, agreement of forwarded IP headers, Host/Origin, and whether a fake client-supplied `203.0.113.253` forwarded address is overwritten by Vercel. These are **staged tests only**, not yet performed on a deployed function. Keep `CTG_PLEDGE_PROD_PROXY_VERIFIED` off. See `POSTGREST-AND-VERCEL-BOUNDARY-REVIEW.md` for the complete opt-in test and cleanup checklist.
+
+No production deployment, database schema, environment switches, routing, user data or keys changed in this pass.
