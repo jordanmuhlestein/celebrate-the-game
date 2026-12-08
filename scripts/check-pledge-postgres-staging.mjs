@@ -117,10 +117,10 @@ assert.equal(psql("select count(*) from ctg_pledge.affirmations where receipt_ha
 console.log("PASS 5: concurrent duplicate receipts do not inflate count or exhaust rate limits");
 const sharedRate=hash();
 const limited=await concurrent(Array.from({length:15},()=>recordSql(hash(),sharedRate)));
-assert.equal(limited.filter(x=>x.status==="recorded").length,10);
-assert.equal(limited.filter(x=>x.status==="rate_limited").length,5);
-assert.equal(psql("select public.ctg_pledge_count_prod()"),"12");
-console.log("PASS 6: 15 concurrent attempts result in 10 recorded, 5 rate-limited");
+assert.equal(limited.filter(x=>x.status==="recorded").length,15);
+assert.equal(limited.filter(x=>x.status==="rate_limited").length,0);
+assert.equal(psql("select public.ctg_pledge_count_prod()"),"17");
+console.log("PASS 6: 15 concurrent new receipts on a shared network are all recorded under approved 250/hour policy");
 const groups=[["duke","utah","boise-state"],["notre-dame","miami-(ohio)"]];
 const replacements=await concurrent(groups.map(g=>teamsSql(receipt,g)));
 assert.ok(replacements.every(x=>x.saved===true));
@@ -153,14 +153,9 @@ assert.equal(psql("select count(*) from ctg_pledge.affirmations"), pledgeCountBe
 assert.equal(psql("select count(*) from ctg_pledge.favorite_schools"), favoriteCountBefore);
 console.log("PASS 8: guarded cron proposal stays uninstalled and its cleanup deletes only expired rate buckets");
 
-// Provisional *scenario test only*: explore a more welcoming per-network
-// ceiling without changing the guarded production proposal or its SQL file.
-const functionSql = staged.match(/CREATE FUNCTION public\.ctg_pledge_record_prod\([\s\S]*?\n\$body\$;/)?.[0];
-assert.ok(functionSql && functionSql.includes("IF v_attempts > 10 THEN"));
-const candidateSql = functionSql
-  .replace("CREATE FUNCTION", "CREATE OR REPLACE FUNCTION")
-  .replace("IF v_attempts > 10 THEN", "IF v_attempts > 250 THEN");
-psql(candidateSql);
+// The founder-approved 250/hour limit must work in the actual guarded
+// production proposal. Do not silently replace the database function in CI.
+assert.match(staged, /IF v_attempts > 250 THEN/);
 const networkHash = hash();
 const scenarioJson = psql(
   "WITH attempts AS MATERIALIZED (SELECT public.ctg_pledge_record_prod(" +
@@ -170,5 +165,9 @@ const scenarioJson = psql(
   "SELECT jsonb_object_agg(status,n) FROM statuses");
 assert.deepEqual(JSON.parse(scenarioJson), { recorded: 250, rate_limited: 10 });
 assert.equal(psql("select public.ctg_pledge_count_prod()"), String(Number(pledgeCountBefore) + 250));
-console.log("PASS 9: disposable 250/hour scenario admits 250 separate receipts and caps the next 10");
+assert.equal(queryJson("select public.ctg_pledge_record_prod(md5('1') || md5('1:pledge'),'" + networkHash + "')").status, "already_recorded",
+  "Already recorded receipt must remain valid after the same network exhausts its hourly cap");
+assert.equal(psql("select attempts from ctg_pledge.rate_windows where rate_hash='" + networkHash + "'"), "260",
+  "New distinct attempts are limited to 250 successes; retries cost no rate attempts");
+console.log("PASS 9: approved guarded 250/hour policy records 250, limits 10, and preserves duplicate idempotency");
 console.log("PASS: isolated disposable PostgreSQL staging, no Supabase projects contacted");
