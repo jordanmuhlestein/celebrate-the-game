@@ -13,14 +13,11 @@ type PledgeReport = {
   total: number;
   last7Days: number;
   last30Days: number;
-  privateNamesCount: number;
   representedSchools: number;
   pledgesWithFavoriteSchools: number;
   daily: { date: string; count: number }[];
   topSchools: { slug: string; count: number }[];
-  namedParticipants: { name: string; pledgedAt: string }[];
 };
-type View = "overview" | "names";
 
 function aggregatedCsv(report: PledgeReport): string {
   const rows = [
@@ -39,7 +36,6 @@ function aggregatedCsv(report: PledgeReport): string {
 export default function PledgeInsightsClient() {
   const [token, setToken] = useState("");
   const [report, setReport] = useState<PledgeReport | null>(null);
-  const [view, setView] = useState<View>("overview");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const url = process.env.NEXT_PUBLIC_CTG_DEV_SUPABASE_URL;
@@ -98,7 +94,7 @@ export default function PledgeInsightsClient() {
   }
   function downloadCsv() {
     if (!report || report.source !== "fictional-preview") return;
-    // This export intentionally excludes signer names and identifiers.
+    // Export includes aggregate totals and never contains individual identifiers.
     const file = new Blob([aggregatedCsv(report)], { type: "text/csv;charset=utf-8" });
     const link = document.createElement("a");
     const href = URL.createObjectURL(file);
@@ -117,7 +113,7 @@ export default function PledgeInsightsClient() {
     </div>
     <div className={styles.banner} role="status">
       <strong>PREVIEW ONLY · NO LIVE PLEDGE DATA</strong>
-      <p>This editor feature is under review. No names, pledges or favorite schools from the real site are loaded.</p>
+      <p>This editor feature is under review. No pledges or favorite schools from the real site are loaded.</p>
     </div>
     {!client && <section className={styles.panel}><h2>Founder sign-in unavailable</h2>
       <p>The existing protected editorial authentication is not configured in this environment.</p></section>}
@@ -126,17 +122,13 @@ export default function PledgeInsightsClient() {
       <button className={styles.primary} onClick={() => void signIn()}>Continue with Google</button>
     </section>}
     {token && <div className={styles.toolbar}>
-      <div className={styles.tabs} role="group" aria-label="Pledge Insights sections">
-        <button type="button" onClick={() => setView("overview")} aria-pressed={view === "overview"}>Overview</button>
-        <button type="button" onClick={() => setView("names")} aria-pressed={view === "names"}>Private names</button>
-      </div>
+      <span>Anonymous participation overview</span>
       <button type="button" className={styles.secondary} onClick={() => void loadReport(token)} disabled={loading}>Refresh</button>
     </div>}
     {loading && <p role="status" className={styles.note}>Loading your private preview…</p>}
     {error && <p role="alert" className={styles.error}>{error}</p>}
     {token && report && <>
-      <p className={styles.fixtureNotice}><strong>{report.notice}</strong> Pledges are anonymous by default; names are shared only when someone chooses to provide one. UTC reporting days.</p>
-      {view === "overview" ? <>
+      <p className={styles.fixtureNotice}><strong>{report.notice}</strong> Pledges are anonymous. No names or emails are collected. Reporting uses UTC calendar days.</p>
         <div className={styles.stats}>
           {[
             {label:"Recorded commitments",value:report.total},
@@ -168,19 +160,9 @@ export default function PledgeInsightsClient() {
           </section>
         </div>
         <section className={styles.panel}><h2>Export a private summary</h2>
-          <p>CSV includes aggregated daily counts and school totals only. Individual names and receipts are never exported.</p>
+          <p>CSV includes aggregated daily counts and school totals only. No receipt identifiers or private user data are exported.</p>
           <button type="button" className={styles.secondary} onClick={downloadCsv}>Download sample aggregate CSV</button>
         </section>
-      </> : <section className={styles.panel}>
-        <h2>People who chose to share their names</h2>
-        <p>This is a <strong>private founder view</strong>. Giving a name is optional and never affects whether a pledge counts. Do not publish this roster.</p>
-        <p className={styles.note}>{report.privateNamesCount} fictional signers opted to provide a name in this sample.</p>
-        {report.namedParticipants.length ? <table className={styles.namesTable}>
-          <thead><tr><th scope="col">Name</th><th scope="col">Pledge date (UTC)</th></tr></thead>
-          <tbody>{report.namedParticipants.map((item,index) =>
-            <tr key={index}><td>{item.name}</td><td>{new Date(item.pledgedAt).toLocaleDateString("en-US",{timeZone:"UTC",year:"numeric",month:"short",day:"numeric"})}</td></tr>)}</tbody>
-        </table> : <p>No one has chosen to share a name yet.</p>}
-      </section>}
       <p className={styles.note}>As of {new Date(report.asOf).toLocaleString("en-US",{timeZone:"UTC"})} UTC. This preview has no connection to live Pledge records.</p>
     </>}
   </main>;
