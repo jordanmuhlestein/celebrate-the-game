@@ -60,19 +60,28 @@ test("diagnostic emits booleans only, without client addresses or any secret", a
   assert.equal(inconsistent.standardForwardedIpMatches, false);
 });
 
-test("diagnostic is off by default and never runs after production pledge enablement", async () => {
+test("diagnostic expires automatically and never runs after production pledge enablement", async () => {
   const { pledgeProxyDiagnosticEnabled } = await load;
+  const valid = {
+    VERCEL: "1",
+    VERCEL_ENV: "preview",
+    CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED: "1",
+    CTG_PLEDGE_PROXY_DIAGNOSTIC_UNTIL: String(Date.now() + 30 * 60 * 1000),
+  };
+  assert.equal(pledgeProxyDiagnosticEnabled(valid), true);
+  assert.equal(pledgeProxyDiagnosticEnabled({ ...valid, VERCEL_ENV: "production", CTG_PLEDGE_PROD_ENABLED: "0" }), true);
   for (const env of [
     {},
-    { VERCEL: "1", VERCEL_ENV: "preview" },
-    { VERCEL: "0", VERCEL_ENV: "preview", CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED: "1" },
-    { VERCEL: "1", VERCEL_ENV: "development", CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED: "1" },
-    { VERCEL: "1", VERCEL_ENV: "production", CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED: "1", CTG_PLEDGE_PROD_ENABLED: "1" },
+    { ...valid, CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED: undefined },
+    { ...valid, VERCEL: "0" },
+    { ...valid, VERCEL_ENV: "development" },
+    { ...valid, CTG_PLEDGE_PROD_ENABLED: "1" },
+    { ...valid, CTG_PLEDGE_PROXY_DIAGNOSTIC_UNTIL: undefined },
+    { ...valid, CTG_PLEDGE_PROXY_DIAGNOSTIC_UNTIL: String(Date.now() - 1000) },
+    { ...valid, CTG_PLEDGE_PROXY_DIAGNOSTIC_UNTIL: String(Date.now() + 2 * 60 * 60 * 1000) },
   ]) {
     assert.equal(pledgeProxyDiagnosticEnabled(env), false);
   }
-  assert.equal(pledgeProxyDiagnosticEnabled({ VERCEL: "1", VERCEL_ENV: "preview", CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED: "1" }), true);
-  assert.equal(pledgeProxyDiagnosticEnabled({ VERCEL: "1", VERCEL_ENV: "production", CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED: "1", CTG_PLEDGE_PROD_ENABLED: "0" }), true);
 });
 
 test("the canary is only a diagnostic and cannot connect to Supabase or record", () => {
