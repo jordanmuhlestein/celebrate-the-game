@@ -38,5 +38,5 @@ test("production pledge writing remains gated behind explicit switches", () => {
   assert.doesNotMatch(route, /productionPledgeDb|ctg_pledge_record_prod/);
   const page = read("app/pledge/PledgeExperience.tsx");
   assert.match(page, /developmentEnabled \? "\/api\/pledge" : "\/api\/pledge\/count"/);
-  assert.match(page, /if \(!developmentEnabled\) \{ setConfirmed\(true\); return; \}/);
+  assert.match(page, /if \(!recordingEnabled\) \{ setConfirmed\(true\); return; \}/);
 });
