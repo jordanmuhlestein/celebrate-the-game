@@ -2,16 +2,15 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { readableTextOn } from "@/lib/schoolCardTheme";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
 import {
   filterDirectorySchools,
   getConferenceOptions,
   getSchoolConferences,
-  getSchoolInitials,
   type DirectorySchool,
 } from "@/lib/schoolDirectory";
 import styles from "./SchoolsDirectory.module.css";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 export default function SchoolsDirectory({ schools }: { schools: DirectorySchool[] }) {
   const [search, setSearch] = useState("");
@@ -94,10 +93,7 @@ export default function SchoolsDirectory({ schools }: { schools: DirectorySchool
                     {conference && <span className={styles.conferenceTag}>{conference}</span>}
                   </div>
                   <div className={styles.cardIdentity}>
-                    <div className={styles.letterMark} style={{ backgroundColor: primary, color: readableTextOn(primary) }} aria-hidden="true">
-                      <span>{getSchoolInitials(school.SchoolName)}</span>
-                      <span className={styles.letterMarkStripe} style={{ backgroundColor: secondary }} />
-                    </div>
+                    <SchoolIdentityMark schoolSlug={school.SchoolSlug} schoolName={school.SchoolName} primary={primary} secondary={secondary} context="directory" variant="directory" />
                     <div className={styles.identityText}>
                       <h3>{school.SchoolName}</h3>
                       <p>{school.Nickname || "Discover the campus"}</p>

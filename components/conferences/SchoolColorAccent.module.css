@@ -29,3 +29,5 @@
   max-height: 48px;
   object-fit: contain;
 }
+
+.markWithLogo{background:var(--logo-panel-bg,var(--school-ink,#28545a))}

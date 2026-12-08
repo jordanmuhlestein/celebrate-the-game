@@ -12,9 +12,9 @@ import styles from "../[slug]/ConferenceTimeline.module.css";
 function RelatedSchool({ school }: {school:SiaaSchool}) {
   const profile=historySchoolColors[school.id];
   const url=profile ? `/schools/${school.id}` : school.href ?? archivedInstitutionUrls[school.id];
-  const appearance = getConferenceSchoolAppearance(school.id);
+  const appearance = getConferenceSchoolAppearance(school.id, true);
   const chip=<span className={`${styles.school} ${appearance.hasApprovedLogo ? styles.schoolWithLogo : ""}`} style={appearance.style}>
-    <SchoolColorAccent schoolId={school.id}/>
+    <SchoolColorAccent schoolId={school.id} historical/>
     <span>{school.name}</span>
   </span>;
   if(!url) return <span className={styles.schoolLink}>{chip}</span>;

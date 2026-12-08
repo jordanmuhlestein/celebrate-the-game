@@ -6,11 +6,9 @@ import { historySchoolColors } from "./historySchoolColors";
  * specific asset and its permitted display treatment. Empty until licensed.
  * The color treatment works for every school whether a logo is present or not.
  */
-export type ApprovedConferenceSchoolLogo = {
-  src: `/${string}`;
-  licenseReference: string;
-};
-export const approvedConferenceSchoolLogos: Readonly<Record<string, ApprovedConferenceSchoolLogo>> = Object.freeze({});
+// Compatibility alias: conference and all other surfaces share one registry.
+export { approvedSchoolLogos as approvedConferenceSchoolLogos } from "@/lib/schoolIdentity";
+import { getApprovedSchoolLogo } from "@/lib/schoolIdentity";
 
 const hex6 = /^#[0-9a-f]{6}$/i;
 const BASE = "#FFFEFA";
@@ -31,7 +29,7 @@ function blendedWash(primary: string, secondary: string): string {
   ).toString(16).padStart(2, "0")).join("").toUpperCase()}`;
 }
 
-export function getConferenceSchoolAppearance(schoolId: string): {
+export function getConferenceSchoolAppearance(schoolId: string, historical = false): {
   style: CSSProperties;
   hasApprovedLogo: boolean;
 } {
@@ -44,7 +42,7 @@ export function getConferenceSchoolAppearance(schoolId: string): {
       "--school-accent": secondary,
       "--school-wash": blendedWash(primary, secondary),
     } as CSSProperties,
-    hasApprovedLogo: Boolean(approvedConferenceSchoolLogos[schoolId]),
+    hasApprovedLogo: !historical && Boolean(getApprovedSchoolLogo(schoolId, "conference")),
   };
 }
 

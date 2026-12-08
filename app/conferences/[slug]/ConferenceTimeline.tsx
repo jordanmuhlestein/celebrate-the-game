@@ -40,11 +40,11 @@ function ConferenceDestinationLink({slug, year}:{slug:string;year:number}) {
 
 function SchoolPill({ member, recent }: {member: HistoryMember; recent: boolean}) {
   const profile = historySchoolColors[member.id];
-  const appearance = getConferenceSchoolAppearance(member.id);
+  const appearance = getConferenceSchoolAppearance(member.id, true);
   const inner = (
     <span className={`${styles.school} ${recent ? styles.schoolNew : ""} ${appearance.hasApprovedLogo ? styles.schoolWithLogo : ""}`}
       style={appearance.style}>
-      <SchoolColorAccent schoolId={member.id} />
+      <SchoolColorAccent schoolId={member.id} historical />
       <span>{member.name}</span>
       {member.football === "independent" && <span className={styles.schoolRole}>Football independent</span>}
       {member.football === "none" && <span className={styles.schoolRole}>No football</span>}
