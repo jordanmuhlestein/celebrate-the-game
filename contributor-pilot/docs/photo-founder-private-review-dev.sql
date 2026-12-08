@@ -85,6 +85,14 @@ JOIN public.ctg_photo_founder_clearances c
  ON c.photo_id=p.photo_id
  AND c.original_sha256=p.verified_sha256
  AND c.safe_derivative_path LIKE 'safe/'||p.photo_id::text||'/%'
+-- A clean malware receipt alone is never sufficient, but it is now required.
+-- No code in this dashboard creates these receipts or unlawful-content clearance.
+JOIN public.ctg_photo_technical_malware_receipts malware
+ ON malware.photo_id=p.photo_id
+ AND malware.original_sha256=p.verified_sha256
+ AND malware.verdict='clean'
+ AND malware.engine_version=c.malware_engine
+ AND malware.scanned_at<=c.release_recorded_at
 JOIN storage.objects object
  ON object.bucket_id='ctg-fan-photo-safe-previews'
  AND object.name=c.safe_derivative_path
