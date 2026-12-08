@@ -7,6 +7,10 @@ on:
       - ".github/workflows/photo-clamav-smoke.yml"
       - "infra/photo-scanner/compose.smoke.yml"
       - "scripts/probe-clamav-socket.mjs"
+      - "scripts/probe-ctg-photo-adapters.cjs"
+      - "scripts/build-photo-clamav-adapters.cjs"
+      - "lib/contributions/photo-clamav-scanner.ts"
+      - "lib/contributions/photo-clamav-health.ts"
   workflow_dispatch:
 
 permissions:
@@ -22,6 +26,15 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+      - name: Set up Node.js for production-adapter compilation
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install pinned dependencies
+        run: npm ci
+      - name: Compile real scanner and health adapters for isolated no-network smoke
+        run: node scripts/build-photo-clamav-adapters.cjs
       - name: Validate isolated scanner container configuration
         run: docker compose -f infra/photo-scanner/compose.smoke.yml config --quiet
       - name: Run official ClamAV engine and harmless INSTREAM checks
