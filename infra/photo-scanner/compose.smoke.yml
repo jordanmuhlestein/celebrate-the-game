@@ -15,8 +15,8 @@ services:
     volumes:
       - clamav_db:/signatures
       - ./refresh-signatures.sh:/refresh-signatures.sh:ro
-    cap_drop:
-      - ALL
+    # This one-shot signature updater needs to chown the database volume and
+    # drop privileges to ClamAV; it has no access to user images or CTG keys.
     security_opt:
       - no-new-privileges:true
     mem_limit: 2g
