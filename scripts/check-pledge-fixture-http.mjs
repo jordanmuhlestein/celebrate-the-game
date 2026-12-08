@@ -41,6 +41,10 @@ try {
   assert.equal(diagnostic.status, 404, "fixture must not expose proxy diagnostic by default");
   const productionCount = await fetch(base + "/api/pledge/count");
   assert.equal(productionCount.status, 503, "fixture cannot read production aggregate");
+  const receiptStatus = await fetch(base + "/api/pledge/status");
+  assert.equal(receiptStatus.status, 503, "read-only fixtures must not probe real pledge receipts");
+  assert.equal(receiptStatus.headers.get("set-cookie"), null,
+    "fixture cannot issue a tracking receipt cookie");
   const count = await fetch(base + "/api/pledge");
   assert.equal(count.status, 503, "fixture cannot read development count");
   const submit = await fetch(base + "/api/pledge", { method: "POST", headers: { origin: base } });
