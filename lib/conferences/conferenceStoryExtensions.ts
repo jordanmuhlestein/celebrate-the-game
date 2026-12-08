@@ -162,15 +162,18 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     slug: "big-12",
     name: "Big 12 Conference",
     shortName: "Big 12",
-    colors: null,
+    // Preserve CTG's existing Big 12 conference colors from the conferences table.
+    // A prior "colors: null" pilot override hid the stored red/white identity.
+    // Current conference branding also supports member-school color variations.
+    colors: { primary: "#C41230", secondary: "#FFFFFF" },
     colorsVerified: false,
-    colorNote: "The Big 12's 2024 brand refresh says its color system incorporates each member school's colors. This conference directory does not assign one fixed palette; school colors remain on their school pages.",
+    colorNote: "CTG's existing conference record uses Big 12 red (#C41230) and white (#FFFFFF), restored here for a recognizable conference card. The Big 12's 2024 branding refresh also incorporates each member school's colors into conference marks. The red hex is the existing site value, not an independently certified 2026 color specification; school cards retain their own institutional colors.",
     colorSource: "https://big12sports.com/news/2024/8/26/general-the-big-12-conference-launches-whats-next-campaign-to-spotlight-expanded-league-and-refreshed-brand.aspx",
     membershipNote: "Sixteen full members span ten states and four time zones. The production database stores 1996 as FoundedYear, which is the start of competition; the conference was founded in 1994. Sport-specific affiliate relationships are separate from the full-member count.",
     membershipSource: "https://big12sports.com/news/2026/11/10/general-big-12-conference-selects-zrg-turnkey-to-assist-in-search-for-next-commissioner.aspx",
     historySource: "https://big12sports.com/news/2019/7/31/big-12-conference.aspx",
     introduction: "Sixteen universities in ten states and four time zones make up the Big 12. Its football story began in 1996, while the conference itself was founded two years earlier.",
-    directorySummary: "Sixteen full members across ten states and four time zones; current branding incorporates school colors.",
+    directorySummary: "Sixteen full members across ten states and four time zones, each carrying its own colors and traditions.",
     foundedYear: 1994,
     stories: [
       { title: "The first game was a close one", theme: "Origins", summary: "Kansas State beat Texas Tech 21-14 in Manhattan on Aug. 31, 1996, opening the conference's football history." },
