@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { productionPledgeWritesEnabled, handleProductionPledgeRequest } from "@/lib/pledge/production-write";
 import { developmentPledgeEnabled, devPledgeDb, hashReceipt, noStoreHeaders, rateHash, receiptFromRequest, RECEIPT_COOKIE, sameOrigin } from "@/lib/pledge/development";
 
 export const runtime = "nodejs";
@@ -12,6 +13,7 @@ export async function GET() {
 }
 
 export async function POST(request: NextRequest) {
+  if (productionPledgeWritesEnabled()) return handleProductionPledgeRequest(request);
   if (!developmentPledgeEnabled()) return NextResponse.json({ error: "Pledge recording is not yet available." }, { status: 503, headers: noStoreHeaders });
   if (!sameOrigin(request)) return NextResponse.json({ error: "Origin not allowed" }, { status: 403, headers: noStoreHeaders });
   if (Number(request.headers.get("content-length") || "0") > 1024) return NextResponse.json({ error: "Request too large" }, { status: 413, headers: noStoreHeaders });
