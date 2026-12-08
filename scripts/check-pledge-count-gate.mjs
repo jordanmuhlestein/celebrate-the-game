@@ -32,7 +32,7 @@ test("public production count endpoint only returns aggregate and never accepts 
   assert.doesNotMatch(route, /receipt_hash|favorite_schools|service_role_key/i);
 });
 
-test("production pledge writing is still disabled in the existing route", () => {
+test("production pledge writing remains gated behind explicit switches", () => {
   const route = read("app/api/pledge/route.ts");
   assert.match(route, /developmentPledgeEnabled\(\)/);
   assert.doesNotMatch(route, /productionPledgeDb|ctg_pledge_record_prod/);
