@@ -42,7 +42,7 @@ const js=ts.transpileModule(fs.readFileSync(filename,"utf8"),{
 }).outputText;
 const moduleRef={exports:{}};
 vm.runInThisContext("(function(require,module,exports){" +js+"\n})",{filename})(
-  (id)=>id==="server-only"?{}:id==="./intake"?fakeIntake:require(id),
+  (id)=>id==="server-only"?{}:id==="@/lib/contributions/intake"?fakeIntake:require(id),
   moduleRef,moduleRef.exports);
 const email=moduleRef.exports;
 
