@@ -116,7 +116,7 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
           aria-label="Move along historical membership changes" />
         <span>{history.events[last].year}</span>
       </div>
-      <p className={styles.footnote}>{history.foundingNote} Membership changes reflect official effective dates where available; sport-specific exceptions are noted rather than silently included in the full-member count. School colors are today's CTG presentation colors, not necessarily historical school palettes.</p>
+      <p className={styles.footnote}>{history.foundingNote} Membership changes reflect official effective dates where available; sport-specific exceptions are noted rather than silently included in the full-member count. School colors are today&#39;s CTG presentation colors, not necessarily historical school palettes.</p>
     </section>
   );
 }
