@@ -104,3 +104,29 @@ removal obligations. No public photos or existing website pages are affected.
 unhold path, no paid service. An approved human safety/incident procedure,
 persistent malware worker, real dev Storage E2E, verified publication and
 withdrawal workflows and founder final signoff still block public launch.
+
+
+## Contributor rights withdrawal + CTG-owned retraction checks (Dec 8)
+
+New source files in draft PR #93:
+- `app/admin/PhotoRetractions.tsx`: an additional **small panel in the existing founder-only dashboard**, showing verified withdrawal follow-up by CTG's website and CTG's official social accounts. No images, private object paths, email identities or copyrighted image bytes are loaded.
+- `GET/POST /api/editor/photo-retractions`: requires real Google founder authentication and separate `CTG_EDITOR_PHOTO_RETRACTIONS_ENABLED=1` flag. POST additionally verifies same origin, exact allowed channel/resolution, bounded notes, and records the action through a service-only SQL RPC. **Flag remains unset**.
+- `scripts/test-photo-retractions-founder-auth.cjs`: tests founder-only rights follow-up, no public access, no outside-origin submissions, no publication/deletion operations and disabled-flag behavior. This regression runs in `.github/workflows/validate-contributor-pilot.yml`.
+- The original protected `PhotoReview` preview already joins against the *current* `ctg_photo_founder_ready` view, which excludes `ctg_photo_rights_withdrawals` and `ctg_photo_safety_holds`. No future publication should bypass those restrictions.
+
+The development contributor database package is documented in draft PR #74 at
+`docs/contributor/PHOTO_VERIFIED_WITHDRAWALS_DEV.sql` and
+`docs/contributor/PHOTO_VERIFIED_WITHDRAWALS_HANDOFF_2026_12_08.md`.
+A previously verified submitter can request withdrawal with the photo receipt
+ID and the **same verified email** used for their upload. The server protects
+against unknown photo IDs and mismatched addresses without revealing photo
+existence. A legitimate request records a permanent rights withdrawal, takes
+the photo out of safety/review eligibility, and queues two CTG-owned usage
+audits. An audit resolution requires founder confirmation; no automatic CTG
+social API deletion or global removal is claimed.
+
+**Go-live remains blocked:** no public photo feature flag changed, no deployed
+image worker/content-safety reviewer, no approved incident protocol, no proven
+real email-withdrawal end-to-end delivery, and no existing photo publishing
+or takedown integration. Production still has no user-submitted CTG photos.
+No new paid services were selected.
