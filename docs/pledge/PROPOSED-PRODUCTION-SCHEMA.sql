@@ -105,7 +105,9 @@ BEGIN
     ON CONFLICT (rate_hash, window_start)
     DO UPDATE SET attempts = ctg_pledge.rate_windows.attempts + 1
     RETURNING attempts INTO v_attempts;
-  IF v_attempts > 10 THEN
+  -- Founder approved December 8, 2026: accommodate shared school/stadium networks.
+  -- Counts only new receipts; a retry of an existing receipt is not charged.
+  IF v_attempts > 250 THEN
     RETURN jsonb_build_object('status', 'rate_limited');
   END IF;
 
