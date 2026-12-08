@@ -51,6 +51,7 @@ const hash = () => randomBytes(32).toString("hex");
 const ary = slugs => "ARRAY[" + slugs.map(x => "'" + x + "'").join(",") + "]::text[]";
 const recordSql = (receipt,source) => "select public.ctg_pledge_record_prod('" + receipt + "','" + source + "')";
 const teamsSql = (receipt,slugs) => "select public.ctg_pledge_set_teams_prod('" + receipt + "'," + ary(slugs) + ")";
+const withdrawSql = receipt => "select public.ctg_pledge_withdraw_prod('" + receipt + "')";
 const queryJson = sql => JSON.parse(psql(sql));
 const fails = (sql, regex) => assert.match(psql(sql,{expectFailure:true}),regex);
 
@@ -71,14 +72,16 @@ assert.equal(psql("select count(*) from pg_namespace where nspname='ctg_pledge'"
 console.log("PASS 2: isolated PostgreSQL 17 installed the reviewed proposal");
 for (const role of ["anon","authenticated"]) {
   for (const sig of ["public.ctg_pledge_count_prod()",
-    "public.ctg_pledge_record_prod(text,text)","public.ctg_pledge_set_teams_prod(text,text[])"]) {
+    "public.ctg_pledge_record_prod(text,text)","public.ctg_pledge_set_teams_prod(text,text[])",
+    "public.ctg_pledge_withdraw_prod(text)"]) {
     assert.equal(psql("select has_function_privilege('"+role+"','"+sig+"','EXECUTE')"),"f");
   }
   fails("set role "+role+"; select * from ctg_pledge.affirmations",/permission denied/);
   fails("set role "+role+"; select public.ctg_pledge_count_prod()",/permission denied/);
 }
 for(const sig of ["public.ctg_pledge_count_prod()",
-  "public.ctg_pledge_record_prod(text,text)","public.ctg_pledge_set_teams_prod(text,text[])"]) {
+  "public.ctg_pledge_record_prod(text,text)","public.ctg_pledge_set_teams_prod(text,text[])",
+    "public.ctg_pledge_withdraw_prod(text)"]) {
   assert.equal(psql("select has_function_privilege('service_role','"+sig+"','EXECUTE')"),"t");
 }
 for(const table of ["affirmations","favorite_schools","rate_windows"]) {
@@ -170,4 +173,23 @@ assert.equal(queryJson("select public.ctg_pledge_record_prod(md5('1') || md5('1:
 assert.equal(psql("select attempts from ctg_pledge.rate_windows where rate_hash='" + networkHash + "'"), "260",
   "New distinct attempts are limited to 250 successes; retries cost no rate attempts");
 console.log("PASS 9: approved guarded 250/hour policy records 250, limits 10, and preserves duplicate idempotency");
+const countBeforeWithdrawal = Number(psql("select public.ctg_pledge_count_prod()"));
+const originalFavorites = psql("select count(*) from ctg_pledge.favorite_schools where receipt_hash='" + receipt + "'");
+assert.ok(Number(originalFavorites) > 0, "Test pledge must still own favorite teams");
+const withdrawal = queryJson(withdrawSql(receipt));
+assert.deepEqual(withdrawal, { withdrawn: true, count: countBeforeWithdrawal - 1 });
+assert.equal(psql("select count(*) from ctg_pledge.favorite_schools where receipt_hash='" + receipt + "'"), "0");
+assert.deepEqual(queryJson(withdrawSql(receipt)), { withdrawn: false, count: countBeforeWithdrawal - 1 });
+fails(withdrawSql("bad"), /Invalid pledge receipt/);
+assert.equal(psql("select public.ctg_pledge_count_prod()"), String(countBeforeWithdrawal - 1));
+console.log("PASS 10: withdrawal decrements count exactly once and cascades favorite-team deletion");
+
+const concurrentReceipt=hash();
+assert.equal(queryJson(recordSql(concurrentReceipt,hash())).status,"recorded");
+const beforeRace=Number(psql("select public.ctg_pledge_count_prod()"));
+const simultaneous=await concurrent(Array.from({length:16},()=>withdrawSql(concurrentReceipt)));
+assert.equal(simultaneous.filter(x=>x.withdrawn===true).length,1);
+assert.equal(simultaneous.filter(x=>x.withdrawn===false).length,15);
+assert.equal(Number(psql("select public.ctg_pledge_count_prod()")),beforeRace-1);
+console.log("PASS 11: 16 simultaneous withdrawals remain idempotent");
 console.log("PASS: isolated disposable PostgreSQL staging, no Supabase projects contacted");
