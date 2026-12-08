@@ -91,7 +91,7 @@ export default function SiaaMilestoneTimeline() {
         <h3>{item.title}</h3>
         <p className={styles.note}>{item.description}</p>
         {item.schools?.length ? <>
-          <div className={styles.rosterTitle}>{item.schoolsLabel ?? "Schools connected with this event"} · Not a full roster</div>
+          <div className={styles.rosterTitle}>{item.schoolsLabel ?? "Schools connected with this event"}</div>
           <div className={styles.schools}>{item.schools.map(s=><RelatedSchool key={s.id} school={s}/>)}</div>
         </>:null}
         <div className={styles.source}>Historical sources: {item.sources.map((s,j)=><span key={s.url}>{j>0?" · ":""}<a href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a></span>)}</div>
