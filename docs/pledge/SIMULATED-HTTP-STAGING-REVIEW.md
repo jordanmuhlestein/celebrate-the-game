@@ -8,7 +8,7 @@ The **proposed** production HTTP layer is `lib/pledge/production-http.mjs`. It i
 
 The suite `scripts/test-pledge-production-http.cjs` starts a localhost HTTP server. It simulates a *canonical HTTPS reverse proxy* and invokes the proposed handler with a synthetic configuration and an **in-memory fake database** implementing the expected RPC semantics. The test harness derives the connection identity from its local socket; client-supplied `x-forwarded-for` does not control its rate-limit buckets. No real production or development Supabase keys are used.
 
-**This tests HTTP behavior and the contract with a simulated RPC adapter. It does not demonstrate live Supabase permissions, a true Vercel TLS/proxy trust boundary, actual database concurrency, or an end-to-end deployed production recording flow.**
+**This tests HTTP behavior and the contract with a simulated RPC adapter. It does not demonstrate live Supabase/PostgREST permissions, a true Vercel TLS/proxy trust boundary, or an end-to-end deployed production recording flow. Actual database concurrency is now separately tested using disposable PostgreSQL 17 (see below).**
 
 ## Test matrix (CI-gated)
 
@@ -33,13 +33,23 @@ The Supabase account currently exposes two project records: `Celebrate the Game`
 
 Given the founder's cost-conscious preference and explicit production protections, **no new Supabase project or development branch was created**, and no production migration or secrets were provisioned. The previously completed SQL transaction-only test on the development database was rolled back, with zero residual test objects/records.
 
+
+## Independent disposable PostgreSQL 17 — completed December 7, 2026
+
+- New [SQL staging script](../../scripts/check-pledge-postgres-staging.mjs) and [GitHub Actions job](../../.github/workflows/pledge-postgres-staging.yml) run against an **ephemeral local PostgreSQL 17 container**, never a CTG Supabase project or its secrets.
+- The script refuses to run except with `GITHUB_ACTIONS=true`, `PGHOST=127.0.0.1`, and the exact disposable test database name; it rejects Supabase/project environment variables.
+- The **first test attempts the untouched guarded proposal and confirms PostgreSQL refuses to apply it**. Only afterward does the script derive a transient in-memory copy with the execution blocker stripped, install it in the empty throwaway database, and exercise the real DB functions.
+- Tests succeeded for real role/RLS privileges; server-role access; canonical punctuation; live table membership invalidation; first record/duplicate/count; invalid/overlimit school rejection; 16 parallel duplicate receipts, 15 parallel rate-limited receipts, and simultaneous favorite replacement.
+- [Staging workflow run](https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/47972864536) completed the database test step successfully. This is **independent PostgreSQL functional testing, not a fully running Supabase stack**.
+- Production data, dev data and Vercel deployments remain unchanged; no third Supabase project was created.
+
 ## Independent staging/release review — open gates
 
 The following are **not complete**, and are required before final production enablement:
 
-1. **Independent database staging:** review and provision an isolated authorized staging project/branch or disposable local PostgreSQL/Supabase stack; stage a reviewed migration derived with the current Supabase CLI. Do not execute the guarded SQL proposal directly on any live database.
+1. **Independent database staging:** **partially closed** — a disposable PostgreSQL 17 service in GitHub Actions now installs a transient, explicitly unguarded copy of the reviewed SQL in an empty test database, and tests real role permissions and concurrent transactions. It does **not** replace Supabase-specific PostgREST HTTP tests, SQL security review, or a CLI-generated staging migration. The guarded SQL file in Git remains untouched.
 2. **Security/permissions:** verify `anon`, `authenticated`, and `service_role` access over actual PostgREST HTTP, including RLS, schema grants and EXECUTE permissions; use nonproduction credentials.
-3. **Concurrency:** verify simultaneous repeated pledges, racing favorite-team updates, rate-limit bucket updates, and school membership changes; ensure atomicity and no duplicate favorites.
+3. **Concurrency:** **database scenarios passed** in PostgreSQL 17: 16 parallel duplicate receipts record once, 15 parallel fresh receipts yield 10 recorded/5 limited, and parallel favorite-team replacements remain atomic. Live school membership changes were tested sequentially; simultaneous school deletion/selection and real hosting-HTTP contention are still outstanding.
 4. **Verified hosting boundary:** review and test Vercel's actual trusted client address source, canonical HTTPS proxy headers and Host/Origin behavior; no client-supplied forwarded header may affect rate limiting. The current production Vercel custom domain is `celebratethegame.org`.
 5. **Product decisions:** confirm anonymous receipt deletion/retention policy, correct public count wording, error messaging for invalid schools, and proportional rate limits for school/campus/shared family IPs.
 6. **End-to-end integration:** wire routes **only after** staging review/approval. Confirm the feature remains disabled in production on a staged build, and run approved canary checks without adding test pledges to the public tally.
