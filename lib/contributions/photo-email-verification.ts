@@ -4,7 +4,7 @@ import type { NextRequest } from "next/server";
 import {
   contributionDb, IntakeError, requireIntakeConfiguration, requireSameOrigin,
   visitorDigest,
-} from "./intake";
+} from "@/lib/contributions/intake";
 
 export const PHOTO_EMAIL_COOKIE = "ctg_photo_email_session";
 export const PHOTO_EMAIL_TOKEN_TTL_MINUTES = 20;
