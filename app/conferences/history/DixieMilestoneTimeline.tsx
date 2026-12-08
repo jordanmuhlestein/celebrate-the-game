@@ -33,7 +33,7 @@ export default function DixieMilestoneTimeline({kind}:{kind:DixieHistory["slug"]
     const index=Math.max(0,Math.min(last,next));
     setActive(index);
     (rail.current?.children.item(index) as HTMLElement|null)
-      ?.scrollIntoView({behavior:"smooth",inline:"start",block:"nearest"});
+      ?.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",inline:"start",block:"nearest"});
   },[last]);
 
   function onScroll(){
@@ -72,15 +72,17 @@ export default function DixieMilestoneTimeline({kind}:{kind:DixieHistory["slug"]
       onPointerDown={e=>{
         if(e.pointerType!=="mouse"||(e.target as HTMLElement).closest("a,button,select,input"))return;
         pointer.current={x:e.clientX,left:e.currentTarget.scrollLeft,dragged:false};
+        e.currentTarget.setPointerCapture(e.pointerId);
+        e.currentTarget.style.userSelect="none";
       }}
       onPointerMove={e=>{
         if(!pointer.current)return;
         const diff=e.clientX-pointer.current.x;
         if(Math.abs(diff)>6)pointer.current.dragged=true;
-        if(pointer.current.dragged)e.currentTarget.scrollLeft=pointer.current.left-diff;
+        if(pointer.current.dragged){if(e.cancelable)e.preventDefault();e.currentTarget.scrollLeft=pointer.current.left-diff;}
       }}
-      onPointerUp={()=>{pointer.current=null;}}
-      onPointerCancel={()=>{pointer.current=null;}}
+      onPointerUp={e=>{pointer.current=null;e.currentTarget.style.userSelect="";if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}
+      onPointerCancel={e=>{pointer.current=null;e.currentTarget.style.userSelect="";if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}
       aria-label={`${history.title}, historical milestones, swipe or use the navigation buttons`}>
       {history.events.map((event,index)=><article key={event.year+"-"+index} className={styles.card} aria-label={`${event.year}: ${event.title}`}>
         <div className={styles.cardTop}>
