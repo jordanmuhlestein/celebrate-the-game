@@ -42,8 +42,12 @@ jobs:
         run: node scripts/build-photo-clamav-adapters.cjs
       - name: Validate isolated scanner container configuration
         run: docker compose -f infra/photo-scanner/compose.smoke.yml config --quiet
-      - name: Run official ClamAV engine and harmless INSTREAM checks
-        run: docker compose -f infra/photo-scanner/compose.smoke.yml up --abort-on-container-exit --exit-code-from probe --pull always
+      - name: Fetch current ClamAV definitions in separate updater container
+        run: docker compose -f infra/photo-scanner/compose.smoke.yml run --rm --pull always signature-refresh
+      - name: Start offline genuine ClamAV daemon
+        run: docker compose -f infra/photo-scanner/compose.smoke.yml up -d --no-deps clamd
+      - name: Run harmless engine checks with actual CTG adapter (no network)
+        run: docker compose -f infra/photo-scanner/compose.smoke.yml run --rm --no-deps probe
       - name: Destroy test volumes and containers
         if: always()
         run: docker compose -f infra/photo-scanner/compose.smoke.yml down -v --remove-orphans
