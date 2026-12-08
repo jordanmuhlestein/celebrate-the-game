@@ -48,6 +48,11 @@ try {
   assert.equal(submit.headers.get("set-cookie"), null, "blocked submission must not set pledge receipt");
   const teams = await fetch(base + "/api/pledge/teams", { method: "POST", headers: { origin: base, "content-type": "application/json" }, body: JSON.stringify({slugs:["byu"]}) });
   assert.equal(teams.status, 503, "fixture cannot save favorite teams");
+  const withdraw = await fetch(base + "/api/pledge/withdraw", {
+    method: "POST", headers: { origin: base, "content-type": "application/json" }, body: "{}",
+  });
+  assert.equal(withdraw.status, 503, "fixture cannot withdraw or mutate live pledge records");
+  assert.equal(withdraw.headers.get("set-cookie"), null, "fixture cannot clear or set pledge receipts");
   const removedNameRoute = await fetch(base + "/api/pledge/name", { method: "POST" });
   assert.equal(removedNameRoute.status, 404, "Name collection endpoint must be absent in fixtures");
 
