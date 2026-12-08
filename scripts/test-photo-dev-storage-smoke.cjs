@@ -4,7 +4,7 @@ const test=require("node:test");
 const assert=require("node:assert/strict");
 const {
   DEV_URL,QUARANTINE,
-  assertDevSmokeEnvironment,syntheticQuarantinePath,
+  resolveDevSecret,assertDevSmokeEnvironment,syntheticQuarantinePath,
   runSyntheticDevStorageSmoke,
 }=require("./photo-dev-storage-smoke.cjs");
 const UUID_A="01111111-1111-4111-8111-111111111111";
@@ -24,6 +24,31 @@ function validEnv() {
 function fixture(options={}) {
   const state={uploaded:null,removed:false,calls:[],verified:true};
   const client={
+    from(table){
+      state.calls.push("getLaunchSettings");
+      assert.equal(table,"ctg_photo_launch_settings");
+      return {
+        select(columns){
+          assert.equal(columns,"mode,paused,weekly_limit,max_per_submission");
+          return this;
+        },
+        eq(field,value){
+          assert.equal(field,"id");assert.equal(value,1);
+          return this;
+        },
+        async single(){
+          return {
+            data:{
+              mode:options.mode??"controlled",
+              paused:options.paused??true,
+              weekly_limit:options.weeklyLimit??3,
+              max_per_submission:3,
+            },
+            error:options.settingError?new Error("fail"):null,
+          };
+        },
+      };
+    },
     storage:{
       async getBucket(bucket){
         state.calls.push("getBucket");
@@ -111,7 +136,7 @@ test("generated PNG makes exact private Storage roundtrip, scans clean, and dele
   assert.equal(outcome.privateBucket,true);
   assert.equal(outcome.cleanupVerified,true);
   assert.deepEqual(x.state.calls,
-    ["getBucket","upload","download","scan","remove","download"]);
+    ["getLaunchSettings","getBucket","upload","download","scan","remove","download"]);
   assert.equal(x.state.removed,true);
   assert.equal(x.state.calls.filter(x=>x==="scan").length,1);
   assert.equal(x.events.length,3);
@@ -120,12 +145,12 @@ test("generated PNG makes exact private Storage roundtrip, scans clean, and dele
 test("public quarantine bucket is rejected before any upload",async()=>{
   const x=fixture({public:true});
   await assert.rejects(runSyntheticDevStorageSmoke(x.deps),/not correctly configured/);
-  assert.deepEqual(x.state.calls,["getBucket"]);
+  assert.deepEqual(x.state.calls,["getLaunchSettings","getBucket"]);
 });
 test("incorrect bucket size is rejected",async()=>{
   const x=fixture({sizeLimit:123456});
   await assert.rejects(runSyntheticDevStorageSmoke(x.deps),/not correctly configured/);
-  assert.deepEqual(x.state.calls,["getBucket"]);
+  assert.deepEqual(x.state.calls,["getLaunchSettings","getBucket"]);
 });
 test("failed signature readiness never even requests storage bucket metadata",async()=>{
   const x=fixture();
@@ -159,7 +184,7 @@ test("invalid generated signature is rejected before any private object write",a
   const x=fixture();
   x.deps.createGeneratedPng=async()=>Buffer.from("not-a-photo");
   await assert.rejects(runSyntheticDevStorageSmoke(x.deps),/not a small generated PNG/);
-  assert.deepEqual(x.state.calls,["getBucket"]);
+  assert.deepEqual(x.state.calls,["getLaunchSettings","getBucket"]);
 });
 test("only generated PNG can be sent; helper does not create public URLs or mutate photo records",()=>{
   const source=require("node:fs").readFileSync(
@@ -170,4 +195,41 @@ test("only generated PNG can be sent; helper does not create public URLs or muta
   ])assert.equal(source.includes(bad),false,`Unexpected publication/DB operation: ${bad}`);
   assert.match(source,/client\.storage\.getBucket\(QUARANTINE\)/);
   assert.match(source,/store\.remove\(\[uploadPath\]\)/);
+});
+
+test("real DB launch setting refuses an unpaused launch even with a private bucket",async()=>{
+  for(const options of [
+    {paused:false},{mode:"open"},{weeklyLimit:30},{settingError:true},
+  ]){
+    const x=fixture(options);
+    await assert.rejects(
+      runSyntheticDevStorageSmoke(x.deps),
+      /database photo intake is not paused/,
+    );
+    assert.deepEqual(x.state.calls,["getLaunchSettings"]);
+  }
+});
+test("ephemeral Docker secrets stay out of image and process metadata",()=>{
+  const env=validEnv();
+  const fromFile={
+    ...env,
+    CTG_CONTRIBUTE_DB_SECRET_KEY:undefined,
+    CTG_CONTRIBUTE_DB_SECRET_FILE:"/run/secrets/ctg_dev_key",
+  };
+  let reads=0;
+  const result=resolveDevSecret(fromFile,(name,encoding)=>{
+    reads++;
+    assert.equal(name,"/run/secrets/ctg_dev_key");
+    assert.equal(encoding,"utf8");
+    return "test-service-key-only-in-memory-padding-000\n";
+  });
+  assert.equal(result,"test-service-key-only-in-memory-padding-000");
+  assert.equal(reads,1);
+  assert.throws(()=>resolveDevSecret({
+    ...fromFile,CTG_CONTRIBUTE_DB_SECRET_FILE:"/tmp/any-secret",
+  },()=>""),/ambiguous/);
+  assert.throws(()=>resolveDevSecret({
+    ...fromFile,CTG_CONTRIBUTE_DB_SECRET_KEY:"key-also-set",
+  },()=>""),/ambiguous/);
+  assert.throws(()=>resolveDevSecret(fromFile,()=>""),/incomplete/);
 });
