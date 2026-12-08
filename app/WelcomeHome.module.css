@@ -40,3 +40,46 @@
 .founderIdentity span{color:#54625d}
 .storyByline{font-size:.92rem;font-weight:700;letter-spacing:.02em;color:#234448;margin:12px 0 20px}
 .storyByline span{font-weight:400;color:#66766e}
+
+/* A distinct but unpressured invitation that leaves the three discovery doors intact. */
+.pledgeInvitation {
+  background: #f4f0e6;
+  border-top: 1px solid #e4d8c3;
+  border-bottom: 1px solid #e4d8c3;
+  padding: clamp(42px, 6vw, 76px) 20px;
+  text-align: center;
+}
+.pledgeInvitationInner { max-width: 780px; margin: 0 auto; }
+.pledgeInvitation h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.16;
+  color: #234448;
+  margin: 9px 0 18px;
+  text-wrap: balance;
+}
+.pledgeInvitationInner > p:not(.eyebrow) {
+  margin: 0 auto 22px;
+  max-width: 690px;
+  color: #455650;
+  line-height: 1.75;
+  font-size: 1.07rem;
+}
+.pledgeInvitationLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 21px;
+  background: #234448;
+  color: #f4f0e6;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 800;
+}
+.pledgeInvitationLink:hover { background: #315a5d; }
+.pledgeInvitationLink:focus-visible { outline: 3px solid #a98036; outline-offset: 4px; }
+.pledgeInvitationInner > .pledgeInvitationNote {
+  font-size: .85rem;
+  margin: 15px 0 0;
+}
