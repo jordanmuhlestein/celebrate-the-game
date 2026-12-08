@@ -38,3 +38,16 @@ The **old** PR #74 scanner pipeline and developer database evidence model still 
 ## Operational constraint
 
 No new third-party service purchased. No production schema, Vercel configuration, live deployment or public intake enabled by this work. Preserve this file and issue #73 for future GitHub-driven maintenance if paid ChatGPT access ends.
+
+
+## Account-free verified-email milestone (December 8, continued)
+
+- New `docs/contributor/PHOTO_EMAIL_VERIFICATION_DEV.sql` contains service-only, RLS-protected challenge and verified-session tables, atomic issuing/consumption SQL functions, 20-minute one-use challenges, 24-hour browser sessions, and database-enforced request limits (one per email per ten minutes, up to four per email per 24 hours, up to twelve per hashed visitor per 24 hours).
+- Applied to the dedicated **development contributor Supabase project only**. SQL transaction regression checks covering throttling, first use, replay denial, expired token denial and non-public grants succeeded; all test data was rolled back. Reproducible checks saved in `PHOTO_EMAIL_VERIFICATION_TEST.sql`.
+- `lib/contributions/photo-email-verification.ts` uses a secure random 32-byte URL-fragment link, HMAC email digest (no plaintext email in the verification tables), a hashed one-time token, Resend idempotent sending and an HttpOnly/Secure/SameSite cookie. Verification does **not** grant photo upload privileges.
+- Added `POST /api/contribute/photo-email/request`, `/verify` and `/status`; GET returns 405. The fragment landing page removes the secret from browser history and posts it to the same-origin server.
+- Contributor-facing `PhotoEmailStep` is staged inside the **existing** photo draft, but is hidden unless `NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED=1`. The server independently requires `CTG_PHOTO_EMAIL_VERIFICATION_ENABLED=1`, the protected contributor database config and verified Resend sender. **Both new flags remain unset in deployment**; do not enable without anti-abuse and production review. No live email was sent.
+- `scripts/test-photo-email.cjs` mocks Resend and the database to verify formatting, never sending when throttled, HMAC storage instead of email, one-use tokens, and backend session checks. CI also tests fixture-build Supabase isolation; new helper must use the `@/lib/contributions/intake` alias.
+- Email/session records need a reviewed expiry-cleanup retention schedule before activation. The later photo upload endpoint must confirm the email digest is bound to the actual submitted contributor address, and enforce weekly quota **atomically** under concurrent requests rather than trusting a client-side counter.
+
+**Outstanding:** end-to-end real Resend delivery and bounce tests in an authorized staging environment; anti-bot defense and unsubscribe/support path for unwanted verification requests; exact browser/edge cookie behavior; contributor UX test; operational malware and unlawful-content handling; real uploads. Do not activate or merge for public intake yet.
