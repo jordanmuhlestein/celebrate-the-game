@@ -34,8 +34,7 @@ CREATE TABLE ctg_pledge.favorite_schools (
   PRIMARY KEY (receipt_hash, school_slug)
 );
 
--- Private signer names are OPTIONAL; no email, public roster, or profile.
--- Delete any stored name by replacing it with an empty string via the RPC.
+-- Optional founder-only name. Never exposed to the public or used to gate a pledge.
 CREATE TABLE ctg_pledge.signer_names (
   receipt_hash text PRIMARY KEY REFERENCES ctg_pledge.affirmations(receipt_hash)
     ON DELETE CASCADE,
@@ -195,9 +194,7 @@ BEGIN
 END;
 $body$;
 
--- A separate optional post-pledge action. This function never returns a name.
--- A record can be saved, replaced, or cleared only with the receipt cookie
--- HMAC known to the server. There is no direct browser read endpoint.
+-- Optional private name save/replace/clear; only privileged server may call.
 CREATE FUNCTION public.ctg_pledge_set_name_prod(
   p_receipt_hash text, p_display_name text
 )
@@ -207,30 +204,7 @@ AS $body$
 DECLARE
   v_name text;
 BEGIN
-  IF p_receipt_hash IS NULL OR p_receipt_hash !~ '^[a-f0-9]{64}
--- Revoke explicitly, then grant only to server-side service_role.
-REVOKE ALL ON FUNCTION public.ctg_pledge_count_prod()
-  FROM PUBLIC, anon, authenticated;
-REVOKE ALL ON FUNCTION public.ctg_pledge_record_prod(text, text)
-  FROM PUBLIC, anon, authenticated;
-REVOKE ALL ON FUNCTION public.ctg_pledge_set_teams_prod(text, text[])
-  FROM PUBLIC, anon, authenticated;
-
-GRANT EXECUTE ON FUNCTION public.ctg_pledge_count_prod()
-  TO service_role;
-GRANT EXECUTE ON FUNCTION public.ctg_pledge_record_prod(text, text)
-  TO service_role;
-GRANT EXECUTE ON FUNCTION public.ctg_pledge_set_teams_prod(text, text[])
-  TO service_role;
-REVOKE ALL ON FUNCTION public.ctg_pledge_set_name_prod(text, text)
-  FROM PUBLIC, anon, authenticated;
-GRANT EXECUTE ON FUNCTION public.ctg_pledge_set_name_prod(text, text)
-  TO service_role;
-
--- IMPORTANT: no production cleanup-test RPC, no PUBLIC table grants,
--- no direct browser database writes, and no migration execution yet.
-COMMIT;
-
+  IF p_receipt_hash IS NULL OR p_receipt_hash !~ '^[a-f0-9]{64}$'
     OR p_display_name IS NULL THEN
     RAISE EXCEPTION 'Invalid optional name';
   END IF;
@@ -241,12 +215,9 @@ COMMIT;
     OR v_name ~* '(https?://|www\\.)' THEN
     RAISE EXCEPTION 'Invalid optional name';
   END IF;
-  -- Lock the parent to serialize name changes and prevent unknown receipts.
   PERFORM 1 FROM ctg_pledge.affirmations
     WHERE receipt_hash = p_receipt_hash FOR UPDATE;
-  IF NOT FOUND THEN
-    RAISE EXCEPTION 'Pledge receipt not found';
-  END IF;
+  IF NOT FOUND THEN RAISE EXCEPTION 'Pledge receipt not found'; END IF;
   IF v_name = '' THEN
     DELETE FROM ctg_pledge.signer_names WHERE receipt_hash = p_receipt_hash;
     RETURN jsonb_build_object('saved', true, 'has_name', false);
@@ -273,6 +244,10 @@ GRANT EXECUTE ON FUNCTION public.ctg_pledge_count_prod()
 GRANT EXECUTE ON FUNCTION public.ctg_pledge_record_prod(text, text)
   TO service_role;
 GRANT EXECUTE ON FUNCTION public.ctg_pledge_set_teams_prod(text, text[])
+  TO service_role;
+REVOKE ALL ON FUNCTION public.ctg_pledge_set_name_prod(text, text)
+  FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.ctg_pledge_set_name_prod(text, text)
   TO service_role;
 
 -- IMPORTANT: no production cleanup-test RPC, no PUBLIC table grants,
