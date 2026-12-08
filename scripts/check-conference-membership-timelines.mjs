@@ -9,7 +9,7 @@ const ast = ts.createSourceFile(path, fs.readFileSync(path, "utf8"), ts.ScriptTa
 const name = (node) => node?.name?.text ?? node?.name?.getText(ast)?.replace(/^["']|["']$/g, "");
 const field = (object, key) => object?.properties?.find((entry) => name(entry) === key)?.initializer;
 const str = (node) => (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) ? node.text : undefined;
-const arr = (node) => ts.isArrayLiteralExpression(node) ? node.elements : [];
+const arr = (node) => node && ts.isArrayLiteralExpression(node) ? node.elements : [];
 let histories;
 for (const st of ast.statements) {
   if (!ts.isVariableStatement(st)) continue;
