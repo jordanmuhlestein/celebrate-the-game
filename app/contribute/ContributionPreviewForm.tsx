@@ -112,7 +112,10 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
         <section className={styles.photoNotice} role="status" aria-labelledby="photo-availability-title">
           {process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" &&
            process.env.NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED === "1" ? (
-            <PhotoContributionDraft />
+            <>
+              <h3 id="photo-availability-title">Private photograph submission pilot</h3>
+              <PhotoContributionDraft />
+            </>
           ) : (<>
           <h3 id="photo-availability-title">Photograph submissions are not open yet.</h3>
           <p>
