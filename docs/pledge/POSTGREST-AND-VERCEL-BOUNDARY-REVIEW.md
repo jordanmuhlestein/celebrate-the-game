@@ -86,3 +86,19 @@ Relevant official documentation: https://vercel.com/docs/headers/request-headers
 ### Automatic diagnostic expiration
 
 The diagnostic now also requires `CTG_PLEDGE_PROXY_DIAGNOSTIC_UNTIL` as a Unix epoch **milliseconds** timestamp strictly in the future and no more than one hour away. Once expired, every request returns 404 even to an old retained deployment. This is a defense-in-depth cutoff, not an excuse to leave the preview opt-in variable enabled. Set the diagnostic back to `0` after the short canary test; never set pledge recording switches or service-role credentials on the preview. The private production domain is unaffected.
+
+
+## Actual protected Vercel preview canary — December 8, 2026 UTC
+
+**Deployment (preview only):** `dpl_3cEydx9ECiv2kTyC8ASR5fL3CcZh` at `https://celebrate-the-game-q96jiagzs-jordan-dec4.vercel.app`, exact reviewed commit `77eb19adac75f00a82889f2f9b667e618860d9f0`. The project remains associated with the same GitHub repository. The deployment is a protected `.vercel.app` preview, not the production domain; nothing was promoted or merged.
+
+**Observed through Vercel's authenticated URL fetch:**
+- `GET /api/pledge/proxy-diagnostic`: HTTP 200 with `httpsUrl=true`, `httpsForwarded=true`, `singleValidVercelIp=true`, `standardForwardedIpMatches=true`, `canonicalHost=false`, `sameOrigin=false`, `forgedProbeIpSeen=false`. The two `false` host/origin checks are expected on a preview hostname and normal GET. The response included `private, no-store`, `noindex, nofollow`, and no raw visitor IP or credentials.
+- `GET /pledge`: HTTP 200; fixture-based pledge page rendered.
+- `GET /api/pledge`: HTTP 503 (`Pledge recording is not yet available`).
+- `GET /api/pledge/count`: HTTP 503 (`Pledge count unavailable`).
+- GitHub CI on the same exact commit: [site/regression/fixture PASS](https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/47985452747), [visual/print PASS](https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/47985452759), [disposable PostgREST PASS](https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/47985452820).
+
+**Cleanup:** the temporary preview-branch environment variable `CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED` was changed back to `0` and `CTG_PLEDGE_PROXY_DIAGNOSTIC_UNTIL` reset to `0` for all subsequent builds. The already-built preview may retain its deployment-time snapshot of the diagnostic values until the hard-coded deadline **2026-12-08 05:12:53 UTC**, at which time it automatically responds 404. Vercel's preview protection remains in place. No production pledge configuration, keys, Supabase tables, domain aliases, recording or count flags were changed.
+
+**Important limitations, not yet approved:** the authenticated fetch did not permit custom forged-header requests or an explicit browser-Origin POST. Therefore `forgedProbeIpSeen=false` in the ordinary GET **is not evidence that spoofing was prevented**. The RFC5737 injected-header challenge is still outstanding. The canonical production Host/Origin behavior also cannot be verified on this preview URL. Do **not** enable `CTG_PLEDGE_PROD_PROXY_VERIFIED` or pledge recording from this result. Separately confirm the production-domain proxy boundary (ideally via a no-write unassigned production-stage canary) and complete a vetted migration and production integrations before release.
