@@ -66,7 +66,7 @@ export default async function ExperiencePage({
   return (
     <main className={styles.page}>
       <div className={styles.breadcrumb}>
-        <Link href={`/schools/${school?.SchoolSlug}`} className={styles.schoolCrumb}><SchoolIdentityMark schoolSlug={school?.SchoolSlug ?? ""} schoolName={school?.SchoolName ?? ""} primary={theme.backgroundColor} secondary={theme.accent} context="experience" variant="banner" fallback="none" />← {school?.SchoolName || "School"}</Link>
+        <Link href={`/schools/${school?.SchoolSlug}`} className={styles.schoolCrumb}><SchoolIdentityMark schoolSlug={school?.SchoolSlug ?? ""} schoolName={school?.SchoolName ?? ""} primary={theme.backgroundColor} secondary={school?.SecondaryColor} context="experience" variant="banner" fallback="none" />← {school?.SchoolName || "School"}</Link>
         <span aria-hidden="true">/</span>
         <span>Experiences</span>
       </div>

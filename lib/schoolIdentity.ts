@@ -47,7 +47,8 @@ const hexPattern = /^#[0-9a-fA-F]{6}$/;
 function dayStart(date: string): number | null {
   if (!datePattern.test(date)) return null;
   const time = Date.parse(date + "T00:00:00.000Z");
-  return Number.isFinite(time) ? time : null;
+  // Reject rollover dates such as February 30, not merely invalid syntax.
+  return Number.isFinite(time) && new Date(time).toISOString().slice(0, 10) === date ? time : null;
 }
 function dayEnd(date: string): number | null {
   const start = dayStart(date);
@@ -91,7 +92,7 @@ export function getApprovedSchoolLogo(
         typeof asset.src !== "string" || !asset.src.startsWith(prefix)) continue;
     const filename = asset.src.slice(prefix.length);
     // No remote assets, traversal, unsafe XML/SVG, query strings or executable formats.
-    if (!/^[a-zA-Z0-9/_-]+\.(png|webp|avif)$/i.test(filename)) continue;
+    if (!/^[a-zA-Z0-9_-]+\.(png|webp|avif)$/i.test(filename)) continue;
     if (!["primary", "reversed", "alternative"].includes(asset.variant)) continue;
     if (!["primary", "ivory", "custom"].includes(asset.background)) continue;
     if (asset.background === "custom" && !hexPattern.test(asset.customBackground ?? "")) continue;
