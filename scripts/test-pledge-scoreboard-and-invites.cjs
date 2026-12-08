@@ -45,8 +45,8 @@ test("classic stadium scoreboard below pledge button and after signed confirmati
 test("display uses only recorded aggregates, periodically refreshed, and never invents fixture numbers",()=>{
   const ui=read("app/pledge/PledgeExperience.tsx");
   const scoreboard=read("app/pledge/PledgeScoreboard.tsx");
-  assert.match(ui,/if \(!developmentEnabled\) return;/);
-  assert.match(ui,/fetch\("\/api\/pledge", \{ cache: "no-store" \}\)/);
+  assert.match(ui,/if \(!developmentEnabled && !productionCountEnabled\) return;/);
+  assert.match(ui,/developmentEnabled \? "\/api\/pledge" : "\/api\/pledge\/count"/);
   assert.match(ui,/window\.setInterval\(\(\) => void refresh\(\), 45_000\)/);
   assert.match(ui,/window\.clearInterval\(interval\)/);
   assert.match(ui,/updateCount\(result\.count, result\.status === "recorded"\)/);
