@@ -16,6 +16,11 @@ type SchoolOption = { slug: string; name: string };
 export default function PledgeExperience({ schools, developmentEnabled, productionCountEnabled, productionRecordingEnabled }: { schools: SchoolOption[]; developmentEnabled: boolean; productionCountEnabled: boolean; productionRecordingEnabled: boolean }) {
   const recordingEnabled = developmentEnabled || productionRecordingEnabled;
   const [confirmed, setConfirmed] = useState(false);
+  const [receiptState, setReceiptState] = useState<"checking" | "ready" | "pledged" | "error">(
+    productionRecordingEnabled ? "checking" : "ready",
+  );
+  const [statusRetry, setStatusRetry] = useState(0);
+  const pledgeSubmitRef = useRef(false);
   const confirmationHeadingRef = useRef<HTMLHeadingElement>(null);
   const searchRef = useRef<HTMLInputElement>(null);
   const [saving, setSaving] = useState(false);
@@ -68,6 +73,26 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
     return () => { active = false; window.clearInterval(interval); };
   }, [developmentEnabled, productionCountEnabled, updateCount]);
 
+  // A secure, server-side receipt check prevents a returning fan from seeing
+  // a second enabled "Take the Pledge" button after a browser refresh.
+  useEffect(() => {
+    if (!productionRecordingEnabled) return;
+    let active = true;
+    async function checkReceipt() {
+      try {
+        const response = await fetch("/api/pledge/status", { cache: "no-store" });
+        if (!response.ok) throw new Error("Status unavailable");
+        const result: { pledged?: unknown } = await response.json();
+        if (typeof result.pledged !== "boolean") throw new Error("Invalid status");
+        if (active) setReceiptState(result.pledged ? "pledged" : "ready");
+      } catch {
+        if (active) setReceiptState("error");
+      }
+    }
+    void checkReceipt();
+    return () => { active = false; };
+  }, [productionRecordingEnabled, statusRetry]);
+
   // After a successful pledge, move focus to the new confirmation heading.
   // Otherwise keyboard and screen-reader users lose the button that held focus.
   useEffect(() => {
@@ -76,17 +101,21 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
 
   async function affirm() {
     if (!recordingEnabled) { setConfirmed(true); return; } // read-only design preview: no pledge recorded
-    if (saving) return;
+    if (saving || pledgeSubmitRef.current ||
+        (productionRecordingEnabled && receiptState !== "ready")) return;
+    // A ref closes the gap before React commits disabled={saving}.
+    pledgeSubmitRef.current = true;
     setSaving(true); setProblem("");
     try {
       const response = await fetch("/api/pledge", { method: "POST", cache: "no-store", headers: { "Content-Type": "application/json" } });
       const result = await response.json();
       if (!response.ok || !["recorded", "already_recorded"].includes(result.status)) throw new Error(result.error || "Please try again.");
       updateCount(result.count, result.status === "recorded");
+      setReceiptState("pledged");
       setConfirmed(true);
     } catch (error) {
       setProblem(error instanceof Error ? error.message : "Unable to record your pledge. Please try again.");
-    } finally { setSaving(false); }
+    } finally { pledgeSubmitRef.current = false; setSaving(false); }
   }
   async function saveTeams() {
     if (teamSaving || !recordingEnabled) return;
@@ -119,6 +148,7 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
       }
       updateCount(result.count, false);
       setConfirmed(false);
+      setReceiptState("ready");
       setSelected([]);
       setTeamStatus("");
       setWithdrawOpen(false);
@@ -150,9 +180,29 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
           {!confirmed ? (
             <>
             <div className={styles.action}>
-              <button type="button" className={styles.button} onClick={() => void affirm()} disabled={saving}>
-                {saving ? "Recording..." : "I Take the Pledge"}
+              <button type="button" className={styles.button} onClick={() => void affirm()}
+                disabled={saving || (productionRecordingEnabled && receiptState !== "ready")}>
+                {saving ? "Recording..."
+                  : productionRecordingEnabled && receiptState === "checking" ? "Checking your pledge..."
+                  : productionRecordingEnabled && receiptState === "pledged" ? "Already counted in this browser"
+                  : productionRecordingEnabled && receiptState === "error" ? "Pledge check unavailable"
+                  : "I Take the Pledge"}
               </button>
+              {productionRecordingEnabled && receiptState === "pledged" && (
+                <p role="status" className={styles.note}>
+                  Your pledge is already counted. Returning to this page will not add another.
+                  {" "}<button type="button" className={styles.reset} onClick={() => setConfirmed(true)}>View your pledge</button>
+                </p>
+              )}
+              {productionRecordingEnabled && receiptState === "error" && (
+                <p role="alert" className={styles.note}>
+                  We couldn't check this browser's pledge. No new pledge can be recorded until the check works.
+                  {" "}<button type="button" className={styles.reset} onClick={() => {
+                    setReceiptState("checking");
+                    setStatusRetry(value => value + 1);
+                  }}>Try checking again</button>
+                </p>
+              )}
               <p className={styles.note}>Free. Voluntary. No name, email, or account required.</p>
               {!recordingEnabled && <p className={styles.previewNote}>Design preview only. This button does not record a pledge.</p>}
               {problem && <p role="alert" className={styles.error}>{problem}</p>}
