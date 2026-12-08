@@ -65,6 +65,12 @@ jobs:
       - name: Verify founder authentication decisions for analytics
         run: node --test scripts/test-analytics-founder-auth.cjs
         working-directory: contributor-pilot
+      - name: Verify founder Pledge Insights privacy and auth gates
+        run: node --test scripts/test-pledge-insights.cjs
+        working-directory: contributor-pilot
+      - name: Verify private Pledge Insights HTTP denial without credentials
+        run: node scripts/check-pledge-insights-fixture-http.mjs
+        working-directory: contributor-pilot
       - name: Verify real Vercel analytics boundary
         run: node --test scripts/test-analytics-live.cjs scripts/test-analytics-live-ui.cjs
         working-directory: contributor-pilot
