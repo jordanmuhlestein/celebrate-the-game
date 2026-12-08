@@ -22,7 +22,7 @@ test("1921 Southern Conference founders are all 14 charter institutions from the
     "washington-and-lee"
   ];
   assert.deepEqual([...ids].sort(), [...expected].sort());
-  assert.match(event, /Fourteen of the SIAA's thirty member institutions/);
+  assert.match(event, /fourteen of the SIAA's thirty member institutions/i);
   assert.doesNotMatch(event, /Eight came from the SIAA|outside the SIAA/);
 });
 
