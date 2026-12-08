@@ -27,6 +27,11 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
   const [selected, setSelected] = useState<string[]>([]);
   const [teamStatus, setTeamStatus] = useState("");
   const [teamSaving, setTeamSaving] = useState(false);
+  const [withdrawOpen, setWithdrawOpen] = useState(false);
+  const [withdrawing, setWithdrawing] = useState(false);
+  const [withdrawMessage, setWithdrawMessage] = useState("");
+  const withdrawStatusRef = useRef<HTMLParagraphElement>(null);
+  useEffect(() => { if (withdrawMessage) withdrawStatusRef.current?.focus(); }, [withdrawMessage]);
   const updateCount = useCallback((next: unknown, illuminate: boolean) => {
     if (typeof next !== "number" || !Number.isSafeInteger(next) || next < 0) return;
     const previous = countRef.current;
@@ -93,6 +98,39 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
     } catch (error) { setTeamStatus(error instanceof Error ? error.message : "Please try again."); }
     finally { setTeamSaving(false); }
   }
+  async function withdrawPledge() {
+    if (!productionRecordingEnabled || withdrawing) return;
+    setWithdrawing(true);
+    setWithdrawMessage("");
+    try {
+      const response = await fetch("/api/pledge/withdraw", {
+        method: "POST", cache: "no-store",
+        headers: { "Content-Type": "application/json" },
+        body: "{}",
+      });
+      if (response.status === 401) {
+        setWithdrawMessage("No pledge receipt was found in this browser. Nothing was changed.");
+        return;
+      }
+      const result: { withdrawn?: boolean; count?: number; error?: string } = await response.json();
+      if (!response.ok || typeof result.withdrawn !== "boolean" ||
+          typeof result.count !== "number" || !Number.isSafeInteger(result.count) || result.count < 0) {
+        throw new Error(result.error || "We couldn't withdraw the pledge. Please try again.");
+      }
+      updateCount(result.count, false);
+      setConfirmed(false);
+      setSelected([]);
+      setTeamStatus("");
+      setWithdrawOpen(false);
+      setWithdrawMessage(result.withdrawn
+        ? "Your pledge has been withdrawn, and its optional favorite teams were removed. You're always welcome here."
+        : "No active pledge was found for this browser receipt. The old receipt was cleared.");
+    } catch (error) {
+      setWithdrawMessage(error instanceof Error ? error.message : "Unable to withdraw. Please try again.");
+    } finally {
+      setWithdrawing(false);
+    }
+  }
   const matches = schools.filter(s => !selected.includes(s.slug) && (s.name.toLowerCase().includes(search.toLowerCase()) || s.slug.includes(search.toLowerCase()))).slice(0, 12);
 
   return (
@@ -156,6 +194,27 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
               <p><Link href="/pledge/print" target="_blank" rel="noopener noreferrer">Print or save the pledge</Link></p>
               <p><a href="/pledge/share-card" download="celebrate-the-game-pledge.png">Download a shareable pledge card</a></p>
               {!recordingEnabled && <button type="button" className={styles.reset} onClick={() => { setConfirmed(false); setSelected([]); }}>View the pledge again</button>}
+            </section>
+          )}
+          {productionRecordingEnabled && (
+            <section className={styles.withdrawSection} aria-label="Manage a pledge recorded in this browser">
+              <button type="button" className={styles.withdrawLink}
+                onClick={() => { setWithdrawOpen(value => !value); setWithdrawMessage(""); }}
+                aria-expanded={withdrawOpen}>
+                Withdraw a pledge recorded in this browser
+              </button>
+              {withdrawOpen && (
+                <div className={styles.withdrawDetails}>
+                  <p>If you took the pledge here, you can remove that record and its favorite teams. No name or email is needed. This only works while this browser still has the original receipt.</p>
+                  <button type="button" className={styles.withdrawConfirm}
+                    onClick={() => void withdrawPledge()} disabled={withdrawing}>
+                    {withdrawing ? "Withdrawing..." : "Yes, withdraw this pledge"}
+                  </button>
+                  <button type="button" className={styles.withdrawCancel}
+                    onClick={() => setWithdrawOpen(false)} disabled={withdrawing}>Cancel</button>
+                </div>
+              )}
+              {withdrawMessage && <p role="status" tabIndex={-1} ref={withdrawStatusRef} className={styles.withdrawStatus}>{withdrawMessage}</p>}
             </section>
           )}
         </div>
