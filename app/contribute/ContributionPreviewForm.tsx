@@ -9,7 +9,7 @@ type Kind = "story" | "correction" | "photo";
 const kinds: { value: Kind; title: string; summary: string; symbol: string }[] = [
   { value: "story", title: "A tradition or story", summary: "An Experience, a memory, a song, or a moment worth remembering.", symbol: "✦" },
   { value: "correction", title: "A helpful correction", summary: "A detail we should verify, clarify, or get right.", symbol: "✓" },
-  { value: "photo", title: "A photograph", summary: "A glimpse of a special place or tradition. Coming later.", symbol: "▧" },
+  { value: "photo", title: "A photograph", summary: "Not accepting photo files yet. Learn what’s coming.", symbol: "▧" },
 ];
 function startKind(value: string | null): Kind {
   return value === "correction" || value === "photo" ? value : "story";
@@ -107,7 +107,30 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
         </div>
       </fieldset>
 
-      <div className={styles.formBody}>
+      {kind === "photo" ? (
+        <section className={styles.photoNotice} role="status" aria-labelledby="photo-availability-title">
+          <h3 id="photo-availability-title">Photograph submissions are not open yet.</h3>
+          <p>
+            We&apos;re finishing private image uploads, contributor permissions, and safety review
+            before accepting photographs. There is no photo upload on this page today,
+            and we&apos;re not accepting image attachments by email while those protections are being tested.
+          </p>
+          <p>
+            <strong>Stories and corrections are open now.</strong> You can tell us about a favorite
+            photograph, tradition, or memory without sending the image itself.
+          </p>
+          <div className={styles.photoActions}>
+            <button type="button" onClick={() => { setKind("story"); setError(""); }}>
+              Share a tradition or story
+            </button>
+            <button type="button" onClick={() => { setKind("correction"); setError(""); }}>
+              Suggest a correction
+            </button>
+          </div>
+        </section>
+      ) : (
+        <>
+          <div className={styles.formBody}>
         <div className={styles.formHeading}>
           <span className={styles.stepMarker} aria-hidden="true">01</span>
           <div><h3>Tell us about it</h3><p>Just the essentials to start. Details and sources are always appreciated.</p></div>
@@ -117,14 +140,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
             <span>School or university <b aria-hidden="true">*</b></span>
             <input key={"school-" + school} type="text" name="school_name" defaultValue={school} placeholder="e.g., Boise State University" minLength={2} maxLength={160} required autoComplete="off" />
           </label>
-          {kind === "photo" ? (
-            <div className={styles.photoNotice}>
-              <strong>Photo contributions will open in a later phase.</strong>
-              <p>We&apos;re completing image screening and clear rights permissions first. Your photographs will remain yours. When this opens, you&apos;ll be able to grant website-use permission separately from optional social and promotional use, and choose your preferred credit.</p>
-              <p>For children in photos, we&apos;ll apply extra safety and permission checks. Nothing can be uploaded here yet.</p>
-            </div>
-          ) : (
-            <>
+          <>
               <label className={styles.field}>
                 <span>{kind === "correction" ? "What should we correct?" : "Name of the story or tradition"}</span>
                 <input type="text" name="title" placeholder={kind === "correction" ? "A detail that needs another look" : "e.g., A song everyone knows by heart"} maxLength={180} />
@@ -141,8 +157,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
                 <span>Sources, dates, or firsthand memories <span className={styles.optional}>(optional)</span></span>
                 <textarea name="evidence_notes" rows={3} maxLength={4000} placeholder="A link, old program, family story, or a memory from someone who was there…" />
               </label>
-            </>
-          )}
+          </>
         </div>
         <div className={styles.sectionDivider} />
         <div className={styles.formHeading}>
@@ -183,12 +198,14 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
         <p>We&apos;ll thoughtfully review contributions for accuracy, kindness, and the right to share them. We may edit for clarity; we cannot guarantee publication.</p>
         {error && <p className={styles.submissionError} role="alert">{error}</p>}
         <button className={styles.submitPreview} type="submit" disabled={!intakeEnabled || kind === "photo" || busy || !agrees}
-          title={!intakeEnabled ? "Design preview only. Contributions aren't being accepted." : undefined}>
-          {intakeEnabled ? busy ? "Sending privately…" : kind === "photo" ? "Photos coming later" : "Send to the private review queue" : "Submissions opening after the pilot"}
+          title={!intakeEnabled ? "Contributions are currently unavailable." : undefined}>
+          {intakeEnabled ? busy ? "Sending privately…" : "Send to the private review queue" : "Submissions are currently paused"}
           <span aria-hidden="true">↗</span>
         </button>
         <small className={styles.noSend}>{intakeEnabled ? "Public beta · Human editorial review required · No automatic publication." : "Design preview only · No submission, upload, storage, or email is connected."}</small>
       </footer>
+        </>
+      )}
     </form>
   );
 }
