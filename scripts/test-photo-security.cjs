@@ -563,3 +563,55 @@ test("private Supabase adapter blocks injected object paths before downloading",
   assert.ok(!fixture.calls.some(x=>x.startsWith("download:")));
   assert.equal(fixture.getState(),"quarantined");
 });
+
+
+const launch = load("photo-launch-policy");
+const controlledSettings = { mode: "controlled", paused: false, weeklyLimit: 3, maxPerSubmission: 3 };
+const permittedIntake = (overrides = {}) => ({
+  settings: controlledSettings,
+  verifiedEmail: true,
+  safetyWorkerReady: true,
+  abuseChecksPassed: true,
+  currentSevenDayPhotoCount: 0,
+  requestedPhotoCount: 1,
+  ...overrides,
+});
+test("new photo settings start with uploads paused", () => {
+  assert.equal(launch.DEFAULT_PHOTO_LAUNCH_SETTINGS.paused, true);
+  assert.equal(launch.evaluatePhotoIntakeGate(permittedIntake({
+    settings: launch.DEFAULT_PHOTO_LAUNCH_SETTINGS
+  })).reason, "paused");
+});
+test("controlled mode enforces 3 photos per rolling 7 days", () => {
+  assert.equal(launch.evaluatePhotoIntakeGate(permittedIntake({
+    currentSevenDayPhotoCount: 2, requestedPhotoCount: 1
+  })).allowed, true);
+  assert.equal(launch.evaluatePhotoIntakeGate(permittedIntake({
+    currentSevenDayPhotoCount: 2, requestedPhotoCount: 2
+  })).reason, "weekly_limit");
+});
+test("open mode removes only weekly quota, not other safety rules", () => {
+  const open = { ...controlledSettings, mode: "open" };
+  assert.equal(launch.evaluatePhotoIntakeGate(permittedIntake({
+    settings: open, currentSevenDayPhotoCount: 400, requestedPhotoCount: 3
+  })).allowed, true);
+  assert.equal(launch.evaluatePhotoIntakeGate(permittedIntake({
+    settings: open, currentSevenDayPhotoCount: 400, requestedPhotoCount: 4
+  })).reason, "invalid_count");
+  for (const [change,reason] of [
+    [{verifiedEmail: false}, "verification_required"],
+    [{safetyWorkerReady: false}, "safety_unavailable"],
+    [{abuseChecksPassed: false}, "abuse_blocked"],
+    [{settings: {...open,paused:true}}, "paused"]
+  ]) assert.equal(launch.evaluatePhotoIntakeGate(permittedIntake(change)).reason, reason);
+});
+test("missing settings, altered quota, and forged values fail closed", () => {
+  for (const settings of [undefined,{},{
+    ...controlledSettings, weeklyLimit: 999
+  },{ ...controlledSettings, maxPerSubmission: 400 }]) {
+    assert.equal(launch.evaluatePhotoIntakeGate(permittedIntake({settings})).allowed,false);
+  }
+  assert.equal(launch.evaluatePhotoIntakeGate(permittedIntake({
+    currentSevenDayPhotoCount: Number.NaN
+  })).reason,"invalid_count");
+});
