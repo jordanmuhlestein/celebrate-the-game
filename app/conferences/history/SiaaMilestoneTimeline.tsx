@@ -52,7 +52,7 @@ export default function SiaaMilestoneTimeline() {
       <div>
         <p className={styles.eyebrow}>From the archival record</p>
         <h2 id="siaa-history-timeline-heading">Through the Years</h2>
-        <p className={styles.lead}>Swipe between documented events, from the seven founding institutions to the association's final wartime chapter. School names reflect their modern identities where helpful.</p>
+        <p className={styles.lead}>Swipe between documented events, from the seven founding institutions to the association&#39;s final wartime chapter. School names reflect their modern identities where helpful.</p>
       </div>
       <div className={styles.controls} aria-label="SIAA milestone controls">
         <button type="button" disabled={active===0} onClick={()=>goTo(active-1)} aria-label="Previous historical milestone">←</button>
@@ -102,6 +102,6 @@ export default function SiaaMilestoneTimeline() {
         aria-label="Move through SIAA historical milestones" />
       <span>{siaaMilestones[last].year}</span>
     </div>
-    <p className={styles.footnote}>The association's early membership list is incomplete. The timeline reflects only documented events; selected schools are clickable where CTG profiles or institutional websites exist. Their color accents represent present-day identities rather than nineteenth-century uniforms.</p>
+    <p className={styles.footnote}>The association&#39;s early membership list is incomplete. The timeline reflects only documented events; selected schools are clickable where CTG profiles or institutional websites exist. Their color accents represent present-day identities rather than nineteenth-century uniforms.</p>
   </section>;
 }
