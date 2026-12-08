@@ -45,6 +45,8 @@ const contemporary={label:"1948–50 newspaper reports preserved in the Florida 
 const fsuRecords={label:"Florida State Athletics: Dixie Conference tournament record",url:"https://seminoles.com/documents/download/2023/6/25/Record-Book-With-covers.pdf"};
 const fsuGolf={label:"Florida State Athletics: Dixie Conference golf history",url:"https://seminoles.com/news/2024/3/26/mens-golf-mens-golf-wins-valspar-collegiate-invitational"};
 const fsuTennis={label:"Florida State Athletics: Dixie Conference tennis history",url:"https://seminoles.com/documents/download/2023/6/26/20a41060-2009-10-mens-tennis-media-guide.pdf"};
+const mercerRecords={label:"Mercer Athletics: 2023–24 basketball media guide, 1953–54 season",url:"https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mercer.sidearmsports.com/documents/2023/11/21/Men_s_Basketball_2023-24_Media_Guide.pdf"};
+const samfordRecords={label:"Samford Athletics: 2025–26 basketball fact book, 1952–53 season",url:"https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/samford.sidearmsports.com/documents/2025/9/29/mbb_fact_book.pdf"};
 
 export const dixieHistories: Record<"dixie-1930"|"dixie-1948",DixieHistory>={
   "dixie-1930":{
@@ -140,6 +142,22 @@ export const dixieHistories: Record<"dixie-1930"|"dixie-1948",DixieHistory>={
         schoolsLabel:"Departing institution",
         schools:[s("florida-state","Florida State")],
         sources:[fsuRecords,fsuTennis,contemporary]
+      },
+      {
+        year:1953,
+        title:"Another championship for Howard College",
+        note:"Howard College, now Samford, wins the 1952–53 Dixie Conference men's basketball tournament. Its own record book preserves the season and championship.",
+        schoolsLabel:"Documented basketball champion",
+        schools:[s("samford","Howard College (now Samford)")],
+        sources:[samfordRecords]
+      },
+      {
+        year:1954,
+        title:"Mercer celebrates a Dixie basketball title",
+        note:"The Bears win the 1953–54 Dixie Conference basketball tournament. Mercer's official season-by-season record preserves its six conference victories and the championship.",
+        schoolsLabel:"Documented basketball champion",
+        schools:[s("mercer","Mercer")],
+        sources:[mercerRecords]
       },
       {
         year:1954,
