@@ -13,7 +13,8 @@ const pledge = [
 ] as const;
 
 type SchoolOption = { slug: string; name: string };
-export default function PledgeExperience({ schools, developmentEnabled, productionCountEnabled }: { schools: SchoolOption[]; developmentEnabled: boolean; productionCountEnabled: boolean }) {
+export default function PledgeExperience({ schools, developmentEnabled, productionCountEnabled, productionRecordingEnabled }: { schools: SchoolOption[]; developmentEnabled: boolean; productionCountEnabled: boolean; productionRecordingEnabled: boolean }) {
+  const recordingEnabled = developmentEnabled || productionRecordingEnabled;
   const [confirmed, setConfirmed] = useState(false);
   const confirmationHeadingRef = useRef<HTMLHeadingElement>(null);
   const searchRef = useRef<HTMLInputElement>(null);
@@ -59,7 +60,7 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
   }, [confirmed]);
 
   async function affirm() {
-    if (!developmentEnabled) { setConfirmed(true); return; } // fixture: illustration only
+    if (!recordingEnabled) { setConfirmed(true); return; } // read-only design preview: no pledge recorded
     if (saving) return;
     setSaving(true); setProblem("");
     try {
@@ -73,7 +74,7 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
     } finally { setSaving(false); }
   }
   async function saveTeams() {
-    if (teamSaving || !developmentEnabled) return;
+    if (teamSaving || !recordingEnabled) return;
     setTeamSaving(true); setTeamStatus("");
     try {
       const r = await fetch("/api/pledge/teams", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ slugs: selected }) });
@@ -105,7 +106,7 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
                 {saving ? "Recording..." : "I Take the Pledge"}
               </button>
               <p className={styles.note}>Free. Voluntary. No name, email, or account required.</p>
-              {!developmentEnabled && <p className={styles.previewNote}>Design preview only. This button does not record a pledge.</p>}
+              {!recordingEnabled && <p className={styles.previewNote}>Design preview only. This button does not record a pledge.</p>}
               {problem && <p role="alert" className={styles.error}>{problem}</p>}
             </div>
             <PledgeScoreboard count={count} pulseNonce={pulseNonce} preview={!developmentEnabled && !productionCountEnabled} />
@@ -114,7 +115,7 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
             <section className={styles.confirmation} aria-labelledby="pledge-confirmed-heading">
               <h2 id="pledge-confirmed-heading" tabIndex={-1} ref={confirmationHeadingRef}>Welcome to the team. Every team.</h2>
               <p role="status" aria-live="polite">Thank you for celebrating the game with us.</p>
-              {!developmentEnabled && <p className={styles.previewNote}>This is a preview of the confirmation experience. No pledge was recorded.</p>}
+              {!recordingEnabled && <p className={styles.previewNote}>This is a preview of the confirmation experience. No pledge was recorded.</p>}
               <PledgeScoreboard count={count} pulseNonce={pulseNonce} preview={!developmentEnabled && !productionCountEnabled} />
               {schools.length > 0 && (
                 <div className={styles.teams}>
@@ -132,8 +133,8 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
                   {selected.length < 12 && <div className={styles.results} role="group" aria-label="Available schools">
                     {matches.map(s => <button type="button" key={s.slug} aria-label={`Add ${s.name} to favorite teams`} onClick={() => { setSelected(v => [...v, s.slug]); setSearch(""); setTeamStatus(""); searchRef.current?.focus(); }}>+ {s.name}</button>)}
                   </div>}
-                  {developmentEnabled && <button type="button" className={styles.teamSave} onClick={() => void saveTeams()} disabled={teamSaving}>{teamSaving ? "Saving..." : "Save favorite teams"}</button>}
-                  {!developmentEnabled && <p className={styles.previewNote}>Team choices in this preview are not saved.</p>}
+                  {recordingEnabled && <button type="button" className={styles.teamSave} onClick={() => void saveTeams()} disabled={teamSaving}>{teamSaving ? "Saving..." : "Save favorite teams"}</button>}
+                  {!recordingEnabled && <p className={styles.previewNote}>Team choices in this preview are not saved.</p>}
                   {teamStatus && <p role="status">{teamStatus}</p>}
                 </div>
               )}
@@ -144,7 +145,7 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
               </div>
               <p><Link href="/pledge/print" target="_blank" rel="noopener noreferrer">Print or save the pledge</Link></p>
               <p><a href="/pledge/share-card" download="celebrate-the-game-pledge.png">Download a shareable pledge card</a></p>
-              {!developmentEnabled && <button type="button" className={styles.reset} onClick={() => { setConfirmed(false); setSelected([]); }}>View the pledge again</button>}
+              {!recordingEnabled && <button type="button" className={styles.reset} onClick={() => { setConfirmed(false); setSelected([]); }}>View the pledge again</button>}
             </section>
           )}
         </div>
