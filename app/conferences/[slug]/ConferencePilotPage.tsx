@@ -6,11 +6,16 @@ import { conferenceArticleDirectory } from "@/lib/conferences/conferenceArticleP
 import styles from "./ConferencePilotPage.module.css";
 import ConferenceTimeline from "./ConferenceTimeline";
 import { getHistoryForConference } from "@/lib/conferences/membershipHistory";
+import { getConferenceSchoolAppearance, schoolIdFromConferenceHref } from "@/lib/conferences/conferenceSchoolVisuals";
+import SchoolColorAccent from "@/components/conferences/SchoolColorAccent";
 
 function InstitutionCard({ institution }: { institution: ConferenceInstitution }) {
   const isExternal = institution.href.startsWith("http");
+  const schoolId = schoolIdFromConferenceHref(institution.href);
+  const appearance = getConferenceSchoolAppearance(schoolId);
   return (
-    <li className={styles.member}>
+    <li className={`${styles.member} ${appearance.hasApprovedLogo ? styles.memberWithLogo : ""}`} style={appearance.style}>
+      <SchoolColorAccent schoolId={schoolId}/>
       <div>
         <h3>{isExternal ? <a href={institution.href} target="_blank" rel="noopener noreferrer">{institution.name}</a> : <Link href={institution.href}>{institution.name}</Link>}</h3>
         <p>{institution.scope}</p>
