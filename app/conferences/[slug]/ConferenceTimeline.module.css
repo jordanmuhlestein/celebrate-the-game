@@ -11,7 +11,7 @@
 .nav label{font-size:.82rem;font-weight:800;color:#425b5d}
 .nav select{min-width:min(100%,320px);max-width:100%;font:inherit;font-size:.88rem;padding:10px 12px;border:1px solid #bdc9bf;background:#fff;border-radius:8px;color:#263f42}
 .position{margin-left:auto;color:#536365;font-size:.83rem;font-variant-numeric:tabular-nums}
-.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;padding:4px 2px 16px;touch-action:pan-x pan-y;cursor:grab}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;scroll-padding-inline:2px;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch;padding:4px 2px 16px;touch-action:pan-x pan-y;cursor:grab}
 .rail:active{cursor:grabbing}
 .card{box-sizing:border-box;flex:0 0 100%;min-width:0;scroll-snap-align:start;border:1px solid #d9d8ce;border-top:5px solid #c69647;border-radius:14px;padding:clamp(18px,3vw,30px);background:#faf8f0}
 .cardTop{display:flex;justify-content:space-between;align-items:start;gap:15px}
@@ -29,7 +29,7 @@
 .schoolLink{text-decoration:none;min-width:0;color:inherit}
 .school{box-sizing:border-box;display:flex;align-items:center;flex-wrap:wrap;gap:5px;min-height:45px;position:relative;padding:8px 9px 8px 15px;border:1px solid #dce2d8;border-radius:8px;background:white;box-shadow:inset 0 -3px 0 var(--school-accent);color:#253f41;font-size:.86rem;font-weight:750;line-height:1.25;overflow:hidden}
 .schoolStripe{position:absolute;inset:0 auto 0 0;width:5px;background:var(--school-ink)}
-.schoolLink[href]:hover .school,.schoolLink[href]:focus-visible .school{border-color:var(--school-ink);box-shadow:0 0 0 1px var(--school-ink)}
+.schoolLink[href]:hover .school,.schoolLink[href]:focus-visible .school{border-color:var(--school-ink);box-shadow:0 0 0 1px var(--school-ink),inset 0 -3px 0 var(--school-accent)}
 .schoolNew{background:#f2f6ee;border-color:#aac5a9}
 .schoolRole{display:block;flex-basis:100%;font-size:.68rem;color:#66736d;font-weight:500}
 .newTag{font-size:.62rem;color:#325d36;border:1px solid #aac5a9;border-radius:5px;padding:1px 4px;margin-left:auto}
@@ -37,5 +37,9 @@
 .progressRow{display:flex;align-items:center;gap:12px;margin-top:4px;color:#526461;font-size:.8rem;font-variant-numeric:tabular-nums;font-weight:750}
 .progressRow input{flex:1;min-width:0;accent-color:#245558;cursor:pointer}
 .footnote{font-size:.78rem;line-height:1.6;color:#62716e;margin:17px 0 0}
-@media(max-width:660px){.heading{align-items:start}.controls button{height:37px;width:37px}.nav label{flex-basis:100%}.nav select{flex:1;min-width:0}.schools{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:16px}.school{font-size:.79rem}}
+.closureNote{font-size:.84rem;line-height:1.6;color:#596b66;margin:-5px 0 12px}
+.controls button:focus-visible,.nav select:focus-visible,.progressRow input:focus-visible{outline:3px solid #245558;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.rail{scroll-behavior:auto}}
+
+@media(max-width:660px){.heading{align-items:start;flex-wrap:wrap}.controls{margin-left:auto}.controls button{height:44px;width:44px}.nav label{flex-basis:100%}.nav select{flex:1;min-width:0}.schools{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:16px}.school{font-size:.79rem}}
 @media(max-width:390px){.schools{grid-template-columns:1fr}.position{display:none}}
