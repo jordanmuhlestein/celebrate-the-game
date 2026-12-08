@@ -1,5 +1,5 @@
 import "server-only";
-import { isIP } from "node:net";
+import { verifiedVercelClientIp } from "./proxy-boundary.mjs";
 import type { NextRequest } from "next/server";
 import { handleProductionPledgeHttp } from "./production-http.mjs";
 import { productionPledgeConfigured } from "./production-policy.mjs";
@@ -23,9 +23,7 @@ export function productionPledgeWritesEnabled(): boolean {
  */
 export function trustedProductionClientId(request: NextRequest): string | null {
   if (!productionPledgeWritesEnabled()) return null;
-  if (request.headers.get("x-forwarded-proto") !== "https") return null;
-  const source = request.headers.get("x-vercel-forwarded-for")?.trim() ?? "";
-  return source.length <= 45 && isIP(source) !== 0 ? source : null;
+  return verifiedVercelClientIp(request.headers);
 }
 
 export async function handleProductionPledgeRequest(request: NextRequest): Promise<Response> {
