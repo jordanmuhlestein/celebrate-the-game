@@ -99,6 +99,7 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
             ))}
           </section>
           {!confirmed ? (
+            <>
             <div className={styles.action}>
               <button type="button" className={styles.button} onClick={() => void affirm()} disabled={saving}>
                 {saving ? "Recording..." : "I Take the Pledge"}
@@ -107,11 +108,14 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
               {!developmentEnabled && <p className={styles.previewNote}>Design preview only. This button does not record a pledge.</p>}
               {problem && <p role="alert" className={styles.error}>{problem}</p>}
             </div>
+            <PledgeScoreboard count={count} pulseNonce={pulseNonce} preview={!developmentEnabled} />
+            </>
           ) : (
             <section className={styles.confirmation} aria-labelledby="pledge-confirmed-heading">
               <h2 id="pledge-confirmed-heading" tabIndex={-1} ref={confirmationHeadingRef}>Welcome to the team. Every team.</h2>
               <p role="status" aria-live="polite">Thank you for celebrating the game with us.</p>
               {!developmentEnabled && <p className={styles.previewNote}>This is a preview of the confirmation experience. No pledge was recorded.</p>}
+              <PledgeScoreboard count={count} pulseNonce={pulseNonce} preview={!developmentEnabled} />
               {schools.length > 0 && (
                 <div className={styles.teams}>
                   <h3>Favorite teams <span>(optional)</span></h3>
@@ -143,7 +147,6 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
               {!developmentEnabled && <button type="button" className={styles.reset} onClick={() => { setConfirmed(false); setSelected([]); }}>View the pledge again</button>}
             </section>
           )}
-          <PledgeScoreboard count={count} pulseNonce={pulseNonce} preview={!developmentEnabled} />
         </div>
       </div>
     </main>
