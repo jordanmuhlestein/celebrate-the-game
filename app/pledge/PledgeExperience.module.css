@@ -86,3 +86,13 @@
 .results button:hover { background: #e8e0ce; }
 .teamSave { margin-top: 16px; min-height: 44px; padding: 9px 16px; border: 0; background: #234448; color: white; border-radius: 4px; font-weight: 700; cursor: pointer; }
 
+
+/* Optional account-free withdrawal stays quiet below the pledge/scoreboard. */
+.withdrawSection { margin: 34px auto 0; padding-top: 18px; border-top: 1px solid #d9cfba; max-width: 540px; }
+.withdrawLink, .withdrawCancel { border: 0; background: transparent; color: #445e5c; font: inherit; font-size: 0.85rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 8px; }
+.withdrawDetails { padding: 16px; margin-top: 12px; border: 1px solid #c7b58e; border-radius: 4px; font-size: 0.9rem; text-align: left; }
+.withdrawDetails p { margin: 0 0 12px; }
+.withdrawConfirm { border: 1px solid #234448; border-radius: 4px; background: #234448; color: white; padding: 10px 14px; min-height: 44px; cursor: pointer; font: inherit; font-size: 0.9rem; margin-right: 6px; }
+.withdrawConfirm:disabled, .withdrawCancel:disabled { opacity: 0.65; cursor: wait; }
+.withdrawStatus { font-size: 0.88rem; color: #234448; max-width: 480px; margin: 12px auto 0; }
+.withdrawLink:focus-visible, .withdrawConfirm:focus-visible, .withdrawCancel:focus-visible, .withdrawStatus:focus-visible { outline: 3px solid #a98036; outline-offset: 3px; }
