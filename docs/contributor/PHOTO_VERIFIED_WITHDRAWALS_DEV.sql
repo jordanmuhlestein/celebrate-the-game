@@ -112,7 +112,7 @@ BEGIN
     (email_digest,window_start,attempt_count)
   VALUES(v_email,v_window,1)
   ON CONFLICT(email_digest,window_start)
-  DO UPDATE SET attempt_count=public.ctg_photo_withdrawal_rate_windows.attempt_count+1
+  DO UPDATE SET attempt_count=least(100,public.ctg_photo_withdrawal_rate_windows.attempt_count+1)
   RETURNING attempt_count INTO v_count;
   IF v_count>8 THEN RETURN false; END IF;
 
