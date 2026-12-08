@@ -124,3 +124,13 @@ test("conference legacy registry points to centralized approval authority", () =
   assert.match(conf, /approvedSchoolLogos as approvedConferenceSchoolLogos/);
   assert.match(conf, /getApprovedSchoolLogo\(schoolId, "conference"\)/);
 });
+
+test("rivalry initials are constrained to one line at desktop and phone sizes", () => {
+  const component = fs.readFileSync(path.join(__dirname, "..", "components/schools/SchoolIdentityMark.tsx"), "utf8");
+  const css = fs.readFileSync(path.join(__dirname, "..", "components/schools/SchoolIdentityMark.module.css"), "utf8");
+  assert.match(component, /data-length=\{Math\.min\(initials\.length, 5\)\}/);
+  assert.match(css, /white-space:nowrap/);
+  assert.match(css, /\.rivalry \.initials\[data-length="4"\]/);
+  assert.match(css, /\.rivalry \.initials\[data-length="5"\]/);
+  assert.match(css, /@media\(max-width:700px\)/);
+});

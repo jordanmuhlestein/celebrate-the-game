@@ -56,7 +56,7 @@ export default function SchoolIdentityMark({
         className={styles.logo} onError={() => setFailedSrc(logo.src)}
       />
     ) : <>
-      <span className={styles.initials}>{initials}</span>
+      <span className={styles.initials} data-length={Math.min(initials.length, 5)}>{initials}</span>
       <span className={styles.ribbon} />
     </>}
   </span>;
