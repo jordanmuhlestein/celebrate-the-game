@@ -15,7 +15,7 @@ export default function SiteFooter() {
         <div className={styles.pledgeInvite} aria-label="Respectful Fan Pledge invitation">
           <div>
             <strong>A little more joy, together.</strong>
-            <p>Cheer for your team. Welcome every fan. You're invited to read our Respectful Fan Pledge.</p>
+            <p>Cheer for your team. Welcome every fan. Everyone is invited to read our Respectful Fan Pledge.</p>
           </div>
           <Link href="/pledge" className={styles.pledgeLink}>Read the pledge</Link>
         </div>
