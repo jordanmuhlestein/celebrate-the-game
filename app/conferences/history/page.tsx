@@ -8,7 +8,8 @@ const collections = [
   {slug:"big-eight", years:"1928–1996", relation:"The Big Six, Big Seven and Big Eight; predecessors of the Big 12"},
   {slug:"big-east", years:"1979–present", relation:"The original Big East, the 2013 separation and today's basketball conference"},
   {slug:"wac", years:"1962–2026; continues as UAC", relation:"An FBS powerhouse becomes the United Athletic Conference in 2026"},
-  {slug:"southern-conference", years:"1921–present", relation:"A continuing league whose history helped shape the SEC and ACC"}
+  {slug:"southern-conference", years:"1921–present", relation:"A continuing league whose history helped shape the SEC and ACC"},
+  {slug:"missouri-valley", years:"1907–present", relation:"A continuing league, the Big Six separation, and 119 seasons of Valley traditions"}
 ];
 export default function ConferenceHistoryLibrary() {
   return <main className={styles.page}><div className={styles.shell}>
