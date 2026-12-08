@@ -71,7 +71,11 @@ test('both directory pages retain the existing paths and backend access', () => 
 test('contrast-safe badges, visible labels, keyboard styles and responsive grids', () => {
   const schools = fs.readFileSync(path.join(root, 'app/schools/SchoolsDirectory.tsx'), 'utf8');
   const conferences = fs.readFileSync(path.join(root, 'app/conferences/ConferencesDirectory.tsx'), 'utf8');
-  assert.match(schools, /readableTextOn\(primary\)/);
+  // The original directory's contrast helper now belongs to the shared
+  // initials panel, not each individual directory card.
+  const identity = fs.readFileSync(path.join(root, 'components/schools/SchoolIdentityMark.tsx'), 'utf8');
+  assert.match(schools, /<SchoolIdentityMark/);
+  assert.match(identity, /readableTextOn\(primaryColor\)/);
   assert.match(conferences, /readableTextOn\(first\)/);
   assert.match(schools, /htmlFor="school-directory-search"/);
   assert.match(schools, /htmlFor="school-conference-filter"/);
