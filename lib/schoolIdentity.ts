@@ -1,3 +1,5 @@
+import { getSchoolColorPresentation, type StoredSchoolColors } from "./schoolColorPresentation";
+
 /**
  * School marks are opt-in. Having an asset in the repository NEVER grants the
  * right to render it. Every approved use is checked at the point of display.
@@ -73,7 +75,8 @@ export function getApprovedSchoolLogo(
   now: Date = new Date(),
   registry: Readonly<Record<string, SchoolLogoLicense>> = approvedSchoolLogos,
 ): ResolvedSchoolLogo | null {
-  if (!/^[a-z0-9-]+$/.test(schoolSlug) || !Number.isFinite(now.getTime())) return null;
+  const websiteUses: readonly SchoolLogoUse[] = ["directory", "profile", "conference", "rivalry", "experience", "homepage"];
+  if (!websiteUses.includes(use) || !/^[a-z0-9-]+$/.test(schoolSlug) || !Number.isFinite(now.getTime())) return null;
   const record = registry[schoolSlug];
   if (!record || record.status !== "approved" || record.schoolSlug !== schoolSlug) return null;
   if (!record.schoolName?.trim() || !record.licensor?.trim() ||
@@ -104,4 +107,39 @@ export function getApprovedSchoolLogo(
     };
   }
   return null;
+}
+
+/**
+ * Single read-model for a school's identity. Reuse existing canonical school
+ * records and sourced palettes rather than migrating or duplicating 138 colors.
+ * License data is joined by stable slug only at the presentation boundary.
+ */
+export type ResolvedSchoolIdentity = {
+  schoolId?: number;
+  slug: string;
+  officialName: string;
+  primaryColor: string | null;
+  secondaryColor: string | null;
+  logo: ResolvedSchoolLogo | null;
+};
+
+export function resolveSchoolIdentity(
+  school: {
+    schoolId?: number;
+    slug: string;
+    officialName: string;
+    colors?: StoredSchoolColors;
+  },
+  use: SchoolLogoUse,
+  now: Date = new Date(),
+): ResolvedSchoolIdentity {
+  const palette = getSchoolColorPresentation(school.slug, school.colors ?? {}).profile;
+  return {
+    schoolId: school.schoolId,
+    slug: school.slug,
+    officialName: school.officialName,
+    primaryColor: palette.first.hex,
+    secondaryColor: palette.second.hex,
+    logo: getApprovedSchoolLogo(school.slug, use, now),
+  };
 }
