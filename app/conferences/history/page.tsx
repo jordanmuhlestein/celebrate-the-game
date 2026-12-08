@@ -4,6 +4,8 @@ import styles from "../[slug]/ConferencePilotPage.module.css";
 
 const collections: {slug:string;years:string;relation:string;title?:string}[] = [
   {slug:"siaa",years:"1894–1942",relation:"Archival milestones · The league that helped shape the Southern Conference",title:"Southern Intercollegiate Athletic Association"},
+  {slug:"dixie-1930",years:"1930–early 1940s",relation:"An early small-college association that emerged during the SIAA era",title:"Dixie Conference · First era"},
+  {slug:"dixie-1948",years:"1948–1954",relation:"A separately organized scholarship-free conference, with Florida State among its founders",title:"Dixie Conference · Second era"},
   {slug:"pcc", years:"1915–1959", relation:"Predecessor to the modern Pac-12 tradition"},
   {slug:"swc", years:"1914–1996", relation:"A historic home for Big 12 and other schools"},
   {slug:"big-eight", years:"1928–1996", relation:"The Big Six, Big Seven and Big Eight; predecessors of the Big 12"},
@@ -29,7 +31,7 @@ export default function ConferenceHistoryLibrary() {
           <p>{item.years} · {item.relation}</p>
         </div></li>)}
       </ul>
-      <p style={{lineHeight:1.7, color:"#526461", marginTop:24}}>Most pages reconstruct source-backed membership changes. The SIAA is presented differently: original records are incomplete, so it contains documented archival milestones rather than an invented full roster. We include retired conference names alongside organizations that continue under new names or memberships.</p>
+      <p style={{lineHeight:1.7, color:"#526461", marginTop:24}}>Most pages reconstruct source-backed membership changes. The SIAA and early Dixie histories are presented as archival milestones where surviving records cannot support complete annual rosters. The two Dixie Conferences are separate organizations, not one continuous league. We include retired conference names alongside organizations that continue under new names or memberships.</p>
     </section>
   </div></main>;
 }
