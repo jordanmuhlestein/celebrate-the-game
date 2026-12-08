@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
+import type { CSSProperties } from "react";
 import type { ConferenceHistory, HistoryMember } from "@/lib/conferences/membershipHistory";
 import { getHistorySnapshot } from "@/lib/conferences/membershipHistory";
 import { historySchoolColors } from "@/lib/conferences/historySchoolColors";
@@ -18,7 +19,7 @@ function SchoolPill({ member, recent }: {member: HistoryMember; recent: boolean}
   const color = /^#[0-9a-f]{6}$/i.test(profile?.primary ?? "") ? profile.primary! : "#255459";
   const inner = (
     <span className={`${styles.school} ${recent ? styles.schoolNew : ""}`}
-      style={{ "--school-ink":color, "--school-label":readableTextOn(color) } as React.CSSProperties}>
+      style={{ "--school-ink":color, "--school-label":readableTextOn(color) } as CSSProperties}>
       <span className={styles.schoolStripe} aria-hidden="true" />
       <span>{member.name}</span>
       {member.football === "independent" && <span className={styles.schoolRole}>Football independent</span>}
@@ -57,7 +58,7 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
         <div>
           <p className={styles.eyebrow}>A living conference history</p>
           <h2 id="conference-timeline-heading">Through the Years</h2>
-          <p className={styles.lead}>{history.subtitle}. Explore every documented membership change, from the beginning to today.</p>
+          <p className={styles.lead}>{history.subtitle}. Follow the documented membership changes, from the beginning to today.</p>
         </div>
         <div className={styles.controls} aria-label="Timeline controls">
           <button type="button" onClick={()=>goTo(active-1)} disabled={active===0} aria-label="Previous membership change">←</button>
