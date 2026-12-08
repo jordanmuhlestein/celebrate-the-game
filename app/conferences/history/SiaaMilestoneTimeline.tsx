@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
-import type { CSSProperties } from "react";
+import { getConferenceSchoolAppearance } from "@/lib/conferences/conferenceSchoolVisuals";
+import SchoolColorAccent from "@/components/conferences/SchoolColorAccent";
 import { siaaMilestones, type SiaaSchool } from "@/lib/conferences/siaaMilestones";
 import { archivedInstitutionUrls } from "@/lib/conferences/membershipHistory";
 import { historySchoolColors } from "@/lib/conferences/historySchoolColors";
@@ -11,10 +12,9 @@ import styles from "../[slug]/ConferenceTimeline.module.css";
 function RelatedSchool({ school }: {school:SiaaSchool}) {
   const profile=historySchoolColors[school.id];
   const url=profile ? `/schools/${school.id}` : school.href ?? archivedInstitutionUrls[school.id];
-  const ink=/^#[0-9a-f]{6}$/i.test(profile?.primary ?? "") ? profile!.primary! : "#26545a";
-  const accent=/^#[0-9a-f]{6}$/i.test(profile?.secondary ?? "") ? profile!.secondary! : "#c69647";
-  const chip=<span className={styles.school} style={{"--school-ink":ink,"--school-accent":accent} as CSSProperties}>
-    <span className={styles.schoolStripe} aria-hidden="true"/>
+  const appearance = getConferenceSchoolAppearance(school.id);
+  const chip=<span className={`${styles.school} ${appearance.hasApprovedLogo ? styles.schoolWithLogo : ""}`} style={appearance.style}>
+    <SchoolColorAccent schoolId={school.id}/>
     <span>{school.name}</span>
   </span>;
   if(!url) return <span className={styles.schoolLink}>{chip}</span>;
