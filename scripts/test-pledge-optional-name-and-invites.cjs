@@ -37,7 +37,7 @@ test("only development route can save or clear name using a verified pledge rece
   assert.match(ui,/Remove my name/);
   assert.match(ui,/Your name will not appear publicly/);
   assert.match(ui,/\/api\/pledge\/name/);
-  assert.match(ui,/if \(!developmentEnabled\) return;/);
+  assert.match(ui,/if \(!developmentEnabled \|\| nameSaving\) return;/);
 });
 
 test("production name proposal remains private and deliberately impossible to run", () => {
