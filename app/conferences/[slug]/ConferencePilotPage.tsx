@@ -85,9 +85,28 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
         </section>
 
         {history && <ConferenceTimeline history={history} />}
-        {(conference.slug === "pac-12" || conference.slug === "big-12" || conference.slug === "sec") && (
-          <p style={{ margin:"18px 0 12px", color:"#426063" }}>Follow the earlier chapters:{" "}
-            {conference.slug === "pac-12" ? <Link href="/conferences/history/pcc">Pacific Coast Conference (1915–1959) →</Link> : <Link href="/conferences/history/swc">Southwest Conference (1914–1996) →</Link>}
+        {({
+          "pac-12": [{slug:"pcc",name:"Pacific Coast Conference"},{slug:"wac",name:"Western Athletic Conference"}],
+          "big-12": [{slug:"big-eight",name:"Big Six / Big Seven / Big Eight"},{slug:"swc",name:"Southwest Conference"}],
+          sec: [{slug:"swc",name:"Southwest Conference"}],
+          acc: [{slug:"big-east",name:"Big East Conference"}],
+          aac: [{slug:"big-east",name:"Big East Conference"}],
+          "mountain-west": [{slug:"wac",name:"Western Athletic Conference"}],
+          cusa: [{slug:"wac",name:"Western Athletic Conference"}]
+        } as Record<string,{slug:string;name:string}[]>)[conference.slug]?.length > 0 && (
+          <p style={{margin:"18px 0 12px",color:"#426063",lineHeight:1.8}}>
+            Explore related conference histories:{" "}
+            {({
+              "pac-12": [{slug:"pcc",name:"Pacific Coast Conference"},{slug:"wac",name:"Western Athletic Conference"}],
+              "big-12": [{slug:"big-eight",name:"Big Six / Big Seven / Big Eight"},{slug:"swc",name:"Southwest Conference"}],
+              sec: [{slug:"swc",name:"Southwest Conference"}],
+              acc: [{slug:"big-east",name:"Big East Conference"}],
+              aac: [{slug:"big-east",name:"Big East Conference"}],
+              "mountain-west": [{slug:"wac",name:"Western Athletic Conference"}],
+              cusa: [{slug:"wac",name:"Western Athletic Conference"}]
+            } as Record<string,{slug:string;name:string}[]>)[conference.slug].map((entry,index)=>(
+              <span key={entry.slug}>{index>0 ? " · " : ""}<Link href={`/conferences/history/${entry.slug}`}>{entry.name} →</Link></span>
+            ))}
           </p>
         )}
 
