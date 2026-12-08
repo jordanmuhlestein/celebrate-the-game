@@ -85,6 +85,11 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
         </section>
 
         {history && <ConferenceTimeline history={history} />}
+        {(conference.slug === "pac-12" || conference.slug === "big-12" || conference.slug === "sec") && (
+          <p style={{ margin:"18px 0 12px", color:"#426063" }}>Follow the earlier chapters:{" "}
+            {conference.slug === "pac-12" ? <Link href="/conferences/history/pcc">Pacific Coast Conference (1915–1959) →</Link> : <Link href="/conferences/history/swc">Southwest Conference (1914–1996) →</Link>}
+          </p>
+        )}
 
         <section className={styles.editorial} aria-labelledby="stories-heading">
           <p className={styles.kicker}>{conference.isCategory ? "Separate football journeys" : "The stories behind the league"}</p>
