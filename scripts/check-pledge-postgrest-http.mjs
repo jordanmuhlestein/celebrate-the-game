@@ -56,6 +56,7 @@ const countPath = "/rpc/ctg_pledge_count_prod";
 const recordPath = "/rpc/ctg_pledge_record_prod";
 const teamsPath = "/rpc/ctg_pledge_set_teams_prod";
 const withdrawPath = "/rpc/ctg_pledge_withdraw_prod";
+const statusPath = "/rpc/ctg_pledge_receipt_status_prod";
 const receipt = randomHash(), rate = randomHash();
 
 // Direct user roles must never be able to invoke SECURITY DEFINER pledge functions.
@@ -70,6 +71,9 @@ for (const [label, bearer] of [["anonymous", null], ["authenticated", signedIn]]
   blocked(await http(withdrawPath,bearer,{
     p_receipt_hash: receipt,
   }), label + " withdrawal");
+  blocked(await http(statusPath,bearer,{
+    p_receipt_hash: receipt,
+  }), label + " browser receipt status");
   blocked(await http("/affirmations",bearer,undefined,"GET"),label + " private table");
 }
 console.log("PASS: anonymous/authenticated attempts blocked for privileged RPCs and private tables");
@@ -99,6 +103,14 @@ assert.equal(repeat.body?.status,"already_recorded");
 assert.equal(Number(repeat.body.count),before+1);
 console.log("PASS: scoped service-role PostgREST recording and duplicate prevention");
 
+const counted = await http(statusPath,service,{p_receipt_hash:receipt});
+assert.equal(counted.status,200);
+assert.equal(counted.body,true,"Original receipt is already counted");
+const notCounted = await http(statusPath,service,{p_receipt_hash:randomHash()});
+assert.equal(notCounted.status,200);
+assert.equal(notCounted.body,false,"Unknown receipt has no pledge");
+console.log("PASS: server-only receipt check recognizes a browser without a public signer lookup");
+
 const save = await http(teamsPath,service,{
   p_receipt_hash:receipt,p_slugs:["miami-(ohio)","san-jose-state-","duke"],
 });
@@ -124,6 +136,9 @@ assert.equal(Number(confirmedCount.body),before+1);
 const withdrawn = await http(withdrawPath,service,{ p_receipt_hash: receipt });
 assert.equal(withdrawn.status,200);
 assert.equal(withdrawn.body?.withdrawn,true);
+const statusAfterWithdraw = await http(statusPath,service,{p_receipt_hash:receipt});
+assert.equal(statusAfterWithdraw.status,200);
+assert.equal(statusAfterWithdraw.body,false,"Withdrawn browser receipt must no longer be counted");
 assert.equal(Number(withdrawn.body.count),before);
 const repeatWithdraw = await http(withdrawPath,service,{ p_receipt_hash: receipt });
 assert.equal(repeatWithdraw.status,200);
