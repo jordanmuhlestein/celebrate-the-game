@@ -56,6 +56,7 @@ export async function recordPhotoLicenseAcceptance(
       rights_declaration: record.rightsDeclaration,
       written_authorization_confirmed: record.writtenAuthorizationConfirmed,
       website_editorial: true,
+      official_social_media: true,
       identifiable_people: record.identifiablePeople,
       identifiable_children: record.identifiableChildren,
       consent_attested: true,
