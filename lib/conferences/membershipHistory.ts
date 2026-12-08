@@ -63,7 +63,25 @@ export const archivedInstitutionUrls: Record<string,string> = {
   "seton-hall": "https://shupirates.com/",
   "villanova": "https://villanova.com/",
   "creighton": "https://gocreighton.com/",
-  "xavier": "https://goxavier.com/"
+  "xavier": "https://goxavier.com/",
+  "washington-and-lee": "https://generalssports.com/",
+  "vmi": "https://vmikeydets.com/",
+  "citadel": "https://citadelsports.com/",
+  "davidson": "https://davidsonwildcats.com/",
+  "furman": "https://furmanpaladins.com/",
+  "richmond": "https://richmondspiders.com/",
+  "william-and-mary": "https://tribeathletics.com/",
+  "george-washington": "https://gwsports.com/",
+  "chattanooga": "https://gomocs.com/",
+  "western-carolina": "https://catamountsports.com/",
+  "east-tennessee-state": "https://etsubucs.com/",
+  "unc-greensboro": "https://uncgspartans.com/",
+  "wofford": "https://woffordterriers.com/",
+  "college-of-charleston": "https://cofcsports.com/",
+  "elon": "https://elonphoenix.com/",
+  "samford": "https://samfordsports.com/",
+  "mercer": "https://mercerbears.com/",
+  "tennessee-tech": "https://www.ttusports.com/"
 };
 const m = (id: string, name: string, football?: HistoryMember["football"]): HistoryMember => ({ id, name, ...(archivedInstitutionUrls[id] ? { href: archivedInstitutionUrls[id] } : {}), ...(football ? {football} : {}) });
 const src = (label: string, url: string) => ({ label, url });
