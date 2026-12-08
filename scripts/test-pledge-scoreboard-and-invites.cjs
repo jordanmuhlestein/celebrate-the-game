@@ -42,7 +42,7 @@ test("classic stadium scoreboard below pledge button and after signed confirmati
   assert.doesNotMatch(css,/\.pulse \.digit/);
 });
 
-test("display uses real dev aggregate only, periodically refreshed, and never invents fixture numbers",()=>{
+test("display uses only recorded aggregates, periodically refreshed, and never invents fixture numbers",()=>{
   const ui=read("app/pledge/PledgeExperience.tsx");
   const scoreboard=read("app/pledge/PledgeScoreboard.tsx");
   assert.match(ui,/if \(!developmentEnabled\) return;/);
