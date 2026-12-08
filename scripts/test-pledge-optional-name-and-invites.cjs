@@ -61,6 +61,11 @@ test("pledge invitations appear in the main menu, homepage and every non-pledge 
   const home=read("app/page.tsx");
   const footer=read("components/SiteFooter.tsx");
   assert.match(nav, /href: "\/pledge", label: "The Pledge"/);
+  const navItems = [...nav.matchAll(/\{ href: "([^"]+)", label: "([^"]+)" \}/g)].map(match => match[2]);
+  assert.deepEqual(navItems, [
+    "Home", "Schools", "Rivalries", "Experiences", "Conferences",
+    "The Pledge", "Contribute", "About",
+  ]);
   assert.match(home, /href="\/pledge"/);
   assert.match(home, /Read and take the pledge/);
   assert.match(home, /Always voluntary\. Every fan is welcome/);
