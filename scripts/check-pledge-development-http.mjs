@@ -77,35 +77,10 @@ try {
   assert.equal(second.status, "already_recorded");
   assert.equal(second.count, first.count);
 
-  // Optional founder-visible name is a separate, post-pledge choice.
-  // Name must never be returned from the endpoint or become public data.
-  const nameNoOrigin = await fetch(base + "/api/pledge/name", {
-    method: "POST", headers: { Cookie: cookieHeader, "Content-Type": "application/json" },
-    body: JSON.stringify({ displayName: "Development Sample" }),
+  const removedNameRoute = await fetch(base + "/api/pledge/name", {
+    method: "POST", headers: { Origin: base, Cookie: cookieHeader },
   });
-  assert.equal(nameNoOrigin.status, 403);
-  const nameNoReceipt = await fetch(base + "/api/pledge/name", {
-    method: "POST", headers: { Origin: base, "Content-Type": "application/json" },
-    body: JSON.stringify({ displayName: "Development Sample" }),
-  });
-  assert.equal(nameNoReceipt.status, 401);
-  const nameInvalid = await fetch(base + "/api/pledge/name", {
-    method: "POST", headers: { Origin: base, Cookie: cookieHeader, "Content-Type": "application/json" },
-    body: JSON.stringify({ displayName: "<script>" }),
-  });
-  assert.equal(nameInvalid.status, 400);
-  const savedName = await fetch(base + "/api/pledge/name", {
-    method: "POST", headers: { Origin: base, Cookie: cookieHeader, "Content-Type": "application/json" },
-    body: JSON.stringify({ displayName: " Development Sample " }),
-  });
-  assert.equal(savedName.status, 200, "Optional name save failed");
-  assert.deepEqual(await savedName.json(), { saved: true, hasName: true });
-  const clearedName = await fetch(base + "/api/pledge/name", {
-    method: "POST", headers: { Origin: base, Cookie: cookieHeader, "Content-Type": "application/json" },
-    body: JSON.stringify({ displayName: "" }),
-  });
-  assert.equal(clearedName.status, 200, "Optional name removal failed");
-  assert.deepEqual(await clearedName.json(), { saved: true, hasName: false });
+  assert.equal(removedNameRoute.status, 404, "Name collection route must not exist");
 
   const team = await fetch(base + "/api/pledge/teams", {
     method: "POST",
