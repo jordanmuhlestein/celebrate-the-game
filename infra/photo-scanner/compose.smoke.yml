@@ -3,7 +3,29 @@ name: ctg-photo-malware-smoke
 # Manual, isolated ClamAV protocol verification only. Nothing is deployed.
 # The real worker, Supabase credentials, and visitor submissions are NOT mounted.
 services:
+  signature-refresh:
+    image: clamav/clamav:stable
+    init: true
+    restart: "no"
+    # Only updater gets external access to fetch official virus signatures.
+    # No user imagery, CTG secrets, public site, or private DB is mounted.
+    network_mode: bridge
+    user: "0:0"
+    entrypoint: ["/bin/sh", "/refresh-signatures.sh"]
+    volumes:
+      - clamav_db:/signatures
+      - ./refresh-signatures.sh:/refresh-signatures.sh:ro
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 2g
+    pids_limit: 64
+
   clamd:
+    depends_on:
+      signature-refresh:
+        condition: service_completed_successfully
     image: clamav/clamav:stable
     init: true
     network_mode: none
@@ -13,6 +35,7 @@ services:
       # enable and monitor freshclam updates with controlled network egress.
       CLAMAV_NO_FRESHCLAMD: "true"
     volumes:
+      - clamav_db:/var/lib/clamav
       - clamd_socket:/tmp
     mem_limit: 4g
     pids_limit: 256
@@ -46,4 +69,5 @@ services:
       - no-new-privileges:true
 
 volumes:
+  clamav_db:
   clamd_socket:
