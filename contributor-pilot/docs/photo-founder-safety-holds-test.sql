@@ -7,6 +7,7 @@ DECLARE
   v_founder uuid:=gen_random_uuid();
   v_ok boolean;
   v_state text;
+  v_transition_rejected boolean:=false;
 BEGIN
   INSERT INTO public.ctg_photo_submissions
     (photo_id,object_path,reported_mime_type,reported_size_bytes,
@@ -52,14 +53,16 @@ BEGIN
     UPDATE public.ctg_photo_submissions
     SET screening_state='safe_for_review'
     WHERE photo_id=v_photo;
-    RAISE EXCEPTION 'Held photo was illegally restored to review';
-  EXCEPTION
-    WHEN check_violation OR raise_exception THEN
-      IF (SELECT screening_state FROM public.ctg_photo_submissions
-          WHERE photo_id=v_photo) <> 'quarantined' THEN
-         RAISE EXCEPTION 'Unexpected hold state after rejected transition';
-      END IF;
+  EXCEPTION WHEN OTHERS THEN
+    v_transition_rejected:=true;
   END;
+  IF NOT v_transition_rejected THEN
+    RAISE EXCEPTION 'Held photo was illegally restored to review';
+  END IF;
+  IF (SELECT screening_state FROM public.ctg_photo_submissions
+      WHERE photo_id=v_photo) <> 'quarantined' THEN
+     RAISE EXCEPTION 'Unexpected hold state after rejected transition';
+  END IF;
 
   SELECT public.ctg_photo_place_safety_hold(
     gen_random_uuid(),v_founder,'privacy_concern') INTO v_ok;
