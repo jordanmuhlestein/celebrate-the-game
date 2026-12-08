@@ -3,6 +3,7 @@ import { pledgeSchoolCatalog } from "@/lib/pledge/schoolCatalog";
 import PledgeExperience from "./PledgeExperience";
 import { developmentPledgeEnabled } from "@/lib/pledge/development";
 import { productionPledgeCountEnabled } from "@/lib/pledge/production-count";
+import { productionPledgeWritesEnabled } from "@/lib/pledge/production-write";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -24,5 +25,5 @@ async function schoolOptions(): Promise<SchoolOption[]> {
 export default async function PledgePage() {
   const fixture = process.env.CTG_PREVIEW_FIXTURES === "1" || process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1";
   const developmentEnabled = !fixture && developmentPledgeEnabled();
-  return <PledgeExperience schools={await schoolOptions()} developmentEnabled={developmentEnabled} productionCountEnabled={!fixture && productionPledgeCountEnabled()} />;
+  return <PledgeExperience schools={await schoolOptions()} developmentEnabled={developmentEnabled} productionCountEnabled={!fixture && productionPledgeCountEnabled()} productionRecordingEnabled={!fixture && productionPledgeWritesEnabled()} />;
 }
