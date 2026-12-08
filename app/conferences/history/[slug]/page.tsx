@@ -4,14 +4,14 @@ import ConferenceTimeline from "../../[slug]/ConferenceTimeline";
 import { conferenceHistories } from "@/lib/conferences/membershipHistory";
 import styles from "../../[slug]/ConferencePilotPage.module.css";
 
-const historicalSlugs = new Set(["pcc","swc","wac","big-east","big-eight"]);
+const historicalSlugs = new Set(["pcc","swc","wac","big-east","big-eight","southern-conference"]);
 export function generateStaticParams() { return [...historicalSlugs].map(slug=>({slug})); }
 export default async function HistoricalConferencePage({ params }: {params: Promise<{slug:string}>}) {
   const {slug}=await params;
   if (!historicalSlugs.has(slug)) notFound();
   const history=conferenceHistories[slug];
   if(!history) notFound();
-  const continuing=slug === "wac" || slug === "big-east";
+  const continuing=slug === "wac" || slug === "big-east" || slug === "southern-conference";
   return <main className={styles.page}><div className={styles.shell}>
     <Link href="/conferences/history" className={styles.back}>← Historical conference library</Link>
     <header className={styles.hero}>
@@ -24,6 +24,7 @@ export default async function HistoricalConferencePage({ params }: {params: Prom
     <section className={styles.identity}>
       <h2>Where the story continues</h2>
       {slug === "wac" && <p><a href="https://uacsports.com/" target="_blank" rel="noopener noreferrer">Visit the United Athletic Conference, the WAC&#39;s successor identity →</a></p>}
+      {slug === "southern-conference" && <p><a href="https://soconsports.com/" target="_blank" rel="noopener noreferrer">Visit the modern Southern Conference →</a></p>}
       {slug === "big-east" && <p><a href="https://www.bigeast.com/" target="_blank" rel="noopener noreferrer">Visit the modern Big East Conference →</a></p>}
       <p>Conference histories are not always straight lines. A school leaving one league might help create another, compete independently, or spend years in a different association. Follow any linked school in the timeline to discover the traditions it carries today.</p>
       <Link className={styles.back} href="/conferences">Explore today&#39;s conferences →</Link>
