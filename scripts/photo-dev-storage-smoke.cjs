@@ -25,6 +25,18 @@ const MAX_PHOTO_BYTES = 10 * 1024 * 1024;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 const PNG_MAGIC = Buffer.from([137,80,78,71,13,10,26,10]);
 
+function resolveDevSecret(env,readSecret=fs.readFileSync) {
+  if (env.CTG_CONTRIBUTE_DB_SECRET_FILE) {
+    if (env.CTG_CONTRIBUTE_DB_SECRET_FILE !== "/run/secrets/ctg_dev_key" ||
+        env.CTG_CONTRIBUTE_DB_SECRET_KEY) {
+      throw new Error("The private development credential source is ambiguous.");
+    }
+    const secret=String(readSecret("/run/secrets/ctg_dev_key","utf8")).trim();
+    if(secret.length<30)throw new Error("Development credential file is incomplete.");
+    return secret;
+  }
+  return env.CTG_CONTRIBUTE_DB_SECRET_KEY;
+}
 function assertDevSmokeEnvironment(env) {
   if(env.CTG_PHOTO_STORAGE_SMOKE_CONFIRM !== "DEV_SYNTHETIC_ONLY" ||
      env.CTG_CONTRIBUTE_DB_URL !== DEV_URL ||
@@ -75,7 +87,8 @@ async function runSyntheticDevStorageSmoke({
   makeUUID=randomUUID,logger=()=>{},
 }) {
   assertDevSmokeEnvironment(env);
-  if(!client?.storage?.from || typeof createGeneratedPng!=="function" ||
+  if(!client?.storage?.from || !client?.from ||
+     typeof createGeneratedPng!=="function" ||
      typeof checkClamd!=="function" || typeof scanOriginal!=="function") {
     throw new Error("Synthetic-only smoke dependencies are missing.");
   }
@@ -85,6 +98,18 @@ async function runSyntheticDevStorageSmoke({
      scannerHealth.databaseVersion<1 ||
      typeof scannerHealth.signaturesPublishedAt!=="string") {
     throw new Error("Real ClamAV signature-readiness proof is missing.");
+  }
+  // Check the *actual development DB state*, not just the caller's
+  // environment. This prevents a rehearsal from running while the founder
+  // has opened photo intake through the dashboard.
+  const {data:settings,error:settingsError}=await client
+    .from("ctg_photo_launch_settings")
+    .select("mode,paused,weekly_limit,max_per_submission")
+    .eq("id",1).single();
+  if(settingsError || !settings || settings.mode!=="controlled" ||
+      settings.paused!==true || settings.weekly_limit!==3 ||
+      settings.max_per_submission!==3) {
+    throw new Error("Development database photo intake is not paused and controlled.");
   }
   const {data:bucket,error:bucketError}=await client.storage.getBucket(QUARANTINE);
   if(bucketError || !bucket || bucket.public!==false ||
@@ -170,7 +195,14 @@ function loadProductionAdapter(name,dependencies) {
   return mod.exports;
 }
 async function main() {
-  const env=process.env;
+  const env={...process.env};
+  // Validate all nonsecret gates BEFORE opening a credential file. Credentials
+  // are mounted in /run/secrets only for this ephemeral Docker test container.
+  if(env.CTG_CONTRIBUTE_DB_SECRET_FILE){
+    assertDevSmokeEnvironment({...env,
+      CTG_CONTRIBUTE_DB_SECRET_KEY:"placeholder-private-development-only-000"});
+    env.CTG_CONTRIBUTE_DB_SECRET_KEY=resolveDevSecret(env);
+  }
   assertDevSmokeEnvironment(env);
   // Credential is read only in process memory. NEVER log it or write .env.
   const {createClient}=require("@supabase/supabase-js");
@@ -204,6 +236,6 @@ if(require.main===module){
   });
 }
 module.exports={
-  DEV_URL,QUARANTINE,assertDevSmokeEnvironment,
+  DEV_URL,QUARANTINE,resolveDevSecret,assertDevSmokeEnvironment,
   syntheticQuarantinePath,runSyntheticDevStorageSmoke,
 };
