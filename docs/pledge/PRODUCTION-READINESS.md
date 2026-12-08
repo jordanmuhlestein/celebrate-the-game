@@ -85,3 +85,9 @@ The draft PR now includes:
 ### Verified Vercel domain (read-only inspection, December 7, 2026)
 
 The existing Vercel project `celebrate-the-game` lists `celebratethegame.org` as an attached and verified custom domain with no redirect. The `www` host was not present in the project-domain list. The staged pure production policy therefore accepts only exact `https://celebratethegame.org` for a future production-write Origin and Host. This was a configuration **read**, not a Vercel change or a launch approval.
+
+## Independent PostgreSQL 17 test evidence — December 7, 2026
+
+The [disposable PostgreSQL staging workflow](https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/47972864536) has successfully tested the **proposed**, production-gated SQL as a transient copy in an empty GitHub Actions PostgreSQL 17 database. The guarded production SQL remains unchanged. Results include direct role grants, RLS, 16 concurrent duplicate submissions (exactly one recorded), 15 concurrent requests sharing one rate bucket (10 recorded, 5 limited), and simultaneous favorite selection replacements (atomic). Existing live school slugs, including those with punctuation, were accepted in a synthetic school table; removing a mock school made its slug invalid.
+
+This **closes the independent PostgreSQL functional/concurrency test requirement**, not the complete Supabase launch gate. Still outstanding: actual PostgREST client permission probes, true Vercel TLS/client-IP trust verification, a independently reviewed CLI-generated migration, a genuinely isolated Supabase-compatible integration test if needed, retention/abuse approval, and founder-authorized release. No production schema or credentials were changed.
