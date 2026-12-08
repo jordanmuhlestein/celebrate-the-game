@@ -109,18 +109,19 @@ export async function prepareSignedPhotoUpload(req:NextRequest,raw:Record<string
   }
 
   try{
+    // Recheck founder's pause immediately before issuing a signed token.
+    const {data:launch,error:launchError}=await db.from("ctg_photo_launch_settings")
+      .select("paused").eq("id",1).single();
+    if(launchError || launch?.paused!==false) {
+      throw new Error("Photo intake was paused during authorization");
+    }
     const {data,error}=await db.storage.from(CTG_PHOTO_BUCKET)
       .createSignedUploadUrl(intent.privateObjectPath,{upsert:false});
     if(error || !data?.token || !data?.signedUrl) {
       throw new Error("Signed private upload authorization not available");
     }
-    return {
-      photoId:intent.photoId,submissionId:intent.submissionId,
-      path:intent.privateObjectPath,
-      signedUrl:data.signedUrl,
-      token:data.token,
-      // No raw image, public file URL or long-lived access credential.
-    };
+    return {photoId:intent.photoId,signedUrl:data.signedUrl};
+    // A signed URL is a short-lived bearer credential: return no other secrets.
   }catch{
     await db.rpc("ctg_photo_abort_upload",{
       p_photo_id:intent.photoId,p_session_digest:authorized.sessionDigest,
