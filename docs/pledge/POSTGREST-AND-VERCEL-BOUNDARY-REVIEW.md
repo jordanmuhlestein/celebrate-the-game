@@ -54,3 +54,30 @@ The Vercel project `celebrate-the-game` was inspected read-only. It is a Next.js
 A production request adapter has now been staged with strict single-address validation from \`x-vercel-forwarded-for\` and an additional \`CTG_PLEDGE_PROD_PROXY_VERIFIED\` switch. The adapter is referenced by the production-capable Next.js POST routes, but remains impossible to use unless all of its off-by-default production, count and proxy settings are deliberately enabled. The old "no route wiring" description refers to the earlier review revision and is superseded.
 
 Neither the actual live Vercel proxy behavior nor hosted Supabase integration has been verified by these changes. **The proxy switch must stay unset** until the no-write Vercel trust boundary canary passes and the founder approves the integration. This is deliberately stricter than relying solely on the documented headers.
+
+
+## Vercel no-write diagnostic — staged for controlled preview test (December 7, 2026)
+
+This stage adds `/api/pledge/proxy-diagnostic` (GET/POST). It has **no Supabase import, keys, database read, write, receipt cookie or user identity storage**. It returns only booleans about the request's transport boundary. No IP, IP hash, cookie, request headers or origin string are returned. All responses have `private, no-store` and `noindex` headers.
+
+**Opt-in conditions:** diagnostic is 404 by default. It only responds when Vercel runtime has `CTG_PLEDGE_PROXY_DIAGNOSTIC_ENABLED=1` and `VERCEL_ENV` is `preview` or `production`, and `CTG_PLEDGE_PROD_ENABLED` is **not** `1`. The separate `CTG_PLEDGE_PROD_PROXY_VERIFIED` launch gate remains unset. Never activate either toggle based only on tests run in GitHub Actions.
+
+Diagnostic booleans:
+- `httpsUrl` and `httpsForwarded`: actual request and Vercel TLS forwarding.
+- `singleValidVercelIp`: the same strict validator the staged write adapter uses, requiring one IP and `x-forwarded-proto=https`.
+- `standardForwardedIpMatches`: standard and Vercel forwarder representations agree.
+- `canonicalHost`: access through `celebratethegame.org` (expected **false** on a preview URL).
+- `sameOrigin`: only true when a POST request explicitly supplies the canonical HTTPS Origin and Host (expected false on normal GET or preview).
+- `forgedProbeIpSeen`: true if a request reaches the function with our fixed reserved test value `203.0.113.253` in a forwarded-IP header. A real Vercel edge should overwrite client-sent spoofing; a true result is a **failed security gate**.
+
+### Safe Vercel canary sequence — NOT YET PERFORMED
+1. Use a specifically approved Vercel *isolated preview* (or unassigned production-like staging deployment). Confirm that the exact reviewed commit is deployed, the preview's built-in data fixtures are active, and no pledge production secrets or recording flags are present. Do not change the live domain routing.
+2. Enable the **diagnostic-only** variable on that isolated deployment; confirm it does not set any pledge receipt or mutate any database. Do not enable any pledge recording or count switch.
+3. GET the diagnostic over HTTPS: verify TLS booleans, valid single client address, and forwarding agreement. Confirm no raw values in the response or Vercel logs.
+4. POST with the browser's real Origin to test normal header handling; in production-like canary only, verify canonical Host and Origin. Preview host will intentionally fail these production-specific checks.
+5. Make a *separate* GET with deliberately forged request headers `x-forwarded-for: 203.0.113.253` and `x-vercel-forwarded-for: 203.0.113.253`. **Require `forgedProbeIpSeen=false`** and a valid Vercel-supplied IP before trusting those headers. If true, stop and investigate; do not authorize any writes.
+6. Disable the diagnostic variable and verify the endpoint returns 404. Keep `CTG_PLEDGE_PROD_PROXY_VERIFIED` unset until independently reviewed live evidence and founder signoff. Never leave the diagnostic publicly accessible indefinitely.
+
+The diagnostic also has a pure Node regression suite and a fixture HTTP smoke test, but those are **simulation only**. The Vercel project previously had automatic preview deployments disabled; no preview is presumed to exist. No deployment, environment variable, production SQL, or custom domain was changed by this work.
+
+Relevant official documentation: https://vercel.com/docs/headers/request-headers .
