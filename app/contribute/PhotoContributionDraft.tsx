@@ -7,6 +7,7 @@ import {
 } from "@/lib/contributions/photo-permissions";
 import styles from "./Contribute.module.css";
 import PhotoEmailStep from "./PhotoEmailStep";
+import PhotoSubmitControls from "./PhotoSubmitControls";
 
 type PhotoDraft = {
   id: string;
@@ -131,6 +132,8 @@ export default function PhotoContributionDraft() {
           </button>
         </fieldset>
       ))}
+      {process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" &&
+        photos.length > 0 && <PhotoSubmitControls photos={photos}/>}
       {photos.length > 0 && <p className={styles.photoDraftFine} role="status">
         {photos.length} photograph{photos.length === 1 ? "" : "s"} selected locally.
         No submission has occurred.
