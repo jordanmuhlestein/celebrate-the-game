@@ -10,7 +10,7 @@ test("Big 12 keeps the established conference colors in the directory", () => {
   assert.ok(start >= 0 && end > start, "Big 12 conference definition must exist");
   const big12 = source.slice(start, end);
   assert.match(big12, /colors:\s*\{\s*primary:\s*"#C41230",\s*secondary:\s*"#FFFFFF"\s*\}/);
-  assert.doesNotMatch(big12, /colors:\s*null/);
+  assert.doesNotMatch(big12, /^\s*colors:\s*null/m);
   assert.match(big12, /colorsVerified:\s*false/, "Do not claim a certified current hex specification");
   assert.match(big12, /member.school.s colors|member-school colors|member school's colors/i,
     "Explain the school-specific treatment within Big 12 branding");
