@@ -22,6 +22,16 @@ function InstitutionCard({ institution }: { institution: ConferenceInstitution }
 
 export default function ConferencePilotPage({ conference }: { conference: ConferencePilot }) {
   const history = getHistoryForConference(conference.slug);
+  const relatedHistory: Record<string, {slug:string;name:string}[]> = {
+    "pac-12": [{slug:"pcc",name:"Pacific Coast Conference"},{slug:"wac",name:"Western Athletic Conference"}],
+    "big-12": [{slug:"big-eight",name:"Big Six / Big Seven / Big Eight"},{slug:"swc",name:"Southwest Conference"}],
+    sec: [{slug:"southern-conference",name:"Southern Conference"},{slug:"swc",name:"Southwest Conference"}],
+    acc: [{slug:"southern-conference",name:"Southern Conference"},{slug:"big-east",name:"Big East Conference"}],
+    aac: [{slug:"big-east",name:"Big East Conference"}],
+    "mountain-west": [{slug:"wac",name:"Western Athletic Conference"}],
+    cusa: [{slug:"wac",name:"Western Athletic Conference"}]
+  };
+  const related = relatedHistory[conference.slug] ?? [];
   const primaryColor = conference.colors?.primary ?? "#234448";
   const secondaryColor = conference.colors?.secondary ?? "#C69647";
   const footballOnlyCount = conference.affiliates.filter((institution) => institution.kind === "football-only").length;
@@ -85,9 +95,12 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
         </section>
 
         {history && <ConferenceTimeline history={history} />}
-        {(conference.slug === "pac-12" || conference.slug === "big-12" || conference.slug === "sec") && (
-          <p style={{ margin:"18px 0 12px", color:"#426063" }}>Follow the earlier chapters:{" "}
-            {conference.slug === "pac-12" ? <Link href="/conferences/history/pcc">Pacific Coast Conference (1915–1959) →</Link> : <Link href="/conferences/history/swc">Southwest Conference (1914–1996) →</Link>}
+        {related.length > 0 && (
+          <p style={{margin:"18px 0 12px",color:"#426063",lineHeight:1.8}}>
+            Explore related conference histories:{" "}
+            {related.map((entry,index)=>(
+              <span key={entry.slug}>{index>0 ? " · " : ""}<Link href={`/conferences/history/${entry.slug}`}>{entry.name} →</Link></span>
+            ))}
           </p>
         )}
 
