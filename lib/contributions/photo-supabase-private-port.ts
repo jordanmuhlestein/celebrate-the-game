@@ -42,6 +42,13 @@ type PhotoLicenseRow = {
   consent_attested: boolean;
 };
 type WithdrawalRow = { photo_id: string };
+type PhotoReservationRow = {
+  photo_id: string;
+  submission_id: string;
+  object_path: string;
+  state: string;
+  received_sha256: string | null;
+};
 
 type PhotoWorkerDatabase = {
   public: {
@@ -62,6 +69,12 @@ type PhotoWorkerDatabase = {
         Row: WithdrawalRow;
         Insert: WithdrawalRow;
         Update: Partial<WithdrawalRow>;
+        Relationships: [];
+      };
+      ctg_photo_upload_reservations: {
+        Row: PhotoReservationRow;
+        Insert: PhotoReservationRow;
+        Update: Partial<PhotoReservationRow>;
         Relationships: [];
       };
     };
@@ -124,16 +137,42 @@ function bindOnePhotoJobPort(db: WorkerDb): PrivatePhotoJobPort {
         .select("submission_id,object_path,reported_mime_type,reported_size_bytes,screening_state")
         .eq("photo_id", photoId).single();
       if (rowError || !row || row.screening_state !== "scanning" ||
-          typeof row.object_path !== "string" || !UUID.test(String(row.submission_id))) {
+          typeof row.object_path !== "string") {
         throw new Error("Claimed photo is missing or unavailable.");
       }
       const match = ORIGINAL_PATH.exec(row.object_path);
       const mime = row.reported_mime_type;
-      if (!match || match[1] !== row.submission_id || match[2] !== photoId ||
+      if (!match || match[2] !== photoId ||
           !["image/jpeg", "image/png", "image/webp"].includes(mime) ||
           match[3] !== MIME_EXTENSION[mime as keyof typeof MIME_EXTENSION]) {
         throw new Error("Untrusted original storage path.");
       }
+
+      // Legacy pilot photos carry a linked contributor submission ID.
+      // New account-free verified uploads deliberately store that ID only in
+      // the private, service-role reservation record, not public submission
+      // metadata. Without this check they would be impossible to scan.
+      let directUploadDigest: string | null = null;
+      if (row.submission_id === null) {
+        const { data: reservation, error: reservationError } = await db
+          .from("ctg_photo_upload_reservations")
+          .select("photo_id,submission_id,object_path,state,received_sha256")
+          .eq("photo_id", photoId)
+          .eq("state", "stored")
+          .maybeSingle();
+        if (reservationError || !reservation ||
+            reservation.photo_id !== photoId ||
+            reservation.submission_id !== match[1] ||
+            reservation.object_path !== row.object_path ||
+            !/^[a-f0-9]{64}$/.test(reservation.received_sha256 || "")) {
+          throw new Error("Verified private direct-upload receipt is missing.");
+        }
+        directUploadDigest = reservation.received_sha256;
+      } else if (!UUID.test(row.submission_id) ||
+                 match[1] !== row.submission_id) {
+        throw new Error("Original does not match its private submission.");
+      }
+
       const { data, error } = await db.storage.from(RAW_BUCKET).download(row.object_path);
       if (error || !data) throw new Error("Private original could not be read.");
       if (data.size < 1 || data.size > 10 * 1024 * 1024 ||
@@ -141,7 +180,10 @@ function bindOnePhotoJobPort(db: WorkerDb): PrivatePhotoJobPort {
         throw new Error("Original byte size did not match the private intake record.");
       }
       const original = Buffer.from(await data.arrayBuffer());
-      inspectPhotoBytes(original, mime);
+      const inspected = inspectPhotoBytes(original, mime);
+      if (directUploadDigest && inspected.sha256 !== directUploadDigest) {
+        throw new Error("Private original no longer matches the verified upload receipt.");
+      }
       return original;
     },
 
