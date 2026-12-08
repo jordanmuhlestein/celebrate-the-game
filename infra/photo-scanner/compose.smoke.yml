@@ -23,9 +23,7 @@ services:
     pids_limit: 64
 
   clamd:
-    depends_on:
-      signature-refresh:
-        condition: service_completed_successfully
+    # CI explicitly updates definitions before starting this offline daemon.
     image: clamav/clamav:stable
     init: true
     network_mode: none
