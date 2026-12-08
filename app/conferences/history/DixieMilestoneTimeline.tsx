@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
-import type { CSSProperties } from "react";
+import { getConferenceSchoolAppearance } from "@/lib/conferences/conferenceSchoolVisuals";
+import SchoolColorAccent from "@/components/conferences/SchoolColorAccent";
 import { dixieHistories, type DixieInstitution, type DixieHistory } from "@/lib/conferences/dixieMilestones";
 import { archivedInstitutionUrls } from "@/lib/conferences/membershipHistory";
 import { historySchoolColors } from "@/lib/conferences/historySchoolColors";
@@ -10,11 +11,10 @@ import styles from "../[slug]/ConferenceTimeline.module.css";
 
 function HistoricalSchool({ school }: {school:DixieInstitution}) {
   const profile=historySchoolColors[school.id];
-  const ink=/^#[0-9a-f]{6}$/i.test(profile?.primary ?? "") ? profile.primary! : "#28545c";
-  const accent=/^#[0-9a-f]{6}$/i.test(profile?.secondary ?? "") ? profile.secondary! : "#c69647";
+  const appearance = getConferenceSchoolAppearance(school.id);
   const href=profile ? `/schools/${school.id}` : school.href ?? archivedInstitutionUrls[school.id];
-  const inner=<span className={styles.school} style={{"--school-ink":ink,"--school-accent":accent} as CSSProperties}>
-    <span className={styles.schoolStripe} aria-hidden="true"/><span>{school.name}</span>
+  const inner=<span className={`${styles.school} ${appearance.hasApprovedLogo ? styles.schoolWithLogo : ""}`} style={appearance.style}>
+    <SchoolColorAccent schoolId={school.id}/><span>{school.name}</span>
   </span>;
   if(!href) return <span className={styles.schoolLink}>{inner}</span>;
   return href.startsWith("https://")
