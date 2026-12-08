@@ -4,6 +4,8 @@ import { readableTextOn } from "@/lib/schoolCardTheme";
 import type { ConferencePilot, ConferenceInstitution } from "@/lib/conferences/pilotMemberships";
 import { conferenceArticleDirectory } from "@/lib/conferences/conferenceArticlePilot";
 import styles from "./ConferencePilotPage.module.css";
+import ConferenceTimeline from "./ConferenceTimeline";
+import { getHistoryForConference } from "@/lib/conferences/membershipHistory";
 
 function InstitutionCard({ institution }: { institution: ConferenceInstitution }) {
   const isExternal = institution.href.startsWith("http");
@@ -19,6 +21,7 @@ function InstitutionCard({ institution }: { institution: ConferenceInstitution }
 }
 
 export default function ConferencePilotPage({ conference }: { conference: ConferencePilot }) {
+  const history = getHistoryForConference(conference.slug);
   const primaryColor = conference.colors?.primary ?? "#234448";
   const secondaryColor = conference.colors?.secondary ?? "#C69647";
   const footballOnlyCount = conference.affiliates.filter((institution) => institution.kind === "football-only").length;
@@ -80,6 +83,8 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
             </div>
           )}
         </section>
+
+        {history && <ConferenceTimeline history={history} />}
 
         <section className={styles.editorial} aria-labelledby="stories-heading">
           <p className={styles.kicker}>{conference.isCategory ? "Separate football journeys" : "The stories behind the league"}</p>
