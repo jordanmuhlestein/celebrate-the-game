@@ -139,7 +139,8 @@ body {
   background: var(--ctg-celebratory-brass);
 }
 
-@media (max-width: 800px) {
+/* Keep the expanded navigation readable after adding The Pledge. */
+@media (max-width: 980px) {
   .site-nav__inner {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
