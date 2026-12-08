@@ -20,9 +20,15 @@ test("Vercel boundary accepts only one valid, securely forwarded IP", async () =
   const { verifiedVercelClientIp } = await load;
   assert.equal(verifiedVercelClientIp(headers()), "198.51.100.11");
   assert.equal(verifiedVercelClientIp(headers({ "x-vercel-forwarded-for": "2001:db8::1" })), "2001:db8::1");
-  for (const invalid of ["", "bad-value", "198.51.100.11, 198.51.100.12", " 198.51.100.11", "198.51.100.11 ", "x".repeat(46)]) {
+  for (const invalid of ["", "bad-value", "198.51.100.11, 198.51.100.12", "198.51.100.11 198.51.100.12", "x".repeat(46)]) {
     assert.equal(verifiedVercelClientIp(headers({ "x-vercel-forwarded-for": invalid })), null);
   }
+  // The WHATWG Headers class trims outer whitespace at construction; verify
+  // the validator itself still refuses a raw, unnormalized value.
+  const raw = headers();
+  assert.equal(verifiedVercelClientIp({
+    get: name => name === "x-vercel-forwarded-for" ? " 198.51.100.11" : raw.get(name),
+  }), null);
   assert.equal(verifiedVercelClientIp(headers({ "x-forwarded-proto": "http" })), null);
   assert.equal(verifiedVercelClientIp(headers({ "x-forwarded-proto": "https, http" })), null);
   const noVercel = headers();
