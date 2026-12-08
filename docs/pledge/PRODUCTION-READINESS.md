@@ -112,3 +112,20 @@ The founder approved the final refined scoreboard proportions and authorized pro
 - Security launch checks: verify read-only verb behavior, browser cannot call the protected Supabase RPC directly, no secrets in client bundle, endpoint payload contains only count, cache and error behavior, canonical host under real Vercel TLS/proxy, and burst polling impacts. Confirm no simulated/canary records remain before opening to the public.
 - Keep PR #89 in draft until the separate audited production-recording service is implemented, independently reviewed, tested, and expressly approved for release.
 
+
+
+## Guarded production recording route staged — December 7, 2026 (NOT ENABLED)
+
+The draft now includes a protected production request adapter (\`lib/pledge/production-write.ts\`) and routes staged behind it. This supersedes older statements above that production routes have no wiring whatsoever. **It is not an authorization or proof of live readiness.**
+
+Production POSTs require **all** of the following to be true before any database RPC can execute:
+- The existing \`productionPledgeConfigured\` checks: Vercel production runtime, the exact production project URL, a server-held credential and strong HMAC secret, exact canonical HTTPS site origin, and explicit \`CTG_PLEDGE_PROD_ENABLED=1\`.
+- Independent \`CTG_PLEDGE_PROD_COUNT_ENABLED=1\` and \`CTG_PLEDGE_PROD_PROXY_VERIFIED=1\` switches. None is configured or enabled by this PR.
+- Server-derived single valid IP in \`x-vercel-forwarded-for\` plus \`x-forwarded-proto=https\`, without falling back to untrusted forwarded header chains, \`x-real-ip\` or client JSON.
+- The request must satisfy the existing approved Origin and Host checks before any write.
+
+A fixture-specific server stub replaces the production readers and writers during any read-only preview build. The UI only records a pledge after the recording gate passes, and still previews without recording when it is off. Read-only scoreboard totals are a separate capability.
+
+**Remaining before release:** validate the actual Vercel proxy/HTTPS behavior using a safe no-write canary, review the rate threshold (currently 10 attempts per IP-hour), decide privacy retention/deletion terms, independently review the migration, apply it in authorized isolated staging, inspect production secrets without exposing them, test end-to-end with a real isolated Supabase deployment, and obtain the founder's explicit authorization for the production migration, switches, and domain launch.
+
+Do **not** set the proxy-verification switch based only on documentation or simulated tests. Preserve draft status and leave production database untouched until approval.
