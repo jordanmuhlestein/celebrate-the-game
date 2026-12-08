@@ -6,7 +6,7 @@
 
 ## Recommended and now staged placements
 
-**Main menu:** `The Pledge`, a short standard navigation link after About and before Contribute. Same priority and styling as other destinations; never a forced action. Mobile includes it in the existing accessible navigation drawer. The responsive menu breakpoint has been increased to avoid crowded desktop links at medium widths.
+**Main menu:** `The Pledge`, a short standard navigation link after Conferences and immediately before Contribute, with About last. Final approved order: Home → Schools → Rivalries → Experiences → Conferences → The Pledge → Contribute → About. Same priority and styling as other destinations; never a forced action. Mobile includes it in the existing accessible navigation drawer. The responsive menu breakpoint has been increased to avoid crowded desktop links at medium widths.
 
 **Homepage:** After the daily editorial discovery section and before the closing About invitation, a welcoming editorial feature:
 - Eyebrow: “One simple promise”
