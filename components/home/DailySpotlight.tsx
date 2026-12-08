@@ -3,9 +3,11 @@ import { useState } from "react";
 import Link from "next/link";
 import type { SpotlightFeature, SpotlightSchool } from "@/lib/home/dailySpotlight";
 import styles from "@/app/WelcomeHome.module.css";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
-function SchoolPanel({ school }: { school: SpotlightSchool }) {
+function SchoolPanel({ school, compact }: { school: SpotlightSchool; compact: boolean }) {
   return <div className={styles.spotlightSchoolPanel} style={{ backgroundColor: school.primary, color: school.ink }}>
+    {!compact && <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.label} primary={school.primary} secondary={school.secondary} context="homepage" variant="spotlight" />}
     <span className={styles.spotlightSchoolLabel}>{school.label}</span>
     <span aria-hidden="true" className={styles.spotlightSecondaryTriangle} style={{ backgroundColor: school.secondary }} />
     <span aria-hidden="true" className={styles.spotlightSecondaryEdge} style={{ backgroundColor: school.secondary }} />
@@ -14,7 +16,7 @@ function SchoolPanel({ school }: { school: SpotlightSchool }) {
 function Palette({ feature, compact = false }: { feature: SpotlightFeature; compact?: boolean }) {
   const label = feature.schools.map(s => `${s.label}: ${s.primaryName} and ${s.secondaryName}`).join("; ");
   return <div role="img" aria-label={label} className={compact ? styles.spotlightVisualCompact : styles.spotlightVisualLarge}>
-    {feature.schools.map(s => <SchoolPanel school={s} key={s.slug} />)}
+    {feature.schools.map(s => <SchoolPanel school={s} compact={compact} key={s.slug} />)}
     {feature.schools.length === 2 && <span className={styles.spotlightVs} aria-hidden="true">vs.</span>}
   </div>;
 }

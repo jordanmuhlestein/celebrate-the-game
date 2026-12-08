@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState, type CSSProperties } from "react";
 import styles from "./page.module.css";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 export type DirectoryEntry = {
   id: string;
@@ -54,6 +55,7 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
               <div className={`${styles.featuredTeams} ${entry.schools.length===3 ? styles.featuredThree : ""}`}>
                 {entry.schools.map((school, index) => (
                   <div key={school.slug} className={`${styles.featuredTeam} ${index === 0 ? styles.firstTeam : styles.lastTeam}`} style={teamStyle(school)}>
+                    <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.name} initialsFrom={school.shortName} primary={school.primary} secondary={school.secondary} context="rivalry" variant="rivalry" />
                     <span>{school.shortName}</span>
                   </div>
                 ))}

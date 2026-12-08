@@ -11,10 +11,10 @@ import styles from "../[slug]/ConferenceTimeline.module.css";
 
 function HistoricalSchool({ school }: {school:DixieInstitution}) {
   const profile=historySchoolColors[school.id];
-  const appearance = getConferenceSchoolAppearance(school.id);
+  const appearance = getConferenceSchoolAppearance(school.id, true);
   const href=profile ? `/schools/${school.id}` : school.href ?? archivedInstitutionUrls[school.id];
   const inner=<span className={`${styles.school} ${appearance.hasApprovedLogo ? styles.schoolWithLogo : ""}`} style={appearance.style}>
-    <SchoolColorAccent schoolId={school.id}/><span>{school.name}</span>
+    <SchoolColorAccent schoolId={school.id} historical/><span>{school.name}</span>
   </span>;
   if(!href) return <span className={styles.schoolLink}>{inner}</span>;
   return href.startsWith("https://")

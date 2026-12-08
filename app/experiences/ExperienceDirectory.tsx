@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import styles from "./ExperienceDirectory.module.css";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 export type ExperienceCard = {
   slug: string;
@@ -65,6 +66,7 @@ export default function ExperienceDirectory({ experiences }: { experiences: Expe
     {filtered.length ? <div className={styles.grid}>{visible.map((experience) =>
       <Link href={`/experiences/${experience.slug}`} key={experience.slug} className={styles.card}>
         <div className={styles.schoolBanner} style={{ backgroundColor: experience.primary, color: experience.foreground }}>
+          <SchoolIdentityMark schoolSlug={experience.schoolSlug} schoolName={experience.school || "College tradition"} primary={experience.primary} secondary={experience.secondary} context="experience" variant="banner" fallback="none" />
           <span className={styles.bannerSchool}>{experience.school || "College tradition"}</span>
           <span className={styles.secondaryTriangle} style={{ backgroundColor: experience.secondary }} aria-hidden="true" />
           <span className={styles.secondaryRule} style={{ backgroundColor: experience.secondary }} aria-hidden="true" />

@@ -11,6 +11,7 @@ import SchoolExperienceDiscovery from "@/components/experiences/SchoolExperience
 import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
 import styles from "./SchoolProfileOpening.module.css";
 import ContributionLinks from "@/components/contributions/ContributionLinks";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 export default async function SchoolPage({
   params,
@@ -69,6 +70,7 @@ export default async function SchoolPage({
       sport: rivalry.sport,
       status: rivalry.status,
       sourceSchoolName: school.SchoolName,
+      sourceSchoolSlug: slug,
       opponentName,
       opponentSlug,
       opponents: opponentSlugs.map((slug) => {
@@ -144,7 +146,10 @@ export default async function SchoolPage({
         </div>
         <div className={styles.identityBody}>
           <div>
-            <p className={styles.eyebrow}>School profile</p>
+            <div className={styles.profileHeadingRow}>
+              <SchoolIdentityMark schoolSlug={slug} schoolName={school.SchoolName} primary={firstColor} secondary={secondColor} context="profile" variant="profile" />
+              <div className={styles.profileHeadingCopy}>
+                <p className={styles.eyebrow}>School profile</p>
             <h1 className={styles.schoolName}>{school.SchoolName}</h1>
             <div className={styles.schoolMeta}>
               {school.Nickname && <strong>{school.Nickname}</strong>}
@@ -157,6 +162,8 @@ export default async function SchoolPage({
                   {school.conferences.ConferenceAbbreviation ?? school.conferences.ConferenceName}
                 </Link>
               )}
+            </div>
+              </div>
             </div>
             <p className={styles.introduction}>{introduction}</p>
             <div className={styles.paletteChips} aria-label="Displayed school colors">

@@ -43,9 +43,6 @@
 .cardEyebrow { color: #6c7061; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
 .conferenceTag { display: inline-flex; align-items: center; justify-content: center; max-width: 62%; min-height: 28px; padding: 4px 9px; border: 1px solid #dce2db; border-radius: 5px; background: #edf1ec; color: #234448; font-size: 0.71rem; font-weight: 800; white-space: nowrap; }
 .cardIdentity { display: flex; align-items: center; gap: 15px; min-width: 0; margin: 20px 0 17px; }
-.letterMark { position: relative; display: flex; flex: 0 0 64px; justify-content: center; align-items: center; width: 64px; height: 69px; overflow: hidden; border-radius: 7px; font-family: Georgia, "Times New Roman", serif; font-size: 1.55rem; font-weight: 700; letter-spacing: -0.06em; line-height: 1; }
-.letterMark span:first-child { position: relative; z-index: 1; }
-.letterMarkStripe { position: absolute; bottom: 0; left: 0; right: 0; height: 6px; }
 .identityText { min-width: 0; }
 .identityText h3 { margin: 0 0 7px; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.23rem, 1.65vw, 1.55rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; overflow-wrap: anywhere; }
 .identityText p { margin: 0; color: #5d6c69; font-size: 0.86rem; font-weight: 600; line-height: 1.45; }
@@ -58,5 +55,5 @@
 .emptyState button { margin-top: 20px; padding: 12px 18px; border: 0; border-radius: 6px; background: #234448; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
 @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 740px) { .filterPanel { grid-template-columns: 1fr; } .clearButton { justify-self: start; } }
-@media (max-width: 650px) { .grid { grid-template-columns: 1fr; } .cardIdentity { margin: 17px 0; } .letterMark { flex-basis: 58px; width: 58px; height: 62px; } .identityText h3 { font-size: 1.46rem; } }
+@media (max-width: 650px) { .grid { grid-template-columns: 1fr; } .cardIdentity { margin: 17px 0; } .identityText h3 { font-size: 1.46rem; } }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }

@@ -38,9 +38,11 @@ test("All conference school cards share the same color source and accent", () =>
 });
 
 test("The licensed-logo feature is dormant until actual rights are recorded", () => {
-  assert.match(visual, /approvedConferenceSchoolLogos:[^=]+= Object\.freeze\(\{\}\)/);
-  assert.match(visual, /licenseReference: string/);
-  assert.match(accent, /approvedConferenceSchoolLogos\[schoolId\]/);
+  const registry = source("lib/schoolIdentity.ts");
+  assert.match(registry, /approvedSchoolLogos:[^=]+= Object\.freeze\(\{\}\)/);
+  assert.match(registry, /licenseReference: string/);
+  assert.match(visual, /approvedSchoolLogos as approvedConferenceSchoolLogos/);
+  assert.match(accent, /getApprovedSchoolLogo\(schoolId, "conference"\)/);
   assert.match(accent, /alt=""/);
   assert.match(accentCss, /width:\s*64px/);
   assert.match(timelineCss, /\.schoolWithLogo/);

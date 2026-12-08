@@ -7,6 +7,11 @@ on:
       - 'app/experiences/[slug]/**'
       - 'app/schools/[slug]/**'
       - 'components/experiences/**'
+      - 'components/schools/**'
+      - 'components/home/DailySpotlight.tsx'
+      - 'app/WelcomeHome.module.css'
+      - 'app/experiences/**'
+      - 'app/conferences/**'
       - 'lib/rivalries/**'
       - 'app/rivalries/**'
       - 'lib/preview/**'
@@ -60,6 +65,21 @@ jobs:
             exit 1
           fi
           mkdir -p out/profile-qa
+          # Logo readiness: inspect the other visual school-reference surfaces,
+          # without loading any credentials or using unlicensed artwork.
+          for entry in "homepage:/" "school-directory:/schools" "conference-members:/conferences/acc" "experience-directory:/experiences"; do
+            label="${entry%%:*}"
+            route="${entry#*:}"
+            curl --silent --show-error --fail "http://127.0.0.1:3000${route}" > /tmp/ctg-logo-surface.html
+            if grep -Eq "School not found\\.|Conference not found\\.|The experience collection is temporarily unavailable" /tmp/ctg-logo-surface.html; then
+              echo "School-logo QA found missing content on ${route}" >&2
+              exit 1
+            fi
+            "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=1440,2800 --screenshot="out/profile-qa/logo-${label}-desktop.png" "http://127.0.0.1:3000${route}" >/dev/null 2>&1
+            "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=2500 --window-size=390,3600 --screenshot="out/profile-qa/logo-${label}-mobile.png" "http://127.0.0.1:3000${route}" >/dev/null 2>&1
+            test -s "out/profile-qa/logo-${label}-desktop.png"
+            test -s "out/profile-qa/logo-${label}-mobile.png"
+          done
           for slug in brigham-young clemson south-carolina florida-state north-carolina cal stanford washington oregon bowling-green toledo troy tulane rice army navy indiana michigan usc ucla texas-state smu nevada---las-vegas western-kentucky tulsa ohio-state arizona-state arizona iowa iowa-state wisconsin kansas-state mississippi-state ole-miss pittsburgh west-virginia northwestern texas-am louisville marshall east-carolina louisiana-monroe fresno-state san-jose-state- penn-state syracuse uab memphis georgia-state oklahoma-state cincinnati arkansas temple boston-college air-force north-dakota-state sacramento-state hawaii tulsa; do
             curl --silent --show-error --fail "http://127.0.0.1:3000/schools/$slug" > /tmp/ctg-school-fixture.html
             if grep -Fq "School not found" /tmp/ctg-school-fixture.html; then
