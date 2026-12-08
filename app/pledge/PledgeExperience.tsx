@@ -23,6 +23,10 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
   const [selected, setSelected] = useState<string[]>([]);
   const [teamStatus, setTeamStatus] = useState("");
   const [teamSaving, setTeamSaving] = useState(false);
+  const [privateName, setPrivateName] = useState("");
+  const [nameSaving, setNameSaving] = useState(false);
+  const [nameStatus, setNameStatus] = useState("");
+  const [nameSaved, setNameSaved] = useState(false);
   useEffect(() => {
     if (!developmentEnabled) return;
     let active = true;
@@ -63,6 +67,34 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
     } catch (error) { setTeamStatus(error instanceof Error ? error.message : "Please try again."); }
     finally { setTeamSaving(false); }
   }
+  async function savePrivateName(name: string) {
+    if (!developmentEnabled || nameSaving) return;
+    setNameStatus("");
+    setNameSaving(true);
+    try {
+      const response = await fetch("/api/pledge/name", {
+        method: "POST",
+        cache: "no-store",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ displayName: name }),
+      });
+      const result = await response.json();
+      if (!response.ok || result.saved !== true) {
+        throw new Error("We couldn't save your name. Please try again.");
+      }
+      const hasName = result.hasName === true;
+      setNameSaved(hasName);
+      if (!hasName) setPrivateName("");
+      setNameStatus(hasName
+        ? "Your name is saved privately for the Celebrate The Game founder. Thank you!"
+        : "Your name has been removed. Your pledge still counts.");
+    } catch {
+      setNameStatus("We couldn't update your name right now. Please try again.");
+    } finally {
+      setNameSaving(false);
+    }
+  }
+
   const matches = schools.filter(s => !selected.includes(s.slug) && (s.name.toLowerCase().includes(search.toLowerCase()) || s.slug.includes(search.toLowerCase()))).slice(0, 12);
 
   return (
@@ -93,6 +125,34 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
               <h2 id="pledge-confirmed-heading" tabIndex={-1} ref={confirmationHeadingRef}>Welcome to the team. Every team.</h2>
               <p role="status" aria-live="polite">Thank you for celebrating the game with us.</p>
               {!developmentEnabled && <p className={styles.previewNote}>This is a preview of the confirmation experience. No pledge was recorded.</p>}
+              <div className={styles.privateName}>
+                <h3>Want to share your name? <span>(optional)</span></h3>
+                <p id="pledge-name-help">You can take the pledge anonymously. If you choose to add your name, only the Celebrate The Game founder will see it. Your name will not appear publicly, and no email address is needed.</p>
+                <label htmlFor="pledge-private-name">Your name</label>
+                <input
+                  id="pledge-private-name"
+                  type="text"
+                  value={privateName}
+                  onChange={e => { setPrivateName(e.target.value); setNameStatus(""); }}
+                  maxLength={80}
+                  autoComplete="name"
+                  aria-describedby="pledge-name-help"
+                  placeholder="Leave blank to stay anonymous"
+                />
+                {developmentEnabled ? (
+                  <div className={styles.privateNameActions}>
+                    <button type="button" onClick={() => void savePrivateName(privateName)} disabled={nameSaving || privateName.trim().length === 0}>
+                      {nameSaving ? "Saving..." : "Save my name privately"}
+                    </button>
+                    {nameSaved && (
+                      <button type="button" className={styles.privateNameRemove} onClick={() => void savePrivateName("")} disabled={nameSaving}>
+                        Remove my name
+                      </button>
+                    )}
+                  </div>
+                ) : <p className={styles.previewNote}>Preview only. Names are not stored.</p>}
+                {nameStatus && <p role="status" aria-live="polite">{nameStatus}</p>}
+              </div>
               {schools.length > 0 && (
                 <div className={styles.teams}>
                   <h3>Favorite teams <span>(optional)</span></h3>
