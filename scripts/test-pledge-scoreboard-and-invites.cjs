@@ -49,6 +49,11 @@ test("display uses only recorded aggregates, periodically refreshed, and never i
   assert.match(ui,/developmentEnabled \? "\/api\/pledge" : "\/api\/pledge\/count"/);
   assert.match(ui,/window\.setInterval\(\(\) => void refresh\(\), 45_000\)/);
   assert.match(ui,/window\.clearInterval\(interval\)/);
+  // A failed count fetch must not leave the previous total presented as live.
+  assert.match(ui,/function clearUnavailableCount\(\)/);
+  assert.match(ui,/countRef\.current = null;\s*setCount\(null\);/);
+  assert.match(ui,/if \(!response\.ok\) \{ clearUnavailableCount\(\); return; \}/);
+  assert.match(ui,/catch \{ clearUnavailableCount\(\); \}/);
   assert.match(ui,/updateCount\(result\.count, result\.status === "recorded"\)/);
   assert.match(ui,/setPulseNonce\(value => value \+ 1\)/);
   assert.match(scoreboard,/count === null|count !== null/);
