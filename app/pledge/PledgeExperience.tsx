@@ -222,7 +222,7 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
               )}
               {productionRecordingEnabled && receiptState === "error" && (
                 <p role="alert" className={styles.note}>
-                  We couldn't check this browser's pledge. No new pledge can be recorded until the check works.
+                  We could not check this browser&apos;s pledge. No new pledge can be recorded until the check works.
                   {" "}<button type="button" className={styles.reset} onClick={() => {
                     setReceiptState("checking");
                     setStatusRetry(value => value + 1);
