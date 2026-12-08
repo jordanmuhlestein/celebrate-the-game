@@ -16,7 +16,33 @@ export type ConferenceHistory = {
   slug: string; title: string; subtitle: string; foundingNote?: string;
   events: HistoryEvent[];
 };
-const m = (id: string, name: string, football?: HistoryMember["football"]): HistoryMember => ({ id, name, ...(football ? {football} : {}) });
+const archivedInstitutionUrls: Record<string,string> = {
+  "chicago": "https://athletics.uchicago.edu/",
+  "sewanee": "https://sewaneetigers.com/",
+  "jacksonville": "https://judolphins.com/",
+  "new-orleans": "https://unoprivateers.com/",
+  "vcu": "https://vcuathletics.com/",
+  "little-rock": "https://lrtrojans.com/",
+  "lamar": "https://lamarcardinals.com/",
+  "utrgv": "https://goutrgv.com/",
+  "denver": "https://denverpioneers.com/",
+  "ut-arlington": "https://utamavs.com/",
+  "wichita-state": "https://goshockers.com/",
+  "butler": "https://butlersports.com/",
+  "wayne-state": "https://wsuathletics.com/",
+  "western-reserve": "https://case.edu/its/archives/Sports/conferences.htm",
+  "depaul": "https://depaulbluedemons.com/",
+  "marquette": "https://gomarquette.com/",
+  "saint-louis": "https://slubillikens.com/",
+  "gonzaga": "https://gozags.com/",
+  "southwestern-texas": "https://www.southwesternpirates.com/",
+  "phillips": "https://www.okhistory.org/publications/enc/entry?entry=PH007",
+  "idaho": "https://govandals.com/",
+  "montana": "https://gogriz.com/",
+  "grand-canyon": "https://gculopes.com/",
+  "uc-davis": "https://ucdavisaggies.com/"
+};
+const m = (id: string, name: string, football?: HistoryMember["football"]): HistoryMember => ({ id, name, ...(archivedInstitutionUrls[id] ? { href: archivedInstitutionUrls[id] } : {}), ...(football ? {football} : {}) });
 const src = (label: string, url: string) => ({ label, url });
 const bigTen = src("Big Ten: About the Conference", "https://bigten.org/sports/2026/7/21/about-big-ten-conference.aspx");
 const bigTenExpansion = src("Big Ten: Expansion history", "https://bigten.org/news/2025/8/29/2025-8-29-blog-big-ten-expansion-timeline-and-history-37958.aspx");
