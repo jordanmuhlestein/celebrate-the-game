@@ -5,7 +5,7 @@ import { developmentPledgeEnabled } from "@/lib/pledge/development";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
-  title: "Take the Celebrate The Game Pledge | Celebrate The Game",
+  title: "The Respectful Fan Pledge | Celebrate The Game",
   description: "A simple promise to cheer for the teams you love, welcome every fan, and celebrate the game.",
 };
 type SchoolOption = { slug: string; name: string };
