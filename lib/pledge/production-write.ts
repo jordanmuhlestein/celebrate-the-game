@@ -35,7 +35,7 @@ export async function handleProductionPledgeRequest(request: NextRequest): Promi
     });
   }
   const trustedClientId = trustedProductionClientId(request);
-  if (!trustedClientId && new URL(request.url).pathname === "/api/pledge") {
+  if (!trustedClientId) {
     return Response.json({ error: "Pledge recording is not available" }, {
       status: 503, headers: { "Cache-Control": "private, no-store" },
     });
