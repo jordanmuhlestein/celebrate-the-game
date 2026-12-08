@@ -17,6 +17,6 @@ for(const basename of ["photo-clamav-scanner","photo-clamav-health"]){
   });
   if((result.diagnostics||[]).some(x=>x.category===ts.DiagnosticCategory.Error))
     throw new Error("ClamAV adapter transpilation failed.");
-  fs.writeFileSync(path.join(out,basename+".cjs"),result.outputText,{mode:0o600});
+  fs.writeFileSync(path.join(out,basename+".cjs"),result.outputText,{mode:0o644});
 }
 console.log("Compiled the unmodified production ClamAV scanner and readiness modules for isolated smoke testing.");
