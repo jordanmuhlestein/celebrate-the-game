@@ -190,6 +190,24 @@ BEGIN
 END;
 $body$;
 
+-- Only the server may check whether this browser's hashed receipt is counted.
+CREATE FUNCTION public.ctg_pledge_receipt_status_prod(
+  p_receipt_hash text
+)
+RETURNS boolean
+LANGUAGE plpgsql STABLE SECURITY DEFINER SET search_path = ''
+AS $body$
+BEGIN
+  IF p_receipt_hash IS NULL OR p_receipt_hash !~ '^[a-f0-9]{64}$' THEN
+    RAISE EXCEPTION 'Invalid pledge receipt';
+  END IF;
+  RETURN EXISTS (
+    SELECT 1 FROM ctg_pledge.affirmations
+    WHERE receipt_hash = p_receipt_hash
+  );
+END;
+$body$;
+
 CREATE FUNCTION public.ctg_pledge_withdraw_prod(
   p_receipt_hash text
 )
@@ -229,6 +247,10 @@ GRANT EXECUTE ON FUNCTION public.ctg_pledge_count_prod()
 GRANT EXECUTE ON FUNCTION public.ctg_pledge_record_prod(text, text)
   TO service_role;
 GRANT EXECUTE ON FUNCTION public.ctg_pledge_set_teams_prod(text, text[])
+  TO service_role;
+REVOKE ALL ON FUNCTION public.ctg_pledge_receipt_status_prod(text)
+  FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.ctg_pledge_receipt_status_prod(text)
   TO service_role;
 REVOKE ALL ON FUNCTION public.ctg_pledge_withdraw_prod(text)
   FROM PUBLIC, anon, authenticated;
