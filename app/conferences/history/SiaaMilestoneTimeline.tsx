@@ -32,7 +32,7 @@ export default function SiaaMilestoneTimeline() {
     const index=Math.max(0,Math.min(last,next));
     setActive(index);
     const child=rail.current?.children.item(index) as HTMLElement|null;
-    child?.scrollIntoView({behavior:"smooth",inline:"start",block:"nearest"});
+    child?.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",inline:"start",block:"nearest"});
   },[last]);
 
   function onScroll(){
@@ -71,15 +71,17 @@ export default function SiaaMilestoneTimeline() {
       onPointerDown={e=>{
         if(e.pointerType!=="mouse"||(e.target as HTMLElement).closest("a,button,select,input"))return;
         pointer.current={x:e.clientX,left:e.currentTarget.scrollLeft,dragged:false};
+        e.currentTarget.setPointerCapture(e.pointerId);
+        e.currentTarget.style.userSelect="none";
       }}
       onPointerMove={e=>{
         if(!pointer.current)return;
         const diff=e.clientX-pointer.current.x;
         if(Math.abs(diff)>6)pointer.current.dragged=true;
-        if(pointer.current.dragged)e.currentTarget.scrollLeft=pointer.current.left-diff;
+        if(pointer.current.dragged){if(e.cancelable)e.preventDefault();e.currentTarget.scrollLeft=pointer.current.left-diff;}
       }}
-      onPointerUp={()=>{pointer.current=null;}}
-      onPointerCancel={()=>{pointer.current=null;}}
+      onPointerUp={e=>{pointer.current=null;e.currentTarget.style.userSelect="";if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}
+      onPointerCancel={e=>{pointer.current=null;e.currentTarget.style.userSelect="";if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}
       aria-label="Southern Intercollegiate Athletic Association historical milestones; swipe or use navigation controls">
       {siaaMilestones.map((item,i)=><article className={styles.card} key={item.year+"-"+i} aria-label={item.year+": "+item.title}>
         <div className={styles.cardTop}>
