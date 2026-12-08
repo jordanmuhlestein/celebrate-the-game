@@ -133,11 +133,11 @@ console.log("PASS 7: simultaneous favorite-team replacements remain atomic");
 // even on a disposable database. Then exercise ONLY its SQL deletion body.
 const retentionFile = "docs/pledge/PROPOSED-HOURLY-RATE-RETENTION.sql";
 const retention = readFileSync(retentionFile, "utf8");
-assert.match(retention, /BEGIN;\\s*DO \\$blocked\\$/);
+assert.match(retention, /BEGIN;\s*DO \$blocked\$/);
 assert.match(psql(retentionFile, { expectFailure: true, fromFile: true }),
   /REVIEW ONLY: pledge rate-window retention schedule has NOT been approved/);
 assert.equal(psql("select count(*) from pg_extension where extname='pg_cron'"), "0");
-const cleanupSql = retention.match(/\\$job\\$\\s*(DELETE FROM ctg_pledge\\.rate_windows[\\s\\S]*?;)\\s*\\$job\\$/)?.[1];
+const cleanupSql = retention.match(/\$job\$\s*(DELETE FROM ctg_pledge\.rate_windows[\s\S]*?;)\s*\$job\$/)?.[1];
 assert.ok(cleanupSql, "Cron proposal must contain the narrow rate-window deletion statement");
 assert.doesNotMatch(cleanupSql, /affirmations|favorite_schools/);
 const oldBucket = hash(), recentBucket = hash();
@@ -155,7 +155,7 @@ console.log("PASS 8: guarded cron proposal stays uninstalled and its cleanup del
 
 // Provisional *scenario test only*: explore a more welcoming per-network
 // ceiling without changing the guarded production proposal or its SQL file.
-const functionSql = staged.match(/CREATE FUNCTION public\\.ctg_pledge_record_prod\\([\\s\\S]*?\\n\\$body\\$;/)?.[0];
+const functionSql = staged.match(/CREATE FUNCTION public\.ctg_pledge_record_prod\([\s\S]*?\n\$body\$;/)?.[0];
 assert.ok(functionSql && functionSql.includes("IF v_attempts > 10 THEN"));
 const candidateSql = functionSql
   .replace("CREATE FUNCTION", "CREATE OR REPLACE FUNCTION")
