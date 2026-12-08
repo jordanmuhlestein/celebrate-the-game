@@ -53,11 +53,13 @@ export default function PledgeScoreboard({
         <div key={pulseNonce} className={pulseNonce > 0 && valid ? styles.pulse : styles.digits}>
           {digits.split("").map((digit, index) =>
             <svg aria-hidden="true" key={index} className={styles.digit} viewBox="0 0 60 100">
-              {segments.map(segment =>
-                <polygon key={segment.id}
-                  className={active[digit]?.includes(segment.id) || (digit === "-" && segment.id === "g")
-                    ? styles.on : styles.off}
-                  points={segment.points} />)}
+              {segments
+                .filter(segment => digit !== "-" || segment.id === "g")
+                .map(segment =>
+                  <polygon key={segment.id}
+                    className={active[digit]?.includes(segment.id) || digit === "-"
+                      ? styles.on : styles.off}
+                    points={segment.points} />)}
             </svg>
           )}
         </div>
