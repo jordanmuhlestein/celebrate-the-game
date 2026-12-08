@@ -1,47 +1,47 @@
-
+/* Quiet, traditional stadium scoreboard: supporting the pledge, not overwhelming it. */
 .section {
-  max-width: 610px;
-  margin: 36px auto 16px;
+  max-width: 560px;
+  margin: 30px auto 16px;
   text-align: center;
 }
 .frame {
   background: #234448;
   color: #f4f0e6;
-  border: 3px solid #a98036;
-  border-radius: 6px;
-  padding: clamp(17px, 4vw, 27px);
-  box-shadow: inset 0 0 0 5px #234448, inset 0 0 0 7px #b99758, 0 4px 0 #b0a58b;
+  border: 2px solid #a98036;
+  border-radius: 4px;
+  padding: clamp(14px, 2.8vw, 22px);
+  box-shadow: inset 0 0 0 3px #234448, inset 0 0 0 4px #b99758, 0 2px 0 #b0a58b;
 }
 .frameTop {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
   border-bottom: 1px solid #927a4b;
-  padding-bottom: 14px;
+  padding-bottom: 11px;
   font: 700 clamp(0.54rem, 1.5vw, 0.68rem)/1.45 Arial, sans-serif;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
 }
-.pennant { color: #e5c27c; font-size: 1.1rem; }
+.pennant { color: #e5c27c; font-size: 1rem; }
 .label {
   font: 700 clamp(0.85rem, 2.2vw, 1rem)/1.2 Arial, sans-serif;
   color: #f4f0e6;
-  letter-spacing: 0.18em;
-  margin: 18px 0 13px;
+  letter-spacing: 0.17em;
+  margin: 14px 0 10px;
 }
 .display {
   background: #112c31;
-  border: 2px solid #68837b;
+  border: 1px solid #68837b;
   border-radius: 2px;
-  padding: clamp(10px, 3vw, 18px);
-  box-shadow: inset 0 2px 11px #091f22;
+  padding: clamp(10px, 2.2vw, 13px);
+  box-shadow: inset 0 2px 9px #091f22;
 }
 .digits, .pulse {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: clamp(2px, 1vw, 8px);
-  max-width: 500px;
+  gap: clamp(2px, 1vw, 7px);
+  max-width: 470px;
   margin: auto;
   overflow: hidden;
 }
@@ -49,37 +49,39 @@
   display: block;
   flex: 1 1 0;
   min-width: 0;
-  max-width: 65px;
-  max-height: 105px;
-  filter: drop-shadow(0 0 2px #c8bb83);
+  max-width: 60px;
+  max-height: 98px;
 }
-.on { fill: #efe2b4; }
-.off { fill: #283d3e; }
-.pulse .digit { animation: scoreboardIllumination 950ms ease-out both; }
+.on {
+  fill: #efe2b4;
+  filter: drop-shadow(0 0 2px rgba(239,226,180,0.42));
+}
+.off { fill: #1a3437; }
+.pulse .on { animation: scoreboardIllumination 850ms ease-out both; }
 @keyframes scoreboardIllumination {
   0% { filter: drop-shadow(0 0 1px #f2e4ba); }
-  28% { filter: drop-shadow(0 0 9px #fbe6a0) brightness(1.18); }
-  100% { filter: drop-shadow(0 0 2px #c8bb83); }
+  30% { filter: drop-shadow(0 0 6px #fbe6a0) brightness(1.12); }
+  100% { filter: drop-shadow(0 0 2px rgba(239,226,180,0.42)); }
 }
 .frameBottom {
-  margin: 15px auto 2px;
+  margin: 12px auto 0;
   font: 700 clamp(0.6rem, 1.4vw, 0.73rem)/1.5 Arial, sans-serif;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.055em;
   color: #e0cea1;
 }
 .caption {
-  margin: 16px auto 0;
-  max-width: 540px;
+  margin: 14px auto 0;
+  max-width: 520px;
   color: #50635c;
   font-size: 0.82rem;
   line-height: 1.55;
 }
 @media (prefers-reduced-motion: reduce) {
-  .pulse .digit { animation: none; }
+  .pulse .on { animation: none; }
 }
 @media (max-width: 430px) {
-  .frame { padding: 14px; }
-  .frameTop { font-size: 0.53rem; }
-  .label { margin: 13px 0 10px; }
-  .frameBottom { letter-spacing: 0.035em; }
+  .frame { padding: 12px; }
+  .frameTop { font-size: 0.53rem; letter-spacing: 0.01em; }
+  .label { margin: 12px 0 9px; }
+  .frameBottom { letter-spacing: 0; font-size: 0.6rem; }
 }
