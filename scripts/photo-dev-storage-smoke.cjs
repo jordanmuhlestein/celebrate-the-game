@@ -158,7 +158,10 @@ async function runSyntheticDevStorageSmoke({
       }
       if(cleanupError) {
         // Prefer reporting any failed cleanup over reporting scan success.
-        throw new Error("Synthetic probe cleanup could not be verified.",{
+        throw new Error(
+          "Synthetic probe cleanup could not be verified. " +
+          "A generated test object may remain at " + QUARANTINE + "/" + uploadPath +
+          ". Inspect private development Storage and delete ONLY this synthetic path.",{
           cause:cleanupError,
         });
       }
