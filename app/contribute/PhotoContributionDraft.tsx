@@ -110,7 +110,7 @@ export default function PhotoContributionDraft() {
             <span>This photograph includes identifiable children. Additional review will be required.</span>
           </label>
           <div className={styles.photoDraftLicense}>
-            <strong>Editorial-use permission · {PHOTO_PERMISSION_VERSION}</strong>
+            <strong>Website and official social media permission · {PHOTO_PERMISSION_VERSION}</strong>
             <p>{PHOTO_PERMISSION_COPY.copyright}</p>
             <p>{PHOTO_PERMISSION_COPY.requiredWebsite}</p>
             <p>{PHOTO_PERMISSION_COPY.ownership}</p>
@@ -120,7 +120,7 @@ export default function PhotoContributionDraft() {
           <label className={styles.checkLabel}>
             <input type="checkbox" checked={photo.agrees}
               onChange={e => modify(photo.id, { agrees: e.target.checked })} />
-            <span>I agree to this editorial-only license for <strong>this photograph</strong>.
+            <span>I agree to this website and official social media license for <strong>this photograph</strong>.
               I understand my consent will be stored alongside this individual image.</span>
           </label>
           <button className={styles.photoDraftRemove} type="button"
