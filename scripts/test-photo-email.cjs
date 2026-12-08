@@ -135,3 +135,15 @@ test("verified session needs server-side database proof",async()=>{
   await assert.rejects(email.requireVerifiedPhotoEmailSession(withCookie),/expired/);
   await assert.rejects(email.requireVerifiedPhotoEmailSession(req()),/Verify your email/);
 });
+
+
+test("an already-verified photographer can withdraw when email sending is temporarily unavailable",async()=>{
+  reset();
+  const token=email.createPhotoEmailSecret().token;
+  state.session={email_digest:"d".repeat(64)};
+  delete process.env.CTG_EDITOR_RESEND_API_KEY;
+  delete process.env.CTG_EDITOR_EMAIL_FROM;
+  const withCookie={cookies:{get:()=>({value:token})}};
+  assert.equal(await email.requireVerifiedPhotoEmailSession(withCookie),"d".repeat(64));
+  assert.throws(()=>email.requirePhotoEmailConfig(withCookie),/not yet configured/);
+});
