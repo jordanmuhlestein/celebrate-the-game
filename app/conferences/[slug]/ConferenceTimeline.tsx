@@ -58,11 +58,12 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
   const scroller = useRef<HTMLDivElement>(null);
   const pointer = useRef<{x:number;left:number;dragged:boolean}|null>(null);
   const last = history.events.length-1;
+  const ended = new Set(["pcc", "swc", "big-eight"]).has(history.slug);
   const goTo = useCallback((next:number) => {
     const index=Math.max(0,Math.min(last,next));
     setActive(index);
     const el=scroller.current?.children.item(index) as HTMLElement|null;
-    el?.scrollIntoView({behavior:"smooth",inline:"start",block:"nearest"});
+    el?.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",inline:"start",block:"nearest"});
   },[last]);
   function onScroll() {
     const node=scroller.current;
@@ -81,7 +82,7 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
         <div>
           <p className={styles.eyebrow}>A living conference history</p>
           <h2 id="conference-timeline-heading">Through the Years</h2>
-          <p className={styles.lead}>{history.subtitle}. Follow the documented membership changes, from the beginning to today.</p>
+          <p className={styles.lead}>{history.subtitle}. {ended ? "Explore the milestones from the founding years through the final chapter." : "Explore the milestones that shaped this conference across generations."}</p>
         </div>
         <div className={styles.controls} aria-label="Timeline controls">
           <button type="button" onClick={()=>goTo(active-1)} disabled={active===0} aria-label="Previous membership change">←</button>
@@ -102,23 +103,34 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
         onPointerDown={(e)=>{
           if(e.pointerType!=="mouse" || (e.target as HTMLElement).closest("a,button,select,input"))return;
           pointer.current={x:e.clientX,left:e.currentTarget.scrollLeft,dragged:false};
+          e.currentTarget.setPointerCapture(e.pointerId);
+          e.currentTarget.style.userSelect="none";
         }}
         onPointerMove={e=>{
           if(!pointer.current)return;
           const diff=e.clientX-pointer.current.x;
           if(Math.abs(diff)>6)pointer.current.dragged=true;
-          if(pointer.current.dragged)e.currentTarget.scrollLeft=pointer.current.left-diff;
+          if(pointer.current.dragged){
+            if(e.cancelable)e.preventDefault();
+            e.currentTarget.scrollLeft=pointer.current.left-diff;
+          }
         }}
-        onPointerUp={()=>{pointer.current=null;}}
-        onPointerCancel={()=>{pointer.current=null;}}
+        onPointerUp={e=>{
+          pointer.current=null;
+          e.currentTarget.style.userSelect="";
+          if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);
+        }}
+        onPointerCancel={e=>{pointer.current=null;e.currentTarget.style.userSelect="";if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}
         aria-label={`${history.title} conference membership chronology. Swipe on touchscreens or use the navigation controls.`}>
         {history.events.map((event,index)=>{
           const roster=getHistorySnapshot(history,index);
           const incoming=new Set(event.added?.map(s=>s.id)??[]);
+          const closedThisYear=roster.length===0 && index>0;
+          const shownRoster=closedThisYear ? getHistorySnapshot(history,index-1) : roster;
           return <article className={styles.card} key={`${event.year}-${index}`} aria-label={`${event.year}: ${event.title}`}>
             <div className={styles.cardTop}>
               <div><span className={styles.era}>Membership snapshot</span><div className={styles.year}>{event.year}</div>{event.date&&<span className={styles.date}>{event.date}</span>}</div>
-              <span className={styles.memberCount}>{roster.length} {roster.length===1?"member":"members"}</span>
+              <span className={styles.memberCount}>{closedThisYear ? "Conference concluded" : `${roster.length} ${roster.length===1 ? "member" : "members"}`}</span>
             </div>
             <h3>{event.title}</h3>
             <p className={styles.note}>{event.note}</p>
@@ -126,8 +138,9 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
               {!!event.added?.length&&<p><strong>Joined:</strong> {event.added.map((s,i)=><span key={s.id}>{i>0?", ":""}<HistoricalSchoolLink id={s.id} name={s.name}/></span>)}</p>}
               {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}<HistoricalSchoolLink id={s.id} name={s.name}/>{s.to ? <> → <ConferenceDestinationLink slug={s.to}/></> : null}</span>)}</p>}
             </div> : null}
-            <div className={styles.rosterTitle}>Conference membership in {event.year}</div>
-            <div className={styles.schools}>{roster.map(member=><SchoolPill key={member.id} member={member} recent={incoming.has(member.id)}/>)}</div>
+            <div className={styles.rosterTitle}>{closedThisYear ? "Final members before the conference closed" : `Conference membership in ${event.year}`}</div>
+            {closedThisYear && <p className={styles.closureNote}>These schools belonged to the conference immediately before its final departure or dissolution. The links above follow their next chapters.</p>}
+            <div className={styles.schools}>{shownRoster.map(member=><SchoolPill key={member.id} member={member} recent={!closedThisYear && incoming.has(member.id)}/>)}</div>
             <div className={styles.source}>Historical source: <a href={event.source.url} target="_blank" rel="noopener noreferrer">{event.source.label} ↗</a></div>
           </article>;
         })}
