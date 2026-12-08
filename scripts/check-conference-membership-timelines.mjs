@@ -17,7 +17,7 @@ for (const st of ast.statements) {
   if (v && ts.isObjectLiteralExpression(v.initializer)) histories=v.initializer;
 }
 assert.ok(histories, "conferenceHistories must exist");
-const expectLast = {"big-ten":18,acc:18,sec:16,"big-12":16,"pac-12":9,"mountain-west":10,cusa:10,mac:12,aac:13,"sun-belt":14,pcc:0,swc:0};
+const expectLast = {"big-ten":18,acc:18,sec:16,"big-12":16,"pac-12":9,"mountain-west":10,cusa:10,mac:12,aac:13,"sun-belt":14,pcc:0,swc:0,wac:9,"big-east":11,"big-eight":0};
 let checked = 0, changeCount = 0;
 for (const item of histories.properties) {
   const slug=name(item), obj=item.initializer;
