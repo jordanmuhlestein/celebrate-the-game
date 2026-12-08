@@ -2,14 +2,40 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ConferenceTimeline from "../../[slug]/ConferenceTimeline";
 import SiaaMilestoneTimeline from "../SiaaMilestoneTimeline";
+import DixieMilestoneTimeline from "../DixieMilestoneTimeline";
+import { dixieHistories } from "@/lib/conferences/dixieMilestones";
 import { conferenceHistories } from "@/lib/conferences/membershipHistory";
 import styles from "../../[slug]/ConferencePilotPage.module.css";
 
-const historicalSlugs = new Set(["pcc","swc","wac","big-east","big-eight","southern-conference","missouri-valley","siaa"]);
+const historicalSlugs = new Set(["pcc","swc","wac","big-east","big-eight","southern-conference","missouri-valley","siaa","dixie-1930","dixie-1948"]);
 export function generateStaticParams() { return [...historicalSlugs].map(slug=>({slug})); }
 export default async function HistoricalConferencePage({ params }: {params: Promise<{slug:string}>}) {
   const {slug}=await params;
   if (!historicalSlugs.has(slug)) notFound();
+  if(slug==="dixie-1930" || slug==="dixie-1948"){
+    const history=dixieHistories[slug];
+    const other=slug==="dixie-1930" ? "dixie-1948" : "dixie-1930";
+    return <main className={styles.page}><div className={styles.shell}>
+      <Link href="/conferences/history" className={styles.back}>← Historical conference library</Link>
+      <header className={styles.hero}>
+        <p className={styles.kicker}>An athletic conference from the archives · {history.years}</p>
+        <h1>{history.title}</h1>
+        <p className={styles.intro}>{history.subtitle}.</p>
+        <p className={styles.membershipNote}>{history.foundingNote}</p>
+      </header>
+      <DixieMilestoneTimeline kind={slug}/>
+      <section className={styles.identity}>
+        <h2>Two separate stories under one historical name</h2>
+        <p>These were separately organized collegiate leagues. Sharing a name—and even some former member schools—does not establish one uninterrupted conference. The earlier organization emerged during the SIAA era; the later one began in 1948 with Florida State among its founders.</p>
+        <p>A third, separately founded organization took the name <a href="https://usasouth.net/sports/2023/4/28/information-conferencehistory.aspx" target="_blank" rel="noopener noreferrer">Dixie Intercollegiate Athletic Conference in 1963</a>. That organization continues today as the USA South Athletic Conference. It should not be confused with either of these earlier leagues.</p>
+        <p><Link href={`/conferences/history/${other}`}>Explore {dixieHistories[other].title} →</Link></p>
+        <p><Link href="/conferences/history/siaa">Explore the earlier SIAA history →</Link></p>
+        <p><Link href="/conferences/history/southern-conference">Explore the Southern Conference history →</Link> · <Link href="/conferences/history/dixie-1930">Explore the first Dixie Conference →</Link></p>
+        <p>The historical conference name is used to identify the actual organizations, not to imply approval of all historic regional imagery or language.</p>
+      </section>
+    </div></main>;
+  }
+
   if (slug === "siaa") return <main className={styles.page}><div className={styles.shell}>
     <Link href="/conferences/history" className={styles.back}>← Historical conference library</Link>
     <header className={styles.hero}>
