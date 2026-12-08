@@ -40,9 +40,16 @@ export async function handleProductionPledgeRequest(request: NextRequest): Promi
       status: 503, headers: { "Cache-Control": "private, no-store" },
     });
   }
+  const client = productionPledgeDb();
   return handleProductionPledgeHttp(request, {
     env: process.env,
-    db: productionPledgeDb(),
-    trustedClientId: trustedClientId ?? undefined,
+    db: {
+      rpc: async (name: string, args?: Record<string, unknown>) => {
+        // Supabase RPC builders are PromiseLike, not native Promises.
+        const { data, error } = await client.rpc(name, args ?? {});
+        return { data, error };
+      },
+    },
+    trustedClientId,
   });
 }
