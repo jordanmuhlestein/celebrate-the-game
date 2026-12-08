@@ -16,6 +16,10 @@ vm.runInNewContext(compiled, {
   Date,
   Object,
   RegExp,
+  require: (name) => {
+    if (name !== "./schoolColorPresentation") throw new Error("Unexpected dependency: " + name);
+    return { getSchoolColorPresentation: () => ({ profile: { first: { hex: null }, second: { hex: null } } }) };
+  },
 }, { filename: "schoolIdentity.compiled.cjs" });
 
 const { approvedSchoolLogos, getApprovedSchoolLogo } = exports;
