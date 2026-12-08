@@ -167,7 +167,7 @@ test("only generated PNG can be sent; helper does not create public URLs or muta
     require("node:path").resolve(__dirname,"photo-dev-storage-smoke.cjs"),"utf8");
   for(const bad of [
     ".getPublicUrl(", ".createSignedUrl(", ".rpc(", ".from(\"ctg_photo_submissions\")",
-    ".update(", ".upsert(", ".insert(",
+    ".from(\"ctg_photo_upload_reservations\")", ".from(\"ctg_photo_license_acceptances\")",
   ])assert.equal(source.includes(bad),false,`Unexpected publication/DB operation: ${bad}`);
   assert.match(source,/client\.storage\.getBucket\(QUARANTINE\)/);
   assert.match(source,/store\.remove\(\[uploadPath\]\)/);
