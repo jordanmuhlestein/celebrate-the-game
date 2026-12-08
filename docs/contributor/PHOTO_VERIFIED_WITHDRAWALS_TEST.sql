@@ -104,7 +104,7 @@ BEGIN
       RAISE EXCEPTION 'Unknown photo ID accepted'; END IF;
   END LOOP;
   IF NOT EXISTS(SELECT 1 FROM public.ctg_photo_withdrawal_rate_windows
-       WHERE email_digest=repeat('d',64) AND attempt_count=9)
+       WHERE email_digest=repeat('d',64) AND attempt_count=10)
   THEN RAISE EXCEPTION 'Invalid request attempts were not rate limited'; END IF;
   IF EXISTS(SELECT 1 FROM public.ctg_photo_founder_ready WHERE photo_id=v_photo)
   THEN RAISE EXCEPTION 'Withdrawn photo remained eligible'; END IF;
