@@ -26,7 +26,7 @@ test("pledge disclosures distinguish anonymous receipt records from a verified f
   assert.match(policy, /founder approved retaining a private HMAC receipt/i);
   assert.match(policy, /while the pledge remains counted/i);
   assert.match(policy, /Lost-cookie limitation accepted for disclosure/i);
-  assert.match(policy, /same browser's receipt status/i);
+  assert.match(policy, /same browser while its receipt survives/i);
   const statusRoute = read("app/api/pledge/status/route.ts");
   assert.match(statusRoute, /productionPledgeWritesEnabled\(\)/);
   assert.match(statusRoute, /status: 503/);
