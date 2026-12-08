@@ -353,8 +353,10 @@ test("production HTTP route wiring remains off until separate launch and proxy-v
   assert.match(gate, /CTG_PLEDGE_PROD_COUNT_ENABLED === "1"/);
   assert.match(gate, /CTG_PLEDGE_PROD_PROXY_VERIFIED === "1"/);
   assert.match(gate, /productionPledgeConfigured\(process\.env\)/);
-  assert.match(gate, /x-vercel-forwarded-for/);
-  assert.match(gate, /isIP\(source\)/);
+  assert.match(gate, /verifiedVercelClientIp\(request\.headers\)/);
+  const boundary = fs.readFileSync(path.resolve(__dirname, "../lib/pledge/proxy-boundary.mjs"), "utf8");
+  assert.match(boundary, /x-vercel-forwarded-for/);
+  assert.match(boundary, /isIP\(value\)/);
   assert.doesNotMatch(gate, /request\.headers\.get\("x-real-ip"\)/);
   assert.match(fixtureConfig, /"@\/lib\/pledge\/production-write": pledgeWriteStub/);
   assert.doesNotMatch(source, /createClient|service_role|sb_secret_|process\.env/);
