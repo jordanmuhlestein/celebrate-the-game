@@ -30,9 +30,9 @@ BEGIN
   );
   INSERT INTO public.ctg_photo_submissions (
     photo_id,object_path,original_filename,reported_mime_type,
-    reported_size_bytes,verified_sha256,screening_state
+    reported_size_bytes,screening_state
   ) VALUES (
-    v_id,v_path,'untrusted.jpg','image/jpeg',2400,repeat('f',64),'awaiting_scan'
+    v_id,v_path,'untrusted.jpg','image/jpeg',2400,'awaiting_scan'
   );
   INSERT INTO public.ctg_photo_license_acceptances (
     photo_id,license_version,license_text_snapshot,license_text_sha256,
