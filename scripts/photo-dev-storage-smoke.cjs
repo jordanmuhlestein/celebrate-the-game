@@ -146,7 +146,6 @@ async function runSyntheticDevStorageSmoke({
     scannerEngine:scannerHealth.engine,
     databaseVersion:scannerHealth.databaseVersion,
     cleanupVerified:true,
-    publicPhotoCountChanged:false,
   });
 }
 
