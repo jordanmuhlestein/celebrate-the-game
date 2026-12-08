@@ -128,4 +128,47 @@ const result=psql("select string_agg(school_slug,',' order by school_slug) from 
 assert.ok(groups.map(g=>g.slice().sort().join(",")).includes(result),
  "Racing favorite-team updates produced an inconsistent mixed result: "+result);
 console.log("PASS 7: simultaneous favorite-team replacements remain atomic");
+
+// Prove the separate cron plan refuses execution without authorization,
+// even on a disposable database. Then exercise ONLY its SQL deletion body.
+const retentionFile = "docs/pledge/PROPOSED-HOURLY-RATE-RETENTION.sql";
+const retention = readFileSync(retentionFile, "utf8");
+assert.match(retention, /BEGIN;\\s*DO \\$blocked\\$/);
+assert.match(psql(retentionFile, { expectFailure: true, fromFile: true }),
+  /REVIEW ONLY: pledge rate-window retention schedule has NOT been approved/);
+assert.equal(psql("select count(*) from pg_extension where extname='pg_cron'"), "0");
+const cleanupSql = retention.match(/\\$job\\$\\s*(DELETE FROM ctg_pledge\\.rate_windows[\\s\\S]*?;)\\s*\\$job\\$/)?.[1];
+assert.ok(cleanupSql, "Cron proposal must contain the narrow rate-window deletion statement");
+assert.doesNotMatch(cleanupSql, /affirmations|favorite_schools/);
+const oldBucket = hash(), recentBucket = hash();
+psql("insert into ctg_pledge.rate_windows(rate_hash,window_start,attempts) values " +
+  "('" + oldBucket + "', now() - interval '55 hours', 2), " +
+  "('" + recentBucket + "', now() - interval '2 hours', 4)");
+const pledgeCountBefore = psql("select count(*) from ctg_pledge.affirmations");
+const favoriteCountBefore = psql("select count(*) from ctg_pledge.favorite_schools");
+psql(cleanupSql);
+assert.equal(psql("select count(*) from ctg_pledge.rate_windows where rate_hash='" + oldBucket + "'"), "0");
+assert.equal(psql("select attempts from ctg_pledge.rate_windows where rate_hash='" + recentBucket + "'"), "4");
+assert.equal(psql("select count(*) from ctg_pledge.affirmations"), pledgeCountBefore);
+assert.equal(psql("select count(*) from ctg_pledge.favorite_schools"), favoriteCountBefore);
+console.log("PASS 8: guarded cron proposal stays uninstalled and its cleanup deletes only expired rate buckets");
+
+// Provisional *scenario test only*: explore a more welcoming per-network
+// ceiling without changing the guarded production proposal or its SQL file.
+const functionSql = staged.match(/CREATE FUNCTION public\\.ctg_pledge_record_prod\\([\\s\\S]*?\\n\\$body\\$;/)?.[0];
+assert.ok(functionSql && functionSql.includes("IF v_attempts > 10 THEN"));
+const candidateSql = functionSql
+  .replace("CREATE FUNCTION", "CREATE OR REPLACE FUNCTION")
+  .replace("IF v_attempts > 10 THEN", "IF v_attempts > 250 THEN");
+psql(candidateSql);
+const networkHash = hash();
+const scenarioJson = psql(
+  "WITH attempts AS MATERIALIZED (SELECT public.ctg_pledge_record_prod(" +
+  "md5(i::text) || md5(i::text || ':pledge'), '" + networkHash + "') AS result " +
+  "FROM generate_series(1,260) AS x(i)), " +
+  "statuses AS (SELECT result->>'status' AS status, count(*)::int AS n FROM attempts GROUP BY 1) " +
+  "SELECT jsonb_object_agg(status,n) FROM statuses");
+assert.deepEqual(JSON.parse(scenarioJson), { recorded: 250, rate_limited: 10 });
+assert.equal(psql("select public.ctg_pledge_count_prod()"), String(Number(pledgeCountBefore) + 250));
+console.log("PASS 9: disposable 250/hour scenario admits 250 separate receipts and caps the next 10");
 console.log("PASS: isolated disposable PostgreSQL staging, no Supabase projects contacted");
