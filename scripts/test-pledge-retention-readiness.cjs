@@ -34,6 +34,8 @@ test("pledge disclosures distinguish anonymous receipt records from a verified f
   const ui = read("app/pledge/PledgeExperience.tsx");
   assert.match(ui, /fetch\("\/api\/pledge\/status"/);
   assert.match(ui, /pledgeSubmitRef\.current/);
+  assert.match(ui, /navigator\.locks\.request\("ctg-pledge-submit"/);
+  assert.match(ui, /const check = await fetch\("\/api\/pledge\/status"/);
   assert.match(ui, /receiptState !== "ready"/);
   assert.match(ui, /Already counted in this browser/);
   assert.match(ui, /Try checking again/);
