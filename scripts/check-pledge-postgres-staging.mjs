@@ -71,17 +71,17 @@ assert.equal(psql("select count(*) from pg_namespace where nspname='ctg_pledge'"
 console.log("PASS 2: isolated PostgreSQL 17 installed the reviewed proposal");
 for (const role of ["anon","authenticated"]) {
   for (const sig of ["public.ctg_pledge_count_prod()",
-    "public.ctg_pledge_record_prod(text,text)","public.ctg_pledge_set_teams_prod(text,text[])"]) {
+    "public.ctg_pledge_record_prod(text,text)","public.ctg_pledge_set_teams_prod(text,text[])","public.ctg_pledge_set_name_prod(text,text)"]) {
     assert.equal(psql("select has_function_privilege('"+role+"','"+sig+"','EXECUTE')"),"f");
   }
   fails("set role "+role+"; select * from ctg_pledge.affirmations",/permission denied/);
   fails("set role "+role+"; select public.ctg_pledge_count_prod()",/permission denied/);
 }
 for(const sig of ["public.ctg_pledge_count_prod()",
-  "public.ctg_pledge_record_prod(text,text)","public.ctg_pledge_set_teams_prod(text,text[])"]) {
+  "public.ctg_pledge_record_prod(text,text)","public.ctg_pledge_set_teams_prod(text,text[])","public.ctg_pledge_set_name_prod(text,text)"]) {
   assert.equal(psql("select has_function_privilege('service_role','"+sig+"','EXECUTE')"),"t");
 }
-for(const table of ["affirmations","favorite_schools","rate_windows"]) {
+for(const table of ["affirmations","favorite_schools","signer_names","rate_windows"]) {
   assert.equal(psql("select c.relrowsecurity from pg_class c join pg_namespace n on n.oid=c.relnamespace where n.nspname='ctg_pledge' and c.relname='"+table+"'"),"t");
 }
 assert.equal(psql("set role service_role; select public.ctg_pledge_count_prod()"),"0");
@@ -98,6 +98,16 @@ psql('delete from public.schools where "SchoolSlug" = '+"'wake-forest'");
 fails(teamsSql(receipt,["wake-forest"]),/not in the current directory/);
 psql("insert into public.schools values ('wake-forest','Wake Forest')");
 console.log("PASS 4: canonical slugs, replacement, invalid and dynamic live membership");
+
+const nameSql = (r,n) => "select public.ctg_pledge_set_name_prod('" + r + "','" + n + "')";
+assert.deepEqual(queryJson(nameSql(receipt,"Example Volunteer")),{saved:true,has_name:true});
+assert.equal(psql("select display_name from ctg_pledge.signer_names where receipt_hash='" + receipt + "'"),"Example Volunteer");
+assert.deepEqual(queryJson(nameSql(receipt,"Another Volunteer")),{saved:true,has_name:true});
+fails(nameSql(receipt,"bad@example.com"),/Invalid optional name/);
+assert.deepEqual(queryJson(nameSql(receipt,"")),{saved:true,has_name:false});
+assert.equal(psql("select count(*) from ctg_pledge.signer_names"),"0");
+console.log("PASS: optional founder-only names can be privately added, replaced, removed and validated");
+
 const sameReceipt=hash(), sameRate=hash();
 const duplicate=await concurrent(Array.from({length:16},()=>recordSql(sameReceipt,sameRate)));
 assert.equal(duplicate.filter(x=>x.status==="recorded").length,1);
