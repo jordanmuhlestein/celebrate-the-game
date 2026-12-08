@@ -1,0 +1,41 @@
+.section{margin-top:28px;padding:clamp(22px,4vw,38px);border:1px solid #d9ded6;border-radius:18px;background:#fffefa;color:#263f42;overflow:hidden}
+.heading{display:flex;justify-content:space-between;align-items:end;gap:18px}
+.eyebrow{font-size:.73rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase;color:#78653e;margin:0 0 8px}
+.heading h2{font:700 clamp(1.75rem,3.2vw,2.6rem)/1.12 Georgia,"Times New Roman",serif;color:#234448;letter-spacing:-.03em;margin:0}
+.lead{max-width:740px;line-height:1.65;color:#536365;margin:12px 0 0}
+.controls{display:flex;gap:8px;flex-shrink:0}
+.controls button{width:43px;height:43px;border-radius:50%;border:1px solid #bdc9bf;background:#f3f0e5;color:#234448;font-size:1.35rem;cursor:pointer}
+.controls button:disabled{opacity:.35;cursor:not-allowed}
+.controls button:not(:disabled):hover{background:#e9e1cd}
+.nav{display:flex;align-items:center;gap:12px;margin:22px 0 14px;flex-wrap:wrap}
+.nav label{font-size:.82rem;font-weight:800;color:#425b5d}
+.nav select{min-width:min(100%,320px);max-width:100%;font:inherit;font-size:.88rem;padding:10px 12px;border:1px solid #bdc9bf;background:#fff;border-radius:8px;color:#263f42}
+.position{margin-left:auto;color:#536365;font-size:.83rem;font-variant-numeric:tabular-nums}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;padding:4px 2px 16px;touch-action:pan-x pan-y;cursor:grab}
+.rail:active{cursor:grabbing}
+.card{box-sizing:border-box;flex:0 0 100%;min-width:0;scroll-snap-align:start;border:1px solid #d9d8ce;border-top:5px solid #c69647;border-radius:14px;padding:clamp(18px,3vw,30px);background:#faf8f0}
+.cardTop{display:flex;justify-content:space-between;align-items:start;gap:15px}
+.era{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#78653e;font-weight:850}
+.year{font:700 clamp(2.5rem,6vw,4.1rem)/1 Georgia,"Times New Roman",serif;color:#234448;margin:6px 0}
+.date{font-size:.82rem;color:#536365}
+.memberCount{border:1px solid #d4d9ce;border-radius:999px;color:#475e5b;padding:6px 11px;white-space:nowrap;font-size:.77rem;font-weight:750}
+.card h3{font:700 clamp(1.25rem,2.4vw,1.7rem)/1.2 Georgia,"Times New Roman",serif;color:#234448;margin:20px 0 8px}
+.note{line-height:1.65;color:#526461;max-width:760px;margin:0}
+.changes{background:#eeeadd;border-left:3px solid #b18b45;padding:10px 14px;margin:19px 0;border-radius:0 8px 8px 0}
+.changes p{margin:5px 0;color:#3e5350;font-size:.88rem;line-height:1.5}
+.changes a,.source a{color:#205459;text-decoration:underline;text-decoration-color:#ba9d62;text-underline-offset:3px;font-weight:750}
+.rosterTitle{font-size:.77rem;font-weight:850;text-transform:uppercase;letter-spacing:.08em;color:#536365;margin:20px 0 12px}
+.schools{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}
+.schoolLink{text-decoration:none;min-width:0;color:inherit}
+.school{box-sizing:border-box;display:flex;align-items:center;flex-wrap:wrap;gap:5px;min-height:45px;position:relative;padding:8px 9px 8px 15px;border:1px solid #dce2d8;border-radius:8px;background:white;color:#253f41;font-size:.86rem;font-weight:750;line-height:1.25;overflow:hidden}
+.schoolStripe{position:absolute;inset:0 auto 0 0;width:5px;background:var(--school-ink)}
+.schoolLink[href]:hover .school,.schoolLink[href]:focus-visible .school{border-color:var(--school-ink);box-shadow:0 0 0 1px var(--school-ink)}
+.schoolNew{background:#f2f6ee;border-color:#aac5a9}
+.schoolRole{display:block;flex-basis:100%;font-size:.68rem;color:#66736d;font-weight:500}
+.newTag{font-size:.62rem;color:#325d36;border:1px solid #aac5a9;border-radius:5px;padding:1px 4px;margin-left:auto}
+.source{padding-top:20px;margin-top:20px;border-top:1px solid #dfdfd6;font-size:.82rem;color:#596b66}
+.progressRow{display:flex;align-items:center;gap:12px;margin-top:4px;color:#526461;font-size:.8rem;font-variant-numeric:tabular-nums;font-weight:750}
+.progressRow input{flex:1;min-width:0;accent-color:#245558;cursor:pointer}
+.footnote{font-size:.78rem;line-height:1.6;color:#62716e;margin:17px 0 0}
+@media(max-width:660px){.heading{align-items:start}.controls button{height:37px;width:37px}.nav label{flex-basis:100%}.nav select{flex:1;min-width:0}.schools{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:16px}.school{font-size:.79rem}}
+@media(max-width:390px){.schools{grid-template-columns:1fr}.position{display:none}}
