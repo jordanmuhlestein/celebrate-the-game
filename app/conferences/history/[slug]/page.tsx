@@ -23,7 +23,7 @@ export default async function HistoricalConferencePage({ params }: {params: Prom
     <ConferenceTimeline history={history}/>
     <section className={styles.identity}>
       <h2>Where the story continues</h2>
-      {slug === "wac" && <p><a href="https://uacsports.com/" target="_blank" rel="noopener noreferrer">Visit the United Athletic Conference, the WAC's successor identity →</a></p>}
+      {slug === "wac" && <p><a href="https://uacsports.com/" target="_blank" rel="noopener noreferrer">Visit the United Athletic Conference, the WAC&#39;s successor identity →</a></p>}
       {slug === "big-east" && <p><a href="https://www.bigeast.com/" target="_blank" rel="noopener noreferrer">Visit the modern Big East Conference →</a></p>}
       <p>Conference histories are not always straight lines. A school leaving one league might help create another, compete independently, or spend years in a different association. Follow any linked school in the timeline to discover the traditions it carries today.</p>
       <Link className={styles.back} href="/conferences">Explore today&#39;s conferences →</Link>
