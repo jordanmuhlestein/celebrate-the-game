@@ -164,6 +164,11 @@ BEGIN
  WHERE photo_id=p_photo_id AND session_digest=p_session_digest
   AND state='reserved' AND expires_at>now() FOR UPDATE;
  IF NOT FOUND THEN RETURN false; END IF;
+ -- A pause must also block accepting an already-signed, in-flight upload.
+ IF NOT EXISTS (
+   SELECT 1 FROM public.ctg_photo_launch_settings
+   WHERE id=1 AND paused=false
+ ) THEN RETURN false; END IF;
  IF r.declared_mime<>p_actual_mime OR r.declared_bytes<>p_actual_bytes THEN
    RETURN false;
  END IF;
