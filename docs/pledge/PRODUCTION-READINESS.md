@@ -99,3 +99,16 @@ The founder **superseded** the earlier optional-name concept. Neither names nor 
 The pledge page now stages a classic stadium-style **Pledges Taken** display below the commitment button, with heritage teal, brass trim, traditional segmented digits, a brief glow when the count rises and a no-animation reduced-motion experience. In read-only/production-disabled previews, no live count is fabricated. The future public total must come from a safe **read-only aggregate** endpoint, never a browser-accessible service credential.
 
 A gentle pledge invitation is staged in the standard navigation, an editorial homepage feature, and site footers outside the pledge pages. These links never gate access to schools, rivalries or stories. See [Invitation and Scoreboard UX](INVITATION-AND-NAME-UX.md). The protected editorial Pledge Insights PR #91 now includes **only anonymous aggregate statistics**, not a signers directory. Production remains blocked pending explicitly approved migration, verified infrastructure and release.
+
+
+## Staged read-only public count (December 7, 2026; NOT LIVE)
+
+The founder approved the final refined scoreboard proportions and authorized proceeding with secure count-service preparation, **not** enabling production writes or publishing the draft.
+
+- `app/api/pledge/count/route.ts` is a read-only GET returning only `{count}` from the server-authorized `ctg_pledge_count_prod` RPC. It never queries individual rows in the browser or exposes a Supabase credential. Errors and disabled configurations return 503 with no-store headers.
+- The distinct `CTG_PLEDGE_PROD_COUNT_ENABLED=1` switch is **off unless deliberately configured**. It also requires the existing strong production server-only credentials, verified Supabase URL, canonical origin and Vercel production execution. It does **not** require activating `CTG_PLEDGE_PROD_ENABLED` for writes. The existing production POST remains disabled; never use the count flag to authorize a write.
+- On disabled, fixture or errored reads, the scoreboard displays six dashes rather than an invented value. Development uses its existing development-only endpoint. Once the read switch is approved and enabled, browsers poll the public aggregate route approximately every 45 seconds.
+- **No count can be shown yet:** the guarded SQL is still unexecuted and the production table/RPC does not exist. Do not enable the count switch before approved staging tests and an authorized production migration, or the page will show an unavailable count.
+- Security launch checks: verify read-only verb behavior, browser cannot call the protected Supabase RPC directly, no secrets in client bundle, endpoint payload contains only count, cache and error behavior, canonical host under real Vercel TLS/proxy, and burst polling impacts. Confirm no simulated/canary records remain before opening to the public.
+- Keep PR #89 in draft until the separate audited production-recording service is implemented, independently reviewed, tested, and expressly approved for release.
+
