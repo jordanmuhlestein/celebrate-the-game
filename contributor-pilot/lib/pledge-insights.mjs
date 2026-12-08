@@ -10,7 +10,7 @@ const utcDate = date => new Date(date).toISOString().slice(0, 10);
 const safeRows = list => Array.isArray(list) ? list : [];
 const validDate = date => typeof date === "string" && Number.isFinite(Date.parse(date));
 
-export function buildPledgeInsights({ pledges = [], favoriteSchools = [], names = [], asOf } = {}) {
+export function buildPledgeInsights({ pledges = [], favoriteSchools = [], asOf } = {}) {
   const now = new Date(asOf ?? Date.now());
   if (!Number.isFinite(now.getTime())) throw new Error("Invalid report timestamp");
   // UTC calendar-day boundaries are shared by the graphic and CSV export.
@@ -49,20 +49,6 @@ export function buildPledgeInsights({ pledges = [], favoriteSchools = [], names 
     .sort((a,b) => b.count - a.count || a.slug.localeCompare(b.slug))
     .slice(0,12);
 
-  // Crucially, joined favorites are NOT returned alongside private names.
-  // The hash joins are never carried into the client-facing projection.
-  const named = new Map();
-  for (const item of safeRows(names)) {
-    const record = valid.get(item?.receipt_hash);
-    if (!record || typeof item.display_name !== "string") continue;
-    const clean = item.display_name.trim();
-    if (!clean || [...clean].length > 80 || /[\p{Cc}\p{Cf}<>]/u.test(clean)) continue;
-    named.set(item.receipt_hash, { name: clean, pledgedAt: new Date(record.ms).toISOString() });
-  }
-  const namedParticipants = [...named.values()]
-    .sort((a,b) => b.pledgedAt.localeCompare(a.pledgedAt) || a.name.localeCompare(b.name))
-    .slice(0,100);
-
   return {
     asOf: now.toISOString(),
     timezone: "UTC",
@@ -71,14 +57,12 @@ export function buildPledgeInsights({ pledges = [], favoriteSchools = [], names 
     last30Days: last(30),
     representedSchools: teamCounts.size,
     pledgesWithFavoriteSchools: pledgesWithTeams.size,
-    privateNamesCount: named.size,
     daily,
     topSchools,
-    namedParticipants,
   };
 }
 
-/** Aggregated export only. Excludes names, receipts, raw identities and IPs. */
+/** Aggregate-only export, excluding all individual receipts, identifiers and IPs. */
 export function exportPledgeInsightsCsv(report) {
   const lines = [
     ["type","label","count"],
