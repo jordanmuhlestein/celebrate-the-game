@@ -16,7 +16,7 @@ export type ConferenceHistory = {
   slug: string; title: string; subtitle: string; foundingNote?: string;
   events: HistoryEvent[];
 };
-const archivedInstitutionUrls: Record<string,string> = {
+export const archivedInstitutionUrls: Record<string,string> = {
   "chicago": "https://athletics.uchicago.edu/",
   "sewanee": "https://sewaneetigers.com/",
   "jacksonville": "https://judolphins.com/",
