@@ -27,12 +27,14 @@ services:
     depends_on:
       clamd:
         condition: service_healthy
-    command: ["node", "/probe/probe-clamav-socket.mjs"]
+    command: ["sh", "-ec", "node /probe/probe-clamav-socket.mjs && node /probe/probe-ctg-photo-adapters.cjs"]
     environment:
       CTG_CLAMD_SOCKET: /clamav/clamd.sock
     volumes:
       - clamd_socket:/clamav:ro
       - ../../scripts/probe-clamav-socket.mjs:/probe/probe-clamav-socket.mjs:ro
+      - ../../scripts/probe-ctg-photo-adapters.cjs:/probe/probe-ctg-photo-adapters.cjs:ro
+      - ./.generated:/probe/compiled:ro
     read_only: true
     tmpfs:
       - /tmp:rw,noexec,nosuid,size=16m
