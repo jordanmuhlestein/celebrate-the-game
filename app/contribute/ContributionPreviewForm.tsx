@@ -197,7 +197,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
       <footer className={styles.formFooter}>
         <p>We&apos;ll thoughtfully review contributions for accuracy, kindness, and the right to share them. We may edit for clarity; we cannot guarantee publication.</p>
         {error && <p className={styles.submissionError} role="alert">{error}</p>}
-        <button className={styles.submitPreview} type="submit" disabled={!intakeEnabled || kind === "photo" || busy || !agrees}
+        <button className={styles.submitPreview} type="submit" disabled={!intakeEnabled || busy || !agrees}
           title={!intakeEnabled ? "Contributions are currently unavailable." : undefined}>
           {intakeEnabled ? busy ? "Sending privately…" : "Send to the private review queue" : "Submissions are currently paused"}
           <span aria-hidden="true">↗</span>
