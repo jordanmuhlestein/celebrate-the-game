@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - 'app/pledge/**'
+      - 'app/api/pledge/count/**'
+      - 'lib/pledge/production-count.ts'
+      - 'lib/pledge/production-policy.mjs'
+      - 'scripts/check-pledge-count-gate.mjs'
       - 'app/globals.css'
       - 'app/page.tsx'
       - 'app/WelcomeHome.module.css'
@@ -37,6 +41,8 @@ jobs:
           cache: npm
       - name: Install locked dependencies
         run: npm ci
+      - name: Check public aggregate service stays gated and read-only
+        run: node --test scripts/check-pledge-count-gate.mjs
       - name: Build with read-only fixtures, never Supabase credentials
         run: |
           npm run build
