@@ -6,7 +6,7 @@ import type { CSSProperties } from "react";
 import { siaaMilestones, type SiaaSchool } from "@/lib/conferences/siaaMilestones";
 import { archivedInstitutionUrls } from "@/lib/conferences/membershipHistory";
 import { historySchoolColors } from "@/lib/conferences/historySchoolColors";
-import styles from "../../[slug]/ConferenceTimeline.module.css";
+import styles from "../[slug]/ConferenceTimeline.module.css";
 
 function RelatedSchool({ school }: {school:SiaaSchool}) {
   const profile=historySchoolColors[school.id];
