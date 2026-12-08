@@ -1,0 +1,47 @@
+# Celebrate The Game — Founder photograph queue handoff
+**December 8, 2026 | Draft PR #93 | NOT DEPLOYED | No photographs published**
+
+## Editor experience
+
+The original protected founder dashboard at `editor.celebratethegame.org/admin` now includes `PhotoSettings` and `PhotoReview` alongside the text correction/story queue.
+
+- **PhotoSettings**: Controlled (B) three photos/rolling 7 days or Open (A), emergency pause; writes founder-only and audited. Unpause remains locked until separate operational readiness approval.
+- **PhotoReview**: Only independently cleared, privately sanitized images; status views Awaiting review / Needs follow-up / Approved for private library / Declined / All. Shows school, caption, proposed credit, photographer identity (private), rights version, people/child disclosures. Notes and decisions: `approve_library`, `needs_follow_up`, `decline`.
+- **Approving for library DOES NOT publish** or make a public website/social image. No other publication action is exposed.
+- Preview is fetched by browser JavaScript with the verified founder JWT in an Authorization header, not as a link or query string. The server rechecks clearance and rights withdrawal before and after downloading only from `ctg-fan-photo-safe-previews`. It returns a private, no-store WebP; the client creates a short-lived Blob URL that is revoked when the review changes.
+- The editor's existing Google account allowlist and same-origin checks are reused. No second dashboard, no photo-specific Google accounts, no public storage URLs.
+
+## Separate, AI-independent safety-clearance model
+
+In the dedicated contributor development Supabase project `wkgyajmdxygnbfwxdgrz`, `contributor-pilot/docs/photo-founder-private-review-dev.sql` installs:
+
+1. `ctg_photo_founder_clearances`: dedicated trusted-service-only evidence for verified original digest, malware scan, metadata-stripped safe derivative, **independently reviewed lawful-content preclearance**, and safety procedure versions/receipt references. These columns are NOT proof by themselves; a properly qualified private worker must generate them. No public or founder route can insert clearance records.
+2. `ctg_photo_editorial_decisions`: append-only decisions with founder UUID, action, optional notes and timestamp. Only service role can insert; views read latest decision without overwriting history.
+3. `ctg_photo_founder_ready`: `security_invoker`, restricted service-role view joining signed/uploaded-and-verified photo reservations, matching v3 licenses and copyright permissions, verified photograph safety state, corresponding clearance, safe private Storage object, and absence of rights withdrawal. **Until the external safety workflow is approved and produces real evidence, this view returns no photographs.**
+4. `ctg_photo_editorial_decide`: service-only RPC that locks a photo, rechecks its clearance and rights, and appends a private decision. No publication tables or URLs are changed.
+
+Identifiable **children are held out** of the founder-visible photo review until a separate age/privacy policy is approved. This is an extra temporary launch safeguard, not a permanent change to CTG's intended full-sports photo scope.
+
+## Security and integration details
+
+- Server routes: `GET/POST /api/editor/photo-review` and `GET /api/editor/photo-review/[photoId]/preview`.
+- `CTG_EDITOR_PHOTO_REVIEW_ENABLED=1` is required even to access cleared-photo review. **It has NOT been enabled.** Founder auth remains mandatory.
+- Neither API can expose a quarantine image or consent record to the public. Return metadata does not include derivative path, email/session digests, IP digests, or storage keys.
+- Server image proxy refuses paths that don't match `safe/<photoUUID>/<sanitized-name>.webp` and refuses incorrect/oversized WebP.
+- Security regression in `contributor-pilot/scripts/test-photo-review-founder-auth.cjs` uses offline mocked clients and verifies 401/403/404/409/503, decision input restrictions, no signed link exposure, safe bucket-only access and no-store response.
+- Database rollback-only regression `contributor-pilot/docs/photo-founder-review-test.sql` verifies that valid-looking submitted image/license metadata without separate safety evidence never enters the queue, and public roles cannot select review records or invoke decisions.
+- CI includes the private-photo review test in `.github/workflows/validate-contributor-pilot.yml`. The isolated pilot build, typecheck, lint, existing text contributor tests and main app isolation passed at https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/48100692978 .
+
+## Critical remaining blockers — not a go-live package
+
+- **No operational image scanning worker is deployed.** Previous PR #74's scanner expects unavailable specialized/AI checks and must not be bypassed with synthetic 'passed' values.
+- **No real source for the independent safety-clearance records exists yet.** Establish an appropriately reviewed, lawful process for child-safety response and isolated malware/image sanitization. Review legal reporting and retention obligations with qualified counsel before accepting public photos.
+- The existing preclearance process in PR #74 uses an outdated AI evidence schema. The new manual-first clearance requirements must have a verified generation and promotion workflow before any founder preview is enabled. Do not simply set `screening_state='safe_for_review'`.
+- Photo storage's old worker adapter originally required a legacy submission ID even for new direct uploads. PR #74 was updated to check new private stored reservations and SHA-256. That code still needs operational integration tests with actual scanner.
+- Real secure staging integration (verified email -> signed private upload -> ClamAV/qualified preclearance -> sanitized WebP -> safety clearance -> founder-only review -> private library) has **not run**.
+- Need abandoned/quarantined-object cleanup and incident-preservation rules, contributor contact/withdrawal flow, and a method for using founder-approved photos on the public site or official social accounts only when specifically chosen.
+- No production deployment, no changes to production flags, no public photo intake, no purchase of services and no publishing authorized. Obtain final founder approval and legal/security checks before changing any launch switches.
+
+## Test status as of writing
+
+Both draft PRs remain unmerged; this feature is in development. The founder-review SQL lives in this branch; the staged verified-email, private upload, worker and v3-license code lives in draft PR #74. The development database stays Controlled (B), paused, with zero real photo receipts.
