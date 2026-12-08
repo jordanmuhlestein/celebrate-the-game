@@ -55,6 +55,7 @@ function blocked(response, label) {
 const countPath = "/rpc/ctg_pledge_count_prod";
 const recordPath = "/rpc/ctg_pledge_record_prod";
 const teamsPath = "/rpc/ctg_pledge_set_teams_prod";
+const withdrawPath = "/rpc/ctg_pledge_withdraw_prod";
 const receipt = randomHash(), rate = randomHash();
 
 // Direct user roles must never be able to invoke SECURITY DEFINER pledge functions.
@@ -66,6 +67,9 @@ for (const [label, bearer] of [["anonymous", null], ["authenticated", signedIn]]
   blocked(await http(teamsPath,bearer,{
     p_receipt_hash: receipt,p_slugs:["duke"],
   }), label + " team selection");
+  blocked(await http(withdrawPath,bearer,{
+    p_receipt_hash: receipt,
+  }), label + " withdrawal");
   blocked(await http("/affirmations",bearer,undefined,"GET"),label + " private table");
 }
 console.log("PASS: anonymous/authenticated attempts blocked for privileged RPCs and private tables");
@@ -114,8 +118,20 @@ assert.equal(Number(replace.body.teams),1);
 console.log("PASS: live-school membership enforced in PostgREST favorite-team RPC");
 
 blocked(await http("/affirmations",service,undefined,"GET"),"direct service-role private-table access");
+const confirmedCount = await http(countPath,service,{});
+assert.equal(confirmedCount.status,200);
+assert.equal(Number(confirmedCount.body),before+1);
+const withdrawn = await http(withdrawPath,service,{ p_receipt_hash: receipt });
+assert.equal(withdrawn.status,200);
+assert.equal(withdrawn.body?.withdrawn,true);
+assert.equal(Number(withdrawn.body.count),before);
+const repeatWithdraw = await http(withdrawPath,service,{ p_receipt_hash: receipt });
+assert.equal(repeatWithdraw.status,200);
+assert.equal(repeatWithdraw.body?.withdrawn,false);
+assert.equal(Number(repeatWithdraw.body.count),before);
 const finalCount = await http(countPath,service,{});
 assert.equal(finalCount.status,200);
-assert.equal(Number(finalCount.body),before+1);
+assert.equal(Number(finalCount.body),before);
+console.log("PASS: server-only withdrawal idempotently decrements aggregate and removes optional teams");
 console.log("PASS: aggregate count accessible only through authorized RPC; private schema unexposed");
 console.log("PASS: isolated PostgREST HTTP-role suite (no CTG Supabase API or project credentials)");
