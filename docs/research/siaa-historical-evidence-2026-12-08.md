@@ -17,11 +17,11 @@
 | 1895 | The association expands rapidly, and the SEC retrospective identifies nineteen schools | Saylor's next-year count differs; do not present nineteen as a unanimous primary-source consensus |
 | 1896 | Vanderbilt hosts the first conference track championship May 15 | Source: SEC retrospective |
 | 1915 | A freshman eligibility dispute produces a separate association/grouping among major members | This grouping did **not** immediately cancel SIAA affiliation |
-| 1920–21 | Organizing meetings culminate in the new Southern Conference, formally chartered Feb. 25, 1921 | SEC reports major reorganization in December 1920; SoCon cites Feb. 1921 charter; distinguish meetings |
+| 1920–21 | **Fourteen of the SIAA\u0027s thirty members** form the Southern Conference on February 25, 1921 | Confirmed by SoCon institutional history; distinguish organizational meetings, formal founding, and competition |
 | 1922 | Six named SIAA schools enter SoCon; most dual SIAA links cease only after the 1922 season | Some overlapping affiliation continued temporarily |
 | 1923 | SIAA continues as a league of smaller institutions | Only samples of documented schools, **not a definitive annual roster** |
 | 1925–26 | Louisiana Tech and Southwestern Louisiana gain admission; Western Kentucky follows | Saylor dates university admissions/entry; sport competition years can vary |
-| 1932 | Nine named schools establish Dixie Conference | Not all resign from SIAA; never treat event as nine automatic roster deletions |
+| 1930–32 | Nine named schools appear in the early Dixie Conference grouping | Samford dates the league to 1930; Saylor describes a 1932 formation-era set; do not infer one indisputable founding date or nine automatic SIAA withdrawals |
 | 1936 | Citadel and Furman join the Southern Conference; Emory & Henry enters SIAA | Saylor's retrospective |
 | c. 1942 | The wartime association ceases operation and is not reconstituted afterward | No complete, indisputable final membership roll has been recovered |
 
