@@ -85,6 +85,12 @@ BEGIN
   DELETE FROM ctg_pledge.rate_windows
   WHERE window_start < now() - interval '48 hours';
 
+  -- Lock a receipt before testing existence or charging a rate-window attempt.
+  -- Without this lock, concurrent requests can all observe an absent receipt,
+  -- waste rate-window attempts, and report an existing pledge as rate-limited.
+  -- Use the same lock ordering (receipt, then rate) for every new record.
+  PERFORM pg_advisory_xact_lock(hashtextextended(p_receipt_hash, 0));
+
   IF EXISTS (
     SELECT 1 FROM ctg_pledge.affirmations WHERE receipt_hash = p_receipt_hash
   ) THEN
