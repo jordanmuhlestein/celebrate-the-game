@@ -161,6 +161,9 @@ const experiences = ["sample-campus-walk", "sample-game-day"].map((slug, index) 
   icon_emoji: "🎟️",
   short_description: "An example experience for the isolated preview.",
   full_description: "Sample content for checking the experience detail layout.",
+  // Synthetic fixture only: exercise the source disclosure without claiming a historical citation.
+  source_url: index === 0 ? "https://example.com/" : null,
+  source_name: index === 0 ? "Synthetic preview link (not a research citation)" : null,
   why_it_matters: "This fixture shows how an experience description appears on the site.",
   best_time_to_experience: "Before the game",
   visitor_tip: "Allow time to explore the campus.",

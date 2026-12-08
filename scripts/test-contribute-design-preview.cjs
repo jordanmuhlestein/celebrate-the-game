@@ -9,12 +9,14 @@ test("first-party contributor page disables intake without production gates", ()
   const page = read("app/contribute/page.tsx");
   const form = read("app/contribute/ContributionPreviewForm.tsx");
   assert.match(page, /robots:\s*\{\s*index:\s*true/);
-  assert.match(page, /Contributions are temporarily unavailable/);
+  assert.match(page, /Story and correction submissions are temporarily unavailable/);
   assert.match(page, /Nothing you enter will be sent or saved/);
   assert.match(page, /intakeEnabled = false/);
   assert.match(page, /requireIntakeConfiguration\(\)/);
   assert.match(form, /event\.preventDefault\(\)/);
-  assert.match(form, /disabled=\{!intakeEnabled \|\| kind === "photo"/);
+  assert.match(form, /if \(!intakeEnabled \|\| kind === "photo" \|\| busy\) return;/);
+  assert.match(form, /kind === "photo" \? \(\s*<section className=\{styles\.photoNotice\}/);
+  assert.match(form, /disabled=\{!intakeEnabled \|\| busy \|\| !agrees\}/);
   assert.match(form, /No submission, upload, storage, or email is connected/);
   assert.match(form, /fetch\("\/api\/contribute"/);
   assert.doesNotMatch(page, /createClient|fetch\(/);
@@ -30,7 +32,7 @@ test("form offers stories, corrections, and gated photographs with optional acco
   assert.match(form, /key=\{"school-" \+ school\}/);
   assert.match(form, /name="article_url"/);
   assert.match(form, /need an account to share/);
-  assert.match(form, /Photo contributions will open in a later phase/);
+  assert.match(form, /Photograph submissions are not open yet/);
   assert.doesNotMatch(form, /type="file"/);
   assert.match(form, /mission_attested: agrees/);
 });

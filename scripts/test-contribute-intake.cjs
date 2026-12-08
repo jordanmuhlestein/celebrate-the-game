@@ -116,7 +116,7 @@ test("no photo upload or server secret leaks to the front end", () => {
   assert.doesNotMatch(form, /type="file"/);
   assert.match(form, /name="website_url"/);
   assert.match(form, /mission_attested: agrees/);
-  assert.match(form, /disabled=\{!intakeEnabled \|\| kind === "photo"/);
+  assert.match(form, /if \(!intakeEnabled \|\| kind === "photo" \|\| busy\) return;/);
   assert.match(api, /requireIntakeConfiguration\(\)/);
 });
 test("school and article CTAs use first-party links but stay gated on live production", () => {

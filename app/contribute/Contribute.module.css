@@ -111,7 +111,19 @@
 
 .privacyNote{font-size:.84rem;line-height:1.65;color:#536356;background:#f7f5ef;border:1px solid #e5dfce;border-radius:8px;padding:13px 16px;margin:22px 0 0}
 
+/* Explicit photo-program status: no inactive text-submission fields or gray CTA. */
+.photoNotice{margin:0 24px 24px;padding:25px 27px;border-style:solid;border-color:#dfca99;background:#fcf8ed}
+.photoNotice h3{font:normal 1.52rem/1.27 Georgia,'Times New Roman',serif;letter-spacing:-.02em;color:#234448;margin:0 0 12px}
+.photoNotice strong{display:inline;color:#234448;margin:0}
+.photoActions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.photoActions button{font:700 .89rem/1.35 Arial,Helvetica,sans-serif;color:#fff;background:#234448;border:1px solid #234448;border-radius:7px;padding:12px 16px;cursor:pointer}
+.photoActions button+button{color:#234448;background:transparent}
+.photoActions button:hover{background:#316064;color:#fff;border-color:#316064}
+.photoActions button:focus-visible{outline:3px solid #d5a14a;outline-offset:3px}
+@media(max-width:650px){.photoNotice{margin:0 16px 16px;padding:20px 18px}.photoActions{flex-direction:column}.photoActions button{width:100%}}
 
+
+/* Private photo staging styles. Default photo UI remains disabled. */
 /* Per-photograph license preview. File selection remains entirely local and never submits. */
 .photoDraft{display:grid;gap:15px;margin-top:18px}
 .photoDraftIntro{background:#f6f1e7;border:1px solid #d9c99f;border-radius:7px;padding:16px;line-height:1.6}

@@ -27,7 +27,10 @@
 .sectionHeading h2 { margin: 0; }
 .sectionHeading > a { margin-bottom: 5px; }
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 22px 0 0; padding: 0; list-style: none; }
-.member { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-width: 0; padding: 16px; border: 1px solid #e1e5dc; border-radius: 11px; background: #fff; }
+.member { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-width: 0; position: relative; overflow: hidden; padding: 16px 16px 22px 29px; border: 1px solid #dce2d8; border-radius: 11px; background: var(--school-wash, #fffefa); box-shadow: inset 0 -6px 0 var(--school-accent, #c69647); transition: border-color .16s ease, box-shadow .16s ease; }
+.memberWithLogo { padding-left: 80px; min-height: 76px; }
+.member:hover, .member:focus-within { border-color: var(--school-ink, #28545a); box-shadow: 0 0 0 1px var(--school-ink, #28545a), inset 0 -6px 0 var(--school-accent, #c69647); }
+.member h3 a:focus-visible { outline: 2px solid #245558; outline-offset: 3px; }
 .member h3 { margin: 0; color: #234448; font: 700 1.05rem/1.25 Georgia, "Times New Roman", serif; }
 .member h3 a { color: inherit; text-decoration-color: transparent; text-underline-offset: 3px; }
 .member h3 a:hover { text-decoration-color: #c69647; }
@@ -49,3 +52,5 @@
 @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .member { align-items: flex-start; flex-direction: column; } .memberType { align-self: flex-start; } }
 @media (max-width: 850px) { .storyGrid { grid-template-columns: 1fr; } .storyCard { min-height: 0; } }
 @media (max-width: 480px) { .shell { width: min(100% - 24px, 1180px); } .hero { border-radius: 15px; } .swatches div { flex: 1 1 140px; min-height: 82px; } }
+
+@media (prefers-reduced-motion: reduce) { .member { transition: none; } }

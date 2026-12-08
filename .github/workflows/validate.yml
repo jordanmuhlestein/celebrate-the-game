@@ -47,6 +47,9 @@ jobs:
       - name: Run all regression tests
         run: node --test scripts/test-*.cjs
 
+      - name: Validate conference membership timelines
+        run: npm run test:conference-timelines
+
   fixture-preview:
     name: Fixture preview isolation
     runs-on: ubuntu-latest
@@ -65,6 +68,7 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: node scripts/check-fixture-build.mjs
+      - run: node scripts/check-pledge-fixture-http.mjs
 
 # Production builds remain with the existing Vercel integration, where
 # Supabase environment variables are already configured securely.

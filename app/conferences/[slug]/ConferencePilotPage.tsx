@@ -4,11 +4,18 @@ import { readableTextOn } from "@/lib/schoolCardTheme";
 import type { ConferencePilot, ConferenceInstitution } from "@/lib/conferences/pilotMemberships";
 import { conferenceArticleDirectory } from "@/lib/conferences/conferenceArticlePilot";
 import styles from "./ConferencePilotPage.module.css";
+import ConferenceTimeline from "./ConferenceTimeline";
+import { getHistoryForConference } from "@/lib/conferences/membershipHistory";
+import { getConferenceSchoolAppearance, schoolIdFromConferenceHref } from "@/lib/conferences/conferenceSchoolVisuals";
+import SchoolColorAccent from "@/components/conferences/SchoolColorAccent";
 
 function InstitutionCard({ institution }: { institution: ConferenceInstitution }) {
   const isExternal = institution.href.startsWith("http");
+  const schoolId = schoolIdFromConferenceHref(institution.href);
+  const appearance = getConferenceSchoolAppearance(schoolId);
   return (
-    <li className={styles.member}>
+    <li className={`${styles.member} ${appearance.hasApprovedLogo ? styles.memberWithLogo : ""}`} style={appearance.style}>
+      <SchoolColorAccent schoolId={schoolId}/>
       <div>
         <h3>{isExternal ? <a href={institution.href} target="_blank" rel="noopener noreferrer">{institution.name}</a> : <Link href={institution.href}>{institution.name}</Link>}</h3>
         <p>{institution.scope}</p>
@@ -19,6 +26,17 @@ function InstitutionCard({ institution }: { institution: ConferenceInstitution }
 }
 
 export default function ConferencePilotPage({ conference }: { conference: ConferencePilot }) {
+  const history = getHistoryForConference(conference.slug);
+  const relatedHistory: Record<string, {slug:string;name:string}[]> = {
+    "pac-12": [{slug:"pcc",name:"Pacific Coast Conference"},{slug:"wac",name:"Western Athletic Conference"}],
+    "big-12": [{slug:"big-eight",name:"Big Six / Big Seven / Big Eight"},{slug:"missouri-valley",name:"Missouri Valley Conference"},{slug:"swc",name:"Southwest Conference"}],
+    sec: [{slug:"siaa",name:"Southern Intercollegiate Athletic Association"},{slug:"southern-conference",name:"Southern Conference"},{slug:"swc",name:"Southwest Conference"}],
+    acc: [{slug:"siaa",name:"Southern Intercollegiate Athletic Association"},{slug:"southern-conference",name:"Southern Conference"},{slug:"big-east",name:"Big East Conference"}],
+    aac: [{slug:"big-east",name:"Big East Conference"}],
+    "mountain-west": [{slug:"wac",name:"Western Athletic Conference"}],
+    cusa: [{slug:"wac",name:"Western Athletic Conference"}]
+  };
+  const related = relatedHistory[conference.slug] ?? [];
   const primaryColor = conference.colors?.primary ?? "#234448";
   const secondaryColor = conference.colors?.secondary ?? "#C69647";
   const footballOnlyCount = conference.affiliates.filter((institution) => institution.kind === "football-only").length;
@@ -80,6 +98,16 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
             </div>
           )}
         </section>
+
+        {history && <ConferenceTimeline history={history} />}
+        {related.length > 0 && (
+          <p style={{margin:"18px 0 12px",color:"#426063",lineHeight:1.8}}>
+            Explore related conference histories:{" "}
+            {related.map((entry,index)=>(
+              <span key={entry.slug}>{index>0 ? " · " : ""}<Link href={`/conferences/history/${entry.slug}`}>{entry.name} →</Link></span>
+            ))}
+          </p>
+        )}
 
         <section className={styles.editorial} aria-labelledby="stories-heading">
           <p className={styles.kicker}>{conference.isCategory ? "Separate football journeys" : "The stories behind the league"}</p>

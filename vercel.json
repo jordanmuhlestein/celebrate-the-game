@@ -2,6 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "git": {
     "deploymentEnabled": {
+      "main": true,
+      "**": false,
       "feature/ctg-four-school-color-previews-2026-11-30": false,
       "feature/ctg-sec-colors-publication-2026-12-01": false,
       "work/ctg-experiences-photo-pilot-2026-12-01": false,
@@ -18,7 +20,7 @@
       "fix/ctg-published-rivalries-audit-2026-12-01": false,
       "feature/ctg-rivalries-all-138-integration-2026-12-01": false,
       "research/ctg-rivalries-full-articles-12-2026-12-02": false,
-      "work/ctg-color-138-release-2026-12-02": true,
+      "work/ctg-color-138-release-2026-12-02": false,
       "feature/ctg-rivalries-curated40-2026-12-03": false,
       "feature/ctg-rivalries-card-polish-names-2026-12-03": false,
       "feature/ctg-favicon-bold-2026-12-03": false,
@@ -36,5 +38,11 @@
       "research/ctg-conference-storytelling-wave3-2026-12-04": false,
       "research/ctg-fbs-independents-storytelling-2026-12-04": false
     }
-  }
+  },
+  "crons": [
+    {
+      "path": "/api/cron/editor-digest",
+      "schedule": "0 16 * * 5"
+    }
+  ]
 }

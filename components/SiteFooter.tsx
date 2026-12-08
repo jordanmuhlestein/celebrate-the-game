@@ -11,6 +11,15 @@ export default function SiteFooter() {
 
   return (
     <footer className={styles.footer}>
+      {!pathname.startsWith("/pledge") && (
+        <div className={styles.pledgeInvite} aria-label="Respectful Fan Pledge invitation">
+          <div>
+            <strong>A little more joy, together.</strong>
+            <p>Cheer for your team. Welcome every fan. Everyone is invited to read our Respectful Fan Pledge.</p>
+          </div>
+          <Link href="/pledge" className={styles.pledgeLink}>Read the pledge</Link>
+        </div>
+      )}
       <div className={styles.inner}>
         <div className={styles.message}>
           <strong>Celebrate The Game</strong>
@@ -18,6 +27,7 @@ export default function SiteFooter() {
         </div>
         <nav className={styles.links} aria-label="Footer navigation">
           <Link href="/about">About</Link>
+          <Link href="/pledge">The Pledge</Link>
           <Link href="/contribute">Contribute</Link>
           <Link href={feedbackUrl}>Feedback</Link>
         </nav>

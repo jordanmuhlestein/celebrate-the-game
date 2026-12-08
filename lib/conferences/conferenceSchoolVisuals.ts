@@ -1,0 +1,54 @@
+import type { CSSProperties } from "react";
+import { historySchoolColors } from "./historySchoolColors";
+
+/**
+ * Only add a logo here after receiving and documenting permission to use the
+ * specific asset and its permitted display treatment. Empty until licensed.
+ * The color treatment works for every school whether a logo is present or not.
+ */
+export type ApprovedConferenceSchoolLogo = {
+  src: `/${string}`;
+  licenseReference: string;
+};
+export const approvedConferenceSchoolLogos: Readonly<Record<string, ApprovedConferenceSchoolLogo>> = Object.freeze({});
+
+const hex6 = /^#[0-9a-f]{6}$/i;
+const BASE = "#FFFEFA";
+const valid = (value: string | null | undefined, fallback: string): string =>
+  value && hex6.test(value) ? value : fallback;
+
+function blendedWash(primary: string, secondary: string): string {
+  // School colors remain fully saturated in the stripes; the card body is a
+  // restrained ivory tint that leaves dark text and status labels readable.
+  const weightPrimary = 0.075;
+  const weightSecondary = 0.035;
+  const weightBase = 1 - weightPrimary - weightSecondary;
+  const channel = (hex: string, at: number) => Number.parseInt(hex.slice(at, at + 2), 16);
+  return `#${[1, 3, 5].map(at => Math.round(
+    channel(BASE, at) * weightBase +
+    channel(primary, at) * weightPrimary +
+    channel(secondary, at) * weightSecondary
+  ).toString(16).padStart(2, "0")).join("").toUpperCase()}`;
+}
+
+export function getConferenceSchoolAppearance(schoolId: string): {
+  style: CSSProperties;
+  hasApprovedLogo: boolean;
+} {
+  const school = historySchoolColors[schoolId];
+  const primary = valid(school?.primary, "#28545A");
+  const secondary = valid(school?.secondary, "#C69647");
+  return {
+    style: {
+      "--school-ink": primary,
+      "--school-accent": secondary,
+      "--school-wash": blendedWash(primary, secondary),
+    } as CSSProperties,
+    hasApprovedLogo: Boolean(approvedConferenceSchoolLogos[schoolId]),
+  };
+}
+
+/** Current-conference membership links already contain the stable school slug. */
+export function schoolIdFromConferenceHref(href: string): string {
+  return /^\/schools\/([a-z0-9-]+)/.exec(href)?.[1] ?? "";
+}

@@ -52,6 +52,15 @@ export default async function HomePage(){
     <p className={styles.eyebrow}>Today’s collegiate field guide</p><h2 className={styles.sectionHeading}>Something wonderful to discover.</h2><p className={styles.intro}>A new lead story each day, and a little more to explore whenever curiosity strikes.</p>
     <DailySpotlight dayIndex={dayIndex} features={getDailySpotlightFeatures()}/>
   </div></section>
+  <section className={styles.pledgeInvitation} aria-labelledby="pledge-invitation-heading">
+    <div className={styles.pledgeInvitationInner}>
+      <p className={styles.eyebrow}>One simple promise</p>
+      <h2 id="pledge-invitation-heading">Bring your passion. Bring your kindness.</h2>
+      <p>We love the teams we cheer for. And we can celebrate the people cheering for the other side, too. If that sounds like your kind of game day, we invite you to read the Respectful Fan Pledge.</p>
+      <Link href="/pledge" className={styles.pledgeInvitationLink}>Read and take the pledge</Link>
+      <p className={styles.pledgeInvitationNote}>Always voluntary. Every fan is welcome.</p>
+    </div>
+  </section>
   <section className={styles.invitation}><p className={styles.eyebrow}>You belong here</p><h2>More joy. More discovery. More respect.</h2><p>Celebrate your school. Learn about your rivals. Make memories with the people you love. There’s room for all of us in this wonderful world of college sports.</p><Link href="/about">Get to know our story ↗</Link></section>
  </main>
 }

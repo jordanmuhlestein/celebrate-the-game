@@ -10,7 +10,7 @@ type Kind = "story" | "correction" | "photo";
 const kinds: { value: Kind; title: string; summary: string; symbol: string }[] = [
   { value: "story", title: "A tradition or story", summary: "An Experience, a memory, a song, or a moment worth remembering.", symbol: "✦" },
   { value: "correction", title: "A helpful correction", summary: "A detail we should verify, clarify, or get right.", symbol: "✓" },
-  { value: "photo", title: "A photograph", summary: "A glimpse of a special place or tradition. Coming later.", symbol: "▧" },
+  { value: "photo", title: "A photograph", summary: "Not accepting photo files yet. Learn what’s coming.", symbol: "▧" },
 ];
 function startKind(value: string | null): Kind {
   return value === "correction" || value === "photo" ? value : "story";
@@ -108,7 +108,40 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
         </div>
       </fieldset>
 
-      <div className={styles.formBody}>
+      {kind === "photo" ? (
+        <section className={styles.photoNotice} role="status" aria-labelledby="photo-availability-title">
+          {process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" &&
+           process.env.NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED === "1" ? (
+            <PhotoContributionDraft />
+          ) : (<>
+          <h3 id="photo-availability-title">Photograph submissions are not open yet.</h3>
+          <p>
+            We&apos;re finishing private image uploads, contributor permissions, and safety review
+            before accepting photographs. There is no photo upload on this page today,
+            and we&apos;re not accepting image attachments by email while those protections are being tested.
+          </p>
+          <p>
+            <strong>{intakeEnabled ? "Stories and corrections are open now." : "Stories and corrections are temporarily paused."}</strong>{" "}
+            {intakeEnabled
+              ? "You can tell us about a favorite photograph, tradition, or memory without sending the image itself."
+              : "You can explore the story and correction forms, but submissions are not being accepted at the moment."}
+          </p>
+          </>)}
+          {!(process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" &&
+             process.env.NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED === "1") && (
+          <div className={styles.photoActions}>
+            <button type="button" onClick={() => { setKind("story"); setError(""); }}>
+              Share a tradition or story
+            </button>
+            <button type="button" onClick={() => { setKind("correction"); setError(""); }}>
+              Suggest a correction
+            </button>
+          </div>
+          )}
+        </section>
+      ) : (
+        <>
+          <div className={styles.formBody}>
         <div className={styles.formHeading}>
           <span className={styles.stepMarker} aria-hidden="true">01</span>
           <div><h3>Tell us about it</h3><p>Just the essentials to start. Details and sources are always appreciated.</p></div>
@@ -118,15 +151,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
             <span>School or university <b aria-hidden="true">*</b></span>
             <input key={"school-" + school} type="text" name="school_name" defaultValue={school} placeholder="e.g., Boise State University" minLength={2} maxLength={160} required autoComplete="off" />
           </label>
-          {kind === "photo" ? (
-            <div className={styles.photoNotice}>
-              <strong>{process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" ? "Share a college sports photograph" : "Photo contributions will open in a later phase."}</strong>
-              <p>We&apos;re completing image screening and clear rights permissions first. Your photographs will remain yours. When this opens, you&apos;ll grant permission for each photograph individually, choose your preferred credit, and retain your copyright. CTG may use approved photos on its website and official social media accounts to share our stories. Photographers retain their copyright. Separate permission is required for paid advertisements, merchandise, resale, or unrelated licensing.</p>
-              <p>Photos remain private and require safety checks and founder approval. We apply additional safeguards for identifiable people, especially children. {process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" ? "Verify your email and use the private photo submission button below." : "Nothing can be uploaded here yet."}</p>
-              <PhotoContributionDraft />
-            </div>
-          ) : (
-            <>
+          <>
               <label className={styles.field}>
                 <span>{kind === "correction" ? "What should we correct?" : "Name of the story or tradition"}</span>
                 <input type="text" name="title" placeholder={kind === "correction" ? "A detail that needs another look" : "e.g., A song everyone knows by heart"} maxLength={180} />
@@ -143,8 +168,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
                 <span>Sources, dates, or firsthand memories <span className={styles.optional}>(optional)</span></span>
                 <textarea name="evidence_notes" rows={3} maxLength={4000} placeholder="A link, old program, family story, or a memory from someone who was there…" />
               </label>
-            </>
-          )}
+          </>
         </div>
         <div className={styles.sectionDivider} />
         <div className={styles.formHeading}>
@@ -184,13 +208,15 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
       <footer className={styles.formFooter}>
         <p>We&apos;ll thoughtfully review contributions for accuracy, kindness, and the right to share them. We may edit for clarity; we cannot guarantee publication.</p>
         {error && <p className={styles.submissionError} role="alert">{error}</p>}
-        <button className={styles.submitPreview} type="submit" disabled={!intakeEnabled || kind === "photo" || busy || !agrees}
-          title={!intakeEnabled ? "Design preview only. Contributions aren't being accepted." : undefined}>
-          {intakeEnabled ? busy ? "Sending privately…" : kind === "photo" ? (process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" ? "Use photo submission button above" : "Photos coming later") : "Send to the private review queue" : "Submissions opening after the pilot"}
+        <button className={styles.submitPreview} type="submit" disabled={!intakeEnabled || busy || !agrees}
+          title={!intakeEnabled ? "Contributions are currently unavailable." : undefined}>
+          {intakeEnabled ? busy ? "Sending privately…" : "Send to the private review queue" : "Submissions are currently paused"}
           <span aria-hidden="true">↗</span>
         </button>
         <small className={styles.noSend}>{intakeEnabled ? "Public beta · Human editorial review required · No automatic publication." : "Design preview only · No submission, upload, storage, or email is connected."}</small>
       </footer>
+        </>
+      )}
     </form>
   );
 }
