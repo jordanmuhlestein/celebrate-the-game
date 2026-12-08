@@ -6,11 +6,11 @@
 | Information | Where | Proposed lifetime | Public? |
 | --- | --- | --- | --- |
 | Random 256-bit pledge receipt | HttpOnly, Secure, SameSite=Lax browser cookie | Up to 180 days; browser may remove earlier | No |
-| HMAC of that receipt, pledge version, timestamp | Private `ctg_pledge.affirmations` | Proposed: while counted, until withdrawal or a separately approved purge policy | Only anonymous aggregate count |
+| HMAC of that receipt, pledge version, timestamp | Private `ctg_pledge.affirmations` | **Approved: while counted, until receipt-backed withdrawal** | Only anonymous aggregate count |
 | Optional list of up to 12 school slugs | Private `ctg_pledge.favorite_schools` linked to receipt HMAC | Same as corresponding pledge; automatically deleted on withdrawal | No |
 | Hourly HMAC rate bucket derived from verified network address | Private `ctg_pledge.rate_windows` | Aim ~48–49 hours, **only if hourly cleanup is installed and monitored** | No |
 
-The application does **not** ask for a name, email, account, public profile or school verification. It does **not** store raw IP addresses, but rate-window HMACs are still pseudonymous technical data. Never call the whole service "tracking-free" or claim that every pledge is a distinct verified person.
+The application does **not** ask for a name, email, account, public profile or school verification. Repeated clicks from the same browser receipt are idempotent: they do not increase the total. It does **not** store raw IP addresses, but rate-window HMACs are still pseudonymous technical data. Never call the whole service "tracking-free" or claim that every pledge is a distinct verified person.
 
 An anonymous visitor who clears cookies or changes browsers may create another receipt. The scoreboard is therefore **pledges recorded**, not individually verified fans.
 
@@ -36,11 +36,19 @@ The draft now includes a **two-step browser-receipt withdrawal feature**. Only w
 
 **Important limit:** This only works if the browser still holds the original receipt (currently set for up to 180 days). Because no name/email/account is collected, CTG has no reliable way to find a specific pledge if that receipt is lost or has expired. Never claim that a fan can prove ownership through a message or simply by describing their school. The site remains available to fans who choose not to sign or who withdraw.
 
-### Receipt retention — founder decision still pending
+### Approved retention decision — December 8, 2026 (not launched)
 
-The current schema retains a pseudonymous HMAC receipt, timestamp, pledge version and optional school slugs until the record is expressly removed; the browser cookie itself expires after up to 180 days. These are **different lifetimes**. Because only a cumulative anonymous total is public, one design would retain private HMAC records until withdrawal, accepting that visitors who lose the cookie cannot identify their records. An alternative is to expire individual receipt records automatically while preserving a separately accounted historical aggregate; that requires additional database design, transparent wording about inability to withdraw older records, and a change to scoreboard semantics.
+The founder approved retaining a private HMAC receipt and any optional favorite-team selections **while the pledge remains counted**, deleting both when a fan withdraws through the original browser receipt. Pledge records are not automatically erased after 180 days; only the browser's secure receipt cookie has that maximum age. The scoreboard represents the count of outstanding anonymous pledge records, **not** a verified unique-person count. Withdrawals remove a pledge from that current total. No names, emails, accounts, or public signer list are permitted.
 
-**Recommended starting approach for review:** keep the private HMAC receipt only while it supports a counted pledge and use the staged cookie-backed withdrawal while the browser receipt is present. Do **not** call the pledge lifetime limited to 180 days, imply unlimited personal deletion rights, or implement automatic expungement of pledge records without a reviewed design. The founder still needs to approve the retention wording and lost-cookie limitations before enabling production.
+**Lost-cookie limitation accepted for disclosure:** If the browser deletes the cookie, the visitor changes devices, or the cookie expires, we cannot identify the original pledge without collecting identifying information. There is no name/email lookup or guaranteed per-person deletion in that situation. A fan who returns from the **same browser while its receipt survives** can check whether the pledge is already counted, see a disabled "already counted" button, and choose to withdraw using that receipt.
+
+This decision is about the eventual data/UX policy. It does **not** authorize activating production recording, applying the database proposal, or claiming that the site has a verified count of unique humans.
+
+## Anti-spam protection without identifying fans
+
+**Staged, not active:** The original server-only receipt remains the authoritative deduplication key. PostgreSQL has a uniqueness constraint and a transaction-scoped receipt lock: simultaneous retries with the same receipt count once and do not consume repeated shared-network attempts. The client refuses rapid duplicate submissions and checks the original browser's receipt status before enabling the pledge button again after a refresh. The status RPC returns only a boolean to the server (never an individual pledge row) and is not callable directly by anonymous or signed-in browser roles. If the status service is unavailable, the button stays disabled rather than assuming no prior pledge.
+
+The previously approved **250 new pledge receipts per verified network per hour** remains an upper bound for new records. There is no permanent device fingerprint, compulsory account, or CAPTCHA at launch. A person can still clear cookies or switch browsers/devices, so the counter must **never** be promoted as one pledge per uniquely verified human. If manipulation appears, review aggregate rate-limit/error patterns and consider a privacy-assessed bot challenge before introducing more restrictive network controls that could exclude schools and stadiums.
 
 ## Release checks
 
@@ -49,7 +57,7 @@ The current schema retains a pseudonymous HMAC receipt, timestamp, pledge versio
 - Independently review security-definer function owners, PostgREST execute grants, RLS, private schema, cookie handling and SQL race tests.
 - Verify the approved 250/hour shared-network cap in staged SQL, the deployment, and concurrency tests; approve the shared-connection error message and a way to respond to legitimate rate-limit reports.
 - Confirm scheduled expiry on an isolated hosted Supabase staging project, including an intentionally old bucket and evidence of successful pruning.
-- Approve clear copy explaining the staged cookie-backed withdrawal, its 180-day cookie window, lost-cookie limitations, receipt-hash retention and the scoreboard's meaning.
+- Review public copy explaining the **approved** receipt retention and browser-cookie limitations; verify that the same-browser already-counted status prevents repeat-button use after refresh.
 - Confirm no real or synthetic pledge has been published or counted before launch; obtain explicit final go/no-go approval.
 
 This document prepares decisions; it does not authorize a migration, environment toggle, public deployment, or collection of pledge data.
