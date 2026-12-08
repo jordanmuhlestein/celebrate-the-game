@@ -31,6 +31,10 @@ BEGIN
     WHERE photo_id=v_photo AND held_by=v_founder
       AND reason='privacy_concern'
   ) THEN RAISE EXCEPTION 'Founder hold audit record was not retained'; END IF;
+  IF EXISTS(
+    SELECT 1 FROM public.ctg_photo_rights_withdrawals
+    WHERE photo_id=v_photo
+  ) THEN RAISE EXCEPTION 'Precautionary hold falsely recorded a rights withdrawal'; END IF;
 
   SELECT public.ctg_photo_place_safety_hold(
     v_photo,v_founder,'privacy_concern') INTO v_ok;
