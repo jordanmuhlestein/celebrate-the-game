@@ -108,7 +108,13 @@ const duplicate=await concurrent(Array.from({length:16},()=>recordSql(sameReceip
 assert.equal(duplicate.filter(x=>x.status==="recorded").length,1);
 assert.equal(duplicate.filter(x=>x.status==="already_recorded").length,15);
 assert.equal(psql("select count(*) from ctg_pledge.affirmations where receipt_hash='"+sameReceipt+"'"),"1");
-console.log("PASS 5: 16 simultaneous duplicate receipts remain one pledge");
+assert.equal(psql("select attempts from ctg_pledge.rate_windows where rate_hash='"+sameRate+"'"),"1",
+  "Duplicate receipts must not consume shared-IP rate limit attempts");
+const crossRateDuplicates=await concurrent(Array.from({length:16},()=>recordSql(sameReceipt,hash())));
+assert.equal(crossRateDuplicates.filter(x=>x.status==="already_recorded").length,16,
+  "An existing receipt must be idempotent even across concurrent new source buckets");
+assert.equal(psql("select count(*) from ctg_pledge.affirmations where receipt_hash='"+sameReceipt+"'"),"1");
+console.log("PASS 5: concurrent duplicate receipts do not inflate count or exhaust rate limits");
 const sharedRate=hash();
 const limited=await concurrent(Array.from({length:15},()=>recordSql(hash(),sharedRate)));
 assert.equal(limited.filter(x=>x.status==="recorded").length,10);
