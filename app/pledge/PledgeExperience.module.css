@@ -96,3 +96,9 @@
 .withdrawConfirm:disabled, .withdrawCancel:disabled { opacity: 0.65; cursor: wait; }
 .withdrawStatus { font-size: 0.88rem; color: #234448; max-width: 480px; margin: 12px auto 0; }
 .withdrawLink:focus-visible, .withdrawConfirm:focus-visible, .withdrawCancel:focus-visible, .withdrawStatus:focus-visible { outline: 3px solid #a98036; outline-offset: 3px; }
+
+/* Privacy explanation is optional; it must not compete with the pledge or board. */
+.receiptDetails { max-width: 490px; margin: 0 auto; color: #445e5c; text-align: left; font-size: 0.83rem; }
+.receiptDetails summary { display: list-item; width: fit-content; margin: 0 auto; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.receiptDetails p { line-height: 1.5; margin: 8px 0; }
+.receiptDetails summary:focus-visible { outline: 3px solid #a98036; outline-offset: 3px; }
