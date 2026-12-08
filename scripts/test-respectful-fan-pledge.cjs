@@ -4,6 +4,16 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const read = (file) => fs.readFileSync(path.resolve(__dirname, "..", file), "utf8");
+test("approved pledge heading, button and page metadata are aligned", () => {
+ const ui = read("app/pledge/PledgeExperience.tsx");
+ const page = read("app/pledge/page.tsx");
+ assert.match(ui, /<h1 className={styles.heading}>The Respectful Fan Pledge<\/h1>/);
+ assert.match(ui, /aria-label="The Respectful Fan Pledge"/);
+ assert.match(ui, /"I Take the Pledge"/);
+ assert.match(page, /The Respectful Fan Pledge \| Celebrate The Game/);
+ assert.doesNotMatch(ui, /<h1[^>]*>Take the Celebrate The Game Pledge<\/h1>/);
+});
+
 test("exact final four-sentence, 40-word pledge is untouched", () => {
  const source = read("app/pledge/PledgeExperience.tsx");
  const expected = ["I pledge to cheer for the teams I love and welcome every fan.","In victory or defeat, I will treat opponents and officials with kindness and respect.","I will honor what makes each team special.","I will celebrate the game."];
