@@ -40,13 +40,23 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
   useEffect(() => {
     if (!developmentEnabled && !productionCountEnabled) return;
     let active = true;
+    function clearUnavailableCount() {
+      if (!active) return;
+      // An unavailable service must never leave a stale total labelled "live".
+      countRef.current = null;
+      setCount(null);
+    }
     async function refresh() {
       try {
         const response = await fetch(developmentEnabled ? "/api/pledge" : "/api/pledge/count", { cache: "no-store" });
-        if (!response.ok) return;
+        if (!response.ok) { clearUnavailableCount(); return; }
         const data: { count?: number } = await response.json();
+        if (typeof data.count !== "number" || !Number.isSafeInteger(data.count) || data.count < 0) {
+          clearUnavailableCount();
+          return;
+        }
         if (active) updateCount(data.count, countRef.current !== null);
-      } catch { /* No fictitious number when the counter is unavailable. */ }
+      } catch { clearUnavailableCount(); }
     }
     void refresh();
     const interval = window.setInterval(() => void refresh(), 45_000);
