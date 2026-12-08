@@ -1,0 +1,120 @@
+"use client";
+
+import Link from "next/link";
+import { useCallback, useRef, useState } from "react";
+import type { ConferenceHistory, HistoryMember } from "@/lib/conferences/membershipHistory";
+import { getHistorySnapshot } from "@/lib/conferences/membershipHistory";
+import { historySchoolColors } from "@/lib/conferences/historySchoolColors";
+import { readableTextOn } from "@/lib/schoolCardTheme";
+import styles from "./ConferenceTimeline.module.css";
+
+const conferenceNames: Record<string, string> = {
+  acc:"ACC", "big-ten":"Big Ten", sec:"SEC", "big-12":"Big 12",
+  "pac-12":"Pac-12", "mountain-west":"Mountain West", cusa:"Conference USA",
+  aac:"American", mac:"MAC", "sun-belt":"Sun Belt"
+};
+function SchoolPill({ member, recent }: {member: HistoryMember; recent: boolean}) {
+  const profile = historySchoolColors[member.id];
+  const color = /^#[0-9a-f]{6}$/i.test(profile?.primary ?? "") ? profile.primary! : "#255459";
+  const inner = (
+    <span className={`${styles.school} ${recent ? styles.schoolNew : ""}`}
+      style={{ "--school-ink":color, "--school-label":readableTextOn(color) } as React.CSSProperties}>
+      <span className={styles.schoolStripe} aria-hidden="true" />
+      <span>{member.name}</span>
+      {member.football === "independent" && <span className={styles.schoolRole}>Football independent</span>}
+      {member.football === "none" && <span className={styles.schoolRole}>No football</span>}
+      {recent && <span className={styles.newTag}>New</span>}
+    </span>
+  );
+  return profile ? <Link className={styles.schoolLink} href={`/schools/${member.id}`} title={`Explore ${member.name}`}>{inner}</Link> : <span className={styles.schoolLink}>{inner}</span>;
+}
+
+export default function ConferenceTimeline({ history }: {history: ConferenceHistory}) {
+  const [active, setActive] = useState(0);
+  const scroller = useRef<HTMLDivElement>(null);
+  const pointer = useRef<{x:number;left:number;dragged:boolean}|null>(null);
+  const last = history.events.length-1;
+  const goTo = useCallback((next:number) => {
+    const index=Math.max(0,Math.min(last,next));
+    setActive(index);
+    const el=scroller.current?.children.item(index) as HTMLElement|null;
+    el?.scrollIntoView({behavior:"smooth",inline:"start",block:"nearest"});
+  },[last]);
+  function onScroll() {
+    const node=scroller.current;
+    if(!node) return;
+    const children=Array.from(node.children) as HTMLElement[];
+    let nearest=0, distance=Infinity;
+    children.forEach((child,i)=> {
+      const delta=Math.abs(child.offsetLeft-node.offsetLeft-node.scrollLeft);
+      if(delta<distance){distance=delta;nearest=i;}
+    });
+    setActive(nearest);
+  }
+  return (
+    <section className={styles.section} aria-labelledby="conference-timeline-heading">
+      <div className={styles.heading}>
+        <div>
+          <p className={styles.eyebrow}>A living conference history</p>
+          <h2 id="conference-timeline-heading">Through the Years</h2>
+          <p className={styles.lead}>{history.subtitle}. Explore every documented membership change, from the beginning to today.</p>
+        </div>
+        <div className={styles.controls} aria-label="Timeline controls">
+          <button type="button" onClick={()=>goTo(active-1)} disabled={active===0} aria-label="Previous membership change">←</button>
+          <button type="button" onClick={()=>goTo(active+1)} disabled={active===last} aria-label="Next membership change">→</button>
+        </div>
+      </div>
+      <div className={styles.nav}>
+        <label htmlFor="conference-timeline-year">Jump to a change</label>
+        <select id="conference-timeline-year" value={active} onChange={(e)=>goTo(Number(e.target.value))}>
+          {history.events.map((event,index)=><option key={index} value={index}>{event.year} · {event.title}</option>)}
+        </select>
+        <span className={styles.position} aria-live="polite">{active+1} / {history.events.length}</span>
+      </div>
+      <div
+        ref={scroller}
+        className={styles.rail}
+        onScroll={onScroll}
+        onPointerDown={(e)=>{
+          if(e.pointerType!=="mouse" || (e.target as HTMLElement).closest("a,button,select,input"))return;
+          pointer.current={x:e.clientX,left:e.currentTarget.scrollLeft,dragged:false};
+        }}
+        onPointerMove={e=>{
+          if(!pointer.current)return;
+          const diff=e.clientX-pointer.current.x;
+          if(Math.abs(diff)>6)pointer.current.dragged=true;
+          if(pointer.current.dragged)e.currentTarget.scrollLeft=pointer.current.left-diff;
+        }}
+        onPointerUp={()=>{pointer.current=null;}}
+        onPointerCancel={()=>{pointer.current=null;}}
+        aria-label={`${history.title} conference membership chronology. Swipe on touchscreens or use the navigation controls.`}>
+        {history.events.map((event,index)=>{
+          const roster=getHistorySnapshot(history,index);
+          const incoming=new Set(event.added?.map(s=>s.id)??[]);
+          return <article className={styles.card} key={`${event.year}-${index}`} aria-label={`${event.year}: ${event.title}`}>
+            <div className={styles.cardTop}>
+              <div><span className={styles.era}>Membership snapshot</span><div className={styles.year}>{event.year}</div>{event.date&&<span className={styles.date}>{event.date}</span>}</div>
+              <span className={styles.memberCount}>{roster.length} {roster.length===1?"member":"members"}</span>
+            </div>
+            <h3>{event.title}</h3>
+            <p className={styles.note}>{event.note}</p>
+            {(event.added?.length||event.removed?.length) ? <div className={styles.changes}>
+              {!!event.added?.length&&<p><strong>Joined:</strong> {event.added.map(s=>s.name).join(", ")}</p>}
+              {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}{s.name}{s.to ? <> → <Link href={`/conferences/${s.to}`}>{conferenceNames[s.to]??s.to}</Link></> : null}</span>)}</p>}
+            </div> : null}
+            <div className={styles.rosterTitle}>Conference membership in {event.year}</div>
+            <div className={styles.schools}>{roster.map(member=><SchoolPill key={member.id} member={member} recent={incoming.has(member.id)}/>)}</div>
+            <div className={styles.source}>Historical source: <a href={event.source.url} target="_blank" rel="noopener noreferrer">{event.source.label} ↗</a></div>
+          </article>;
+        })}
+      </div>
+      <div className={styles.progressRow}>
+        <span>{history.events[0].year}</span>
+        <input type="range" min={0} max={last} value={active} step={1} onChange={(e)=>goTo(Number(e.target.value))}
+          aria-label="Move along historical membership changes" />
+        <span>{history.events[last].year}</span>
+      </div>
+      <p className={styles.footnote}>{history.foundingNote} Membership changes reflect official effective dates where available; sport-specific exceptions are noted rather than silently included in the full-member count. School colors are today's CTG presentation colors, not necessarily historical school palettes.</p>
+    </section>
+  );
+}
