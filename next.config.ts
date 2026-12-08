@@ -23,6 +23,7 @@ if (
 const fixtureModule = "./lib/preview/fixture-client.ts";
 const contributorStub = "./lib/contributions/fixture-intake.ts";
 const pledgeStub = "./lib/pledge/fixture-development.ts";
+const pledgeCountStub = "./lib/pledge/fixture-production-count.ts";
 
 const nextConfig: NextConfig = {
   experimental: {
@@ -30,11 +31,12 @@ const nextConfig: NextConfig = {
   },
   env: { NEXT_PUBLIC_CTG_FIXTURE_MODE: fixturePreview ? "1" : "0" },
   ...(fixturePreview && {
-    turbopack: { resolveAlias: { "@/lib/supabase": fixtureModule, "@/lib/contributions/intake": contributorStub, "@/lib/pledge/development": pledgeStub } },
+    turbopack: { resolveAlias: { "@/lib/supabase": fixtureModule, "@/lib/contributions/intake": contributorStub, "@/lib/pledge/development": pledgeStub, "@/lib/pledge/production-count": pledgeCountStub } },
     webpack(config) {
       config.resolve.alias["@/lib/supabase"] = resolve(fixtureModule);
       config.resolve.alias["@/lib/contributions/intake"] = resolve(contributorStub);
       config.resolve.alias["@/lib/pledge/development"] = resolve(pledgeStub);
+      config.resolve.alias["@/lib/pledge/production-count"] = resolve(pledgeCountStub);
       return config;
     },
     async headers() {
