@@ -25,8 +25,8 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
   const relatedHistory: Record<string, {slug:string;name:string}[]> = {
     "pac-12": [{slug:"pcc",name:"Pacific Coast Conference"},{slug:"wac",name:"Western Athletic Conference"}],
     "big-12": [{slug:"big-eight",name:"Big Six / Big Seven / Big Eight"},{slug:"swc",name:"Southwest Conference"}],
-    sec: [{slug:"swc",name:"Southwest Conference"}],
-    acc: [{slug:"big-east",name:"Big East Conference"}],
+    sec: [{slug:"southern-conference",name:"Southern Conference"},{slug:"swc",name:"Southwest Conference"}],
+    acc: [{slug:"southern-conference",name:"Southern Conference"},{slug:"big-east",name:"Big East Conference"}],
     aac: [{slug:"big-east",name:"Big East Conference"}],
     "mountain-west": [{slug:"wac",name:"Western Athletic Conference"}],
     cusa: [{slug:"wac",name:"Western Athletic Conference"}]
