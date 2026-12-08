@@ -115,9 +115,22 @@ export default function PhotoSubmitControls({photos}:{photos:PhotoForUpload[]}) 
         onChange={e=>setCaptions(old=>({...old,[photo.id]:e.target.value}))}
         placeholder="Describe the place, tradition, or moment"/>
     </label>)}
-    {completed.length>0&&<p className={styles.photoDraftFine}>
-      {completed.length} photograph{completed.length===1?"":"s"} privately received.
-    </p>}
+    {completed.length>0&&<div className={styles.photoDraftFine}>
+      <p>{completed.length} photograph{completed.length===1?"":"s"} privately received.
+        Save each individual receipt ID below. It helps us verify future
+        withdrawal requests; the ID by itself is not proof of ownership.</p>
+      {completed.map(id=><p key={id}>
+        <strong>Photo receipt:</strong> <code>{id}</code>{" "}
+        <button type="button" className={styles.photoDraftRemove}
+          onClick={()=>void navigator.clipboard.writeText(id)}>
+          Copy receipt ID
+        </button>
+      </p>)}
+      <p>To request that CTG stop using a photograph, visit{" "}
+        <a href="/contribute/withdraw-photo">photo withdrawal</a>.
+        Verify the same email address used to submit it.
+      </p>
+    </div>}
     {waiting.length>0&&<button type="button" disabled={busy}
       className={styles.photoDraftRemove} onClick={()=>void submit()}>
       {busy?"Sending privately…":"Submit photographs for review"}
