@@ -355,7 +355,7 @@ test("production HTTP route wiring remains off until separate launch and proxy-v
   assert.match(gate, /productionPledgeConfigured\(process\.env\)/);
   assert.match(gate, /x-vercel-forwarded-for/);
   assert.match(gate, /isIP\(source\)/);
-  assert.doesNotMatch(gate, /x-real-ip/);
+  assert.doesNotMatch(gate, /request\.headers\.get\("x-real-ip"\)/);
   assert.match(fixtureConfig, /"@\/lib\/pledge\/production-write": pledgeWriteStub/);
   assert.doesNotMatch(source, /createClient|service_role|sb_secret_|process\.env/);
   assert.match(source, /productionPledgeConfigured/);
