@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 import type { ConferenceHistory, HistoryMember } from "@/lib/conferences/membershipHistory";
-import { getHistorySnapshot } from "@/lib/conferences/membershipHistory";
+import { getHistorySnapshot, archivedInstitutionUrls } from "@/lib/conferences/membershipHistory";
 import { historySchoolColors } from "@/lib/conferences/historySchoolColors";
 import { readableTextOn } from "@/lib/schoolCardTheme";
 import styles from "./ConferenceTimeline.module.css";
@@ -29,6 +29,12 @@ function SchoolPill({ member, recent }: {member: HistoryMember; recent: boolean}
     </span>
   );
   return profile ? <Link className={styles.schoolLink} href={`/schools/${member.id}`} title={`Explore ${member.name}`}>{inner}</Link> : member.href ? <a className={styles.schoolLink} href={member.href} target="_blank" rel="noopener noreferrer" title={`Learn about ${member.name}`}>{inner}</a> : <span className={styles.schoolLink}>{inner}</span>;
+}
+
+function HistoricalSchoolLink({id,name}:{id:string;name:string}) {
+  if (historySchoolColors[id]) return <Link href={`/schools/${id}`}>{name}</Link>;
+  const url=archivedInstitutionUrls[id];
+  return url ? <a href={url} target="_blank" rel="noopener noreferrer">{name}</a> : <>{name}</>;
 }
 
 export default function ConferenceTimeline({ history }: {history: ConferenceHistory}) {
@@ -102,7 +108,7 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
             <p className={styles.note}>{event.note}</p>
             {(event.added?.length||event.removed?.length) ? <div className={styles.changes}>
               {!!event.added?.length&&<p><strong>Joined:</strong> {event.added.map(s=>s.name).join(", ")}</p>}
-              {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}{s.name}{s.to ? <> → {(s.to === "wac" || s.to === "horizon")
+              {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}<HistoricalSchoolLink id={s.id} name={s.name}/>{s.to ? <> → {(s.to === "wac" || s.to === "horizon")
   ? <a href={s.to === "wac" ? "https://wacsports.com/" : "https://horizonleague.org/"} target="_blank" rel="noopener noreferrer">{conferenceNames[s.to]}</a>
   : <Link href={`/conferences/${s.to}`}>{conferenceNames[s.to]??s.to}</Link>}</> : null}</span>)}</p>}
             </div> : null}
