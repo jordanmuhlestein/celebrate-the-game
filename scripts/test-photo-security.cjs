@@ -411,7 +411,7 @@ const photoPortEnv = () => ({
   CTG_PHOTO_REPORTING_PROCEDURE_APPROVED:"1",
   CTG_PHOTO_PRIVATE_WORKER_VERIFIED:"1",
 });
-function photoPortFixture(original, {allowPromotion=true,badObjectPath=false}={}) {
+function photoPortFixture(original, {allowPromotion=true,badObjectPath=false,directUpload=false,badReceipt=false,missingReceipt=false}={}) {
   const photoId="01111111-1111-4111-8111-111111111111";
   const submissionId="02222222-2222-4222-8222-222222222222";
   const sha=magic.inspectPhotoBytes(original,"image/png").sha256;
@@ -434,6 +434,14 @@ function photoPortFixture(original, {allowPromotion=true,badObjectPath=false}={}
             }
             return {data:null,error:null};
           }
+          if(table==="ctg_photo_upload_reservations"){
+            calls.push("reservation");
+            return {data:missingReceipt?null:{
+              photo_id:photoId,submission_id:submissionId,
+              object_path:`quarantine/${submissionId}/${photoId}.png`,
+              state:"stored",received_sha256:badReceipt?"f".repeat(64):sha,
+            },error:null};
+          }
           if(table==="ctg_photo_license_acceptances"){
             calls.push("license");
             return {data:filters.photo_id===photoId && filters.photo_sha256===sha ?
@@ -445,7 +453,7 @@ function photoPortFixture(original, {allowPromotion=true,badObjectPath=false}={}
           if(table==="ctg_photo_submissions") {
             calls.push("read_record");
             return {data:{
-              submission_id:submissionId,
+              submission_id:directUpload?null:submissionId,
               object_path:badObjectPath?"other/untrusted.png":
                 `quarantine/${submissionId}/${photoId}.png`,
               reported_mime_type:"image/png",
@@ -534,6 +542,36 @@ test("private Supabase adapter uses only quarantined original, private derivativ
     "license","upload:ctg-fan-photo-safe-previews",
     "rpc:ctg_pilot_promote_scanned_photo",
   ]);
+});
+test("private adapter accepts a staged direct upload only with an exact stored receipt", async () => {
+  const sharp=require("sharp");
+  const original=await sharp({create:{width:18,height:10,channels:3,background:"navy"}}).png().toBuffer();
+  const fixture=photoPortFixture(original,{directUpload:true});
+  const port=storagePort.createDevelopmentPrivatePhotoPort(photoPortEnv(),fixture.client);
+  const deps=checks([]);
+  deps.decodeAndSanitize=pipeline.trustedImageDecoder;
+  assert.equal(await privateWorker.processPrivatePhotoJob(
+    {photoId:fixture.photoId,originalSha256:fixture.sha,declaredMime:"image/png"},
+    port,deps,"offline-fixture"),"screened");
+  assert.deepEqual(fixture.calls.slice(0,4),[
+    "claim","read_record","reservation","download:ctg-fan-photo-quarantine",
+  ]);
+});
+test("direct uploads without a valid receipt never reach image decoding or founder review", async () => {
+  const sharp=require("sharp");
+  const original=await sharp({create:{width:11,height:9,channels:3,background:"red"}}).png().toBuffer();
+  for(const variant of [{missingReceipt:true},{badReceipt:true}]) {
+    const fixture=photoPortFixture(original,{directUpload:true,...variant});
+    const port=storagePort.createDevelopmentPrivatePhotoPort(photoPortEnv(),fixture.client);
+    const deps=checks([]);
+    deps.decodeAndSanitize=pipeline.trustedImageDecoder;
+    assert.equal(await privateWorker.processPrivatePhotoJob(
+      {photoId:fixture.photoId,originalSha256:fixture.sha,declaredMime:"image/png"},
+      port,deps,"offline-fixture"),"quarantined");
+    assert.equal(fixture.getState(),"quarantined");
+    assert.ok(!fixture.calls.some(x=>x.includes("upload:ctg-fan-photo-safe-previews")));
+    assert.ok(!fixture.calls.some(x=>x.includes("rpc:ctg_pilot_promote")));
+  }
 });
 test("private Supabase adapter deletes preview and quarantines if DB promotion refuses", async () => {
   const sharp=require("sharp");
