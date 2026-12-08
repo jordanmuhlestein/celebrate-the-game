@@ -44,15 +44,10 @@ try {
   assert.equal(submit.headers.get("set-cookie"), null, "blocked submission must not set pledge receipt");
   const teams = await fetch(base + "/api/pledge/teams", { method: "POST", headers: { origin: base, "content-type": "application/json" }, body: JSON.stringify({slugs:["byu"]}) });
   assert.equal(teams.status, 503, "fixture cannot save favorite teams");
-  const privateName = await fetch(base + "/api/pledge/name", {
-    method: "POST", headers: { origin: base, "content-type": "application/json" },
-    body: JSON.stringify({ displayName: "Private Sample" }),
-  });
-  assert.equal(privateName.status, 503, "fixture cannot collect or store private names");
-  assert.equal(privateName.headers.get("set-cookie"), null, "fixture cannot set pledge name cookie");
+  const removedNameRoute = await fetch(base + "/api/pledge/name", { method: "POST" });
+  assert.equal(removedNameRoute.status, 404, "Name collection endpoint must be absent in fixtures");
 
-
-  console.log("Fixture HTTP smoke PASS: pledge page is readable; count, submission, teams, and optional names remain blocked.");
+  console.log("Fixture HTTP smoke PASS: pledge page is readable; count, submission and teams remain blocked; name endpoint absent.");
 } finally {
   child.kill("SIGTERM");
 }
