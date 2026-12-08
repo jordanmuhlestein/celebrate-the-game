@@ -40,7 +40,30 @@ export const archivedInstitutionUrls: Record<string,string> = {
   "idaho": "https://govandals.com/",
   "montana": "https://gogriz.com/",
   "grand-canyon": "https://gculopes.com/",
-  "uc-davis": "https://ucdavisaggies.com/"
+  "uc-davis": "https://ucdavisaggies.com/",
+  "seattle": "https://goseattleu.com/",
+  "cal-state-bakersfield": "https://gorunners.com/",
+  "chicago-state": "https://www.gocsucougars.com/",
+  "umkc": "https://kcroos.com/",
+  "utah-valley": "https://gouvu.com/",
+  "california-baptist": "https://cbulancers.com/",
+  "utah-tech": "https://utahtechtrailblazers.com/",
+  "tarleton-state": "https://tarletonsports.com/",
+  "abilene-christian": "https://acusports.com/",
+  "stephen-f-austin": "https://sfajacks.com/",
+  "southern-utah": "https://suutbirds.com/",
+  "austin-peay": "https://letsgopeay.com/",
+  "central-arkansas": "https://ucasports.com/",
+  "eastern-kentucky": "https://ekusports.com/",
+  "north-alabama": "https://roarlions.com/",
+  "west-georgia": "https://uwgathletics.com/",
+  "providence": "https://friars.com/",
+  "st-johns": "https://redstormsports.com/",
+  "georgetown": "https://guhoyas.com/",
+  "seton-hall": "https://shupirates.com/",
+  "villanova": "https://villanova.com/",
+  "creighton": "https://gocreighton.com/",
+  "xavier": "https://goxavier.com/"
 };
 const m = (id: string, name: string, football?: HistoryMember["football"]): HistoryMember => ({ id, name, ...(archivedInstitutionUrls[id] ? { href: archivedInstitutionUrls[id] } : {}), ...(football ? {football} : {}) });
 const src = (label: string, url: string) => ({ label, url });
