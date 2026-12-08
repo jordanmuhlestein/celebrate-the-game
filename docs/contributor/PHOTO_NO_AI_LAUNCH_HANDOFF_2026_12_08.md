@@ -112,3 +112,38 @@ The core CI includes `scripts/test-photo-clamav.cjs`, `scripts/test-photo-techni
 **Passing genuine-engine smoke:** https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/48108831545 . Actual production ClamAV scanner and PING/VERSION/loaded-signature-freshness modules ran in a disposable no-network Node probe against a genuine ClamAV 1.5.5 container. A separate no-user-data, temporary signature updater refreshed the official definitions to database version 28205 before offline scanning. Harmless generated PNG -> clean; harmless EICAR antivirus test signature -> blocked. No real or uploaded CTG photographs, Supabase keys or other CTG credentials accessed. The site regression suite also passed at https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/48108843946 .
 
 **Still not complete:** no selected or deployed long-lived worker host, no persistent scheduling/retries, no actual Supabase Storage end-to-end photo, no legally approved human-first unlawful-content response/preclearance, no proof that all safety receipts and authorized sanitized previews can be generated in production, and no founder go-live approval. These cannot be inferred from a successful antivirus integration smoke. Stay Controlled B + paused.
+
+
+## Credential-gated synthetic development Storage test prepared (December 8)
+
+A new `scripts/photo-dev-storage-smoke.cjs` now provides a **reproducible,
+credential-gated** real development-Supabase Storage test for a future trusted
+Linux host with the actual ClamAV Unix socket. It refuses production projects,
+active upload/review/launch flags, and absent secrets; requires the exact
+dev contributor project URL. It verifies the quarantine bucket's private
+status and 10 MiB size limit, generates a harmless PNG in memory, uploads and
+downloads it via `@supabase/supabase-js`, compares SHA-256, uses the
+actual CTG local ClamAV scanner, then deletes exactly the synthetic object
+and confirms it is inaccessible. It makes no database photo/rights/approval
+records and never generates a public URL.
+
+`scripts/test-photo-dev-storage-smoke.cjs` has offline negative-case
+regression coverage for URL/switch/credential gates, public or misconfigured
+bucket, stale/unavailable scanner, bad bytes, blocked verdict, failed upload,
+and failed cleanup. Automated CI passed after tightening the test assertions:
+https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/48114519828 .
+
+`docs/contributor/PHOTO_SYNTHETIC_STORAGE_SMOKE_RUNBOOK_2026_12_08.md`
+documents a safe operator-controlled execution, required local environment,
+and host criteria. **The actual credentialed storage roundtrip has NOT
+executed yet**, because no private persistent ClamAV worker host/secret
+environment is available to this chat. Never claim completion of that
+integration solely from mocked tests. Existing real-engine *synthetic-only*
+scanner integration separately passed in GitHub Actions run #48108831545.
+
+A representative 4 GiB DigitalOcean Basic VM is $24/month (official
+published price on December 8, 2026), before taxes/add-ons. No hosting plan
+or subscription was purchased or deployed. Keep zero-cost staging preparation
+until the founder explicitly approves a host and the independent content-safety
+and legal incident response are finalized. Dev DB remains Controlled (B),
+paused; no real photo submissions or malware results.
