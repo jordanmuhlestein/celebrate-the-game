@@ -17,6 +17,10 @@ This document replaces the earlier optional-private-name concept. The former nam
 
 **Footer:** A compact, gentle invitation on non-pledge pages: “A little more joy, together,” followed by a short message and “Read the pledge.” The regular footer includes “The Pledge.”
 
+## Approved heading and commitment button
+
+The pledge page's main heading is **“The Respectful Fan Pledge”**. The commitment button remains **“I Take the Pledge”** and the exact four approved pledge sentences remain untouched. This is a typography/copy refinement only; the illustrative concept image is not authorization to change the pledge text, navigation, colors, or decorative layout.
+
 ## Four locked scoreboard design decisions
 
 1. **Classic stadium scoreboard**, not a flashy jumbotron. Heritage teal face, warm ivory illumination, thin brass trim; timeless collegiate styling.
