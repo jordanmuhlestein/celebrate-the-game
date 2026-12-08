@@ -106,7 +106,7 @@ export default function PledgeInsightsClient() {
     document.body.appendChild(link); link.click(); link.remove();
     URL.revokeObjectURL(href);
   }
-  const maximum = Math.max(1, ...report?.daily.map(x => x.count) || [1]);
+  const maximum = Math.max(1, ...(report?.daily.map(x => x.count) ?? []));
   return <main className={styles.page}>
     <div className={styles.masthead}>
       <div><div className={styles.eyebrow}>CELEBRATE THE GAME · FOUNDER ONLY</div>
