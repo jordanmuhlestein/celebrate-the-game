@@ -12,7 +12,7 @@ import styles from "./ConferenceTimeline.module.css";
 const conferenceNames: Record<string, string> = {
   acc:"ACC", "big-ten":"Big Ten", sec:"SEC", "big-12":"Big 12",
   "pac-12":"Pac-12", "mountain-west":"Mountain West", cusa:"Conference USA",
-  aac:"American", mac:"MAC", "sun-belt":"Sun Belt"
+  aac:"American", mac:"MAC", "sun-belt":"Sun Belt", wac:"Western Athletic Conference", horizon:"Horizon League"
 };
 function SchoolPill({ member, recent }: {member: HistoryMember; recent: boolean}) {
   const profile = historySchoolColors[member.id];
@@ -102,7 +102,9 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
             <p className={styles.note}>{event.note}</p>
             {(event.added?.length||event.removed?.length) ? <div className={styles.changes}>
               {!!event.added?.length&&<p><strong>Joined:</strong> {event.added.map(s=>s.name).join(", ")}</p>}
-              {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}{s.name}{s.to ? <> → <Link href={`/conferences/${s.to}`}>{conferenceNames[s.to]??s.to}</Link></> : null}</span>)}</p>}
+              {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}{s.name}{s.to ? <> → {(s.to === "wac" || s.to === "horizon")
+  ? <a href={s.to === "wac" ? "https://wacsports.com/" : "https://horizonleague.org/"} target="_blank" rel="noopener noreferrer">{conferenceNames[s.to]}</a>
+  : <Link href={`/conferences/${s.to}`}>{conferenceNames[s.to]??s.to}</Link>}</> : null}</span>)}</p>}
             </div> : null}
             <div className={styles.rosterTitle}>Conference membership in {event.year}</div>
             <div className={styles.schools}>{roster.map(member=><SchoolPill key={member.id} member={member} recent={incoming.has(member.id)}/>)}</div>
