@@ -204,6 +204,12 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
                 </p>
               )}
               <p className={styles.note}>Free. Voluntary. No name, email, or account required.</p>
+              {productionRecordingEnabled && (
+                <details className={styles.receiptDetails}>
+                  <summary>How pledges are counted</summary>
+                  <p>One active pledge is counted for each secure browser receipt, not each verified person. Your anonymous pledge stays counted until you withdraw it. This browser can recognize and withdraw it while its receipt remains (up to 180 days). If that receipt is lost, we cannot identify your record.</p>
+                </details>
+              )}
               {!recordingEnabled && <p className={styles.previewNote}>Design preview only. This button does not record a pledge.</p>}
               {problem && <p role="alert" className={styles.error}>{problem}</p>}
             </div>
