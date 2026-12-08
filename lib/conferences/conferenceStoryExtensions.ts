@@ -162,12 +162,12 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     slug: "big-12",
     name: "Big 12 Conference",
     shortName: "Big 12",
-    // CTG presentation treatment, not an asserted official 2026 hex specification.
-    // The league's 2024 identity supports school-specific palettes, but a neutral
-    // placeholder made its conference mark disappear from the directory.
-    colors: { primary: "#C8102E", secondary: "#161616" },
+    // Preserve CTG's existing Big 12 conference colors from the conferences table.
+    // A prior "colors: null" pilot override hid the stored red/white identity.
+    // Current conference branding also supports member-school color variations.
+    colors: { primary: "#C41230", secondary: "#FFFFFF" },
     colorsVerified: false,
-    colorNote: "The Big 12's 2024 identity refresh incorporates individual member-school colors. Its conference marks also appear in strong red, black, and white treatments. CTG uses a representative red-and-black treatment to make the league recognizable in the directory; these digital hex values are illustrative, not certified official color specifications. School cards retain their own institutional colors.",
+    colorNote: "CTG's existing conference record uses Big 12 red (#C41230) and white (#FFFFFF), restored here for a recognizable conference card. The Big 12's 2024 branding refresh also incorporates each member school's colors into conference marks. The red hex is the existing site value, not an independently certified 2026 color specification; school cards retain their own institutional colors.",
     colorSource: "https://big12sports.com/news/2024/8/26/general-the-big-12-conference-launches-whats-next-campaign-to-spotlight-expanded-league-and-refreshed-brand.aspx",
     membershipNote: "Sixteen full members span ten states and four time zones. The production database stores 1996 as FoundedYear, which is the start of competition; the conference was founded in 1994. Sport-specific affiliate relationships are separate from the full-member count.",
     membershipSource: "https://big12sports.com/news/2026/11/10/general-big-12-conference-selects-zrg-turnkey-to-assist-in-search-for-next-commissioner.aspx",
