@@ -44,6 +44,7 @@ export default async function ConferencesPage() {
           alternateLabel="Browse every school"
         />
         <ConferencesDirectory conferences={conferenceList} schoolCounts={schoolCounts} />
+        <p className={pageStyles.feedback}><Link href="/conferences/history">Explore the historical conference library — including leagues that no longer exist →</Link></p>
         <p className={pageStyles.feedback}>
           Spot a conference detail that needs an update?{" "}
           <Link href="/feedback?page=/conferences">Suggest a correction or addition</Link>
