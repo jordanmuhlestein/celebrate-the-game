@@ -27,10 +27,10 @@
 .rosterTitle{font-size:.77rem;font-weight:850;text-transform:uppercase;letter-spacing:.08em;color:#536365;margin:20px 0 12px}
 .schools{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}
 .schoolLink{text-decoration:none;min-width:0;color:inherit}
-.school{box-sizing:border-box;display:flex;align-items:center;flex-wrap:wrap;gap:5px;min-height:45px;position:relative;padding:8px 9px 8px 15px;border:1px solid #dce2d8;border-radius:8px;background:white;box-shadow:inset 0 -3px 0 var(--school-accent);color:#253f41;font-size:.86rem;font-weight:750;line-height:1.25;overflow:hidden}
-.schoolStripe{position:absolute;inset:0 auto 0 0;width:5px;background:var(--school-ink)}
-.schoolLink[href]:hover .school,.schoolLink[href]:focus-visible .school{border-color:var(--school-ink);box-shadow:0 0 0 1px var(--school-ink),inset 0 -3px 0 var(--school-accent)}
-.schoolNew{background:#f2f6ee;border-color:#aac5a9}
+.school{box-sizing:border-box;display:flex;align-items:center;flex-wrap:wrap;gap:5px;min-height:48px;position:relative;padding:9px 10px 14px 23px;border:1px solid #dce2d8;border-radius:8px;background:var(--school-wash,#fffefa);box-shadow:inset 0 -6px 0 var(--school-accent);color:#253f41;font-size:.86rem;font-weight:750;line-height:1.25;overflow:hidden;transition:border-color .16s ease,box-shadow .16s ease}
+.schoolWithLogo{padding-left:76px;min-height:64px}
+.schoolLink[href]:hover .school,.schoolLink[href]:focus-visible .school{border-color:var(--school-ink);box-shadow:0 0 0 1px var(--school-ink),inset 0 -6px 0 var(--school-accent)}
+.schoolNew{border-color:#aac5a9}
 .schoolRole{display:block;flex-basis:100%;font-size:.68rem;color:#66736d;font-weight:500}
 .newTag{font-size:.62rem;color:#325d36;border:1px solid #aac5a9;border-radius:5px;padding:1px 4px;margin-left:auto}
 .source{padding-top:20px;margin-top:20px;border-top:1px solid #dfdfd6;font-size:.82rem;color:#596b66}
@@ -43,3 +43,5 @@
 
 @media(max-width:660px){.heading{align-items:start;flex-wrap:wrap}.controls{margin-left:auto}.controls button{height:44px;width:44px}.nav label{flex-basis:100%}.nav select{flex:1;min-width:0}.schools{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:16px}.school{font-size:.79rem}}
 @media(max-width:390px){.schools{grid-template-columns:1fr}.position{display:none}}
+
+@media(prefers-reduced-motion:reduce){.school{transition:none}}
