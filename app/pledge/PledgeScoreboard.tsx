@@ -69,7 +69,9 @@ export default function PledgeScoreboard({
     <p className={styles.caption}>
       {preview
         ? "Design preview only. Pledge recording and the live count are not enabled."
-        : "Live total of recorded pledges. One browser may represent more than one person, so this is not a verified count of unique fans."}
+        : valid
+          ? "Live total of recorded pledges. One browser may represent more than one person, so this is not a verified count of unique fans."
+          : "The recorded pledge total is temporarily unavailable."}
     </p>
   </section>;
 }
