@@ -62,7 +62,8 @@ export function validatePhotoConsent(value: unknown): PhotoConsentInput {
       input.officialSocialMedia !== true ||
       Object.prototype.hasOwnProperty.call(input, "socialMedia") ||
       Object.prototype.hasOwnProperty.call(input, "ctgPromotion") ||
-      input.consentAttested !== true) {
+      input.consentAttested !== true ||
+      (input.identifiableChildren === true && input.identifiablePeople !== true)) {
     throw new Error("Please complete the permission for this individual photograph.");
   }
   if (input.creditPreference === "named" && !safeText(input.photographerCredit)) {
