@@ -28,7 +28,7 @@ try {
   const page = await fetch(base + "/pledge");
   assert.equal(page.status, 200);
   const html = await page.text();
-  assert.match(html, /Take the Celebrate The Game Pledge/);
+  assert.match(html, /The Respectful Fan Pledge/);
   assert.match(html, /I pledge to cheer for the teams I love and welcome every fan/);
   // The read-only preview must expose all schools, including those absent
   // from the older 102-school sample. No database credentials are used.
