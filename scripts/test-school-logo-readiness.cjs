@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
@@ -9,10 +10,10 @@ const filename = path.join(__dirname, "..", "lib", "schoolIdentity.ts");
 const compiled = ts.transpileModule(fs.readFileSync(filename, "utf8"), {
   compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
 }).outputText;
-const exports = {};
+const moduleExports = {};
 vm.runInNewContext(compiled, {
-  exports,
-  module: { exports },
+  exports: moduleExports,
+  module: { exports: moduleExports },
   Date,
   Object,
   RegExp,
@@ -22,7 +23,7 @@ vm.runInNewContext(compiled, {
   },
 }, { filename: "schoolIdentity.compiled.cjs" });
 
-const { approvedSchoolLogos, getApprovedSchoolLogo } = exports;
+const { approvedSchoolLogos, getApprovedSchoolLogo } = moduleExports;
 const date = new Date("2026-12-08T12:00:00Z");
 const license = (overrides = {}) => ({
   schoolSlug: "example-school",
