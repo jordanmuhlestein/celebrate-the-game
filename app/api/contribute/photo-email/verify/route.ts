@@ -21,7 +21,7 @@ export async function POST(req:NextRequest) {
     },{headers:noStore});
     response.headers.append("Set-Cookie",
       PHOTO_EMAIL_COOKIE+"="+session+
-      "; HttpOnly; Secure; SameSite=Lax; Path=/api/contribute/photo; Max-Age=86400");
+      "; HttpOnly; Secure; SameSite=Lax; Path=/api/contribute; Max-Age=86400");
     return response;
   }catch(error){return failure(error);}
 }
