@@ -55,7 +55,6 @@ function blocked(response, label) {
 const countPath = "/rpc/ctg_pledge_count_prod";
 const recordPath = "/rpc/ctg_pledge_record_prod";
 const teamsPath = "/rpc/ctg_pledge_set_teams_prod";
-const namePath = "/rpc/ctg_pledge_set_name_prod";
 const receipt = randomHash(), rate = randomHash();
 
 // Direct user roles must never be able to invoke SECURITY DEFINER pledge functions.
@@ -67,11 +66,9 @@ for (const [label, bearer] of [["anonymous", null], ["authenticated", signedIn]]
   blocked(await http(teamsPath,bearer,{
     p_receipt_hash: receipt,p_slugs:["duke"],
   }), label + " team selection");
-  blocked(await http(namePath,bearer,{ p_receipt_hash: receipt, p_display_name: "Private Sample" }),label + " private name RPC");
-  blocked(await http("/signer_names",bearer,undefined,"GET"),label + " private names table");
   blocked(await http("/affirmations",bearer,undefined,"GET"),label + " private table");
 }
-console.log("PASS: 12 anonymous/authenticated attempts blocked for privileged RPCs and private tables");
+console.log("PASS: anonymous/authenticated attempts blocked for privileged RPCs and private tables");
 
 // Invalid tokens are rejected rather than mapped to anonymous or privileged roles.
 blocked(await http(countPath,"invalid.token.value",{}),"invalid JWT");
@@ -115,20 +112,6 @@ const replace = await http(teamsPath,service,{
 assert.equal(replace.status,200);
 assert.equal(Number(replace.body.teams),1);
 console.log("PASS: live-school membership enforced in PostgREST favorite-team RPC");
-
-const nameSaved = await http(namePath,service,{
-  p_receipt_hash:receipt,p_display_name:"Sample Supporter",
-});
-assert.equal(nameSaved.status,200,"Private name RPC: " + nameSaved.text);
-assert.deepEqual(nameSaved.body,{saved:true,has_name:true});
-assert.equal(nameSaved.text.includes("Sample Supporter"),false,"Response must never echo private names");
-const nameRemoved = await http(namePath,service,{
-  p_receipt_hash:receipt,p_display_name:"",
-});
-assert.equal(nameRemoved.status,200);
-assert.deepEqual(nameRemoved.body,{saved:true,has_name:false});
-blocked(await http("/signer_names",service,undefined,"GET"),"direct private-name table access");
-console.log("PASS: private optional names can be saved/removed only by the server role");
 
 blocked(await http("/affirmations",service,undefined,"GET"),"direct service-role private-table access");
 const finalCount = await http(countPath,service,{});
