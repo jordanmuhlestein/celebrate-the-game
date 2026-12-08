@@ -13,6 +13,7 @@ const navigationLinks = [
   { href: "/experiences", label: "Experiences" },
   { href: "/conferences", label: "Conferences" },
   { href: "/about", label: "About" },
+  { href: "/pledge", label: "The Pledge" },
   { href: "/contribute", label: "Contribute" },
 ];
 
