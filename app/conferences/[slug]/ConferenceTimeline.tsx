@@ -17,9 +17,10 @@ const conferenceNames: Record<string, string> = {
 function SchoolPill({ member, recent }: {member: HistoryMember; recent: boolean}) {
   const profile = historySchoolColors[member.id];
   const color = /^#[0-9a-f]{6}$/i.test(profile?.primary ?? "") ? profile.primary! : "#255459";
+  const secondary = /^#[0-9a-f]{6}$/i.test(profile?.secondary ?? "") ? profile.secondary! : "#C69647";
   const inner = (
     <span className={`${styles.school} ${recent ? styles.schoolNew : ""}`}
-      style={{ "--school-ink":color, "--school-label":readableTextOn(color) } as CSSProperties}>
+      style={{ "--school-ink":color, "--school-label":readableTextOn(color), "--school-accent":secondary } as CSSProperties}>
       <span className={styles.schoolStripe} aria-hidden="true" />
       <span>{member.name}</span>
       {member.football === "independent" && <span className={styles.schoolRole}>Football independent</span>}
@@ -27,7 +28,7 @@ function SchoolPill({ member, recent }: {member: HistoryMember; recent: boolean}
       {recent && <span className={styles.newTag}>New</span>}
     </span>
   );
-  return profile ? <Link className={styles.schoolLink} href={`/schools/${member.id}`} title={`Explore ${member.name}`}>{inner}</Link> : <span className={styles.schoolLink}>{inner}</span>;
+  return profile ? <Link className={styles.schoolLink} href={`/schools/${member.id}`} title={`Explore ${member.name}`}>{inner}</Link> : member.href ? <a className={styles.schoolLink} href={member.href} target="_blank" rel="noopener noreferrer" title={`Learn about ${member.name}`}>{inner}</a> : <span className={styles.schoolLink}>{inner}</span>;
 }
 
 export default function ConferenceTimeline({ history }: {history: ConferenceHistory}) {
