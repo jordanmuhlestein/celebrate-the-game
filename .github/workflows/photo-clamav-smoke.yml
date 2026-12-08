@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/photo-clamav-smoke.yml"
       - "infra/photo-scanner/compose.smoke.yml"
+      - "infra/photo-scanner/refresh-signatures.sh"
       - "scripts/probe-clamav-socket.mjs"
       - "scripts/probe-ctg-photo-adapters.cjs"
       - "scripts/build-photo-clamav-adapters.cjs"
