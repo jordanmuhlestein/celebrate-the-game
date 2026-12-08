@@ -3,6 +3,7 @@ import {useCallback,useEffect,useMemo,useState} from "react";
 import {createClient} from "@supabase/supabase-js";
 import styles from "../theme.module.css";
 import PhotoSettings from "./PhotoSettings";
+import PhotoReview from "./PhotoReview";
 import {isInbox,queuePriorityLabel,filterAndSortQueue} from "../../lib/editor-queue";
 
 type Photo={id:string;filename:string;scan_status:string;mime_type:string};
@@ -136,6 +137,7 @@ export default function EditorDashboard(){
        <button type="button" className={styles.secondaryButton} onClick={()=>void fetchQueue(token).catch(x=>setMessage(String(x)))}>Refresh queue</button>
      </div>
      <PhotoSettings token={token}/>
+     <PhotoReview token={token}/>
      <div className={styles.stats}>
        <div><strong>{pendingCount}</strong><span>Awaiting your review</span></div>
        <div><strong>{items.filter(i=>i.status==="research"||i.status==="needs_information").length}</strong><span>Needs follow-up</span></div>
