@@ -134,3 +134,13 @@ test("rivalry initials are constrained to one line at desktop and phone sizes", 
   assert.match(css, /\.rivalry \.initials\[data-length="5"\]/);
   assert.match(css, /@media\(max-width:700px\)/);
 });
+
+test("plain-text school fallbacks distinguish Army, Navy, Air Force and BYU", () => {
+  const { schoolFallbackName } = moduleExports;
+  assert.equal(schoolFallbackName("air-force", "United States Air Force Academy"), "AF");
+  assert.equal(schoolFallbackName("army", "United States Military Academy"), "ARMY");
+  assert.equal(schoolFallbackName("navy", "United States Naval Academy"), "NAVY");
+  assert.equal(schoolFallbackName("brigham-young", "Brigham Young University"), "BYU");
+  assert.equal(schoolFallbackName("utah", "University of Utah"), "UTAH");
+  assert.equal(schoolFallbackName("duke", "Duke University"), "Duke University");
+});

@@ -40,6 +40,24 @@ export type SchoolLogoLicense = {
   assets: readonly SchoolLogoAsset[];
 };
 
+
+/**
+ * A handful of institutions need a familiar short text label because the
+ * first two words of their formal name are ambiguous ("United States...").
+ * Text-only identifiers; these are not recreated university logo artwork.
+ */
+export const schoolFallbackLabels: Readonly<Record<string, string>> = Object.freeze({
+  "air-force": "AF",
+  "army": "ARMY",
+  "navy": "NAVY",
+  "brigham-young": "BYU",
+  "utah": "UTAH",
+});
+
+export function schoolFallbackName(schoolSlug: string, original: string): string {
+  return schoolFallbackLabels[schoolSlug] ?? original;
+}
+
 /** Intentionally empty. Do not add entries or image files without permission. */
 export const approvedSchoolLogos: Readonly<Record<string, SchoolLogoLicense>> = Object.freeze({});
 

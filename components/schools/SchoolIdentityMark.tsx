@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useState, type CSSProperties } from "react";
 import { getSchoolInitials } from "@/lib/schoolDirectory";
 import { readableTextOn } from "@/lib/schoolCardTheme";
-import { getApprovedSchoolLogo, type SchoolLogoUse } from "@/lib/schoolIdentity";
+import { getApprovedSchoolLogo, schoolFallbackName, type SchoolLogoUse } from "@/lib/schoolIdentity";
 import styles from "./SchoolIdentityMark.module.css";
 
 type SchoolIdentityMarkProps = {
@@ -45,7 +45,7 @@ export default function SchoolIdentityMark({
     "--mark-ink": readableTextOn(primaryColor),
     "--mark-secondary": secondaryColor,
   } as CSSProperties;
-  const rawInitials = (initialsFrom ?? schoolName).trim();
+  const rawInitials = schoolFallbackName(schoolSlug, (initialsFrom ?? schoolName).trim());
   const initials = /^[A-Z0-9]{2,5}$/.test(rawInitials)
     ? rawInitials : getSchoolInitials(rawInitials);
   return <span className={[styles.mark, styles[variant], canDisplay ? styles.withLogo : ""].filter(Boolean).join(" ")} style={style} aria-hidden="true">
