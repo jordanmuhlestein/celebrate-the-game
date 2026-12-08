@@ -33,14 +33,13 @@ function fakeDatabase() {
   const receipts = new Set();
   const windows = new Map();
   const favorites = new Map();
-  const privateNames = new Map();
   const schools = new Set([
     "duke", "utah", "boise-state", "notre-dame", "wake-forest",
     "miami-(ohio)", "san-jose-state-", "nevada---las-vegas",
   ]);
   const calls = [];
   return {
-    receipts, windows, favorites, privateNames, schools, calls,
+    receipts, windows, favorites, schools, calls,
     async rpc(name, args = {}) {
       calls.push({ name, args });
       if (name === "ctg_pledge_count_prod") {
@@ -57,12 +56,6 @@ function fakeDatabase() {
         }
         receipts.add(args.p_receipt_hash);
         return { data: { status: "recorded", count: receipts.size }, error: null };
-      }
-      if (name === "ctg_pledge_set_name_prod") {
-        if (!receipts.has(args.p_receipt_hash)) return { data: null, error: { code: "P0001" } };
-        if (args.p_display_name === "") privateNames.delete(args.p_receipt_hash);
-        else privateNames.set(args.p_receipt_hash, args.p_display_name);
-        return { data: { saved: true, has_name: privateNames.has(args.p_receipt_hash) }, error: null };
       }
       if (name === "ctg_pledge_set_teams_prod") {
         if (!receipts.has(args.p_receipt_hash)) {
@@ -336,55 +329,14 @@ test("invalid database counter responses fail closed instead of showing zero", a
   } finally { await harness.close(); }
 });
 
-test("real HTTP simulation permits optional founder-private name, replacement and removal only after pledge", async () => {
+test("real HTTP simulation rejects the removed name-collection endpoint", async () => {
   const harness = await startHarness();
   try {
-    const base = harness.base;
-    const beforePledge = await fetch(base + "/api/pledge/name", {
-      method: "POST", headers: json, body: JSON.stringify({ displayName: "A Supporter" }),
+    const response = await fetch(harness.base + "/api/pledge/name", {
+      method: "POST", headers: json, body: JSON.stringify({ displayName: "Test Name" }),
     });
-    assert.equal(beforePledge.status, 401);
-    const first = await fetch(base + "/api/pledge", { method: "POST", headers: json });
-    assert.equal(first.status, 200);
-    const cookie = cookieFrom(first);
-    const crossOrigin = await fetch(base + "/api/pledge/name", {
-      method: "POST", headers: { "origin": "https://evil.example", "cookie": cookie, "content-type": "application/json" },
-      body: JSON.stringify({ displayName: "A Supporter" }),
-    });
-    assert.equal(crossOrigin.status, 403);
-    const html = await fetch(base + "/api/pledge/name", {
-      method: "POST", headers: { ...json, cookie },
-      body: JSON.stringify({ displayName: "<script>" }),
-    });
-    assert.equal(html.status, 400);
-    const email = await fetch(base + "/api/pledge/name", {
-      method: "POST", headers: { ...json, cookie },
-      body: JSON.stringify({ displayName: "private@example.com" }),
-    });
-    assert.equal(email.status, 400);
-    const save = await fetch(base + "/api/pledge/name", {
-      method: "POST", headers: { ...json, cookie },
-      body: JSON.stringify({ displayName: "  José    Fan " }),
-    });
-    assert.equal(save.status, 200);
-    assert.deepEqual(await save.json(), { saved: true, hasName: true });
-    assert.equal(harness.db.privateNames.size,1);
-    assert.equal([...harness.db.privateNames.values()][0],"José Fan");
-    const replace = await fetch(base + "/api/pledge/name", {
-      method: "POST", headers: { ...json, cookie },
-      body: JSON.stringify({ displayName: "Another Supporter" }),
-    });
-    assert.equal(replace.status, 200);
-    assert.equal([...harness.db.privateNames.values()][0],"Another Supporter");
-    assert.ok(!(await replace.clone().text()).includes("Another Supporter"),"Name must not echo to client");
-    const clear = await fetch(base + "/api/pledge/name", {
-      method: "POST", headers: { ...json, cookie },
-      body: JSON.stringify({ displayName: "" }),
-    });
-    assert.equal(clear.status,200);
-    assert.deepEqual(await clear.json(),{ saved:true, hasName:false });
-    assert.equal(harness.db.privateNames.size,0);
-    assert.equal(harness.db.receipts.size,1,"Removing a name must not erase the pledge");
+    assert.equal(response.status, 404);
+    assert.equal(harness.db.receipts.size, 0);
   } finally { await harness.close(); }
 });
 
