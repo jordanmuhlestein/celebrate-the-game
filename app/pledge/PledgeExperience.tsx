@@ -13,7 +13,7 @@ const pledge = [
 ] as const;
 
 type SchoolOption = { slug: string; name: string };
-export default function PledgeExperience({ schools, developmentEnabled }: { schools: SchoolOption[]; developmentEnabled: boolean }) {
+export default function PledgeExperience({ schools, developmentEnabled, productionCountEnabled }: { schools: SchoolOption[]; developmentEnabled: boolean; productionCountEnabled: boolean }) {
   const [confirmed, setConfirmed] = useState(false);
   const confirmationHeadingRef = useRef<HTMLHeadingElement>(null);
   const searchRef = useRef<HTMLInputElement>(null);
@@ -37,11 +37,11 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
   }, []);
 
   useEffect(() => {
-    if (!developmentEnabled) return;
+    if (!developmentEnabled && !productionCountEnabled) return;
     let active = true;
     async function refresh() {
       try {
-        const response = await fetch("/api/pledge", { cache: "no-store" });
+        const response = await fetch(developmentEnabled ? "/api/pledge" : "/api/pledge/count", { cache: "no-store" });
         if (!response.ok) return;
         const data: { count?: number } = await response.json();
         if (active) updateCount(data.count, countRef.current !== null);
@@ -50,7 +50,7 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
     void refresh();
     const interval = window.setInterval(() => void refresh(), 45_000);
     return () => { active = false; window.clearInterval(interval); };
-  }, [developmentEnabled, updateCount]);
+  }, [developmentEnabled, productionCountEnabled, updateCount]);
 
   // After a successful pledge, move focus to the new confirmation heading.
   // Otherwise keyboard and screen-reader users lose the button that held focus.
@@ -108,14 +108,14 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
               {!developmentEnabled && <p className={styles.previewNote}>Design preview only. This button does not record a pledge.</p>}
               {problem && <p role="alert" className={styles.error}>{problem}</p>}
             </div>
-            <PledgeScoreboard count={count} pulseNonce={pulseNonce} preview={!developmentEnabled} />
+            <PledgeScoreboard count={count} pulseNonce={pulseNonce} preview={!developmentEnabled && !productionCountEnabled} />
             </>
           ) : (
             <section className={styles.confirmation} aria-labelledby="pledge-confirmed-heading">
               <h2 id="pledge-confirmed-heading" tabIndex={-1} ref={confirmationHeadingRef}>Welcome to the team. Every team.</h2>
               <p role="status" aria-live="polite">Thank you for celebrating the game with us.</p>
               {!developmentEnabled && <p className={styles.previewNote}>This is a preview of the confirmation experience. No pledge was recorded.</p>}
-              <PledgeScoreboard count={count} pulseNonce={pulseNonce} preview={!developmentEnabled} />
+              <PledgeScoreboard count={count} pulseNonce={pulseNonce} preview={!developmentEnabled && !productionCountEnabled} />
               {schools.length > 0 && (
                 <div className={styles.teams}>
                   <h3>Favorite teams <span>(optional)</span></h3>
