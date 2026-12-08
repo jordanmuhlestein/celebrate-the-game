@@ -104,14 +104,12 @@ BEGIN
  -- regardless of the founder's removal of the weekly quota.
  SELECT count(*) INTO v_burst
  FROM public.ctg_photo_upload_reservations
- WHERE email_digest=v_email AND created_at>=now()-interval '1 hour'
-   AND (state='stored' OR (state='reserved' AND expires_at>now()));
+ WHERE email_digest=v_email AND created_at>=now()-interval '1 hour';
  IF v_burst>=8 THEN RETURN jsonb_build_object('allowed',false,'reason','rate_limit'); END IF;
  SELECT count(*) INTO v_burst
  FROM public.ctg_photo_upload_reservations
  WHERE visitor_digest=p_visitor_digest
-   AND created_at>=now()-interval '24 hours'
-   AND (state='stored' OR (state='reserved' AND expires_at>now()));
+   AND created_at>=now()-interval '24 hours';
  IF v_burst>=35 THEN RETURN jsonb_build_object('allowed',false,'reason','rate_limit'); END IF;
 
  v_extension:=CASE p_mime WHEN 'image/jpeg' THEN 'jpg'
