@@ -90,7 +90,7 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
         <div className={styles.frame}>
           <p className={styles.brand}>Celebrate The Game</p>
           <span className={styles.rule} aria-hidden="true" />
-          <h1 className={styles.heading}>Take the Celebrate The Game Pledge</h1>
+          <h1 className={styles.heading}>The Respectful Fan Pledge</h1>
           <section className={styles.pledge} aria-label="The Respectful Fan Pledge">
             {pledge.map((sentence, index) => (
               <p key={sentence} className={index === pledge.length - 1 ? styles.closing : undefined}>
