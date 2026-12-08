@@ -51,11 +51,16 @@ function fakeDatabase() {
         }
         const attempts = (windows.get(args.p_rate_hash) ?? 0) + 1;
         windows.set(args.p_rate_hash, attempts);
-        if (attempts > 10) {
+        if (attempts > 250) {
           return { data: { status: "rate_limited" }, error: null };
         }
         receipts.add(args.p_receipt_hash);
         return { data: { status: "recorded", count: receipts.size }, error: null };
+      }
+      if (name === "ctg_pledge_withdraw_prod") {
+        const withdrawn = receipts.delete(args.p_receipt_hash);
+        favorites.delete(args.p_receipt_hash);
+        return { data: { withdrawn, count: receipts.size }, error: null };
       }
       if (name === "ctg_pledge_set_teams_prod") {
         if (!receipts.has(args.p_receipt_hash)) {
@@ -131,6 +136,8 @@ test("simulated HTTP refuses writes and counts when the production switch is off
     const post = await fetch(harness.base + "/api/pledge", { method: "POST", headers: json });
     assert.equal(post.status, 503);
     assert.equal(post.headers.get("set-cookie"), null);
+    const withdraw = await fetch(harness.base + "/api/pledge/withdraw", { method: "POST", headers: json });
+    assert.equal(withdraw.status, 503);
     assert.equal(harness.db.calls.length, 0);
     assert.match(count.headers.get("cache-control"), /no-store/);
   } finally { await harness.close(); }
@@ -278,20 +285,29 @@ test("HTTP rejects malformed, overlarge and unexpected payloads before database 
   } finally { await harness.close(); }
 });
 
-test("HTTP rate limiting cannot be evaded by spoofed forwarded-for request headers", async () => {
+test("HTTP rate limiting honors approved 250/hour while ignoring spoofed forwarded-for headers", async () => {
   const harness = await startHarness();
   try {
     const base = harness.base;
-    for (let i = 1; i <= 11; i++) {
-      const response = await fetch(base + "/api/pledge", {
-        method: "POST",
-        headers: { ...json, "x-forwarded-for": "203.0.113." + i },
-      });
-      assert.equal(response.status, i <= 10 ? 200 : 429, "Rate bucket request " + i);
-      if (i === 11) assert.equal(response.headers.get("set-cookie"), null);
-    }
-    assert.equal(harness.db.receipts.size, 10);
-    assert.equal(harness.db.windows.size, 1, "Client-supplied forwarded-for must not change trusted bucket");
+    const first = await fetch(base + "/api/pledge", {
+      method: "POST", headers: { ...json, "x-forwarded-for": "203.0.113.1" },
+    });
+    assert.equal(first.status, 200);
+    const bucket = [...harness.db.windows.keys()][0];
+    // Seed a synthetic service-side bucket: exercise the HTTP boundary quickly
+    // without issuing hundreds of real HTTP requests in every regression run.
+    harness.db.windows.set(bucket, 249);
+    const atLimit = await fetch(base + "/api/pledge", {
+      method: "POST", headers: { ...json, "x-forwarded-for": "203.0.113.2" },
+    });
+    assert.equal(atLimit.status, 200);
+    const limited = await fetch(base + "/api/pledge", {
+      method: "POST", headers: { ...json, "x-forwarded-for": "203.0.113.3" },
+    });
+    assert.equal(limited.status, 429);
+    assert.equal(limited.headers.get("set-cookie"), null);
+    assert.equal(harness.db.receipts.size, 2);
+    assert.equal(harness.db.windows.size, 1, "Client-controlled IP headers cannot bypass shared bucket");
   } finally { await harness.close(); }
 });
 
@@ -363,5 +379,83 @@ test("production HTTP route wiring remains off until separate launch and proxy-v
   assert.match(source, /productionPledgeConfigured/);
   assert.match(source, /productionPledgeOriginAllowed/);
   assert.match(source, /ctg_pledge_set_teams_prod/);
+  assert.match(source, /ctg_pledge_withdraw_prod/);
   assert.doesNotMatch(source, /pledgeSchoolCatalog|fixtureTables/);
+});
+
+
+test("anonymous withdrawal requires a receipt, same origin, and explicit empty confirmation payload", async () => {
+  const harness = await startHarness();
+  try {
+    const base = harness.base;
+    const noCookie = await fetch(base + "/api/pledge/withdraw", {
+      method: "POST", headers: json, body: "{}",
+    });
+    assert.equal(noCookie.status, 401);
+    const originalCalls = harness.db.calls.length;
+    const recorded = await fetch(base + "/api/pledge", { method: "POST", headers: json });
+    assert.equal(recorded.status, 200);
+    const cookie = cookieFrom(recorded);
+    const selected = await fetch(base + "/api/pledge/teams", {
+      method: "POST", headers: { ...json, cookie }, body: JSON.stringify({ slugs: ["duke"] }),
+    });
+    assert.equal(selected.status, 200);
+    assert.equal(harness.db.receipts.size, 1);
+    assert.equal(harness.db.favorites.size, 1);
+    for (const headers of [
+      { ...json, cookie, origin: "https://evil.example" },
+      { ...json, cookie, "x-test-host": "www.celebratethegame.org" },
+    ]) {
+      const rejected = await fetch(base + "/api/pledge/withdraw", {
+        method: "POST", headers, body: "{}",
+      });
+      assert.equal(rejected.status, 403);
+      assert.equal(rejected.headers.get("set-cookie"), null);
+    }
+    const bad = await fetch(base + "/api/pledge/withdraw", {
+      method: "POST", headers: { ...json, cookie }, body: JSON.stringify({ email: "unwanted@example.org" }),
+    });
+    assert.equal(bad.status, 400);
+    assert.equal(harness.db.receipts.size, 1, "Unsafe inputs must never delete the pledge");
+    const withdrawn = await fetch(base + "/api/pledge/withdraw", {
+      method: "POST", headers: { ...json, cookie }, body: "{}",
+    });
+    assert.equal(withdrawn.status, 200);
+    assert.deepEqual(await withdrawn.json(), { withdrawn: true, count: 0 });
+    const cleared = withdrawn.headers.get("set-cookie");
+    assert.match(cleared, /^ctg_pledge_receipt=;/);
+    for (const attribute of ["max-age=0", "httponly", "secure", "samesite=lax", "path=/"]) {
+      assert.ok(cleared.toLowerCase().includes(attribute), "Missing removal cookie attribute " + attribute);
+    }
+    assert.equal(harness.db.receipts.size, 0);
+    assert.equal(harness.db.favorites.size, 0, "Favorite teams must be removed with withdrawal");
+    const repeat = await fetch(base + "/api/pledge/withdraw", {
+      method: "POST", headers: { ...json, cookie }, body: "{}",
+    });
+    assert.equal(repeat.status, 200);
+    assert.deepEqual(await repeat.json(), { withdrawn: false, count: 0 });
+    assert.match(repeat.headers.get("set-cookie"), /max-age=0/i);
+    assert.equal((await fetch(base + "/api/pledge", { method: "GET" })).status, 200);
+    assert.equal((await fetch(base + "/api/pledge/withdraw", { method: "GET" })).status, 405);
+    assert.ok(harness.db.calls.length > originalCalls);
+  } finally { await harness.close(); }
+});
+
+test("withdrawal errors fail closed, keeping the browser receipt for retry", async () => {
+  const db = fakeDatabase();
+  const liveRpc = db.rpc.bind(db);
+  db.rpc = async (name, args) => name === "ctg_pledge_withdraw_prod"
+    ? { data: null, error: { code: "SIMULATED_DOWN" } }
+    : liveRpc(name, args);
+  const harness = await startHarness({ db });
+  try {
+    const recorded = await fetch(harness.base + "/api/pledge", { method: "POST", headers: json });
+    const cookie = cookieFrom(recorded);
+    const result = await fetch(harness.base + "/api/pledge/withdraw", {
+      method: "POST", headers: { ...json, cookie }, body: "{}",
+    });
+    assert.equal(result.status, 503);
+    assert.equal(result.headers.get("set-cookie"), null, "Do not clear cookie if DB withdrawal failed");
+    assert.equal(db.receipts.size, 1);
+  } finally { await harness.close(); }
 });
