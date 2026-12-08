@@ -36,7 +36,7 @@ const archivedInstitutionUrls: Record<string,string> = {
   "saint-louis": "https://slubillikens.com/",
   "gonzaga": "https://gozags.com/",
   "southwestern-texas": "https://www.southwesternpirates.com/",
-  "phillips": "https://www.okhistory.org/publications/enc/entry?entry=PH007",
+  "phillips": "https://www.okhistory.org/publications/enc/entry.php?entry=PH005",
   "idaho": "https://govandals.com/",
   "montana": "https://gogriz.com/",
   "grand-canyon": "https://gculopes.com/",
