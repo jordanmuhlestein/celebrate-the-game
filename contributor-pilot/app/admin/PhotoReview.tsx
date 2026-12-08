@@ -30,6 +30,7 @@ export default function PhotoReview({token}:{token:string}){
   const [preview,setPreview]=useState<string|null>(null);
   const [filter,setFilter]=useState("awaiting_review");
   const [note,setNote]=useState("");
+  const [holdReason,setHoldReason]=useState("privacy_concern");
   const [busy,setBusy]=useState(false);
   const [error,setError]=useState("");
   const [message,setMessage]=useState("");
@@ -114,6 +115,29 @@ export default function PhotoReview({token}:{token:string}){
     }finally{setBusy(false);}
   }
 
+  async function placeHold() {
+    if(!selected||busy||!enabled)return;
+    if(!window.confirm(
+      "Place this photograph on a one-way safety hold? It will immediately disappear from your review queue. This does not delete evidence or publish anything."
+    ))return;
+    setBusy(true);setError("");setMessage("");
+    try{
+      const response=await fetch("/api/editor/photo-hold",{
+        method:"POST",cache:"no-store",
+        headers:{"Content-Type":"application/json",Authorization:`Bearer ${token}`},
+        body:JSON.stringify({photoId:selected,reason:holdReason}),
+      });
+      const result=await response.json() as {held?:boolean;error?:string};
+      if(!response.ok||result.held!==true)
+        throw new Error(result.error||"The photograph could not be held.");
+      setSelected(null);setPreview(null);setNote("");
+      await reload();
+      setMessage("Safety hold recorded. The image is excluded from private review; nothing was published or deleted.");
+    }catch(e){
+      setError(e instanceof Error?e.message:"Unable to record safety hold.");
+    }finally{setBusy(false);}
+  }
+
   const visible=photos.filter(p=>filter==="all"||p.editorial_status===filter);
   const current=photos.find(p=>p.photo_id===selected);
 
@@ -191,6 +215,31 @@ export default function PhotoReview({token}:{token:string}){
               onClick={()=>void decide("needs_follow_up")}>Needs follow-up</button>
             <button type="button" className={styles.secondaryButton} disabled={busy}
               onClick={()=>void decide("decline")}>Decline</button>
+          </div>
+          <div className={styles.panel} style={{marginTop:18}}>
+            <h3>Safety hold</h3>
+            <p className={styles.hint}>
+              Use this for a privacy complaint, disputed rights, a technical recheck,
+              or a content-safety concern. The photograph is restricted immediately.
+              Do not use the ordinary editorial queue to investigate suspected
+              illegal material; follow the separate incident procedure.
+            </p>
+            <label className={styles.field}>Reason for precautionary hold
+              <select value={holdReason} onChange={e=>setHoldReason(e.target.value)}
+                disabled={busy}>
+                <option value="privacy_concern">Privacy concern</option>
+                <option value="rights_dispute">Disputed rights or photo credit</option>
+                <option value="technical_recheck">Technical or screening recheck</option>
+                <option value="content_safety_escalation">Escalate a content-safety concern</option>
+              </select>
+            </label>
+            <button type="button" className={styles.secondaryButton} disabled={busy}
+              onClick={()=>void placeHold()}>Place on safety hold</button>
+            <p className={styles.hint}>
+              A precautionary hold is not a verified copyright withdrawal,
+              a legal finding, or a deletion. Releasing a hold requires a
+              separately authorized review process.
+            </p>
           </div>
         </div>}
       </>}
