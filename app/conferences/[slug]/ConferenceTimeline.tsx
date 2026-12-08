@@ -23,8 +23,16 @@ const externalDestinations: Record<string, string> = {
   caa: "https://caasports.com/",
   a10: "https://atlantic10.com/"
 };
-function ConferenceDestinationLink({slug}:{slug:string}) {
-  const label = conferenceNames[slug] ?? slug;
+function ConferenceDestinationLink({slug, year}:{slug:string;year:number}) {
+  // Conference destinations show the period-appropriate name while their links
+  // remain directed to the existing CTG history or current conference page.
+  let label = conferenceNames[slug] ?? slug;
+  if(slug==="pac-12" && year>=1978 && year<2011) label="Pac-10 (later Pac-12)";
+  if(slug==="pac-12" && year>=1968 && year<1978) label="Pac-8 (later Pac-12)";
+  if(slug==="wac" && year<2026) label="Western Athletic Conference (now UAC)";
+  if(slug==="big-eight") label=year<1948 ? "Big Six" : year<1958 ? "Big Seven" : "Big Eight";
+  if(slug==="aac" && year<2025) label="American Athletic Conference";
+  if(slug==="caa" && year<2023) label="Colonial Athletic Association (now Coastal)";
   if (historicalDestinations.has(slug)) return <Link href={`/conferences/history/${slug}`}>{label}</Link>;
   if (externalDestinations[slug]) return <a href={externalDestinations[slug]} target="_blank" rel="noopener noreferrer">{label}</a>;
   return <Link href={`/conferences/${slug}`}>{label}</Link>;
@@ -136,7 +144,7 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
             <p className={styles.note}>{event.note}</p>
             {(event.added?.length||event.removed?.length) ? <div className={styles.changes}>
               {!!event.added?.length&&<p><strong>Joined:</strong> {event.added.map((s,i)=><span key={s.id}>{i>0?", ":""}<HistoricalSchoolLink id={s.id} name={s.name}/></span>)}</p>}
-              {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}<HistoricalSchoolLink id={s.id} name={s.name}/>{s.to ? <> → <ConferenceDestinationLink slug={s.to}/></> : null}</span>)}</p>}
+              {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}<HistoricalSchoolLink id={s.id} name={s.name}/>{s.to ? <> → <ConferenceDestinationLink slug={s.to} year={event.year}/></> : null}</span>)}</p>}
             </div> : null}
             <div className={styles.rosterTitle}>{closedThisYear ? "Final members before the conference closed" : `Conference membership in ${event.year}`}</div>
             {closedThisYear && <p className={styles.closureNote}>These schools belonged to the conference immediately before its final departure or dissolution. The links above follow their next chapters.</p>}
