@@ -34,7 +34,7 @@ test("only development route can save or clear name using a verified pledge rece
   assert.match(ui,/Want to share your name\?/);
   assert.match(ui,/after a successful pledge|setConfirmed\(true\)/);
   assert.match(ui,/Save my name privately/);
-  assert.match(ui,/Remove my name/);
+  assert.match(ui,/Remove a saved name/);
   assert.match(ui,/Your name will not appear publicly/);
   assert.match(ui,/\/api\/pledge\/name/);
   assert.match(ui,/if \(!developmentEnabled \|\| nameSaving\) return;/);
