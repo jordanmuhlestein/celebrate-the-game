@@ -201,9 +201,9 @@ BEGIN
 
  INSERT INTO public.ctg_photo_submissions
  (photo_id,submission_id,object_path,original_filename,reported_mime_type,
-  reported_size_bytes,verified_sha256,screening_state,screening_details)
+  reported_size_bytes,screening_state,screening_details)
  VALUES(p_photo_id,NULL,r.object_path,r.original_filename,r.declared_mime,
-  r.declared_bytes,p_original_sha256,'awaiting_scan',
+  r.declared_bytes,'awaiting_scan',
   jsonb_build_object('source','staged_private_direct_upload'));
 
  INSERT INTO public.ctg_photo_license_acceptances
