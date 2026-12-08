@@ -12,8 +12,24 @@ import styles from "./ConferenceTimeline.module.css";
 const conferenceNames: Record<string, string> = {
   acc:"ACC", "big-ten":"Big Ten", sec:"SEC", "big-12":"Big 12",
   "pac-12":"Pac-12", "mountain-west":"Mountain West", cusa:"Conference USA",
-  aac:"American", mac:"MAC", "sun-belt":"Sun Belt", wac:"Western Athletic Conference", horizon:"Horizon League"
+  aac:"American", mac:"MAC", "sun-belt":"Sun Belt", wac:"WAC / United Athletic", horizon:"Horizon League",
+  "big-eight":"Big Six / Big Seven / Big Eight", "big-east":"Big East", "missouri-valley":"Missouri Valley",
+  "southern-conference":"Southern Conference", pcc:"Pacific Coast Conference", swc:"Southwest Conference",
+  caa:"Coastal Athletic Association", a10:"Atlantic 10"
 };
+const historicalDestinations = new Set(["wac", "big-eight", "big-east", "missouri-valley", "southern-conference", "pcc", "swc"]);
+const externalDestinations: Record<string, string> = {
+  horizon: "https://horizonleague.org/",
+  caa: "https://caasports.com/",
+  a10: "https://atlantic10.com/"
+};
+function ConferenceDestinationLink({slug}:{slug:string}) {
+  const label = conferenceNames[slug] ?? slug;
+  if (historicalDestinations.has(slug)) return <Link href={`/conferences/history/${slug}`}>{label}</Link>;
+  if (externalDestinations[slug]) return <a href={externalDestinations[slug]} target="_blank" rel="noopener noreferrer">{label}</a>;
+  return <Link href={`/conferences/${slug}`}>{label}</Link>;
+}
+
 function SchoolPill({ member, recent }: {member: HistoryMember; recent: boolean}) {
   const profile = historySchoolColors[member.id];
   const color = /^#[0-9a-f]{6}$/i.test(profile?.primary ?? "") ? profile.primary! : "#255459";
@@ -107,10 +123,8 @@ export default function ConferenceTimeline({ history }: {history: ConferenceHist
             <h3>{event.title}</h3>
             <p className={styles.note}>{event.note}</p>
             {(event.added?.length||event.removed?.length) ? <div className={styles.changes}>
-              {!!event.added?.length&&<p><strong>Joined:</strong> {event.added.map(s=>s.name).join(", ")}</p>}
-              {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}<HistoricalSchoolLink id={s.id} name={s.name}/>{s.to ? <> → {(s.to === "wac" || s.to === "horizon")
-  ? <a href={s.to === "wac" ? "https://wacsports.com/" : "https://horizonleague.org/"} target="_blank" rel="noopener noreferrer">{conferenceNames[s.to]}</a>
-  : <Link href={`/conferences/${s.to}`}>{conferenceNames[s.to]??s.to}</Link>}</> : null}</span>)}</p>}
+              {!!event.added?.length&&<p><strong>Joined:</strong> {event.added.map((s,i)=><span key={s.id}>{i>0?", ":""}<HistoricalSchoolLink id={s.id} name={s.name}/></span>)}</p>}
+              {!!event.removed?.length&&<p><strong>Departed:</strong> {event.removed.map((s,i)=><span key={s.id}>{i>0?", ":""}<HistoricalSchoolLink id={s.id} name={s.name}/>{s.to ? <> → <ConferenceDestinationLink slug={s.to}/></> : null}</span>)}</p>}
             </div> : null}
             <div className={styles.rosterTitle}>Conference membership in {event.year}</div>
             <div className={styles.schools}>{roster.map(member=><SchoolPill key={member.id} member={member} recent={incoming.has(member.id)}/>)}</div>
