@@ -116,8 +116,10 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
             and we&apos;re not accepting image attachments by email while those protections are being tested.
           </p>
           <p>
-            <strong>Stories and corrections are open now.</strong> You can tell us about a favorite
-            photograph, tradition, or memory without sending the image itself.
+            <strong>{intakeEnabled ? "Stories and corrections are open now." : "Stories and corrections are temporarily paused."}</strong>{" "}
+            {intakeEnabled
+              ? "You can tell us about a favorite photograph, tradition, or memory without sending the image itself."
+              : "You can explore the story and correction forms, but submissions are not being accepted at the moment."}
           </p>
           <div className={styles.photoActions}>
             <button type="button" onClick={() => { setKind("story"); setError(""); }}>
