@@ -11,7 +11,7 @@ const root=path.resolve(__dirname,"..");
 const photoId="01111111-1111-4111-8111-111111111111";
 const origin="https://preview.example.invalid";
 const saved={...process.env};
-const state={rows:[],approved:false,previewPath:null,downloads:0,authCalls:0,rpcCalls:0};
+const state={rows:[],approved:false,held:false,holdReason:null,previewPath:null,downloads:0,authCalls:0,rpcCalls:0};
 const safePath="safe/"+photoId+"/cleared-preview.webp";
 const webp=Buffer.from("RIFF1234WEBPVP8 ", "ascii");
 
@@ -49,6 +49,8 @@ function configure(){
   });
   state.rows=[];
   state.approved=false;
+  state.held=false;
+  state.holdReason=null;
   state.previewPath=null;
   state.downloads=0;
   state.authCalls=0;
@@ -79,8 +81,12 @@ const mockSupabase={
     },
     rpc:async(name,args)=>{
       state.rpcCalls++;
-      assert.equal(name,"ctg_photo_editorial_decide");
       assert.equal(args.p_founder_id,"mock-founder-id");
+      if(name==="ctg_photo_place_safety_hold"){
+        state.holdReason=args.p_reason;
+        return {data:state.held,error:null};
+      }
+      assert.equal(name,"ctg_photo_editorial_decide");
       return {data:state.approved,error:null};
     },
     storage:{
@@ -101,8 +107,8 @@ function get(url="/api/editor/photo-review",token="valid-founder"){
   if(token)headers.authorization="Bearer "+token;
   return new Request(origin+url,{headers});
 }
-function post(body,token="valid-founder",correctOrigin=true){
-  return new Request(origin+"/api/editor/photo-review",{
+function post(body,token="valid-founder",correctOrigin=true,route="/api/editor/photo-review"){
+  return new Request(origin+route,{
     method:"POST",
     headers:{"content-type":"application/json",
       ...(correctOrigin?{origin}:{}),
@@ -117,6 +123,7 @@ test("founder photo queue is disabled until independent release gate and never e
   const preview=loadTS("app/api/editor/photo-review/[photoId]/preview/route.ts",{
     "../../../../../../lib/server":server,
   });
+  const hold=loadTS("app/api/editor/photo-hold/route.ts",{"../../../../lib/server":server});
   const getPreview=req=>preview.GET(req,{params:Promise.resolve({photoId})});
   try{
     await t.test("unauthorized visitors cannot see anything, even metadata",async()=>{
@@ -186,6 +193,30 @@ test("founder photo queue is disabled until independent release gate and never e
       const response=await getPreview(get("/api/editor/photo-review/"+photoId+"/preview"));
       assert.equal(response.status,503);
       assert.equal(state.downloads,old);
+    });
+    await t.test("safety hold is still available when the photo review UI is disabled",async()=>{
+      const url="/api/editor/photo-hold";
+      const makeHold=(reason="privacy_concern",token="valid-founder",sameOrigin=true)=>
+        post({photoId,reason},token,sameOrigin,url);
+      const before=state.rpcCalls;
+      assert.equal((await hold.POST(makeHold("privacy_concern",null))).status,401);
+      assert.equal((await hold.POST(makeHold("privacy_concern","valid-founder",false))).status,403);
+      assert.equal((await hold.POST(makeHold("release_hold"))).status,400);
+      assert.equal((await hold.POST(post({photoId,reason:"privacy_concern",public:true},
+        "valid-founder",true,url))).status,400);
+      assert.equal(state.rpcCalls,before);
+      state.held=false;
+      assert.equal((await hold.POST(makeHold())).status,409);
+      state.held=true;
+      const accepted=await hold.POST(makeHold("content_safety_escalation"));
+      assert.equal(accepted.status,200);
+      assert.equal(accepted.headers.get("cache-control"),"private, no-store");
+      const body=await accepted.json();
+      assert.equal(body.held,true);
+      assert.equal(body.publication,false);
+      assert.equal(state.holdReason,"content_safety_escalation");
+      assert.equal(state.downloads,1);
+      assert.equal((await hold.GET()).status,405);
     });
   }finally{
     for(const key of Object.keys(process.env))if(!(key in saved))delete process.env[key];
