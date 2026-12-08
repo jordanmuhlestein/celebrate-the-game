@@ -191,7 +191,7 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
               {productionRecordingEnabled && receiptState === "pledged" && (
                 <p role="status" className={styles.note}>
                   Your pledge is already counted. Returning to this page will not add another.
-                  {" "}<button type="button" className={styles.reset} onClick={() => setConfirmed(true)}>View your pledge</button>
+                  {" "}<Link href="/pledge/print">Print or save your pledge</Link>
                 </p>
               )}
               {productionRecordingEnabled && receiptState === "error" && (
