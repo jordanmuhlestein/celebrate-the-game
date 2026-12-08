@@ -1,4 +1,4 @@
-name: Pledge PostgreSQL 17 staging (disposable, no Supabase)
+name: Pledge PostgreSQL/PostgREST staging (disposable, no Supabase)
 
 on:
   pull_request:
@@ -6,6 +6,7 @@ on:
     paths:
       - 'docs/pledge/PROPOSED-PRODUCTION-SCHEMA.sql'
       - 'scripts/check-pledge-postgres-staging.mjs'
+      - 'scripts/check-pledge-postgrest-http.mjs'
       - '.github/workflows/pledge-postgres-staging.yml'
   workflow_dispatch:
 
@@ -14,7 +15,7 @@ permissions:
 
 jobs:
   postgres-staging:
-    name: Real roles, RLS, concurrency in disposable PostgreSQL 17
+    name: Real Postgres concurrency and PostgREST role permissions
     runs-on: ubuntu-latest
     timeout-minutes: 15
     services:
@@ -58,3 +59,34 @@ jobs:
           pg_isready -h 127.0.0.1 -p 5432 -U postgres -d ctg_pledge_ci_only
       - name: Verify guarded SQL and real concurrent database behavior
         run: node scripts/check-pledge-postgres-staging.mjs
+      - name: Probe real PostgREST HTTP grants with disposable roles and synthetic JWTs
+        shell: bash
+        env:
+          CTG_STAGING_POSTGREST_HOST: http://127.0.0.1:3410
+          CTG_STAGING_JWT_SECRET: ci-only-pledge-api-token-signer-never-use-on-public-systems-2026
+        run: |
+          set -euo pipefail
+          # These roles and passwords exist only in disposable PostgreSQL.
+          psql -v ON_ERROR_STOP=1 -c "create role ctg_pledge_ci_authenticator login password 'ctg_pledge_ci_dummy_only' noinherit; grant anon, authenticated, service_role to ctg_pledge_ci_authenticator;"
+          docker run -d --rm --network host --name ctg-pledge-postgrest-ci \
+            -e PGRST_DB_URI="postgres://ctg_pledge_ci_authenticator:ctg_pledge_ci_dummy_only@127.0.0.1:5432/ctg_pledge_ci_only" \
+            -e PGRST_DB_SCHEMAS=public \
+            -e PGRST_DB_ANON_ROLE=anon \
+            -e PGRST_JWT_SECRET="$CTG_STAGING_JWT_SECRET" \
+            -e PGRST_SERVER_HOST=127.0.0.1 \
+            -e PGRST_SERVER_PORT=3410 \
+            postgrest/postgrest:v14.18
+          trap 'docker rm -f ctg-pledge-postgrest-ci >/dev/null 2>&1 || true' EXIT
+          ready=0
+          for i in $(seq 1 60); do
+            if curl -fsS -o /dev/null http://127.0.0.1:3410/; then
+              ready=1
+              break
+            fi
+            sleep 1
+          done
+          if [ "$ready" != "1" ]; then
+            docker logs --tail 45 ctg-pledge-postgrest-ci || true
+            exit 1
+          fi
+          node scripts/check-pledge-postgrest-http.mjs
