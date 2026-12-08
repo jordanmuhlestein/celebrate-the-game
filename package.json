@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test:rivalries": "node --test scripts/test-curated-rivalries.cjs"
+    "test:rivalries": "node --test scripts/test-curated-rivalries.cjs",
+    "test:conference-timelines": "node scripts/check-conference-membership-timelines.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.118.0",
