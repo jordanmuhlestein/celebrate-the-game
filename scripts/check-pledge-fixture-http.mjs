@@ -37,6 +37,8 @@ try {
   }
   assert.match(html, /Design preview only/);
 
+  const productionCount = await fetch(base + "/api/pledge/count");
+  assert.equal(productionCount.status, 503, "fixture cannot read production aggregate");
   const count = await fetch(base + "/api/pledge");
   assert.equal(count.status, 503, "fixture cannot read development count");
   const submit = await fetch(base + "/api/pledge", { method: "POST", headers: { origin: base } });
