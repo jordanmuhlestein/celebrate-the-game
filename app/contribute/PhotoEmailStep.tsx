@@ -1,6 +1,6 @@
 "use client";
 
-import {useEffect,useState, type FormEvent} from "react";
+import {useEffect,useState} from "react";
 import styles from "./Contribute.module.css";
 
 /**
@@ -27,9 +27,12 @@ export default function PhotoEmailStep() {
     return ()=>{active=false;};
   },[]);
 
-  async function request(event:FormEvent<HTMLFormElement>) {
-    event.preventDefault();
+  async function request() {
     if(busy)return;
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(address.trim())) {
+      setMessage("Please enter a valid email address.");
+      return;
+    }
     setBusy(true);setMessage("");
     try {
       const response=await fetch("/api/contribute/photo-email/request",{
@@ -49,7 +52,7 @@ export default function PhotoEmailStep() {
     <h3>Email verification</h3>
     {verified
       ? <p role="status">✓ Your email is verified for this browser. Photographs remain unpublished until editorial approval.</p>
-      : <form onSubmit={event=>void request(event)}>
+      : <div>
           <label className={styles.field}>
             <span>Your email address</span>
             <input type="email" required autoComplete="email"
@@ -57,14 +60,14 @@ export default function PhotoEmailStep() {
               onChange={event=>setAddress(event.target.value)}
               placeholder="you@example.com"/>
           </label>
-          <button className={styles.photoDraftRemove} type="submit" disabled={busy}>
+          <button className={styles.photoDraftRemove} type="button" onClick={()=>void request()} disabled={busy}>
             {busy?"Sending verification…":"Email me a verification link"}
           </button>
           <p className={styles.photoDraftFine}>
             No account or password required. The link expires in 20 minutes.
             Verification is necessary but does not upload a photograph.
           </p>
-        </form>}
+        </div>}
     {message&&<p role="status" aria-live="polite">{message}</p>}
   </section>;
 }
