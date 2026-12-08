@@ -30,6 +30,8 @@ type PhotoDraft = {
 export default function PhotoContributionDraft() {
   const [photos, setPhotos] = useState<PhotoDraft[]>([]);
   const [error, setError] = useState("");
+  const uploadUiEnabled = process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" &&
+    process.env.NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED === "1";
   function select(event: ChangeEvent<HTMLInputElement>) {
     const selected = Array.from(event.target.files ?? []);
     event.target.value = "";
@@ -56,10 +58,10 @@ export default function PhotoContributionDraft() {
   return (
     <section className={styles.photoDraft} aria-label="Photo contribution preparation">
       <p className={styles.photoDraftIntro}>
-        <strong>Photograph permissions · Private pilot preview</strong>
-        You can explore the permissions below. No photographs are uploaded,
-        stored, submitted, or sent to an editor yet. The private email verification
-        step is separately gated until security testing is complete.
+        <strong>{uploadUiEnabled ? "Fan photograph contribution" : "Photograph permissions · Private pilot preview"}</strong>
+        {uploadUiEnabled
+          ? "Verify your email, choose photographs, and grant permission for each. Every file stays private until safety and founder reviews are complete; submission does not guarantee publication."
+          : "You can explore the permissions below. No photographs are uploaded, stored, submitted, or sent to an editor yet. The private email verification step is separately gated until security testing is complete."}
       </p>
       {process.env.NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED === "1" && <PhotoEmailStep />}
       <label className={styles.field}>
@@ -68,7 +70,7 @@ export default function PhotoContributionDraft() {
           onChange={select} aria-describedby="photoDraftHelp" />
       </label>
       <p id="photoDraftHelp" className={styles.photoDraftFine}>
-        JPG, PNG, or WebP · up to 10 MB each. Files remain on your device in this preview.
+        JPG, PNG, or WebP · up to 10 MB each. {uploadUiEnabled ? "Files are sent only when you select Submit for private review." : "Files remain on your device in this preview."}
       </p>
       {error && <p role="alert" className={styles.submissionError}>{error}</p>}
       {photos.map((photo, index) => (
@@ -132,11 +134,10 @@ export default function PhotoContributionDraft() {
           </button>
         </fieldset>
       ))}
-      {process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" &&
-        photos.length > 0 && <PhotoSubmitControls photos={photos}/>}
+      {uploadUiEnabled && photos.length > 0 && <PhotoSubmitControls photos={photos}/>}
       {photos.length > 0 && <p className={styles.photoDraftFine} role="status">
         {photos.length} photograph{photos.length === 1 ? "" : "s"} selected locally.
-        No submission has occurred.
+        {uploadUiEnabled ? " A private receipt is required for each upload." : " No submission has occurred."}
       </p>}
     </section>
   );
