@@ -340,11 +340,23 @@ test("real HTTP simulation rejects the removed name-collection endpoint", async 
   } finally { await harness.close(); }
 });
 
-test("proposed HTTP module is not wired to production pledge routes or to credentials", () => {
+test("production HTTP route wiring remains off until separate launch and proxy-verification gates", () => {
   const pledge = fs.readFileSync(path.resolve(__dirname, "../app/api/pledge/route.ts"), "utf8");
   const teams = fs.readFileSync(path.resolve(__dirname, "../app/api/pledge/teams/route.ts"), "utf8");
   const source = fs.readFileSync(path.resolve(__dirname, "../lib/pledge/production-http.mjs"), "utf8");
-  assert.doesNotMatch(pledge + teams, /production-http|handleProductionPledgeHttp|ctg_pledge_.*_prod/);
+  const gate = fs.readFileSync(path.resolve(__dirname, "../lib/pledge/production-write.ts"), "utf8");
+  const fixtureConfig = fs.readFileSync(path.resolve(__dirname, "../next.config.ts"), "utf8");
+  for (const route of [pledge, teams]) {
+    assert.match(route, /productionPledgeWritesEnabled\(\)/);
+    assert.match(route, /handleProductionPledgeRequest\(request\)/);
+  }
+  assert.match(gate, /CTG_PLEDGE_PROD_COUNT_ENABLED === "1"/);
+  assert.match(gate, /CTG_PLEDGE_PROD_PROXY_VERIFIED === "1"/);
+  assert.match(gate, /productionPledgeConfigured\(process\.env\)/);
+  assert.match(gate, /x-vercel-forwarded-for/);
+  assert.match(gate, /isIP\(source\)/);
+  assert.doesNotMatch(gate, /x-real-ip/);
+  assert.match(fixtureConfig, /"@\/lib\/pledge\/production-write": pledgeWriteStub/);
   assert.doesNotMatch(source, /createClient|service_role|sb_secret_|process\.env/);
   assert.match(source, /productionPledgeConfigured/);
   assert.match(source, /productionPledgeOriginAllowed/);
