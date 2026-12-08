@@ -81,3 +81,8 @@ Diagnostic booleans:
 The diagnostic also has a pure Node regression suite and a fixture HTTP smoke test, but those are **simulation only**. The Vercel project previously had automatic preview deployments disabled; no preview is presumed to exist. No deployment, environment variable, production SQL, or custom domain was changed by this work.
 
 Relevant official documentation: https://vercel.com/docs/headers/request-headers .
+
+
+### Automatic diagnostic expiration
+
+The diagnostic now also requires `CTG_PLEDGE_PROXY_DIAGNOSTIC_UNTIL` as a Unix epoch **milliseconds** timestamp strictly in the future and no more than one hour away. Once expired, every request returns 404 even to an old retained deployment. This is a defense-in-depth cutoff, not an excuse to leave the preview opt-in variable enabled. Set the diagnostic back to `0` after the short canary test; never set pledge recording switches or service-role credentials on the preview. The private production domain is unaffected.
