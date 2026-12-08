@@ -30,6 +30,7 @@ const consent = () => ({
   photographerName:"Photographer",creditPreference:"named",
   photographerCredit:"Photographer",rightsDeclaration:"creator",
   writtenAuthorizationConfirmed:false,websiteEditorial:true,
+  officialSocialMedia:true,
   identifiableChildren:false,identifiablePeople:false,consentAttested:true
 });
 const passing = () => ({
@@ -40,8 +41,12 @@ const passing = () => ({
   scannerVersion:"v1",scannedAt:new Date().toISOString()
 });
 
-test("per-image permission cannot silently include marketing use", () => {
+test("v3 photo permission explicitly includes official social posts but never paid marketing", () => {
   assert.equal(rights.validatePhotoConsent(consent()).websiteEditorial,true);
+  assert.equal(rights.validatePhotoConsent(consent()).officialSocialMedia,true);
+  assert.throws(() => rights.validatePhotoConsent({...consent(),officialSocialMedia:false}));
+  assert.match(rights.PHOTO_PERMISSION_COPY.requiredWebsite,/official social media accounts/);
+  assert.match(rights.PHOTO_PERMISSION_COPY.requiredWebsite,/does not guarantee publication/i);
   for (const extra of [{ctgPromotion:false},{socialMedia:true}]) {
     assert.throws(() => rights.validatePhotoConsent({...consent(),...extra}));
   }
