@@ -190,6 +190,55 @@ BEGIN
 END;
 $body$;
 
+CREATE FUNCTION public.ctg_pledge_withdraw_prod(
+  p_receipt_hash text
+)
+RETURNS jsonb
+LANGUAGE plpgsql SECURITY DEFINER SET search_path = ''
+AS $body$
+DECLARE
+  v_deleted integer;
+  v_total bigint;
+BEGIN
+  IF p_receipt_hash IS NULL
+    OR p_receipt_hash !~ '^[a-f0-9]{64}
+-- Revoke explicitly, then grant only to server-side service_role.
+REVOKE ALL ON FUNCTION public.ctg_pledge_count_prod()
+  FROM PUBLIC, anon, authenticated;
+REVOKE ALL ON FUNCTION public.ctg_pledge_record_prod(text, text)
+  FROM PUBLIC, anon, authenticated;
+REVOKE ALL ON FUNCTION public.ctg_pledge_set_teams_prod(text, text[])
+  FROM PUBLIC, anon, authenticated;
+
+GRANT EXECUTE ON FUNCTION public.ctg_pledge_count_prod()
+  TO service_role;
+GRANT EXECUTE ON FUNCTION public.ctg_pledge_record_prod(text, text)
+  TO service_role;
+GRANT EXECUTE ON FUNCTION public.ctg_pledge_set_teams_prod(text, text[])
+  TO service_role;
+REVOKE ALL ON FUNCTION public.ctg_pledge_withdraw_prod(text)
+  FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.ctg_pledge_withdraw_prod(text)
+  TO service_role;
+-- IMPORTANT: no production cleanup-test RPC, no PUBLIC table grants,
+-- no direct browser database writes, and no migration execution yet.
+COMMIT;
+ THEN
+    RAISE EXCEPTION 'Invalid pledge receipt';
+  END IF;
+
+  -- Use the same receipt lock as pledge creation to serialize withdrawal
+  -- against a same-receipt recording/retry. This is not a public user lookup.
+  PERFORM pg_advisory_xact_lock(hashtextextended(p_receipt_hash, 0));
+  DELETE FROM ctg_pledge.affirmations
+  WHERE receipt_hash = p_receipt_hash;
+  GET DIAGNOSTICS v_deleted = ROW_COUNT;
+  -- The receipt foreign key cascades deletion of optional favorite schools.
+  SELECT count(*) INTO v_total FROM ctg_pledge.affirmations;
+  RETURN jsonb_build_object('withdrawn', v_deleted = 1, 'count', v_total);
+END;
+$body$;
+
 -- PostgREST functions in public inherit EXECUTE from PUBLIC by default.
 -- Revoke explicitly, then grant only to server-side service_role.
 REVOKE ALL ON FUNCTION public.ctg_pledge_count_prod()
