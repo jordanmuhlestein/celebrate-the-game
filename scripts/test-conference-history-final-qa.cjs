@@ -52,6 +52,15 @@ test("Conference carousel is accessible on small screens and honors reduced moti
   assert.match(css, /@media\(prefers-reduced-motion:reduce\)/);
 });
 
+test("Conference transfer labels use the destination's name at the time of the move", () => {
+  assert.match(timeline, /Pac-10 \(later Pac-12\)/);
+  assert.match(timeline, /Pac-8 \(later Pac-12\)/);
+  assert.match(timeline, /Western Athletic Conference \(now UAC\)/);
+  assert.match(timeline, /Colonial Athletic Association \(now Coastal\)/);
+  assert.match(timeline, /American Athletic Conference/);
+  assert.match(timeline, /year=\{event\.year\}/);
+});
+
 test("Historical transfer destinations resolve to a valid conference path or official league", () => {
   const destinations = new Set([...source.matchAll(/\bto:"([^"]+)"/g)].map(x=>x[1]));
   const current = new Set(["aac","acc","big-12","big-ten","cusa","mac","mountain-west","pac-12","sec","sun-belt"]);
