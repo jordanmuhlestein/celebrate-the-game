@@ -48,6 +48,8 @@ export default function VerifyPhotographEmail() {
     <p role="status" aria-live="polite">{message}</p>
     {state==="verified"&&<p>Email verification alone does not submit a photograph. You can return to the contribution page when fan photographs open.</p>}
     {state==="error"&&<p>For security, verification links can be used only once and expire after 20 minutes.</p>}
+    {state==="verified"&&process.env.NEXT_PUBLIC_CTG_PHOTO_WITHDRAW_UI_ENABLED==="1"&&
+      <p><Link href="/contribute/withdraw-photo">Return to photo withdrawal</Link></p>}
     <p><Link href="/contribute">Return to contributions</Link></p>
   </main>;
 }
