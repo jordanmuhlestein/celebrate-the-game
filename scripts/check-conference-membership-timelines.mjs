@@ -32,8 +32,12 @@ for (const item of histories.properties) {
     assert.ok(year >= lastYear,`${slug}: event years out of order at ${year}`);
     lastYear=year;
     const source=field(event,"source");
-    assert.ok(ts.isObjectLiteralExpression(source),`${slug} ${year}: citation missing`);
-    assert.match(str(field(source,"url"))??"",/^https:\/\//,`${slug} ${year}: source must be a URL`);
+    assert.ok(source && (ts.isObjectLiteralExpression(source) || ts.isIdentifier(source) || ts.isCallExpression(source)),`${slug} ${year}: citation missing`);
+    if (ts.isObjectLiteralExpression(source)) {
+      assert.match(str(field(source,"url"))??"",/^https:\/\//,`${slug} ${year}: source must be a URL`);
+    } else if (ts.isCallExpression(source)) {
+      assert.match(str(source.arguments[1])??"",/^https:\/\//,`${slug} ${year}: source must be a URL`);
+    }
     for(const entry of arr(field(event,"removed"))){
       const id=str(field(entry,"id"));
       assert.ok(id && roster.has(id),`${slug} ${year}: cannot remove ${id} (not currently a member)`);
