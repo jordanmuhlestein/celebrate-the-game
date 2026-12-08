@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pledgeSchoolCatalog } from "@/lib/pledge/schoolCatalog";
 import PledgeExperience from "./PledgeExperience";
 import { developmentPledgeEnabled } from "@/lib/pledge/development";
+import { productionPledgeCountEnabled } from "@/lib/pledge/production-count";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -23,5 +24,5 @@ async function schoolOptions(): Promise<SchoolOption[]> {
 export default async function PledgePage() {
   const fixture = process.env.CTG_PREVIEW_FIXTURES === "1" || process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1";
   const developmentEnabled = !fixture && developmentPledgeEnabled();
-  return <PledgeExperience schools={await schoolOptions()} developmentEnabled={developmentEnabled} />;
+  return <PledgeExperience schools={await schoolOptions()} developmentEnabled={developmentEnabled} productionCountEnabled={!fixture && productionPledgeCountEnabled()} />;
 }
