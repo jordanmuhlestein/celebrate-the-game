@@ -85,8 +85,8 @@ export default function ContributePage() {
                 </p>
               </aside>
               <div className={styles.previewNotice} role="status">
-                <strong>{intakeEnabled ? "Community contributions are open" : "Contributions are temporarily unavailable"}</strong>
-                <span>{intakeEnabled ? "Share a tradition, memory, or correction. Your submission enters our private moderation queue, and nothing publishes without editorial approval." : "You may explore the form, but submissions are currently paused. Nothing you enter will be sent or saved."}</span>
+                <strong>{intakeEnabled ? "Stories and corrections are open" : "Story and correction submissions are temporarily unavailable"}</strong>
+                <span>{intakeEnabled ? "Share a tradition, memory, or correction for private editorial review. Photograph uploads are not open yet; nothing publishes automatically." : "You may explore the story and correction form, but submissions are currently paused. Photo uploads are not open yet. Nothing you enter will be sent or saved."}</span>
               </div>
               <Suspense fallback={<p className={styles.loading}>Preparing the contribution form…</p>}>
                 <ContributionPreviewForm intakeEnabled={intakeEnabled} />
