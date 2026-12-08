@@ -24,10 +24,10 @@ test("pledge disclosures distinguish anonymous receipt records from a verified f
   const proposed = read("docs/pledge/PROPOSED-PRODUCTION-SCHEMA.sql");
   assert.match(policy, /no self-service withdrawal\/deletion route/i);
   assert.match(policy, /not individually verified fans/i);
-  assert.match(policy, /10 new pledges per verified network address per hour/i);
+  assert.match(policy, /250 new pledges per verified network address per hour/i);
   assert.match(policy, /only if hourly cleanup is installed and monitored/i);
   assert.match(http, /HttpOnly; Secure; SameSite=Lax/);
   assert.match(http, /Max-Age=15552000/);
-  assert.match(proposed, /IF v_attempts > 10 THEN/);
+  assert.match(proposed, /IF v_attempts > 250 THEN/);
   assert.match(proposed, /window_start < now\(\) - interval '48 hours'/);
 });
