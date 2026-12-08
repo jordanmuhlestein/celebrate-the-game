@@ -37,6 +37,8 @@ try {
   }
   assert.match(html, /Design preview only/);
 
+  const diagnostic = await fetch(base + "/api/pledge/proxy-diagnostic");
+  assert.equal(diagnostic.status, 404, "fixture must not expose proxy diagnostic by default");
   const productionCount = await fetch(base + "/api/pledge/count");
   assert.equal(productionCount.status, 503, "fixture cannot read production aggregate");
   const count = await fetch(base + "/api/pledge");
