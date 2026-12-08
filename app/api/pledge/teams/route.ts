@@ -1,9 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
+import { productionPledgeWritesEnabled, handleProductionPledgeRequest } from "@/lib/pledge/production-write";
 import { developmentPledgeEnabled, devPledgeDb, hashReceipt, noStoreHeaders, RECEIPT_COOKIE, sameOrigin } from "@/lib/pledge/development";
 import { pledgeSchoolCatalog } from "@/lib/pledge/schoolCatalog";
 
 export const runtime = "nodejs";
 export async function POST(request: NextRequest) {
+  if (productionPledgeWritesEnabled()) return handleProductionPledgeRequest(request);
   if (!developmentPledgeEnabled()) return NextResponse.json({ error: "Not available" }, { status: 503, headers: noStoreHeaders });
   if (!sameOrigin(request)) return NextResponse.json({ error: "Origin not allowed" }, { status: 403, headers: noStoreHeaders });
   const raw = await request.text();
