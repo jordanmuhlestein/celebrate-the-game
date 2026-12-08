@@ -90,3 +90,18 @@ The development Supabase security advisor reports `rls_enabled_no_policy` INFO f
 
 Launch flags required server-side: `CTG_PHOTO_UPLOADS_ENABLED`, `CTG_PHOTO_LAUNCH_READY`, `CTG_PHOTO_PRIVATE_WORKER_VERIFIED`, `CTG_PHOTO_MALWARE_WORKER_VERIFIED`, `CTG_PHOTO_MANUAL_SAFETY_PROTOCOL_APPROVED`, `CTG_PHOTO_REPORTING_PROCEDURE_APPROVED`, `CTG_PHOTO_ABUSE_CONTROLS_VERIFIED`, `CTG_PHOTO_QUARANTINE_RETENTION_VERIFIED`. All must equal `1`, along with separately configured `CTG_PHOTO_EMAIL_VERIFICATION_ENABLED` and existing production-origin + contributor-DB checks. **No flag may be set based solely on the presence of source code or a passing unit test.**
 
+
+
+## Technical malware stage, cleanup and incident-response blueprint (Dec 8, continued)
+
+New on draft PR #74:
+- `lib/contributions/photo-clamav-health.ts`: fail-closed local Unix-socket PING and VERSION; validates real ClamAV engine, positive signature DB version and loaded signature publication timestamp (must be no older than 96 hours). Bad reply, dead socket and stale data are rejected. Verified with local fake-socket tests; **no persistent daemon has been deployed**.
+- `lib/contributions/photo-malware-stage.ts`: deliberately narrow malware-only scan. Probes fresh clamd **before** fetching a stored private original, verifies photo magic/size/SHA-256 against the verified upload receipt, runs INSTREAM malware scan and persists a clean/blocked technical verdict. No image decoder or general AI call is made at this stage. **Clean stays awaiting_scan and is never content-safety clearance.**
+- `lib/contributions/photo-malware-port.ts`: service-only adapter for the isolated development contributor DB, gated by `CTG_PHOTO_TECHNICAL_STAGE_ENABLED=1` and `CTG_PHOTO_UPLOADS_ENABLED=0` (not enabled). The component is a tested library, **not a running worker or scheduler**.
+- `docs/contributor/PHOTO_TECHNICAL_MALWARE_ONLY_DEV.sql`: restricted RLS table and RPC for a real malware scan receipt. The RPC verifies actual stored reservation hash, private Storage object existence and signature age, and quarantines a blocked photo; clean does not touch its safety status.
+- Founder queue view on draft PR #93 now additionally **requires a matching clean technical malware receipt**, beyond full lawful-content preclearance and safe derivative. The DB test confirms nothing is visible absent real evidence.
+- `docs/contributor/PHOTO_EMPTY_RESERVATION_CLEANUP_DEV.sql` and `PHOTO_EMPTY_RESERVATION_CLEANUP_TEST.sql`: dry-run and bounded service-only cleanup for *empty* expired unlinked reservations. Do not automatically delete actual uploaded bytes or incident holds. All tests run inside transaction rollback.
+- `ops/photo-malware/docker-compose.staging.yml` + README: reference for isolated official ClamAV daemon with no public port and persistent signatures. A host, worker process, and legally approved separate content-safety procedure are **still required**. No Docker services started and no budget spent.
+- `docs/contributor/PHOTO_MANUAL_FIRST_SAFETY_PROTOCOL_DRAFT_2026_12_08.md`: explicit draft of a restricted human-first safety process, incident handling, rights/privacy/withdrawal and possible NCMEC reporting considerations. **Not legally approved.**
+
+The core CI includes `scripts/test-photo-clamav.cjs`, `scripts/test-photo-technical-stage.cjs`, and other photo security tests; official builds, fixture isolation and regression suite pass on the corresponding commits. **Never enable public upload, the new malware stage, image review, or founder preclearance based solely on these unit tests.** No real end-to-end ClamAV service has been exercised with a development storage object. The founder must approve the operational path and legal process before any launch.
