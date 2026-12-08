@@ -105,3 +105,10 @@ New on draft PR #74:
 - `docs/contributor/PHOTO_MANUAL_FIRST_SAFETY_PROTOCOL_DRAFT_2026_12_08.md`: explicit draft of a restricted human-first safety process, incident handling, rights/privacy/withdrawal and possible NCMEC reporting considerations. **Not legally approved.**
 
 The core CI includes `scripts/test-photo-clamav.cjs`, `scripts/test-photo-technical-stage.cjs`, and other photo security tests; official builds, fixture isolation and regression suite pass on the corresponding commits. **Never enable public upload, the new malware stage, image review, or founder preclearance based solely on these unit tests.** No real end-to-end ClamAV service has been exercised with a development storage object. The founder must approve the operational path and legal process before any launch.
+
+
+## Real ClamAV module integration test verified (December 8, 2026)
+
+**Passing genuine-engine smoke:** https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/48108831545 . Actual production ClamAV scanner and PING/VERSION/loaded-signature-freshness modules ran in a disposable no-network Node probe against a genuine ClamAV 1.5.5 container. A separate no-user-data, temporary signature updater refreshed the official definitions to database version 28205 before offline scanning. Harmless generated PNG -> clean; harmless EICAR antivirus test signature -> blocked. No real or uploaded CTG photographs, Supabase keys or other CTG credentials accessed. The site regression suite also passed at https://github.com/jordanmuhlestein/celebrate-the-game/actions/runs/48108843946 .
+
+**Still not complete:** no selected or deployed long-lived worker host, no persistent scheduling/retries, no actual Supabase Storage end-to-end photo, no legally approved human-first unlawful-content response/preclearance, no proof that all safety receipts and authorized sanitized previews can be generated in production, and no founder go-live approval. These cannot be inferred from a successful antivirus integration smoke. Stay Controlled B + paused.
