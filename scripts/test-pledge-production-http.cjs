@@ -45,6 +45,9 @@ function fakeDatabase() {
       if (name === "ctg_pledge_count_prod") {
         return { data: receipts.size, error: null };
       }
+      if (name === "ctg_pledge_receipt_status_prod") {
+        return { data: receipts.has(args.p_receipt_hash), error: null };
+      }
       if (name === "ctg_pledge_record_prod") {
         if (receipts.has(args.p_receipt_hash)) {
           return { data: { status: "already_recorded", count: receipts.size }, error: null };
@@ -133,6 +136,8 @@ test("simulated HTTP refuses writes and counts when the production switch is off
   try {
     const count = await fetch(harness.base + "/api/pledge");
     assert.equal(count.status, 503);
+    const receiptStatus = await fetch(harness.base + "/api/pledge/status");
+    assert.equal(receiptStatus.status, 503);
     const post = await fetch(harness.base + "/api/pledge", { method: "POST", headers: json });
     assert.equal(post.status, 503);
     assert.equal(post.headers.get("set-cookie"), null);
@@ -456,6 +461,71 @@ test("withdrawal errors fail closed, keeping the browser receipt for retry", asy
     });
     assert.equal(result.status, 503);
     assert.equal(result.headers.get("set-cookie"), null, "Do not clear cookie if DB withdrawal failed");
+    assert.equal(db.receipts.size, 1);
+  } finally { await harness.close(); }
+});
+
+test("returning browser is recognized without counting again, even after refresh", async () => {
+  const harness = await startHarness();
+  try {
+    const base = harness.base;
+    const noReceipt = await fetch(base + "/api/pledge/status");
+    assert.equal(noReceipt.status, 200);
+    assert.deepEqual(await noReceipt.json(), { pledged: false });
+    assert.equal(harness.db.calls.filter(x => x.name === "ctg_pledge_receipt_status_prod").length, 0,
+      "Missing cookie must never make a privileged receipt lookup");
+    const first = await fetch(base + "/api/pledge", { method: "POST", headers: json, body: "{}" });
+    assert.equal(first.status, 200);
+    const cookie = cookieFrom(first);
+    const status = await fetch(base + "/api/pledge/status", { headers: { cookie } });
+    assert.equal(status.status, 200);
+    assert.deepEqual(await status.json(), { pledged: true });
+    assert.equal(status.headers.get("set-cookie"), null);
+    assert.match(status.headers.get("cache-control"), /no-store/);
+    const repeat = await fetch(base + "/api/pledge", {
+      method: "POST", headers: { ...json, cookie }, body: "{}",
+    });
+    assert.equal(repeat.status, 200);
+    assert.deepEqual(await repeat.json(), { status: "already_recorded", count: 1 });
+    assert.equal(harness.db.receipts.size, 1);
+    const different = await fetch(base + "/api/pledge/status", {
+      headers: { cookie: "ctg_pledge_receipt=" + "a".repeat(64) },
+    });
+    assert.equal(different.status, 200);
+    assert.deepEqual(await different.json(), { pledged: false });
+    const wrongHost = await fetch(base + "/api/pledge/status", {
+      headers: { cookie, "x-test-host": "not-our-site.example" },
+    });
+    assert.equal(wrongHost.status, 403);
+    const denied = await fetch(base + "/api/pledge/status", {
+      method: "POST", headers: json, body: "{}",
+    });
+    assert.equal(denied.status, 405);
+    const withdraw = await fetch(base + "/api/pledge/withdraw", {
+      method: "POST", headers: { ...json, cookie }, body: "{}",
+    });
+    assert.equal(withdraw.status, 200);
+    const withdrawnStatus = await fetch(base + "/api/pledge/status", { headers: { cookie } });
+    assert.equal(withdrawnStatus.status, 200);
+    assert.deepEqual(await withdrawnStatus.json(), { pledged: false });
+    assert.equal(harness.db.receipts.size, 0);
+  } finally { await harness.close(); }
+});
+
+test("receipt-status database failure never disguises itself as not pledged", async () => {
+  const db = fakeDatabase();
+  const baseRpc = db.rpc.bind(db);
+  db.rpc = async (name, args) => name === "ctg_pledge_receipt_status_prod"
+    ? { data: null, error: { code: "SIMULATED_DOWN" } }
+    : baseRpc(name, args);
+  const harness = await startHarness({ db });
+  try {
+    const first = await fetch(harness.base + "/api/pledge", { method: "POST", headers: json });
+    const cookie = cookieFrom(first);
+    assert.ok(cookie);
+    const status = await fetch(harness.base + "/api/pledge/status", { headers: { cookie } });
+    assert.equal(status.status, 503);
+    assert.equal(status.headers.get("set-cookie"), null);
     assert.equal(db.receipts.size, 1);
   } finally { await harness.close(); }
 });
