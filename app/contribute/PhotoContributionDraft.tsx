@@ -6,6 +6,7 @@ import {
   PHOTO_PERMISSION_VERSION,
 } from "@/lib/contributions/photo-permissions";
 import styles from "./Contribute.module.css";
+import PhotoEmailStep from "./PhotoEmailStep";
 
 type PhotoDraft = {
   id: string;
@@ -55,10 +56,11 @@ export default function PhotoContributionDraft() {
     <section className={styles.photoDraft} aria-label="Photo contribution preparation">
       <p className={styles.photoDraftIntro}>
         <strong>Photograph permissions · Private pilot preview</strong>
-        You can explore the permissions below, but nothing is uploaded, saved,
-        submitted, or sent to the editor yet. These controls will become available
-        after our private security and screening tests.
+        You can explore the permissions below. No photographs are uploaded,
+        stored, submitted, or sent to an editor yet. The private email verification
+        step is separately gated until security testing is complete.
       </p>
+      {process.env.NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED === "1" && <PhotoEmailStep />}
       <label className={styles.field}>
         <span>Select up to three photographs</span>
         <input type="file" accept="image/jpeg,image/png,image/webp" multiple
