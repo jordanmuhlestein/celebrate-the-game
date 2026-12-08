@@ -1,6 +1,6 @@
 # Founder Pledge Insights — design proposal (review only)
 
-**Status:** Proposed dashboard, not yet implemented. Date: 2026-12-07.
+**Status:** Founder dashboard proposed, not yet implemented. Optional private names are now explicitly founder-approved and staged in the development-only pledge experience. Date: 2026-12-07.
 **Project:** Celebrate The Game Respectful Fan Pledge, draft PR #89.
 **Owner:** founder-only via the existing protected editorial admin, not a public signers directory.
 **Release:** no deployment, production migration or change to the pledge's anonymous data collection is authorized by this document.
@@ -11,8 +11,9 @@ The draft pledge database includes:
 - `ctg_pledge.affirmations`: one receipt HMAC hash, creation timestamp, pledge version.
 - `ctg_pledge.favorite_schools`: zero to twelve voluntarily selected canonical school slugs linked to that receipt hash.
 - `ctg_pledge.rate_windows`: short-lived HMAC'd abuse-control buckets.
+- `ctg_pledge.signer_names`: **optional private display name** linked to an already-recorded pledge; added to development only and separately proposed in the guarded production SQL. No public read API.
 
-**No signer name, email, login, contact info, raw IP, user profile or verified identity is collected or stored in this draft.** A recorded pledge is an anonymous client commitment, not proof of a unique person. A school is an *affinity selection*, not evidence that the person attended that school, lives there, or officially represents it. The present UI has no name entry field even though an earlier experience plan contemplated an optional name. A decision and an explicit privacy/consent design would be required before adding name collection.
+**Names are now optional after the pledge has already been recorded.** An explicitly chosen name will be saved privately for the founder; a person can leave it blank or remove a saved name while their browser retains the receipt. No email, login, contact info, raw IP, public profile, or verified identity is collected. A recorded pledge is not proof of a unique person. Favorite schools are affinity selections, not proof of alumni identity or geographic location.
 
 The draft's development tests are not public pledges. Production has no pledge schema or production RPCs as of this review.
 
@@ -25,6 +26,7 @@ The draft's development tests are not public pledges. Production has no pledge s
 - Pledges recorded today, last 7 days, last 30 days.
 - Daily pledge trend for 30/90 days; simple day/week selector.
 - School representation: number of unique schools selected by at least one pledger; number of pledges with at least one selected school; most selected schools by count. Show `voluntary favorite selections`, never `alumni` or `official school members`.
+- **Private named participants tab:** opted-in display names and pledge dates, founder-only and never on the public site. Do not publicly publish identities, link an individual's favorite-team selections to their name by default, or include names in aggregate exports.
 - Friendly empty state while no public pledges exist. Do not show made-up trend or sample counts as real data.
 
 **Exports:**
@@ -49,10 +51,10 @@ The draft's development tests are not public pledges. Production has no pledge s
 
 ## Optional names and signer recognition — explicit separate decision
 
-The *current prototype* cannot show names because it does not ask for or store them. If the founder wants to personally know who chose to sign, the least intrusive option is an **entirely optional display name** with clear consent on whether it is visible to the founder, and a separate **off-by-default** consent if it would ever appear publicly. That requires a distinct PII-safe schema, validated length/content, retention/deletion policy and moderation controls. An email address is **not necessary** just to take or display the pledge. Avoid any public signers directory or outreach list by default.
+The founder has explicitly **approved optional names visible only to the founder**. The draft now offers a plainly labeled private-name step after confirmation, allows subsequent removal, validates names at the API, and uses a restricted table/RPC in the development project. No public name display, outreach list, required login, or email collection is approved. A future public signers directory would require entirely separate explicit opt-in consent and moderation, and is **not included**. Retention and deletion when cookies are lost still need a written policy before production.
 
-Do not silently add name collection as part of the analytics work: it is a consequential privacy change and needs an explicit decision.
+The name choice has been expressly approved. Do not expand it to emails, public display, identity verification, per-signer school histories or marketing without separate consent.
 
 ## Release gates
 
-This is a design artifact, not a completed dashboard. The existing pledge PR must remain draft/unmerged; the production recording switch must remain disabled. Await the separately reviewed production schema and the founder's choice about optional names before connecting a live admin view.
+This is a design artifact, not a completed dashboard. The existing pledge PR must remain draft/unmerged; the production recording switch must remain disabled. Await the separately reviewed production schema and a source-controlled founder-authenticated editorial app integration before connecting a live admin view; the optional-name choice is already approved.
