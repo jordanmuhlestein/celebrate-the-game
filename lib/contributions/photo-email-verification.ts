@@ -123,7 +123,14 @@ export async function consumePhotoEmailVerification(
 /** Future upload APIs must recheck this with service credentials and server-side
  * quota reservation, never trust a browser's claim that an email was verified. */
 export async function requireVerifiedPhotoEmailSession(req:NextRequest):Promise<string> {
-  const {intake}=requirePhotoEmailConfig(req);
+  // A previously verified contributor must be able to withdraw even if
+  // Resend is temporarily unavailable or its sending key is being rotated.
+  // Still require the independent email feature flag and same-origin checks.
+  if(process.env.CTG_PHOTO_EMAIL_VERIFICATION_ENABLED!=="1") {
+    throw new IntakeError(503,"Photo email verification is not available yet.");
+  }
+  const intake=requireIntakeConfiguration(process.env,{allowPaused:true});
+  requireSameOrigin(req,intake);
   const token=req.cookies.get(PHOTO_EMAIL_COOKIE)?.value;
   if(!validPhotoEmailSecret(token)) throw new IntakeError(401,"Verify your email before submitting photographs.");
   const {data,error}=await contributionDb(intake)
