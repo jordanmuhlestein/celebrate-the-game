@@ -45,3 +45,62 @@ Identifiable **children are held out** of the founder-visible photo review until
 ## Test status as of writing
 
 Both draft PRs remain unmerged; this feature is in development. The founder-review SQL lives in this branch; the staged verified-email, private upload, worker and v3-license code lives in draft PR #74. The development database stays Controlled (B), paused, with zero real photo receipts.
+
+
+## $0 milestone: one-way emergency safety holds (December 8, 2026)
+
+The approved founder-only editor now has a **Place on safety hold** control in the
+existing private photograph review panel. The founder selects a reason:
+privacy concern, rights dispute, technical recheck, or content-safety
+escalation. A confirmation prompts before action.
+
+- New `POST /api/editor/photo-hold` calls the service-only
+  `ctg_photo_place_safety_hold(uuid,uuid,text)` RPC, only after verifying the
+  allowlisted founder's Google identity, same-origin and exact bounded fields.
+  It does **not** depend on the photo-review feature switch: when the photo
+  queue is disabled, an already-known photograph can still be put on hold.
+  There is no GET, unhold or public action.
+- `contributor-pilot/docs/photo-founder-safety-holds-dev.sql` was applied
+  to the isolated contributor **development** Supabase project. It creates
+  an RLS-enabled `ctg_photo_safety_holds` table, with one unremovable record
+  per photo, founder ID, reason and timestamp; public/authenticated roles
+  have no table grants or EXECUTE permission.
+- The RPC uses `FOR UPDATE` to serialize the state transition with founder
+  editorial decisions. It changes awaiting_scan, scanning or safe_for_review
+  records to quarantined using the existing guarded state machine, retains
+  originals/evidence, and never reopens a photo. A second hold is refused.
+- The founder review `security_invoker` view now also excludes ALL photos
+  with a safety hold, in addition to the existing rights-withdrawal,
+  lawful-content, malware-clean and sanitized-derivative requirements.
+  The private preview endpoint checks that same live view before AND after
+  a Storage read, so a newly held image cannot intentionally be served from
+  an outdated eligible record.
+- `contributor-pilot/docs/photo-founder-safety-holds-test.sql` verifies
+  quota-free rollback-only synthetic hold behavior: a held photo becomes
+  quarantined, repeated requests fail, no editorial approval is recorded,
+  returning it directly to review is forbidden, public roles cannot invoke
+  the RPC, and the founder view checks the hold table.
+- `contributor-pilot/scripts/test-photo-review-founder-auth.cjs` now tests
+  unauthorized/forged hold requests, nonpublishing hold responses, a true
+  founder's ability to hold while photo review is disabled, and the fact
+  that the route never fetches the original.
+
+**The distinction from a rights withdrawal matters:** a precautionary hold
+does not assert a photographer's copyright has been withdrawn, nor does it
+settle a child-safety incident. The existing
+`ctg_photo_rights_withdrawals` table and view suppression remain in place;
+actual rights claims must be verified outside the public review panel before
+an authorized withdrawal record can be made.
+
+**Operational limitations:** a hold prevents new founder review requests and
+future publication eligibility when publication uses the protected view.
+It does not retroactively erase browser screenshots, third-party social
+reposts, an already cached/downloaded image, or files published by any
+separate mechanism. A production publishing/retraction pipeline is **not**
+built yet and must honor the hold and withdrawal records and any caching
+removal obligations. No public photos or existing website pages are affected.
+
+**Status:** DEVELOPMENT ONLY, all photo features disabled, no release or
+unhold path, no paid service. An approved human safety/incident procedure,
+persistent malware worker, real dev Storage E2E, verified publication and
+withdrawal workflows and founder final signoff still block public launch.
