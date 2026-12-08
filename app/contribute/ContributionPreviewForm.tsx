@@ -120,9 +120,9 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
           </label>
           {kind === "photo" ? (
             <div className={styles.photoNotice}>
-              <strong>Photo contributions will open in a later phase.</strong>
+              <strong>{process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" ? "Share a college sports photograph" : "Photo contributions will open in a later phase."}</strong>
               <p>We&apos;re completing image screening and clear rights permissions first. Your photographs will remain yours. When this opens, you&apos;ll grant permission for each photograph individually, choose your preferred credit, and retain your copyright. CTG may use approved photos on its website and official social media accounts to share our stories. Photographers retain their copyright. Separate permission is required for paid advertisements, merchandise, resale, or unrelated licensing.</p>
-              <p>Photos will remain private and require safety checks and founder approval. We apply additional safeguards for identifiable people, especially children. Nothing can be uploaded here yet.</p>
+              <p>Photos remain private and require safety checks and founder approval. We apply additional safeguards for identifiable people, especially children. {process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" ? "Verify your email and use the private photo submission button below." : "Nothing can be uploaded here yet."}</p>
               <PhotoContributionDraft />
             </div>
           ) : (
@@ -186,7 +186,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
         {error && <p className={styles.submissionError} role="alert">{error}</p>}
         <button className={styles.submitPreview} type="submit" disabled={!intakeEnabled || kind === "photo" || busy || !agrees}
           title={!intakeEnabled ? "Design preview only. Contributions aren't being accepted." : undefined}>
-          {intakeEnabled ? busy ? "Sending privately…" : kind === "photo" ? "Photos coming later" : "Send to the private review queue" : "Submissions opening after the pilot"}
+          {intakeEnabled ? busy ? "Sending privately…" : kind === "photo" ? (process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" ? "Use photo submission button above" : "Photos coming later") : "Send to the private review queue" : "Submissions opening after the pilot"}
           <span aria-hidden="true">↗</span>
         </button>
         <small className={styles.noSend}>{intakeEnabled ? "Public beta · Human editorial review required · No automatic publication." : "Design preview only · No submission, upload, storage, or email is connected."}</small>
