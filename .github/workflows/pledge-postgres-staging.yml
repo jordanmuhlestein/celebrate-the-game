@@ -1,0 +1,60 @@
+name: Pledge PostgreSQL 17 staging (disposable, no Supabase)
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/pledge/PROPOSED-PRODUCTION-SCHEMA.sql'
+      - 'scripts/check-pledge-postgres-staging.mjs'
+      - '.github/workflows/pledge-postgres-staging.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  postgres-staging:
+    name: Real roles, RLS, concurrency in disposable PostgreSQL 17
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: disposable_ctg_pledge_ci_only
+          POSTGRES_DB: ctg_pledge_ci_only
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d ctg_pledge_ci_only"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      PGHOST: 127.0.0.1
+      PGPORT: '5432'
+      PGUSER: postgres
+      PGPASSWORD: disposable_ctg_pledge_ci_only
+      PGDATABASE: ctg_pledge_ci_only
+    steps:
+      - name: Check out review-only source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Use Node 22
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Check Postgres client
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v psql >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq postgresql-client
+          fi
+          psql --version
+          pg_isready -h 127.0.0.1 -p 5432 -U postgres -d ctg_pledge_ci_only
+      - name: Verify guarded SQL and real concurrent database behavior
+        run: node scripts/check-pledge-postgres-staging.mjs
