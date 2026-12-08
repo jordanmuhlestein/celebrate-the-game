@@ -2,11 +2,11 @@
 
 import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
-import type { CSSProperties } from "react";
 import type { ConferenceHistory, HistoryMember } from "@/lib/conferences/membershipHistory";
 import { getHistorySnapshot, archivedInstitutionUrls } from "@/lib/conferences/membershipHistory";
 import { historySchoolColors } from "@/lib/conferences/historySchoolColors";
-import { readableTextOn } from "@/lib/schoolCardTheme";
+import { getConferenceSchoolAppearance } from "@/lib/conferences/conferenceSchoolVisuals";
+import SchoolColorAccent from "@/components/conferences/SchoolColorAccent";
 import styles from "./ConferenceTimeline.module.css";
 
 const conferenceNames: Record<string, string> = {
@@ -40,12 +40,11 @@ function ConferenceDestinationLink({slug, year}:{slug:string;year:number}) {
 
 function SchoolPill({ member, recent }: {member: HistoryMember; recent: boolean}) {
   const profile = historySchoolColors[member.id];
-  const color = /^#[0-9a-f]{6}$/i.test(profile?.primary ?? "") ? profile.primary! : "#255459";
-  const secondary = /^#[0-9a-f]{6}$/i.test(profile?.secondary ?? "") ? profile.secondary! : "#C69647";
+  const appearance = getConferenceSchoolAppearance(member.id);
   const inner = (
-    <span className={`${styles.school} ${recent ? styles.schoolNew : ""}`}
-      style={{ "--school-ink":color, "--school-label":readableTextOn(color), "--school-accent":secondary } as CSSProperties}>
-      <span className={styles.schoolStripe} aria-hidden="true" />
+    <span className={`${styles.school} ${recent ? styles.schoolNew : ""} ${appearance.hasApprovedLogo ? styles.schoolWithLogo : ""}`}
+      style={appearance.style}>
+      <SchoolColorAccent schoolId={member.id} />
       <span>{member.name}</span>
       {member.football === "independent" && <span className={styles.schoolRole}>Football independent</span>}
       {member.football === "none" && <span className={styles.schoolRole}>No football</span>}
