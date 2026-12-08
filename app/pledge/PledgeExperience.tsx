@@ -26,7 +26,6 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
   const [privateName, setPrivateName] = useState("");
   const [nameSaving, setNameSaving] = useState(false);
   const [nameStatus, setNameStatus] = useState("");
-  const [nameSaved, setNameSaved] = useState(false);
   useEffect(() => {
     if (!developmentEnabled) return;
     let active = true;
@@ -83,7 +82,6 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
         throw new Error("We couldn't save your name. Please try again.");
       }
       const hasName = result.hasName === true;
-      setNameSaved(hasName);
       if (!hasName) setPrivateName("");
       setNameStatus(hasName
         ? "Your name is saved privately for the Celebrate The Game founder. Thank you!"
@@ -127,7 +125,7 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
               {!developmentEnabled && <p className={styles.previewNote}>This is a preview of the confirmation experience. No pledge was recorded.</p>}
               <div className={styles.privateName}>
                 <h3>Want to share your name? <span>(optional)</span></h3>
-                <p id="pledge-name-help">You can take the pledge anonymously. If you choose to add your name, only the Celebrate The Game founder will see it. Your name will not appear publicly, and no email address is needed.</p>
+                <p id="pledge-name-help">You can take the pledge anonymously. If you choose to add your name, only the Celebrate The Game founder will see it. Your name will not appear publicly, and no email address is needed. You can remove a saved name while this browser still has your pledge receipt.</p>
                 <label htmlFor="pledge-private-name">Your name</label>
                 <input
                   id="pledge-private-name"
@@ -144,11 +142,9 @@ export default function PledgeExperience({ schools, developmentEnabled }: { scho
                     <button type="button" onClick={() => void savePrivateName(privateName)} disabled={nameSaving || privateName.trim().length === 0}>
                       {nameSaving ? "Saving..." : "Save my name privately"}
                     </button>
-                    {nameSaved && (
-                      <button type="button" className={styles.privateNameRemove} onClick={() => void savePrivateName("")} disabled={nameSaving}>
-                        Remove my name
-                      </button>
-                    )}
+                    <button type="button" className={styles.privateNameRemove} onClick={() => void savePrivateName("")} disabled={nameSaving}>
+                      Remove a saved name
+                    </button>
                   </div>
                 ) : <p className={styles.previewNote}>Preview only. Names are not stored.</p>}
                 {nameStatus && <p role="status" aria-live="polite">{nameStatus}</p>}
