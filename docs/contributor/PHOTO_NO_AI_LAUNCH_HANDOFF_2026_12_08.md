@@ -51,3 +51,42 @@ No new third-party service purchased. No production schema, Vercel configuration
 - Email/session records need a reviewed expiry-cleanup retention schedule before activation. The later photo upload endpoint must confirm the email digest is bound to the actual submitted contributor address, and enforce weekly quota **atomically** under concurrent requests rather than trusting a client-side counter.
 
 **Outstanding:** end-to-end real Resend delivery and bounce tests in an authorized staging environment; anti-bot defense and unsubscribe/support path for unwanted verification requests; exact browser/edge cookie behavior; contributor UX test; operational malware and unlawful-content handling; real uploads. Do not activate or merge for public intake yet.
+
+
+## Private direct-upload milestone (December 8, continued again)
+
+**Status: code staged, development-only schema applied and database tested; no public uploads are enabled.**
+
+The 10 MB user-approved photo limit cannot pass through Vercel's default 4.5 MB Function request limit. Use a browser-to-Supabase *signed private upload URL* instead. Supabase signatures last two hours and **cannot be individually revoked**. An emergency pause blocks the issuance of new tokens and refuses post-upload completion; an already-issued signed URL can still transfer bytes into the quarantined bucket until expiry. Do not misrepresent emergency pause as deleting or revoking existing tokens. Source: https://vercel.com/docs/errors/function_payload_too_large and https://supabase.com/docs/guides/storage/uploads/standard-uploads .
+
+### New source files
+
+- `docs/contributor/PHOTO_DIRECT_UPLOAD_RESERVATIONS_DEV.sql` — private RLS-protected, service-role-only `ctg_photo_upload_reservations` table plus three service-only SQL functions: `ctg_photo_reserve_upload`, `ctg_photo_abort_upload`, `ctg_photo_complete_upload`.
+- `lib/contributions/photo-direct-upload.ts` — requires all independent upload release approvals, server-side verified-email session, existing contributor project isolation, IP digest, strict photo input validation, server-generated quarantine path, transactional quota reservation, Supabase private signed-upload grant (upsert=false), rechecked founder pause, private readback type/size/SHA-256 validation, and finalization linked to the v3 license.
+- `app/api/contribute/photo/upload-intent/route.ts` and `app/api/contribute/photo/finalize/route.ts` — small same-origin JSON POST only; no public GET or raw-image server proxy. No public read access or publicity on receipt.
+- `app/contribute/PhotoSubmitControls.tsx` — direct HTTP PUT to Supabase's signed storage URL (per official Supabase API), with school name, individual caption, rights consent and separate receipt for each selected image. Only rendered if **both** browser feature flags `NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED` and `NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED` are `1`. The parent text-contribution form remains available and unchanged.
+- `scripts/test-photo-direct-upload.cjs` — mocked protected-gate, verified ownership, founder pause, quota denial, safe readback and error-path tests. GitHub CI includes it in `scripts/test-*.cjs`.
+- `docs/contributor/PHOTO_PRIVATE_UPLOAD_TEST.sql` — transactionally asserts controlled quota=3, open mode no weekly cap, paused rejection, no completion without stored object, aborted receipt denial and no access for ordinary Supabase roles. SQL tests are `BEGIN`/`ROLLBACK` and leave no records.
+- Fixed verification session cookie path to `Path=/api/contribute`, so it accompanies photo-email status and upload endpoints (without being sent to general public pages).
+
+### Database design
+
+`ctg_photo_upload_reservations` has per-photo UUID, server-created private object path, **HMAC email identity** and hashed browser session, visitor digest, private school/caption/license selection, reported type/bytes, stored-state and expiration. The 3-photo rolling 7-day quota uses row locking/advisory transaction locks to prevent concurrent requests bypassing it. Open mode removes only the *weekly* quota. Burst limits remain (8 per email per hour; 35 per visitor digest per day), and count failed/abandoned attempts. Old reservations do not count against the rolling weekly limit after expiry unless already stored.
+
+On successful readback, server invokes `ctg_photo_complete_upload`. That SQL function verifies the still-verified session, object inside the private quarantine bucket, exact license text/hash, status and emergency pause, and in a **single database transaction** stores `ctg_photo_submissions` as `awaiting_scan`, archives v3 license/credit acceptance, and marks reservation `stored`. It never marks `safe_for_review`, never authorizes public use, and never creates a founder preview. Pre-existing protected scan/preview promotion gates stay fail-closed.
+
+### Unfinished / blocking launch checklist
+
+1. **No operational worker or lawful-content response protocol yet.** The old PR #74 scanner still relies on unavailable specialist/AI provider evidence. Do not substitute dummy `true` booleans or expose raw objects to the founder. Design and review a versioned manual-first path with trustworthy isolated malware check and sanitized private previews, along with appropriate incident/reporting procedures.
+2. **No actual Supabase Storage upload has been run.** API and UI tests are mocked; run a dedicated approved benign-fixture end-to-end transfer only after an authorized staging deployment and deliberate feature-gate setup. Verify browser CORS, cookies, consent, signed URL, digest readback, database receipt, and cleanup.
+3. **Cleanup is required.** Signed URLs last two hours; orphaned quarantine objects and expired reservations require a bounded private retention/cleanup job with safeguards not to destroy lawfully preserved incident records.
+4. **Photo review is not implemented.** Pending `ctg_photo_submissions` rows have no `source_asset_id` or `submission_id` in the ordinary founder queue. The safe review worker must attach approved review assets to the existing editor workflow only after actual scanner checks. Do not show originals.
+5. **Email follow-up needs design.** Hash-only email identity verifies and rate-limits contributors but does not allow the editor to email a contributor later; store optional encrypted contact information with consent, or a verified secure reply relay.
+6. **No public feature flags or database settings changed** beyond developer-only schema. Database remains `mode=controlled, paused=true`. No real photos, acceptances or reservations stored.
+
+### Security checks
+
+The development Supabase security advisor reports `rls_enabled_no_policy` INFO for private service-only photo tables; this is **intentional deny-by-default** and was verified with `has_table_privilege`/`has_function_privilege` checks. It also reports an unrelated warning about leaked-password protection; do not change organization auth settings as part of the photo pilot.
+
+Launch flags required server-side: `CTG_PHOTO_UPLOADS_ENABLED`, `CTG_PHOTO_LAUNCH_READY`, `CTG_PHOTO_PRIVATE_WORKER_VERIFIED`, `CTG_PHOTO_MALWARE_WORKER_VERIFIED`, `CTG_PHOTO_MANUAL_SAFETY_PROTOCOL_APPROVED`, `CTG_PHOTO_REPORTING_PROCEDURE_APPROVED`, `CTG_PHOTO_ABUSE_CONTROLS_VERIFIED`, `CTG_PHOTO_QUARANTINE_RETENTION_VERIFIED`. All must equal `1`, along with separately configured `CTG_PHOTO_EMAIL_VERIFICATION_ENABLED` and existing production-origin + contributor-DB checks. **No flag may be set based solely on the presence of source code or a passing unit test.**
+
