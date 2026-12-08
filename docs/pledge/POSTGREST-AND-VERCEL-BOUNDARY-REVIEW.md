@@ -47,3 +47,10 @@ The Vercel project `celebrate-the-game` was inspected read-only. It is a Next.js
 - Separate production migration approval, feature-switch enablement, end-to-end canary, and release decision.
 
 **No live site, project settings, production secrets, Supabase tables, or production recording were changed.**
+
+
+## December 7 staged adapter update (does not close the live boundary gate)
+
+A production request adapter has now been staged with strict single-address validation from \`x-vercel-forwarded-for\` and an additional \`CTG_PLEDGE_PROD_PROXY_VERIFIED\` switch. The adapter is referenced by the production-capable Next.js POST routes, but remains impossible to use unless all of its off-by-default production, count and proxy settings are deliberately enabled. The old "no route wiring" description refers to the earlier review revision and is superseded.
+
+Neither the actual live Vercel proxy behavior nor hosted Supabase integration has been verified by these changes. **The proxy switch must stay unset** until the no-write Vercel trust boundary canary passes and the founder approves the integration. This is deliberately stricter than relying solely on the documented headers.
