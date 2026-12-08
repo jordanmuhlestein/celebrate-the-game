@@ -35,6 +35,11 @@ test("classic stadium scoreboard below pledge button and after signed confirmati
   assert.match(css,/#efe2b4/);
   assert.match(css,/prefers-reduced-motion: reduce/);
   assert.match(css,/animation: none/);
+  // A missing count shows clean illuminated dashes, never six ghost 8s.
+  assert.match(component,/\.filter\(segment => digit !== "-" \|\| segment\.id === "g"\)/);
+  assert.match(css,/max-width: 560px/);
+  assert.match(css,/\.pulse \.on/);
+  assert.doesNotMatch(css,/\.pulse \.digit/);
 });
 
 test("display uses real dev aggregate only, periodically refreshed, and never invents fixture numbers",()=>{
