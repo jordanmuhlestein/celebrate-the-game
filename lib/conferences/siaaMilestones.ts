@@ -60,10 +60,10 @@ export const siaaMilestones: SiaaMilestone[] = [
   },
   {
     year:1921,
-    title:"A new Southern Conference takes shape",
-    description:"Fourteen institutions establish a new athletic association. Eight came from the SIAA: Alabama, Auburn, Clemson, Georgia, Georgia Tech, Kentucky, Mississippi State and Tennessee. Other charter institutions joined from outside the SIAA. Affiliation with the new league did not mean every SIAA tie ended that same day.",
-    schoolsLabel:"Eight SIAA institutions among the new conference's founders",
-    schools:[school("alabama","Alabama"),school("auburn","Auburn"),school("clemson","Clemson"),school("georgia","Georgia"),school("georgia-institute-of-technology","Georgia Tech"),school("kentucky","Kentucky"),school("mississippi-state","Mississippi State"),school("tennessee","Tennessee")],
+    title:"Fourteen SIAA schools establish the Southern Conference",
+    description:"Representatives from fourteen of the SIAA's thirty member institutions meet in Atlanta on February 25, 1921, to establish a new Southern league. Their shared goal is more practical competition between universities with similar athletic ambitions. The Southern Conference's official history lists all fourteen as SIAA members, and the original association continues after this separation.",
+    schoolsLabel:"All fourteen founding institutions, from the SIAA",
+    schools:[school("alabama","Alabama"),school("auburn","Auburn"),school("clemson","Clemson"),school("georgia","Georgia"),school("georgia-institute-of-technology","Georgia Tech"),school("kentucky","Kentucky"),school("maryland","Maryland"),school("mississippi-state","Mississippi State"),school("north-carolina","North Carolina"),school("north-carolina-state","NC State"),school("tennessee","Tennessee"),school("virginia","Virginia"),school("virginia-tech","Virginia Tech"),school("washington-and-lee","Washington and Lee")],
     sources:[socon,saylor]
   },
   {
@@ -92,8 +92,8 @@ export const siaaMilestones: SiaaMilestone[] = [
   },
   {
     year:1932,
-    title:"Another branch: the Dixie Conference",
-    description:"Nine schools organize the Dixie Conference, including Birmingham-Southern, Centre, Chattanooga, Howard (today Samford), Mercer, Millsaps, Mississippi College, Rhodes and Spring Hill. Not all immediately resign from the SIAA, and some later return. This is a branching story, not a simple single-day roster subtraction.",
+    title:"The early Dixie Conference takes shape",
+    description:"Nine schools are identified in a formation-era Dixie Conference grouping, including Birmingham-Southern, Centre, Chattanooga, Howard (today Samford), Mercer, Millsaps, Mississippi College, Rhodes and Spring Hill. Not all immediately resign from the SIAA, and some later return. This is a branching story, not a simple single-day roster subtraction.",
     schoolsLabel:"Examples of institutions associated with the Dixie formation",
     schools:[school("chattanooga","Chattanooga"),school("samford","Howard (now Samford)"),school("mercer","Mercer"),school("millsaps","Millsaps College","https://www.millsaps.edu/"),school("centre","Centre College","https://www.centre.edu/")],
     sources:[saylor]
