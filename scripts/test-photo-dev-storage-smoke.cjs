@@ -2,7 +2,6 @@
 "use strict";
 const test=require("node:test");
 const assert=require("node:assert/strict");
-const {createHash}=require("node:crypto");
 const {
   DEV_URL,QUARANTINE,
   assertDevSmokeEnvironment,syntheticQuarantinePath,
