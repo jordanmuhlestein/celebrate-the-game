@@ -176,7 +176,7 @@ export default function PhotoReview({token}:{token:string}){
             ?"Hold for additional permission review":"No"}</p>
           <p className={styles.hint}>
             Rights version: {current.license_version}. A clearance is not legal verification.
-            Check the caption, rights, credit and CTG's welcoming editorial standards.
+            Check the caption, rights, credit and CTG&apos;s welcoming editorial standards.
             This action does NOT publish the image to the website or social media.
           </p>
           <label className={styles.field}>Private editorial notes
