@@ -31,3 +31,6 @@
 .prose p{font-family:Georgia,serif;font-size:clamp(1.06rem,1.7vw,1.21rem);line-height:1.8;margin:0 0 1.35rem}
 .prose p:last-child{margin-bottom:0}
 .prose .lead{font-size:clamp(1.2rem,2.3vw,1.55rem);line-height:1.66;margin:0 0 1.7rem}
+
+/* The approved school mark is optional and never replaces the Experience title. */
+.schoolCrumb{display:inline-flex;align-items:center;gap:8px;min-width:0}

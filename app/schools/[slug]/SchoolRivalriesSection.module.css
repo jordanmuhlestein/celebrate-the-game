@@ -11,7 +11,7 @@
 .intro { max-width: 750px; margin: 1rem 0 1.5rem; font-size: 1rem; line-height: 1.65; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); align-items: start; gap: 1.15rem; }
 .card { min-width: 0; overflow: hidden; border: 1px solid #dbd5c8; border-radius: 14px; background: #fffdf8; }
-.identityArtwork { position: relative; display: flex; height: clamp(112px, 10vw, 138px); overflow: hidden; }
+.identityArtwork { position: relative; display: flex; height: clamp(133px, 12vw, 160px); overflow: hidden; }
 .schoolColorBlock { display: flex; flex: 1; min-width: 0; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 12px clamp(28px, 4vw, 40px); text-align: center; }
 .schoolColorBlock + .schoolColorBlock { border-left: 3px solid #fffdf8; }
 .schoolLabel { max-width: 100%; font-family: Georgia, serif; font-size: clamp(.85rem, 1.2vw, 1.02rem); font-weight: 800; line-height: 1.2; text-wrap: balance; overflow-wrap: anywhere; }

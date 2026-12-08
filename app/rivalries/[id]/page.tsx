@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
 import { readableTextOn } from "@/lib/schoolCardTheme";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 import { fullRivalryArticles, getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { rivalryNameNotes } from "@/lib/rivalries/featuredCollection";
 import { allVerifiedRivalries, pilotSchools, externalRivalrySchools } from "@/lib/rivalries/verifiedPilots";
@@ -73,12 +74,14 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
         {schools.map((school) => school.externalUrl ? (
           <a key={school.slug} href={school.externalUrl} target="_blank" rel="noopener noreferrer"
             className={styles.schoolPanel} style={{ backgroundColor: school.background, color: school.foreground, ["--rivalry-secondary" as string]: school.secondary }}>
+            <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.name} primary={school.background} secondary={school.secondary} context="rivalry" variant="rivalry" />
             <span className={styles.panelLabel}>{school.name}</span>
             <span className={styles.panelHint}>Visit athletics website (external)</span>
           </a>
         ) : (
           <Link key={school.slug} href={"/schools/" + school.slug}
             className={styles.schoolPanel} style={{ backgroundColor: school.background, color: school.foreground, ["--rivalry-secondary" as string]: school.secondary }}>
+            <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.name} primary={school.background} secondary={school.secondary} context="rivalry" variant="rivalry" />
             <span className={styles.panelLabel}>{school.name}</span>
             <span className={styles.panelHint}>Explore this school</span>
           </Link>

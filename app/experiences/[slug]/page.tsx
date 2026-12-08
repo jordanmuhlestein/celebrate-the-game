@@ -7,6 +7,7 @@ import { byuExperiencePilots, type ExperiencePhoto } from "@/lib/experiences/byu
 import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
 import styles from "./ExperiencePage.module.css";
 import ContributionLinks from "@/components/contributions/ContributionLinks";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 export default async function ExperiencePage({
   params,
@@ -65,7 +66,7 @@ export default async function ExperiencePage({
   return (
     <main className={styles.page}>
       <div className={styles.breadcrumb}>
-        <Link href={`/schools/${school?.SchoolSlug}`}>← {school?.SchoolName || "School"}</Link>
+        <Link href={`/schools/${school?.SchoolSlug}`} className={styles.schoolCrumb}><SchoolIdentityMark schoolSlug={school?.SchoolSlug ?? ""} schoolName={school?.SchoolName ?? ""} primary={theme.backgroundColor} secondary={theme.accent} context="experience" variant="banner" fallback="none" />← {school?.SchoolName || "School"}</Link>
         <span aria-hidden="true">/</span>
         <span>Experiences</span>
       </div>

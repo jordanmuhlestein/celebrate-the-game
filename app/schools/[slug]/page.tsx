@@ -70,6 +70,7 @@ export default async function SchoolPage({
       sport: rivalry.sport,
       status: rivalry.status,
       sourceSchoolName: school.SchoolName,
+      sourceSchoolSlug: slug,
       opponentName,
       opponentSlug,
       opponents: opponentSlugs.map((slug) => {

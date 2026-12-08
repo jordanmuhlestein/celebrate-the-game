@@ -83,3 +83,7 @@
   font-size: .85rem;
   margin: 15px 0 0;
 }
+
+/* Only the large editorial spotlight receives a school identity panel. */
+.spotlightVisualLarge .spotlightSchoolPanel{flex-direction:column;gap:10px}
+.spotlightVisualLarge .spotlightSchoolLabel{max-width:100%}

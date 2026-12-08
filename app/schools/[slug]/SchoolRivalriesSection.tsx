@@ -2,6 +2,7 @@ import Link from "next/link";
 import { readableTextOn } from "@/lib/schoolCardTheme";
 import type { RivalrySource } from "@/lib/rivalries/verifiedPilots";
 import styles from "./SchoolRivalriesSection.module.css";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 export type RivalryCard = {
   id: string;
@@ -9,6 +10,7 @@ export type RivalryCard = {
   sport: string;
   status: "Active" | "Intermittent" | "Historic";
   sourceSchoolName: string;
+  sourceSchoolSlug: string;
   opponentName: string;
   opponentSlug: string;
   opponents: readonly { slug: string; name: string; externalUrl?: string; color: string | null }[];
@@ -30,12 +32,14 @@ function RivalryCardView({ card }: { card: RivalryCard }) {
     <article className={styles.card}>
       <div className={`${styles.identityArtwork} ${card.opponents.length > 1 ? styles.multiParticipantArtwork : ""}`} role="group" aria-label="Schools represented in this rivalry">
         <div className={styles.schoolColorBlock} style={{ backgroundColor: sourceColor, color: readableTextOn(sourceColor) }}>
+          <SchoolIdentityMark schoolSlug={card.sourceSchoolSlug} schoolName={card.sourceSchoolName} primary={sourceColor} context="rivalry" variant="rivalry" />
           <span className={styles.schoolLabel}>{card.sourceSchoolName}</span>
         </div>
         {card.opponents.map((opponent) => {
           const color = opponent.color ?? "#234448";
           return (
             <div key={opponent.slug} className={styles.schoolColorBlock} style={{ backgroundColor: color, color: readableTextOn(color) }}>
+              <SchoolIdentityMark schoolSlug={opponent.slug} schoolName={opponent.name} primary={color} context="rivalry" variant="rivalry" />
               {opponent.externalUrl ? (
                 <a className={`${styles.schoolLabel} ${styles.schoolLink}`} href={opponent.externalUrl} target="_blank" rel="noopener noreferrer">
                   {opponent.name} (external)
