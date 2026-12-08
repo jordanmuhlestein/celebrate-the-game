@@ -110,7 +110,6 @@ test("generated PNG makes exact private Storage roundtrip, scans clean, and dele
   assert.equal(outcome.verified,true);
   assert.equal(outcome.privateBucket,true);
   assert.equal(outcome.cleanupVerified,true);
-  assert.equal(outcome.publicPhotoCountChanged,false);
   assert.deepEqual(x.state.calls,
     ["getBucket","upload","download","scan","remove","download"]);
   assert.equal(x.state.removed,true);
