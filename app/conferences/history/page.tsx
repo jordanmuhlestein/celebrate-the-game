@@ -2,7 +2,8 @@ import Link from "next/link";
 import { conferenceHistories } from "@/lib/conferences/membershipHistory";
 import styles from "../[slug]/ConferencePilotPage.module.css";
 
-const collections = [
+const collections: {slug:string;years:string;relation:string;title?:string}[] = [
+  {slug:"siaa",years:"1894–1942",relation:"Archival milestones · The league that helped shape the Southern Conference",title:"Southern Intercollegiate Athletic Association"},
   {slug:"pcc", years:"1915–1959", relation:"Predecessor to the modern Pac-12 tradition"},
   {slug:"swc", years:"1914–1996", relation:"A historic home for Big 12 and other schools"},
   {slug:"big-eight", years:"1928–1996", relation:"The Big Six, Big Seven and Big Eight; predecessors of the Big 12"},
@@ -24,11 +25,11 @@ export default function ConferenceHistoryLibrary() {
       <h2 id="history-list-title">Explore their years together</h2>
       <ul className={styles.grid}>
         {collections.map(item=><li className={styles.member} key={item.slug}><div>
-          <h3><Link href={`/conferences/history/${item.slug}`}>{conferenceHistories[item.slug].title}</Link></h3>
+          <h3><Link href={`/conferences/history/${item.slug}`}>{item.title ?? conferenceHistories[item.slug].title}</Link></h3>
           <p>{item.years} · {item.relation}</p>
         </div></li>)}
       </ul>
-      <p style={{lineHeight:1.7, color:"#526461", marginTop:24}}>This library begins with verified historical membership chronologies. We include retired conference names alongside continuing organizations whose membership changed dramatically. More historical leagues will join the library when their membership dates can be checked against institutional archives.</p>
+      <p style={{lineHeight:1.7, color:"#526461", marginTop:24}}>Most pages reconstruct source-backed membership changes. The SIAA is presented differently: original records are incomplete, so it contains documented archival milestones rather than an invented full roster. We include retired conference names alongside organizations that continue under new names or memberships.</p>
     </section>
   </div></main>;
 }
