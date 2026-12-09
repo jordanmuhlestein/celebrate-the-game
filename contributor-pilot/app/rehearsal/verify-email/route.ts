@@ -10,7 +10,8 @@ const headers = {
   "Cache-Control": "private, no-store",
   "Content-Type": "text/html; charset=utf-8",
   "Content-Security-Policy": "default-src 'none'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
-  "Referrer-Policy": "no-referrer",
+  // Preserve the Origin header on a same-origin browser form POST.
+  "Referrer-Policy": "same-origin",
   "X-Content-Type-Options": "nosniff",
 };
 const page = (body: string, status = 200) => new Response(
