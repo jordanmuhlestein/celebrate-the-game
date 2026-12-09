@@ -10,11 +10,13 @@ import ohioPennsylvaniaSchools from "./ohio-pennsylvania-schools.json";
 import oregonSchools from "./oregon-schools.json";
 import iowaSchools from "./iowa-schools.json";
 import nebraskaColoradoSchools from "./nebraska-colorado-schools.json";
+import losAngelesSchools from "./los-angeles-schools.json";
+import washingtonSchools from "./washington-schools.json";
 import type { ExperiencePhoto } from "@/lib/experiences/byuPilots";
 
 export type CampusPlace = (typeof entries)[number] & { photos?: ExperiencePhoto[] };
 
-export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools];
+export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools];
 
 export function campusPlaceHref(place: CampusPlace) {
   return `/around-campus/${place.schoolSlug}/${place.slug}`;
