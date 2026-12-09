@@ -82,6 +82,10 @@
     "visit": "Head to 2103 N. Reynolds Road. Order a diner lunch from the current menu and ask which pies are available by the slice before making your final choice.",
     "references": [
       {
+        "label": "Schmucker’s Restaurant",
+        "url": "https://schmuckersrestaurant.com/"
+      },
+      {
         "label": "Schmucker’s Restaurant Menu",
         "url": "https://coverage-879d0d3ecd557ad3c8e780ffe6797490.web.ordersave.com/menu"
       },
@@ -173,6 +177,10 @@
     ],
     "visit": "Find Kermit’s at 307 S. Main Street. Check breakfast hours, ask about specials and choose an egg breakfast or a stack of pancakes.",
     "references": [
+      {
+        "label": "Kermit’s Family Restaurant on Facebook",
+        "url": "https://www.facebook.com/KermitsFamilyRestaurant/"
+      },
       {
         "label": "Bowling Green Chamber of Commerce",
         "url": "https://www.bgchamber.net/investor-directory/21028/kermits-family-restaurant/"

@@ -170,6 +170,10 @@
     "visit": "Find Larry’s at 410 W. Union Street. Check for current hours, order a footlong chili dog, and leave a little room if the ice cream counter is calling.",
     "references": [
       {
+        "label": "Larry’s Dawg House Menu",
+        "url": "https://coverage-8646e44596f4a5222032c4c0f692a30c.web.ordersave.com/"
+      },
+      {
         "label": "Athens County Visitors Bureau",
         "url": "https://athensohio.com/dining/larrys-dawg-house/"
       }
