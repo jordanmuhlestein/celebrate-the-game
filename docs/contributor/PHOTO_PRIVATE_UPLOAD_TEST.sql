@@ -20,7 +20,7 @@ BEGIN
  SELECT text_sha256 INTO v_hash FROM public.ctg_photo_license_versions
    WHERE version='ctg-photo-license-v3';
  IF v_hash IS NULL THEN RAISE EXCEPTION 'v3 license archive missing'; END IF;
- FOR v_i IN 1..4 LOOP
+ FOR v_i IN 1..5 LOOP
    v_photo:=gen_random_uuid();
    v_submission:=gen_random_uuid();
    v_consent:=jsonb_build_object(
@@ -37,11 +37,12 @@ BEGIN
       'image/jpeg',3000,'stadium.jpg','BYU',
       'Tradition on campus',v_consent
     ) INTO v_response;
-   IF v_i<=3 AND v_response->>'allowed'<>'true' THEN
+   -- The first reservation is aborted below and releases its weekly slot.
+   IF v_i<=4 AND v_response->>'allowed' IS DISTINCT FROM 'true' THEN
      RAISE EXCEPTION 'Controlled photo reservation % incorrectly denied: %',
        v_i,v_response;
    END IF;
-   IF v_i=4 AND v_response->>'reason'<>'weekly_limit' THEN
+   IF v_i=5 AND v_response->>'reason' IS DISTINCT FROM 'weekly_limit' THEN
      RAISE EXCEPTION 'Weekly quota bypass: %',v_response;
    END IF;
    IF v_i=1 THEN

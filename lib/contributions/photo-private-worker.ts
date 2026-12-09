@@ -2,9 +2,11 @@ import "server-only";
 
 import { timingSafeEqual } from "node:crypto";
 import {
+  PhotoSafetyQuarantine,
   screenPhotoCandidate,
   type PrivatePhotoScannerDependencies,
 } from "./photo-screening-pipeline";
+import { inspectPhotoBytes } from "./photo-file-validation";
 
 /**
  * Storage/database adapter for a FUTURE trusted worker.
@@ -38,8 +40,11 @@ export type PrivatePhotoJobPort = Readonly<{
   /** Best-effort compensation if derivative persisted but DB promotion failed. */
   deleteSafeDerivative(path: string): Promise<void>;
   /** Mark claimed job quarantined; never retry flagged or failed images automatically. */
-  quarantine(photoId: string, reason: string): Promise<void>;
+  quarantine(photoId: string, reason: PrivatePhotoQuarantineReason): Promise<void>;
 }>;
+
+export type PrivatePhotoQuarantineReason = PhotoSafetyQuarantine["reason"] |
+  "screening_or_storage_failure";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 const SHA = /^[a-f0-9]{64}$/;
@@ -71,43 +76,56 @@ export async function processPrivatePhotoJob(
   if (!await port.claim(job.photoId)) return "not_claimed";
 
   let derivativePath: string | null = null;
+  let promotionUnconfirmed = false;
   try {
     const original = await port.readOriginal(job.photoId);
+    // Verify identity and authority before any scanner, decoder or provider sees the bytes.
+    const inspected = inspectPhotoBytes(original, job.declaredMime);
+    if (!matchesDigest(inspected.sha256, job.originalSha256)) {
+      throw new Error("Original image fingerprint mismatch.");
+    }
+    if (await port.hasMatchingLicense(job.photoId, inspected.sha256) !== true) {
+      throw new Error("Per-photograph permission is missing or withdrawn.");
+    }
     const candidate = await screenPhotoCandidate(
       original, job.declaredMime, scanners, scannerVersion,
     );
-    if (!matchesDigest(candidate.originalSha256, job.originalSha256)) {
-      throw new Error("Original image fingerprint mismatch.");
+    if (candidate.previewMime !== "image/webp") {
+      throw new Error("Invalid private derivative format.");
     }
-    if (!await port.hasMatchingLicense(job.photoId, candidate.originalSha256)) {
-      throw new Error("Per-photograph permission is missing or withdrawn.");
-    }
-    derivativePath = await port.writeSafeDerivative(job.photoId, candidate.preview);
+    const path = await port.writeSafeDerivative(job.photoId, candidate.preview);
     // Do not trust a storage adapter returning the raw original path or another photo ID.
-    if (!PRIVATE_DERIVATIVE.test(derivativePath) ||
-        !derivativePath.startsWith(`safe/${job.photoId}/`) ||
-        candidate.previewMime !== "image/webp") {
+    if (!PRIVATE_DERIVATIVE.test(path) || !path.startsWith(`safe/${job.photoId}/`)) {
       throw new Error("Invalid private derivative identity.");
     }
-    if (!await port.completeSafe(job.photoId, {
+    derivativePath = path;
+    // A lost DB response can follow a committed promotion. Keep that derivative
+    // private for reconciliation instead of deleting a potentially linked file.
+    promotionUnconfirmed = true;
+    const promoted = await port.completeSafe(job.photoId, {
       originalSha256: candidate.originalSha256,
       derivativePath,
       previewMime: candidate.previewMime,
       scannerVersion: candidate.scannerVersion,
       moderationModel: candidate.moderationModel,
       screenedAt: candidate.screenedAt,
-    })) {
+    });
+    promotionUnconfirmed = false;
+    if (promoted !== true) {
       throw new Error("Database refused scanned-image promotion.");
     }
     return "screened";
-  } catch {
-    // Storage cleanup and state transition both need attempting.
-    // If either fails the image remains inaccessible to the founder by default.
+  } catch (error) {
+    if (promotionUnconfirmed) throw new Error("Private photo promotion requires reconciliation.");
+    let cleanupFailed = false;
     if (derivativePath) {
-      try { await port.deleteSafeDerivative(derivativePath); } catch { /* isolated cleanup recovery required */ }
+      try { await port.deleteSafeDerivative(derivativePath); }
+      catch { cleanupFailed = true; }
     }
-    try { await port.quarantine(job.photoId, "screening_or_storage_failure"); }
-    catch { /* startup/timeout maintenance must quarantine stalled scanning rows */ }
+    const reason = error instanceof PhotoSafetyQuarantine ? error.reason : "screening_or_storage_failure";
+    try { await port.quarantine(job.photoId, reason); }
+    catch { throw new Error("Private photo quarantine could not be confirmed."); }
+    if (cleanupFailed) throw new Error("Private photo preview cleanup requires reconciliation.");
     return "quarantined";
   }
 }

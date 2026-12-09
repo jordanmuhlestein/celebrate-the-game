@@ -230,7 +230,10 @@ function bindOnePhotoJobPort(db: WorkerDb): PrivatePhotoJobPort {
         p_moderation_model: details.moderationModel,
         p_scanned_at: details.screenedAt,
       });
-      return !error && data === true;
+      if (error || typeof data !== "boolean") {
+        throw new Error("Private photo promotion could not be confirmed.");
+      }
+      return data;
     },
 
     async deleteSafeDerivative(path) {
@@ -242,16 +245,20 @@ function bindOnePhotoJobPort(db: WorkerDb): PrivatePhotoJobPort {
       if (error) throw new Error("Sanitized preview cleanup failed.");
     },
 
-    async quarantine(photoId) {
+    async quarantine(photoId, reason) {
       requireClaim(photoId);
-      const { error } = await db.from("ctg_photo_submissions")
+      const { data, error } = await db.from("ctg_photo_submissions")
         .update({
           screening_state: "quarantined",
-          screening_details: { reason: "private_worker_failure" },
+          screening_details: { reason },
         })
         .eq("photo_id", photoId)
-        .eq("screening_state", "scanning");
-      if (error) throw new Error("Failed to quarantine claimed photo.");
+        .eq("screening_state", "scanning")
+        .select("photo_id")
+        .maybeSingle();
+      if (error || data?.photo_id !== photoId) {
+        throw new Error("Failed to quarantine claimed photo.");
+      }
     },
   };
 }
