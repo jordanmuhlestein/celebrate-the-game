@@ -68,6 +68,12 @@ jobs:
       - name: Verify real Vercel analytics boundary
         run: node --test scripts/test-analytics-live.cjs scripts/test-analytics-live-ui.cjs
         working-directory: contributor-pilot
+      - name: Verify founder-only private photo queue and preview boundaries
+        run: node --test scripts/test-photo-review-founder-auth.cjs
+        working-directory: contributor-pilot
+      - name: Verify founder-only photo retraction audit boundaries
+        run: node --test scripts/test-photo-retractions-founder-auth.cjs
+        working-directory: contributor-pilot
 
   main-site:
     name: Verify main CTG app remains isolated
