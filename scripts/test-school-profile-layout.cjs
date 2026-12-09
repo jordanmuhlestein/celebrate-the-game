@@ -27,7 +27,7 @@ test("school profile accent bars are taller on desktop and compact on mobile", (
 });
 
 test("main discovery sections are in the agreed order", () => {
-  const sections = ["<SchoolColorsSection", "<SchoolExperienceDiscovery", "<SchoolRivalriesSection", "<details className={styles.moreAbout}>"];
+  const sections = ["<SchoolColorsSection", 'aria-labelledby="plan-your-visit"', "<SchoolRivalriesSection", "<details className={styles.moreAbout}>"];
   const positions = sections.map((section) => page.indexOf(section));
   assert.ok(positions.every((index) => index > 0), "all sections must be present");
   assert.deepEqual(positions, [...positions].sort((a, b) => a - b));

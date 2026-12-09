@@ -22,16 +22,15 @@ export default function SchoolExperienceDiscovery({
 }) {
   if (!experiences.length) {
     return (
-      <section className={styles.section}>
-        <h2>Must Experiences</h2>
+      <section aria-labelledby="school-experiences-heading">
+        <h3 id="school-experiences-heading" className={styles.heading}>Experiences</h3>
         <p>We are still gathering the traditions that make this school special.</p>
       </section>
     );
   }
   return (
-    <section className={styles.section} aria-labelledby="school-experiences-heading">
-      <p className={styles.eyebrow}>Explore the traditions</p>
-      <h2 id="school-experiences-heading">Must Experiences</h2>
+    <section aria-labelledby="school-experiences-heading">
+      <h3 id="school-experiences-heading" className={styles.heading}>Experiences</h3>
       <p className={styles.intro}>
         Step into the sights, stories and customs that make {schoolName} distinctive.
       </p>
@@ -54,7 +53,7 @@ export default function SchoolExperienceDiscovery({
               </div>
               <div className={styles.copy}>
                 <span>{experience.experience_type || "Campus tradition"}</span>
-                <h3>{experience.experience_name}</h3>
+                <h4>{experience.experience_name}</h4>
                 {experience.short_description && <p>{experience.short_description}</p>}
                 <b className={styles.discover}>Explore the experience →</b>
               </div>
