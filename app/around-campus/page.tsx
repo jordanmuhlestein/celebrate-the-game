@@ -1,4 +1,4 @@
-import Link from "next/link";
+import SchoolFilter from "./SchoolFilter";
 import CampusPlaces from "@/components/around-campus/CampusPlaces";
 import { campusPlaces } from "@/lib/around-campus";
 import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
@@ -6,7 +6,12 @@ import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
 export const metadata = { title: "Around Campus" };
 
 export default function AroundCampusPage() {
-  const schools = new Map(campusPlaces.map(({ schoolSlug, school }) => [schoolSlug, school]));
+  const names = new Map(campusPlaces.map(({ schoolSlug, school }) => [schoolSlug, school]));
+  const schools = [...names].sort((a, b) => a[1].localeCompare(b[1])).map(([slug, name]) => ({
+    slug,
+    name,
+    places: <CampusPlaces places={campusPlaces.filter((place) => place.schoolSlug === slug)} />,
+  }));
 
   return (
     <main className={styles.page}>
@@ -17,16 +22,7 @@ export default function AroundCampusPage() {
         </div>
       </header>
       <div className={styles.content}>
-        <nav aria-label="Around Campus" className={styles.jumpLinks}>
-          {[...schools].map(([slug, school]) => <a key={slug} href={`#${slug}`}>{school}</a>)}
-          <Link href="/bucket-list">My bucket list</Link>
-        </nav>
-        {[...schools].map(([slug, school]) => (
-          <section className={styles.more} key={slug} id={slug}>
-            <h2>{school}</h2>
-            <CampusPlaces places={campusPlaces.filter((place) => place.schoolSlug === slug)} />
-          </section>
-        ))}
+        <SchoolFilter schools={schools} />
       </div>
     </main>
   );
