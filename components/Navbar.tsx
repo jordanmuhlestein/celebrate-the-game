@@ -11,7 +11,6 @@ const navigationLinks = [
   { href: "/schools", label: "Schools" },
   { href: "/rivalries", label: "Rivalries" },
   { href: "/experiences", label: "Experiences" },
-  { href: "/around-campus", label: "Around Campus" },
   { href: "/conferences", label: "Conferences" },
   { href: "/pledge", label: "The Pledge" },
   { href: "/contribute", label: "Contribute" },
@@ -35,6 +34,9 @@ export default function Navbar() {
   const pathname = usePathname();
   const accent = useSchoolBrandAccent();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [experiencesOpen, setExperiencesOpen] = useState(false);
+  const experiencesRef = useRef<HTMLDivElement>(null);
+  const experiencesButtonRef = useRef<HTMLButtonElement>(null);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
   const navRef = useRef<HTMLElement>(null);
   const schoolSlug = currentSchoolSlug(pathname);
@@ -42,20 +44,33 @@ export default function Navbar() {
   const primary = schoolAccent?.primary;
   const secondary = schoolAccent?.secondary;
 
+  const isActive = (href: string) =>
+    pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
+
+  function closeNavigation() {
+    setIsMenuOpen(false);
+    setExperiencesOpen(false);
+  }
+
   useEffect(() => {
-    if (!isMenuOpen) return;
+    if (!isMenuOpen && !experiencesOpen) return;
 
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
-        setIsMenuOpen(false);
-        menuButtonRef.current?.focus();
+        if (experiencesOpen) {
+          setExperiencesOpen(false);
+          experiencesButtonRef.current?.focus();
+        } else {
+          setIsMenuOpen(false);
+          menuButtonRef.current?.focus();
+        }
       }
     }
 
     function handlePointerDown(event: PointerEvent) {
-      if (event.target instanceof Node && !navRef.current?.contains(event.target)) {
-        setIsMenuOpen(false);
-      }
+      if (!(event.target instanceof Node)) return;
+      if (!experiencesRef.current?.contains(event.target)) setExperiencesOpen(false);
+      if (!navRef.current?.contains(event.target)) setIsMenuOpen(false);
     }
 
     document.addEventListener("keydown", handleKeyDown);
@@ -64,7 +79,7 @@ export default function Navbar() {
       document.removeEventListener("keydown", handleKeyDown);
       document.removeEventListener("pointerdown", handlePointerDown);
     };
-  }, [isMenuOpen]);
+  }, [isMenuOpen, experiencesOpen]);
 
   return (
     <nav ref={navRef} className="site-nav" aria-label="Primary navigation">
@@ -73,7 +88,7 @@ export default function Navbar() {
           className="site-nav__brand"
           href="/"
           aria-label="Celebrate The Game — Home"
-          onClick={() => setIsMenuOpen(false)}
+          onClick={closeNavigation}
         >
           <CTGWordmark
             className="site-nav__wordmark"
@@ -88,7 +103,10 @@ export default function Navbar() {
           type="button"
           aria-expanded={isMenuOpen}
           aria-controls="primary-navigation"
-          onClick={() => setIsMenuOpen((open) => !open)}
+          onClick={() => {
+            setIsMenuOpen(!isMenuOpen);
+            setExperiencesOpen(false);
+          }}
         >
           <span className="site-nav__toggle-icon" aria-hidden="true">
             <span />
@@ -103,16 +121,34 @@ export default function Navbar() {
           id="primary-navigation"
           data-open={isMenuOpen}
         >
-          {navigationLinks.map(({ href, label }) => (
+          {navigationLinks.map(({ href, label }) => href === "/experiences" ? (
+            <div key={href} ref={experiencesRef} className="site-nav__experiences">
+              <button
+                ref={experiencesButtonRef}
+                type="button"
+                className="site-nav__disclosure"
+                aria-expanded={experiencesOpen}
+                aria-controls="experiences-navigation"
+                data-active={isActive("/experiences") || isActive("/around-campus")}
+                onClick={() => setExperiencesOpen(!experiencesOpen)}
+              >
+                Experiences <span aria-hidden="true">▾</span>
+              </button>
+              <div id="experiences-navigation" className="site-nav__subnav" hidden={!experiencesOpen}>
+                <Link href="/experiences" aria-current={isActive("/experiences") ? "page" : undefined} onClick={closeNavigation}>
+                  On Campus
+                </Link>
+                <Link href="/around-campus" aria-current={isActive("/around-campus") ? "page" : undefined} onClick={closeNavigation}>
+                  Off Campus
+                </Link>
+              </div>
+            </div>
+          ) : (
             <Link
               key={href}
               href={href}
-              aria-current={
-                pathname === href || (href !== "/" && pathname.startsWith(`${href}/`))
-                  ? "page"
-                  : undefined
-              }
-              onClick={() => setIsMenuOpen(false)}
+              aria-current={isActive(href) ? "page" : undefined}
+              onClick={closeNavigation}
             >
               {label}
             </Link>
