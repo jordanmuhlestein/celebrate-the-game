@@ -1,3 +1,4 @@
+import fourNortheastSchools from "./four-northeast-schools.json";
 import fourOhioSchools from "./four-ohio-schools.json";
 import marshallOhio from "./marshall-ohio.json";
 import louisianaUlm from "./louisiana-ulm.json";
@@ -43,7 +44,7 @@ import type { ExperiencePhoto } from "@/lib/experiences/byuPilots";
 
 export type CampusPlace = (typeof entries)[number] & { photos?: ExperiencePhoto[] };
 
-export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools, ...tennesseeSchools, ...indianaSchools, ...triangleSchools, ...raleighWinstonSchools, ...appalachianEastCarolinaSchools, ...virginiaSchools, ...jamesMadison, ...marylandRutgers, ...pittsburghWestVirginia, ...temple, ...secFour, ...floridaCincinnatiHouston, ...armyNavy, ...airForceWyoming, ...sanDiegoSanJose, ...nevadaUnlv, ...newMexicoSchools, ...utepUtsa, ...riceSmu, ...baylorTcu, ...texasTechNorthTexas, ...usfFloridaAtlantic, ...gulfFour, ...arkansasStateLouisianaTech, ...louisianaUlm, ...marshallOhio, ...fourOhioSchools];
+export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools, ...tennesseeSchools, ...indianaSchools, ...triangleSchools, ...raleighWinstonSchools, ...appalachianEastCarolinaSchools, ...virginiaSchools, ...jamesMadison, ...marylandRutgers, ...pittsburghWestVirginia, ...temple, ...secFour, ...floridaCincinnatiHouston, ...armyNavy, ...airForceWyoming, ...sanDiegoSanJose, ...nevadaUnlv, ...newMexicoSchools, ...utepUtsa, ...riceSmu, ...baylorTcu, ...texasTechNorthTexas, ...usfFloridaAtlantic, ...gulfFour, ...arkansasStateLouisianaTech, ...louisianaUlm, ...marshallOhio, ...fourOhioSchools, ...fourNortheastSchools];
 
 export function campusPlaceHref(place: CampusPlace) {
   return `/around-campus/${place.schoolSlug}/${place.slug}`;
