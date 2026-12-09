@@ -125,22 +125,28 @@ test("conference legacy registry points to centralized approval authority", () =
   assert.match(conf, /getApprovedSchoolLogo\(schoolId, "conference"\)/);
 });
 
-test("rivalry initials are constrained to one line at desktop and phone sizes", () => {
+test("school text marks fit the available width on one line", () => {
   const component = fs.readFileSync(path.join(__dirname, "..", "components/schools/SchoolIdentityMark.tsx"), "utf8");
   const css = fs.readFileSync(path.join(__dirname, "..", "components/schools/SchoolIdentityMark.module.css"), "utf8");
-  assert.match(component, /data-length=\{Math\.min\(initials\.length, 5\)\}/);
+  assert.match(component, /"--mark-letters": label.length/);
+  assert.match(css, /container-type:inline-size/);
+  assert.match(css, /font-size:min\(44cqi,calc\(94cqi \/ var\(--mark-letters\)\)\)/);
   assert.match(css, /white-space:nowrap/);
-  assert.match(css, /\.rivalry \.initials\[data-length="4"\]/);
-  assert.match(css, /\.rivalry \.initials\[data-length="5"\]/);
-  assert.match(css, /@media\(max-width:700px\)/);
 });
 
-test("plain-text school fallbacks distinguish Army, Navy, Air Force and BYU", () => {
-  const { schoolFallbackName } = moduleExports;
-  assert.equal(schoolFallbackName("air-force", "United States Air Force Academy"), "AF");
-  assert.equal(schoolFallbackName("army", "United States Military Academy"), "ARMY");
-  assert.equal(schoolFallbackName("navy", "United States Naval Academy"), "NAVY");
-  assert.equal(schoolFallbackName("brigham-young", "Brigham Young University"), "BYU");
-  assert.equal(schoolFallbackName("utah", "University of Utah"), "UTAH");
-  assert.equal(schoolFallbackName("duke", "Duke University"), "Duke University");
+test("stable text marks retain familiar shorthand and can repeat", () => {
+  const { schoolFallbackLabels } = moduleExports;
+  const expected = {
+    "air-force": "AF",
+    army: "ARMY",
+    navy: "NAVY",
+    "brigham-young": "BYU",
+    utah: "UTAH",
+    ucla: "UCLA",
+    "oklahoma-state": "OSU",
+    "oregon-state": "OSU",
+  };
+  for (const [slug, label] of Object.entries(expected)) {
+    assert.equal(schoolFallbackLabels[slug], label);
+  }
 });

@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useState, type CSSProperties } from "react";
 import { getSchoolInitials } from "@/lib/schoolDirectory";
 import { readableTextOn } from "@/lib/schoolCardTheme";
-import { getApprovedSchoolLogo, schoolFallbackName, type SchoolLogoUse } from "@/lib/schoolIdentity";
+import { getApprovedSchoolLogo, schoolFallbackLabels, type SchoolLogoUse } from "@/lib/schoolIdentity";
 import styles from "./SchoolIdentityMark.module.css";
 
 type SchoolIdentityMarkProps = {
@@ -15,8 +15,6 @@ type SchoolIdentityMarkProps = {
   context: SchoolLogoUse;
   variant?: "directory" | "profile" | "rivalry" | "banner" | "spotlight";
   fallback?: "initials" | "none";
-  /** Use a familiar short name for the decorative initials without changing the accessible name. */
-  initialsFrom?: string;
 };
 const validColor = (value: string | null | undefined, fallback: string) =>
   value && /^#[0-9a-fA-F]{6}$/.test(value) ? value : fallback;
@@ -28,7 +26,7 @@ const validColor = (value: string | null | undefined, fallback: string) =>
  */
 export default function SchoolIdentityMark({
   schoolSlug, schoolName, primary, secondary, context,
-  variant = "directory", fallback = "initials", initialsFrom,
+  variant = "directory", fallback = "initials",
 }: SchoolIdentityMarkProps) {
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
   const logo = getApprovedSchoolLogo(schoolSlug, context);
@@ -45,9 +43,7 @@ export default function SchoolIdentityMark({
     "--mark-ink": readableTextOn(primaryColor),
     "--mark-secondary": secondaryColor,
   } as CSSProperties;
-  const rawInitials = schoolFallbackName(schoolSlug, (initialsFrom ?? schoolName).trim());
-  const initials = /^[A-Z0-9]{2,5}$/.test(rawInitials)
-    ? rawInitials : getSchoolInitials(rawInitials);
+  const label = schoolFallbackLabels[schoolSlug] ?? getSchoolInitials(schoolName.trim());
   return <span className={[styles.mark, styles[variant], canDisplay ? styles.withLogo : ""].filter(Boolean).join(" ")} style={style} aria-hidden="true">
     {canDisplay && logo ? (
       <Image
@@ -56,7 +52,7 @@ export default function SchoolIdentityMark({
         className={styles.logo} onError={() => setFailedSrc(logo.src)}
       />
     ) : <>
-      <span className={styles.initials} data-length={Math.min(initials.length, 5)}>{initials}</span>
+      <span className={styles.initials} style={{ "--mark-letters": label.length || 1 } as CSSProperties}>{label}</span>
       <span className={styles.ribbon} />
     </>}
   </span>;
