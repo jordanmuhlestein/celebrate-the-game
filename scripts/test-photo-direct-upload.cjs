@@ -14,6 +14,7 @@ const JPEG=Buffer.from([255,216,255,224,0,0,0,0]);
 const launchKeys=[
   "CTG_PHOTO_UPLOADS_ENABLED","CTG_PHOTO_LAUNCH_READY",
   "CTG_PHOTO_PRIVATE_WORKER_VERIFIED","CTG_PHOTO_MALWARE_WORKER_VERIFIED",
+  "CTG_PHOTO_CONTENT_SCREENING_VERIFIED",
   "CTG_PHOTO_MANUAL_SAFETY_PROTOCOL_APPROVED",
   "CTG_PHOTO_REPORTING_PROCEDURE_APPROVED",
   "CTG_PHOTO_ABUSE_CONTROLS_VERIFIED",
@@ -25,7 +26,7 @@ class IntakeError extends Error {
 const state={
   signed:0,aborted:0,completed:0,reserves:0,downloads:0,
   paused:false,denial:null,complete:true,readback:JPEG,receipt:null,
-  signingError:false,
+  signingError:false,reservation:null,
 };
 const consent={
   photoId:PHOTO_ID,permissionVersion:"ctg-photo-license-v3",
@@ -38,13 +39,18 @@ const consent={
 };
 const pathFor=(submissionId,photoId)=>
   "quarantine/"+submissionId+"/"+photoId+".jpg";
-const intentFor=(args)=>({
-  photoId:args.permission.photoId,submissionId:args.submissionId,
-  privateObjectPath:pathFor(args.submissionId,args.permission.photoId),
-  bucket:"ctg-fan-photo-quarantine",
-  declaredMime:args.declaredMime,reportedSize:args.reportedSize,
-  permission:args.permission,status:"awaiting_scan",
-});
+const intentFor=(args)=>{
+  if(args.permission?.consentAttested!==true || args.declaredMime!=="image/jpeg") {
+    throw new Error("Invalid staged upload");
+  }
+  return {
+    photoId:args.permission.photoId,submissionId:args.submissionId,
+    privateObjectPath:pathFor(args.submissionId,args.permission.photoId),
+    bucket:"ctg-fan-photo-quarantine",
+    declaredMime:args.declaredMime,reportedSize:args.reportedSize,
+    permission:args.permission,status:"awaiting_scan",
+  };
+};
 const db={
   rpc:async(name,args)=>{
     if(name==="ctg_photo_reserve_upload"){
@@ -76,9 +82,10 @@ const db={
         assert.equal(filters.session_digest,SESSION);
         return {data:{
           photo_id:PHOTO_ID,session_digest:SESSION,object_path:pathFor(SUBMISSION_ID,PHOTO_ID),
+          submission_id:SUBMISSION_ID,
           declared_mime:"image/jpeg",declared_bytes:JPEG.length,
           state:"reserved",expires_at:new Date(Date.now()+100000).toISOString(),
-          email_digest:EMAIL,consent,
+          email_digest:EMAIL,consent,...state.reservation,
         },error:null};
       },
     };
@@ -163,7 +170,7 @@ const payload=()=>({
 });
 function reset(){
   Object.assign(state,{signed:0,aborted:0,completed:0,reserves:0,downloads:0,
-    paused:false,denial:null,complete:true,readback:JPEG,receipt:null,signingError:false});
+    paused:false,denial:null,complete:true,readback:JPEG,receipt:null,signingError:false,reservation:null});
   for(const key of launchKeys) process.env[key]="1";
 }
 test("launch requires every independent safety and legal release approval",()=>{
@@ -186,6 +193,18 @@ test("valid verified visitor receives only a signed private upload URL",async()=
   assert.equal(state.signed,1);
   assert.equal(state.completed,0);
   assert.equal(state.downloads,0);
+});
+test("incomplete per-photo consent and unsupported file types return 400 before reservation",async()=>{
+  reset();
+  for(const invalid of [
+    {...payload(),consent:{...consent,consentAttested:false}},
+    {...payload(),mimeType:"image/bmp"},
+  ]) {
+    await assert.rejects(handler.prepareSignedPhotoUpload(req,invalid),
+      error=>error.statusCode===400);
+  }
+  assert.equal(state.reserves,0);
+  assert.equal(state.signed,0);
 });
 test("B quota denial creates no Supabase upload grant",async()=>{
   reset();state.denial="weekly_limit";
@@ -228,6 +247,26 @@ test("no completion during emergency pause or invalid file readback",async()=>{
   await assert.rejects(handler.finalizePrivatePhotoUpload(req,{photoId:PHOTO_ID}),
     error=>error.statusCode===422);
   assert.equal(state.completed,0);
+});
+test("replaying a completed receipt returns its ID without another download or database write",async()=>{
+  reset();
+  state.reservation={state:"stored",received_sha256:"1".repeat(64)};
+  assert.equal((await handler.finalizePrivatePhotoUpload(req,{photoId:PHOTO_ID})).photoId,PHOTO_ID);
+  assert.equal(state.downloads,0);
+  assert.equal(state.completed,0);
+});
+test("unrelated private paths, bad expiry and a different email fail before Storage readback",async()=>{
+  for(const reservation of [
+    {object_path:pathFor(SUBMISSION_ID,SUBMISSION_ID)},
+    {expires_at:"invalid"},
+    {email_digest:"f".repeat(64),state:"stored",received_sha256:"1".repeat(64)},
+  ]){
+    reset();state.reservation=reservation;
+    await assert.rejects(handler.finalizePrivatePhotoUpload(req,{photoId:PHOTO_ID}),
+      error=>error.statusCode===404 || error.statusCode===409);
+    assert.equal(state.downloads,0);
+    assert.equal(state.completed,0);
+  }
 });
 test("unverified/forged photo IDs and missing approval cannot finalize",async()=>{
   reset();

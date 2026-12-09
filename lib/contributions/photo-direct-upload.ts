@@ -27,6 +27,7 @@ export function requirePhotoUploadReleaseGate(env:NodeJS.ProcessEnv=process.env)
     "CTG_PHOTO_LAUNCH_READY",
     "CTG_PHOTO_PRIVATE_WORKER_VERIFIED",
     "CTG_PHOTO_MALWARE_WORKER_VERIFIED",
+    "CTG_PHOTO_CONTENT_SCREENING_VERIFIED",
     "CTG_PHOTO_MANUAL_SAFETY_PROTOCOL_APPROVED",
     "CTG_PHOTO_REPORTING_PROCEDURE_APPROVED",
     "CTG_PHOTO_ABUSE_CONTROLS_VERIFIED",
@@ -70,7 +71,6 @@ export async function prepareSignedPhotoUpload(req:NextRequest,raw:Record<string
     "consent","mimeType","sizeBytes","filename","schoolName","caption",
   ].includes(key));
   if(extra.length>0)throw new IntakeError(400,"Unexpected photo upload fields.");
-  const consent=validatePhotoConsent(raw.consent);
   const mime=safeText(raw.mimeType,20,8,"photo format");
   const bytes=raw.sizeBytes;
   if(!Number.isSafeInteger(bytes))throw new IntakeError(400,"Invalid photo size.");
@@ -79,10 +79,15 @@ export async function prepareSignedPhotoUpload(req:NextRequest,raw:Record<string
   const caption=safeText(raw.caption,1000,5,"caption");
   // Only the server supplies the submission path and quota identity.
   const submissionId=randomUUID();
-  const intent=preparePrivatePhotoIntent({
-    submissionId,declaredMime:mime,reportedSize:bytes as number,
-    permission:consent,
-  });
+  let intent: ReturnType<typeof preparePrivatePhotoIntent>;
+  try {
+    intent=preparePrivatePhotoIntent({
+      submissionId,declaredMime:mime,reportedSize:bytes as number,
+      permission:raw.consent,
+    });
+  } catch {
+    throw new IntakeError(400,"Choose a supported photograph and complete its individual permission.");
+  }
   const db=contributionDb(authorized.intake);
   const {data:reservation,error:reserveError}=await db.rpc("ctg_photo_reserve_upload",{
     p_photo_id:intent.photoId,
@@ -94,7 +99,7 @@ export async function prepareSignedPhotoUpload(req:NextRequest,raw:Record<string
     p_filename:name,
     p_school:school,
     p_caption:caption,
-    p_consent:consent,
+    p_consent:intent.permission,
   });
   if(reserveError)throw new IntakeError(503,"A private photo reservation could not be created.");
   if(!reservation || reservation.allowed!==true ||
@@ -152,15 +157,26 @@ export async function finalizePrivatePhotoUpload(req:NextRequest,raw:Record<stri
     throw new IntakeError(503,"Photograph contributions are paused.");
   }
   const {data:r,error:readError}=await db.from("ctg_photo_upload_reservations")
-    .select("photo_id,object_path,declared_mime,declared_bytes,state,expires_at,email_digest,consent")
+    .select("photo_id,submission_id,object_path,declared_mime,declared_bytes,state,expires_at,email_digest,consent,received_sha256")
     .eq("photo_id",raw.photoId).eq("session_digest",auth.sessionDigest).maybeSingle();
-  if(readError || !r || r.state!=="reserved" ||
-    r.email_digest!==auth.emailDigest ||
-    new Date(r.expires_at).getTime()<=Date.now()) {
+  if(readError || !r || r.photo_id!==raw.photoId || r.email_digest!==auth.emailDigest) {
     throw new IntakeError(404,"This photograph is not awaiting completion.");
   }
   const consent=validatePhotoConsent(r.consent);
   if(consent.photoId!==raw.photoId)throw new IntakeError(403,"Photograph permission does not match.");
+  const receipt={photoId:r.photo_id,status:"awaiting_scan" as const};
+  // A lost response can be retried without a second read or rights record.
+  if(r.state==="stored" && /^[a-f0-9]{64}$/.test(r.received_sha256 ?? ""))return receipt;
+  if(r.state!=="reserved" || !(Date.parse(r.expires_at)>Date.now())) {
+    throw new IntakeError(404,"This photograph is not awaiting completion.");
+  }
+  const intent=preparePrivatePhotoIntent({
+    submissionId:r.submission_id,declaredMime:r.declared_mime,reportedSize:r.declared_bytes,
+    permission:consent,photoId:r.photo_id,
+  });
+  if(r.object_path!==intent.privateObjectPath) {
+    throw new IntakeError(409,"The private upload location could not be verified.");
+  }
   // Read-back verifies storage bytes, not just a claim from the upload browser.
   // This is untrusted quarantined binary data: do NOT decode, moderate using a
   // general provider, log its bytes or expose to a founder in this route.
@@ -190,5 +206,5 @@ export async function finalizePrivatePhotoUpload(req:NextRequest,raw:Record<stri
   if(completeError || done!==true) {
     throw new IntakeError(409,"The private photo receipt could not be finalized.");
   }
-  return {photoId:r.photo_id,status:"awaiting_scan" as const};
+  return receipt;
 }

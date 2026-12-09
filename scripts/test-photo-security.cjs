@@ -347,7 +347,7 @@ test("private worker screens, archives private derivative, and promotes only aft
     {photoId,originalSha256:originalHash,declaredMime:"image/png"},port,scanner,"test-scanner");
   assert.equal(result,"screened");
   assert.ok(Buffer.isBuffer(stored));
-  assert.deepEqual(steps,["claim","read","malware","specialized","sanitize","general","license","write","complete"]);
+  assert.deepEqual(steps,["claim","read","license","malware","specialized","sanitize","general","write","complete"]);
 });
 test("private worker quarantines and deletes sanitized derivative when promotion fails", async () => {
   const sharp=require("sharp");
@@ -383,7 +383,7 @@ test("private worker rejects tampered original fingerprints and missing license"
     deleteSafeDerivative:async()=>{calls.push("delete");},
     quarantine:async()=>{calls.push("quarantine");},
   };
-  const deps=checks([]);
+  const deps=checks(calls);
   deps.decodeAndSanitize=pipeline.trustedImageDecoder;
   const noLicense=await privateWorker.processPrivatePhotoJob(
     {photoId,originalSha256:magic.inspectPhotoBytes(original,"image/png").sha256,declaredMime:"image/png"},
@@ -396,6 +396,51 @@ test("private worker rejects tampered original fingerprints and missing license"
     port,deps,"trusted-test");
   assert.equal(tamper,"quarantined");
   assert.deepEqual(calls,["quarantine"]);
+});
+
+test("private worker records a restricted unlawful-content reason and never writes a preview", async () => {
+  const photoId="01111111-1111-4111-8111-111111111111";
+  const original=await require("sharp")({create:{width:8,height:8,channels:3,background:"blue"}}).png().toBuffer();
+  const originalSha256=magic.inspectPhotoBytes(original,"image/png").sha256;
+  const steps=[];
+  const scanners=checks(steps);
+  scanners.illegalContentCheck=async()=>{steps.push("specialized");return "quarantine";};
+  const port={
+    claim:async()=>true,readOriginal:async()=>original,hasMatchingLicense:async()=>true,
+    writeSafeDerivative:async()=>{steps.push("write");},
+    quarantine:async(_id,reason)=>{steps.push(reason);},
+  };
+  assert.equal(await privateWorker.processPrivatePhotoJob(
+    {photoId,originalSha256,declaredMime:"image/png"},port,scanners,"test-scanner"),"quarantined");
+  assert.deepEqual(steps,["malware","specialized","unlawful_content"]);
+});
+
+test("private worker surfaces cleanup and quarantine failures without leaking storage details", async () => {
+  const photoId="01111111-1111-4111-8111-111111111111";
+  const original=await require("sharp")({create:{width:8,height:8,channels:3,background:"blue"}}).png().toBuffer();
+  const originalSha256=magic.inspectPhotoBytes(original,"image/png").sha256;
+  const job={photoId,originalSha256,declaredMime:"image/png"};
+  const scanners=checks([]);
+  scanners.decodeAndSanitize=pipeline.trustedImageDecoder;
+  let holds=0;
+  const port={
+    claim:async()=>true,readOriginal:async()=>original,hasMatchingLicense:async()=>true,
+    writeSafeDerivative:async()=>`safe/${photoId}/preview.webp`,completeSafe:async()=>false,
+    deleteSafeDerivative:async()=>{throw new Error("private storage detail");},
+    quarantine:async()=>{holds++;},
+  };
+  await assert.rejects(privateWorker.processPrivatePhotoJob(job,port,scanners,"test-scanner"),
+    {message:"Private photo preview cleanup requires reconciliation."});
+  assert.equal(holds,1);
+  port.quarantine=async()=>{throw new Error("private database detail");};
+  await assert.rejects(privateWorker.processPrivatePhotoJob(job,port,scanners,"test-scanner"),
+    {message:"Private photo quarantine could not be confirmed."});
+  port.completeSafe=async()=>{throw new Error("database response lost");};
+  port.deleteSafeDerivative=async()=>{assert.fail("Retain the derivative for reconciliation");};
+  port.quarantine=async()=>{holds++;};
+  await assert.rejects(privateWorker.processPrivatePhotoJob(job,port,scanners,"test-scanner"),
+    {message:"Private photo promotion requires reconciliation."});
+  assert.equal(holds,1);
 });
 
 const storagePort = load("photo-supabase-private-port");
@@ -432,6 +477,10 @@ function photoPortFixture(original, {allowPromotion=true,badObjectPath=false,dir
                 filters.screening_state==="awaiting_scan"){
               state="scanning";calls.push("claim");return {data:{photo_id:photoId},error:null};
             }
+            if(state==="scanning" && filters.photo_id===photoId &&
+                filters.screening_state==="scanning" && updateValue.screening_state==="quarantined"){
+              state="quarantined";calls.push("quarantine");return {data:{photo_id:photoId},error:null};
+            }
             return {data:null,error:null};
           }
           if(table==="ctg_photo_upload_reservations"){
@@ -465,12 +514,6 @@ function photoPortFixture(original, {allowPromotion=true,badObjectPath=false,dir
         },
         then(resolve,reject){
           if(table==="ctg_photo_rights_withdrawals")return Promise.resolve({data:[],error:null}).then(resolve,reject);
-          if(table==="ctg_photo_submissions" && operation==="update"){
-            if(filters.screening_state==="scanning" && updateValue.screening_state==="quarantined") {
-              state="quarantined";calls.push("quarantine");
-            }
-            return Promise.resolve({data:null,error:null}).then(resolve,reject);
-          }
           return Promise.reject(new Error("Unexpected awaited query: "+table)).then(resolve,reject);
         }
       };
