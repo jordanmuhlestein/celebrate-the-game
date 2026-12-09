@@ -1,3 +1,5 @@
+import CampusPlaces from "@/components/around-campus/CampusPlaces";
+import { campusPlaces } from "@/lib/around-campus";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
@@ -132,6 +134,8 @@ export default async function SchoolPage({
 
   const colorStory = getSchoolColorStory(slug);
 
+  const nearbyPlaces = campusPlaces.filter((place) => place.schoolSlug === slug);
+
   return (
     <main className={styles.page}>
       <SchoolAccentSync slug={slug} primary={firstColor} secondary={secondColor} />
@@ -216,6 +220,12 @@ export default async function SchoolPage({
           experiences={experiences ?? []}
           photoCoverById={photoCovers}
         />
+        {nearbyPlaces.length > 0 && (
+          <section aria-labelledby="around-campus-heading">
+            <h2 id="around-campus-heading" className="mb-4 font-serif text-3xl">Around Campus</h2>
+            <CampusPlaces places={nearbyPlaces} />
+          </section>
+        )}
         <SchoolRivalriesSection schoolName={school.SchoolName} cards={rivalryCards} />
         <ContributionLinks schoolName={school.SchoolName} sourcePath={"/schools/" + slug} context="school" />
 

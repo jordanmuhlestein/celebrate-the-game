@@ -1,3 +1,4 @@
+import BucketListButton from "@/components/bucket-list/BucketListButton";
 import Link from "next/link";
 import Image from "next/image";
 import { supabase } from "@/lib/supabase";
@@ -96,6 +97,8 @@ export default async function ExperiencePage({
           <a href="#story">The story</a>
           {photos.length > 0 && <a href="#photographs">Photo gallery</a>}
           <a href="#visit">Plan your visit</a>
+          <BucketListButton item={{ href: `/experiences/${slug}`, title: experience.experience_name, category: "Experiences" }} />
+          <Link href="/bucket-list">My bucket list</Link>
         </nav>
 
         <section className={styles.quickFacts} aria-label="Experience essentials">

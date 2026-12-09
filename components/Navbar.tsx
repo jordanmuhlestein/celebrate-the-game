@@ -11,6 +11,7 @@ const navigationLinks = [
   { href: "/schools", label: "Schools" },
   { href: "/rivalries", label: "Rivalries" },
   { href: "/experiences", label: "Experiences" },
+  { href: "/around-campus", label: "Around Campus" },
   { href: "/conferences", label: "Conferences" },
   { href: "/pledge", label: "The Pledge" },
   { href: "/contribute", label: "Contribute" },
