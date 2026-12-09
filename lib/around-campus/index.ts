@@ -1,3 +1,4 @@
+import illinoisMiamiOhio from "./illinois-miami-ohio.json";
 import threeMichiganSchools from "./three-michigan-schools.json";
 import ballStateIndiana from "./ball-state-indiana.json";
 import southernCoastal from "./southern-coastal.json";
@@ -47,7 +48,7 @@ import type { ExperiencePhoto } from "@/lib/experiences/byuPilots";
 
 export type CampusPlace = (typeof entries)[number] & { photos?: ExperiencePhoto[] };
 
-export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools, ...tennesseeSchools, ...indianaSchools, ...triangleSchools, ...raleighWinstonSchools, ...appalachianEastCarolinaSchools, ...virginiaSchools, ...jamesMadison, ...marylandRutgers, ...pittsburghWestVirginia, ...temple, ...secFour, ...floridaCincinnatiHouston, ...armyNavy, ...airForceWyoming, ...sanDiegoSanJose, ...nevadaUnlv, ...newMexicoSchools, ...utepUtsa, ...riceSmu, ...baylorTcu, ...texasTechNorthTexas, ...usfFloridaAtlantic, ...gulfFour, ...arkansasStateLouisianaTech, ...louisianaUlm, ...marshallOhio, ...fourOhioSchools, ...fourNortheastSchools, ...southernCoastal, ...ballStateIndiana, ...threeMichiganSchools];
+export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools, ...tennesseeSchools, ...indianaSchools, ...triangleSchools, ...raleighWinstonSchools, ...appalachianEastCarolinaSchools, ...virginiaSchools, ...jamesMadison, ...marylandRutgers, ...pittsburghWestVirginia, ...temple, ...secFour, ...floridaCincinnatiHouston, ...armyNavy, ...airForceWyoming, ...sanDiegoSanJose, ...nevadaUnlv, ...newMexicoSchools, ...utepUtsa, ...riceSmu, ...baylorTcu, ...texasTechNorthTexas, ...usfFloridaAtlantic, ...gulfFour, ...arkansasStateLouisianaTech, ...louisianaUlm, ...marshallOhio, ...fourOhioSchools, ...fourNortheastSchools, ...southernCoastal, ...ballStateIndiana, ...threeMichiganSchools, ...illinoisMiamiOhio];
 
 export function campusPlaceHref(place: CampusPlace) {
   return `/around-campus/${place.schoolSlug}/${place.slug}`;
