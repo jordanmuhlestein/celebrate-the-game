@@ -154,6 +154,10 @@
     "visit": "Go to 1111 Third Avenue. Call ahead for the current service and seating details, look for Lowcountry shrimp and grits when offered, and leave time for downtown.",
     "references": [
       {
+        "label": "Rivertown Bistro",
+        "url": "https://www.rivertownbistro.com/"
+      },
+      {
         "label": "Conway Alive’s Rivertown Bistro Guide",
         "url": "https://www.conwayalive.com/eat/rivertown_bistro/"
       }
