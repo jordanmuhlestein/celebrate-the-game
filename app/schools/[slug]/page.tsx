@@ -215,17 +215,15 @@ export default async function SchoolPage({
 
       <div className={styles.mainSections}>
         <SchoolColorsSection palette={profilePalette} storyTeaser={colorStory?.profileTeaser} />
-        <SchoolExperienceDiscovery
-          schoolName={school.SchoolName}
-          experiences={experiences ?? []}
-          photoCoverById={photoCovers}
-        />
-        {nearbyPlaces.length > 0 && (
-          <section aria-labelledby="around-campus-heading">
-            <h2 id="around-campus-heading" className="mb-4 font-serif text-3xl">Around Campus</h2>
-            <CampusPlaces places={nearbyPlaces} />
-          </section>
-        )}
+        <section aria-labelledby="plan-your-visit" className={styles.visit}>
+          <h2 id="plan-your-visit">Plan your visit</h2>
+          <SchoolExperienceDiscovery
+            schoolName={school.SchoolName}
+            experiences={experiences ?? []}
+            photoCoverById={photoCovers}
+          />
+          <CampusPlaces places={nearbyPlaces} />
+        </section>
         <SchoolRivalriesSection schoolName={school.SchoolName} cards={rivalryCards} />
         <ContributionLinks schoolName={school.SchoolName} sourcePath={"/schools/" + slug} context="school" />
 
