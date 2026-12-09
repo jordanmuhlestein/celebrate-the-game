@@ -216,13 +216,16 @@ export default async function SchoolPage({
       <div className={styles.mainSections}>
         <SchoolColorsSection palette={profilePalette} storyTeaser={colorStory?.profileTeaser} />
         <section aria-labelledby="plan-your-visit" className={styles.visit}>
-          <h2 id="plan-your-visit">Plan your visit</h2>
+          <h2 id="plan-your-visit">Explore campus and beyond</h2>
           <SchoolExperienceDiscovery
             schoolName={school.SchoolName}
             experiences={experiences ?? []}
             photoCoverById={photoCovers}
           />
-          <CampusPlaces places={nearbyPlaces} />
+          <section aria-labelledby="school-off-campus">
+            <h3 id="school-off-campus" className={styles.visitHeading}>Off Campus</h3>
+            <CampusPlaces places={nearbyPlaces} />
+          </section>
         </section>
         <SchoolRivalriesSection schoolName={school.SchoolName} cards={rivalryCards} />
         <ContributionLinks schoolName={school.SchoolName} sourcePath={"/schools/" + slug} context="school" />

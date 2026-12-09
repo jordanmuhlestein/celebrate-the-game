@@ -150,3 +150,5 @@
 
 .visit { min-width: 0; display: grid; gap: 1.25rem; padding: clamp(1.25rem, 4vw, 2.5rem); border: 1px solid #ddd4bf; border-radius: 14px; background: #f4f0e6; color: #19343c; }
 .visit > h2 { font: clamp(2rem, 4vw, 3rem)/1.12 Georgia, serif; }
+
+.visitHeading { margin-bottom: .65rem; font: 1.45rem/1.2 Georgia, serif; }

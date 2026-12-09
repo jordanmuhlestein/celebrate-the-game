@@ -1,17 +1,26 @@
 import SchoolFilter from "./SchoolFilter";
-import CampusPlaces from "@/components/around-campus/CampusPlaces";
+import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
 import { campusPlaces } from "@/lib/around-campus";
 import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
 
 export const metadata = { title: "Around Campus" };
 
 export default function AroundCampusPage() {
-  const names = new Map(campusPlaces.map(({ schoolSlug, school }) => [schoolSlug, school]));
-  const schools = [...names].sort((a, b) => a[1].localeCompare(b[1])).map(([slug, name]) => ({
-    slug,
-    name,
-    places: <CampusPlaces places={campusPlaces.filter((place) => place.schoolSlug === slug)} />,
-  }));
+  const names = new Map(
+    [...Map.groupBy(campusPlaces, (place) => place.schoolSlug)]
+      .filter(([, places]) => places.filter(({ kind }) => kind === "Site").length >= 2
+        && places.filter(({ kind }) => kind === "Eat").length >= 2)
+      .map(([slug, places]) => [slug, places[0].school] as const),
+  );
+  const schools = [...names].sort((a, b) => a[1].localeCompare(b[1])).map(([slug, name]) => {
+    const { profile } = getSchoolColorPresentation(slug, {});
+    return {
+      slug,
+      name,
+      primary: profile.first.hex ?? "#234448",
+      secondary: profile.second.hex ?? "#D5A14A",
+    };
+  });
 
   return (
     <main className={styles.page}>
