@@ -2,11 +2,12 @@ import entries from "./entries.json";
 import georgiaSchools from "./georgia-schools.json";
 import kentuckySchools from "./kentucky-schools.json";
 import texasSchools from "./texas-schools.json";
+import oklahomaSchools from "./oklahoma-schools.json";
 import type { ExperiencePhoto } from "@/lib/experiences/byuPilots";
 
 export type CampusPlace = (typeof entries)[number] & { photos?: ExperiencePhoto[] };
 
-export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools];
+export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools];
 
 export function campusPlaceHref(place: CampusPlace) {
   return `/around-campus/${place.schoolSlug}/${place.slug}`;
