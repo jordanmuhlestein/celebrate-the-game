@@ -1586,5 +1586,213 @@
         "url": "https://madisonsocial.com/social-plates"
       }
     ]
+  },
+  {
+    "school": "Clemson",
+    "schoolSlug": "clemson",
+    "slug": "south-carolina-botanical-garden",
+    "kind": "Site",
+    "title": "South Carolina Botanical Garden",
+    "story": [
+      "On the east side of Clemson’s campus, the South Carolina Botanical Garden makes room for two different sorts of curiosity. Start outside with the living collection and go inside to see the Bob Campbell Geology Museum if it’s open. A child who likes fossils and an adult who will gladly spend twenty minutes looking at a garden can both find something to do here. You just have to agree on who gets to choose the first stop.",
+      "Clemson’s visitor information puts the Fran Hanson Visitor’s Center and the geology museum on the garden grounds. The museum’s holdings number more than 10,000 rocks, minerals and fossils, according to Clemson, with specimens from both South Carolina and far beyond it. The useful first question is what’s on display today. Once inside, let somebody pick a specimen and tell the rest of the group what they see. A rock that looks ordinary from a few feet away can turn into an interesting thing when you have time to read the label.",
+      "Outside, choose a route using the garden map. It’s possible to make the outing as short as you need or leave room for a walk with several stops. Since you’re already on the university’s side of town, a visit before another campus event can be quite easy to arrange. Give the outdoor portion enough time to notice what changes as you pass from one planting area to the next. That adds a second kind of discovery to a visit that might already have included a very old fossil.",
+      "A stop here is an easy way to give everybody something to remember about Clemson before the game even starts. Ask people afterward which part they would return to. If the person who wanted to spend the whole afternoon among the plants ends up describing a mineral instead, the garden and museum have done a very good job of sharing the day."
+    ],
+    "visit": "150 Discovery Lane. Choose a garden walk and check the geology museum’s separate hours before adding it to your outing.",
+    "references": [
+      {
+        "label": "Clemson University, South Carolina Botanical Garden",
+        "url": "https://www.clemson.edu/scbg/visit/"
+      },
+      {
+        "label": "Bob Campbell Geology Museum",
+        "url": "https://www.clemson.edu/public/geomuseum/"
+      },
+      {
+        "label": "Museum visitor information",
+        "url": "https://www.clemson.edu/public/geomuseum/visit.html"
+      }
+    ]
+  },
+  {
+    "school": "Clemson",
+    "schoolSlug": "clemson",
+    "slug": "twelve-mile-recreation-area-at-lake-hartwell",
+    "kind": "Site",
+    "title": "Twelve Mile Recreation Area at Lake Hartwell",
+    "story": [
+      "Take the short trip from Clemson to the Twelve Mile Recreation Area and spend a little time on Lake Hartwell. The lake gives you a much wider view of the part of South Carolina where the university sits, and there’s room for an outing that can be short and simple. Bring a picnic if you have time for lunch. If your schedule already includes a full slate of Clemson plans, get out for a view of the water and give everybody a few minutes to look around.",
+      "Use the city’s recreation information to choose where to go. The name Lake Hartwell covers a lot of water and more places to stop than a first-time visitor is likely to know. Twelve Mile is a particular destination near town, which makes it a good point to agree on if people are coming from several directions. If you’re expecting to use a specific amenity, check posted hours, fees and seasonal access before you arrange the day around it.",
+      "There’s a good reason to take a child here even if you’re mainly looking for a view. Ask them to find something that changes on the water while they stand still. It might be the way the light looks or what goes by out on the lake. Give them time to point it out before you make the next suggestion. An outing where children get to decide when they’ve seen something interesting can work surprisingly well for all ages.",
+      "Lake Hartwell adds a natural part of Clemson to a visit that may already have been full of orange. Your view from shore will give the rest of the day a little more geographic context. The next time somebody tells you they’re going to Clemson, you can ask whether they’re going to make time to see the lake. That will probably be easier to answer now that you know exactly which place to send them."
+    ],
+    "visit": "Use the city’s listing for Twelve Mile Recreation Area on Lake Hartwell. Plan a shore view or picnic and check current day-use rules and any seasonal restrictions.",
+    "references": [
+      {
+        "label": "City of Clemson, parks and green spaces",
+        "url": "https://sites.google.com/cityofclemson.org/parksandrecreationinfo/parks-green-spaces"
+      }
+    ]
+  },
+  {
+    "school": "Clemson",
+    "schoolSlug": "clemson",
+    "slug": "the-esso-club",
+    "kind": "Eat",
+    "title": "The Esso Club",
+    "story": [
+      "The Esso Club has its unusual name because the building was a gas station. The Clemson Area Chamber traces that beginning to 1933, and today the old address serves a different Clemson need. People come for something to eat and a place to talk about the Tigers. Going in person gives you a chance to see how much of that conversation can fit under one roof, especially if you visit on a day when plenty of other people have had the same idea.",
+      "Start with wings or look for a daily special. This is a good meal to share if you’re trying to sample a couple of things without ordering more than anyone can eat. If you’re bringing younger visitors, consider coming for an early meal and giving them time to see what’s around the room. The Clemson memorabilia can prompt enough questions to keep people occupied after they’ve settled what they want to order.",
+      "There’s a bit of university geography in this stop. The restaurant is close enough to campus to be part of a Clemson visit without much extra planning, and its surroundings make sense when you see the number of people headed toward the same part of town on a game day. Go on an ordinary afternoon and you’ll have more room to notice the place itself. The gas-station story makes a fine conversation starter if you want to ask somebody how long they’ve been stopping here.",
+      "The Esso Club is a good example of a place whose history gives a meal a specific address in your memory. Wings can be found in a lot of college towns. You can eat them at this former gas station, hear people talk about Clemson and leave with something more particular to remember. If a relative has been coming here for years, let them tell the story before you check the time."
+    ],
+    "visit": "129 Old Greenville Highway. Try the wings or ask about a daily special. Check current kitchen hours and allow time if you’re visiting on game day.",
+    "references": [
+      {
+        "label": "The Esso Club",
+        "url": "https://theessoclub.com/"
+      },
+      {
+        "label": "Official food menu",
+        "url": "https://theessoclub.com/pages/menu"
+      },
+      {
+        "label": "Clemson Area Chamber, restaurant history",
+        "url": "https://business.clemsonareachamber.org/active-member-directory/Details/esso-club-4416952"
+      }
+    ]
+  },
+  {
+    "school": "Clemson",
+    "schoolSlug": "clemson",
+    "slug": "macs-drive-in",
+    "kind": "Eat",
+    "title": "Mac’s Drive-In",
+    "story": [
+      "On Pendleton Road, Mac’s Drive-In gives a Clemson visitor a chance to eat where the town’s lunch history and the university’s alumni history meet. Clemson’s cultural resources plan dates the drive-in to 1964 and identifies its founder as Harold “Mac” McKeown, a Clemson graduate from the class of 1956. That’s a detail worth sharing before the food gets to the table, since the conversation will very likely turn to the much more immediate question of who ordered the double cheeseburger.",
+      "The place has a compact menu of the kinds of meals people make a return trip for. If you want a first order that suits the setting, get a cheeseburger and fries. A hungry visitor can consider the double. Anyone in your party who would rather order a chili dog has an opportunity to make a case for it, although it will be easier to win that argument by offering a bite. Check what’s available and have cash on hand if you haven’t confirmed the payment options.",
+      "A short trip to Mac’s makes a good counterpoint to a day spent around Clemson’s main campus. It’s a local business started by someone who knew the university and built a place that would outlast a great many classes of graduates. That kind of continuity can be easy to overlook when you’re in a hurry to see the next scheduled thing. Use lunch as a chance to ask the oldest Clemson fan in your group what they remember about their own first trips to town.",
+      "Eat when you can take a little time with it. The drive-in format works well for a short stop, but a meal here is more memorable if everyone has time to settle in and tell a story. There may be room for one more after the last few fries are gone. Give the person who chose the chili dog a turn, too."
+    ],
+    "visit": "404 Pendleton Road. Try a cheeseburger or chili dog. Confirm current hours and payment options, and bring cash as a backup.",
+    "references": [
+      {
+        "label": "Mac’s Drive-In public page",
+        "url": "https://www.facebook.com/pages/Macs-Drive-In/116121385076642"
+      },
+      {
+        "label": "City of Clemson, cultural resources and Mac’s history",
+        "url": "https://www.clemsoncity.org/DocumentCenter/View/216/Chapter-5---Cultural-Resources-PDF#page=20"
+      },
+      {
+        "label": "Mac’s Drive-In listing and menu details",
+        "url": "https://www.restaurantji.com/sc/clemson/macs-drive-in-/"
+      }
+    ]
+  },
+  {
+    "school": "South Carolina",
+    "schoolSlug": "south-carolina",
+    "slug": "south-carolina-state-house",
+    "kind": "Site",
+    "title": "South Carolina State House",
+    "story": [
+      "If you’re visiting the University of South Carolina, take a walk to the State House at Gervais and Main streets. For a first visit, start outside. The building gives you a useful place to get your bearings in Columbia and a reason to think about what a university and a state capital share when they occupy the same part of town. The grounds make it possible to explore for a short stretch even if there isn’t time for an interior tour.",
+      "Walk around the building and read a few of the markers along the way. The people, events and choices commemorated on the grounds can give a family something to talk about beyond the architectural details. Take your time when a marker calls for it. Different generations have put different histories on these grounds, and the way a city decides which stories to tell is worth noticing. If you’re with children, ask them what they would like to learn more about before you move on to the next spot.",
+      "The legislature provides tour information if you want to see the inside. Guided tour times and building access can depend on the schedule, so check the official visitor page before you promise someone a particular experience. A walk around the grounds stands on its own if you only have a small break between other Columbia plans. Come back on another day for the tour if the timing fits better.",
+      "This is the classic capital-city outing, and its closeness to campus makes it particularly easy to include on a Gamecocks weekend. Give it an unhurried half hour if you can. You may find that the part of the trip you remember best is an unexpected question somebody asked after reading a marker. A visit that starts with looking at the outside of a building can take you a lot farther than the walk back to campus would suggest."
+    ],
+    "visit": "1100 Gervais Street. Walk the grounds and read the historical markers. Check the legislature’s visitor information for tours, closures and building access.",
+    "references": [
+      {
+        "label": "South Carolina Legislature, visiting the State House",
+        "url": "https://www.scstatehouse.gov/visit"
+      },
+      {
+        "label": "South Carolina Legislature, tour information",
+        "url": "https://www.studentconnection.scstatehouse.gov/field-trip-info"
+      }
+    ]
+  },
+  {
+    "school": "South Carolina",
+    "schoolSlug": "south-carolina",
+    "slug": "riverbanks-zoo-and-garden",
+    "kind": "Site",
+    "title": "Riverbanks Zoo and Garden",
+    "story": [
+      "A Gamecocks weekend in Columbia can include enough walking to make a family want to choose its destinations carefully. Riverbanks Zoo and Garden gives you the option of seeing animals, a botanical garden or some of each. The important question to answer before you go is which entrance makes sense for your group. The zoo entrance is on Wildlife Parkway in Columbia, while the garden has an entrance on the West Columbia side. Use the official directions and the current map to choose.",
+      "For a first visit with children, let them choose one animal or garden stop they would most like to see. Start there and plan the route outward rather than spending the whole day holding the map as though you have an assignment to cover every path. The botanical garden has a walled garden, wooded trails and views of the Saluda River. If that sounds like the right pace after a noisy afternoon, start on the garden side and let everyone have a little time outside.",
+      "Waterfall Junction is part of the garden and gives families another reason to check the seasonal information before setting out. A visit on a cooler day can be built around walking and looking rather than any one play feature. If you’re bringing somebody who wants to see the animals and somebody who mainly wants to be outdoors, pick a stopping point where you can decide together whether to keep going. The number of places to see is an invitation to choose, and everybody is likely to enjoy their own choices more once they’ve had a chance to sit down.",
+      "Riverbanks adds a view of the larger Columbia area that can be hard to get from a visit focused entirely on campus. Give yourself a few minutes to look toward the river from the garden if you go that way. It’s a part of the outing people may remember even after they’ve gone through a long list of favorite animals."
+    ],
+    "visit": "Check the park map, admission and current hours. Use 500 Wildlife Parkway for the zoo entrance or follow the official directions for the garden entrance.",
+    "references": [
+      {
+        "label": "Riverbanks Zoo and Garden, visitor information",
+        "url": "https://www.riverbanks.org/plan-your-visit/visitor-information"
+      },
+      {
+        "label": "Official park map",
+        "url": "https://www.riverbanks.org/plan-your-visit/downloads/map_202604.pdf"
+      },
+      {
+        "label": "Riverbanks, botanical garden",
+        "url": "https://www.columbia.riverbanks.org/media-center/park-info/botanical-garden"
+      }
+    ]
+  },
+  {
+    "school": "South Carolina",
+    "schoolSlug": "south-carolina",
+    "slug": "dipratos-delicatessen",
+    "kind": "Eat",
+    "title": "DiPrato’s Delicatessen",
+    "story": [
+      "At DiPrato’s on Pickens Street, begin with the pimento cheese and pita chips. That gives the whole table a chance to try the thing the Columbia deli particularly wants people to know about, and gives everyone something to do while they decide on a sandwich. The deli dates its Columbia opening to 2004. A stop near the University of South Carolina puts you in a position to see how a local lunch became part of the routine around campus.",
+      "Start with the original pimento cheese if it’s your first time. The shop has other variations, and tasting the original gives you a way to decide what to do on the next visit. The combination of a spread and chips also makes a fine family order. Everyone can take the amount they want, at least until one person realizes a little too late that the bowl is getting low. The customary solution is to ask whether anyone would like another order and see how quickly the table reaches consensus.",
+      "You can make this a stop for lunch without spending the whole day on it. Sit for a while if you have time, especially if your trip includes a walk around campus and the State House. There’s a nice bit of local continuity in having a meal within reach of those two parts of Columbia. Students, neighbors and people in town to see the Gamecocks can all find a reason to come by.",
+      "The pimento cheese is also a thing you can take away if the deli has packaged portions available. That gives you a possible addition to a picnic or the next meal back at home. If the rest of the family asks why you bought another container after ordering it at lunch, you can tell them you’ve shown exceptional foresight. They will remember the pita chips soon enough."
+    ],
+    "visit": "342 Pickens Street. Share the original pimento cheese with pita chips, then choose a deli sandwich or check the brunch menu.",
+    "references": [
+      {
+        "label": "DiPrato’s Delicatessen",
+        "url": "https://dipratos.com/"
+      },
+      {
+        "label": "Original pimento cheese on the deli’s ordering menu",
+        "url": "https://dipratos.toast.site/order/dipratos/item-original-pimento-cheese_2cc9b899-f5b0-4a8a-b296-b36a0dc03284"
+      }
+    ]
+  },
+  {
+    "school": "South Carolina",
+    "schoolSlug": "south-carolina",
+    "slug": "zesto-of-west-columbia",
+    "kind": "Eat",
+    "title": "Zesto of West Columbia",
+    "story": [
+      "Look for the giant ice cream cone on Twelfth Street in West Columbia. It is a wonderfully direct piece of advice about what you can reasonably expect to order at Zesto. If you came for lunch, get the fried chicken or a burger before you decide on dessert. Either way, leave room for a chocolate-dipped cone. Once you’ve seen the sign, trying to drive past without discussing ice cream becomes an ambitious family project.",
+      "The meal is worth crossing the river for if your Columbia visit has so far taken place close to the University of South Carolina. West Columbia has its own places to stop and eat, and this one gives you a recognizable piece of the neighborhood without asking you to rearrange the entire day. If the group has different lunch plans in mind, the menu makes the differences easy to manage. Someone can have chicken, someone can order a burger, and everyone can independently arrive at the same decision about the cone.",
+      "Zesto’s menu lists soft serve with a hard chocolate coating. For a child who’s never had a dipped cone, the choice of where to start is an interesting enough question to give them a minute. If you’ve recently heard several knowledgeable adults give strong opinions about the Gamecocks, it can be pleasant to witness somebody think hard about a decision with simpler consequences. Give them an extra napkin before they try it.",
+      "This is a good outing after you’ve spent some time along the river or at Riverbanks. Give everyone a chance to get a photo of the big cone outside on the way in, then see what portion of the order gets talked about on the drive back. You can learn quite a bit about West Columbia in an afternoon. Knowing where to go when someone wants fried chicken and a dipped cone seems like an excellent start."
+    ],
+    "visit": "504 12th Street, West Columbia. Try the chicken and a chocolate-dipped cone. Look for the giant cone outside and check the restaurant’s current hours.",
+    "references": [
+      {
+        "label": "Zesto of West Columbia",
+        "url": "https://zestowestcolumbia.com/"
+      },
+      {
+        "label": "Official menu",
+        "url": "https://zestowestcolumbia.com/menu"
+      },
+      {
+        "label": "Visit Cayce West Columbia, the giant cone",
+        "url": "https://visitcaycewestcolumbia.com/to-do/giant-ice-cream-cone-at-zestos/"
+      }
+    ]
   }
 ]
