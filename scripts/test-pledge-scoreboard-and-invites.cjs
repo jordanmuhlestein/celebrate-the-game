@@ -68,7 +68,7 @@ test("pledge invitations retain approved navigation, homepage and footer order",
   const footer=read("components/SiteFooter.tsx");
   assert.match(nav,/href: "\/pledge", label: "The Pledge"/);
   const items=[...nav.matchAll(/\{ href: "([^"]+)", label: "([^"]+)" \}/g)].map(x=>x[2]);
-  assert.deepEqual(items,["Home","Schools","Rivalries","Experiences","Conferences","The Pledge","Contribute","About"]);
+  assert.deepEqual(items,["Home","Schools","Rivalries","Experiences","Around Campus","Conferences","The Pledge","Contribute","About"]);
   assert.match(home,/Read and take the pledge/);
   assert.match(home,/Always voluntary\. Every fan is welcome/);
   assert.match(footer,/Read the pledge/);
