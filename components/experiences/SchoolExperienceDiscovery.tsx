@@ -23,14 +23,14 @@ export default function SchoolExperienceDiscovery({
   if (!experiences.length) {
     return (
       <section aria-labelledby="school-experiences-heading">
-        <h3 id="school-experiences-heading" className={styles.heading}>Experiences</h3>
+        <h3 id="school-experiences-heading" className={styles.heading}>On Campus</h3>
         <p>We are still gathering the traditions that make this school special.</p>
       </section>
     );
   }
   return (
     <section aria-labelledby="school-experiences-heading">
-      <h3 id="school-experiences-heading" className={styles.heading}>Experiences</h3>
+      <h3 id="school-experiences-heading" className={styles.heading}>On Campus</h3>
       <p className={styles.intro}>
         Step into the sights, stories and customs that make {schoolName} distinctive.
       </p>

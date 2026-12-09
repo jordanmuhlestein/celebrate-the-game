@@ -16,7 +16,7 @@ export default function CampusPlaces({ places }: { places: readonly CampusPlace[
         return (
           <section key={kind} className={styles.relatedCard}>
             <div className={styles.relatedCopy}>
-              <h3>{name}</h3>
+              <h4 className="my-2 font-serif text-xl">{name}</h4>
               {matching.length > 0 ? (
                 <ul className="space-y-2">
                   {matching.map((place) => (

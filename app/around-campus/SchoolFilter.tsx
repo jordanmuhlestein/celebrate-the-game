@@ -1,13 +1,17 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
+
+import directory from "@/app/schools/SchoolsDirectory.module.css";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 type SchoolListing = {
   slug: string;
   name: string;
-  places: ReactNode;
+  primary: string;
+  secondary: string;
 };
 
 export default function SchoolFilter({ schools }: { schools: SchoolListing[] }) {
@@ -32,12 +36,20 @@ export default function SchoolFilter({ schools }: { schools: SchoolListing[] }) 
         <Link href="/bucket-list" className="py-2">My bucket list</Link>
       </div>
       {visible.length === 0 && <p className="pt-6" role="status">No schools match your search.</p>}
-      {visible.map(({ slug, name, places }) => (
-        <section className={styles.more} key={slug} id={slug}>
-          <h2>{name}</h2>
-          {places}
-        </section>
-      ))}
+      <div className={`${directory.grid} pt-5`}>
+        {visible.map(({ slug, name, primary, secondary }) => (
+          <Link key={slug} id={slug} href={`/schools/${slug}#plan-your-visit`} className={directory.card}>
+            <span className={directory.cardRail} aria-hidden="true">
+              <span style={{ backgroundColor: primary }} />
+              <span style={{ backgroundColor: secondary }} />
+            </span>
+            <span className="flex min-h-20 items-center gap-3 p-4">
+              <SchoolIdentityMark schoolSlug={slug} schoolName={name} primary={primary} secondary={secondary} context="directory" variant="directory" />
+              <span className="font-serif text-xl font-semibold">{name}</span>
+            </span>
+          </Link>
+        ))}
+      </div>
     </>
   );
 }
