@@ -1,3 +1,4 @@
+import pittsburghWestVirginia from "./pittsburgh-west-virginia.json";
 import marylandRutgers from "./maryland-rutgers.json";
 import entries from "./entries.json";
 import georgiaSchools from "./georgia-schools.json";
@@ -24,7 +25,7 @@ import type { ExperiencePhoto } from "@/lib/experiences/byuPilots";
 
 export type CampusPlace = (typeof entries)[number] & { photos?: ExperiencePhoto[] };
 
-export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools, ...tennesseeSchools, ...indianaSchools, ...triangleSchools, ...raleighWinstonSchools, ...appalachianEastCarolinaSchools, ...virginiaSchools, ...jamesMadison, ...marylandRutgers];
+export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools, ...tennesseeSchools, ...indianaSchools, ...triangleSchools, ...raleighWinstonSchools, ...appalachianEastCarolinaSchools, ...virginiaSchools, ...jamesMadison, ...marylandRutgers, ...pittsburghWestVirginia];
 
 export function campusPlaceHref(place: CampusPlace) {
   return `/around-campus/${place.schoolSlug}/${place.slug}`;
