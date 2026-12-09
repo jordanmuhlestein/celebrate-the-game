@@ -510,5 +510,213 @@
         "url": "https://provo.com/food/brick-oven-provo/"
       }
     ]
+  },
+  {
+    "school": "Auburn",
+    "schoolSlug": "auburn",
+    "slug": "chewacla-state-park",
+    "kind": "Site",
+    "title": "Chewacla State Park",
+    "story": [
+      "The Auburn weekend gets a little quieter when you turn toward Chewacla State Park. The park’s 26-acre lake is fed by Moore’s Mill Creek, and a spillway creates the waterfall downstream. Those details make for a good family walk. You can see the lake first and look at the water long enough to have a guess about where it goes, then follow an open route toward the falls if everybody in your party is comfortable with the trail.",
+      "There’s a nice distinction here between the view and the thing that made it. The falls look at home among the rocks and trees, but the spillway is a human addition to the creek’s path. That makes a good question to ask out loud when you get to the lake. What would this spot have looked like before the dam? Give the children in the group a chance to offer a theory. You may get a more memorable answer than you were expecting on the ride out of town.",
+      "Chewacla works whether you need an hour outdoors or want to make a morning of it. The lake and playground give a group an easy destination, while the network includes routes for people who came to hike or ride. Ask about conditions at the park and look at the map before starting. The word “waterfall” can get the whole car excited, which is all the more reason to find out what the walking is like before everybody sets off.",
+      "If you spend much of the trip hearing about what Auburn does on Saturdays, this is a chance to see where an Auburn afternoon can go with nothing on the schedule. Bring a picnic, give the kids a turn picking a place to stop, and let the rest of the weekend wait for a little while. The lake will still be there if you take the time to finish lunch first."
+    ],
+    "visit": "Start at Chewacla Lake. See the spillway falls via an open route that suits your group and check the park’s map, fees and current conditions before setting out.",
+    "references": [
+      {
+        "label": "Alabama State Parks, Chewacla State Park",
+        "url": "https://www.alapark.com/parks/chewacla-state-park"
+      },
+      {
+        "label": "Chewacla Lake",
+        "url": "https://www.alapark.com/parks/chewacla-state-park/chewacla-lake"
+      }
+    ]
+  },
+  {
+    "school": "Auburn",
+    "schoolSlug": "auburn",
+    "slug": "the-jule-collins-smith-museum-of-fine-art",
+    "kind": "Site",
+    "title": "The Jule Collins Smith Museum of Fine Art",
+    "story": [
+      "When Auburn bought 36 works from a U.S. State Department exhibition in 1948, the university was still called Alabama Polytechnic Institute. The exhibition, Advancing American Art, had been recalled, and the works went to auction. Auburn’s purchase brought paintings by artists such as Jacob Lawrence, Georgia O’Keeffe, Yasuo Kuniyoshi and Romare Bearden to Alabama at a deep discount. Whoever opened those crates had a pretty good morning.",
+      "The university’s art collection had been growing for decades by the time the museum opened in 2003. A gift by Albert J. Smith Jr. in honor of his wife, Auburn alumna Jule Collins Smith, helped give the collection a permanent home. The building and grounds now give visitors a reason to spend part of an Auburn weekend looking at something other than a field, a clock or a replay. That can be an especially good change of pace on a visit with people whose interest in the game comes and goes with the availability of snacks.",
+      "Check the exhibitions before you visit. A museum’s collection and the work on view can be different from one visit to the next. Once inside, let each person pick a work they’d like the others to see. If you’re traveling with kids, have them explain the first thing they noticed before you read the label together. They may have seen something in the picture that the person who went straight for the label will have to walk back to find.",
+      "Leave a few minutes for the grounds if the weather cooperates. A museum is a good stop when you have only a modest stretch of time, and this one has the advantage of a university collection that can lead to some unexpected questions. You came to Auburn knowing it has long memories about football. You can leave remembering that somebody there also spotted a very good deal on American art."
+    ],
+    "visit": "901 South College Street. Check current exhibitions and hours. General admission is free. Give everyone time to choose a work to share with the group.",
+    "references": [
+      {
+        "label": "The Jule, visitor information",
+        "url": "https://jcsm.auburn.edu/plan-a-visit/"
+      },
+      {
+        "label": "Museum history and the 1948 purchase",
+        "url": "https://jcsm.auburn.edu/about-the-jule/history/"
+      }
+    ]
+  },
+  {
+    "school": "Auburn",
+    "schoolSlug": "auburn",
+    "slug": "momma-goldbergs-deli",
+    "kind": "Eat",
+    "title": "Momma Goldberg’s Deli",
+    "story": [
+      "The original Momma Goldberg’s is at Magnolia Avenue and Donahue Drive, where Don DeMent opened the deli in 1976. A first order should probably involve a steamed sandwich. You can call it research if you want, which is one way to justify getting a side of nachos and asking what everyone else ordered. Going to the Magnolia location gives you the address that ties the wider restaurant family back to Auburn.",
+      "The deli’s history puts its nachos on the menu by 1978. That early arrival makes them a better subject of conversation than the usual appetizer. They fit with a steamed sandwich in much the same way a second person with a strong opinion fits into a discussion of the game. You might have thought you already had enough to consider, and soon you’re glad they joined in. If you’re feeding a group, order the nachos for the table and give each person responsibility for their own sandwich.",
+      "The other part of the story is how the family business grew. DeMent’s nephew Keith Schilleci had worked at the Magnolia shop during college. They later worked together as the business expanded, and Auburn got a second location in 2007. That history is a good reason to bring a returning Auburn visitor to the original. Ask where they used to go for something to eat with friends, and let them tell you how the surrounding blocks have changed.",
+      "Save the stop for a time when your group wants a real meal without a long break in the day. You can eat, talk and still make your next campus stop. If everyone tries a bite of something new, you’ll have solved the important Auburn lunch question about as efficiently as it can be solved. As for who gets the last bite of nachos, this is a family website, and we can only hope your party comes to an amicable decision."
+    ],
+    "visit": "Choose the original Auburn–Magnolia location. Try a steamed sandwich and an order of Momma’s nachos to share. Check the current menu and location hours.",
+    "references": [
+      {
+        "label": "Momma Goldberg’s history",
+        "url": "https://mommagoldbergs.com/our-history/"
+      },
+      {
+        "label": "Official location directory",
+        "url": "https://mommagoldbergs.com/locations/"
+      }
+    ]
+  },
+  {
+    "school": "Auburn",
+    "schoolSlug": "auburn",
+    "slug": "byrons-smokehouse",
+    "kind": "Eat",
+    "title": "Byron’s Smokehouse",
+    "story": [
+      "Auburn’s Byron’s Smokehouse dates to 1989, and the original on Opelika Road still makes a sensible place to begin a Saturday. You can go for breakfast or you can time lunch for smoked meat. That choice matters to anyone with a day full of plans. Byron’s runs early, so it’s worth deciding where it fits before someone suggests stopping for barbecue on the way home from a night game.",
+      "Breakfast at a smokehouse gives you an opportunity to put a simple question to the people in your car. Would they rather start the morning with a biscuit, or should you all wait until you can order barbecue? If you choose lunch, look for a pulled-pork sandwich and add a side from the counter menu. The restaurant also serves plates if you’re ready to sit for a while. Either way, it’s the sort of meal you can put on the calendar early and still leave yourself a generous stretch of day to see Auburn.",
+      "The original location gives you a stop away from the immediate campus blocks. That matters if the Auburn you’ve seen so far consists of the campus and the places you walked past on the way to it. Opelika Road belongs to the larger town where people are getting breakfast before work, stopping in on a Saturday and making lunch plans that might have nothing to do with a kickoff time. It’s a useful part of town to see on a visit built around university life.",
+      "Take time to sit down if the morning allows it. A long line of things to do will look about the same once you’ve had breakfast, and it will be easier to agree on what comes next. If yours is a barbecue visit, remember that the original smokehouse keeps breakfast hours on Sundays. The time to discover that is while you’re making plans, ideally within reach of a biscuit."
+    ],
+    "visit": "436 Opelika Road. Try a biscuit at breakfast or pulled pork at lunch. Check the original location’s hours and meal schedule before going.",
+    "references": [
+      {
+        "label": "Byron’s Smokehouse, original location and menu",
+        "url": "https://byronsmokehouse.com/"
+      }
+    ]
+  },
+  {
+    "school": "Arizona",
+    "schoolSlug": "arizona",
+    "slug": "saguaro-national-park-east",
+    "kind": "Site",
+    "title": "Saguaro National Park East",
+    "story": [
+      "Pick a saguaro from the window on your way out of Tucson and try to keep it in view. At Saguaro National Park East, that game becomes difficult in a hurry. There are saguaros close to the road and far up the slopes, in enough shapes to keep the back seat occupied for a while. The Rincon Mountain District takes you onto the eastern side of the city, where a paved loop lets you see a stretch of Sonoran Desert with time to stop and look.",
+      "The park has two districts on opposite sides of Tucson. For this outing, head to the Rincon Mountain Visitor Center on Old Spanish Trail. From there, Cactus Forest Loop Drive covers about eight miles, with pullouts, trailheads and places to take in the views. The drive is short enough to fit into a trip to see the Wildcats. The difference between doing the drive quickly and making a morning of it comes down to how often you let somebody call for a stop.",
+      "At a pullout, give everyone a minute to see what grows between the big cacti. Then look up the slope and see how much of the view you missed from the window. Younger visitors can choose the saguaro they’d put on a postcard. The grown-ups can choose one, too, provided they refrain from putting together a seeding committee and declaring a tournament.",
+      "Anyone who wants to walk can ask about the Freeman Homestead Trail, a roughly mile-long loop, and make the decision in light of the weather and your group’s energy. Seeing the desert from a pullout can make for a good first visit on its own. You’ll come back to town better able to recognize the Sonoran landscape around the university, and you may find yourself counting saguaros again on the drive toward campus. There’s no need to keep score."
+    ],
+    "visit": "Rincon Mountain Visitor Center, 3693 S. Old Spanish Trail. Take the paved Cactus Forest Loop Drive, stop at marked pullouts, and check current fees, hours and conditions.",
+    "references": [
+      {
+        "label": "National Park Service, Saguaro National Park",
+        "url": "https://www.nps.gov/sagu/"
+      },
+      {
+        "label": "Scenic drives",
+        "url": "https://www.nps.gov/sagu/planyourvisit/gettingaround.htm"
+      },
+      {
+        "label": "Visitor centers",
+        "url": "https://home.nps.gov/sagu/planyourvisit/visitor-center-information.htm"
+      }
+    ]
+  },
+  {
+    "school": "Arizona",
+    "schoolSlug": "arizona",
+    "slug": "mission-san-xavier-del-bac",
+    "kind": "Site",
+    "title": "Mission San Xavier del Bac",
+    "story": [
+      "A trip to see the University of Arizona puts you close to Mission San Xavier del Bac, south of the city on Tohono O’odham tribal land. The church’s white exterior is one of Tucson’s familiar sights. Taking time to visit gives you a better sense of the building in its setting and of the community for whom it is a place of worship. The present church opened for services in 1797 and remains part of community life in Wa:k, the San Xavier District of the Tohono O’odham Nation. Start on the grounds and give yourself a little time before you decide what else you’ll see.",
+      "The exterior is a good place to notice how much detail can fit into a single facade. Look at it from a distance first, then see how much more becomes visible as you get closer. If you’re with children, let them pick one detail to remember and ask where it sits in relation to the whole building. It’ll give them a way into the architecture without requiring anyone to have brushed up on the vocabulary during the drive from town.",
+      "Docent-led tours sponsored by the preservation organization Patronato San Xavier can help visitors make sense of the site. Its public tours take place on the grounds. The church interior is a separate matter, with access governed by the parish and its worship schedule. Read both the mission and preservation group’s information before you go. When you’re there, follow posted directions and give people coming for worship the time and space they came for.",
+      "Set aside enough of the day for a slow look. The mission is a good second site to put beside Saguaro National Park because it asks you to pay a different sort of attention to the place you’re visiting. You’ve seen how the foothills look from the car. Here you have a chance to see an important building together with the land and community around it. It’s a view worth having before you head back to campus."
+    ],
+    "visit": "1950 W. San Xavier Road. Start with the facade and grounds. Check the mission’s current visitor rules and the docent tour schedule before going.",
+    "references": [
+      {
+        "label": "Mission San Xavier del Bac visitor information",
+        "url": "https://sanxaviermission.org/visiting/"
+      },
+      {
+        "label": "Patronato San Xavier tours",
+        "url": "https://patronatosanxavier.org/visit/"
+      },
+      {
+        "label": "Mission history",
+        "url": "https://patronatosanxavier.org/about/history/"
+      }
+    ]
+  },
+  {
+    "school": "Arizona",
+    "schoolSlug": "arizona",
+    "slug": "el-charro-caf",
+    "kind": "Eat",
+    "title": "El Charro Café",
+    "story": [
+      "Put the North Court Avenue address into your map when you decide to eat at El Charro Café. The downtown restaurant gives you a Tucson visit that’s close to campus and rooted in a part of the city with its own story. Monica Flin founded El Charro in 1922. It helps to keep that number in mind when your conversation about the Wildcats starts sounding like it covers a long sweep of history. Tucson had plenty of reasons to get together for a good meal long before the scoreboard entered the discussion.",
+      "The first thing to look for on the menu is carne seca. The name refers to dried beef, and at El Charro it’s a specialty worth building the order around. The platter lets you make that the center of the meal, and a group can try enough different things for everyone to have an opinion when the plates arrive. If you’ve mostly encountered Mexican cooking through the places you go at home, this is a good chance to try something associated with this particular family restaurant and city.",
+      "Leave a little time to enjoy the downtown setting. A sit-down meal works best when you’ve given up on squeezing in one extra thing right before it. Let the people at the table take their time with the menu. For a first visit, the order is partly a geography lesson, with Sonoran food giving you a concrete way into the region you’ve come to see. That sounds like a demanding job for dinner, though it gets easier once people have their plates in front of them.",
+      "If you’re in town for the game, El Charro gives you a place to talk about something everybody saw, even if people in the group followed different teams. Ask who would order the carne seca again. The answer may be the most decisive verdict you hear all weekend."
+    ],
+    "visit": "Downtown location, 311 N. Court Avenue. Look for the carne seca platter and confirm the current menu and hours for this location.",
+    "references": [
+      {
+        "label": "El Charro Café, downtown Tucson",
+        "url": "https://www.elcharrocafe.com/locations/downtown/"
+      },
+      {
+        "label": "Official menu",
+        "url": "https://www.elcharrocafe.com/regular-menu/"
+      },
+      {
+        "label": "El Charro’s history",
+        "url": "https://www.elcharrocafe.com/history/"
+      }
+    ]
+  },
+  {
+    "school": "Arizona",
+    "schoolSlug": "arizona",
+    "slug": "el-g-ero-canelo",
+    "kind": "Eat",
+    "title": "El Güero Canelo",
+    "story": [
+      "Daniel Contreras started selling carne asada from a small Tucson stand in 1993. According to El Güero Canelo’s account, customers kept asking if he served Sonoran hot dogs. They eventually got their answer, and the South 12th Avenue restaurant that opened in 1998 is a good place to see how the order turned out. The James Beard Foundation recognized El Güero Canelo as one of its America’s Classics in 2018. You can still get carne asada if you want to start where the business did.",
+      "For a first visit, order a Sonoran dog. Expect a bacon-wrapped hot dog with its toppings piled into a soft bun. Beans are part of the combination, alongside the other toppings that vary with the order. A child who’s accustomed to the version sold at a ballpark may study it for a minute before deciding exactly where to begin. That’s the right instinct. The arrangement rewards some planning, and the reward for getting it wrong is mostly the need for an extra napkin.",
+      "The South 12th Avenue stop gives an Arizona visitor an easy reason to see another Tucson neighborhood. The food is Sonoran, the business began in Tucson, and the people who asked Contreras for the hot dog helped shape what became a defining order. It’s an example of how a place comes to be known for a dish through a conversation between a cook and the people standing in line. On a first visit, you’re getting a meal with a little of that local history still attached.",
+      "Shares are a fair way to proceed if you want to try a dog and a carne asada taco on the same visit. This is also a natural place to step out of a long sports day and feed everyone before the next thing. Give the most curious person at the table the first chance to say whether they’d order the Sonoran dog again. Chances are the others will have something to add."
+    ],
+    "visit": "South-side location, 5201 S. 12th Avenue. Try the Sonoran hot dog and add a carne asada taco if you want to taste the dish that started the business.",
+    "references": [
+      {
+        "label": "El Güero Canelo",
+        "url": "https://elguerocanelo.com/"
+      },
+      {
+        "label": "The restaurant’s history",
+        "url": "https://elguerocanelo.com/story"
+      },
+      {
+        "label": "Locations and hours",
+        "url": "https://elguerocanelo.com/locations"
+      },
+      {
+        "label": "James Beard Foundation, 2018 award winners",
+        "url": "https://www.jamesbeard.org/stories/the-2018-james-beard-award-winners"
+      }
+    ]
   }
 ]
