@@ -39,13 +39,18 @@ const consent={
 };
 const pathFor=(submissionId,photoId)=>
   "quarantine/"+submissionId+"/"+photoId+".jpg";
-const intentFor=(args)=>({
-  photoId:args.permission.photoId,submissionId:args.submissionId,
-  privateObjectPath:pathFor(args.submissionId,args.permission.photoId),
-  bucket:"ctg-fan-photo-quarantine",
-  declaredMime:args.declaredMime,reportedSize:args.reportedSize,
-  permission:args.permission,status:"awaiting_scan",
-});
+const intentFor=(args)=>{
+  if(args.permission?.consentAttested!==true || args.declaredMime!=="image/jpeg") {
+    throw new Error("Invalid staged upload");
+  }
+  return {
+    photoId:args.permission.photoId,submissionId:args.submissionId,
+    privateObjectPath:pathFor(args.submissionId,args.permission.photoId),
+    bucket:"ctg-fan-photo-quarantine",
+    declaredMime:args.declaredMime,reportedSize:args.reportedSize,
+    permission:args.permission,status:"awaiting_scan",
+  };
+};
 const db={
   rpc:async(name,args)=>{
     if(name==="ctg_photo_reserve_upload"){
@@ -188,6 +193,18 @@ test("valid verified visitor receives only a signed private upload URL",async()=
   assert.equal(state.signed,1);
   assert.equal(state.completed,0);
   assert.equal(state.downloads,0);
+});
+test("incomplete per-photo consent and unsupported file types return 400 before reservation",async()=>{
+  reset();
+  for(const invalid of [
+    {...payload(),consent:{...consent,consentAttested:false}},
+    {...payload(),mimeType:"image/bmp"},
+  ]) {
+    await assert.rejects(handler.prepareSignedPhotoUpload(req,invalid),
+      error=>error.statusCode===400);
+  }
+  assert.equal(state.reserves,0);
+  assert.equal(state.signed,0);
 });
 test("B quota denial creates no Supabase upload grant",async()=>{
   reset();state.denial="weekly_limit";

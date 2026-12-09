@@ -71,7 +71,6 @@ export async function prepareSignedPhotoUpload(req:NextRequest,raw:Record<string
     "consent","mimeType","sizeBytes","filename","schoolName","caption",
   ].includes(key));
   if(extra.length>0)throw new IntakeError(400,"Unexpected photo upload fields.");
-  const consent=validatePhotoConsent(raw.consent);
   const mime=safeText(raw.mimeType,20,8,"photo format");
   const bytes=raw.sizeBytes;
   if(!Number.isSafeInteger(bytes))throw new IntakeError(400,"Invalid photo size.");
@@ -80,10 +79,15 @@ export async function prepareSignedPhotoUpload(req:NextRequest,raw:Record<string
   const caption=safeText(raw.caption,1000,5,"caption");
   // Only the server supplies the submission path and quota identity.
   const submissionId=randomUUID();
-  const intent=preparePrivatePhotoIntent({
-    submissionId,declaredMime:mime,reportedSize:bytes as number,
-    permission:consent,
-  });
+  let intent: ReturnType<typeof preparePrivatePhotoIntent>;
+  try {
+    intent=preparePrivatePhotoIntent({
+      submissionId,declaredMime:mime,reportedSize:bytes as number,
+      permission:raw.consent,
+    });
+  } catch {
+    throw new IntakeError(400,"Choose a supported photograph and complete its individual permission.");
+  }
   const db=contributionDb(authorized.intake);
   const {data:reservation,error:reserveError}=await db.rpc("ctg_photo_reserve_upload",{
     p_photo_id:intent.photoId,
@@ -95,7 +99,7 @@ export async function prepareSignedPhotoUpload(req:NextRequest,raw:Record<string
     p_filename:name,
     p_school:school,
     p_caption:caption,
-    p_consent:consent,
+    p_consent:intent.permission,
   });
   if(reserveError)throw new IntakeError(503,"A private photo reservation could not be created.");
   if(!reservation || reservation.allowed!==true ||
