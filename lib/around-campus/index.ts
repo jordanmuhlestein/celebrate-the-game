@@ -1,3 +1,4 @@
+import airForceWyoming from "./air-force-wyoming.json";
 import armyNavy from "./army-navy.json";
 import floridaCincinnatiHouston from "./florida-cincinnati-houston.json";
 import secFour from "./sec-four-schools.json";
@@ -29,7 +30,7 @@ import type { ExperiencePhoto } from "@/lib/experiences/byuPilots";
 
 export type CampusPlace = (typeof entries)[number] & { photos?: ExperiencePhoto[] };
 
-export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools, ...tennesseeSchools, ...indianaSchools, ...triangleSchools, ...raleighWinstonSchools, ...appalachianEastCarolinaSchools, ...virginiaSchools, ...jamesMadison, ...marylandRutgers, ...pittsburghWestVirginia, ...temple, ...secFour, ...floridaCincinnatiHouston, ...armyNavy];
+export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools, ...tennesseeSchools, ...indianaSchools, ...triangleSchools, ...raleighWinstonSchools, ...appalachianEastCarolinaSchools, ...virginiaSchools, ...jamesMadison, ...marylandRutgers, ...pittsburghWestVirginia, ...temple, ...secFour, ...floridaCincinnatiHouston, ...armyNavy, ...airForceWyoming];
 
 export function campusPlaceHref(place: CampusPlace) {
   return `/around-campus/${place.schoolSlug}/${place.slug}`;
