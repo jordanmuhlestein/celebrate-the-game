@@ -104,3 +104,7 @@ Seven schools add eight supporting swatches. Duke uses the Royal Blue that its b
 ## Batch 13
 
 Nine schools add twelve verified supporting swatches. Fresno State’s official guide resolves the Green V hold with a published competition-mark HEX. Nevada uses the Mountain West’s athletics-specific digital Blue and Silver. Hawaiʻi documents silver pants, while the available conference guide supplies digital values for its green and white only. The New Mexico football program’s 1970s turquoise replica stays outside the proposed gallery under the throwback exclusion.
+
+## Batch 14
+
+Nine MAC schools add nine supporting swatches. Central Michigan and Ohio use athletics-specific digital colors. Buffalo football supports black as an alternate. The black details in the Ball State, Miami and Ohio marks are recorded as athletics identity support. Akron’s athletics designations still need a matching digital specification for blue and gold. Eastern Michigan’s documented gray uniform remains open pending a confirmed digital value for the uniform color.

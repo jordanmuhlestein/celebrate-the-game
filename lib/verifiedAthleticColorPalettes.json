@@ -293,6 +293,43 @@
     ],
     "supportingSources": []
   },
+  "ball-state": {
+    "context": "Ball State school colors and the Cardinal mark",
+    "note": "Cardinal red and white are Ball State’s school colors. Black appears in the outlines and details of the Cardinal athletics mark.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Cardinal Red",
+        "hex": "#BA0C2F",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Ball State Athletics — Approved Cardinal athletics mark",
+        "href": "https://ballstatesports.com/documents/download/2016/9/30/Official_and_Unofficial_Visits_Manual.pdf#page=1"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Ball State — Official digital colors",
+        "href": "https://www.bsu.edu/about/administrativeoffices/marketing-communications/brand-resources/colors"
+      }
+    ],
+    "supportingSources": []
+  },
   "baylor": {
     "context": "Baylor Athletics school colors and football uniform white",
     "note": "Green and gold have long been Baylor's signature colors. White has been part of the Bears' football uniform rotation since the 2019 Baylor United redesign.",
@@ -413,6 +450,43 @@
     ],
     "supportingSources": []
   },
+  "bowling-green": {
+    "context": "Bowling Green signature colors and athletic mark white",
+    "note": "Orange and brown are Bowling Green’s signature colors. White is approved for athletics mark details.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Orange",
+        "hex": "#FD5000",
+        "classification": "primary"
+      },
+      {
+        "name": "Brown",
+        "hex": "#4F2C1D",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Bowling Green Athletics — Licensing guide and digital values",
+        "href": "https://bgsufalcons.com/documents/download/2025/6/20/BGSU_Branding_Guide_FY26.pdf#page=1"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Bowling Green Athletics — Licensing guide and digital values",
+        "href": "https://bgsufalcons.com/documents/download/2025/6/20/BGSU_Branding_Guide_FY26.pdf#page=1"
+      }
+    ],
+    "supportingSources": []
+  },
   "brigham-young": {
     "context": "BYU Athletics school colors and football helmet colors",
     "note": "Blue and white are BYU's school colors. BYU Football has used both navy and royal helmets. The blue swatches use BYU's published digital values.",
@@ -450,6 +524,80 @@
       {
         "title": "BYU Marriott — Digital values for navy, white and royal",
         "href": "https://marriott.byu.edu/brand/identity/color-palette/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "buffalo": {
+    "context": "Buffalo Athletics school colors and black uniform option",
+    "note": "Blue and white are Buffalo’s school colors. Bulls Black appears in the football jersey and pants rotation.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "UB Blue",
+        "hex": "#005BBB",
+        "classification": "primary"
+      },
+      {
+        "name": "Hayes Hall White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Bulls Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Buffalo Athletics — Blue, white and black football uniforms",
+        "href": "https://ubbulls.com/news/2016/6/28/6_28_2016_1176"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University at Buffalo — Athletics digital color specification",
+        "href": "https://www.buffalo.edu/brand/identity/Athletics/ColorsType.html"
+      }
+    ],
+    "supportingSources": []
+  },
+  "central-michigan": {
+    "context": "Central Michigan signature colors and road white",
+    "note": "Maroon and gold lead Central Michigan’s colors. The Chippewas also use white road football jerseys.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Maroon",
+        "hex": "#4C0027",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FBAB1B",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Central Michigan Athletics — White road football jerseys",
+        "href": "https://cmuchippewas.com/news/2003/8/19/Football_Gets_New_Look"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Central Michigan Athletics — Official digital identity palette",
+        "href": "https://cmuchippewas.com/documents/download/2023/8/12/CMUAthletics_IdentityBrandGuide-2023-24.pdf#page=7"
       }
     ],
     "supportingSources": []
@@ -1121,6 +1269,43 @@
       }
     ]
   },
+  "kent-state": {
+    "context": "Kent State signature colors and football uniform white",
+    "note": "Navy blue and gold are Kent State’s school colors. White appears in the Golden Flashes’ football uniform combinations.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Kent State Blue",
+        "hex": "#003976",
+        "classification": "primary"
+      },
+      {
+        "name": "Kent State Gold",
+        "hex": "#EFAB00",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Kent State Athletics — School colors and uniform tracker",
+        "href": "https://kentstatesports.com/documents/download/2024/11/11/KSUFB_2024_Game10_vs_Miami.pdf#page=2"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Kent State — Published digital colors",
+        "href": "https://www.kent.edu/brand/swatches"
+      }
+    ],
+    "supportingSources": []
+  },
   "kentucky": {
     "context": "Kentucky Athletics school colors and alternate football uniforms",
     "note": "Kentucky blue and white are the Wildcats’ primary colors. The athletics department also documents black and gray football jerseys and pants.",
@@ -1404,6 +1589,47 @@
       {
         "title": "University of Miami — Published digital orange and green",
         "href": "https://ucomm.miami.edu/_assets/pdf/tools-and-resources/umiami-visual-identity-guide.pdf#page=18"
+      }
+    ],
+    "supportingSources": []
+  },
+  "miami-(ohio)": {
+    "context": "Miami RedHawks school colors and supporting mark black",
+    "note": "Red and white lead Miami’s colors and have long been part of the football uniform. Black details and outlines appear in the approved RedHawks athletics mark.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Miami Red",
+        "hex": "#C41230",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Miami Athletics — Red and white football uniforms",
+        "href": "https://miamiredhawks.com/news/2016/6/27/Miami_Football_Unveils_New_Uniforms"
+      },
+      {
+        "title": "Miami University — Approved RedHawks athletic mark",
+        "href": "https://miamioh.edu/_files/documents/ucm/trademarks-licensing/lrg-style-guide.pdf#page=2"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Miami University — Digital brand standards",
+        "href": "https://miamioh.edu/brand/style/"
       }
     ],
     "supportingSources": []
@@ -2016,6 +2242,43 @@
       {
         "title": "Notre Dame Athletics — Color specifications",
         "href": "https://onmessage.nd.edu/athletics-branding/colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "ohio": {
+    "context": "Ohio Athletics signature colors and approved wordmark black",
+    "note": "Green and white lead the Bobcats’ identity. Black appears in approved athletics wordmarks and outlines.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Ohio Athletics Green",
+        "hex": "#154734",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Ohio Athletics — Approved Bobcats marks with black",
+        "href": "https://ohiobobcats.com/documents/download/2026/4/30/2026-27_Ohio_Athletics_Branding_Guide_5.1.pdf#page=4"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Ohio Athletics — 2026–27 guide, official digital colors and wordmarks",
+        "href": "https://ohiobobcats.com/documents/download/2026/4/30/2026-27_Ohio_Athletics_Branding_Guide_5.1.pdf#page=2"
       }
     ],
     "supportingSources": []
@@ -2706,6 +2969,47 @@
       {
         "title": "Texas A&M — Digital brand colors",
         "href": "https://marcomm.tamu.edu/creative-platform/visual-style/brand-colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "toledo": {
+    "context": "Toledo Athletics school colors and football white",
+    "note": "Midnight Blue and Gold are Toledo’s school colors. The Rockets also wear white football jerseys.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Midnight Blue",
+        "hex": "#003E7E",
+        "classification": "primary"
+      },
+      {
+        "name": "Toledo Gold",
+        "hex": "#FFD200",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Toledo Athletics — Midnight blue and gold",
+        "href": "https://utrockets.com/sports/2015/3/17/GEN_20140101158"
+      },
+      {
+        "title": "Toledo Athletics — Football record book, white jerseys",
+        "href": "https://utrockets.com/documents/download/2025/8/14/2025_Toledo_Football_Record_Book.pdf#page=42"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Toledo — Brand toolkit and digital colors",
+        "href": "https://www.utoledo.edu/offices/marketing/toolkit/"
       }
     ],
     "supportingSources": []
@@ -3413,6 +3717,43 @@
       {
         "title": "WVU Trademark Licensing — Athletics mark and digital color specifications",
         "href": "https://trademarklicensing.wvu.edu/protected-indicia"
+      }
+    ],
+    "supportingSources": []
+  },
+  "western-michigan": {
+    "context": "Western Michigan signature colors and competition white",
+    "note": "Brown and gold are Western Michigan’s signature colors. White has been used on football jerseys and helmets.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "WMU Brown",
+        "hex": "#532E1F",
+        "classification": "primary"
+      },
+      {
+        "name": "WMU Gold",
+        "hex": "#F1C500",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Western Michigan Athletics — Brown and white football uniforms",
+        "href": "https://wmubroncos.com/news/2013/7/25/208819961.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Western Michigan University — Official digital palette",
+        "href": "https://wmich.edu/marcom/creative/visual-identity/color-guide"
       }
     ],
     "supportingSources": []
