@@ -109,7 +109,6 @@ export default function RivalryStoriesPage() {
      <p className={styles.eyebrow}>Celebrate The Game · Shared histories</p>
      <h1>Great rivals. <em>Shared traditions.</em></h1>
      <p className={styles.heroDescription}>There is more than one side to every Saturday. Discover the people, traditions and stories that make even the other team&apos;s colors worth getting to know.</p>
-     <div className={styles.heroStats}><span><strong>40</strong> featured rivalries</span><span aria-hidden="true" className={styles.statDot}>✦</span><span><strong>{entries.length}</strong> full-length stories</span></div>
     </div>
    </header>
    <div className={styles.content}>
