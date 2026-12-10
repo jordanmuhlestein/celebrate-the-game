@@ -21,7 +21,6 @@ Digital values come from published HEX or exact published RGB. Standard white an
 | School or scope | Evidence and disposition |
 | --- | --- |
 | Colorado | The pilot's two gray values come from a sport-club guide. Varsity applicability needs its own evidence. Keep the existing entry pending the pilot review. |
-| BYU | Royal blue has a named university digital value. The pilot's uniform evidence is secondary. Confirm the uniform application against official BYU materials in the pilot review. |
 | Army | The existing founder-approved gray and gold reference remains attributed as secondary. A varsity-specific official digital standard would resolve the evidence gap. |
 | Houston | Athletics documents Houston Blue as a commemorative competition uniform. Hold the swatch pending an official digital value. [Houston Athletics uniform announcement](https://uhcougars.com/news/2024/11/1/general-houston-blue-announced-as-cougars-celebrate-connection-to-city) |
 | Fresno State | Fresno State confirms the Green V is worn by varsity athletes. Hold the swatch pending a defensible public digital specification. [Fresno State official logo guidance](https://marcomm.fresnostate.edu/official-logo.html) |
@@ -41,3 +40,9 @@ Arizona State, Baylor, Oklahoma State and TCU add five documented supporting swa
 | Baylor | The football team uses Nike Anthracite. The style guide's Dark Steel Grey has a separate name and specification. Hold both pending evidence of equivalence or an independently specified competition application. [Baylor uniform refresh](https://baylorbears.com/news/2024/5/30/football-fb-unveils-new-uniforms-for-2024) |
 | Oklahoma State | The uniform guide lists Orange 021 with a HEX and RGB that differ. The proposed swatch uses the explicitly published HEX. [Oklahoma State uniform guide](https://okstate.com/documents/download/2019/11/20/Branding_Manual_web.pdf#page=41) |
 | Texas Tech | The new athletics identity specifies Raider Red #C30020, Ghost White #FFFFFF, and Classic White #F1F0D8. Football quick facts still specify Scarlet PMS 485 C. Verify the uniform transition and the competition application of Classic White before changing the gallery. [New athletics palette](https://texastech.com/sports/2026/5/4/texas-tech-athletics-identity) and [2026 football quick facts](https://texastech.com/documents/download/2026/11/30/2026_Texas_Tech_Game_Notes_-_GM13_-_Utah.pdf#page=12) |
+
+## Batch 3
+
+BYU Athletics confirms royal and navy football helmets, closing the pilot's primary-source gap. The Royal Blue swatch and its existing digital value are retained. Oregon Athletics identifies green and yellow as the school colors and documents white away football uniforms and white baseball jerseys. White joins the proposed Oregon ribbon as a uniform neutral.
+
+Army Athletics confirms black, gold and gray as school colors and names their print specifications. The founder-approved digital values still rely on a separate secondary source. An official digital specification remains open. [Army Athletics rebrand release](https://goarmywestpoint.com/documents/download/2015/4/13/rebrandonesheet.pdf#page=1)

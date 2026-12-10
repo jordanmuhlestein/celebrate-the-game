@@ -123,6 +123,47 @@
     ],
     "supportingSources": []
   },
+  "brigham-young": {
+    "context": "BYU Athletics school colors and football helmet colors",
+    "note": "Blue and white are BYU's school colors. BYU Football has used both navy and royal helmets. The blue swatches use BYU's published digital values.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Navy",
+        "hex": "#002E5D",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Royal Blue",
+        "hex": "#003DA5",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "BYU Athletics — Football Quick Facts",
+        "href": "https://byucougars.com/byu-football-quick-facts"
+      },
+      {
+        "title": "BYU Athletics — Royal and navy football helmet announcement",
+        "href": "https://byucougars.com/news/2021/03/1/byu-football-announces-two-new-helmet-designs"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "BYU Marriott — Digital values for navy, white and royal",
+        "href": "https://marriott.byu.edu/brand/identity/color-palette/"
+      }
+    ],
+    "supportingSources": []
+  },
   "kansas": {
     "context": "Kansas Athletics school colors and the Jayhawk mark",
     "note": "Crimson and Kansas Blue are KU's signature colors. Kansas Athletics also specifies yellow as an official team color, and the university identifies it as a supporting color for the Jayhawk mark.",
@@ -285,6 +326,51 @@
       {
         "title": "Oklahoma State Athletics — Uniform design guidelines, published HEX",
         "href": "https://okstate.com/documents/download/2019/11/20/Branding_Manual_web.pdf#page=41"
+      }
+    ],
+    "supportingSources": []
+  },
+  "oregon": {
+    "context": "Oregon Athletics school colors and road uniform white",
+    "note": "Green and yellow are Oregon's school colors. White is a documented away football uniform color and also appears in other Ducks sports.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Oregon Green",
+        "hex": "#007030",
+        "classification": "primary"
+      },
+      {
+        "name": "Oregon Yellow",
+        "hex": "#FEE11A",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Oregon Athletics — 2026 football quick facts",
+        "href": "https://goducks.com/documents/download/2026/10/27/GM8_-_Northwestern.pdf#page=8"
+      },
+      {
+        "title": "Oregon Athletics — White away football uniform",
+        "href": "https://goducks.com/sports/2013/4/26/207436861"
+      },
+      {
+        "title": "Oregon Athletics — 2026 baseball uniform watch",
+        "href": "https://goducks.com/documents/download/2026/3/5/Week_5.pdf#page=8"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Oregon — Digital values for green and yellow",
+        "href": "https://communications.uoregon.edu/uo-brand/visual-identity/colors"
       }
     ],
     "supportingSources": []
