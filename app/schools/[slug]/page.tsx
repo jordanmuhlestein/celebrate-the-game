@@ -208,7 +208,7 @@ export default async function SchoolPage({
       </header>
 
       <div className={styles.mainSections}>
-        <SchoolColorsSection palette={profilePalette} storyTeaser={colorStory?.profileTeaser} />
+        <SchoolColorsSection schoolSlug={slug} palette={profilePalette} storyTeaser={colorStory ? { ...colorStory.profileTeaser, headline: colorStory.title } : undefined} />
         <section aria-labelledby="plan-your-visit" className={styles.visit}>
           <h2 id="plan-your-visit">Explore campus and beyond</h2>
           <nav className={styles.visitLinks} aria-label="Explore campus and beyond">

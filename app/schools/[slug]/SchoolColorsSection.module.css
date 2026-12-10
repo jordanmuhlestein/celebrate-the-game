@@ -187,3 +187,160 @@
   outline: 3px solid #d5a14a;
   outline-offset: 3px;
 }
+
+
+/* Ten-school pilot: a continuous color ribbon paired with a welcoming story. */
+.featureGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(26px, 4vw, 52px);
+  margin-top: clamp(24px, 3vw, 36px);
+}
+.featureGallery, .featureStory, .ribbonGroup { min-width: 0; }
+.groupHeading {
+  margin: 0 0 10px;
+  color: #38525a;
+  font-size: 0.76rem;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.primaryRibbon, .supportingRibbon {
+  display: flex;
+  width: 100%;
+  gap: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #ebe8df;
+}
+.primaryRibbon { height: clamp(100px, 14vw, 142px); }
+.supportingRibbon { height: 30px; }
+.ribbonColor { flex: 1 1 0%; min-width: 0; }
+.primaryLabels, .supportingLabels {
+  display: flex;
+  gap: 0;
+  margin-top: 9px;
+}
+.ribbonLabel {
+  flex: 1 1 0%;
+  min-width: 0;
+  padding: 0 3px;
+  color: #35494b;
+  font-size: clamp(0.66rem, 0.94vw, 0.84rem);
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.supportingLabels {
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-top: 9px;
+}
+.supportingLabels .ribbonLabel {
+  flex: 1 1 95px;
+  font-size: 0.76rem;
+  text-align: left;
+}
+/* Keep tiny supporting ribbons beautiful while leaving every swatch legible. */
+.additionalGroup { margin-top: 26px; }
+.featureHeadline {
+  margin: 0 0 14px;
+  color: #234448;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 2.25vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+.featureIntroduction {
+  max-width: 57ch;
+  margin: 0;
+  color: #35494b;
+  font-size: clamp(0.99rem, 1.35vw, 1.1rem);
+  line-height: 1.72;
+}
+.featureStoryLink {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 8px 0;
+  color: #234448;
+  font-weight: 800;
+  line-height: 1.5;
+  text-decoration-color: #d5a14a;
+  text-underline-offset: 4px;
+}
+.featureStoryLink:focus-visible, .aboutColors summary:focus-visible {
+  outline: 3px solid #d5a14a;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.aboutColors {
+  margin-top: 28px;
+  padding-top: 19px;
+  border-top: 1px solid #d9ddd8;
+  color: #38525a;
+}
+.aboutColors summary {
+  width: fit-content;
+  cursor: pointer;
+  font-size: 0.93rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.aboutContent {
+  max-width: 72ch;
+  margin-top: 15px;
+  color: #425759;
+  font-size: 0.91rem;
+  line-height: 1.7;
+}
+.aboutContent a { color: #234448; text-underline-offset: 3px; }
+.aboutContext { font-weight: 800; }
+.colorData {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 5px 20px;
+  list-style: none;
+  padding: 0;
+}
+.colorData li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 5px 0;
+  border-bottom: 1px solid rgb(35 68 72 / 12%);
+}
+.colorData code { font-size: 0.86em; }
+@media (max-width: 820px) {
+  .featureGrid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .primaryRibbon { height: 126px; }
+  .ribbonLabel { font-size: clamp(0.72rem, 2.2vw, 0.86rem); }
+}
+@media (max-width: 430px) {
+  .primaryRibbon { height: 100px; }
+  .ribbonLabel { font-size: 0.68rem; }
+  .supportingLabels .ribbonLabel { flex-basis: 115px; }
+}
+
+/* Supporting palettes may contain 10+ colors: scroll both the uninterrupted
+   ribbon and its matching labels together instead of shrinking labels. */
+.scrollableRibbonGroup {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-color: #b4bcb8 transparent;
+  scrollbar-width: thin;
+}
+.scrollableRibbonGroup .supportingLabels {
+  flex-wrap: nowrap;
+  gap: 0;
+}
+.scrollableRibbonGroup .supportingLabels .ribbonLabel {
+  flex: 1 1 0%;
+  text-align: center;
+  padding: 0 4px;
+}
