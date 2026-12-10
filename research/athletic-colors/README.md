@@ -88,3 +88,7 @@ Seven inherited pilot palettes were independently checked against official sourc
 ## Batch 9
 
 Eight Big Ten schools add ten supporting swatches. Indiana distinguishes traditional cream from white competition fabric. Maryland identifies all four swatches as official school colors and uses all four in competition. Iowa’s proposed athletics ribbon uses the published HEX from the Hawkeye licensing guide. Its gold RGB and HEX do not match, and the current campus guide gives a different digital gold. The published athletics HEX is used for the licensed mark context. Michigan State’s silver is confirmed in the approved Spartan helmet marks, while metallic alternate colors still need a material-to-digital match.
+
+## Batch 10
+
+Oregon State, Stanford, UCLA, USC, Washington and Washington State add six supporting swatches. UCLA uses the athletics guide’s Westwood Gold. Washington State uses the athletics manual’s Dark Steel Grey and keeps the separately named anthracite uniform color open pending a digital specification tied to it. USC uses the style guide’s published Cardinal HEX, which differs from its accompanying RGB. Cal remains open because the current campus blue and earlier athletics references differ, and the gray uniform announcement supplies no exact digital value.

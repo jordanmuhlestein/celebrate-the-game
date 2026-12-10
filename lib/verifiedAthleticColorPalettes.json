@@ -1618,6 +1618,47 @@
     ],
     "supportingSources": []
   },
+  "oregon-state": {
+    "context": "Oregon State Athletics school colors and road white",
+    "note": "Orange and black are the Beavers’ colors. White is the away uniform base in Oregon State’s football uniform rotation.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Beaver Orange",
+        "hex": "#D73F09",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Oregon State Athletics — School colors",
+        "href": "https://osubeavers.com/documents/download/2026/1/31/1._2026_TOC.pdf#page=1"
+      },
+      {
+        "title": "Oregon State Athletics — Away football uniforms",
+        "href": "https://osubeavers.com/documents/download/2024/11/4/241109_Oregon_State_vs_San_Jose_State_FB_Notes.pdf#page=6"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Oregon State University — Digital color palette",
+        "href": "https://communications.oregonstate.edu/brand-guide/colors"
+      }
+    ],
+    "supportingSources": []
+  },
   "penn-state": {
     "context": "Penn State Athletics signature colors",
     "note": "Nittany Navy and White Out are the two specified colors of Penn State’s athletics mark. Penn State teams also wear occasion-specific uniforms, including pink for Lady Lions basketball’s Pink Zone game.",
@@ -1810,6 +1851,47 @@
       {
         "title": "University of South Carolina — Official core digital colors",
         "href": "https://www.uscdmc.sc.edu/about/offices_and_divisions/communications/toolbox/colors/index.php"
+      }
+    ],
+    "supportingSources": []
+  },
+  "stanford": {
+    "context": "Stanford Athletics school colors and black football alternate",
+    "note": "Cardinal and white are Stanford’s school colors. Stanford Athletics has also unveiled a black alternate football uniform.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Cardinal Red",
+        "hex": "#8C1515",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Stanford Athletics — School colors",
+        "href": "https://gostanford.com/news/2013/04/17/welcome-recruits"
+      },
+      {
+        "title": "Stanford Athletics — Black uniform reveal",
+        "href": "https://gostanford.com/news/2018/10/06/stanford-football-black-uniform-reveal"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Stanford — Official digital colors",
+        "href": "https://identity.stanford.edu/design-elements/color/primary-colors/"
       }
     ],
     "supportingSources": []
@@ -2024,6 +2106,43 @@
     ],
     "supportingSources": []
   },
+  "ucla": {
+    "context": "UCLA Athletics colors and approved mark white",
+    "note": "UCLA Blue and Westwood Gold lead the Bruins’ athletics palette. White appears in approved outlines and marks.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "UCLA Blue",
+        "hex": "#2774AE",
+        "classification": "primary"
+      },
+      {
+        "name": "Westwood Gold",
+        "hex": "#F2A900",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "UCLA Athletics — Approved marks with white outlines",
+        "href": "https://uclabruins.com/ucla-athletics-logos-and-wordmarks"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "UCLA Athletics — Nike and Jordan style guide, digital colors",
+        "href": "https://brand.ucla.edu/assets/identity/UCLA_Nike_Jordan_Style_Guide_20212.pdf#page=4"
+      }
+    ],
+    "supportingSources": []
+  },
   "uconn": {
     "context": "UConn Athletics signature colors and uniform red",
     "note": "Navy blue and white lead UConn’s athletics identity. Red appears on basketball uniforms and is specified for specialty athletics use.",
@@ -2057,6 +2176,43 @@
       {
         "title": "University of Connecticut — Primary and athletics specialty colors",
         "href": "https://brand.uconn.edu/wp-content/uploads/sites/14/2019/11/UCONN-Color-Guidelines.pdf#page=1"
+      }
+    ],
+    "supportingSources": []
+  },
+  "usc": {
+    "context": "USC Athletics school colors and jersey white",
+    "note": "Cardinal and gold are USC’s official colors. White appears on Trojan football jerseys.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "USC Cardinal",
+        "hex": "#990000",
+        "classification": "primary"
+      },
+      {
+        "name": "USC Gold",
+        "hex": "#FFCC00",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "USC Athletics — Cardinal, white and gold uniform elements",
+        "href": "https://usctrojans.com/news/2022/4/2/football-practice-report"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "USC — Official digital colors",
+        "href": "https://identity.usc.edu/identity/color/"
       }
     ],
     "supportingSources": []
@@ -2269,6 +2425,80 @@
       {
         "title": "Wake Forest — Primary digital colors",
         "href": "https://brand.wfu.edu/our-brand-identity/color-patterns-papers/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "washington": {
+    "context": "Washington Athletics signature colors and competition white",
+    "note": "Purple and gold lead Washington’s athletics identity. White appears on football jerseys, including the W mark on the Huskies’ purple jerseys.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Purple",
+        "hex": "#33006F",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#E8D3A2",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Washington Athletics — Current competition jersey markings",
+        "href": "https://gohuskies.com/documents/download/2026/12/8/2026_UW_FB_Indy_Bowl_Guide.pdf#page=11"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Washington Athletics — 2025–26 colors and official digital values",
+        "href": "https://gohuskies.com/documents/download/2026/3/25/25_26_UW_ICA_Brand_Guidelines.pdf#page=5"
+      }
+    ],
+    "supportingSources": []
+  },
+  "washington-state": {
+    "context": "Washington State Athletics signature colors and uniform white",
+    "note": "Crimson and gray lead the Cougars’ athletics colors. White is part of WSU football’s jersey and pants lineup.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Crimson",
+        "hex": "#981E32",
+        "classification": "primary"
+      },
+      {
+        "name": "Dark Steel Grey",
+        "hex": "#53565A",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Washington State Athletics — Football uniform combinations",
+        "href": "https://wsucougars.com/news/2017/04/19/cougars-unveil-new-football-uniforms-for-2017"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Washington State Athletics — Colors and textile specifications",
+        "href": "https://static.wsucougars.com/old_site/pdf/genrel/wsu-brand-manual_single.pdf#page=14"
       }
     ],
     "supportingSources": []
