@@ -31,7 +31,7 @@ if (
   throw new Error("Fixture mode requires a build environment without database credentials.");
 }
 
-const bucketListFixtureAlias = bucketListAuthPreview
+const bucketListFixtureAlias: Record<string, string> = bucketListAuthPreview
   ? {}
   : { "@/lib/bucket-list/client": "./lib/bucket-list/fixture-client.ts" };
 const fixtureModule = "./lib/preview/fixture-client.ts";
