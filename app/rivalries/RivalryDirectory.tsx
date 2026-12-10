@@ -1,15 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useState, type CSSProperties } from "react";
+import { useState } from "react";
 import styles from "./page.module.css";
-import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
+import RivalrySchoolPanels from "@/components/rivalries/RivalrySchoolPanels";
 
 export type DirectoryEntry = {
   id: string;
   title: string;
   sport: string;
-  schools: { slug: string; name: string; shortName: string; primary: string; secondary: string; ink: string; searchTerms: readonly string[] }[];
+  schools: { slug: string; name: string; shortName: string; primary: string; secondary: string; searchTerms: readonly string[] }[];
   searchTerms: readonly string[];
   nameNote?: string;
   featured: boolean;
@@ -26,9 +26,6 @@ const matches = (search: string, entry: DirectoryEntry) => {
   ].filter(Boolean).join(" "));
   return words.every((word) => haystack.includes(word));
 };
-const teamStyle = (school: DirectoryEntry["schools"][number]): CSSProperties & { "--stripe-color": string } => ({
-  backgroundColor: school.primary, color: school.ink, "--stripe-color": school.secondary,
-});
 export default function RivalryDirectory({ entries }: DirectoryProps) {
   const [search, setSearch] = useState("");
   const [sport, setSport] = useState("all");
@@ -52,19 +49,12 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
         <div className={styles.featuredGrid}>
           {featured.map((entry) => (
             <Link key={entry.id} href={`/rivalries/${entry.id}`} className={styles.featuredCard}>
-              <div className={`${styles.featuredTeams} ${entry.schools.length===3 ? styles.featuredThree : ""}`}>
-                {entry.schools.map((school, index) => (
-                  <div key={school.slug} className={`${styles.featuredTeam} ${index === 0 ? "" : styles.lastTeam}`} style={teamStyle(school)}>
-                    <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.name} primary={school.primary} secondary={school.secondary} context="rivalry" variant="rivalry" fallback="none" />
-                    <span className={styles.featuredSchoolName}>{school.shortName}</span>
-                  </div>
-                ))}
-                </div>
-                <div className={styles.featuredBody}>
-                  <h3>{entry.title}</h3>
-                  <span className={styles.featuredLink}>Discover the story <span aria-hidden="true">→</span></span>
-                </div>
-              </Link>
+              <RivalrySchoolPanels schools={entry.schools.map((school) => ({ ...school, name: school.shortName }))} />
+              <div className={styles.featuredBody}>
+                <h3>{entry.title}</h3>
+                <span className={styles.featuredLink}>Discover the story <span aria-hidden="true">→</span></span>
+              </div>
+            </Link>
           ))}
         </div>
       </section>

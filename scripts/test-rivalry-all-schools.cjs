@@ -59,7 +59,7 @@ test("the Commander-in-Chief's Trophy contains three academies; outside opponent
   assert.match(article,/school\.externalUrl/);
   assert.match(card,/opponent\.externalUrl/);
   assert.match(card,/opponent\.color/);
-  assert.match(card,/multiParticipantArtwork/);
+  assert.match(read("components/rivalries/RivalrySchoolPanels.tsx"),/schools\.length > 2/);
   assert.match(read("vercel.json"),/feature\/ctg-rivalries-all-138-integration-2026-12-01/);
 });
 

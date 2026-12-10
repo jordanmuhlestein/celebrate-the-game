@@ -65,7 +65,6 @@ export default async function SchoolPage({
   // Only source-reviewed registry stories appear on public school profiles.
   const vettedPairs = getPilotRivalriesForSchool(slug);
   const rivalryCards: RivalryCard[] = vettedPairs.map(({ rivalry, opponentSlug, opponentSlugs, opponentName }) => {
-    const opponentPalette = getSchoolColorPresentation(opponentSlug, {}).profile;
     return {
       id: rivalry.id,
       title: rivalry.title,
@@ -82,16 +81,11 @@ export default async function SchoolPage({
           name: pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug,
           externalUrl: externalRivalrySchools[slug]?.url,
           color: isReviewedColorSelection(palette) ? palette.first.hex : null,
+          secondaryColor: isReviewedColorSelection(palette) ? palette.second.hex : null,
         };
       }),
       sourceSchoolColor: isReviewedColorSelection(profilePalette) ? firstColor : null,
-      sourceColorName: isReviewedColorSelection(profilePalette) ? profilePalette.first.name : null,
-      opponentSchoolColor: isReviewedColorSelection(opponentPalette)
-        ? opponentPalette.first.hex
-        : null,
-      opponentColorName: isReviewedColorSelection(opponentPalette)
-        ? opponentPalette.first.name
-        : null,
+      sourceSecondaryColor: isReviewedColorSelection(profilePalette) ? secondColor : null,
       paragraphs: rivalry.paragraphs,
       highlight: rivalry.highlight,
       backgroundNote: rivalry.backgroundNote,

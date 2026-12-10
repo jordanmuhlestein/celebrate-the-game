@@ -50,12 +50,17 @@ test("directory searches the whole verified collection, not just featured; retai
 test("school-colored cards use primary plus vertically striped verified secondary", () => {
  assert.match(index,/getSchoolColorPresentation/);
  assert.match(index,/profile\.second\.hex/);
- assert.match(directory,/--stripe-color/);
- assert.match(css,/\.featuredTeam::before/);
- assert.match(css,/\.featuredTeam::before[^}]*width:clamp\(7px,4cqi,18px\)/);
- assert.match(css,/\.featuredTeam::before[^}]*left:clamp\(5px,3\.5cqi,14px\)/);
- assert.match(css,/\.featuredTeam\.lastTeam::before[^}]*right:clamp\(5px,3\.5cqi,14px\)/);
- assert.doesNotMatch(css,/\.featuredTeam::before[^}]*skew\(/);
+ const panels = read("components/rivalries/RivalrySchoolPanels.tsx");
+ const panelsCSS = read("components/rivalries/RivalrySchoolPanels.module.css");
+ assert.match(directory, /<RivalrySchoolPanels/);
+ assert.match(read("components/home/DailySpotlight.tsx"), /<RivalrySchoolPanels/);
+ assert.match(read("app/schools/[slug]/SchoolRivalriesSection.tsx"), /<RivalrySchoolPanels/);
+ assert.match(panels, /--stripe-color/);
+ assert.match(panels, /fallback="none"/);
+ assert.match(panelsCSS, /\.featuredTeam::before\s*\{[^}]*width:\s*clamp\(7px, 4cqi, 18px\)/);
+ assert.match(panelsCSS, /\.featuredTeam::before\s*\{[^}]*left:\s*clamp\(5px, 3\.5cqi, 14px\)/);
+ assert.match(panelsCSS, /\.featuredTeam:not\(:first-child\)::before\s*\{[^}]*right:\s*clamp\(5px, 3\.5cqi, 14px\)/);
+ assert.doesNotMatch(panelsCSS, /\.featuredTeam::before[^}]*skew\(/);
 });
 test("research branch has automated deployments disabled", () => {
  const v=JSON.parse(read("vercel.json"));

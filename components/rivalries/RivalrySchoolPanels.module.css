@@ -1,0 +1,70 @@
+.featuredTeams {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: repeat(var(--team-count), minmax(0, 1fr));
+  min-height: 76px;
+}
+
+.featuredTeam {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px clamp(18px, 8.5cqi, 34px);
+}
+
+.featuredTeam::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: clamp(5px, 3.5cqi, 14px);
+  width: clamp(7px, 4cqi, 18px);
+  background: var(--stripe-color);
+  pointer-events: none;
+}
+
+.featuredTeam:not(:first-child)::before {
+  left: auto;
+  right: clamp(5px, 3.5cqi, 14px);
+}
+
+.featuredTeam + .featuredTeam {
+  border-inline-start: 2px solid #fffdf8;
+}
+
+.featuredSchoolName {
+  position: relative;
+  max-width: 100%;
+  color: inherit;
+  font: 700 clamp(.85rem, 4.7cqi, 1.22rem)/1.25 Georgia, serif;
+  text-align: center;
+  text-wrap: balance;
+  text-decoration: none;
+}
+
+a.featuredSchoolName:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a.featuredSchoolName:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@container (max-width: 390px) {
+  .featuredThree .featuredTeam {
+    grid-column: 1 / -1;
+    min-height: 54px;
+  }
+
+  .featuredThree .featuredTeam + .featuredTeam {
+    border-inline-start: 0;
+    border-top: 2px solid #fffdf8;
+  }
+}
