@@ -61,14 +61,14 @@
 
 /* Founder-approved curated rivalries: upright secondary stripes, not gradients or logos. */
 .featuredGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.featuredCard{min-width:0;overflow:hidden;display:flex;flex-direction:column;border-radius:13px;border:1px solid var(--border);background:#fffdf8;text-decoration:none;color:var(--ink);box-shadow:0 2px 10px #173d2512;transition:transform .18s ease,box-shadow .18s ease}
+.featuredCard{container-type:inline-size;min-width:0;overflow:hidden;display:flex;flex-direction:column;border-radius:13px;border:1px solid var(--border);background:#fffdf8;text-decoration:none;color:var(--ink);box-shadow:0 2px 10px #173d2512;transition:transform .18s ease,box-shadow .18s ease}
 .featuredCard:hover{transform:translateY(-3px);box-shadow:0 12px 24px #173d2523}
 .featuredTeams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-height:76px}
 .featuredThree{grid-template-columns:repeat(3,minmax(0,1fr))}
-.featuredTeam{position:relative;min-width:0;display:flex;flex-direction:column;gap:9px;align-items:center;justify-content:center;padding:13px 34px;isolation:isolate}
-.featuredSchoolName{position:relative;z-index:1;display:block;font:700 clamp(1rem,1.45vw,1.22rem)/1.25 Georgia,serif;text-align:center;text-wrap:balance;overflow-wrap:anywhere}
-.featuredTeam::before{content:"";position:absolute;top:0;bottom:0;left:14px;width:18px;background:var(--stripe-color);z-index:0}
-.featuredTeam.lastTeam::before{left:auto;right:14px}
+.featuredTeam{position:relative;min-width:0;display:flex;flex-direction:column;gap:9px;align-items:center;justify-content:center;padding:13px clamp(18px,8.5cqi,34px);isolation:isolate}
+.featuredSchoolName{position:relative;z-index:1;display:block;font:700 clamp(.85rem,4.7cqi,1.22rem)/1.25 Georgia,serif;text-align:center;text-wrap:balance}
+.featuredTeam::before{content:"";position:absolute;top:0;bottom:0;left:clamp(5px,3.5cqi,14px);width:clamp(7px,4cqi,18px);background:var(--stripe-color);z-index:0}
+.featuredTeam.lastTeam::before{left:auto;right:clamp(5px,3.5cqi,14px)}
 .featuredTeam+.featuredTeam{border-left:2px solid #fffdf8}
 .featuredBody{display:flex;flex:1;flex-direction:column;align-items:center;text-align:center;padding:18px 18px 20px;gap:10px;min-height:124px}
 .featuredBody h3{display:flex;align-items:center;justify-content:center;min-height:2.6em;width:100%;font:700 clamp(1.14rem,1.65vw,1.52rem)/1.22 Georgia,serif;margin:0;color:#1e402e;text-align:center;text-wrap:balance}

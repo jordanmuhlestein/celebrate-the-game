@@ -29,19 +29,6 @@ const matches = (search: string, entry: DirectoryEntry) => {
 const teamStyle = (school: DirectoryEntry["schools"][number]): CSSProperties & { "--stripe-color": string } => ({
   backgroundColor: school.primary, color: school.ink, "--stripe-color": school.secondary,
 });
-function titleIdentifiesMatchup({ title, schools }: DirectoryEntry) {
-  let remaining = ` ${normalize(title)} `;
-  const labels = schools.map((school) => normalize(school.shortName))
-    .sort((a, b) => b.length - a.length);
-  // Consume longer names first so "Florida State" doesn't count as "Florida" too.
-  return labels.every((label) => {
-    const phrase = ` ${label} `;
-    if (!remaining.includes(phrase)) return false;
-    remaining = remaining.replace(phrase, " ");
-    return true;
-  });
-}
-
 export default function RivalryDirectory({ entries }: DirectoryProps) {
   const [search, setSearch] = useState("");
   const [sport, setSport] = useState("all");
@@ -63,25 +50,22 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
           <span className={styles.edition}>STORIES WORTH SHARING</span>
         </div>
         <div className={styles.featuredGrid}>
-          {featured.map((entry) => {
-            const showSchoolNames = !titleIdentifiesMatchup(entry);
-            return (
-              <Link key={entry.id} href={`/rivalries/${entry.id}`} className={styles.featuredCard}>
-                <div className={`${styles.featuredTeams} ${entry.schools.length===3 ? styles.featuredThree : ""}`}>
-                  {entry.schools.map((school, index) => (
-                    <div key={school.slug} className={`${styles.featuredTeam} ${index === 0 ? styles.firstTeam : styles.lastTeam}`} style={teamStyle(school)}>
-                      <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.name} primary={school.primary} secondary={school.secondary} context="rivalry" variant="rivalry" fallback="none" />
-                      {showSchoolNames && <span className={styles.featuredSchoolName}>{school.shortName}</span>}
-                    </div>
-                  ))}
+          {featured.map((entry) => (
+            <Link key={entry.id} href={`/rivalries/${entry.id}`} className={styles.featuredCard}>
+              <div className={`${styles.featuredTeams} ${entry.schools.length===3 ? styles.featuredThree : ""}`}>
+                {entry.schools.map((school, index) => (
+                  <div key={school.slug} className={`${styles.featuredTeam} ${index === 0 ? "" : styles.lastTeam}`} style={teamStyle(school)}>
+                    <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.name} primary={school.primary} secondary={school.secondary} context="rivalry" variant="rivalry" fallback="none" />
+                    <span className={styles.featuredSchoolName}>{school.shortName}</span>
+                  </div>
+                ))}
                 </div>
                 <div className={styles.featuredBody}>
                   <h3>{entry.title}</h3>
                   <span className={styles.featuredLink}>Discover the story <span aria-hidden="true">→</span></span>
                 </div>
               </Link>
-            );
-          })}
+          ))}
         </div>
       </section>
       <div className={styles.messageBand}><span aria-hidden="true">✦</span><p>A great rivalry gives you every reason to love your team—and one more reason to appreciate somebody else&apos;s.</p><span aria-hidden="true">✦</span></div>
