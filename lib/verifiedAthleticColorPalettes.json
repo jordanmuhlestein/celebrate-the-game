@@ -2072,6 +2072,47 @@
     ],
     "supportingSources": []
   },
+  "marshall": {
+    "context": "Marshall Athletics signature colors and memorial uniform black",
+    "note": "Green and white are the Thundering Herd’s signature colors. Marshall football wears black uniforms for its annual tribute to the 75.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Marshall Green",
+        "hex": "#00B140",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#27251F",
+        "classification": "special-event"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Marshall Athletics — Green and white competition uniforms",
+        "href": "https://herdzone.com/news/2010/11/16/Marshall_Athletics_Announces_Addition_to_Nike_Retail_Line"
+      },
+      {
+        "title": "Marshall Athletics — Black memorial uniforms",
+        "href": "https://herdzone.com/news/2019/11/15/football-mcgill-marshall-puts-together-dominant-team-win-for-the-75"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Marshall University — Green, white and black digital values",
+        "href": "https://www.marshall.edu/wp-content/uploads/sites/746/2024/06/Marshall_University_Brand_Guidelines.pdf#page=12"
+      }
+    ],
+    "supportingSources": []
+  },
   "maryland": {
     "context": "Maryland Athletics four official competition colors",
     "note": "Red, gold, white and black are all official Maryland colors. Athletics traces all four to the state’s heraldry and documents them on Terrapins uniforms.",
@@ -2840,6 +2881,88 @@
     ],
     "supportingSources": []
   },
+  "northern-illinois": {
+    "context": "Northern Illinois Athletics school colors and jersey white",
+    "note": "Cardinal and black lead the Huskies’ colors. White appears on NIU football jerseys, including the white jerseys in its spring game lineup.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "NIU Red",
+        "hex": "#C8102E",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "NIU Athletics — Cardinal and black identity",
+        "href": "https://niuhuskies.com/news/2021/8/4/general-new-look-niuhuskies-com-unveiled.aspx"
+      },
+      {
+        "title": "NIU Athletics — Documented white jerseys",
+        "href": "https://niuhuskies.com/news/2026/4/21/niu-football-preps-for-2026-spring-showcase.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Northern Illinois — Official digital color standards",
+        "href": "https://www.niu.edu/communication-standards/visual/colors.shtml"
+      }
+    ],
+    "supportingSources": []
+  },
+  "northwestern": {
+    "context": "Northwestern signature purple and approved supporting colors",
+    "note": "Purple is Northwestern’s official school color. White supports the athletics identity, and Northwestern football has worn a black Gothic alternate.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Northwestern Purple",
+        "hex": "#4E2A84",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Northwestern Athletics — School color history",
+        "href": "https://nusports.com/school-colors"
+      },
+      {
+        "title": "Northwestern Athletics — Gothic alternate",
+        "href": "https://nusports.com/news/2014/10/05/northwestern-unveils-northwestern-gothic-uniforms-for-oct-18"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Northwestern — Trademark usage and digital color values",
+        "href": "https://www.northwestern.edu/procurement/source-purchase/compliance/trademark-licensing/correct-use-of-trademarks.html"
+      }
+    ],
+    "supportingSources": []
+  },
   "notre-dame": {
     "context": "Notre Dame Athletics signature colors, uniform white and Irish Green",
     "note": "Blue and Dome Gold are Notre Dame’s signature athletic colors. White appears on road football jerseys, while Irish Green appears in the shamrock mark and on selected competition uniforms.",
@@ -3255,6 +3378,47 @@
     ],
     "supportingSources": []
   },
+  "rice": {
+    "context": "Rice Athletics school colors and football uniform white",
+    "note": "Blue and gray are Rice’s athletics colors. White is documented on Owls football jerseys.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Rice Blue",
+        "hex": "#00205B",
+        "classification": "primary"
+      },
+      {
+        "name": "Rice Gray",
+        "hex": "#7C7E7F",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Rice Athletics — School colors in football quick facts",
+        "href": "https://riceowls.com/documents/download/2024/7/31/2024_Rice_AAC_Media_Day_Notes.pdf#page=4"
+      },
+      {
+        "title": "Rice Athletics — White football jersey use",
+        "href": "https://riceowls.com/news/2010/10/23/rice_game_notes"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Rice University — Digital school colors",
+        "href": "https://brand.rice.edu/colors"
+      }
+    ],
+    "supportingSources": []
+  },
   "rutgers": {
     "context": "Rutgers Athletics signature colors and blackout uniform",
     "note": "Scarlet leads the Scarlet Knights’ identity. White is an established mark and uniform color. Rutgers football also has black uniforms and helmets for its Blackout games.",
@@ -3292,6 +3456,89 @@
       {
         "title": "Rutgers — Visual identity digital color values",
         "href": "https://communications.rutgers.edu/sites/default/files/RU_IDguide_011922.pdf#page=22"
+      }
+    ],
+    "supportingSources": []
+  },
+  "sacramento-state": {
+    "context": "Sacramento State Athletics school colors and basketball neutrals",
+    "note": "Green and gold are Sacramento State’s signature colors. The Hornets have white home and black neutral-site basketball uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Sac State Green",
+        "hex": "#043927",
+        "classification": "primary"
+      },
+      {
+        "name": "Sac State Gold",
+        "hex": "#C4B581",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Sacramento State Athletics — Basketball home, road and neutral uniform sets",
+        "href": "https://hornetsports.com/news/2024/10/31/mens-basketball-mens-hoops-season-is-here-hornets-open-at-home-tuesday-vs-cal-maritime.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "The Big West — Sacramento State digital brand values",
+        "href": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf#page=35"
+      }
+    ],
+    "supportingSources": []
+  },
+  "sam-houston-state": {
+    "context": "Sam Houston signature colors and black competition jerseys",
+    "note": "Orange and white are Sam Houston’s signature colors. Black appears on Bearkat baseball and basketball jerseys.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "SHSU Orange",
+        "hex": "#F56423",
+        "classification": "primary"
+      },
+      {
+        "name": "SHSU White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Sam Houston Athletics — Baseball uniform colors",
+        "href": "https://static.gobearkats.com/custompages/pdf/tradition.pdf#page=8"
+      },
+      {
+        "title": "Sam Houston Athletics — Basketball uniforms in game notes",
+        "href": "https://gobearkats.com/documents/download/2026/1/9/2025-26_vs_Liberty_notes.pdf#page=6"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Sam Houston State — Published school color values",
+        "href": "https://www.shsu.edu/offices-departments/integrated-marketing-communications/documents/sam-houston_brand-guidelines-web.pdf#page=24"
       }
     ],
     "supportingSources": []
@@ -3555,6 +3802,47 @@
       {
         "title": "Stanford — Official digital colors",
         "href": "https://identity.stanford.edu/design-elements/color/primary-colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "syracuse": {
+    "context": "Syracuse official orange and regular football colors",
+    "note": "Orange is Syracuse’s official color. Blue and white are also part of the football jersey and pants rotation.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Syracuse Orange",
+        "hex": "#F76900",
+        "classification": "primary"
+      },
+      {
+        "name": "Syracuse Blue",
+        "hex": "#000E54",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Syracuse Athletics — Official athletics identity and orange",
+        "href": "https://cuse.com/news/2004/5/11/newlogo2004"
+      },
+      {
+        "title": "Syracuse Athletics — Orange, blue and white football uniforms",
+        "href": "https://cuse.com/news/2019/6/21/new-football-uniforms-built-on-tradition-engineered-for-the-future"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Syracuse University — Published digital colors",
+        "href": "https://answers.atlassian.syr.edu/wiki/spaces/SOE/pages/149782933/Quick%2BGuide%2B-%2BSOE%2BLogos%2Band%2BBranded%2BMaterials"
       }
     ],
     "supportingSources": []
@@ -3847,6 +4135,47 @@
     ],
     "supportingSources": []
   },
+  "troy": {
+    "context": "Troy Athletics school colors and uniform white",
+    "note": "Cardinal and black lead this ribbon. Troy Athletics also lists silver as a school color, and white appears on Trojans basketball uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "TROY Cardinal",
+        "hex": "#910039",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Troy Athletics — Cardinal, silver and black",
+        "href": "https://troytrojans.com/documents/download/2024/1/5/2023-24_Game_Notes.pdf#page=2"
+      },
+      {
+        "title": "Troy Athletics — White basketball uniform in competition",
+        "href": "https://troytrojans.com/documents/download/2025/11/1/FINAL_-_2025-26_MBB_Media_Guide.pdf#page=67"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Troy University — Published cardinal and black brand values",
+        "href": "https://www.troy.edu/about-us/offices-departments/office-marketing-communication/all-ways-real-always-troy.html"
+      }
+    ],
+    "supportingSources": []
+  },
   "tulane": {
     "context": "Tulane Athletics colors and white uniform neutral",
     "note": "Green and blue are the Green Wave’s traditional athletics pairing. White appears on approved athletics marks and on football uniforms.",
@@ -3968,6 +4297,43 @@
       {
         "title": "UAB — Official digital school colors",
         "href": "https://www.uab.edu/brandguide/university/colors"
+      }
+    ],
+    "supportingSources": []
+  },
+  "ucf": {
+    "context": "UCF signature colors and football white",
+    "note": "Black and gold lead UCF’s colors. The Knights regularly use white in football uniform combinations.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      },
+      {
+        "name": "Bold Gold",
+        "hex": "#EDB80D",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "UCF Athletics — White football uniform combinations",
+        "href": "https://ucfknights.com/news/2021/09/15/dripu-report-ucf-at-louisville"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "UCF — Current Bold Gold and black digital values",
+        "href": "https://www.ucf.edu/brand/visual-expression/"
       }
     ],
     "supportingSources": []
@@ -4591,6 +4957,43 @@
       {
         "title": "WVU Trademark Licensing — Athletics mark and digital color specifications",
         "href": "https://trademarklicensing.wvu.edu/protected-indicia"
+      }
+    ],
+    "supportingSources": []
+  },
+  "western-kentucky": {
+    "context": "Western Kentucky Athletics school colors and alternate black",
+    "note": "Red and white are Western Kentucky’s school colors. The Hilltoppers also wear black as a football alternate.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "WKU Red",
+        "hex": "#B01E24",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "WKU Athletics — Football uniform tracker",
+        "href": "https://wkusports.com/documents/download/2024/9/3/WKU_FB_24___Game_Notes___EKU.pdf#page=18"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Western Kentucky — Published digital school colors",
+        "href": "https://www.wku.edu/marketingandcommunications/documents/wku-communication-and-branding-manual-2021.pdf#page=9"
       }
     ],
     "supportingSources": []

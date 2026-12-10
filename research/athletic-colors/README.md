@@ -116,3 +116,7 @@ Ten regional schools have verified entries. James Madison’s athletics guide su
 ## Batch 16
 
 Twelve schools add one verified supporting swatch each. The batch distinguishes Charlotte’s Niner Gold, supporting mark white, uniform white and documented black alternates. Houston Blue remains documented as a competition color with its exact digital specification open. FIU’s Vice uniforms and Liberty’s Athletic Gray remain open pending published digital matches for the competition colors.
+
+## Batch 17
+
+Ten schools receive verified entries. The proposed Marshall ribbon identifies black as an event color for the annual tribute to the 75. Northwestern’s Gothic alternate establishes black competition use, while its historical gold remains outside the proposed ribbon. Syracuse retains its practical orange and blue uniform pairing and identifies orange as the official color in the note. Troy’s silver remains documented without a verified digital equivalent.
