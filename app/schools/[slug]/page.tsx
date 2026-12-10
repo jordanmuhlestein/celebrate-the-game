@@ -211,13 +211,18 @@ export default async function SchoolPage({
         <SchoolColorsSection palette={profilePalette} storyTeaser={colorStory?.profileTeaser} />
         <section aria-labelledby="plan-your-visit" className={styles.visit}>
           <h2 id="plan-your-visit">Explore campus and beyond</h2>
-          <SchoolExperienceDiscovery
-            schoolName={school.SchoolName}
-            experiences={experiences ?? []}
-            photoCoverById={photoCovers}
-          />
-          <section aria-labelledby="school-off-campus">
-            <h3 id="school-off-campus" className={styles.visitHeading}>Off Campus</h3>
+          <section aria-labelledby="school-experiences-heading">
+            <p className={styles.visitLabel}>On Campus</p>
+            <h3 id="school-experiences-heading" className={styles.visitHeading}>Traditions on Campus</h3>
+            <SchoolExperienceDiscovery
+              schoolName={school.SchoolName}
+              experiences={experiences ?? []}
+              photoCoverById={photoCovers}
+            />
+          </section>
+          <section className={styles.aroundTown} aria-labelledby="school-off-campus">
+            <p className={styles.visitLabel}>Off Campus</p>
+            <h3 id="school-off-campus" className={styles.visitHeading}>Around Town</h3>
             <CampusPlaces places={nearbyPlaces} />
           </section>
         </section>

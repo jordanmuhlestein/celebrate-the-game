@@ -59,3 +59,6 @@
 .campusPhotos figure { margin: 0; max-width: 320px; }
 .campusPhotos img { width: 100%; height: auto; max-height: 190px; object-fit: contain; object-position: left center; border-radius: 6px; }
 .campusPhotos figcaption { font-size: .85rem; margin-top: .45rem; }
+
+.surpriseButton { border: 1px solid currentColor; border-radius: 7px; padding: .45rem .75rem; color: #234448; font-weight: 750; cursor: pointer; }
+.surpriseButton:hover { background: #fffdf8; }

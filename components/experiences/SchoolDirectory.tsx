@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
 
@@ -14,7 +14,7 @@ type SchoolListing = {
   secondary: string;
 };
 
-export default function SchoolFilter({ schools }: { schools: SchoolListing[] }) {
+export default function SchoolDirectory({ schools, section, actions }: { schools: SchoolListing[]; section: "school-experiences-heading" | "school-off-campus"; actions?: ReactNode }) {
   const [term, setTerm] = useState("");
   const query = term.trim().toLowerCase();
   const visible = schools.filter(({ name, slug }) =>
@@ -33,12 +33,13 @@ export default function SchoolFilter({ schools }: { schools: SchoolListing[] }) 
             onChange={(event) => setTerm(event.target.value)}
           />
         </label>
+        {actions}
         <Link href="/bucket-list" className="py-2">My bucket list</Link>
       </div>
       {visible.length === 0 && <p className="pt-6" role="status">No schools match your search.</p>}
       <div className={`${directory.grid} pt-5`}>
         {visible.map(({ slug, name, primary, secondary }) => (
-          <Link key={slug} id={slug} href={`/schools/${slug}#school-off-campus`} className={directory.card}>
+          <Link key={slug} id={slug} href={`/schools/${slug}#${section}`} className={directory.card}>
             <span className={directory.cardRail} aria-hidden="true">
               <span style={{ backgroundColor: primary }} />
               <span style={{ backgroundColor: secondary }} />
