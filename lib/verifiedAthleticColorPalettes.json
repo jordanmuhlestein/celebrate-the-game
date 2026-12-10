@@ -252,6 +252,47 @@
     ],
     "supportingSources": []
   },
+  "arkansas-state": {
+    "context": "Arkansas State school colors and uniform white",
+    "note": "Scarlet and black are Arkansas State’s school colors. White appears in Red Wolves basketball uniforms and in road jersey lettering.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Scarlet",
+        "hex": "#CC092F",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Arkansas State Athletics — Football quick facts",
+        "href": "https://astateredwolves.com/pdf3/25588.pdf#page=2"
+      },
+      {
+        "title": "Arkansas State Athletics — Basketball jersey color details",
+        "href": "https://astateredwolves.com/news/2012/11/26/205777559.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Arkansas State — Standards manual and digital values",
+        "href": "https://www.astate.edu/a/global-initiatives/international/_agent-resources/Documents/STATE%20Standards%20Manual.pdf#page=20"
+      }
+    ],
+    "supportingSources": []
+  },
   "auburn": {
     "context": "Auburn Athletics signature colors and road white",
     "note": "Auburn’s signature pair is burnt orange and navy blue. White appears on the Tigers’ football road uniforms.",
@@ -684,6 +725,48 @@
     ],
     "supportingSources": []
   },
+  "coastal-carolina": {
+    "context": "Coastal Carolina signature colors and competition neutrals",
+    "note": "Teal and bronze lead Coastal Carolina’s athletics colors. White is a football uniform base, and black appears in approved athletics marks and uniform details.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Teal",
+        "hex": "#006F71",
+        "classification": "primary"
+      },
+      {
+        "name": "Bronze",
+        "hex": "#A27752",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Coastal Carolina Athletics — White and black uniform applications",
+        "href": "https://goccusports.com/documents/download/2026/11/18/COASTAL_-_ULL_GAME_NOTES.pdf#page=14"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Coastal Carolina Athletics — Athletics digital palette",
+        "href": "https://goccusports.com/sports/2025/3/5/koz-test-page"
+      }
+    ],
+    "supportingSources": []
+  },
   "colorado-state": {
     "context": "Colorado State signature colors and football uniform options",
     "note": "Green and gold lead the Rams’ colors. Football uses white jerseys and pants, and Aggie Orange appears in the annual Ag Day alternate.",
@@ -1033,6 +1116,85 @@
     ],
     "supportingSources": []
   },
+  "georgia-southern": {
+    "context": "Georgia Southern Athletics school colors and supporting grey",
+    "note": "Blue and white are Georgia Southern’s signature colors. Athletics lists grey in its secondary palette, and the school publishes a digital value specifically named Athletic Grey.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "GS Navy",
+        "hex": "#001344",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Athletic Grey",
+        "hex": "#A5ACAF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Georgia Southern Athletics — Football media guide, primary and secondary colors",
+        "href": "https://gseagles.com/documents/download/2026/8/10/FB_1_General_Info_2026.pdf#page=3"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Georgia Southern — Published Athletic Grey and primary colors",
+        "href": "https://www.georgiasouthern.edu/offices/communications-marketing/guidelines-resources/acceptable-color-usage"
+      }
+    ],
+    "supportingSources": []
+  },
+  "georgia-state": {
+    "context": "Georgia State Athletics school colors and brand accents",
+    "note": "Blue and white are Georgia State’s athletics colors. Red and black are specified as accents in the Panthers’ athletics identity.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Georgia State Blue",
+        "hex": "#0039A6",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Red",
+        "hex": "#CC0000",
+        "classification": "identity-support"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Georgia State Athletics — Primary and supporting athletics colors",
+        "href": "https://georgiastatesports.com/sports/2006/9/18/610435.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Georgia State — Web color specifications",
+        "href": "https://commkit.gsu.edu/website-management/web-color-guidelines/"
+      }
+    ],
+    "supportingSources": []
+  },
   "hawaii": {
     "context": "Hawaiʻi Athletics mark colors and football black",
     "note": "Green and white lead the current conference athletics color specification for Hawaiʻi. Black is also part of the approved H mark and has been worn as a football uniform base.",
@@ -1227,6 +1389,53 @@
     ],
     "supportingSources": []
   },
+  "james-madison": {
+    "context": "James Madison Athletics colors and approved alternate bases",
+    "note": "Purple and gold lead the Dukes’ identity. White is a core uniform color, while black and gray are approved alternate bases under the athletics uniform policy.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Purple",
+        "hex": "#450084",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#B3A369",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      },
+      {
+        "name": "Gray",
+        "hex": "#B1B3B3",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "James Madison Athletics — Color specifications and uniform approvals",
+        "href": "https://jmusports.com/documents/download/2023/7/12/JMU_AthIdentity_Guide.pdf#page=5"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "James Madison Athletics — Color specifications and uniform approvals",
+        "href": "https://jmusports.com/documents/download/2023/7/12/JMU_AthIdentity_Guide.pdf#page=5"
+      }
+    ],
+    "supportingSources": []
+  },
   "kansas": {
     "context": "Kansas Athletics school colors and the Jayhawk mark",
     "note": "Crimson and Kansas Blue are KU's signature colors. Kansas Athletics also specifies yellow as an official team color, and the university identifies it as a supporting color for the Jayhawk mark.",
@@ -1348,6 +1557,47 @@
       {
         "title": "Kentucky Athletics — Brand identity guidelines, digital values",
         "href": "https://ukathletics.com/documents/2016/2/5/56b4afd4e4b0df6d856076fa.pdf#page=14"
+      }
+    ],
+    "supportingSources": []
+  },
+  "louisiana": {
+    "context": "Louisiana Athletics school colors and baseball black",
+    "note": "Vermilion and white are the Ragin’ Cajuns’ school colors. Black appears on baseball jerseys and caps.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Vermilion",
+        "hex": "#CE181E",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Louisiana Athletics — School colors",
+        "href": "https://ragincajuns.com/documents/download/2026/3/6/2026.03.06.DBU.pdf#page=2"
+      },
+      {
+        "title": "Louisiana Athletics — Baseball uniform tracker",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ragincajuns.com/documents/2026/3/23/2026.03.24.SLU.pdf#page=6"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Louisiana at Lafayette — Digital brand colors",
+        "href": "https://ocm.louisiana.edu/sites/communicationsandmarketing/files/University-of-Louisiana-Lafayette-Brand-Guide.pdf"
       }
     ],
     "supportingSources": []
@@ -2366,6 +2616,47 @@
     ],
     "supportingSources": []
   },
+  "old-dominion": {
+    "context": "Old Dominion athletics colors and road uniform white",
+    "note": "Blue and silver are the Monarchs’ school colors. White has been part of Old Dominion football’s road uniform lineup.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Monarch Blue",
+        "hex": "#043657",
+        "classification": "primary"
+      },
+      {
+        "name": "Silver Reign",
+        "hex": "#828A8F",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Old Dominion Athletics — Varsity school colors",
+        "href": "https://odusports.com/documents/2022/3/16/2022_ODU_Baseball_Media_Guide.pdf#page=1"
+      },
+      {
+        "title": "Old Dominion Athletics — White road uniforms",
+        "href": "https://odusports.com/news/2007/10/13/monarch-football-uniforms-offer-plenty-of-variety"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Old Dominion University — Published digital colors",
+        "href": "https://www.odu.edu/sites/default/files/2025/documents/ODU%20Brand%20Guidelines%20-%20Final%20FY%2026%20Forward-Focused%201.pdf#page=38"
+      }
+    ],
+    "supportingSources": []
+  },
   "ole-miss": {
     "context": "Ole Miss Athletics school colors and road white",
     "note": "Cardinal red and navy blue are the Rebels’ school colors. White is part of Ole Miss football’s jersey and pants rotation.",
@@ -2726,6 +3017,43 @@
     ],
     "supportingSources": []
   },
+  "south-alabama": {
+    "context": "South Alabama Athletics school colors and core white",
+    "note": "Red and blue lead the Jaguars’ signature colors. South Alabama Athletics also lists white among its school colors.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "USA Red",
+        "hex": "#BF0D3E",
+        "classification": "primary"
+      },
+      {
+        "name": "USA Blue",
+        "hex": "#00205B",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "South Alabama Athletics — Football quick facts and school colors",
+        "href": "https://usajaguars.com/sports/2007/12/6/320358396"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "South Alabama — Official digital color standards",
+        "href": "https://www.southalabama.edu/departments/publicrelations/brand/resources/usa-brand-guidelines.pdf#page=53"
+      }
+    ],
+    "supportingSources": []
+  },
   "south-carolina": {
     "context": "Gamecocks signature colors and athletics mark white",
     "note": "Garnet and black lead the Gamecocks’ athletics identity. The university’s licensing sheet also specifies white for Gamecock marks.",
@@ -2759,6 +3087,43 @@
       {
         "title": "University of South Carolina — Official core digital colors",
         "href": "https://www.uscdmc.sc.edu/about/offices_and_divisions/communications/toolbox/colors/index.php"
+      }
+    ],
+    "supportingSources": []
+  },
+  "southern-mississippi": {
+    "context": "Southern Miss Athletics school colors and road uniform white",
+    "note": "Black and gold are Southern Miss’ school colors. White is an established road jersey color.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Grit Black",
+        "hex": "#231F20",
+        "classification": "primary"
+      },
+      {
+        "name": "Hub City Gold",
+        "hex": "#FFC72C",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Southern Miss Athletics — Football road white jerseys",
+        "href": "https://southernmiss.com/news/2015/8/15/New_Southern_Miss_Football_Uniforms_Unveiled"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Southern Miss Athletics — Black and gold digital values",
+        "href": "https://southernmiss.com/documents/download/2025/9/25/USM_BrandingGuide_Updated2024.pdf#page=2"
       }
     ],
     "supportingSources": []
@@ -2969,6 +3334,43 @@
       {
         "title": "Texas A&M — Digital brand colors",
         "href": "https://marcomm.tamu.edu/creative-platform/visual-style/brand-colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "texas-state": {
+    "context": "Texas State Athletics school colors and licensed black",
+    "note": "Maroon and gold are the Bobcats’ school colors. Athletics licensing also specifies Process Black for approved applications.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Texas State Maroon",
+        "hex": "#501214",
+        "classification": "primary"
+      },
+      {
+        "name": "Texas State Gold",
+        "hex": "#AC9155",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Texas State Athletics — Approved licensing color specifications",
+        "href": "https://txst.com/sports/2010/8/4/LIC_0804100158.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Texas State — Digital color palette",
+        "href": "https://brand.txst.edu/visual-identity/colors.html"
       }
     ],
     "supportingSources": []

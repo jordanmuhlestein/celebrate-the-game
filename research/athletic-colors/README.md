@@ -108,3 +108,7 @@ Nine schools add twelve verified supporting swatches. Fresno State’s official 
 ## Batch 14
 
 Nine MAC schools add nine supporting swatches. Central Michigan and Ohio use athletics-specific digital colors. Buffalo football supports black as an alternate. The black details in the Ball State, Miami and Ohio marks are recorded as athletics identity support. Akron’s athletics designations still need a matching digital specification for blue and gold. Eastern Michigan’s documented gray uniform remains open pending a confirmed digital value for the uniform color.
+
+## Batch 15
+
+Ten regional schools have verified entries. James Madison’s athletics guide supplies the approved alternate application for black and gray. Its printed gold RGB differs from the guide’s explicit HTML value, which is used here. Southern Miss uses the athletics-specific gold and black values. Georgia Southern’s gold remains open pending a digital match to the secondary athletics specification. Troy’s published athletics color references use different silver Pantone designations, so its digital silver remains open.
