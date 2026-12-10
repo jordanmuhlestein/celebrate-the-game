@@ -157,3 +157,7 @@
 
 .visitLabel { margin: 0 0 .3rem; font-size: .75rem; font-weight: 800; }
 .aroundTown { border-top: 1px solid #ddd4bf; margin-top: .5rem; padding-top: clamp(1.25rem, 3vw, 2rem); }
+
+.visitLinks { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding-bottom: .85rem; border-bottom: 1px solid #ddd4bf; }
+.visitLinks a { color: #234448; font-size: .9rem; font-weight: 750; text-decoration: underline; text-underline-offset: 4px; }
+.visitLinks a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
