@@ -92,3 +92,7 @@ Eight Big Ten schools add ten supporting swatches. Indiana distinguishes traditi
 ## Batch 10
 
 Oregon State, Stanford, UCLA, USC, Washington and Washington State add six supporting swatches. UCLA uses the athletics guide’s Westwood Gold. Washington State uses the athletics manual’s Dark Steel Grey and keeps the separately named anthracite uniform color open pending a digital specification tied to it. USC uses the style guide’s published Cardinal HEX, which differs from its accompanying RGB. Cal remains open because the current campus blue and earlier athletics references differ, and the gray uniform announcement supplies no exact digital value.
+
+## Batch 11
+
+Eight schools add eleven supporting swatches. Utah State’s pewter is an official school color with documented uniform use. North Texas black is documented in 2026 football uniforms. Flying Worm lime is excluded from the ribbon because its confirmed competition example is a heritage uniform. Tulsa red and black are limited to approved mark details in this audit. SMU and UTSA use their athletics-specific digital values.
