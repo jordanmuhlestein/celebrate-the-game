@@ -7,6 +7,17 @@ const fixturePreview =
   process.env.VERCEL_ENV === "preview" ||
   (process.env.VERCEL === "1" && !vercelProduction);
 
+const bucketListAuthHost = "https://wkgyajmdxygnbfwxdgrz.supabase.co";
+const bucketListAuthPreview = fixturePreview &&
+  process.env.VERCEL_GIT_COMMIT_REF === "feature/experiences-bucket-list" &&
+  process.env.NEXT_PUBLIC_CTG_BUCKET_LIST_SYNC === "1" &&
+  process.env.NEXT_PUBLIC_CTG_BUCKET_LIST_SUPABASE_URL === bucketListAuthHost &&
+  /^sb_publishable_[A-Za-z0-9_-]+$/.test(process.env.NEXT_PUBLIC_CTG_BUCKET_LIST_SUPABASE_KEY ?? "");
+const allowedPreviewKeys = bucketListAuthPreview ? new Set([
+  "NEXT_PUBLIC_CTG_BUCKET_LIST_SUPABASE_URL",
+  "NEXT_PUBLIC_CTG_BUCKET_LIST_SUPABASE_KEY",
+]) : new Set<string>();
+
 if (fixturePreview && vercelProduction) {
   throw new Error("Fixture mode cannot be used for a Vercel Production build.");
 }
@@ -14,7 +25,7 @@ if (fixturePreview && vercelProduction) {
 if (
   fixturePreview &&
   Object.keys(process.env).some(
-    (key) => /SUPABASE|^(?:POSTGRES|DATABASE)_/i.test(key) && process.env[key],
+    (key) => /SUPABASE|^(?:POSTGRES|DATABASE)_/i.test(key) && process.env[key] && !allowedPreviewKeys.has(key),
   )
 ) {
   throw new Error("Fixture mode requires a build environment without database credentials.");
@@ -51,7 +62,10 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
-  env: { NEXT_PUBLIC_CTG_FIXTURE_MODE: fixturePreview ? "1" : "0" },
+  env: {
+    NEXT_PUBLIC_CTG_FIXTURE_MODE: fixturePreview ? "1" : "0",
+    NEXT_PUBLIC_CTG_BUCKET_LIST_AUTH_PREVIEW: bucketListAuthPreview ? "1" : "0",
+  },
   ...(fixturePreview && {
     turbopack: { resolveAlias: { "@/lib/supabase": fixtureModule, "@/lib/contributions/intake": contributorStub, "@/lib/pledge/development": pledgeStub, "@/lib/pledge/production-count": pledgeCountStub, "@/lib/pledge/production-write": pledgeWriteStub } },
     webpack(config) {
@@ -73,7 +87,7 @@ const nextConfig: NextConfig = {
                 "default-src 'self'",
                 "script-src 'self' 'unsafe-inline'",
                 "style-src 'self' 'unsafe-inline'",
-                "connect-src 'self'",
+                bucketListAuthPreview ? `connect-src 'self' ${bucketListAuthHost}` : "connect-src 'self'",
                 "form-action 'none'",
                 "img-src 'self' data:",
                 "frame-src 'none'",
