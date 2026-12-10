@@ -86,6 +86,47 @@
     ],
     "supportingSources": []
   },
+  "arkansas": {
+    "context": "Razorback school colors and baseball cream",
+    "note": "Cardinal and white are the Razorbacks’ school colors. Athletics licensing also identifies cream as a baseball-specific color.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Cardinal",
+        "hex": "#A41F35",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Cream",
+        "hex": "#FFFDED",
+        "classification": "sport-specific-identity"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Arkansas Athletics — Football season guide, school colors",
+        "href": "https://arkansasrazorbacks.com/pdf/mediaguide/football/2025/Razorback_Football.pdf#page=7"
+      },
+      {
+        "title": "Arkansas Athletics — Trademark licensing and athletic mark colors",
+        "href": "https://arkansasrazorbacks.com/licensing"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Arkansas Athletics — Trademark licensing and athletic mark colors",
+        "href": "https://arkansasrazorbacks.com/licensing"
+      }
+    ],
+    "supportingSources": []
+  },
   "baylor": {
     "context": "Baylor Athletics school colors and football uniform white",
     "note": "Green and gold have long been Baylor's signature colors. White has been part of the Bears' football uniform rotation since the 2019 Baylor United redesign.",
@@ -164,6 +205,93 @@
     ],
     "supportingSources": []
   },
+  "florida": {
+    "context": "Florida Athletics school colors and uniform colors",
+    "note": "Orange and blue are Florida’s school colors. White appears on the field, and Gators football debuted black uniforms in 2023 for its Saluting Those Who Serve game.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Orange",
+        "hex": "#FA4616",
+        "classification": "primary"
+      },
+      {
+        "name": "Blue",
+        "hex": "#0021A5",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "special-event"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Florida Athletics — Football quick facts and school colors",
+        "href": "https://floridagators.com/documents/download/2026/11/17/WEEK_12_UF_NOTES_-_VANDERBILT.pdf#page=3"
+      },
+      {
+        "title": "Florida Athletics — White football uniform announcement",
+        "href": "https://floridagators.com/news/2021/9/9/football-gators-to-wear-special-uniforms-in-honor-of-9-11-victims-first-responders"
+      },
+      {
+        "title": "Florida Athletics — Black military appreciation uniform",
+        "href": "https://floridagators.com/news/2023/8/15/football-gators-set-to-wear-black-uniforms-for-saluting-those-who-serve-game"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Florida — Core and neutral digital color values",
+        "href": "https://brandcenter.ufl.edu/colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "georgia": {
+    "context": "Georgia Athletics signature colors and white uniform neutral",
+    "note": "Red and black lead Georgia’s athletic identity. White is part of the core athletics palette and has been used on football uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Red",
+        "hex": "#BA0C2F",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#2C2A29",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Georgia Athletics — Brand identity manual, school colors and uniforms",
+        "href": "https://georgiadogs.com/documents/download/2026/3/16/GG_BrandManual_online26.pdf#page=13"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Georgia Athletics — 2026 brand identity manual, digital values",
+        "href": "https://georgiadogs.com/documents/download/2026/3/16/GG_BrandManual_online26.pdf#page=14"
+      }
+    ],
+    "supportingSources": []
+  },
   "kansas": {
     "context": "Kansas Athletics school colors and the Jayhawk mark",
     "note": "Crimson and Kansas Blue are KU's signature colors. Kansas Athletics also specifies yellow as an official team color, and the university identifies it as a supporting color for the Jayhawk mark.",
@@ -206,6 +334,52 @@
       }
     ]
   },
+  "kentucky": {
+    "context": "Kentucky Athletics school colors and alternate football uniforms",
+    "note": "Kentucky blue and white are the Wildcats’ primary colors. The athletics department also documents black and gray football jerseys and pants.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Kentucky Blue",
+        "hex": "#0033A0",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#2C2A29",
+        "classification": "alternate"
+      },
+      {
+        "name": "Cool Grey",
+        "hex": "#C8C9C7",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Kentucky Athletics — Primary and secondary athletics colors",
+        "href": "https://storage.googleapis.com/ukathletics-com/2016/02/60f5e237-56b4afd4e4b0df6d856076fa.pdf#page=13"
+      },
+      {
+        "title": "Kentucky Athletics — Football uniform combinations",
+        "href": "https://ukathletics.com/news/2015/01/12/55aef46be4b05936b846e860-131467895611065755/"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Kentucky Athletics — Brand identity guidelines, digital values",
+        "href": "https://ukathletics.com/documents/2016/2/5/56b4afd4e4b0df6d856076fa.pdf#page=14"
+      }
+    ],
+    "supportingSources": []
+  },
   "louisiana-tech": {
     "context": "Louisiana Tech school colors and the Lady Techsters' basketball blue",
     "note": "Tech Red and Tech Blue are the Bulldogs' school colors. The Lady Techsters have a blue of their own, worn on their Columbia blue basketball uniforms and specified in the athletics brand guide.",
@@ -243,6 +417,89 @@
       {
         "title": "Louisiana Tech Athletics — Championship Resources Brand Guideline, page 4",
         "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/latechsports.com/documents/2025/10/21/Brand_Guideline.pdf#page=4"
+      }
+    ],
+    "supportingSources": []
+  },
+  "mississippi-state": {
+    "context": "Mississippi State Athletics school colors and baseball road gray",
+    "note": "Maroon and white are the Bulldogs’ school colors. Baseball has a tradition of wearing gray on the road, and the athletics brand portal gives gray its own digital value.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Maroon",
+        "hex": "#5D1725",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Gray",
+        "hex": "#C1C6C8",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Mississippi State Athletics — Traditions and uniforms",
+        "href": "https://hailstate.com/sports/2025/6/3/traditions"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Mississippi State Athletics — Branding portal",
+        "href": "https://hailstate.com/sports/2024/1/25/BrandingPortal"
+      }
+    ],
+    "supportingSources": []
+  },
+  "missouri": {
+    "context": "Mizzou Athletics school colors and secondary competition colors",
+    "note": "Black and gold are Mizzou’s signature colors. Football wears white on the road, and anthracite has appeared in on-field equipment and uniform detailing.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Black",
+        "hex": "#2C2A29",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C69214",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Anthracite",
+        "hex": "#373A36",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Mizzou Athletics — Road white uniforms",
+        "href": "https://mutigers.com/news/2018/10/05/week-6-uniforms-at-south-carolina"
+      },
+      {
+        "title": "Mizzou Athletics — Anthracite uniform and equipment details",
+        "href": "https://mutigers.com/news/2015/11/12/at-mizzoufootball-to-continue-tradition-of-special-uniforms-at-arrowhead"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Mizzou Athletics — Color palette and digital values",
+        "href": "https://mutigers.com/documents/download/2016/8/4/Nike_Guidelines.pdf#page=8"
       }
     ],
     "supportingSources": []
@@ -416,6 +673,47 @@
     ],
     "supportingSources": []
   },
+  "texas-am": {
+    "context": "Texas A&M Athletics school colors and blackout jerseys",
+    "note": "Maroon and white are Texas A&M’s school colors. Football has worn black jerseys as an alternate at Kyle Field.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Aggie Maroon",
+        "hex": "#500000",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Texas A&M Athletics — Football media guide, school colors",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tamu.sidearmsports.com/documents/2025/7/24/2025_Texas_A_M_Football_Media_Guide.pdf#page=7"
+      },
+      {
+        "title": "Texas A&M Athletics — Operation Blackout jerseys",
+        "href": "https://12thman.com/news/2025/8/22/aggie-football-announces-operation-blackout-for-oct-4"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Texas A&M — Digital brand colors",
+        "href": "https://marcomm.tamu.edu/creative-platform/visual-style/brand-colors/"
+      }
+    ],
+    "supportingSources": []
+  },
   "utah": {
     "context": "Utah Athletics school colors and uniform accents",
     "note": "Red and white are the Utes' school colors. Black appears in the athletics identity and in competition, including the all-sports Utah Stripe and special football helmets.",
@@ -453,6 +751,43 @@
       {
         "title": "University of Utah — Core digital colors",
         "href": "https://brand.utah.edu/wp-content/uploads/sites/69/2023/10/toolkit-uu-color-guidelines-1023.pdf#page=5"
+      }
+    ],
+    "supportingSources": []
+  },
+  "vanderbilt": {
+    "context": "Vanderbilt Athletics signature colors and white uniforms",
+    "note": "Gold and black are Vanderbilt’s signature pair. White is specified in the athletics style guide and appears on football jerseys and pants.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Flat Gold",
+        "hex": "#CFAE70",
+        "classification": "primary"
+      },
+      {
+        "name": "Rich Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Vanderbilt Athletics — Football uniform combinations",
+        "href": "https://vucommodores.com/news/2012/07/11/unveiling-vanderbilts-new-football-uniforms-for-2012"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Vanderbilt Athletics — Athletics style guide, core colors",
+        "href": "https://cdn.vanderbilt.edu/vu-sub/wp-content/uploads/sites/276/2025/03/25155751/Vanderbilt-Athletics-Style-Guide_2025.pdf#page=5"
       }
     ],
     "supportingSources": []

@@ -46,3 +46,12 @@ Arizona State, Baylor, Oklahoma State and TCU add five documented supporting swa
 BYU Athletics confirms royal and navy football helmets, closing the pilot's primary-source gap. The Royal Blue swatch and its existing digital value are retained. Oregon Athletics identifies green and yellow as the school colors and documents white away football uniforms and white baseball jerseys. White joins the proposed Oregon ribbon as a uniform neutral.
 
 Army Athletics confirms black, gold and gray as school colors and names their print specifications. The founder-approved digital values still rely on a separate secondary source. An official digital specification remains open. [Army Athletics rebrand release](https://goarmywestpoint.com/documents/download/2015/4/13/rebrandonesheet.pdf#page=1)
+
+## Batch 4
+
+Eight SEC schools add eleven verified supporting swatches. The public notes distinguish Florida’s military appreciation black uniform, regular road neutrals, Kentucky’s and Texas A&M’s alternatives, Arkansas baseball’s cream, and Missouri’s uniform and equipment accents.
+
+- **Arkansas:** Athletics licensing restricts dark green to baseball and lists anthracite by Pantone. The page supplies no digital values for those two swatches. [Arkansas Athletics licensing](https://arkansasrazorbacks.com/licensing)
+- **Georgia:** The manual distinguishes metallic silver from the digital grey swatch. The historic silver britches remain part of the story pending a digital specification for the uniform silver. [Georgia Athletics brand manual](https://georgiadogs.com/documents/download/2026/3/16/GG_BrandManual_online26.pdf#page=14)
+- **Kentucky:** The guide supplies a separate metallic silver entry with conflicting RGB and HTML values. Hold the metallic entry pending clarification. [Kentucky Athletics brand guide](https://ukathletics.com/documents/2016/2/5/56b4afd4e4b0df6d856076fa.pdf#page=14)
+- **Vanderbilt:** The guide lists a second black and a dark gray. This batch uses the primary athletics black and the documented white uniform neutral. [Vanderbilt Athletics style guide](https://cdn.vanderbilt.edu/vu-sub/wp-content/uploads/sites/276/2025/03/25155751/Vanderbilt-Athletics-Style-Guide_2025.pdf#page=5)
