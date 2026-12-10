@@ -127,6 +127,47 @@
     ],
     "supportingSources": []
   },
+  "auburn": {
+    "context": "Auburn Athletics signature colors and road white",
+    "note": "Auburn’s signature pair is burnt orange and navy blue. White appears on the Tigers’ football road uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Auburn Orange",
+        "hex": "#E86100",
+        "classification": "primary"
+      },
+      {
+        "name": "Auburn Blue",
+        "hex": "#0B2341",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Auburn Athletics — Football game notes, school colors",
+        "href": "https://auburntigers.com/documents/2020/11/17//Tuesday_Auburn_notes_for_Tennessee.pdf#page=4"
+      },
+      {
+        "title": "Auburn Athletics — 2026 Iron Bowl road uniform gallery",
+        "href": "https://auburntigers.com/news/2026/11/28/photo-gallery-fb-auburn-at-alabama-26"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Auburn University — Official digital colors",
+        "href": "https://ocm.auburn.edu/brand-center/colors.php"
+      }
+    ],
+    "supportingSources": []
+  },
   "baylor": {
     "context": "Baylor Athletics school colors and football uniform white",
     "note": "Green and gold have long been Baylor's signature colors. White has been part of the Bears' football uniform rotation since the 2019 Baylor United redesign.",
@@ -587,6 +628,47 @@
     ],
     "supportingSources": []
   },
+  "ole-miss": {
+    "context": "Ole Miss Athletics school colors and road white",
+    "note": "Cardinal red and navy blue are the Rebels’ school colors. White is part of Ole Miss football’s jersey and pants rotation.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Cardinal Red",
+        "hex": "#CE1126",
+        "classification": "primary"
+      },
+      {
+        "name": "Navy Blue",
+        "hex": "#14213D",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Ole Miss Athletics — Basketball game notes, school colors",
+        "href": "https://olemisssports.com/documents/download/2026/11/4/02_CentralArkansas.pdf#page=2"
+      },
+      {
+        "title": "Ole Miss Athletics — Equipment and uniform combinations",
+        "href": "https://olemisssports.com/news/2013/12/12/Putting_The_Shine_On_Ole_Miss_Football"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Ole Miss Athletics — Softball game notes, digital swatches",
+        "href": "https://olemisssports.com/documents/download/2026/3/9/2026_Softball_Notes_-_Ole_Miss.pdf#page=2"
+      }
+    ],
+    "supportingSources": []
+  },
   "oregon": {
     "context": "Oregon Athletics school colors and road uniform white",
     "note": "Green and yellow are Oregon's school colors. White is a documented away football uniform color and also appears in other Ducks sports.",
@@ -632,6 +714,82 @@
     ],
     "supportingSources": []
   },
+  "penn-state": {
+    "context": "Penn State Athletics signature colors",
+    "note": "Nittany Navy and White Out are the two specified colors of Penn State’s athletics mark. Penn State teams also wear occasion-specific uniforms, including pink for Lady Lions basketball’s Pink Zone game.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Nittany Navy",
+        "hex": "#001E44",
+        "classification": "primary"
+      },
+      {
+        "name": "White Out",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [],
+    "useSources": [
+      {
+        "title": "Penn State — Athletics mark specifications",
+        "href": "https://brand.psu.edu/visual-identity-standards/other-university"
+      },
+      {
+        "title": "Penn State Athletics — Football’s signature blue and white",
+        "href": "https://gopsusports.com/news/2020/10/20/football-introduces-penn-state-united-campaign"
+      },
+      {
+        "title": "Penn State Athletics — Pink Zone uniforms",
+        "href": "https://gopsusports.com/news/2015/02/27/more-than-a-game-the-pink-zone-story"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Penn State — Athletics mark specifications",
+        "href": "https://brand.psu.edu/visual-identity-standards/other-university"
+      }
+    ],
+    "supportingSources": []
+  },
+  "south-carolina": {
+    "context": "Gamecocks signature colors and athletics mark white",
+    "note": "Garnet and black lead the Gamecocks’ athletics identity. The university’s licensing sheet also specifies white for Gamecock marks.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Garnet",
+        "hex": "#73000A",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "University of South Carolina — Gamecocks licensing specifications",
+        "href": "https://sc.edu/purchasing/solicitations/documents/USC-RFP-3490-CH-a4.pdf#page=79"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of South Carolina — Official core digital colors",
+        "href": "https://www.uscdmc.sc.edu/about/offices_and_divisions/communications/toolbox/colors/index.php"
+      }
+    ],
+    "supportingSources": []
+  },
   "tcu": {
     "context": "TCU Athletics school colors and black football alternate",
     "note": "Purple and white are the Horned Frogs' school colors. Black has appeared on alternate football uniforms alongside purple detailing and white numbers.",
@@ -669,6 +827,93 @@
       {
         "title": "TCU Brand Central — School colors and digital purple",
         "href": "https://brand.tcu.edu/university-color/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "tennessee": {
+    "context": "Tennessee school colors and alternate uniform colors",
+    "note": "Orange and white are Tennessee’s school colors. Football also wears Smokey Grey and black Dark Mode alternates. The Smokey swatch uses the university’s published digital value.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Tennessee Orange",
+        "hex": "#FF8200",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Smokey Gray",
+        "hex": "#4B4B4B",
+        "classification": "alternate"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Tennessee Athletics — History of orange and white",
+        "href": "https://utsports.com/documents/download/2025/8/5/History_Section_2025__WEB_.pdf#page=15"
+      },
+      {
+        "title": "Tennessee Athletics — Smokey Grey uniform",
+        "href": "https://utsports.com/news/2026/8/20/tennessee-neyland-legacy-smokey-grey-adidas-uniform-coming-oct-3"
+      },
+      {
+        "title": "Tennessee Athletics — Dark Mode black alternate",
+        "href": "https://utsports.com/news/2021/10/6/football-dark-mode-vols-in-black-nike-uniforms"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Tennessee — Digital values for orange, white and Smokey Gray",
+        "href": "https://brand.utk.edu/standards/colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "texas": {
+    "context": "Texas Athletics school colors and volleyball alternate black",
+    "note": "Burnt orange and white are the Longhorns’ school colors. Texas Athletics also documents black as an alternate worn by its volleyball team.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Burnt Orange",
+        "hex": "#BF5700",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Texas Athletics — Volleyball’s all-black alternate",
+        "href": "https://texaslonghorns.com/news/2011/11/23/112311aaa_427"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Texas Athletics — School colors and official digital burnt orange",
+        "href": "https://longhorns.texassports.com/styleguide/styleguide.htm"
       }
     ],
     "supportingSources": []
