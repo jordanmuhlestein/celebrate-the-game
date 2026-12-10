@@ -292,6 +292,43 @@
     ],
     "supportingSources": []
   },
+  "boston-college": {
+    "context": "Boston College Athletics signature colors and uniform white",
+    "note": "Maroon and Vegas Gold lead Boston College’s athletics identity. White appears in football jerseys and lettering.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Maroon",
+        "hex": "#8C2232",
+        "classification": "primary"
+      },
+      {
+        "name": "Vegas Gold",
+        "hex": "#DBCCA6",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Boston College Athletics — White football jerseys",
+        "href": "https://bceagles.com/documents/download/2024/7/16/wSAFS_23-24_Annual_Report_Official_FINAL_shared__1_.pdf#page=11"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Boston College Athletics — 2025 primary colors and uniform examples",
+        "href": "https://bceagles.com/documents/download/2025/10/16/BC_Athletics_External_Style_Guide_2025.pdf#page=3"
+      }
+    ],
+    "supportingSources": []
+  },
   "brigham-young": {
     "context": "BYU Athletics school colors and football helmet colors",
     "note": "Blue and white are BYU's school colors. BYU Football has used both navy and royal helmets. The blue swatches use BYU's published digital values.",
@@ -425,6 +462,52 @@
       {
         "title": "University of Florida — Core and neutral digital color values",
         "href": "https://brandcenter.ufl.edu/colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "florida-state": {
+    "context": "Florida State Athletics school colors and football uniform colors",
+    "note": "Garnet and gold are Florida State’s school colors. Football wears white on the road and has worn black alternates.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Garnet",
+        "hex": "#782F40",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#CEB888",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#101820",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Florida State Athletics — White road jerseys",
+        "href": "https://seminoles.com/news/2009/8/4/florida-state-football-to-stage?sidearmRedirect=true"
+      },
+      {
+        "title": "Florida State Athletics — Black alternate uniforms",
+        "href": "https://seminoles.com/news/2018/8/29/five-takeaways-from-willie-taggarts-virginia-tech-press-conference"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Florida State Athletics — 2025 brand book, primary digital colors",
+        "href": "https://seminoles.com/documents/download/2025/7/2/2025_FSU_Athletics_Brand_Book.pdf#page=24"
       }
     ],
     "supportingSources": []
@@ -591,6 +674,48 @@
       {
         "title": "Louisiana Tech Athletics — Championship Resources Brand Guideline, page 4",
         "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/latechsports.com/documents/2025/10/21/Brand_Guideline.pdf#page=4"
+      }
+    ],
+    "supportingSources": []
+  },
+  "louisville": {
+    "context": "Louisville Athletics signature colors and Birdhead details",
+    "note": "Cardinal Red and black lead Louisville’s colors. The primary Birdhead includes a yellow beak and white details or outlines in approved versions.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Cardinal Red",
+        "hex": "#C9001F",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      },
+      {
+        "name": "Beak Yellow",
+        "hex": "#FDB913",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Louisville Athletics — Primary Birdhead mark",
+        "href": "https://gocards.com/documents/download/2023/8/8/ATH2023_Brand_Guidelines_Update_072023.pdf#page=10"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Louisville Athletics — Athletics brand guidelines color palette",
+        "href": "https://gocards.com/documents/download/2023/8/8/ATH2023_Brand_Guidelines_Update_072023.pdf#page=5"
       }
     ],
     "supportingSources": []
@@ -765,6 +890,43 @@
     ],
     "supportingSources": []
   },
+  "north-carolina-state": {
+    "context": "NC State Athletics signature colors and black alternate",
+    "note": "Wolfpack Red and White form NC State’s signature pair. Black is an approved core athletics color and has been used as a football uniform base.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Wolfpack Red",
+        "hex": "#CC0000",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "NC State Athletics — Pack in Black uniforms",
+        "href": "https://gopack.com/news/2014/8/31/Pack_in_Black"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "NC State Athletics — 2026 digital color palette",
+        "href": "https://gopack.com/documents/download/2026/2/25/NC_State_BrandGuidelines_2.25.26.pdf#page=9"
+      }
+    ],
+    "supportingSources": []
+  },
   "oklahoma-state": {
     "context": "Oklahoma State Athletics uniform and competition apparel colors",
     "note": "Orange and black are the Cowboys' signature colors. Football's base uniform set also includes white jerseys and pants, which the team can mix with orange and black.",
@@ -923,6 +1085,48 @@
       {
         "title": "Penn State — Athletics mark specifications",
         "href": "https://brand.psu.edu/visual-identity-standards/other-university"
+      }
+    ],
+    "supportingSources": []
+  },
+  "pittsburgh": {
+    "context": "Pitt Athletics school colors and approved uniform bases",
+    "note": "Royal and gold lead the Panthers’ identity. White is an approved base for uniforms, and anthracite is permitted in limited use with prior athletics approval.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Pitt Royal",
+        "hex": "#003594",
+        "classification": "primary"
+      },
+      {
+        "name": "Pitt Gold",
+        "hex": "#FFB81C",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Anthracite",
+        "hex": "#373A36",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Pitt Athletics — Uniform approvals and base colors",
+        "href": "https://pittsburghpanthers.com/documents/download/2023/11/28/Pitt_Brand_Guide_-_Master_Brand_web.pdf#page=16"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Pitt Athletics — Current brand guide, color specifications",
+        "href": "https://pittsburghpanthers.com/documents/download/2023/11/28/Pitt_Brand_Guide_-_Master_Brand_web.pdf#page=3"
       }
     ],
     "supportingSources": []
@@ -1369,6 +1573,93 @@
       {
         "title": "Vanderbilt Athletics — Athletics style guide, core colors",
         "href": "https://cdn.vanderbilt.edu/vu-sub/wp-content/uploads/sites/276/2025/03/25155751/Vanderbilt-Athletics-Style-Guide_2025.pdf#page=5"
+      }
+    ],
+    "supportingSources": []
+  },
+  "virginia": {
+    "context": "Virginia Athletics school colors, Night Silver and uniform white",
+    "note": "Orange and blue are Virginia’s official athletic colors. The athletics licensing guide specifies gray with Nike’s Night Silver reference. Football also wears white uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Cavalier Orange",
+        "hex": "#F84C1E",
+        "classification": "primary"
+      },
+      {
+        "name": "Jefferson Blue",
+        "hex": "#232D4B",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Gray",
+        "hex": "#C8C9C7",
+        "classification": "identity-support"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Virginia Athletics — Official colors and traditions",
+        "href": "https://virginiasports.com/traditions"
+      },
+      {
+        "title": "Virginia Athletics — All-white road kit",
+        "href": "https://virginiasports.com/news/2016/08/27/virginia-unveils-redesign-of-football-uniforms"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Virginia Athletics — Licensing book with digital and Nike colors",
+        "href": "https://storage.googleapis.com/virginiasports-com-prod/2020/11/7197f9ab-uva-licensing-brand-book-final.pdf#page=34"
+      }
+    ],
+    "supportingSources": []
+  },
+  "wake-forest": {
+    "context": "Wake Forest school colors and football road white",
+    "note": "Old Gold and black are Wake Forest’s school colors. White appears in the Demon Deacons’ road football uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Old Gold",
+        "hex": "#9E7E38",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Wake Forest Athletics — Football uniform design",
+        "href": "https://godeacs.com/news/2015/5/5/wake_forest_history_inspires_new_football_uniform_design"
+      },
+      {
+        "title": "Wake Forest Athletics — White football uniform",
+        "href": "https://godeacs.com/documents/download/2024/3/26/2024_NFL_Packet.pdf#page=1"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Wake Forest — Primary digital colors",
+        "href": "https://brand.wfu.edu/our-brand-identity/color-patterns-papers/"
       }
     ],
     "supportingSources": []

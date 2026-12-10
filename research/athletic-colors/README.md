@@ -72,3 +72,11 @@ App State, Boise State, East Carolina, Navy, San Diego State, Tulane, UConn and 
 - **App State:** Athletics documents a gray alternate while the university guide lists multiple grey tones. The link between the jersey and a particular digital value remains open. [App State uniforms](https://appstatesports.com/news/2013/6/27/208532661) · [App State digital colors](https://uc.appstate.edu/brand-identity-guide/identity-guide/colors)
 - **Boise State:** Football’s gray jersey and reflective gray accents are documented. The available evidence leaves the specific reproduction colors for those materials unresolved. [Boise State alternate uniform](https://broncosports.com/news/2019/8/5/football-black-jerseys-v2-0)
 - **UConn:** The brand guide limits the light-blue specialty value to the Husky eyes. This batch records the documented red uniform accent and leaves the logo detail outside the proposed ribbon. [UConn athletics specialty colors](https://brand.uconn.edu/wp-content/uploads/sites/14/2019/11/UCONN-Color-Guidelines.pdf#page=1)
+
+## Batch 7
+
+Seven ACC schools add eleven supporting swatches. Pitt’s approved uniform anthracite uses the newer athletics guide’s digital value. Virginia’s athletics-specific Cavalier Orange takes precedence over the university’s Rotunda Orange for the gallery. Louisville’s yellow is limited to the beak on approved athletics marks.
+
+- **Boston College:** The athletics brand palette lists black and gray. This batch includes white, which has clear uniform evidence. [Boston College Athletics style guide](https://bceagles.com/documents/download/2025/10/16/BC_Athletics_External_Style_Guide_2025.pdf#page=3)
+- **Louisville:** The brand manual supplies a metallic silver digital value. Confirm a competition or specific approved mark application before adding it to the ribbon. [Louisville Athletics brand guidelines](https://gocards.com/documents/download/2023/8/8/ATH2023_Brand_Guidelines_Update_072023.pdf#page=5)
+- **Virginia:** The licensing guide also lists accent tones used in five-color marks. The proposed gallery uses the signature pair, the white uniform neutral, and the gray identified in Nike’s color standard. [Virginia Athletics licensing guide](https://storage.googleapis.com/virginiasports-com-prod/2020/11/7197f9ab-uva-licensing-brand-book-final.pdf#page=34)
