@@ -109,7 +109,7 @@ test("a beautiful accessible shared story directory lists every feature with zer
   assert.match(interactive, /results\.map/);
   assert.doesNotMatch(directory, /earlierSnapshots\.map/);
   assert.match(directory, /getFullRivalryArticle/);
-  assert.match(directory, /readableTextOn/);
+  assert.match(read("components/rivalries/RivalrySchoolPanels.tsx"), /readableTextOn/);
   assert.match(interactive, /href=\{\`\/rivalries\/\$\{entry\.id\}\`\}/);
   assert.match(directory, /href="\/schools"/);
   assert.match(css, /@media\(max-width:670px\)/);

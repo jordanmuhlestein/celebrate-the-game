@@ -59,7 +59,7 @@ test("all new stories include sourced historic notes and pair-specific research 
 });
 
 test("split rivalry banners display university names and preserve opponent profile navigation", () => {
-  const banner = cards.slice(cards.indexOf("role=\"group\""), cards.indexOf("className={styles.cardBody}"));
+  const banner = cards.slice(cards.indexOf("<RivalrySchoolPanels schools="), cards.indexOf("className={styles.cardBody}"));
   assert.match(banner, /card\.sourceSchoolName/);
   assert.match(banner, /opponent\.name/);
   assert.match(banner, /opponent\.slug/);

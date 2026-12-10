@@ -59,19 +59,22 @@ test("rival cards only render source-reviewed dossiers, with canonical opponent 
 });
 
 test("rivalry top color bars name both schools with contrast-safe text and a linked opponent", () => {
-  const start = rivalries.indexOf("role=\"group\"");
+  const start = rivalries.indexOf("<RivalrySchoolPanels schools=");
   const end = rivalries.indexOf('<div className={styles.cardBody}', start);
   const artwork = rivalries.slice(start, end);
   assert.ok(start >= 0 && end > start);
   assert.match(artwork, /card\.sourceSchoolName/);
   assert.match(artwork, /opponent\.name/);
   assert.doesNotMatch(artwork, /card\.sourceColorName|card\.opponentColorName|styles\.colorLabel|<small/);
-  assert.match(artwork, /readableTextOn\(/);
-  assert.match(artwork, /href=\{`\/schools\/\$\{opponent\.slug\}`\}/);
+  const panels = read("components/rivalries/RivalrySchoolPanels.tsx");
+  assert.match(panels, /role="group"/);
+  assert.match(panels, /readableTextOn\(/);
+  assert.match(panels, /href=\{school\.href\}/);
+  assert.match(artwork, /href: opponent\.externalUrl \?\? `\/schools\/\$\{opponent\.slug\}`/);
 });
 
 test("unverified rival color swatches fall back instead of being asserted as official", () => {
-  assert.match(page, /isReviewedColorSelection\(opponentPalette\)/);
+  assert.match(page, /isReviewedColorSelection\(palette\)/);
   assert.match(page, /isReviewedColorSelection\(profilePalette\)/);
 });
 
