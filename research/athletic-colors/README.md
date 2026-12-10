@@ -112,3 +112,7 @@ Nine MAC schools add nine supporting swatches. Central Michigan and Ohio use ath
 ## Batch 15
 
 Ten regional schools have verified entries. James Madison’s athletics guide supplies the approved alternate application for black and gray. Its printed gold RGB differs from the guide’s explicit HTML value, which is used here. Southern Miss uses the athletics-specific gold and black values. Georgia Southern’s gold remains open pending a digital match to the secondary athletics specification. Troy’s published athletics color references use different silver Pantone designations, so its digital silver remains open.
+
+## Batch 16
+
+Twelve schools add one verified supporting swatch each. The batch distinguishes Charlotte’s Niner Gold, supporting mark white, uniform white and documented black alternates. Houston Blue remains documented as a competition color with its exact digital specification open. FIU’s Vice uniforms and Liberty’s Athletic Gray remain open pending published digital matches for the competition colors.

@@ -643,6 +643,43 @@
     ],
     "supportingSources": []
   },
+  "charlotte": {
+    "context": "Charlotte Athletics colors and approved Niner Gold",
+    "note": "Charlotte Green and Quartz White lead the existing signature ribbon. Niner Gold is an official athletics color and appears in approved 49ers marks.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Charlotte Green",
+        "hex": "#005035",
+        "classification": "primary"
+      },
+      {
+        "name": "Quartz White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Niner Gold",
+        "hex": "#A49665",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Charlotte Athletics — Approved mark variations",
+        "href": "https://charlotte49ers.com/documents/download/2020/6/23/Niners_Style_Guide.pdf#page=9"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Charlotte Athletics — Three digital brand colors",
+        "href": "https://charlotte49ers.com/documents/download/2020/6/23/Niners_Style_Guide.pdf#page=15"
+      }
+    ],
+    "supportingSources": []
+  },
   "cincinnati": {
     "context": "Cincinnati Athletics school colors and football uniform white",
     "note": "Red and black are Cincinnati’s official school colors. White is an established football uniform color.",
@@ -809,6 +846,47 @@
     ],
     "supportingSources": []
   },
+  "delaware": {
+    "context": "Delaware Athletics school colors and football white",
+    "note": "Blue and gold are the Blue Hens’ school colors. White is documented in the football uniform tracker.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Delaware Blue",
+        "hex": "#00539F",
+        "classification": "primary"
+      },
+      {
+        "name": "Delaware Yellow-Gold",
+        "hex": "#FFD200",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Delaware Athletics — Team colors",
+        "href": "https://bluehens.com/documents/download/2025/10/29/2025_Delaware_Football_Notes_-_Liberty.pdf#page=4"
+      },
+      {
+        "title": "Delaware Athletics — Football uniform tracker",
+        "href": "https://bluehens.com/documents/download/2024/11/13/2024_FB_Game_Notes_Week12_Campbell.pdf#page=4"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Delaware — Official digital color values",
+        "href": "https://www.udel.edu/content/dam/udelImages/ocm/style-guide/brand-style-guide.pdf#page=26"
+      }
+    ],
+    "supportingSources": []
+  },
   "duke": {
     "context": "Duke Athletics school colors and black football alternate",
     "note": "Duke Athletics lists Royal Blue and white as its colors. Its football uniform rotation has also included black jerseys.",
@@ -942,6 +1020,80 @@
       {
         "title": "University of Florida — Core and neutral digital color values",
         "href": "https://brandcenter.ufl.edu/colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "florida-atlantic": {
+    "context": "Florida Atlantic Athletics school colors and Owl mark white",
+    "note": "Blue and red are Florida Atlantic’s school colors. White appears on the Owl mark and the FAU lettering.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "FAU Blue",
+        "hex": "#003366",
+        "classification": "primary"
+      },
+      {
+        "name": "FAU Red",
+        "hex": "#CC0000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "FAU Athletics — School colors and Owl mark",
+        "href": "https://fausports.com/documents/download/2019/6/14/63_FINAL.pdf#page=2"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Florida Atlantic — Digital visual standards",
+        "href": "https://www.fau.edu/administration/communications/branding/visual-standards/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "florida-international": {
+    "context": "FIU school colors and road football white",
+    "note": "Blue and gold are FIU’s signature colors. White is the base of the Panthers’ road football uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "FIU Blue",
+        "hex": "#081E3F",
+        "classification": "primary"
+      },
+      {
+        "name": "FIU Gold",
+        "hex": "#D1A644",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "FIU Athletics — Blue home and white away uniforms",
+        "href": "https://fiusports.com/news/2022/7/19/new-day-new-look-for-fiu-football.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "FIU — Official digital colors",
+        "href": "https://brand.fiu.edu/visual-styles/colors/"
       }
     ],
     "supportingSources": []
@@ -1232,6 +1384,47 @@
     ],
     "supportingSources": []
   },
+  "houston": {
+    "context": "Houston Athletics school colors and football alternate black",
+    "note": "Red and white lead Houston’s athletics colors. The Cougars have also worn black football alternates.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Houston Red",
+        "hex": "#C8102E",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Houston Athletics — Official athletics colors and marks",
+        "href": "https://uhcougars.com/sports/2018/6/12/licensing-logos-html"
+      },
+      {
+        "title": "Houston Athletics — Football black alternate",
+        "href": "https://uhcougars.com/news/2025/10/27/cougar-football-changes-game-theme"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Houston — Official digital color values",
+        "href": "https://www.uh.edu/brand/brand-identity/style-guide/"
+      }
+    ],
+    "supportingSources": []
+  },
   "illinois": {
     "context": "Illinois signature colors and football uniform white",
     "note": "Illini Orange and Illini Blue lead Illinois’ colors. White is part of the football jersey and pants rotation.",
@@ -1389,6 +1582,47 @@
     ],
     "supportingSources": []
   },
+  "jacksonville-state": {
+    "context": "Jacksonville State school colors and black football alternate",
+    "note": "Red and white are Jacksonville State’s school colors. Black appears in the Gamecocks’ football alternate rotation.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Red",
+        "hex": "#CA2026",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Jacksonville State Athletics — School colors",
+        "href": "https://jaxstatesports.com/documents/download/2026/12/3/11LATech.pdf#page=4"
+      },
+      {
+        "title": "Jacksonville State Athletics — Black football uniforms in competition",
+        "href": "https://jaxstatesports.com/news/2024/10/23/football-jax-state-remains-unbeaten-in-cusa-with-win-over-mtsu"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Jacksonville State — Published digital colors",
+        "href": "https://www.jsu.edu/marketingservices/styleguide/style_guide.pdf#page=17"
+      }
+    ],
+    "supportingSources": []
+  },
   "james-madison": {
     "context": "James Madison Athletics colors and approved alternate bases",
     "note": "Purple and gold lead the Dukes’ identity. White is a core uniform color, while black and gray are approved alternate bases under the athletics uniform policy.",
@@ -1478,6 +1712,43 @@
       }
     ]
   },
+  "kennesaw-state": {
+    "context": "Kennesaw State Athletics school colors and white mark applications",
+    "note": "Black and gold are the Owls’ signature colors. White appears in approved Owl athletics marks.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Black",
+        "hex": "#0B1315",
+        "classification": "primary"
+      },
+      {
+        "name": "KSU Gold",
+        "hex": "#FDBB30",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Kennesaw State Athletics — Owl marks and colorways",
+        "href": "https://campus.kennesaw.edu/offices-services/stratcomm/branding/docs/athletics-style-guide.pdf#page=4"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Kennesaw State Athletics — Varsity identity and color guide",
+        "href": "https://www.kennesaw.edu/stratcomm/branding/docs/athletics-style-guide.pdf#page=3"
+      }
+    ],
+    "supportingSources": []
+  },
   "kent-state": {
     "context": "Kent State signature colors and football uniform white",
     "note": "Navy blue and gold are Kent State’s school colors. White appears in the Golden Flashes’ football uniform combinations.",
@@ -1557,6 +1828,43 @@
       {
         "title": "Kentucky Athletics — Brand identity guidelines, digital values",
         "href": "https://ukathletics.com/documents/2016/2/5/56b4afd4e4b0df6d856076fa.pdf#page=14"
+      }
+    ],
+    "supportingSources": []
+  },
+  "liberty": {
+    "context": "Liberty Athletics signature colors and core white",
+    "note": "Liberty Red and Liberty Navy lead the Flames’ colors. White is explicitly identified as an official competition uniform color.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Liberty Red",
+        "hex": "#B72025",
+        "classification": "primary"
+      },
+      {
+        "name": "Liberty Navy",
+        "hex": "#0A254E",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Liberty Athletics — Uniform policy and school colors",
+        "href": "https://libertyflames.com/documents/download/2023/6/8/Athletics_Policy_Manual.docx#page=47"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Liberty University — Digital brand values",
+        "href": "https://www.liberty.edu/marketing/wp-content/uploads/sites/114/LUBrandGuide_2024_DigitalVersion.pdf"
       }
     ],
     "supportingSources": []
@@ -1802,6 +2110,47 @@
       {
         "title": "Maryland Athletics — Official digital color specifications",
         "href": "https://umterps.com/sports/2024/10/10/maryland-athletics-brand-guidelines"
+      }
+    ],
+    "supportingSources": []
+  },
+  "memphis": {
+    "context": "Memphis Athletics school colors and football white",
+    "note": "Blue and gray are the Tigers’ school colors. White appears on Memphis football jerseys and pants.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Memphis Blue",
+        "hex": "#00498F",
+        "classification": "primary"
+      },
+      {
+        "name": "Memphis Gray",
+        "hex": "#9C9EA1",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Memphis Athletics — Football quick facts",
+        "href": "https://gotigersgo.com/documents/download/2026/10/19/MEM_FB_Game_Notes_vs._East_Carolina.pdf#page=2"
+      },
+      {
+        "title": "Memphis Athletics — Uniform combinations",
+        "href": "https://gotigersgo.com/news/2013/7/19/Tigers_Debut_Uniforms_During_Football_by_Fuente"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Memphis — Digital brand colors",
+        "href": "https://www.memphis.edu/communications/brand/pdfs/uofm_brand-guidelines_v3_06.06.26.pdf#page=28"
       }
     ],
     "supportingSources": []
@@ -2078,6 +2427,47 @@
       {
         "title": "Mizzou Athletics — Color palette and digital values",
         "href": "https://mutigers.com/documents/download/2016/8/4/Nike_Guidelines.pdf#page=8"
+      }
+    ],
+    "supportingSources": []
+  },
+  "missouri-state": {
+    "context": "Missouri State Athletics school colors and football black",
+    "note": "Maroon and white are the Bears’ school colors. Black appears on Missouri State football jerseys.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Maroon",
+        "hex": "#5E0009",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Missouri State Athletics — School colors",
+        "href": "https://missouristatebears.com/documents/download/2026/11/11/Game_Notes_10_vs_NM_State.pdf#page=2"
+      },
+      {
+        "title": "Missouri State Athletics — Football game notes showing black competition jersey",
+        "href": "https://missouristatebears.com/documents/download/2026/9/1/Game_Notes_1.pdf#page=10"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Missouri State — Digital color reference",
+        "href": "https://brand.missouristate.edu/_Files/ColorReferenceGuide2026.pdf#page=1"
       }
     ],
     "supportingSources": []
@@ -3210,6 +3600,47 @@
     ],
     "supportingSources": []
   },
+  "temple": {
+    "context": "Temple Athletics school colors and alternate black",
+    "note": "Cherry and white are Temple’s school colors. Black appears among the Owls’ football helmet and apparel options.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Temple Cherry",
+        "hex": "#9E1B34",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Temple Athletics — School colors",
+        "href": "https://owlsports.com/documents/download/2026/9/14/Wk3_Game_Notes_at_Toledo.pdf#page=2"
+      },
+      {
+        "title": "Temple Athletics — Black football equipment options",
+        "href": "https://owlsports.com/news/2018/7/12/temple-football-unveils-new-uniforms"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Temple University — Logo and digital color values",
+        "href": "https://news.temple.edu/sites/news/files/images/logousagetempleuniv.pdf#page=2"
+      }
+    ],
+    "supportingSources": []
+  },
   "tennessee": {
     "context": "Tennessee school colors and alternate uniform colors",
     "note": "Orange and white are Tennessee’s school colors. Football also wears Smokey Grey and black Dark Mode alternates. The Smokey swatch uses the university’s published digital value.",
@@ -3611,6 +4042,47 @@
       {
         "title": "University of Connecticut — Primary and athletics specialty colors",
         "href": "https://brand.uconn.edu/wp-content/uploads/sites/14/2019/11/UCONN-Color-Guidelines.pdf#page=1"
+      }
+    ],
+    "supportingSources": []
+  },
+  "umass": {
+    "context": "UMass Athletics signature colors and secondary black",
+    "note": "Maroon and white are the traditional UMass uniform colors. UMass Athletics also lists black in its football quick facts.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "UMass Maroon",
+        "hex": "#881C1C",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "UMass Athletics — Traditional uniform colors",
+        "href": "https://umassathletics.com/news/2019/8/26/umass-football-unveils-2019-uniforms"
+      },
+      {
+        "title": "UMass Athletics — Football colors",
+        "href": "https://umassathletics.com/documents/download/2026/11/2/2026_FB_Game_Notes_Ball_State.pdf#page=3"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "UMass Amherst — Official digital colors",
+        "href": "https://www.umass.edu/university-relations/media/449/download#page=1"
       }
     ],
     "supportingSources": []
