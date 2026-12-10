@@ -96,3 +96,7 @@ Oregon State, Stanford, UCLA, USC, Washington and Washington State add six suppo
 ## Batch 11
 
 Eight schools add eleven supporting swatches. Utah State’s pewter is an official school color with documented uniform use. North Texas black is documented in 2026 football uniforms. Flying Worm lime is excluded from the ribbon because its confirmed competition example is a heritage uniform. Tulsa red and black are limited to approved mark details in this audit. SMU and UTSA use their athletics-specific digital values.
+
+## Batch 12
+
+Seven schools add eight supporting swatches. Duke uses the Royal Blue that its brand guide explicitly ties to athletics. Georgia Tech uses the current published Tech Navy. West Virginia’s regular uniform rotation supports white, and the licensing page supplies the digital values for gold and blue. Its pictured gray jersey remains open pending a matching digital specification. Virginia Tech’s historic cadet-inspired black uniform is kept out of the proposed ribbon under the throwback exclusion.

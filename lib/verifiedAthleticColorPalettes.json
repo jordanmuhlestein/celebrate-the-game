@@ -454,6 +454,47 @@
     ],
     "supportingSources": []
   },
+  "cincinnati": {
+    "context": "Cincinnati Athletics school colors and football uniform white",
+    "note": "Red and black are Cincinnati’s official school colors. White is an established football uniform color.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "UC Red",
+        "hex": "#E00122",
+        "classification": "primary"
+      },
+      {
+        "name": "UC Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Cincinnati Athletics — School colors in football game notes",
+        "href": "https://storage.googleapis.com/gobearcats-com-prod/2026/09/29/0onsGOS1N1gsiIS70Lld7x1Qj0USZO0Wado37Eoh.pdf#page=2"
+      },
+      {
+        "title": "Cincinnati Athletics — Football uniform options",
+        "href": "https://gobearcats.com/news/2025/07/03/cincinnati-footballs-uniform-unveil"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Cincinnati — Official digital colors",
+        "href": "https://www.uc.edu/about/marketing-communications/brand-guide/visual-identity/color.html"
+      }
+    ],
+    "supportingSources": []
+  },
   "clemson": {
     "context": "Clemson Athletics school colors and competition white",
     "note": "Clemson Orange and Regalia are the Tigers’ school colors. White is an established uniform color, including the men’s basketball team’s home whites.",
@@ -491,6 +532,47 @@
       {
         "title": "Clemson University — Digital orange and Regalia values",
         "href": "https://www.clemson.edu/brand/web/color.html"
+      }
+    ],
+    "supportingSources": []
+  },
+  "duke": {
+    "context": "Duke Athletics school colors and black football alternate",
+    "note": "Duke Athletics lists Royal Blue and white as its colors. Its football uniform rotation has also included black jerseys.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Duke Royal Blue",
+        "hex": "#00539B",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Duke Athletics — Quick facts, official team colors",
+        "href": "https://goduke.com/sports/2019/9/5/duke-athletics-quick-facts"
+      },
+      {
+        "title": "Duke Athletics — Black alternate jersey",
+        "href": "https://goduke.com/news/2014/7/14/209577060"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Duke — Royal Blue for athletics and apparel",
+        "href": "https://brand.duke.edu/colors/"
       }
     ],
     "supportingSources": []
@@ -674,6 +756,47 @@
     ],
     "supportingSources": []
   },
+  "georgia-institute-of-technology": {
+    "context": "Georgia Tech Athletics school colors and supporting navy",
+    "note": "White and gold define Georgia Tech’s signature identity. Navy supports the athletics palette and appears in approved versions of the Georgia Tech mark.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Georgia Tech Gold",
+        "hex": "#B39051",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Navy",
+        "hex": "#051E39",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Georgia Tech Athletics — White, gold and navy",
+        "href": "https://gtathl.com/about/"
+      },
+      {
+        "title": "Georgia Tech Athletics — Approved athletic marks",
+        "href": "https://storage.googleapis.com/ramblinwreck-com-prod/2026/06/Georgia-Tech-Athletics-Artsheet-2026.pdf#page=11"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Georgia Tech — Current published digital color values",
+        "href": "https://brand.gatech.edu/our-look/colors"
+      }
+    ],
+    "supportingSources": []
+  },
   "illinois": {
     "context": "Illinois signature colors and football uniform white",
     "note": "Illini Orange and Illini Blue lead Illinois’ colors. White is part of the football jersey and pants rotation.",
@@ -781,6 +904,52 @@
       {
         "title": "Iowa Athletics licensing — Tigerhawk mark colors and digital values",
         "href": "https://licensing.uiowa.edu/sites/licensing.uiowa.edu/files/2023-02/Visual-Brand-Standards-Iowa-Legacy-Version-2023.pdf#page=3"
+      }
+    ],
+    "supportingSources": []
+  },
+  "iowa-state": {
+    "context": "Iowa State Athletics signature colors and football alternate black",
+    "note": "Cardinal and gold lead Iowa State’s identity. Athletics also lists white for its logo, and football has worn black alternates.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Cardinal",
+        "hex": "#C8102E",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#F1BE48",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Iowa State Athletics — Student-athlete handbook, logo colors",
+        "href": "https://cyclones.com/documents/download/2025/8/19/2025-26_SA_Handbook-Final__8.15.25_.pdf#page=1"
+      },
+      {
+        "title": "Iowa State Athletics — Black football uniforms",
+        "href": "https://cyclones.com/news/2026/10/27/football-pack-the-jack-wearing-black"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Iowa State University — Cardinal and gold digital values",
+        "href": "https://marcom.iastate.edu/color-palette"
       }
     ],
     "supportingSources": []
@@ -1073,6 +1242,43 @@
       {
         "title": "Maryland Athletics — Official digital color specifications",
         "href": "https://umterps.com/sports/2024/10/10/maryland-athletics-brand-guidelines"
+      }
+    ],
+    "supportingSources": []
+  },
+  "miami": {
+    "context": "Miami Hurricanes colors and core white",
+    "note": "Orange and green lead the Hurricanes’ identity. Miami Athletics also identifies white as a school color, and white is part of the approved split-U mark.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Miami Orange",
+        "hex": "#F47321",
+        "classification": "primary"
+      },
+      {
+        "name": "Miami Green",
+        "hex": "#005030",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Miami Athletics — Official school colors and approved mark",
+        "href": "https://storage.googleapis.com/hurricanesports-com/2026/02/149e508c-2026mediaguidefinalversion.pdf#page=4"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Miami — Published digital orange and green",
+        "href": "https://ucomm.miami.edu/_assets/pdf/tools-and-resources/umiami-visual-identity-guide.pdf#page=18"
       }
     ],
     "supportingSources": []
@@ -2662,6 +2868,43 @@
     ],
     "supportingSources": []
   },
+  "virginia-tech": {
+    "context": "Virginia Tech signature colors and football uniform white",
+    "note": "Chicago Maroon and Burnt Orange are Virginia Tech’s school colors. White appears in multiple documented football uniform combinations.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Chicago Maroon",
+        "hex": "#861F41",
+        "classification": "primary"
+      },
+      {
+        "name": "Burnt Orange",
+        "hex": "#E5751F",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Virginia Tech Athletics — Game-by-game football uniform combinations",
+        "href": "https://stats.hokiesports.com/football/records/uniforms.html"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Virginia Tech — University colors and digital specifications",
+        "href": "https://brand.vt.edu/identity/color.html"
+      }
+    ],
+    "supportingSources": []
+  },
   "wake-forest": {
     "context": "Wake Forest school colors and football road white",
     "note": "Old Gold and black are Wake Forest’s school colors. White appears in the Demon Deacons’ road football uniforms.",
@@ -2773,6 +3016,43 @@
       {
         "title": "Washington State Athletics — Colors and textile specifications",
         "href": "https://static.wsucougars.com/old_site/pdf/genrel/wsu-brand-manual_single.pdf#page=14"
+      }
+    ],
+    "supportingSources": []
+  },
+  "west-virginia": {
+    "context": "West Virginia Athletics signature colors and uniform white",
+    "note": "Gold and blue are West Virginia’s signature colors. White is part of the Mountaineers’ regular football jersey and pants rotation.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Gold",
+        "hex": "#EAAA00",
+        "classification": "primary"
+      },
+      {
+        "name": "Blue",
+        "hex": "#002855",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "WVU Athletics — Football uniform rotation",
+        "href": "https://wvusports.com/news/2024/4/27/wvu-football-unveils-new-uniforms-for-2024-season"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "WVU Trademark Licensing — Athletics mark and digital color specifications",
+        "href": "https://trademarklicensing.wvu.edu/protected-indicia"
       }
     ],
     "supportingSources": []
