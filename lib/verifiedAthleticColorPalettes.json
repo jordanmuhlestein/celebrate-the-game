@@ -674,6 +674,117 @@
     ],
     "supportingSources": []
   },
+  "illinois": {
+    "context": "Illinois signature colors and football uniform white",
+    "note": "Illini Orange and Illini Blue lead Illinois’ colors. White is part of the football jersey and pants rotation.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Illini Orange",
+        "hex": "#FF5F05",
+        "classification": "primary"
+      },
+      {
+        "name": "Illini Blue",
+        "hex": "#13294B",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Illinois Athletics — Football uniform specifications",
+        "href": "https://fightingillini.com/news/2023/7/21/football-illinois-releases-new-uniforms-ahead-of-2023-season"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Illinois — Official digital colors",
+        "href": "https://brand.illinois.edu/visual-identity/color"
+      }
+    ],
+    "supportingSources": []
+  },
+  "indiana": {
+    "context": "Indiana Athletics traditional signature colors and competition white",
+    "note": "Crimson and cream are Indiana’s traditional colors. Athletics gives cream its own digital value and explains that teams have worn white in its place for decades.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Crimson",
+        "hex": "#990000",
+        "classification": "primary"
+      },
+      {
+        "name": "Cream",
+        "hex": "#EDEBEB",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Indiana Athletics — Cream, crimson and uniform white",
+        "href": "https://iuhoosiers.com/documents/download/2018/8/28/IUB_athletics_brandguide_TO_PRESS_8_2.pdf#page=46"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Indiana Athletics — Cream, crimson and uniform white",
+        "href": "https://iuhoosiers.com/documents/download/2018/8/28/IUB_athletics_brandguide_TO_PRESS_8_2.pdf#page=46"
+      }
+    ],
+    "supportingSources": []
+  },
+  "iowa": {
+    "context": "Iowa Hawkeyes standard athletics mark colors",
+    "note": "Gold and black are the Hawkeyes’ signature colors. Iowa’s athletics licensing guide also approves white Tigerhawk marks on dark backgrounds.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Hawkeye Gold",
+        "hex": "#FCD116",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Iowa Athletics licensing — Tigerhawk mark colors and digital values",
+        "href": "https://licensing.uiowa.edu/sites/licensing.uiowa.edu/files/2023-02/Visual-Brand-Standards-Iowa-Legacy-Version-2023.pdf#page=3"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Iowa Athletics licensing — Tigerhawk mark colors and digital values",
+        "href": "https://licensing.uiowa.edu/sites/licensing.uiowa.edu/files/2023-02/Visual-Brand-Standards-Iowa-Legacy-Version-2023.pdf#page=3"
+      }
+    ],
+    "supportingSources": []
+  },
   "kansas": {
     "context": "Kansas Athletics school colors and the Jayhawk mark",
     "note": "Crimson and Kansas Blue are KU's signature colors. Kansas Athletics also specifies yellow as an official team color, and the university identifies it as a supporting color for the Jayhawk mark.",
@@ -882,6 +993,48 @@
     ],
     "supportingSources": []
   },
+  "maryland": {
+    "context": "Maryland Athletics four official competition colors",
+    "note": "Red, gold, white and black are all official Maryland colors. Athletics traces all four to the state’s heraldry and documents them on Terrapins uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Red",
+        "hex": "#CE1126",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FCD116",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Maryland Athletics — Four school colors in competition",
+        "href": "https://umterps.com/sports/2018/6/7/school-colors"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Maryland Athletics — Official digital color specifications",
+        "href": "https://umterps.com/sports/2024/10/10/maryland-athletics-brand-guidelines"
+      }
+    ],
+    "supportingSources": []
+  },
   "michigan": {
     "context": "Michigan Athletics school colors and road white",
     "note": "Maize and blue are Michigan’s official athletics colors. White appears in the Wolverines’ road football uniform rotation.",
@@ -919,6 +1072,80 @@
       {
         "title": "University of Michigan — Maize and blue digital values",
         "href": "https://brand.umich.edu/wp-content/uploads/2025/02/250027-U-M-Style-Guide-February2025.pdf#page=20"
+      }
+    ],
+    "supportingSources": []
+  },
+  "michigan-state": {
+    "context": "Michigan State Athletics signature colors and Spartan mark silver",
+    "note": "Green and white are Michigan State’s signature athletic colors. Silver appears in outlines on approved Spartan helmet marks.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "MSU Athletics Green",
+        "hex": "#173F35",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Silver",
+        "hex": "#7C878E",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Michigan State Athletics — 2026 marks and color specifications",
+        "href": "https://msuspartans.com/documents/download/2026/6/5/26MSU_ATH_Brand_OnePage_June52026.pdf#page=1"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Michigan State Athletics — 2026 marks and color specifications",
+        "href": "https://msuspartans.com/documents/download/2026/6/5/26MSU_ATH_Brand_OnePage_June52026.pdf#page=1"
+      }
+    ],
+    "supportingSources": []
+  },
+  "minnesota": {
+    "context": "Minnesota signature colors and football road white",
+    "note": "Maroon and gold are the Gophers’ signature colors. Football includes white uniforms for road games.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Maroon",
+        "hex": "#7A0019",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFCC33",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Minnesota Athletics — Football uniform rotation",
+        "href": "https://gophersports.com/news/2024/6/7/football-gophers-unveil-new-uniforms-for-2024-season"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Minnesota — Official digital colors",
+        "href": "https://umarcomm.umn.edu/resources/colors-and-type"
       }
     ],
     "supportingSources": []
@@ -1043,6 +1270,52 @@
       {
         "title": "Navy Athletics — Approved logos and digital style sheet",
         "href": "https://navysports.com/sports/2022/12/21/logos-style-sheet"
+      }
+    ],
+    "supportingSources": []
+  },
+  "nebraska": {
+    "context": "Nebraska’s traditional colors and football uniform options",
+    "note": "Scarlet and cream are Nebraska’s official colors. White is a uniform accent, and black has appeared as the base of several football alternates.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Scarlet",
+        "hex": "#D00000",
+        "classification": "primary"
+      },
+      {
+        "name": "Cream",
+        "hex": "#F5F1E7",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Nebraska Athletics — Black alternate with traditional red and white accents",
+        "href": "https://huskers.com/news/2019/08/19/nebraska-and-adidas-announce-alternative-uniforms"
+      },
+      {
+        "title": "Nebraska Athletics — 2026 black alternate",
+        "href": "https://huskers.com/news/2026/08/15/huskers-unveil-2026-alternate-football-uniform"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Nebraska — Scarlet and cream digital values",
+        "href": "https://ucomm.unl.edu/brand/templates-assets/colors/"
       }
     ],
     "supportingSources": []
@@ -1422,6 +1695,47 @@
       {
         "title": "Pitt Athletics — Current brand guide, color specifications",
         "href": "https://pittsburghpanthers.com/documents/download/2023/11/28/Pitt_Brand_Guide_-_Master_Brand_web.pdf#page=3"
+      }
+    ],
+    "supportingSources": []
+  },
+  "rutgers": {
+    "context": "Rutgers Athletics signature colors and blackout uniform",
+    "note": "Scarlet leads the Scarlet Knights’ identity. White is an established mark and uniform color. Rutgers football also has black uniforms and helmets for its Blackout games.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Scarlet",
+        "hex": "#CC0033",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Rutgers Athletics — Visual identity, scarlet and white marks",
+        "href": "https://scarletknights.com/documents/download/2020/10/13/RUA_Visual_Identity_v2_0_1.pdf#page=38"
+      },
+      {
+        "title": "Rutgers Athletics — 2026 Blackout uniform",
+        "href": "https://scarletknights.com/news/2026/8/24/football-the-blackout-is-back-oct-3-vs-indiana"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Rutgers — Visual identity digital color values",
+        "href": "https://communications.rutgers.edu/sites/default/files/RU_IDguide_011922.pdf#page=22"
       }
     ],
     "supportingSources": []

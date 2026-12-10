@@ -84,3 +84,7 @@ Seven ACC schools add eleven supporting swatches. Pitt’s approved uniform anth
 ## Batch 8
 
 Seven inherited pilot palettes were independently checked against official sources. This batch retains the existing swatch names and digital values for Air Force, Alabama, Clemson, LSU, Michigan, Notre Dame and Ohio State. The approval sources distinguish mark-only accents, uniform neutrals, and alternates. Ohio State and Clemson document anthracite uniform use. A corresponding athletics digital specification remains open for each. Colorado’s varsity applicability question remains open.
+
+## Batch 9
+
+Eight Big Ten schools add ten supporting swatches. Indiana distinguishes traditional cream from white competition fabric. Maryland identifies all four swatches as official school colors and uses all four in competition. Iowa’s proposed athletics ribbon uses the published HEX from the Hawkeye licensing guide. Its gold RGB and HEX do not match, and the current campus guide gives a different digital gold. The published athletics HEX is used for the licensed mark context. Michigan State’s silver is confirmed in the approved Spartan helmet marks, while metallic alternate colors still need a material-to-digital match.
