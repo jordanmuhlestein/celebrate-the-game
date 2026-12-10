@@ -30,6 +30,7 @@ export default function SiteFooter() {
           <Link href="/pledge">The Pledge</Link>
           <Link href="/contribute">Contribute</Link>
           <Link href={feedbackUrl}>Feedback</Link>
+          <Link href="/privacy">Privacy Policy</Link>
         </nav>
       </div>
       <p className={styles.note}>Have an idea for the website or found a problem? Use Feedback. To share a tradition, memory, or factual correction, visit Contribute.</p>
