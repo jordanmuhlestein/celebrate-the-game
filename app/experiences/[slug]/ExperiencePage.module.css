@@ -34,3 +34,21 @@
 
 /* The approved school mark is optional and never replaces the Experience title. */
 .schoolCrumb{display:inline-flex;align-items:center;gap:8px;min-width:0}
+
+.founderQuote {
+  margin: 2rem 0;
+  padding: 1rem clamp(1rem, 4vw, 2rem);
+  border-inline-start: 4px solid #b4883e;
+  background: #fffdf8;
+}
+
+.founderQuote blockquote {
+  margin: 0;
+  font: italic clamp(1.2rem, 2.5vw, 1.6rem)/1.5 Georgia, serif;
+}
+
+.founderQuote figcaption {
+  margin-top: 0.65rem;
+  color: #365459;
+  font-size: 0.9rem;
+}
