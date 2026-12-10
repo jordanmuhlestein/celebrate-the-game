@@ -5,6 +5,7 @@ import Link from "next/link";
 import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
 
 import directory from "@/app/schools/SchoolsDirectory.module.css";
+import { schoolFallbackLabels } from "@/lib/schoolIdentity";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 type SchoolListing = {
@@ -14,12 +15,20 @@ type SchoolListing = {
   secondary: string;
 };
 
+function normalizeSchoolSearch(value: string) {
+  return value.normalize("NFKD").toLowerCase().replace(/\p{M}/gu, "")
+    .replace(/[^a-z0-9]+/g, " ").trim();
+}
+
 export default function SchoolDirectory({ schools, section, actions }: { schools: SchoolListing[]; section: "school-experiences-heading" | "school-off-campus"; actions?: ReactNode }) {
   const [term, setTerm] = useState("");
-  const query = term.trim().toLowerCase();
-  const visible = schools.filter(({ name, slug }) =>
-    name.toLowerCase().includes(query) || slug.replaceAll("-", " ").includes(query)
-  );
+  const query = normalizeSchoolSearch(term);
+  const visible = schools.filter(({ name, slug }) => {
+    const shorthand = schoolFallbackLabels[slug];
+    return normalizeSchoolSearch(name).includes(query)
+      || normalizeSchoolSearch(slug).includes(query)
+      || (shorthand !== undefined && normalizeSchoolSearch(shorthand).replaceAll(" ", "") === query.replaceAll(" ", ""));
+  });
 
   return (
     <>

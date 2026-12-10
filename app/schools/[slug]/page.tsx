@@ -211,6 +211,10 @@ export default async function SchoolPage({
         <SchoolColorsSection palette={profilePalette} storyTeaser={colorStory?.profileTeaser} />
         <section aria-labelledby="plan-your-visit" className={styles.visit}>
           <h2 id="plan-your-visit">Explore campus and beyond</h2>
+          <nav className={styles.visitLinks} aria-label="Explore campus and beyond">
+            <a href="#school-experiences-heading">Traditions on Campus <span aria-hidden="true">↓</span></a>
+            <a href="#school-off-campus">Around Town <span aria-hidden="true">↓</span></a>
+          </nav>
           <section aria-labelledby="school-experiences-heading">
             <p className={styles.visitLabel}>On Campus</p>
             <h3 id="school-experiences-heading" className={styles.visitHeading}>Traditions on Campus</h3>
