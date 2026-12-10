@@ -28,7 +28,7 @@ Digital values come from published HEX or exact published RGB. Standard white an
 | Utah | The athletics guide includes grey and gives exact RGB. Confirm a varsity uniform, equipment or mark application before adding the swatch. [Utah Athletics brand guide](https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utahutes.com/documents/2026/6/5/ATH_2024-25_Branding_Guide.pdf#page=13) |
 | Kansas | Athletics calls yellow an official team color while the university groups it with supporting mark colors. The batch keeps the signature blue and crimson pair and names yellow's official team status in the research note. Review the grouping if the primary ribbon is intended to include every officially designated team color. [Kansas Athletics equipment policy](https://kuathletics.com/sports/2024/5/17/policies-and-procedures-703a-equipment-athletic/) |
 
-The remaining school research is open. An empty additions field is a reflection of the current gallery, rather than a finding about uniforms, equipment, or marks.
+An empty published additions field reflects the baseline gallery. See the proposed JSON inventory for verified entries and the batch notes for open swatches.
 
 ## Batch 2
 
@@ -83,7 +83,7 @@ Seven ACC schools add eleven supporting swatches. Pitt’s approved uniform anth
 
 ## Batch 8
 
-Seven inherited pilot palettes were independently checked against official sources. This batch retains the existing swatch names and digital values for Air Force, Alabama, Clemson, LSU, Michigan, Notre Dame and Ohio State. The approval sources distinguish mark-only accents, uniform neutrals, and alternates. Ohio State and Clemson document anthracite uniform use. A corresponding athletics digital specification remains open for each. Colorado’s varsity applicability question remains open.
+Seven inherited pilot palettes were independently checked against official sources. This batch retains the existing swatch names and digital values for Air Force, Alabama, Clemson, LSU, Michigan, Notre Dame and Ohio State. The approval sources distinguish mark-only accents, uniform neutrals, and alternates. Ohio State and Clemson document anthracite uniform use. A corresponding athletics digital specification remains open for each. Colorado was revisited in Batch 18 using varsity uniform evidence.
 
 ## Batch 9
 
@@ -120,3 +120,17 @@ Twelve schools add one verified supporting swatch each. The batch distinguishes 
 ## Batch 17
 
 Ten schools receive verified entries. The proposed Marshall ribbon identifies black as an event color for the annual tribute to the 75. Northwestern’s Gothic alternate establishes black competition use, while its historical gold remains outside the proposed ribbon. Syracuse retains its practical orange and blue uniform pairing and identifies orange as the official color in the note. Troy’s silver remains documented without a verified digital equivalent.
+
+## Batch 18 and coverage closeout
+
+All 138 schools now have a review date. The proposed inventory contains 136 verified school palettes. Akron and Army retain their existing gallery data while the digital specification gaps below remain open. A verified school can still have individual candidate colors held for better evidence.
+
+| School | Last-round evidence and disposition |
+| --- | --- |
+| Akron | Athletics identifies blue PMS 282, gold PMS 4525, and white. The university guide supplies a digital match for blue PMS 282, but its gold specification does not establish the digital equivalent of athletics gold PMS 4525. Leave the existing palette in place. [Athletics color guide](https://gozips.com/documents/download/2022/5/9/AKRON_Athletics_StyleGuide_V1.pdf#page=5) · [University color palette](https://www.uakron.edu/im/resources/brand/Uakron2024BrandingGuidelines.pdf#page=20) |
+| Army | Athletics confirms black, gold and gray as school colors and white in the primary brand palette. The official release gives Pantone 467 C and Cool Gray 5 C, while the existing digital gold and gray remain explicitly attributed to the founder-approved secondary source. Leave that attribution and gallery intact. [Army West Point licensing specifications](https://goarmywestpoint.com/documents/download/2015/4/13/rebrandonesheet.pdf#page=1) · [Athletics primary palette](https://goarmywestpoint.com/news/2015/4/13/Army_West_Point_Athletics_Unveils_Brand_Identity) |
+| Cal | Cal Athletics specifies blue PMS 282 and gold PMS 123. The proposal uses the alumni guide’s corresponding digital values. The campus guide uses a newer blue for institutional use. Basketball gray remains outside the proposed ribbon while its digital value is unresolved. [Cal Athletics media information](https://calbears.com/sports/2013/8/14/209136161) · [Cal Alumni color palette](https://alumni.berkeley.edu/about-us/brand/color/) |
+| Colorado | The proposed varsity palette retains white and replaces the pilot’s two sport-club grays with an explanation that varsity silver and gray use is documented and the matching digital values remain open. The previous sources remain available from the pilot. [Colorado varsity uniform notes](https://cubuffs.com/documents/download/2015/11/24/cunotes.pdf#page=45) |
+| Eastern Michigan | Official green and white digital values are verified. The team wore gray in competition, and the available evidence does not identify the exact digital uniform gray. [Athletics uniform report](https://emueagles.com/news/2023/11/21/football-eagles-rush-for-226-yards-in-24-11-win-against-buffalo) |
+| Oklahoma | White is documented on road uniforms and approved athletics marks. Cream stays in the traditional color story. Current digital guidance reserves it for print. The anthracite Unity color remains open pending a competition-specific digital match. [Sooner traditions](https://soonersports.com/sports/2023/10/24/sooner-traditions) · [University digital colors](https://www.ou.edu/brand/creative-platform/design-system/colors) |
+| Texas Tech | The new athletics identity supplies Raider Red and Ghost White values. Athletics confirms the new marks were scheduled for 2026–27 uniforms. Football quick facts retain Scarlet PMS 485 C for the team context. The proposed swatch represents the updated digital mark identity. Classic White is still held pending an exact approved competition application. [Updated digital athletics colors](https://texastech.com/sports/2026/5/4/texas-tech-athletics-identity) · [Uniform transition announcement](https://texastech.com/news/2025/10/7/general-tech-athletics-introduces-modernized-double-t-additional-marks) |
