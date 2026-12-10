@@ -23,7 +23,7 @@ Digital values come from published HEX or exact published RGB. Standard white an
 | Colorado | The pilot's two gray values come from a sport-club guide. Varsity applicability needs its own evidence. Keep the existing entry pending the pilot review. |
 | Army | The existing founder-approved gray and gold reference remains attributed as secondary. A varsity-specific official digital standard would resolve the evidence gap. |
 | Houston | Athletics documents Houston Blue as a commemorative competition uniform. Hold the swatch pending an official digital value. [Houston Athletics uniform announcement](https://uhcougars.com/news/2024/11/1/general-houston-blue-announced-as-cougars-celebrate-connection-to-city) |
-| Fresno State | Fresno State confirms the Green V is worn by varsity athletes. Hold the swatch pending a defensible public digital specification. [Fresno State official logo guidance](https://marcomm.fresnostate.edu/official-logo.html) |
+| Fresno State | Resolved in Batch 13. Fresno State publishes the Green V digital value and documents its use by varsity athletes. [Fresno State official logo guidance](https://marcomm.fresnostate.edu/official-logo.html) |
 | North Carolina | Athletics names metallic silver in its 2015 refresh. Verify a published digital representation before adding it. [UNC Athletics brand refresh](https://goheels.com/news/2015/4/21/210037812) |
 | Utah | The athletics guide includes grey and gives exact RGB. Confirm a varsity uniform, equipment or mark application before adding the swatch. [Utah Athletics brand guide](https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utahutes.com/documents/2026/6/5/ATH_2024-25_Branding_Guide.pdf#page=13) |
 | Kansas | Athletics calls yellow an official team color while the university groups it with supporting mark colors. The batch keeps the signature blue and crimson pair and names yellow's official team status in the research note. Review the grouping if the primary ribbon is intended to include every officially designated team color. [Kansas Athletics equipment policy](https://kuathletics.com/sports/2024/5/17/policies-and-procedures-703a-equipment-athletic/) |
@@ -100,3 +100,7 @@ Eight schools add eleven supporting swatches. Utah State’s pewter is an offici
 ## Batch 12
 
 Seven schools add eight supporting swatches. Duke uses the Royal Blue that its brand guide explicitly ties to athletics. Georgia Tech uses the current published Tech Navy. West Virginia’s regular uniform rotation supports white, and the licensing page supplies the digital values for gold and blue. Its pictured gray jersey remains open pending a matching digital specification. Virginia Tech’s historic cadet-inspired black uniform is kept out of the proposed ribbon under the throwback exclusion.
+
+## Batch 13
+
+Nine schools add twelve verified supporting swatches. Fresno State’s official guide resolves the Green V hold with a published competition-mark HEX. Nevada uses the Mountain West’s athletics-specific digital Blue and Silver. Hawaiʻi documents silver pants, while the available conference guide supplies digital values for its green and white only. The New Mexico football program’s 1970s turquoise replica stays outside the proposed gallery under the throwback exclusion.

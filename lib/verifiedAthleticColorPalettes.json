@@ -536,6 +536,48 @@
     ],
     "supportingSources": []
   },
+  "colorado-state": {
+    "context": "Colorado State signature colors and football uniform options",
+    "note": "Green and gold lead the Rams’ colors. Football uses white jerseys and pants, and Aggie Orange appears in the annual Ag Day alternate.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Colorado State Green",
+        "hex": "#1E4D2B",
+        "classification": "primary"
+      },
+      {
+        "name": "Colorado State Gold",
+        "hex": "#C8C372",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Aggie Orange",
+        "hex": "#D9782D",
+        "classification": "special-event"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Colorado State Athletics — White garments and Ag Day uniform",
+        "href": "https://csurams.com/news/2016/8/17/New_Under_Armour_jerseys_unveiled"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Colorado State — Published digital color values",
+        "href": "https://brand.colostate.edu/color/"
+      }
+    ],
+    "supportingSources": []
+  },
   "duke": {
     "context": "Duke Athletics school colors and black football alternate",
     "note": "Duke Athletics lists Royal Blue and white as its colors. Its football uniform rotation has also included black jerseys.",
@@ -719,6 +761,52 @@
     ],
     "supportingSources": []
   },
+  "fresno-state": {
+    "context": "Fresno State Athletics colors, competition white and the Green V",
+    "note": "Red and blue are Fresno State’s school colors. Football wears white, and the Green V on varsity gear represents the San Joaquin Valley.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Cardinal Red",
+        "hex": "#C41230",
+        "classification": "primary"
+      },
+      {
+        "name": "Fresno State Blue",
+        "hex": "#13284C",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Green V",
+        "hex": "#007935",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Fresno State Athletics — Football quick facts",
+        "href": "https://gobulldogs.com/documents/download/2026/8/17/1._2026_Intro.pdf#page=2"
+      },
+      {
+        "title": "Fresno State Athletics — White football jerseys",
+        "href": "https://gobulldogs.com/news/2025/11/12/football-new-fresno-state-football-uniforms-put-the-ag-in-swag"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Fresno State — Digital colors and verified Green V specification",
+        "href": "https://marcomm.fresnostate.edu/color.html"
+      }
+    ],
+    "supportingSources": []
+  },
   "georgia": {
     "context": "Georgia Athletics signature colors and white uniform neutral",
     "note": "Red and black lead Georgia’s athletic identity. White is part of the core athletics palette and has been used on football uniforms.",
@@ -793,6 +881,43 @@
       {
         "title": "Georgia Tech — Current published digital color values",
         "href": "https://brand.gatech.edu/our-look/colors"
+      }
+    ],
+    "supportingSources": []
+  },
+  "hawaii": {
+    "context": "Hawaiʻi Athletics mark colors and football black",
+    "note": "Green and white lead the current conference athletics color specification for Hawaiʻi. Black is also part of the approved H mark and has been worn as a football uniform base.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Green",
+        "hex": "#154734",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Hawaiʻi Athletics — Black and white uniforms",
+        "href": "https://hawaiiathletics.com/news/2011/7/21/FB_0721111253.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Mountain West — Hawaiʻi athletics mark and digital colors",
+        "href": "https://s3.amazonaws.com/sidearm.sites/mountainwest.sidearmsports.com/documents/2026/6/29/MW_Brand_Guidelines.pdf#page=29"
       }
     ],
     "supportingSources": []
@@ -1568,6 +1693,126 @@
     ],
     "supportingSources": []
   },
+  "nevada---las-vegas": {
+    "context": "UNLV Athletics school colors and football uniform options",
+    "note": "Scarlet and gray are UNLV’s school colors. Rebels football has worn white and black uniform combinations.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Scarlet",
+        "hex": "#B10202",
+        "classification": "primary"
+      },
+      {
+        "name": "Gray",
+        "hex": "#666666",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "UNLV Athletics — Football uniform combinations",
+        "href": "https://unlvrebels.com/news/2015/4/29/Welcome_To_Las_Vegas_And_UNLV_s_New_Football_Uniforms_"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "UNLV — Official school colors and digital values",
+        "href": "https://www.unlv.edu/brand/colors"
+      }
+    ],
+    "supportingSources": []
+  },
+  "nevada-reno": {
+    "context": "Nevada Athletics school colors and white football uniforms",
+    "note": "Nevada Blue and Nevada Silver are the Wolf Pack’s signature colors. White appears on football jerseys and pants.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Nevada Blue",
+        "hex": "#041E42",
+        "classification": "primary"
+      },
+      {
+        "name": "Nevada Silver",
+        "hex": "#8A8D8F",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Nevada Athletics — Football uniforms",
+        "href": "https://nevadawolfpack.com/news/2017/4/29/Nevada_football_reveals_new_jerseys.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Mountain West — Nevada athletics colors",
+        "href": "https://s3.amazonaws.com/sidearm.sites/mountainwest.sidearmsports.com/documents/2026/6/29/MW_Brand_Guidelines.pdf#page=30"
+      }
+    ],
+    "supportingSources": []
+  },
+  "new-mexico-state": {
+    "context": "New Mexico State school colors and baseball black",
+    "note": "Crimson and white are the Aggies’ colors. Black appears in the baseball uniform rotation.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Aggie Crimson",
+        "hex": "#8C0B42",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "NM State Athletics — Crimson and white traditions",
+        "href": "https://nmstatesports.com/sports/2015/7/30/GEN_2014010125.aspx"
+      },
+      {
+        "title": "NM State Athletics — Black baseball jerseys",
+        "href": "https://nmstatesports.com/news/2025/2/13/baseball-aggies-commence-2025-season-with-four-game-homestand-versus-st-thomas.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "New Mexico State — Digital school colors",
+        "href": "https://brand.nmsu.edu/color/"
+      }
+    ],
+    "supportingSources": []
+  },
   "north-carolina": {
     "context": "Carolina Athletics school colors and supporting uniform colors",
     "note": "Carolina Blue and white are the Tar Heels' signature colors. The athletics palette includes navy as a supporting color, and black has appeared as a football uniform alternate.",
@@ -1647,6 +1892,47 @@
       {
         "title": "NC State Athletics — 2026 digital color palette",
         "href": "https://gopack.com/documents/download/2026/2/25/NC_State_BrandGuidelines_2.25.26.pdf#page=9"
+      }
+    ],
+    "supportingSources": []
+  },
+  "north-dakota-state": {
+    "context": "North Dakota State school colors and football white",
+    "note": "Green and yellow are the Bison’s school colors. White appears in the football uniform rotation, including the Gold Standard jersey and pants.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "NDSU Green",
+        "hex": "#00583D",
+        "classification": "primary"
+      },
+      {
+        "name": "NDSU Yellow",
+        "hex": "#FFC425",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "North Dakota State Athletics — School colors",
+        "href": "https://gobison.com/documents/download/2025/3/3/NDSU_BSB_Notes_030325_R4.pdf#page=2"
+      },
+      {
+        "title": "North Dakota State Athletics — Gold Standard white uniform",
+        "href": "https://gobison.com/news/2025/9/9/football-bison-make-home-debut-vs-southeast-missouri-saturday-in-trees-bowl"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "North Dakota State — Published school colors",
+        "href": "https://www.ndsu.edu/sites/default/files/documents/Brand-Guidelines.pdf#page=22"
       }
     ],
     "supportingSources": []
@@ -2099,6 +2385,43 @@
       {
         "title": "San Diego State Athletics — Approved marks and color specifications",
         "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2021/10/19/Athletic_SDSU_Styleguide_2021_10_18_21_v4_1_.pdf#page=21"
+      }
+    ],
+    "supportingSources": []
+  },
+  "san-jose-state-": {
+    "context": "San José State Athletics colors and supporting white",
+    "note": "Blue and gold lead the Spartans’ colors. Athletics also identifies white as a school color, and white is part of the approved athletic identity.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Blue",
+        "hex": "#0055A2",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#E5A823",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "San José State Athletics — Team colors in competition notes",
+        "href": "https://sjsuspartans.com/documents/2023/5/9/series-14_mw_champs_game_notes.pdf#page=1"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "San José State — Digital blue and gold",
+        "href": "https://www.sjsu.edu/communications/brand/visual-style/color/web.php"
       }
     ],
     "supportingSources": []
@@ -2744,6 +3067,43 @@
       {
         "title": "Utah State Athletics — Digital colors and designations",
         "href": "https://webdev.usu.edu/licensing/pdf/athletics_vip.pdf#page=7"
+      }
+    ],
+    "supportingSources": []
+  },
+  "utep": {
+    "context": "UTEP Athletics school colors and official white",
+    "note": "Orange and blue lead the Miners’ athletics marks. UTEP Athletics also identifies white as an official school color, and white is part of approved mark treatments.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "UTEP Orange",
+        "hex": "#FF8200",
+        "classification": "primary"
+      },
+      {
+        "name": "UTEP Blue",
+        "hex": "#041E42",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "UTEP Athletics — Official orange, white and blue",
+        "href": "https://utepminers.com/sports/2017/6/7/trads-history-traditions-schoolcolors-html.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Mountain West — UTEP athletics digital colors",
+        "href": "https://s3.amazonaws.com/sidearm.sites/mountainwest.sidearmsports.com/documents/2026/6/29/MW_Brand_Guidelines.pdf#page=37"
       }
     ],
     "supportingSources": []
