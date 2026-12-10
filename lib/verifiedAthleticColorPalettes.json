@@ -1,0 +1,213 @@
+{
+  "arizona": {
+    "context": "Arizona Wildcats school colors and football uniform white",
+    "note": "Cardinal and navy are Arizona's school colors. White is a regular football uniform color, including combinations with white helmets, jerseys and pants.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Cardinal",
+        "hex": "#AB0520",
+        "classification": "primary"
+      },
+      {
+        "name": "Navy",
+        "hex": "#0C234B",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Arizona Athletics — Student-Athlete Handbook, school colors",
+        "href": "https://arizonawildcats.com/documents/download/2022/8/26/ICA_Student_Athlete_Handbook.pdf#page=8"
+      },
+      {
+        "title": "Arizona Athletics — 2026 football game notes, uniform combinations",
+        "href": "https://arizonawildcats.com/documents/download/2026/11/9/Game_10_Notes_vs_Utah.pdf#page=6"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Arizona — Brand colors",
+        "href": "https://marcom.arizona.edu/brand-guidelines/colors"
+      }
+    ],
+    "supportingSources": []
+  },
+  "kansas": {
+    "context": "Kansas Athletics school colors and the Jayhawk mark",
+    "note": "Crimson and Kansas Blue are KU's signature colors. Kansas Athletics also specifies yellow as an official team color, and the university identifies it as a supporting color for the Jayhawk mark.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Kansas Blue",
+        "hex": "#0051BA",
+        "classification": "primary"
+      },
+      {
+        "name": "Crimson",
+        "hex": "#E8000D",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Jayhawk Yellow",
+        "hex": "#FFC82D",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Kansas Athletics — Athletic equipment policy, team colors",
+        "href": "https://kuathletics.com/sports/2024/5/17/policies-and-procedures-703a-equipment-athletic/"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Kansas — Primary and supporting colors",
+        "href": "https://brand.ku.edu/guidelines/design/color"
+      }
+    ],
+    "supportingSources": [
+      {
+        "title": "University of Kansas — Official Jayhawk mark",
+        "href": "https://brand.ku.edu/guidelines/design/official-marks"
+      }
+    ]
+  },
+  "louisiana-tech": {
+    "context": "Louisiana Tech school colors and the Lady Techsters' basketball blue",
+    "note": "Tech Red and Tech Blue are the Bulldogs' school colors. The Lady Techsters have a blue of their own, worn on their Columbia blue basketball uniforms and specified in the athletics brand guide.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Tech Red",
+        "hex": "#CB333B",
+        "classification": "primary"
+      },
+      {
+        "name": "Tech Blue",
+        "hex": "#003087",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Lady Techster Blue",
+        "hex": "#69B3E7",
+        "classification": "sport-specific-identity"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Louisiana Tech Athletics — 2026 football quick facts",
+        "href": "https://latechsports.com/documents/download/2026/10/27/2026_Football_Game_Notes_South_Alabama.pdf#page=2"
+      },
+      {
+        "title": "Louisiana Tech Athletics — Columbia blue basketball uniforms",
+        "href": "https://latechsports.com/news/2017/10/19/_LATechWBB_Brings_Back_the_Sleeves_on_Columbia_Blue_Unis"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Louisiana Tech Athletics — Championship Resources Brand Guideline, page 4",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/latechsports.com/documents/2025/10/21/Brand_Guideline.pdf#page=4"
+      }
+    ],
+    "supportingSources": []
+  },
+  "north-carolina": {
+    "context": "Carolina Athletics school colors and supporting uniform colors",
+    "note": "Carolina Blue and white are the Tar Heels' signature colors. The athletics palette includes navy as a supporting color, and black has appeared as a football uniform alternate.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Carolina Blue",
+        "hex": "#4B9CD3",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Athletics Navy",
+        "hex": "#13294B",
+        "classification": "identity-support"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "UNC Athletics — Carolina Blue. Refreshed.",
+        "href": "https://goheels.com/news/2015/4/21/210037812"
+      },
+      {
+        "title": "UNC Athletics — Football uniform palette",
+        "href": "https://goheels.com/news/2015/4/23/210042007?path=football"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Innovate Carolina — Digital values for Carolina Blue and Athletics Navy",
+        "href": "https://innovate.unc.edu/app/uploads/2024/04/Brand-guide-2024.pdf#page=12"
+      }
+    ],
+    "supportingSources": []
+  },
+  "utah": {
+    "context": "Utah Athletics school colors and uniform accents",
+    "note": "Red and white are the Utes' school colors. Black appears in the athletics identity and in competition, including the all-sports Utah Stripe and special football helmets.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Utah Red",
+        "hex": "#BE0000",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Utah Athletics — Brand Guidelines, color palette and Utah Stripe",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utahutes.com/documents/2026/6/5/ATH_2024-25_Branding_Guide.pdf#page=13"
+      },
+      {
+        "title": "Utah Athletics — Blackout helmet announcement",
+        "href": "https://utahutes.com/news/2016/9/23/football-utes-unveil-designer-helmets-at-usc-blackout-game"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Utah — Core digital colors",
+        "href": "https://brand.utah.edu/wp-content/uploads/sites/69/2023/10/toolkit-uu-color-guidelines-1023.pdf#page=5"
+      }
+    ],
+    "supportingSources": []
+  }
+}
