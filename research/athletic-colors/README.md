@@ -80,3 +80,7 @@ Seven ACC schools add eleven supporting swatches. Pitt’s approved uniform anth
 - **Boston College:** The athletics brand palette lists black and gray. This batch includes white, which has clear uniform evidence. [Boston College Athletics style guide](https://bceagles.com/documents/download/2025/10/16/BC_Athletics_External_Style_Guide_2025.pdf#page=3)
 - **Louisville:** The brand manual supplies a metallic silver digital value. Confirm a competition or specific approved mark application before adding it to the ribbon. [Louisville Athletics brand guidelines](https://gocards.com/documents/download/2023/8/8/ATH2023_Brand_Guidelines_Update_072023.pdf#page=5)
 - **Virginia:** The licensing guide also lists accent tones used in five-color marks. The proposed gallery uses the signature pair, the white uniform neutral, and the gray identified in Nike’s color standard. [Virginia Athletics licensing guide](https://storage.googleapis.com/virginiasports-com-prod/2020/11/7197f9ab-uva-licensing-brand-book-final.pdf#page=34)
+
+## Batch 8
+
+Seven inherited pilot palettes were independently checked against official sources. This batch retains the existing swatch names and digital values for Air Force, Alabama, Clemson, LSU, Michigan, Notre Dame and Ohio State. The approval sources distinguish mark-only accents, uniform neutrals, and alternates. Ohio State and Clemson document anthracite uniform use. A corresponding athletics digital specification remains open for each. Colorado’s varsity applicability question remains open.

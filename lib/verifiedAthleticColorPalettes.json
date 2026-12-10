@@ -1,4 +1,88 @@
 {
+  "air-force": {
+    "context": "Air Force Athletics primary colors and approved mark colors",
+    "note": "Academy Blue and White are the Falcons’ primary athletic colors. Silver supports the Air Force identity, and Academy Dark Blue is used in the approved Falcon mark.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Academy Blue",
+        "hex": "#003594",
+        "classification": "primary"
+      },
+      {
+        "name": "Academy White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Academy Silver",
+        "hex": "#B2B4B2",
+        "classification": "identity-support"
+      },
+      {
+        "name": "Academy Dark Blue",
+        "hex": "#002554",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Air Force Athletics — Approved Falcon mark and variants",
+        "href": "https://goairforcefalcons.com/documents/download/2024/3/21/AF_Athletics_Style_Guide.pdf#page=10"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Air Force Athletics — Style guide, athletics palette",
+        "href": "https://goairforcefalcons.com/documents/download/2024/3/21/AF_Athletics_Style_Guide.pdf#page=4"
+      }
+    ],
+    "supportingSources": []
+  },
+  "alabama": {
+    "context": "Alabama Athletics school colors and licensed mark colors",
+    "note": "Crimson and white are the Tide’s signature colors. The athletics licensing sheet also specifies gray and black for approved marks.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Crimson",
+        "hex": "#B30838",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Gray",
+        "hex": "#CFD4D8",
+        "classification": "identity-support"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Alabama Athletics — Licensed marks and official RGB values",
+        "href": "https://rolltide.com/documents/download/2018/6/28/alabama-logos.pdf#page=1"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Alabama Athletics — Licensed marks and official RGB values",
+        "href": "https://rolltide.com/documents/download/2018/6/28/alabama-logos.pdf#page=1"
+      }
+    ],
+    "supportingSources": []
+  },
   "appalachian-state": {
     "context": "App State school colors and football white",
     "note": "Black and gold are App State’s school colors. White is a traditional jersey and pants color for the Mountaineers.",
@@ -370,6 +454,47 @@
     ],
     "supportingSources": []
   },
+  "clemson": {
+    "context": "Clemson Athletics school colors and competition white",
+    "note": "Clemson Orange and Regalia are the Tigers’ school colors. White is an established uniform color, including the men’s basketball team’s home whites.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Clemson Orange",
+        "hex": "#F56600",
+        "classification": "primary"
+      },
+      {
+        "name": "Regalia Purple",
+        "hex": "#522D80",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Clemson Athletics — Football spring guide, school colors",
+        "href": "https://clemsontigers.com/2026springguide"
+      },
+      {
+        "title": "Clemson Athletics — Basketball record by uniform color",
+        "href": "https://clemsontigers.com/wp-content/uploads/2025/02/Clemson-Game-Notes-0210.pdf#page=10"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Clemson University — Digital orange and Regalia values",
+        "href": "https://www.clemson.edu/brand/web/color.html"
+      }
+    ],
+    "supportingSources": []
+  },
   "east-carolina": {
     "context": "East Carolina Athletics school colors and football uniform colors",
     "note": "Purple and gold are the Pirates’ official colors. White is part of the football uniform rotation, and black was introduced as an alternate. The gold swatch follows the athletics guide’s apparel and equipment specification.",
@@ -720,6 +845,84 @@
     ],
     "supportingSources": []
   },
+  "lsu": {
+    "context": "LSU Athletics school colors and home football white",
+    "note": "Purple and gold are LSU’s official team colors. White jerseys have an established place in the Tigers’ football tradition at home.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "LSU Purple",
+        "hex": "#461D7C",
+        "classification": "primary"
+      },
+      {
+        "name": "LSU Gold",
+        "hex": "#FDD023",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "LSU Athletics — Traditional white jerseys",
+        "href": "https://lsusports.net/news/2007/12/18/1354158"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "LSU Athletics — Official team colors and digital values",
+        "href": "https://lsusports.net/media"
+      }
+    ],
+    "supportingSources": []
+  },
+  "michigan": {
+    "context": "Michigan Athletics school colors and road white",
+    "note": "Maize and blue are Michigan’s official athletics colors. White appears in the Wolverines’ road football uniform rotation.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Michigan Maize",
+        "hex": "#FFCB05",
+        "classification": "primary"
+      },
+      {
+        "name": "Michigan Blue",
+        "hex": "#00274C",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Michigan Athletics — Athletic department school colors",
+        "href": "https://mgoblue.com/sports/2017/6/16/michigan-athletics"
+      },
+      {
+        "title": "Michigan Athletics — All-white road jerseys",
+        "href": "https://mgoblue.com/news/2015/8/27/harbaugh_q_amp_a_season_opener_at_utah_all_white_jerseys"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Michigan — Maize and blue digital values",
+        "href": "https://brand.umich.edu/wp-content/uploads/2025/02/250027-U-M-Style-Guide-February2025.pdf#page=20"
+      }
+    ],
+    "supportingSources": []
+  },
   "mississippi-state": {
     "context": "Mississippi State Athletics school colors and baseball road gray",
     "note": "Maroon and white are the Bulldogs’ school colors. Baseball has a tradition of wearing gray on the road, and the athletics brand portal gives gray its own digital value.",
@@ -923,6 +1126,98 @@
       {
         "title": "NC State Athletics — 2026 digital color palette",
         "href": "https://gopack.com/documents/download/2026/2/25/NC_State_BrandGuidelines_2.25.26.pdf#page=9"
+      }
+    ],
+    "supportingSources": []
+  },
+  "notre-dame": {
+    "context": "Notre Dame Athletics signature colors, uniform white and Irish Green",
+    "note": "Blue and Dome Gold are Notre Dame’s signature athletic colors. White appears on road football jerseys, while Irish Green appears in the shamrock mark and on selected competition uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Notre Dame Blue",
+        "hex": "#0C2340",
+        "classification": "primary"
+      },
+      {
+        "name": "Standard Dome Gold",
+        "hex": "#C99700",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Irish Green",
+        "hex": "#00843D",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Notre Dame Athletics — Football jersey colors in competition",
+        "href": "https://fightingirish.com/news/2011/09/05/dressed-to-thrill"
+      },
+      {
+        "title": "Notre Dame Athletics — Official athletics and spirit marks",
+        "href": "https://onmessage.nd.edu/athletics-branding/logos/"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Notre Dame Athletics — Color specifications",
+        "href": "https://onmessage.nd.edu/athletics-branding/colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "ohio-state": {
+    "context": "Ohio State Athletics signature colors and approved uniform options",
+    "note": "Scarlet and gray are Ohio State’s signature colors. The athletics uniform guidelines permit white and provide for black uniforms with special approval.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Scarlet",
+        "hex": "#BA0C2F",
+        "classification": "primary"
+      },
+      {
+        "name": "Gray",
+        "hex": "#A7B1B7",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Ohio State Athletics — Team uniform and apparel color rules",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ohiostatebuckeyes.com/documents/2023/7/26/Uniform-Apparel-Guidelines.pdf#page=5"
+      },
+      {
+        "title": "Ohio State Athletics — Black Tunnel Vision uniform",
+        "href": "https://ohiostatebuckeyes.com/news/2026/5/11/football-tunnel-vision-buckeyes-return-iconic-buckeye-stripe-shines-in-silver"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Ohio State — Primary digital colors",
+        "href": "https://bux.osu.edu/color/primary-colors/"
       }
     ],
     "supportingSources": []
