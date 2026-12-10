@@ -98,7 +98,7 @@ export const COLOR_FEATURE_PILOTS: Record<string, ColorFeaturePilot> = {
   },
   "michigan": {
     headline: "Two ribbons, a century of school pride.",
-    introduction: "In 1867, Michigan students chose maize and azure blue, though nobody settled on precisely which shades those words meant. Over time, a beloved song, old ribbons and the winged helmet made the pairing unmistakable. Maize and blue are still what Wolverines wear into competition. White appears on road uniforms, but you'll never confuse a Michigan athletic palette with a rainbow of university website colors.",
+    introduction: "In 1867, Michigan students chose maize and azure blue, though nobody settled on precisely which shades those words meant. Over time, a beloved song, old ribbons and the winged helmet made the pairing unmistakable. Maize and blue are still what Wolverines wear into competition. White appears on road uniforms, but maize and blue remain the colors that turn a game into a gathering of Wolverines.",
     context: "Michigan Athletics signature school colors and white away uniforms",
     primary: [["Michigan Maize", "#FFCB05"], ["Michigan Blue", "#00274C"]],
     additional: [["White", "#FFFFFF"]],
