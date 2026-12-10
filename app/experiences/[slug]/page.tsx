@@ -1,3 +1,5 @@
+import SurpriseExperience from "@/components/experiences/SurpriseExperience";
+import { getExperiences } from "@/lib/experiences/catalog";
 import { featuredPhoto } from "@/lib/experiences/featuredPhoto";
 import BucketListButton from "@/components/bucket-list/BucketListButton";
 import { canWatchFromAfar } from "@/components/bucket-list/watchable";
@@ -14,10 +16,12 @@ import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 export default async function ExperiencePage({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ from?: string | string[] }>;
 }) {
-  const { slug } = await params;
+  const [{ slug }, { from }] = await Promise.all([params, searchParams]);
   const { data: experience } = await supabase
     .from("experiences")
     .select(`*, schools (SchoolID, SchoolName, SchoolSlug, PrimaryColor, SecondaryColor, SchoolColors)`)
@@ -26,6 +30,9 @@ export default async function ExperiencePage({
 
   if (!experience) return <main className={styles.page}><p>Experience not found.</p></main>;
 
+  const surpriseSlugs = from === "surprise"
+    ? [...new Set((await getExperiences()).filter((story) => story.schoolSlug && story.school).map(({ slug }) => slug))]
+    : [];
   const school = experience.schools;
   const theme = getSchoolCardTheme(school?.SchoolSlug ?? "", {
     PrimaryColor: school?.PrimaryColor,
@@ -103,6 +110,7 @@ export default async function ExperiencePage({
           <a href="#visit">Plan your visit</a>
           <BucketListButton item={{ href: `/experiences/${slug}`, title: experience.experience_name, category: "Experiences", watchable: canWatchFromAfar(slug) }} />
           <Link href="/bucket-list">My bucket list</Link>
+          {surpriseSlugs.length > 0 && <SurpriseExperience slugs={surpriseSlugs} current={slug} />}
         </nav>
 
         <section className={styles.quickFacts} aria-label="Experience essentials">

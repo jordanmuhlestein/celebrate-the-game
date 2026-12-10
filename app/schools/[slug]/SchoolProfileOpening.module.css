@@ -149,8 +149,11 @@
 @media(max-width:700px){.profileHeadingRow{flex-direction:column;align-items:flex-start}}
 
 .visit { min-width: 0; display: grid; gap: 1.25rem; padding: clamp(1.25rem, 4vw, 2.5rem); border: 1px solid #ddd4bf; border-radius: 14px; background: #f4f0e6; color: #19343c; }
-.visit > h2 { font: clamp(2rem, 4vw, 3rem)/1.12 Georgia, serif; }
+.visit > h2 { font: 1.15rem/1.3 Georgia, serif; }
 
-.visitHeading { margin-bottom: .65rem; font: 1.45rem/1.2 Georgia, serif; }
+.visitHeading { margin-bottom: .65rem; font: clamp(1.9rem, 3.7vw, 2.65rem)/1.15 Georgia, serif; }
 
 .visitHeading[id] { scroll-margin-block-start: 1rem; }
+
+.visitLabel { margin: 0 0 .3rem; font-size: .75rem; font-weight: 800; }
+.aroundTown { border-top: 1px solid #ddd4bf; margin-top: .5rem; padding-top: clamp(1.25rem, 3vw, 2rem); }

@@ -119,3 +119,14 @@ test("editor-selected repository photo wins and missing selection falls back", (
   assert.equal(featuredPhoto(photos, "missing"), photos[0]);
   assert.equal(featuredPhoto([]), undefined);
 });
+
+test("surprise stories skip previously shown entries and avoid immediately repeating the active story", () => {
+  const { chooseSurprise } = loadTypeScript("lib/experiences/surprise.ts");
+  assert.deepEqual(chooseSurprise(["a", "b", "c"], ["a", "b"], "b"), {
+    slug: "c", seen: ["a", "b", "c"],
+  });
+  assert.deepEqual(chooseSurprise(["a", "b"], ["a", "b"], "b"), {
+    slug: "a", seen: ["b", "a"],
+  });
+  assert.equal(chooseSurprise(["a"], ["a"], "a"), undefined);
+});

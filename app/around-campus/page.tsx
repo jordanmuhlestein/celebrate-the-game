@@ -1,4 +1,4 @@
-import SchoolFilter from "./SchoolFilter";
+import SchoolDirectory from "@/components/experiences/SchoolDirectory";
 import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
 import { campusPlaces } from "@/lib/around-campus";
 import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
@@ -31,7 +31,7 @@ export default function AroundCampusPage() {
         </div>
       </header>
       <div className={styles.content}>
-        <SchoolFilter schools={schools} />
+        <SchoolDirectory schools={schools} section="school-off-campus" />
       </div>
     </main>
   );
