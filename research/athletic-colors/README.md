@@ -107,7 +107,7 @@ Nine schools add twelve verified supporting swatches. Fresno State’s official 
 
 ## Batch 14
 
-Nine MAC schools add nine supporting swatches. Central Michigan and Ohio use athletics-specific digital colors. Buffalo football supports black as an alternate. The black details in the Ball State, Miami and Ohio marks are recorded as athletics identity support. Akron’s athletics designations still need a matching digital specification for blue and gold. Eastern Michigan’s documented gray uniform remains open pending a confirmed digital value for the uniform color.
+Nine MAC schools add nine supporting swatches. Central Michigan and Ohio use athletics-specific digital colors. Buffalo football supports black as an alternate. The black details in the Ball State, Miami and Ohio marks are recorded as athletics identity support. Akron’s approved digital treatment is recorded in the closeout below. Eastern Michigan’s documented gray uniform remains open pending a confirmed digital value for the uniform color.
 
 ## Batch 15
 
@@ -123,11 +123,11 @@ Ten schools receive verified entries. The proposed Marshall ribbon identifies bl
 
 ## Batch 18 and coverage closeout
 
-All 138 schools now have a review date. The proposed inventory contains 136 verified school palettes. Akron and Army retain their existing gallery data while the digital specification gaps below remain open. A verified school can still have individual candidate colors held for better evidence.
+All 138 schools now have a review date. The inventory contains 136 verified school palettes and Akron’s founder-approved gold display approximation. Army retains its existing gallery data while the digital specification gap below remains open. A verified school can still have individual candidate colors held for better evidence.
 
 | School | Last-round evidence and disposition |
 | --- | --- |
-| Akron | Athletics identifies blue PMS 282, gold PMS 4525, and white. The university guide supplies a digital match for blue PMS 282, but its gold specification does not establish the digital equivalent of athletics gold PMS 4525. Leave the existing palette in place. [Athletics color guide](https://gozips.com/documents/download/2022/5/9/AKRON_Athletics_StyleGuide_V1.pdf#page=5) · [University color palette](https://www.uakron.edu/im/resources/brand/Uakron2024BrandingGuidelines.pdf#page=20) |
+| Akron | Athletics identifies blue PMS 282, gold PMS 4525, and white. Akron publishes blue `#041E42`. The founder approved using Colorado’s published `#CFB87C` for Pantone 4525 C as a display approximation for Akron’s gold. [Athletics color guide](https://gozips.com/documents/download/2022/5/9/AKRON_Athletics_StyleGuide_V1.pdf#page=5) · [University color palette](https://www.uakron.edu/im/resources/brand/Uakron2024BrandingGuidelines.pdf#page=20) · [Colorado digital reference](https://www.cu.edu/node/38335) |
 | Army | Athletics confirms black, gold and gray as school colors and white in the primary brand palette. The official release gives Pantone 467 C and Cool Gray 5 C, while the existing digital gold and gray remain explicitly attributed to the founder-approved secondary source. Leave that attribution and gallery intact. [Army West Point licensing specifications](https://goarmywestpoint.com/documents/download/2015/4/13/rebrandonesheet.pdf#page=1) · [Athletics primary palette](https://goarmywestpoint.com/news/2015/4/13/Army_West_Point_Athletics_Unveils_Brand_Identity) |
 | Cal | Cal Athletics specifies blue PMS 282 and gold PMS 123. The proposal uses the alumni guide’s corresponding digital values. The campus guide uses a newer blue for institutional use. Basketball gray remains outside the proposed ribbon while its digital value is unresolved. [Cal Athletics media information](https://calbears.com/sports/2013/8/14/209136161) · [Cal Alumni color palette](https://alumni.berkeley.edu/about-us/brand/color/) |
 | Colorado | The varsity NIL guide gives CU Silver the explicit HEX `#A2A4A3`, which matches the campus guide for Pantone 422 C. The NIL guide’s RGB conflicts with its HEX, so the matching published HEX is used. Football records document silver equipment and a distinct dark-steel-gray alternate. The dark-gray swatch stays on hold pending a matching athletics digital specification. [Colorado Athletics NIL guide](https://cubuffs.com/documents/download/2022/1/28/CU_NIL_Brand_Guidelines.pdf#page=1) · [Football uniform announcement](https://cubuffs.com/news/2015/5/1/210064094) |

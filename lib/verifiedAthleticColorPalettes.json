@@ -41,6 +41,47 @@
     ],
     "supportingSources": []
   },
+  "akron": {
+    "context": "Akron Athletics signature colors and supporting white",
+    "note": "Akron Athletics identifies blue and gold as its school colors and includes white in the athletics palette. Akron’s university guide publishes the digital blue. The gold swatch is a display approximation based on the University of Colorado’s published digital value for Pantone 4525 C, the coated reference in the same Pantone color family cited by Akron Athletics.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Akron Blue",
+        "hex": "#041E42",
+        "classification": "primary"
+      },
+      {
+        "name": "Akron Gold",
+        "hex": "#CFB87C",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Akron Athletics — Official athletics colors",
+        "href": "https://gozips.com/documents/download/2022/5/9/AKRON_Athletics_StyleGuide_V1.pdf#page=5"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Akron — Digital value for Pantone 282 blue",
+        "href": "https://www.uakron.edu/im/resources/brand/Uakron2024BrandingGuidelines.pdf#page=20"
+      },
+      {
+        "title": "University of Colorado — Digital reference for Pantone 4525 C gold",
+        "href": "https://www.cu.edu/node/38335"
+      }
+    ],
+    "supportingSources": []
+  },
   "alabama": {
     "context": "Alabama Athletics school colors and licensed mark colors",
     "note": "Crimson and white are the Tide’s signature colors. The athletics licensing sheet also specifies gray and black for approved marks.",
