@@ -324,3 +324,23 @@
   .ribbonLabel { font-size: 0.68rem; }
   .supportingLabels .ribbonLabel { flex-basis: 115px; }
 }
+
+/* Supporting palettes may contain 10+ colors: scroll both the uninterrupted
+   ribbon and its matching labels together instead of shrinking labels. */
+.scrollableRibbonGroup {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-color: #b4bcb8 transparent;
+  scrollbar-width: thin;
+}
+.scrollableRibbonGroup .supportingLabels {
+  flex-wrap: nowrap;
+  gap: 0;
+}
+.scrollableRibbonGroup .supportingLabels .ribbonLabel {
+  flex: 1 1 0%;
+  text-align: center;
+  padding: 0 4px;
+}
