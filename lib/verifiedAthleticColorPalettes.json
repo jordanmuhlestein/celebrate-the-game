@@ -846,8 +846,8 @@
     "supportingSources": []
   },
   "colorado": {
-    "context": "Colorado varsity athletics signature colors and uniform white",
-    "note": "Black and gold lead Colorado’s varsity athletics identity. White appears in Buffaloes football uniforms and helmets. Colorado’s varsity notes also document silver and gray equipment, while the exact digital values for those shades remain open.",
+    "context": "Colorado varsity athletics signature colors, silver and uniform white",
+    "note": "Black and gold lead Colorado’s varsity athletics identity. White appears in Buffaloes football uniforms and helmets. Colorado Athletics lists CU Silver as an official brand color and documents silver helmets and pants. The swatch uses the athletics guide’s published HEX for CU Silver.",
     "checkedOn": "2026-12-10",
     "primary": [
       {
@@ -866,12 +866,21 @@
         "name": "White",
         "hex": "#FFFFFF",
         "classification": "uniform-neutral"
+      },
+      {
+        "name": "CU Silver",
+        "hex": "#A2A4A3",
+        "classification": "identity-support"
       }
     ],
     "useSources": [
       {
         "title": "Colorado Athletics — Football uniform and helmet combinations",
         "href": "https://cubuffs.com/documents/download/2015/11/24/cunotes.pdf#page=45"
+      },
+      {
+        "title": "Colorado Athletics — Silver pants in football uniform records",
+        "href": "https://static.cubuffs.com/custompages/football/2022/afa/cunotes.pdf#page=46"
       }
     ],
     "digitalSources": [
