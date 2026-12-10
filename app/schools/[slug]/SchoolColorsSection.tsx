@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ColorSelection } from "@/lib/schoolColorPresentation";
 import { getColorFeaturePilot, type PilotSwatch } from "@/lib/colorFeaturePilots";
+import verifiedAthleticColorPalettes from "@/lib/verifiedAthleticColorPalettes.json";
 import styles from "./SchoolColorsSection.module.css";
 
 interface SchoolColorsSectionProps {
@@ -88,10 +89,13 @@ export default function SchoolColorsSection({
   storyTeaser,
 }: SchoolColorsSectionProps) {
   const pilot = getColorFeaturePilot(schoolSlug);
+  const athletic = Object.hasOwn(verifiedAthleticColorPalettes, schoolSlug)
+    ? verifiedAthleticColorPalettes[schoolSlug as keyof typeof verifiedAthleticColorPalettes]
+    : undefined;
   // The source-reviewed registry contains the signature *pair* for all
   // schools. It is not evidence that arbitrary brand accent colors appear
   // in competition; do not automatically promote institutional extras.
-  const signatureColors: readonly PilotSwatch[] = pilot?.primary ?? [
+  const signatureColors: readonly PilotSwatch[] = athletic?.primary.map(({ name, hex }) => [name, hex]) ?? pilot?.primary ?? [
     ...(palette.first.hex ? [[palette.first.name, palette.first.hex] as const] : []),
     ...(palette.second.hex ? [[palette.second.name, palette.second.hex] as const] : []),
   ];
@@ -103,16 +107,24 @@ export default function SchoolColorsSection({
           .filter((color): color is { name: string; hex: string } => Boolean(color.hex))
           .map((color) => [color.name, color.hex] as const)
       : [];
-  const additionalColors: readonly PilotSwatch[] = pilot?.additional ?? reviewedArmyAdditional;
-  const approved = Boolean(pilot) || palette.verification !== "site-record-unverified";
+  const additionalColors: readonly PilotSwatch[] = athletic?.additional.map(({ name, hex }) => [name, hex]) ?? pilot?.additional ?? reviewedArmyAdditional;
+  const approved = Boolean(athletic || pilot) || palette.verification !== "site-record-unverified";
   const source = pilot?.source ?? palette.source;
-  const supportingSources = pilot?.supportingSources ?? palette.supportingSources;
-  const checkedOn = pilot?.checkedOn ?? palette.source?.checkedOn;
+  const supportingSources = Array.from(new Map(
+    [
+      ...(pilot?.supportingSources ?? palette.supportingSources ?? []),
+      ...(athletic?.useSources ?? []),
+      ...(athletic?.digitalSources ?? []),
+      ...(athletic?.supportingSources ?? []),
+    ].filter((reference) => reference.href !== source?.href)
+      .map((reference) => [reference.href, reference]),
+  ).values());
+  const checkedOn = athletic?.checkedOn ?? pilot?.checkedOn ?? palette.source?.checkedOn;
   const headline = pilot?.headline ?? storyTeaser?.headline ?? "A little color goes a long way.";
   const introduction = pilot?.introduction ?? storyTeaser?.introduction.trim();
   const outlineColor = chooseOutlineColor(signatureColors);
-  const sourceDescription = pilot?.context ?? palette.context;
-  const researchNote = pilot?.note ?? palette.explanation;
+  const sourceDescription = athletic?.context ?? pilot?.context ?? palette.context;
+  const researchNote = athletic?.note ?? pilot?.note ?? palette.explanation;
 
   return (
     <section className={styles.section} aria-labelledby="school-colors-title">
