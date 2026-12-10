@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import BucketListButton from "@/components/bucket-list/BucketListButton";
 import ExperienceGallery from "@/components/experiences/ExperienceGallery";
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function CampusPlacePage({ params }: Props) {
   const place = await getPlace(params);
+  const { founderQuote } = place;
   const category = place.kind === "Site" ? "Sites" : "Eats";
 
   return (
@@ -36,7 +38,7 @@ export default async function CampusPlacePage({ params }: Props) {
       </nav>
       <header className={`${styles.hero} ${styles.heroNoPhoto}`}>
         <div className={styles.heroText}>
-          <p className={styles.heroEyebrow}>{category}</p>
+          <p className={styles.heroEyebrow}>{category}{founderQuote && " · Founder’s Favorite"}</p>
           <h1>{place.title}</h1>
         </div>
       </header>
@@ -48,7 +50,17 @@ export default async function CampusPlacePage({ params }: Props) {
         </div>
         <article className={styles.story}>
           <div className={styles.prose}>
-            {place.story.map((paragraph, index) => <p key={paragraph} className={index === 0 ? styles.lead : undefined}>{paragraph}</p>)}
+            {place.story.map((paragraph, index) => (
+              <Fragment key={paragraph}>
+                <p className={index === 0 ? styles.lead : undefined}>{paragraph}</p>
+                {index === 0 && founderQuote && (
+                  <figure className={styles.founderQuote}>
+                    <blockquote>“{founderQuote.text}”</blockquote>
+                    <figcaption>{founderQuote.attribution}</figcaption>
+                  </figure>
+                )}
+              </Fragment>
+            ))}
           </div>
           {!!place.photos?.length && <ExperienceGallery photos={place.photos} title={place.title} />}
           <section id="visit" className={styles.visit}>

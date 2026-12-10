@@ -104,6 +104,38 @@
     ]
   },
   {
+    "school": "Ohio State",
+    "schoolSlug": "ohio-state",
+    "slug": "adriaticos-pizza",
+    "kind": "Eat",
+    "title": "Sicilian Pepperoni at Adriatico’s",
+    "story": [
+      "At Adriatico’s on Neil Avenue, a square of thick Sicilian pepperoni pizza is a good way to get acquainted with Ohio State’s south campus. Pick an edge piece if you like crust in every bite, or look for a middle square if you want to see how the thick base holds up under sauce, cheese and pepperoni. Either way, give the first piece a chance before somebody opens negotiations over the corners.",
+      "The shop used to serve the neighborhood from West 11th Avenue. In 2018, with Ohio State planning to demolish the old building, Adriatico’s secured a bigger space around the corner at Neil and 10th. The move gave the restaurant more room without taking it away from the blocks where students and neighbors already knew to look for it. If you visit with an Ohio State alum, ask which address they remember. They may need to point out the old one before anybody gets to open the box.",
+      "The menu offers extra-thin and hand-tossed crusts too. Go with the thick Sicilian for the square-cut pepperoni that makes this stop personal for Celebrate The Game’s founder. The restaurant also lists an 18-by-26-inch Buckeye, available on the thick crust. It makes sense when you have a crowd to feed. For a smaller group, a smaller Sicilian leaves everybody free to decide whether a corner or a center is worth calling first.",
+      "Adriatico’s sits across Neil Avenue from Ohio State’s medical center, on a part of campus that feels different from the streets immediately around the stadium. Give the pizza its own stop on a game weekend, or make it supper after a walk through campus. If you’re feeding a crowd, check carryout hours and order ahead. The person who goes to get it can make a decent case for claiming a corner on the way back."
+    ],
+    "founderQuote": {
+      "text": "I love the pepperonis that fill the entire square slices of this pizza. My favorite pizza in Columbus; it is a campus institution.",
+      "attribution": "Jordan Muhlestein, Celebrate The Game founder and Ohio State alum"
+    },
+    "visit": "Go to 1618 Neil Avenue at 10th. Order a thick Sicilian pepperoni, or get the Buckeye size for a crowd. Check the restaurant’s dine-in and carryout hours before a game.",
+    "references": [
+      {
+        "label": "Adriatico’s Columbus Menu",
+        "url": "https://adriaticososu.com/columbus/menu/"
+      },
+      {
+        "label": "Adriatico’s Columbus Location and Hours",
+        "url": "https://adriaticososu.com/columbus/location/"
+      },
+      {
+        "label": "Columbus Underground on Adriatico’s 2018 Move",
+        "url": "https://columbusunderground.com/adriaticos-pizza-secures-new-location-in-south-campus-ls1/"
+      }
+    ]
+  },
+  {
     "school": "Penn State",
     "schoolSlug": "penn-state",
     "slug": "mount-nittany",

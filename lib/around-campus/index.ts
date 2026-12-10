@@ -51,7 +51,10 @@ import virginiaSchools from "./virginia-schools.json";
 import raleighWinstonSchools from "./raleigh-winston-schools.json";
 import type { ExperiencePhoto } from "@/lib/experiences/byuPilots";
 
-export type CampusPlace = (typeof entries)[number] & { photos?: ExperiencePhoto[] };
+export type CampusPlace = (typeof entries)[number] & {
+  photos?: ExperiencePhoto[];
+  founderQuote?: { text: string; attribution: string };
+};
 
 export const campusPlaces: readonly CampusPlace[] = [...entries, ...georgiaSchools, ...kentuckySchools, ...texasSchools, ...oklahomaSchools, ...bayAreaSchools, ...upperMidwestSchools, ...michiganSchools, ...ohioPennsylvaniaSchools, ...oregonSchools, ...iowaSchools, ...nebraskaColoradoSchools, ...losAngelesSchools, ...washingtonSchools, ...tennesseeSchools, ...indianaSchools, ...triangleSchools, ...raleighWinstonSchools, ...appalachianEastCarolinaSchools, ...virginiaSchools, ...jamesMadison, ...marylandRutgers, ...pittsburghWestVirginia, ...temple, ...secFour, ...floridaCincinnatiHouston, ...armyNavy, ...airForceWyoming, ...sanDiegoSanJose, ...nevadaUnlv, ...newMexicoSchools, ...utepUtsa, ...riceSmu, ...baylorTcu, ...texasTechNorthTexas, ...usfFloridaAtlantic, ...gulfFour, ...arkansasStateLouisianaTech, ...louisianaUlm, ...marshallOhio, ...fourOhioSchools, ...fourNortheastSchools, ...southernCoastal, ...ballStateIndiana, ...threeMichiganSchools, ...illinoisMiamiOhio, ...fourAlabamaSchools, ...georgiaTennesseeKentucky, ...plainsHuntsville, ...texasCaliforniaHawaiiVirginia, ...libertyDelawareUmassCharlotte];
 
