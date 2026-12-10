@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { readableTextOn } from "@/lib/schoolCardTheme";
 import type { RivalrySource } from "@/lib/rivalries/verifiedPilots";
 import styles from "./SchoolRivalriesSection.module.css";
-import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
+import RivalrySchoolPanels from "@/components/rivalries/RivalrySchoolPanels";
 
 export type RivalryCard = {
   id: string;
@@ -13,11 +12,9 @@ export type RivalryCard = {
   sourceSchoolSlug: string;
   opponentName: string;
   opponentSlug: string;
-  opponents: readonly { slug: string; name: string; externalUrl?: string; color: string | null }[];
+  opponents: readonly { slug: string; name: string; externalUrl?: string; color: string | null; secondaryColor: string | null }[];
   sourceSchoolColor: string | null;
-  sourceColorName: string | null;
-  opponentSchoolColor: string | null;
-  opponentColorName: string | null;
+  sourceSecondaryColor: string | null;
   paragraphs: readonly [string, string];
   highlight?: string;
   backgroundNote?: string;
@@ -26,34 +23,24 @@ export type RivalryCard = {
 };
 
 function RivalryCardView({ card }: { card: RivalryCard }) {
-  const sourceColor = card.sourceSchoolColor ?? "#234448";
-
   return (
     <article className={styles.card}>
-      <div className={`${styles.identityArtwork} ${card.opponents.length > 1 ? styles.multiParticipantArtwork : ""}`} role="group" aria-label="Schools represented in this rivalry">
-        <div className={styles.schoolColorBlock} style={{ backgroundColor: sourceColor, color: readableTextOn(sourceColor) }}>
-          <SchoolIdentityMark schoolSlug={card.sourceSchoolSlug} schoolName={card.sourceSchoolName} primary={sourceColor} context="rivalry" variant="rivalry" />
-          <span className={styles.schoolLabel}>{card.sourceSchoolName}</span>
-        </div>
-        {card.opponents.map((opponent) => {
-          const color = opponent.color ?? "#234448";
-          return (
-            <div key={opponent.slug} className={styles.schoolColorBlock} style={{ backgroundColor: color, color: readableTextOn(color) }}>
-              <SchoolIdentityMark schoolSlug={opponent.slug} schoolName={opponent.name} primary={color} context="rivalry" variant="rivalry" />
-              {opponent.externalUrl ? (
-                <a className={`${styles.schoolLabel} ${styles.schoolLink}`} href={opponent.externalUrl} target="_blank" rel="noopener noreferrer">
-                  {opponent.name} (external)
-                </a>
-              ) : (
-                <Link className={`${styles.schoolLabel} ${styles.schoolLink}`} href={`/schools/${opponent.slug}`}>
-                  {opponent.name}
-                </Link>
-              )}
-            </div>
-          );
-        })}
-        {card.opponents.length === 1 && <span className={styles.junction} aria-hidden="true">&amp;</span>}
-      </div>
+      <RivalrySchoolPanels schools={[
+        {
+          slug: card.sourceSchoolSlug,
+          name: card.sourceSchoolName,
+          primary: card.sourceSchoolColor,
+          secondary: card.sourceSecondaryColor,
+        },
+        ...card.opponents.map((opponent) => ({
+          slug: opponent.slug,
+          name: opponent.name,
+          primary: opponent.color,
+          secondary: opponent.secondaryColor,
+          href: opponent.externalUrl ?? `/schools/${opponent.slug}`,
+          external: Boolean(opponent.externalUrl),
+        })),
+      ]} />
       <div className={styles.cardBody}>
         <p className={styles.sport}>
           {card.sport} · {card.status === "Historic" ? "Historic rivalry" : card.status === "Intermittent" ? "Intermittent meetings" : "Continuing tradition"}
@@ -96,7 +83,7 @@ function RivalryCardView({ card }: { card: RivalryCard }) {
             ))}
           </ul>
         </details>
-        {(!card.sourceSchoolColor || !card.opponentSchoolColor) && (
+        {(!card.sourceSchoolColor || card.opponents.some((opponent) => !opponent.color)) && (
           <p className={styles.colorNote}>Some school-color values are still undergoing verification.</p>
         )}
       </div>

@@ -11,14 +11,6 @@
 .intro { max-width: 750px; margin: 1rem 0 1.5rem; font-size: 1rem; line-height: 1.65; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); align-items: start; gap: 1.15rem; }
 .card { min-width: 0; overflow: hidden; border: 1px solid #dbd5c8; border-radius: 14px; background: #fffdf8; }
-.identityArtwork { position: relative; display: flex; height: clamp(133px, 12vw, 160px); overflow: hidden; }
-.schoolColorBlock { display: flex; flex: 1; min-width: 0; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 12px clamp(28px, 4vw, 40px); text-align: center; }
-.schoolColorBlock + .schoolColorBlock { border-left: 3px solid #fffdf8; }
-.schoolLabel { max-width: 100%; font-family: Georgia, serif; font-size: clamp(.85rem, 1.2vw, 1.02rem); font-weight: 800; line-height: 1.2; text-wrap: balance; overflow-wrap: anywhere; }
-.schoolLink { color: inherit; text-decoration: none; }
-.schoolLink:hover { text-decoration: underline; text-underline-offset: 3px; }
-.schoolLink:focus-visible { border-radius: 3px; outline: 3px solid currentColor; outline-offset: 3px; }
-.junction { position: absolute; z-index: 1; top: 50%; left: 50%; display: grid; place-items: center; width: 44px; height: 44px; border: 3px solid #fffdf8; border-radius: 50%; background: #f4f0e6; color: #234448; font-family: Georgia, serif; font-size: 1.55rem; font-weight: 700; transform: translate(-50%, -50%); }
 .cardBody { padding: clamp(20px, 2.5vw, 32px); }
 .sport { margin: 0 0 .4rem; color: #526c65; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .card h3 { margin: 0 0 1rem; color: #19343c; font-family: Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.17; }
@@ -38,7 +30,7 @@
 .more > summary { cursor: pointer; width: fit-content; padding: 10px 16px; border: 1px solid #b9c4bc; border-radius: 999px; background: #fffdf8; color: #234448; font-weight: 800; }
 .more > .grid { margin-top: 18px; }
 .empty { margin: .9rem 0 0; max-width: 65ch; line-height: 1.65; }
-@media (max-width: 640px) { .schoolColorBlock { padding: 10px 24px; } .schoolLabel { font-size: .85rem; } .cardBody { padding: 20px; } }
+@media (max-width: 640px) { .cardBody { padding: 20px; } }
 
 .storyTitleLink { color: inherit; text-decoration: none; }
 .storyTitleLink:hover { text-decoration: underline; text-underline-offset: 4px; }
@@ -49,12 +41,3 @@
 .libraryLink { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.7rem; font-weight: 800; color: #1B5E20; text-decoration: underline; text-underline-offset: 4px; }
 .libraryLink:hover { color: #14451C; }
 .libraryLink:focus-visible { outline: 3px solid #BC995C; outline-offset: 4px; }
-
-/* Honor Air Force, Army and Navy equally in the three-academy competition. */
-.multiParticipantArtwork .schoolColorBlock { padding-inline: 12px; }
-.multiParticipantArtwork .schoolLabel { font-size: clamp(.75rem, 1vw, .95rem); }
-@media (max-width: 640px) {
-  .multiParticipantArtwork { height: auto; flex-direction: column; }
-  .multiParticipantArtwork .schoolColorBlock { flex: none; min-height: 66px; padding: 10px 14px; }
-  .multiParticipantArtwork .schoolColorBlock + .schoolColorBlock { border-left: 0; border-top: 3px solid #fffdf8; }
-}

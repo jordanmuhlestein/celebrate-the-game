@@ -4,7 +4,6 @@ import { allVerifiedRivalries, pilotSchools, externalRivalrySchools } from "@/li
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { featuredRivalryIds, rivalryNameNotes, extraRivalrySearchTerms } from "@/lib/rivalries/featuredCollection";
 import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
-import { readableTextOn } from "@/lib/schoolCardTheme";
 import RivalryDirectory, { type DirectoryEntry } from "./RivalryDirectory";
 import styles from "./page.module.css";
 
@@ -82,7 +81,7 @@ function schoolIdentity(slug: string) {
  const secondary = (verified && profile.second.hex) || "#EFE3C7";
  const name = pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug.replaceAll("-", " ");
  const shortName = shortNames[slug] ?? name.replace(/^University of /,"").replace(/ University$/,"");
- return {slug,name,shortName,primary,secondary,ink:readableTextOn(primary),searchTerms:[mascots[slug]??"", shortName]};
+ return {slug,name,shortName,primary,secondary,searchTerms:[mascots[slug]??"", shortName]};
 }
 const featuredIds = new Set<string>(featuredRivalryIds);
 const entries: DirectoryEntry[] = allVerifiedRivalries.filter((rivalry)=>getFullRivalryArticle(rivalry.id)).map((rivalry)=>{

@@ -53,7 +53,7 @@ test("every Wave 1 story has two card paragraphs and linked source disclosures",
   assert.match(cards, /card\.sources\.map/);
   assert.match(cards, /cards\.slice\(0, 3\)/);
   assert.match(cards, /cards\.slice\(3\)/);
-  assert.doesNotMatch(cards.slice(cards.indexOf('className={styles.identityArtwork}'),cards.indexOf('className={styles.cardBody}')), /ColorName|colorLabel|<small/);
+  assert.doesNotMatch(cards.slice(cards.indexOf('<RivalrySchoolPanels schools='),cards.indexOf('className={styles.cardBody}')), /ColorName|colorLabel|<small/);
 });
 
 test("Clemson, Florida, Virginia and UNC lead with their best-known rivalries", () => {

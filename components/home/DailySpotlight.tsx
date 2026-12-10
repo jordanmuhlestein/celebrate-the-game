@@ -3,6 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import type { SpotlightFeature, SpotlightSchool } from "@/lib/home/dailySpotlight";
 import styles from "@/app/WelcomeHome.module.css";
+import RivalrySchoolPanels from "@/components/rivalries/RivalrySchoolPanels";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
 function SchoolPanel({ school, compact }: { school: SpotlightSchool; compact: boolean }) {
@@ -14,6 +15,10 @@ function SchoolPanel({ school, compact }: { school: SpotlightSchool; compact: bo
   </div>;
 }
 function Palette({ feature, compact = false }: { feature: SpotlightFeature; compact?: boolean }) {
+  if (feature.href.startsWith("/rivalries/")) {
+    return <RivalrySchoolPanels context="homepage"
+      schools={feature.schools.map((school) => ({ ...school, name: school.label }))} />;
+  }
   const label = feature.schools.map(s => `${s.label}: ${s.primaryName} and ${s.secondaryName}`).join("; ");
   return <div role="img" aria-label={label} className={compact ? styles.spotlightVisualCompact : styles.spotlightVisualLarge}>
     {feature.schools.map(s => <SchoolPanel school={s} compact={compact} key={s.slug} />)}
