@@ -30,3 +30,14 @@ Digital values come from published HEX or exact published RGB. Standard white an
 | Kansas | Athletics calls yellow an official team color while the university groups it with supporting mark colors. The batch keeps the signature blue and crimson pair and names yellow's official team status in the research note. Review the grouping if the primary ribbon is intended to include every officially designated team color. [Kansas Athletics equipment policy](https://kuathletics.com/sports/2024/5/17/policies-and-procedures-703a-equipment-athletic/) |
 
 The remaining school research is open. An empty additions field is a reflection of the current gallery, rather than a finding about uniforms, equipment, or marks.
+
+## Batch 2
+
+Arizona State, Baylor, Oklahoma State and TCU add five documented supporting swatches. Arizona State's athletics announcement calls black a third primary color. The signature pair continues to lead the ribbon, with the formal athletics designation recorded in the public note, as with Kansas yellow.
+
+| School | Further evidence or editorial review |
+| --- | --- |
+| Arizona State | Athletics identifies copper as an accent and documents polished copper on the Desert Ice uniform. A digital value specifically tied to athletics copper is still needed. [Desert Ice uniform announcement](https://thesundevils.com/asu-adidas-unveil-desert-ice-alternate-uniform) |
+| Baylor | The football team uses Nike Anthracite. The style guide's Dark Steel Grey has a separate name and specification. Hold both pending evidence of equivalence or an independently specified competition application. [Baylor uniform refresh](https://baylorbears.com/news/2024/5/30/football-fb-unveils-new-uniforms-for-2024) |
+| Oklahoma State | The uniform guide lists Orange 021 with a HEX and RGB that differ. The proposed swatch uses the explicitly published HEX. [Oklahoma State uniform guide](https://okstate.com/documents/download/2019/11/20/Branding_Manual_web.pdf#page=41) |
+| Texas Tech | The new athletics identity specifies Raider Red #C30020, Ghost White #FFFFFF, and Classic White #F1F0D8. Football quick facts still specify Scarlet PMS 485 C. Verify the uniform transition and the competition application of Classic White before changing the gallery. [New athletics palette](https://texastech.com/sports/2026/5/4/texas-tech-athletics-identity) and [2026 football quick facts](https://texastech.com/documents/download/2026/11/30/2026_Texas_Tech_Game_Notes_-_GM13_-_Utah.pdf#page=12) |

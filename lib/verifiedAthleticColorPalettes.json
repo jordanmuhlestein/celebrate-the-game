@@ -40,6 +40,89 @@
     ],
     "supportingSources": []
   },
+  "arizona-state": {
+    "context": "Sun Devil Athletics signature colors and football uniform combinations",
+    "note": "Maroon and gold lead the Sun Devils' identity. Athletics added black as a third primary color in its 2011 identity rollout, and both black and white appear in football uniform combinations.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "ASU Maroon",
+        "hex": "#8C1D40",
+        "classification": "primary"
+      },
+      {
+        "name": "ASU Gold",
+        "hex": "#FFC627",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "identity-support"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Sun Devil Athletics — Athletics brand and identity rollout",
+        "href": "https://thesundevils.com/asu-athletics-to-unveil-new-brand-identity-program-11"
+      },
+      {
+        "title": "Sun Devil Athletics — Territorial Cup football notes and uniform combinations",
+        "href": "https://thesundevils.com/territorial-cup-up-for-grabs-as-sun-devils-host-arizona-in-state-farm-territorial-cup-game"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Arizona State University — Official digital colors",
+        "href": "https://brandguide.asu.edu/elements-guidelines/design/color"
+      }
+    ],
+    "supportingSources": []
+  },
+  "baylor": {
+    "context": "Baylor Athletics school colors and football uniform white",
+    "note": "Green and gold have long been Baylor's signature colors. White has been part of the Bears' football uniform rotation since the 2019 Baylor United redesign.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Baylor Green",
+        "hex": "#154734",
+        "classification": "primary"
+      },
+      {
+        "name": "Baylor Gold",
+        "hex": "#FFB81C",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Baylor Athletics — 2024 football uniform refresh",
+        "href": "https://baylorbears.com/news/2024/5/30/football-fb-unveils-new-uniforms-for-2024"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Baylor Athletics — Brand Identity, official color values",
+        "href": "https://baylorbears.com/documents/download/2019/5/31/StyleGuide.pdf#page=13"
+      }
+    ],
+    "supportingSources": []
+  },
   "kansas": {
     "context": "Kansas Athletics school colors and the Jayhawk mark",
     "note": "Crimson and Kansas Blue are KU's signature colors. Kansas Athletics also specifies yellow as an official team color, and the university identifies it as a supporting color for the Jayhawk mark.",
@@ -165,6 +248,84 @@
       {
         "title": "Innovate Carolina — Digital values for Carolina Blue and Athletics Navy",
         "href": "https://innovate.unc.edu/app/uploads/2024/04/Brand-guide-2024.pdf#page=12"
+      }
+    ],
+    "supportingSources": []
+  },
+  "oklahoma-state": {
+    "context": "Oklahoma State Athletics uniform and competition apparel colors",
+    "note": "Orange and black are the Cowboys' signature colors. Football's base uniform set also includes white jerseys and pants, which the team can mix with orange and black.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Orange",
+        "hex": "#FE5C00",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Oklahoma State Athletics — Football uniform release",
+        "href": "https://okstate.com/news/2023/5/10/cowboy-football-oklahoma-state-nike-weave-together-past-present-and-future-with-new-football-uniforms"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Oklahoma State Athletics — Uniform design guidelines, published HEX",
+        "href": "https://okstate.com/documents/download/2019/11/20/Branding_Manual_web.pdf#page=41"
+      }
+    ],
+    "supportingSources": []
+  },
+  "tcu": {
+    "context": "TCU Athletics school colors and black football alternate",
+    "note": "Purple and white are the Horned Frogs' school colors. Black has appeared on alternate football uniforms alongside purple detailing and white numbers.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "TCU Purple",
+        "hex": "#4D1979",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "TCU Athletics — 2026 football game notes, school colors",
+        "href": "https://gofrogs.com/documents/download/2026/10/19/0726_TCU_Game_Notes_vs_West_Virginia.pdf#page=1"
+      },
+      {
+        "title": "TCU Athletics — Black alternate football uniform",
+        "href": "https://gofrogs.com/news/2013/8/23/TCU_Unveils_New_Nike_Uniform"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "TCU Brand Central — School colors and digital purple",
+        "href": "https://brand.tcu.edu/university-color/"
       }
     ],
     "supportingSources": []
