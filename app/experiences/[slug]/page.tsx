@@ -1,3 +1,4 @@
+import { featuredPhoto } from "@/lib/experiences/featuredPhoto";
 import BucketListButton from "@/components/bucket-list/BucketListButton";
 import Link from "next/link";
 import Image from "next/image";
@@ -58,7 +59,9 @@ export default async function ExperiencePage({
     height: 800,
   }));
 
-  const hero = photos[0];
+  const databaseCover = experiencePhotoCovers(databasePhotos)[String(experience.experience_id)];
+  const hero = pilot ? featuredPhoto(photos, pilot.featuredPhotoId)
+    : photos.find((photo) => photo.src === databaseCover) ?? photos[0];
   const portraitHero = Boolean(hero && hero.height > hero.width);
   const officialUrl = pilot?.visit.officialUrl || experience.official_url;
   const officialLabel = pilot?.visit.officialLabel || "Official information";
@@ -197,7 +200,8 @@ export default async function ExperiencePage({
             <h2>More at {school?.SchoolName}</h2>
             <div className={styles.relatedGrid}>
               {relatedExperiences.map((related) => {
-                const cover = byuExperiencePilots[related.experience_slug]?.photos[0]?.src
+                const relatedPilot = byuExperiencePilots[related.experience_slug];
+                const cover = featuredPhoto(relatedPilot?.photos ?? [], relatedPilot?.featuredPhotoId)?.src
                   ?? relatedPhotoCovers[String(related.experience_id)];
                 return (
                   <Link key={related.experience_id} href={`/experiences/${related.experience_slug}`} className={styles.relatedCard}>

@@ -35,6 +35,7 @@ export type EditorialExperience = {
   opening: string;
   chapters: ExperienceChapter[];
   photos: ExperiencePhoto[];
+  featuredPhotoId?: string;
   closing: string;
 };
 
@@ -59,6 +60,7 @@ const image = (
 
 export const byuExperiencePilots: Record<string, EditorialExperience> = {
   "cougar-walk": {
+    featuredPhotoId: "8651",
     eyebrow: "A BYU game-day tradition",
     headline: "Before kickoff, there's the Cougar Walk.",
     standfirst: "The crowd gathers, the band plays, and the players pass close enough to say hello.",

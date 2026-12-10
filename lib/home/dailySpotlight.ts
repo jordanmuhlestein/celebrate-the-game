@@ -1,3 +1,7 @@
+import { supabase } from "@/lib/supabase";
+import { byuExperiencePilots } from "@/lib/experiences/byuPilots";
+import { featuredPhoto } from "@/lib/experiences/featuredPhoto";
+import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
 import entries from "./editorialFeatures.json";
 import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
 import { readableTextOn } from "@/lib/schoolCardTheme";
@@ -9,15 +13,44 @@ export type SpotlightSchool = {
 export type SpotlightFeature = {
   title: string; category: string; description: string; href: string;
   schools: SpotlightSchool[];
+  cover?: { src: string; thumb: string; alt: string };
 };
 
 /** Server-generated palette data; no invented or fallback school colors. */
-export function getDailySpotlightFeatures(): SpotlightFeature[] {
+export async function getDailySpotlightFeatures(): Promise<SpotlightFeature[]> {
+  const experienceSlug = (href: string) => href.startsWith("/experiences/") ? href.slice("/experiences/".length) : "";
+  const databaseSlugs = entries.map(({ href }) => experienceSlug(href))
+    .filter((slug) => slug && !byuExperiencePilots[slug]);
+  const { data: experiences } = databaseSlugs.length
+    ? await supabase.from("experiences").select("experience_id, experience_slug").in("experience_slug", databaseSlugs)
+    : { data: [] };
+  const ids = (experiences ?? []).map((experience) => experience.experience_id);
+  const { data: photos } = ids.length
+    ? await supabase.from("experience_photos")
+      .select("experience_id, photo_url, caption, featured_flag, sort_order").in("experience_id", ids)
+    : { data: [] };
+  const covers = experiencePhotoCovers(photos);
+
+  function coverFor(href: string, title: string) {
+    const slug = experienceSlug(href);
+    const pilot = byuExperiencePilots[slug];
+    if (pilot) {
+      const cover = featuredPhoto(pilot.photos, pilot.featuredPhotoId);
+      return cover && { src: cover.src, thumb: cover.thumb, alt: cover.alt };
+    }
+    const id = experiences?.find((experience) => experience.experience_slug === slug)?.experience_id;
+    const src = id == null ? undefined : covers[String(id)];
+    if (!src) return undefined;
+    const alt = photos?.find((photo) => photo.experience_id === id && photo.photo_url === src)?.caption;
+    return { src, thumb: src, alt: alt || `Photograph of ${title}` };
+  }
+
   return entries.map((entry) => ({
     title: entry.title,
     category: entry.category,
     description: entry.description,
     href: entry.href,
+    cover: coverFor(entry.href, entry.title),
     schools: entry.schools.map(({ slug, label }) => {
       const profile = getSchoolColorPresentation(slug, {}).profile;
       if (!isReviewedColorSelection(profile) || !profile.first.hex || !profile.second.hex) {

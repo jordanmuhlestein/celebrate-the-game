@@ -87,3 +87,9 @@
 /* Only the large editorial spotlight receives a school identity panel. */
 .spotlightVisualLarge .spotlightSchoolPanel{flex-direction:column;gap:10px}
 .spotlightVisualLarge .spotlightSchoolLabel{max-width:100%}
+
+.spotlightLeadPhoto { position: relative; aspect-ratio: 16 / 9; }
+.spotlightPhotoAccent { padding: .45rem 1rem; border-bottom: 3px solid; font-weight: 800; }
+.spotlightThumbnailRow { display: grid; grid-template-columns: clamp(64px, 22%, 96px) minmax(0, 1fr); gap: .8rem; align-items: start; }
+.spotlightThumbnail { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: 6px; margin-top: .5rem; }
+.spotlightLeadPhoto img, .spotlightThumbnail img { object-fit: cover; }
