@@ -152,3 +152,5 @@
 .visit > h2 { font: clamp(2rem, 4vw, 3rem)/1.12 Georgia, serif; }
 
 .visitHeading { margin-bottom: .65rem; font: 1.45rem/1.2 Georgia, serif; }
+
+.visitHeading[id] { scroll-margin-block-start: 1rem; }
