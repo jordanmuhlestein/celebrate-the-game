@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import type { SpotlightFeature, SpotlightSchool } from "@/lib/home/dailySpotlight";
 import styles from "@/app/WelcomeHome.module.css";
@@ -19,6 +20,11 @@ function Palette({ feature, compact = false }: { feature: SpotlightFeature; comp
     return <RivalrySchoolPanels context="homepage"
       schools={feature.schools.map((school) => ({ ...school, name: school.label }))} />;
   }
+  if (feature.cover && feature.schools[0]) {
+    const school = feature.schools[0];
+    return <div className={styles.spotlightPhotoAccent}
+      style={{ backgroundColor: school.primary, color: school.ink, borderBottomColor: school.secondary }}>{school.label}</div>;
+  }
   const label = feature.schools.map(s => `${s.label}: ${s.primaryName} and ${s.secondaryName}`).join("; ");
   return <div role="img" aria-label={label} className={compact ? styles.spotlightVisualCompact : styles.spotlightVisualLarge}>
     {feature.schools.map(s => <SchoolPanel school={s} compact={compact} key={s.slug} />)}
@@ -34,6 +40,9 @@ export default function DailySpotlight({ dayIndex, features }: { dayIndex: numbe
   return <>
     <div className={styles.spotlightGrid}>
       <article className={styles.featureLead}>
+        {lead.cover && <div className={styles.spotlightLeadPhoto}>
+          <Image src={lead.cover.src} alt={lead.cover.alt} fill unoptimized sizes="(max-width: 760px) 100vw, 740px" />
+        </div>}
         <Palette feature={lead} />
         <div className={styles.spotlightLeadCopy}>
           <p className={styles.eyebrow}>{lead.category} · Today&apos;s feature</p>
@@ -46,7 +55,12 @@ export default function DailySpotlight({ dayIndex, features }: { dayIndex: numbe
           <Palette feature={feature} compact />
           <div className={styles.spotlightSmallCopy}>
             <p className={styles.eyebrow}>{feature.category}</p>
-            <h3>{feature.title}</h3><p>{feature.description}</p>
+            <div className={feature.cover ? styles.spotlightThumbnailRow : undefined}>
+              {feature.cover && <div className={styles.spotlightThumbnail}>
+                <Image src={feature.cover.thumb} alt={feature.cover.alt} fill unoptimized sizes="96px" />
+              </div>}
+              <div><h3>{feature.title}</h3><p>{feature.description}</p></div>
+            </div>
             <Link href={feature.href}>Discover this story ↗</Link>
           </div>
         </article>)}

@@ -1,3 +1,4 @@
+import { featuredPhoto } from "@/lib/experiences/featuredPhoto";
 import Link from "next/link";
 import Image from "next/image";
 import { byuExperiencePilots } from "@/lib/experiences/byuPilots";
@@ -36,7 +37,8 @@ export default function SchoolExperienceDiscovery({
       </p>
       <div className={styles.grid}>
         {experiences.map((experience) => {
-          const photoSrc = byuExperiencePilots[experience.experience_slug]?.photos[0]?.src
+          const pilot = byuExperiencePilots[experience.experience_slug];
+          const photoSrc = featuredPhoto(pilot?.photos ?? [], pilot?.featuredPhotoId)?.src
             ?? photoCoverById[String(experience.experience_id)];
           return (
             <Link

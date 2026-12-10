@@ -53,6 +53,7 @@ import type { ExperiencePhoto } from "@/lib/experiences/byuPilots";
 
 export type CampusPlace = (typeof entries)[number] & {
   photos?: ExperiencePhoto[];
+  featuredPhotoId?: string;
   founderQuote?: { text: string; attribution: string };
 };
 

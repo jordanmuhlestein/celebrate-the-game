@@ -2,7 +2,8 @@ import Link from "next/link";
 import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import BucketListButton from "@/components/bucket-list/BucketListButton";
-import ExperienceGallery from "@/components/experiences/ExperienceGallery";
+import Image from "next/image";
+import { featuredPhoto } from "@/lib/experiences/featuredPhoto";
 import { campusPlaceHref, campusPlaces } from "@/lib/around-campus";
 import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
 
@@ -27,6 +28,9 @@ export async function generateMetadata({ params }: Props) {
 export default async function CampusPlacePage({ params }: Props) {
   const place = await getPlace(params);
   const { founderQuote } = place;
+  const photos = place.photos ?? [];
+  const cover = featuredPhoto(photos, place.featuredPhotoId);
+  const shownPhotos = cover ? [cover, ...photos.filter((photo) => photo.id !== cover.id)].slice(0, 3) : [];
   const category = place.kind === "Site" ? "Sites" : "Eats";
 
   return (
@@ -62,7 +66,16 @@ export default async function CampusPlacePage({ params }: Props) {
               </Fragment>
             ))}
           </div>
-          {!!place.photos?.length && <ExperienceGallery photos={place.photos} title={place.title} />}
+          {shownPhotos.length > 0 && (
+            <div className={styles.campusPhotos} aria-label={`${place.title} photographs`} role="group">
+              {shownPhotos.map((photo) => (
+                <figure key={photo.id}>
+                  <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} unoptimized />
+                  <figcaption>{photo.caption}{photo.caption && photo.creator ? " · " : ""}{photo.creator}</figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
           <section id="visit" className={styles.visit}>
             <h2>Plan your visit</h2>
             <p>{place.visit}</p>

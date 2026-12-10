@@ -52,3 +52,10 @@
   color: #365459;
   font-size: 0.9rem;
 }
+
+.campusPlaceLink { display: flex; align-items: center; gap: .65rem; text-decoration: underline; text-underline-offset: 4px; }
+.campusThumbnail { width: 64px; height: 48px; flex: none; object-fit: cover; border-radius: 5px; }
+.campusPhotos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 1rem; max-width: 540px; margin-block: 1.5rem; }
+.campusPhotos figure { margin: 0; max-width: 320px; }
+.campusPhotos img { width: 100%; height: auto; max-height: 190px; object-fit: contain; object-position: left center; border-radius: 6px; }
+.campusPhotos figcaption { font-size: .85rem; margin-top: .45rem; }

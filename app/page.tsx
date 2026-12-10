@@ -20,7 +20,7 @@ async function findSchools():Promise<SchoolChoice[]>{
 }
 async function getDailyIndex():Promise<number>{return Math.floor(Date.now()/86400000)}
 export default async function HomePage(){
- const [schools, dayIndex]=await Promise.all([findSchools(),getDailyIndex()]);
+ const [schools, dayIndex, spotlightFeatures]=await Promise.all([findSchools(),getDailyIndex(),getDailySpotlightFeatures()]);
  return <main className={styles.page}>
   <header className={styles.hero}>
    <div className={styles.shell}>
@@ -50,7 +50,7 @@ export default async function HomePage(){
   </div></section>
   <section className={styles.section+" "+styles.sectionAlt} aria-label="Daily editorial discoveries"><div className={styles.shell}>
     <p className={styles.eyebrow}>Today’s collegiate field guide</p><h2 className={styles.sectionHeading}>Something wonderful to discover.</h2><p className={styles.intro}>A new lead story each day, and a little more to explore whenever curiosity strikes.</p>
-    <DailySpotlight dayIndex={dayIndex} features={getDailySpotlightFeatures()}/>
+    <DailySpotlight dayIndex={dayIndex} features={spotlightFeatures}/>
   </div></section>
   <section className={styles.pledgeInvitation} aria-labelledby="pledge-invitation-heading">
     <div className={styles.pledgeInvitationInner}>

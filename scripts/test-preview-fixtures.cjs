@@ -110,3 +110,12 @@ test("all 138 canonical school profiles resolve in isolated fixture mode without
     assert.equal(found.conferences, null, `Do not invent conference membership for ${slug}`);
   }
 });
+
+test("editor-selected repository photo wins and missing selection falls back", () => {
+  const { featuredPhoto } = loadTypeScript("lib/experiences/featuredPhoto.ts");
+  const photos = [{ id: "first" }, { id: "editor-choice" }];
+  assert.equal(featuredPhoto(photos, "editor-choice"), photos[1]);
+  assert.equal(featuredPhoto(photos), photos[0]);
+  assert.equal(featuredPhoto(photos, "missing"), photos[0]);
+  assert.equal(featuredPhoto([]), undefined);
+});

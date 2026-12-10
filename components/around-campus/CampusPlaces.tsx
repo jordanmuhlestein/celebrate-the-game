@@ -1,3 +1,5 @@
+import Image from "next/image";
+import { featuredPhoto } from "@/lib/experiences/featuredPhoto";
 import Link from "next/link";
 import { campusPlaceHref, type CampusPlace } from "@/lib/around-campus";
 import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
@@ -19,13 +21,18 @@ export default function CampusPlaces({ places }: { places: readonly CampusPlace[
               <h4 className="my-2 font-serif text-xl">{name}</h4>
               {matching.length > 0 ? (
                 <ul className="space-y-2">
-                  {matching.map((place) => (
-                    <li key={place.slug}>
-                      <Link className="underline underline-offset-4" href={campusPlaceHref(place)}>
-                        {place.title}
-                      </Link>
-                    </li>
-                  ))}
+                  {matching.map((place) => {
+                    const cover = featuredPhoto(place.photos ?? [], place.featuredPhotoId);
+                    return (
+                      <li key={place.slug}>
+                        <Link className={styles.campusPlaceLink} href={campusPlaceHref(place)}>
+                          {cover && <Image className={styles.campusThumbnail} src={cover.thumb}
+                            width={64} height={48} alt="" unoptimized />}
+                          <span>{place.title}</span>
+                        </Link>
+                      </li>
+                    );
+                  })}
                 </ul>
               ) : <p>{empty}</p>}
             </div>
