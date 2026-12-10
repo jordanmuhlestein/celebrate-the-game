@@ -31,6 +31,9 @@ if (
   throw new Error("Fixture mode requires a build environment without database credentials.");
 }
 
+const bucketListFixtureAlias = bucketListAuthPreview
+  ? {}
+  : { "@/lib/bucket-list/client": "./lib/bucket-list/fixture-client.ts" };
 const fixtureModule = "./lib/preview/fixture-client.ts";
 const contributorStub = "./lib/contributions/fixture-intake.ts";
 const pledgeStub = "./lib/pledge/fixture-development.ts";
@@ -67,8 +70,11 @@ const nextConfig: NextConfig = {
     NEXT_PUBLIC_CTG_BUCKET_LIST_AUTH_PREVIEW: bucketListAuthPreview ? "1" : "0",
   },
   ...(fixturePreview && {
-    turbopack: { resolveAlias: { "@/lib/supabase": fixtureModule, "@/lib/contributions/intake": contributorStub, "@/lib/pledge/development": pledgeStub, "@/lib/pledge/production-count": pledgeCountStub, "@/lib/pledge/production-write": pledgeWriteStub } },
+    turbopack: { resolveAlias: { ...bucketListFixtureAlias, "@/lib/supabase": fixtureModule, "@/lib/contributions/intake": contributorStub, "@/lib/pledge/development": pledgeStub, "@/lib/pledge/production-count": pledgeCountStub, "@/lib/pledge/production-write": pledgeWriteStub } },
     webpack(config) {
+      for (const [name, file] of Object.entries(bucketListFixtureAlias)) {
+        config.resolve.alias[name] = resolve(file);
+      }
       config.resolve.alias["@/lib/supabase"] = resolve(fixtureModule);
       config.resolve.alias["@/lib/contributions/intake"] = resolve(contributorStub);
       config.resolve.alias["@/lib/pledge/development"] = resolve(pledgeStub);
