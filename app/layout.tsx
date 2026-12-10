@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
+import { BucketListAccountSession } from "@/components/bucket-list/BucketListAccount";
 import Navbar from "@/components/Navbar";
 import { SchoolBrandAccentProvider } from "@/components/SchoolBrandAccent";
 import SiteFooter from "@/components/SiteFooter";
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <SchoolBrandAccentProvider>
+          <BucketListAccountSession />
           <Navbar />
           {children}
         </SchoolBrandAccentProvider>

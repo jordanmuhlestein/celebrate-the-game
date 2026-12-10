@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useBucketList } from "@/components/bucket-list/store";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import CTGWordmark from "./CTGWordmark";
@@ -34,6 +35,7 @@ export default function Navbar() {
   const pathname = usePathname();
   const accent = useSchoolBrandAccent();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const hasBucketList = useBucketList().length > 0;
   const [experiencesOpen, setExperiencesOpen] = useState(false);
   const experiencesRef = useRef<HTMLDivElement>(null);
   const experiencesButtonRef = useRef<HTMLButtonElement>(null);
@@ -153,6 +155,7 @@ export default function Navbar() {
               {label}
             </Link>
           ))}
+          {hasBucketList && <Link href="/bucket-list" aria-current={isActive("/bucket-list") ? "page" : undefined} onClick={closeNavigation}>My Bucket List</Link>}
         </div>
       </div>
       <div className="site-nav__accent-rail" aria-hidden="true">

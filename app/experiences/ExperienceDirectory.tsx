@@ -5,6 +5,9 @@ import { useMemo, useState } from "react";
 import styles from "./ExperienceDirectory.module.css";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 
+import BucketListButton from "@/components/bucket-list/BucketListButton";
+import { canWatchFromAfar } from "@/components/bucket-list/watchable";
+
 export type ExperienceCard = {
   slug: string;
   name: string;
@@ -64,7 +67,8 @@ export default function ExperienceDirectory({ experiences }: { experiences: Expe
       {filtered.length > visible.length ? ` · Showing ${visible.length}` : ""}
     </p>
     {filtered.length ? <div className={styles.grid}>{visible.map((experience) =>
-      <Link href={`/experiences/${experience.slug}`} key={experience.slug} className={styles.card}>
+      <article key={experience.slug} className={styles.card}>
+      <Link href={`/experiences/${experience.slug}`}>
         <div className={styles.schoolBanner} style={{ backgroundColor: experience.primary, color: experience.foreground }}>
           <SchoolIdentityMark schoolSlug={experience.schoolSlug} schoolName={experience.school || "College tradition"} primary={experience.primary} secondary={experience.secondary} context="experience" variant="banner" fallback="none" />
           <span className={styles.bannerSchool}>{experience.school || "College tradition"}</span>
@@ -77,6 +81,8 @@ export default function ExperienceDirectory({ experiences }: { experiences: Expe
           <span className={styles.cardLink}>Experience this tradition ↗</span>
         </div>
       </Link>
+      <div className="px-4 pb-4"><BucketListButton compact item={{ href: `/experiences/${experience.slug}`, title: experience.name, category: "Experiences", watchable: canWatchFromAfar(experience.slug) }} /></div>
+      </article>
     )}</div> : <div className={styles.emptyState}>
       <h3>No traditions found just yet.</h3>
       <p>Try another school or search term. There are plenty more traditions to discover.</p>
