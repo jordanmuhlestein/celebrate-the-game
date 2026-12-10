@@ -1,4 +1,45 @@
 {
+  "appalachian-state": {
+    "context": "App State school colors and football white",
+    "note": "Black and gold are App State’s school colors. White is a traditional jersey and pants color for the Mountaineers.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Black",
+        "hex": "#010101",
+        "classification": "primary"
+      },
+      {
+        "name": "App State Gold",
+        "hex": "#FFCC00",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "App State — Trademarks and school colors",
+        "href": "https://licensing.appstate.edu/faq"
+      },
+      {
+        "title": "App State Athletics — Traditional uniform combinations",
+        "href": "https://appstatesports.com/news/2015/7/29/210240698.aspx"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "App State — Published digital colors",
+        "href": "https://uc.appstate.edu/brand-identity-guide/identity-guide/colors"
+      }
+    ],
+    "supportingSources": []
+  },
   "arizona": {
     "context": "Arizona Wildcats school colors and football uniform white",
     "note": "Cardinal and navy are Arizona's school colors. White is a regular football uniform color, including combinations with white helmets, jerseys and pants.",
@@ -205,6 +246,52 @@
     ],
     "supportingSources": []
   },
+  "boise-state": {
+    "context": "Boise State Athletics signature colors and football uniform colors",
+    "note": "Blue and orange are Boise State’s signature colors. White appears in competition lettering, and black has been the base of multiple football alternates.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Blue",
+        "hex": "#0033A0",
+        "classification": "primary"
+      },
+      {
+        "name": "Orange",
+        "hex": "#D64309",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Boise State Athletics — Black alternates and white jersey numbers",
+        "href": "https://broncosports.com/news/2012/10/13/Here_Come_the_Men_in_Black"
+      },
+      {
+        "title": "Boise State Athletics — Alternate uniform update",
+        "href": "https://broncosports.com/news/2019/8/5/football-black-jerseys-v2-0"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Boise State Athletics — 2026 digital brand standards",
+        "href": "https://broncosports.com/documents/download/2026/4/16/Boise_State_Athletics_Brand_Standards_RGB_2026.pdf#page=3"
+      }
+    ],
+    "supportingSources": []
+  },
   "brigham-young": {
     "context": "BYU Athletics school colors and football helmet colors",
     "note": "Blue and white are BYU's school colors. BYU Football has used both navy and royal helmets. The blue swatches use BYU's published digital values.",
@@ -242,6 +329,52 @@
       {
         "title": "BYU Marriott — Digital values for navy, white and royal",
         "href": "https://marriott.byu.edu/brand/identity/color-palette/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "east-carolina": {
+    "context": "East Carolina Athletics school colors and football uniform colors",
+    "note": "Purple and gold are the Pirates’ official colors. White is part of the football uniform rotation, and black was introduced as an alternate. The gold swatch follows the athletics guide’s apparel and equipment specification.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Purple",
+        "hex": "#582C83",
+        "classification": "primary"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFC700",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "ECU Athletics — Athletics brand guide, competition color specifications",
+        "href": "https://licensing.ecu.edu/wp-content/pv-uploads/sites/507/2023/06/2023_ECU_Athletics_Brand_Guide.pdf#page=8"
+      },
+      {
+        "title": "East Carolina Athletics — Black uniforms and established white apparel",
+        "href": "https://ecupirates.com/news/2013/9/1/Pirates_To_Paint_It_Black_Thursday"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "ECU Athletics — Athletics brand guide, competition color specifications",
+        "href": "https://licensing.ecu.edu/wp-content/pv-uploads/sites/507/2023/06/2023_ECU_Athletics_Brand_Guide.pdf#page=8"
       }
     ],
     "supportingSources": []
@@ -545,6 +678,47 @@
     ],
     "supportingSources": []
   },
+  "navy": {
+    "context": "Navy Athletics signature colors and uniform white",
+    "note": "Navy blue and Vegas Gold lead the Midshipmen’s athletics identity. White also appears on varsity uniforms and equipment.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Navy Blue",
+        "hex": "#00225B",
+        "classification": "primary"
+      },
+      {
+        "name": "Vegas Gold",
+        "hex": "#B5A67C",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Navy Athletics — White jerseys in competition",
+        "href": "https://navysports.com/news/2012/12/8/Reynolds_Copeland_Lead_Navy_Past_Army_17_13.aspx"
+      },
+      {
+        "title": "Navy Athletics — Summer Whites uniform and equipment",
+        "href": "https://navysports.com/news/2014/8/28/under_armour_releases_navy_football_uniform_for_ohio_state_game.aspx?path=me"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Navy Athletics — Approved logos and digital style sheet",
+        "href": "https://navysports.com/sports/2022/12/21/logos-style-sheet"
+      }
+    ],
+    "supportingSources": []
+  },
   "north-carolina": {
     "context": "Carolina Athletics school colors and supporting uniform colors",
     "note": "Carolina Blue and white are the Tar Heels' signature colors. The athletics palette includes navy as a supporting color, and black has appeared as a football uniform alternate.",
@@ -753,6 +927,43 @@
     ],
     "supportingSources": []
   },
+  "san-diego-state": {
+    "context": "San Diego State Athletics school colors and supporting mark white",
+    "note": "Red and black are San Diego State’s official colors. The athletics guide specifies white for approved mark applications.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Red",
+        "hex": "#C23038",
+        "classification": "primary"
+      },
+      {
+        "name": "Black",
+        "hex": "#231F20",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "San Diego State Athletics — Approved marks and color specifications",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2021/10/19/Athletic_SDSU_Styleguide_2021_10_18_21_v4_1_.pdf#page=21"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "San Diego State Athletics — Approved marks and color specifications",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2021/10/19/Athletic_SDSU_Styleguide_2021_10_18_21_v4_1_.pdf#page=21"
+      }
+    ],
+    "supportingSources": []
+  },
   "south-carolina": {
     "context": "Gamecocks signature colors and athletics mark white",
     "note": "Garnet and black lead the Gamecocks’ athletics identity. The university’s licensing sheet also specifies white for Gamecock marks.",
@@ -955,6 +1166,131 @@
       {
         "title": "Texas A&M — Digital brand colors",
         "href": "https://marcomm.tamu.edu/creative-platform/visual-style/brand-colors/"
+      }
+    ],
+    "supportingSources": []
+  },
+  "tulane": {
+    "context": "Tulane Athletics colors and white uniform neutral",
+    "note": "Green and blue are the Green Wave’s traditional athletics pairing. White appears on approved athletics marks and on football uniforms.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Athletics Green",
+        "hex": "#006747",
+        "classification": "primary"
+      },
+      {
+        "name": "Athletics Blue",
+        "hex": "#418FDE",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Tulane Athletics — Style guide and the Olive and Blue",
+        "href": "https://tulanegreenwave.com/sports/2017/8/25/branding-style-guide"
+      },
+      {
+        "title": "Tulane Athletics — Bowl guide showing white uniforms",
+        "href": "https://tulanegreenwave.com/documents/download/2013/12/16/release_20131216aaa.pdf#page=3"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Tulane Athletics — Official athletics licensing art sheet",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tulanegreenwave.com/documents/2023/11/10/Art_Sheet_2023.pdf#page=1"
+      }
+    ],
+    "supportingSources": []
+  },
+  "uconn": {
+    "context": "UConn Athletics signature colors and uniform red",
+    "note": "Navy blue and white lead UConn’s athletics identity. Red appears on basketball uniforms and is specified for specialty athletics use.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "Navy Blue",
+        "hex": "#000E2F",
+        "classification": "primary"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Red",
+        "hex": "#E4002B",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "UConn Athletics — Basketball media guide and uniforms",
+        "href": "https://uconnhuskies.com/documents/download/2026/11/10/2026-27_UConn_WBB_Media_Guide.pdf#page=1"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "University of Connecticut — Primary and athletics specialty colors",
+        "href": "https://brand.uconn.edu/wp-content/uploads/sites/14/2019/11/UCONN-Color-Guidelines.pdf#page=1"
+      }
+    ],
+    "supportingSources": []
+  },
+  "usf": {
+    "context": "USF Athletics signature colors and football uniform colors",
+    "note": "Green and gold lead the Bulls’ identity. White is a core athletics color and a football uniform neutral. Football has also worn black with bright green SoFlo lettering and helmet accents.",
+    "checkedOn": "2026-12-10",
+    "primary": [
+      {
+        "name": "USF Green",
+        "hex": "#006747",
+        "classification": "primary"
+      },
+      {
+        "name": "USF Gold",
+        "hex": "#CFC493",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "classification": "uniform-neutral"
+      },
+      {
+        "name": "Black",
+        "hex": "#101820",
+        "classification": "alternate"
+      },
+      {
+        "name": "Slime Green",
+        "hex": "#97D700",
+        "classification": "alternate"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "USF Athletics — White and SoFlo football uniforms",
+        "href": "https://gousfbulls.com/news/2018/8/13/football-usf-legends-unveil-new-adidas-era-for-growing-program"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "South Florida Athletics — Brand guidelines color specifications",
+        "href": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/usf.sidearmsports.com/documents/2023/8/21/23-ATH-BrandGuidelines-FINAL.pdf#page=5"
       }
     ],
     "supportingSources": []
