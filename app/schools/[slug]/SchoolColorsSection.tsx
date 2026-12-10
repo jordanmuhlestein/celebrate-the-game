@@ -21,9 +21,10 @@ function ColorRibbon({
   compact?: boolean;
 }) {
   return (
-    <div className={styles.ribbonGroup}>
+    <div className={compact ? styles.scrollableRibbonGroup : styles.ribbonGroup}>
       <div
         className={compact ? styles.supportingRibbon : styles.primaryRibbon}
+        style={compact ? { minWidth: `${colors.length * 90}px` } : undefined}
         role="img"
         aria-label={colors.map(([name]) => name).join(", ")}
       >
@@ -36,7 +37,8 @@ function ColorRibbon({
           />
         ))}
       </div>
-      <div className={compact ? styles.supportingLabels : styles.primaryLabels}>
+      <div className={compact ? styles.supportingLabels : styles.primaryLabels}
+        style={compact ? { minWidth: `${colors.length * 90}px` } : undefined}>
         {colors.map(([name]) => (
           <span key={name} className={styles.ribbonLabel}>{name}</span>
         ))}
