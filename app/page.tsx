@@ -12,7 +12,8 @@ async function findSchools():Promise<SchoolChoice[]>{
   const fixture=process.env.CTG_PREVIEW_FIXTURES==="1" || process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE==="1";
   if(fixture) return fixtureTables.schools.map(s=>({slug:s.SchoolSlug,name:s.SchoolName,nickname:s.Nickname??"",aliases:s.school_aliases?.map(a=>a.alias)??[]}));
   try{
-    const {supabase}=await import("@/lib/supabase");
+    const {getSupabase}=await import("@/lib/supabase");
+    const supabase=getSupabase();
     const {data,error}=await supabase.from("schools").select("SchoolName,SchoolSlug,Nickname,school_aliases(alias)").order("SchoolName");
     if(error) throw error;
     return (data??[]).map(s=>({slug:s.SchoolSlug,name:s.SchoolName,nickname:s.Nickname??"",aliases:(s.school_aliases??[]).map(a=>a.alias)}));
