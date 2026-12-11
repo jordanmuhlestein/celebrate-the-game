@@ -5437,7 +5437,8 @@
     "intro": "Bradley University traces its roots to 1897 in Peoria. The Braves compete in the Missouri Valley Conference.",
     "colors": [
       {
-        "name": "Red"
+        "name": "Bradley Red",
+        "hex": "#E11837"
       },
       {
         "name": "White",
@@ -5456,6 +5457,10 @@
       {
         "label": "Branding reference",
         "url": "https://www.bradley.edu/wp-content/uploads/BU-Guidelines_0526.pdf#page=12"
+      },
+      {
+        "label": "Bradley brand guidelines, May 2025",
+        "url": "https://www.bradley.edu/wp-content/uploads/BU-Guidelines_0525F.pdf#page=12"
       }
     ]
   },
@@ -5850,7 +5855,9 @@
         "hex": "#205999"
       },
       {
-        "name": "Gray (PMS 428)"
+        "name": "Gray (PMS 428)",
+        "hex": "#C1C6C8",
+        "approximate": true
       },
       {
         "name": "White",
@@ -5869,6 +5876,14 @@
       {
         "label": "Branding reference",
         "url": "https://docs.ccsu.edu/Central-Brand-Guidelines.pdf#page=34"
+      },
+      {
+        "label": "NEC athletics color reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/northeastconference.org/documents/2024/8/26/2425_NEC_BrandGuidelines_RGB_v1.pdf#page=22"
+      },
+      {
+        "label": "Pantone 428 C digital approximation",
+        "url": "https://columbiaomnistudio.com/pages/graphicscolors2"
       }
     ]
   },
