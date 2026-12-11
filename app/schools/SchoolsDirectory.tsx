@@ -8,6 +8,7 @@ import {
   getConferenceOptions,
   getSchoolConferences,
   type DirectorySchool,
+  type FootballClassification,
 } from "@/lib/schoolDirectory";
 import styles from "./SchoolsDirectory.module.css";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
@@ -15,15 +16,20 @@ import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 export default function SchoolsDirectory({ schools }: { schools: DirectorySchool[] }) {
   const [search, setSearch] = useState("");
   const [conferenceFilter, setConferenceFilter] = useState("");
+  const [footballFilter, setFootballFilter] = useState<FootballClassification | "">("");
 
   const conferences = useMemo(() => getConferenceOptions(schools), [schools]);
   const filteredSchools = useMemo(
-    () => filterDirectorySchools(schools, search, conferenceFilter),
-    [schools, search, conferenceFilter],
+    () => filterDirectorySchools(schools, search, conferenceFilter, footballFilter),
+    [schools, search, conferenceFilter, footballFilter],
   );
 
-  const isFiltered = Boolean(search.trim() || conferenceFilter);
-  const clearFilters = () => { setSearch(""); setConferenceFilter(""); };
+  const isFiltered = Boolean(search.trim() || conferenceFilter || footballFilter);
+  const clearFilters = () => {
+    setSearch("");
+    setConferenceFilter("");
+    setFootballFilter("");
+  };
 
   return (
     <section className={styles.section} aria-labelledby="school-directory-heading">
@@ -61,6 +67,18 @@ export default function SchoolsDirectory({ schools }: { schools: DirectorySchool
             {conferences.map(([abbreviation, name]) => (
               <option key={abbreviation} value={abbreviation}>{abbreviation} — {name}</option>
             ))}
+          </select>
+        </div>
+        <div className={styles.selectGroup}>
+          <label className={styles.controlLabel} htmlFor="school-football-filter">Football classification</label>
+          <select id="school-football-filter" value={footballFilter} onChange={(event) => {
+            const value = event.target.value;
+            setFootballFilter(value === "fbs" || value === "fcs" || value === "none" ? value : "");
+          }}>
+            <option value="">All Division I</option>
+            <option value="fbs">FBS</option>
+            <option value="fcs">FCS</option>
+            <option value="none">No Division I football</option>
           </select>
         </div>
         {isFiltered && (
@@ -115,7 +133,7 @@ export default function SchoolsDirectory({ schools }: { schools: DirectorySchool
       ) : (
         <div className={styles.emptyState}>
           <p className={styles.emptyTitle}>No schools found with those filters.</p>
-          <p>Try another name or choose a different conference.</p>
+          <p>Try another name or change your filters.</p>
           <button type="button" onClick={clearFilters}>Show all schools</button>
         </div>
       )}

@@ -6,7 +6,10 @@ export type SchoolConference = {
   ConferenceSecondaryColor: string;
 };
 
+export type FootballClassification = "fbs" | "fcs" | "none";
+
 export type DirectorySchool = {
+  footballClassification?: FootballClassification;
   SchoolID: number;
   SchoolName: string;
   Nickname: string | null;
@@ -56,9 +59,11 @@ export function filterDirectorySchools(
   schools: DirectorySchool[],
   search: string,
   conferenceFilter: string,
+  footballFilter: FootballClassification | "" = "",
 ): DirectorySchool[] {
   const term = search.trim().toLocaleLowerCase();
   return schools.filter((school) => {
+    if (footballFilter && school.footballClassification !== footballFilter) return false;
     const conferences = getSchoolConferences(school);
     if (conferenceFilter && !conferences.some((conference) => conference.ConferenceAbbreviation === conferenceFilter)) {
       return false;

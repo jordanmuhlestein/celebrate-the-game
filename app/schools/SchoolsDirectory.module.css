@@ -6,7 +6,7 @@
 .results strong { font-weight: 800; color: #234448; }
 .filterPanel {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(210px, 290px) auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 260px) minmax(180px, 220px) auto;
   align-items: end;
   gap: 15px;
   min-width: 0;

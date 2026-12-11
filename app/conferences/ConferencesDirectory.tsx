@@ -15,6 +15,11 @@ type Conference = {
   ConferenceDescription: string | null;
 };
 
+const fbsConferenceSlugs = new Set([
+  "aac", "acc", "big-12", "big-ten", "cusa", "mac",
+  "mountain-west", "pac-12", "sec", "sun-belt",
+]);
+
 export default function ConferencesDirectory({
   conferences,
   schoolCounts,
@@ -22,6 +27,16 @@ export default function ConferencesDirectory({
   conferences: Conference[];
   schoolCounts: Record<number, number>;
 }) {
+  const sorted = [...conferences].sort((a, b) =>
+    (getConferencePilot(a.ConferenceSlug)?.name ?? a.ConferenceName)
+      .localeCompare(getConferencePilot(b.ConferenceSlug)?.name ?? b.ConferenceName, "en-US"),
+  );
+  const groups = [
+    { title: "FBS conferences", entries: sorted.filter(({ ConferenceSlug }) => fbsConferenceSlugs.has(ConferenceSlug)) },
+    { title: "Other Division I conferences", entries: sorted.filter(({ ConferenceSlug }) =>
+      !fbsConferenceSlugs.has(ConferenceSlug) && ConferenceSlug !== "independents") },
+    { title: "Football independents", entries: sorted.filter(({ ConferenceSlug }) => ConferenceSlug === "independents") },
+  ];
   return (
     <section className={styles.section} aria-labelledby="conference-list-heading">
       <div className={styles.sectionHeading}>
@@ -31,49 +46,50 @@ export default function ConferencesDirectory({
         </div>
         <p className={styles.results}><strong>{conferences.length}</strong> entries in the guide</p>
       </div>
-      <div className={styles.listHeading}>
-        <p>Browse the guides <span aria-hidden="true">—</span> A to Z</p>
-        <span>Explore the member schools behind every league, plus the FBS Independents category.</span>
-      </div>
-      <div className={styles.grid}>
-        {conferences.map((conference) => {
-          const pilot = getConferencePilot(conference.ConferenceSlug);
-          const hasPilotColors = pilot ? pilot.colors != null : true;
-          const first = validColorHex(pilot ? pilot.colors?.primary : conference.ConferencePrimaryColor) ?? "#234448";
-          const second = validColorHex(pilot ? pilot.colors?.secondary : conference.ConferenceSecondaryColor) ?? "#D5A14A";
-          const count = pilot?.fullMembers.length ?? schoolCounts[conference.ConferenceID] ?? 0;
-          const foundedYear = pilot?.foundedYear === undefined ? conference.FoundedYear : pilot.foundedYear;
-          return (
-            <Link key={conference.ConferenceID} href={`/conferences/${conference.ConferenceSlug}`} className={styles.card}>
-              {hasPilotColors && <div className={styles.cardRail} aria-hidden="true">
-                <span style={{ backgroundColor: first }} />
-                <span style={{ backgroundColor: second }} />
-              </div>}
-              <div className={styles.cardContent}>
-                <p className={styles.cardEyebrow}>{pilot?.isCategory ? "Football category" : "Conference guide"}</p>
-                <div className={styles.cardIdentity}>
-                  <div className={`${styles.conferenceMark} ${!hasPilotColors ? styles.conferenceMarkNeutral : ""}`} style={hasPilotColors ? { backgroundColor: first, color: readableTextOn(first) } : undefined} aria-hidden="true">
-                    <span>{pilot?.shortName ?? conference.ConferenceAbbreviation}</span>
-                    {hasPilotColors && <span className={styles.conferenceMarkStripe} style={{ backgroundColor: second }} />}
+      {groups.filter(({ entries }) => entries.length > 0).map(({ title, entries }) => (
+        <div className={styles.group} key={title}>
+          <h3 className={styles.groupHeading}>{title}</h3>
+          <div className={styles.grid}>
+            {entries.map((conference) => {
+              const pilot = getConferencePilot(conference.ConferenceSlug);
+              const hasPilotColors = pilot ? pilot.colors != null : true;
+              const first = validColorHex(pilot ? pilot.colors?.primary : conference.ConferencePrimaryColor) ?? "#234448";
+              const second = validColorHex(pilot ? pilot.colors?.secondary : conference.ConferenceSecondaryColor) ?? "#D5A14A";
+              const count = pilot?.fullMembers.length ?? schoolCounts[conference.ConferenceID] ?? 0;
+              const foundedYear = pilot?.foundedYear === undefined ? conference.FoundedYear : pilot.foundedYear;
+              return (
+                <Link key={conference.ConferenceID} href={`/conferences/${conference.ConferenceSlug}`} className={styles.card}>
+                  {hasPilotColors && <div className={styles.cardRail} aria-hidden="true">
+                    <span style={{ backgroundColor: first }} />
+                    <span style={{ backgroundColor: second }} />
+                  </div>}
+                  <div className={styles.cardContent}>
+                    <p className={styles.cardEyebrow}>{pilot?.isCategory ? "Football category" : "Conference guide"}</p>
+                    <div className={styles.cardIdentity}>
+                      <div className={`${styles.conferenceMark} ${!hasPilotColors ? styles.conferenceMarkNeutral : ""}`} style={hasPilotColors ? { backgroundColor: first, color: readableTextOn(first) } : undefined} aria-hidden="true">
+                        <span>{pilot?.shortName ?? conference.ConferenceAbbreviation}</span>
+                        {hasPilotColors && <span className={styles.conferenceMarkStripe} style={{ backgroundColor: second }} />}
+                      </div>
+                      <h4>{pilot?.name ?? conference.ConferenceName}</h4>
+                    </div>
+                    <p className={styles.description}>{pilot?.directorySummary ?? conference.ConferenceDescription ?? "Discover the schools and traditions of this conference."}</p>
+                    <div className={styles.details}>
+                      <div className={styles.schoolCount}><strong>{count}</strong><span>{pilot?.programCountLabel ?? (pilot ? "Full institutions" : `Member ${count === 1 ? "school" : "schools"}`)}</span></div>
+                      {foundedYear != null && foundedYear > 0 && (
+                        <div className={styles.founded}><span>Founded</span><strong>{foundedYear}</strong></div>
+                      )}
+                    </div>
                   </div>
-                  <h3>{pilot?.name ?? conference.ConferenceName}</h3>
-                </div>
-                <p className={styles.description}>{pilot?.directorySummary ?? conference.ConferenceDescription ?? "Discover the schools and traditions of this conference."}</p>
-                <div className={styles.details}>
-                  <div className={styles.schoolCount}><strong>{count}</strong><span>{pilot?.programCountLabel ?? (pilot ? "Full institutions" : `Member ${count === 1 ? "school" : "schools"}`)}</span></div>
-                  {foundedYear != null && foundedYear > 0 && (
-                    <div className={styles.founded}><span>Founded</span><strong>{foundedYear}</strong></div>
-                  )}
-                </div>
-              </div>
-              <div className={styles.cardFooter}>
-                <span>{pilot?.isCategory ? "Explore this category" : "Explore this conference"}</span>
-                <span className={styles.cardArrow} aria-hidden="true">↗</span>
-              </div>
-            </Link>
-          );
-        })}
-      </div>
+                  <div className={styles.cardFooter}>
+                    <span>{pilot?.isCategory ? "Explore this category" : "Explore this conference"}</span>
+                    <span className={styles.cardArrow} aria-hidden="true">↗</span>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      ))}
       {conferences.length === 0 && <p className={styles.emptyState}>Conference information is not available at the moment.</p>}
     </section>
   );

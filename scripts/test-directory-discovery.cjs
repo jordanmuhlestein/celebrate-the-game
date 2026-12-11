@@ -53,6 +53,20 @@ test('conference filter combines with search and handles missing relation', () =
   assert.equal(filterDirectorySchools(schools, 'Tempe', 'MW').length, 0);
   assert.equal(filterDirectorySchools(schools, '', 'Big 12').length, 1);
 });
+test('football classification combines with conference and school search', () => {
+  const classified = [
+    { ...schools[0], footballClassification: 'fbs' },
+    { ...schools[1], footballClassification: 'fcs' },
+    { ...schools[2], footballClassification: 'none' },
+    { ...schools[2], SchoolSlug: 'classification-pending' },
+  ];
+  assert.deepEqual(filterDirectorySchools(classified, '', '', 'fbs').map((school) => school.SchoolSlug), ['arizona-state']);
+  assert.deepEqual(filterDirectorySchools(classified, 'Colorado', 'MW', 'fcs').map((school) => school.SchoolSlug), ['air-force']);
+  assert.deepEqual(filterDirectorySchools(classified, '', '', 'none').map((school) => school.SchoolSlug), ['independent']);
+  assert.equal(filterDirectorySchools(classified, 'Arizona', 'Big 12', 'fcs').length, 0);
+  assert.deepEqual(filterDirectorySchools(classified, '', ''), classified);
+});
+
 test('clearing filters restores the full original list and order', () => {
   assert.deepEqual(filterDirectorySchools(schools, '', ''), schools);
 });
