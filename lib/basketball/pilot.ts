@@ -2,6 +2,7 @@ import athleticsColors from "@/lib/verifiedAthleticColorPalettes.json";
 import initial from "./stories.json";
 import expanded from "./expanded-stories.json";
 import accGroupOne from "./acc-group-one-stories.json";
+import bigTenPacific from "./big-ten-pacific-stories.json";
 import bigTenEast from "./big-ten-east-stories.json";
 import bigTenWest from "./big-ten-west-stories.json";
 import bigTenMichigan from "./big-ten-michigan-stories.json";
@@ -29,8 +30,15 @@ const bigTenIllinoisEnabled = basketballFixtureEnabled() || process.env.CTG_BASK
 const bigTenMichiganEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_BIG_TEN_MICHIGAN === "1";
 const bigTenWestEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_BIG_TEN_WEST === "1";
 const bigTenEastEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_BIG_TEN_EAST === "1";
+const bigTenPacificEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_BIG_TEN_PACIFIC === "1";
 const activeLineup = {
   ...basketballLineup,
+  ...(bigTenPacificEnabled ? {
+    "oregon": { label: "Oregon", name: "University of Oregon" },
+    "washington": { label: "Washington", name: "University of Washington" },
+    "ucla": { label: "UCLA", name: "University of California, Los Angeles" },
+    "usc": { label: "USC", name: "University of Southern California" },
+  } : {}),
   ...(bigTenEastEnabled ? {
     "ohio-state": { label: "Ohio State", name: "The Ohio State University" },
     "penn-state": { label: "Penn State", name: "Pennsylvania State University" },
@@ -75,9 +83,9 @@ const activeLineup = {
 };
 
 const data = {
-  sources: { ...initial.sources, ...expanded.sources, ...accGroupOne.sources, ...accGroupTwo.sources, ...pac12Opening.sources, ...pac12Next.sources, ...pac12Northwest.sources, ...pac12Final.sources, ...bigTenOpening.sources, ...bigTenIllinois.sources, ...bigTenMichigan.sources, ...bigTenWest.sources, ...bigTenEast.sources },
-  articles: { ...initial.articles, ...expanded.articles, ...(accGroupOneEnabled ? accGroupOne.articles : {}), ...(accGroupTwoEnabled ? accGroupTwo.articles : {}), ...(gonzagaEnabled ? pac12Opening.articles : {}), ...(pac12NextEnabled ? pac12Next.articles : {}), ...(pac12NorthwestEnabled ? pac12Northwest.articles : {}), ...(pac12FinalEnabled ? pac12Final.articles : {}), ...(bigTenOpeningEnabled ? bigTenOpening.articles : {}), ...(bigTenIllinoisEnabled ? bigTenIllinois.articles : {}), ...(bigTenMichiganEnabled ? bigTenMichigan.articles : {}), ...(bigTenWestEnabled ? bigTenWest.articles : {}), ...(bigTenEastEnabled ? bigTenEast.articles : {}) },
-  experiences: [...initial.experiences, ...expanded.experiences, ...(accGroupOneEnabled ? accGroupOne.experiences : []), ...(accGroupTwoEnabled ? accGroupTwo.experiences : []), ...(gonzagaEnabled ? pac12Opening.experiences : []), ...(pac12NextEnabled ? pac12Next.experiences : []), ...(pac12NorthwestEnabled ? pac12Northwest.experiences : []), ...(pac12FinalEnabled ? pac12Final.experiences : []), ...(bigTenOpeningEnabled ? bigTenOpening.experiences : []), ...(bigTenIllinoisEnabled ? bigTenIllinois.experiences : []), ...(bigTenMichiganEnabled ? bigTenMichigan.experiences : []), ...(bigTenWestEnabled ? bigTenWest.experiences : []), ...(bigTenEastEnabled ? bigTenEast.experiences : [])],
+  sources: { ...initial.sources, ...expanded.sources, ...accGroupOne.sources, ...accGroupTwo.sources, ...pac12Opening.sources, ...pac12Next.sources, ...pac12Northwest.sources, ...pac12Final.sources, ...bigTenOpening.sources, ...bigTenIllinois.sources, ...bigTenMichigan.sources, ...bigTenWest.sources, ...bigTenEast.sources, ...bigTenPacific.sources },
+  articles: { ...initial.articles, ...expanded.articles, ...(accGroupOneEnabled ? accGroupOne.articles : {}), ...(accGroupTwoEnabled ? accGroupTwo.articles : {}), ...(gonzagaEnabled ? pac12Opening.articles : {}), ...(pac12NextEnabled ? pac12Next.articles : {}), ...(pac12NorthwestEnabled ? pac12Northwest.articles : {}), ...(pac12FinalEnabled ? pac12Final.articles : {}), ...(bigTenOpeningEnabled ? bigTenOpening.articles : {}), ...(bigTenIllinoisEnabled ? bigTenIllinois.articles : {}), ...(bigTenMichiganEnabled ? bigTenMichigan.articles : {}), ...(bigTenWestEnabled ? bigTenWest.articles : {}), ...(bigTenEastEnabled ? bigTenEast.articles : {}), ...(bigTenPacificEnabled ? bigTenPacific.articles : {}) },
+  experiences: [...initial.experiences, ...expanded.experiences, ...(accGroupOneEnabled ? accGroupOne.experiences : []), ...(accGroupTwoEnabled ? accGroupTwo.experiences : []), ...(gonzagaEnabled ? pac12Opening.experiences : []), ...(pac12NextEnabled ? pac12Next.experiences : []), ...(pac12NorthwestEnabled ? pac12Northwest.experiences : []), ...(pac12FinalEnabled ? pac12Final.experiences : []), ...(bigTenOpeningEnabled ? bigTenOpening.experiences : []), ...(bigTenIllinoisEnabled ? bigTenIllinois.experiences : []), ...(bigTenMichiganEnabled ? bigTenMichigan.experiences : []), ...(bigTenWestEnabled ? bigTenWest.experiences : []), ...(bigTenEastEnabled ? bigTenEast.experiences : []), ...(bigTenPacificEnabled ? bigTenPacific.experiences : [])],
 };
 
 export const basketballPreviewEnabled = () =>

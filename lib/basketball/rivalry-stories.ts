@@ -4,6 +4,78 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "victory-bell-usc-ucla": {
+    men: {
+      schoolSlugs: ["usc", "ucla"],
+      body: [
+        "In 2026 the USC and UCLA men met at Pauley Pavilion in February and at Galen Center in March. Fans could follow the same matchup from Westwood to USC’s campus and hear how two different student crowds react when someone wearing familiar visiting colors comes through the door.",
+        "If you’ve only made one of the trips, ask an opposing fan what they’d point out first about their arena. Let them tell you how they know when it’s time to look up from the court and listen. When it’s your turn to host, find a place to meet and tell them where you’ve been watching from all these years.",
+      ],
+      sources: [
+        { label: "USC Athletics · Men’s rivalry visit to Pauley", href: "https://usctrojans.com/news/2026/2/23/mens-basketball-usc-mens-basketball-faces-crosstown-rival-ucla" },
+        { label: "USC Athletics · Men’s home meeting at Galen", href: "https://usctrojans.com/news/2026/3/7/usc-mens-basketball-drops-regular-season-finale-to-ucla" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["usc", "ucla"],
+      body: [
+        "The 2026–27 UCLA women’s conference schedule includes two games against rival USC. Pauley Pavilion and Galen Center give longtime fans two sets of players’ names to look for and two ways to pass along a story about the city’s women’s basketball history.",
+        "Take somebody who has only seen one side of the matchup and find time to make both visits if you can. At Galen, ask a Trojan fan about the jerseys retired for Cheryl Miller and Lisa Leslie. At Pauley, let a Bruin describe the women’s teams they remember. Then ask the newest visitor what impressed them about the players who are there now.",
+      ],
+      sources: [
+        { label: "UCLA Athletics · Women’s crosstown home-and-home", href: "https://uclabruins.com/news/2026/09/16/big-ten-announces-2026-27-womens-basketball-conference-schedule" },
+        { label: "USC Athletics · Women’s basketball jersey ceremony", href: "https://usctrojans.com/news/2006/10/17/USC_To_Retire_Jerseys_For_Cheryl_Miller_And_Lisa_Leslie" },
+      ],
+    },
+  },
+  "oregon-state-rivalry": {
+    men: {
+      schoolSlugs: ["oregon", "oregon-state"],
+      body: [
+        "Oregon State dates the men’s basketball rivalry with Oregon to 1903. When the Beavers announced a 2026 meeting at Portland’s Moda Center, they gave fans who knew the two campus courts a third place to get together. People who followed the old games in Eugene or Corvallis could take the same school colors and a set of familiar stories into a different room.",
+        "If you catch the matchup in any venue, ask a fan from the other campus what part of their basketball home they would show you first. Maybe they’ve been telling people where to look for the Ralph Miller Court name at Gill or how to spot the trees on the floor in Eugene. The answers give you two more places to go after the game.",
+      ],
+      sources: [
+        { label: "Oregon State Athletics · Men’s series history", href: "https://osubeavers.com/news/2015/10/26/210453689" },
+        { label: "Oregon State Athletics · Men’s meeting in Portland", href: "https://osubeavers.com/news/2026/10/16/mens-basketball-beavers-to-face-ducks-at-moda-center" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["oregon", "oregon-state"],
+      body: [
+        "The women returned to their rivalry in Eugene in December 2025 after a year away. Oregon State announced a return game at Gill Coliseum for December 2026 and invited fans to wear orange. A home-and-home gives people who have seen only one building a good reason to visit the other.",
+        "Let the friend who knows the arena take the lead on where to meet. Once you find your seats, ask which part of the court they end up watching first. The women give families on both sides a new detail to talk about each time they make the trip.",
+      ],
+      sources: [
+        { label: "Oregon State Athletics · Women’s rivalry renewal in Eugene", href: "https://osubeavers.com/news/2025/12/2/womens-basketball-rivalry-renewed-in-eugene" },
+        { label: "Oregon State Athletics · Women’s return game at Gill", href: "https://osubeavers.com/news/2026/12/9/womens-basketball-beavers-host-oregon-in-orange-out-sunday" },
+      ],
+    },
+  },
+  "apple-cup": {
+    men: {
+      schoolSlugs: ["washington", "washington-state"],
+      body: [
+        "Washington’s men’s basketball notes take the rivalry with Washington State back to a February 1910 game on the Palouse. When Washington invited the Cougars to Seattle for an exhibition in 2026, a familiar opponent gave people a reason to see winter basketball before the regular season had started.",
+        "Find the student crowd when you see the men at Hec Ed or in Pullman. Ask somebody on the opposite side how they first found their seats in the building they know best. You’ll have one more way to picture a rivalry that gives the two campuses a reason to meet indoors.",
+      ],
+      sources: [
+        { label: "Washington Athletics · Men’s series history", href: "https://gohuskies.com/documents/download/2025/11/14/2025-26_MBB_Opponent_Game_Notes_Game_Four_Washington_State.pdf#page=5" },
+        { label: "Washington Athletics · 2026 men’s exhibition", href: "https://gohuskies.com/news/2026/8/25/mens-basketball-husky-hoops-announces-2026-27-non-conference-schedule" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["washington", "washington-state"],
+      body: [
+        "Washington used the Apple Cup name when its women visited Washington State in November 2026. The basketball series gives a family that usually follows the matchup in autumn another date to check and a different route to learn once everyone reaches campus.",
+        "If you can watch the women with somebody who knows the other team’s home, ask what they’d point out before tipoff. The answer may have as much to do with their usual seat or who they used to go with as it does with any game. Give them a chance to tell the rest of that story on your way out.",
+      ],
+      sources: [
+        { label: "Washington Athletics · Women’s Apple Cup in Pullman", href: "https://gohuskies.com/game-center/25568" },
+        { label: "Washington Athletics · Women’s opponent history", href: "https://gohuskies.com/sports/wbball/opponent-history/washington-state/45" },
+      ],
+    },
+  },
   "michigan-ohio-state": {
     men: {
       schoolSlugs: ["michigan", "ohio-state"],
