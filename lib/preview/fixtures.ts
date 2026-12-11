@@ -1,3 +1,4 @@
+import accGroupOneFootball from "./acc-group-one-football.json";
 import returningExperiences from "./pilot-returning-experiences.json";
 import footballExperienceStories from "./football-experiences.json";
 
@@ -199,19 +200,6 @@ const byuExperiences = [
   display_order: index + 2,
 }));
 
-const existingPilotExperiences = returningExperiences
-  .filter((story) => !byuExperiences.some((experience) => experience.experience_slug === story.slug))
-  .map((story, index) => {
-    const school = schools.find((entry) => entry.SchoolSlug === story.school);
-    if (!school) throw new Error(`Missing preview school for ${story.slug}`);
-    return {
-      experience_id: 50 + index, experience_slug: story.slug, experience_name: story.title,
-      short_description: story.intro, full_description: story.body, official_url: story.official,
-      experience_type: "Campus tradition", sport_scope: story.football ? "Football" : "All sports",
-      school_id: school.SchoolID, schools: school, display_order: index + 15,
-    };
-  });
-
 const schoolFootballExperiences = footballExperienceStories.map((story, index) => {
   const school = schools.find((entry) => entry.SchoolSlug === (story.slug.startsWith("duke-") ? "duke" : "north-carolina"));
   if (!school) throw new Error(`Missing preview school for ${story.slug}`);
@@ -288,6 +276,19 @@ const additionalSchoolFixtures = Object.entries(additionalSchoolNames)
     NotesForVisitingFans: null,
     school_aliases: [],
   }));
+
+const existingPilotExperiences = [...returningExperiences, ...accGroupOneFootball]
+  .filter((story) => !byuExperiences.some((experience) => experience.experience_slug === story.slug))
+  .map((story, index) => {
+    const school = [...schools, ...additionalSchoolFixtures].find((entry) => entry.SchoolSlug === story.school);
+    if (!school) throw new Error(`Missing preview school for ${story.slug}`);
+    return {
+      experience_id: 50 + index, experience_slug: story.slug, experience_name: story.title,
+      short_description: story.intro, full_description: story.body, official_url: story.official,
+      experience_type: "Campus tradition", sport_scope: story.football ? "Football" : "All sports",
+      school_id: school.SchoolID, schools: school, display_order: index + 15,
+    };
+  });
 
 export const fixtureTables = {
   conferences,

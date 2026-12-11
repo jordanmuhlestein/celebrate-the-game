@@ -73,8 +73,8 @@ export default async function HomePage(){
   </div></section>
   {basketballLaunchFeatureVisible(now) && <section className={styles.section} aria-labelledby="basketball-preview-title"><div className={styles.shell}>
     <p className={styles.eyebrow}>Worth Celebrating · Basketball</p>
-    <h2 id="basketball-preview-title" className={styles.sectionHeading}>Ten schools. Twenty basketball teams.</h2>
-    <p className={styles.intro}>Start with a school you know, then follow a rivalry or game-day tradition to another basketball home. Our first ten schools are ready to explore.</p>
+    <h2 id="basketball-preview-title" className={styles.sectionHeading}>Basketball traditions worth exploring.</h2>
+    <p className={styles.intro}>Start with a school you know, then follow a rivalry or game-day tradition to another basketball home. Browse the schools with both teams ready to explore.</p>
     <div className="flex flex-wrap gap-4">
       <Link className={styles.searchLink} href="/schools?sport=basketball">Browse basketball schools ↗</Link>
       <Link className={styles.searchLink} href={`/rivalries/${basketballRivalryId}`}>Explore the rivalry ↗</Link>

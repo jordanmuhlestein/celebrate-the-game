@@ -44,7 +44,8 @@ export default async function ExperiencePage({
       </section>
       <section className="space-y-2 pt-5" aria-labelledby="if-you-go">
         <h2 id="if-you-go">If you go</h2>
-        <p>{basketball.venue}. Check the venue’s current hours or event schedule before leaving. For a game, arrive with enough time to find your seat before tipoff.</p>
+        <p>{basketball.venue}.</p>
+        <p>{"visit" in basketball && typeof basketball.visit === "string" ? basketball.visit : "Check the venue’s current hours or event schedule before leaving. For a game, arrive with enough time to find your seat before tipoff."}</p>
         <p><a href={basketballSources(basketball.refs)[0].href}>Official visitor information →</a></p>
       </section>
     </PilotStory>;
