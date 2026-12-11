@@ -1,4 +1,4 @@
-import { basketballRivalryStories, tennesseeUconnRivalry } from "@/lib/basketball/rivalry-stories";
+import { getPublishedBasketballRivalry, tennesseeUconnRivalry } from "@/lib/basketball/rivalry-stories";
 import { teamLabels } from "@/lib/basketball/sports";
 import { basketballPreviewEnabled } from "@/lib/basketball/pilot";
 import type { Metadata } from "next";
@@ -107,7 +107,7 @@ export default function RivalryStoriesPage() {
  const preview = basketballPreviewEnabled();
  const pilotEntries = preview ? [
    ...entries.map((entry) => {
-     const basketball = basketballRivalryStories[entry.id];
+     const basketball = getPublishedBasketballRivalry(entry.id);
      return basketball ? { ...entry, sport: ["Football", ...Object.keys(basketball).map((team) => teamLabels[team as keyof typeof teamLabels])].join(" · ") } : entry;
    }),
    { id: tennesseeUconnRivalry.id, title: tennesseeUconnRivalry.title, sport: teamLabels.women,

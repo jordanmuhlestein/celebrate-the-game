@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { basketballTeams, pilotArticles, pilotExperiences } from "@/lib/basketball/pilot";
+import { hasBasketballCoverage, basketballTeams, pilotArticles, pilotExperiences } from "@/lib/basketball/pilot";
 import { footballPilots } from "@/lib/basketball/football";
 import { returningBasketballExperiences, returningFootball, teamRivalries } from "@/lib/basketball/lineup";
 import { basketballRivalryId, teamLabels } from "@/lib/basketball/sports";
@@ -44,7 +44,7 @@ export default function BasketballSections({ slug, experiences }: { slug: string
             .map((entry) => ({ href: `#${entry.experience_slug}`, label: `${entry.experience_name} ↓` })),
           ...pilotExperiences.filter((entry) => entry.school === slug && entry.sports.includes(team)).map((entry) =>
             ({ href: `#${entry.id}`, label: `${entry.title} ↓` })),
-          ...(rivalry?.teams.includes(team) ? [{ href: `/rivalries/${rivalry.id}#basketball-${team}`, label: `${rivalry.name} →` }] : []),
+          ...(rivalry?.teams.includes(team) && (!rivalry.schools || rivalry.schools.every(hasBasketballCoverage)) ? [{ href: `/rivalries/${rivalry.id}#basketball-${team}`, label: `${rivalry.name} →` }] : []),
         ],
       }];
     }),
