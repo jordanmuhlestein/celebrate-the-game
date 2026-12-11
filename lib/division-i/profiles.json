@@ -92,6 +92,10 @@
       {
         "name": "White",
         "hex": "#FFFFFF"
+      },
+      {
+        "name": "Gray",
+        "hex": "#C8C9C7"
       }
     ],
     "sources": [
@@ -106,6 +110,10 @@
       {
         "label": "Athletics quick facts",
         "url": "https://gculopes.com/sports/2010/1/19/GEN_0119104352"
+      },
+      {
+        "label": "GCU Athletic Brand Standards",
+        "url": "https://gculopes.com/sports/2018/9/20/athletic-brand-standards"
       }
     ]
   },
