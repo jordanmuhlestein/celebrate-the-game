@@ -56,6 +56,35 @@ jobs:
       - name: Validate conference membership timelines
         run: npm run test:conference-timelines
 
+      # TEMPORARY LOCKFILE-ONLY REPAIR PROBE. REMOVE BEFORE MERGING.
+      # No secrets or write permission; npm scripts suppressed. Never touches main.
+      - name: Propose dependency security repair (temporary diagnostic)
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm audit fix --package-lock-only --ignore-scripts --no-fund >/tmp/ctg-audit-fix-output.txt 2>&1 || true
+          cat /tmp/ctg-audit-fix-output.txt | tail -n 30
+          node <<'NODE'
+          const fs = require('node:fs');
+          const cp = require('node:child_process');
+          const before = JSON.parse(cp.execFileSync('git', ['show','HEAD:package-lock.json'], {encoding:'utf8'}));
+          const after = JSON.parse(fs.readFileSync('package-lock.json','utf8'));
+          const previous = before.packages || {};
+          const current = after.packages || {};
+          const changed = {};
+          const removed = [];
+          for (const [key, value] of Object.entries(current)) {
+            if (JSON.stringify(value) !== JSON.stringify(previous[key])) changed[key] = value;
+          }
+          for (const key of Object.keys(previous)) if (!(key in current)) removed.push(key);
+          const delta = JSON.stringify({changed,removed,other:Object.fromEntries(Object.entries(after).filter(([key]) => key !== 'packages'))});
+          console.log('CTG_DELTA_START', Object.keys(changed).length, 'changed', removed.length,'removed');
+          for(let i=0,j=0;i<delta.length;i+=2500,j++) console.log('CTG_DELTA_CHUNK|' + String(j).padStart(5,'0') + '|' + delta.slice(i,i+2500));
+          console.log('CTG_DELTA_DONE',delta.length);
+          NODE
+          npm audit --json >/tmp/ctg-audit-fixed.json || true
+          node -e 'const a=require("/tmp/ctg-audit-fixed.json"); console.log("CTG_AFTER_AUDIT",JSON.stringify(a.metadata?.vulnerabilities||{}));'
+
   fixture-preview:
     name: Fixture preview isolation
     runs-on: ubuntu-latest
