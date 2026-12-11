@@ -2,7 +2,7 @@
 
 import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 
 function FeedbackForm({
   sourcePage,
@@ -32,7 +32,7 @@ function FeedbackForm({
 
     setLoading(true);
 
-    const { error } = await supabase
+    const { error } = await getSupabase()
       .from("feedback")
       .insert([
         {
