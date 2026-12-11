@@ -4605,5 +4605,1913 @@
         "url": "https://www.pacific.edu/sites/default/files/users/user245/UPac_BrandGuidelines_Final_compressed.pdf#page=26"
       }
     ]
+  },
+  "canisius-university": {
+    "nickname": "Golden Griffins",
+    "city": "Buffalo",
+    "state": "NY",
+    "foundingYear": 1870,
+    "universityType": "Private Jesuit university",
+    "enrollment": 3120,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Canisius University traces its roots to 1870 in Buffalo. The Golden Griffins compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Blue (PMS 289)",
+        "hex": "#0E2756",
+        "approximate": true
+      },
+      {
+        "name": "Gold (PMS 124)",
+        "hex": "#FFBA00",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/canisius.sidearmsports.com/documents/2024/8/9/24-25_Quick_Facts.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/maacconf.sidearmsports.com/documents/2021/12/21/MAAC_Branding_Guide_2020_21_2_2_22.pdf#page=11"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/canisius-college-colors/"
+      }
+    ]
+  },
+  "fairfield-university": {
+    "nickname": "Stags",
+    "city": "Fairfield",
+    "state": "CT",
+    "foundingYear": 1942,
+    "universityType": "Private Jesuit university",
+    "enrollment": 6640,
+    "enrollmentPeriod": "Fall 2025, Fairfield campus",
+    "intro": "Fairfield University traces its roots to 1942 in Fairfield. The Stags compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Cardinal Red",
+        "hex": "#E0143E",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fairfielduni.sidearmsports.com/documents/2025/3/27/Fairfield_University_Athletics_Visiting_Team_Guide.pdf#page=5"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.fairfield.edu/_files/documents/pdfs/institutional-research_fact-sheet_2025-2026.pdf#page=2"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/fairfield-university-colors/"
+      }
+    ],
+    "motto": "Per Fidem Ad Plenam Veritatem (Through Faith to Full Truth)"
+  },
+  "iona-university": {
+    "nickname": "Gaels",
+    "city": "New Rochelle",
+    "state": "NY",
+    "foundingYear": 1940,
+    "universityType": "Private Catholic university",
+    "enrollment": 4041,
+    "enrollmentPeriod": "University fast facts",
+    "intro": "Iona University traces its roots to 1940 in New Rochelle. The Gaels compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#6F2C3E"
+      },
+      {
+        "name": "Gold",
+        "hex": "#F0AB00"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://static.ionagaels.com/custompages/stats/mbasketball/2026-27/gamenotes/26-11-20-KansasCity.pdf#page=23"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.iona.edu/offices/university-marketing-and-communications/university-branding/color-font-graphics"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.iona.edu/about-iona-university/fast-facts"
+      }
+    ]
+  },
+  "manhattan-university": {
+    "nickname": "Jaspers",
+    "city": "Bronx",
+    "state": "NY",
+    "foundingYear": 1853,
+    "universityType": "Private Lasallian Catholic university",
+    "enrollment": 3495,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Manhattan University traces its history to 1853 and moved to its Riverdale campus in the Bronx in 1923. The Jaspers compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#00703C",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://manhattan.edu/about/history-of-manhattan-university"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/manhattan.sidearmsports.com/documents/2026/2/10/_25-26_Manhattan_WBB_Game_Notes_2.12_vs._Niagara.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://content.manhattan.edu/marcom/athletic_colors_0.pdf#page=1"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/manhattan-college-colors/"
+      }
+    ]
+  },
+  "marist-university": {
+    "nickname": "Red Foxes",
+    "city": "Poughkeepsie",
+    "state": "NY",
+    "foundingYear": 1929,
+    "universityType": "Private university",
+    "enrollment": 5037,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Marist University traces its roots to 1929 in Poughkeepsie. The Red Foxes compete in the Metro Conference and play football in the Pioneer Football League.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#C8102E",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/marist.sidearmsports.com/documents/2026/7/31/Through_2025-26_MBB_record_book_template.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.marist.edu/about/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.marist.edu/documents/d/guest/mu_style-guide_2-12-1#page=21"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/marist-college-colors/"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://pioneer-football.org/standings.aspx?path=football"
+      }
+    ],
+    "footballConference": {
+      "slug": "pioneer-football-league",
+      "name": "Pioneer Football League"
+    }
+  },
+  "merrimack-college": {
+    "nickname": "Warriors",
+    "city": "North Andover",
+    "state": "MA",
+    "foundingYear": 1947,
+    "universityType": "Private Augustinian Catholic college",
+    "enrollment": 6270,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Founded by the Order of St. Augustine in 1947 in North Andover, Merrimack College fields the Warriors in the Metro Conference. Its football team plays as an FCS independent.",
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#003767"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFDD00"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.merrimack.edu/about/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.merrimack.edu/wp-content/uploads/Merrimack-College-Factbook.pdf#page=3"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.merrimack.edu/wp-content/uploads/visual-identity-guidelinespdf.pdf#page=9"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://merrimackathletics.com/sports/football/schedule/2026"
+      }
+    ]
+  },
+  "mount-st-mary-s-university": {
+    "nickname": "Mountaineers",
+    "city": "Emmitsburg",
+    "state": "MD",
+    "foundingYear": 1808,
+    "universityType": "Private Catholic university",
+    "enrollment": 2166,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Mount St. Mary's University traces its roots to 1808 in Emmitsburg. The Mountaineers compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#002F6C",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mountathletics.com/documents/2026/2/11/GM27_Rider.pdf#page=3"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://inside.msmary.edu/more/marketing-and-communications/brand-standards.html"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/mount-st-marys-university-colors/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://msmary.edu/academics/schools-divisions/school-of-education/files/2024-aaqep-annual-report-mount-st-marys-university.pdf#page=1"
+      }
+    ]
+  },
+  "niagara-university": {
+    "nickname": "Purple Eagles",
+    "city": "Lewiston",
+    "state": "NY",
+    "foundingYear": 1856,
+    "universityType": "Private Vincentian Catholic university",
+    "enrollment": 4221,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Niagara University traces its roots to 1856 in Lewiston. The Purple Eagles compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#582C83",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/niagara.sidearmsports.com/documents/2026/2/16/NEW_NUWBB_GM26_MSM.pdf#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/niagara.sidearmsports.com/documents/2026/2/13/NEW_NUWBB_GM25_IONA.pdf#page=2"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/niagara-university-colors/"
+      }
+    ]
+  },
+  "quinnipiac-university": {
+    "nickname": "Bobcats",
+    "city": "Hamden",
+    "state": "CT",
+    "foundingYear": 1929,
+    "universityType": "Private university",
+    "enrollment": 10000,
+    "enrollmentPeriod": "Athletics quick facts, approximate",
+    "intro": "Quinnipiac University traces its roots to 1929 in Hamden. The Bobcats compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#0A2240",
+        "approximate": true
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFB819",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://gobobcats.com/sports/2017/6/19/qu-athletics-quick-facts"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://gobobcats.com/documents/download/2015/12/2/REV_2015_16_QU_Athletics_Staff_Handbook_10222015.pdf#page=19"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/quinnipiac-university-colors/"
+      }
+    ]
+  },
+  "rider-university": {
+    "nickname": "Broncs",
+    "city": "Lawrenceville",
+    "state": "NJ",
+    "foundingYear": 1865,
+    "universityType": "Private university",
+    "enrollment": 4265,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Rider University traces its roots to 1865 in Lawrenceville. The Broncs compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Cranberry",
+        "hex": "#981E32",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Gray",
+        "hex": "#6C6F70",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.rider.edu/about/why-choose-rider/facts-figures"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/rider.sidearmsports.com/documents/2025/11/14/2526MBBGameNotes-Game3-Eastern.pdf#page=2"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/rider-university-colors/"
+      }
+    ]
+  },
+  "sacred-heart-university": {
+    "nickname": "Pioneers",
+    "city": "Fairfield",
+    "state": "CT",
+    "foundingYear": 1963,
+    "universityType": "Private Catholic university",
+    "enrollment": 7204,
+    "enrollmentPeriod": "Fall 2024, undergraduate",
+    "intro": "Sacred Heart University traces its roots to 1963 in Fairfield. The Pioneers compete in the Metro Conference and play football in CAA Football.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#CD1041",
+        "approximate": true
+      },
+      {
+        "name": "Grey"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://sacredheartpioneers.com/documents/download/2026/2/9/WVB_Record_Book_-_Jan2026.pdf#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.sacredheart.edu/about-shu/shu-facts/"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/sacred-heart-university-colors/"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://caasports.com/news/2025/7/22/caa-football-welcomes-sacred-heart-university-as-its-newest-member-for-2026-season.aspx"
+      }
+    ],
+    "footballConference": {
+      "slug": "coastal-athletic-association",
+      "name": "Coastal Athletic Association"
+    }
+  },
+  "saint-peter-s-university": {
+    "nickname": "Peacocks",
+    "city": "Jersey City",
+    "state": "NJ",
+    "foundingYear": 1872,
+    "universityType": "Private Jesuit university",
+    "enrollment": 3500,
+    "enrollmentPeriod": "Athletics quick facts, approximate",
+    "intro": "Saint Peter's University traces its roots to 1872 in Jersey City. The Peacocks compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#0072CE",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/saintpete.sidearmsports.com/documents/2026/2/4/MBB_2_5_2026_Manhattan_Notes.pdf#page=5"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/saintpete.sidearmsports.com/documents/2020/12/30/Saint_Peter_s_Athletics_Visual_Identity_Guidelines_122020.pdf#page=37"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/saint-peters-university-colors/"
+      }
+    ]
+  },
+  "siena-university": {
+    "nickname": "Saints",
+    "city": "Loudonville",
+    "state": "NY",
+    "foundingYear": 1937,
+    "universityType": "Private Franciscan Catholic university",
+    "enrollment": 3469,
+    "enrollmentPeriod": "2026 visiting team guide, undergraduate",
+    "intro": "Siena University traces its roots to 1937 in Loudonville. The Saints compete in the Metro Conference.",
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#006747",
+        "approximate": true
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFC20F",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/sienasaints.com/documents/2026/7/28/Visiting_Team_Guide_July_2026.docx.pdf#page=4"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.siena.edu/offices/presidents-office/exploring-the-transition-to-university-status/"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/siena-college-colors/"
+      }
+    ]
+  },
+  "coppin-state-university": {
+    "nickname": "Eagles",
+    "city": "Baltimore",
+    "state": "MD",
+    "foundingYear": 1900,
+    "universityType": "Public historically Black university",
+    "enrollment": 2790,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Coppin State University traces its roots to 1900 in Baltimore. The Eagles compete in the Mid-Eastern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#003056"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFC915"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.coppin.edu/academics/division-academic-affairs/office-planning-and-assessment/coppin-state-university-quick"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.coppin.edu/sites/default/files/pdf-library/2025-01/CSU_FactSheet.pdf#page=1"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.coppin.edu/sites/default/files/pdf-library/2022-11/091622_CSU_AllIN_BrandStyleGuide%5B1%5D%5B28%5D.pdf#page=7"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.coppin.edu/about/coppin-pride"
+      }
+    ]
+  },
+  "delaware-state-university": {
+    "nickname": "Hornets",
+    "city": "Dover",
+    "state": "DE",
+    "foundingYear": 1891,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 6623,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Delaware State University traces its roots to 1891 in Dover. The Hornets compete in the Mid-Eastern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Columbia Blue (PMS 646)"
+      },
+      {
+        "name": "Red (PMS 032)",
+        "hex": "#EE3124",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://static.dsuhornets.com/pdf/2018dsu_football_visitor_guide.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.desu.edu/news/2025/11/dsu-hits-new-enrollment-record-6623-total-students"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/delaware-state-university-colors/"
+      }
+    ]
+  },
+  "howard-university": {
+    "nickname": "Bison",
+    "city": "Washington",
+    "state": "DC",
+    "foundingYear": 1867,
+    "universityType": "Private historically Black research university",
+    "enrollment": 13043,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Howard University traces its roots to 1867 in Washington. The Bison compete in the Mid-Eastern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Dark Midnight Blue",
+        "hex": "#003A63"
+      },
+      {
+        "name": "Pewter Blue (PMS 2165)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/howard-bison.com/documents/2023/10/3/Howard_FB_-_Howard_vs._Northwestern__10-07-23_.pdf#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://ira.howard.edu/accreditation/student-achievement"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://ouc.howard.edu/our-services/creative-branding-multimedia/colors-typography"
+      }
+    ]
+  },
+  "morgan-state-university": {
+    "nickname": "Bears",
+    "city": "Baltimore",
+    "state": "MD",
+    "foundingYear": 1867,
+    "universityType": "Public historically Black research university",
+    "enrollment": 12000,
+    "enrollmentPeriod": "Fall 2026, more than 12,000",
+    "intro": "Morgan State University traces its roots to 1867 in Baltimore. The Bears compete in the Mid-Eastern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Blue (PMS 288)",
+        "hex": "#002D74",
+        "approximate": true
+      },
+      {
+        "name": "Orange (PMS 1655)",
+        "hex": "#FF4E00",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/morganstatebears.com/documents/2025/8/1/2k25Preseason_Prospectus.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.morgan.edu/news/morgan-appeal-fuels-sixth-consecutive-enrollment-record"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www1.morgan.edu/toolkit/official-colors/"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/morgan-state-university-colors/"
+      }
+    ]
+  },
+  "norfolk-state-university": {
+    "nickname": "Spartans",
+    "city": "Norfolk",
+    "state": "VA",
+    "foundingYear": 1935,
+    "universityType": "Public historically Black university",
+    "enrollment": 6053,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Norfolk State University traces its roots to 1935 in Norfolk. The Spartans compete in the Mid-Eastern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#007A53"
+      },
+      {
+        "name": "Gold",
+        "hex": "#F3D03E"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nsuspartans.com/documents/2026/7/28/2026_NSU_Football_Prospectus_-_7.28.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.nsu.edu/About/Administrative-Offices-Services/Communications-and-Marketing/Brand-and-Visual-Identity/Brand-Logo"
+      }
+    ]
+  },
+  "north-carolina-central-university": {
+    "nickname": "Eagles",
+    "city": "Durham",
+    "state": "NC",
+    "foundingYear": 1910,
+    "universityType": "Public historically Black university",
+    "enrollment": 9160,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "North Carolina Central University traces its roots to 1910 in Durham. The Eagles compete in the Mid-Eastern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#862633",
+        "approximate": true
+      },
+      {
+        "name": "Gray",
+        "hex": "#898D8D",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/unc.sidearmsports.com/documents/2025/11/13/04opp-NCCU.pdf?timestamp=20251113060229#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.nccu.edu/nccu-quick-facts"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/north-carolina-central-university-colors/"
+      }
+    ]
+  },
+  "south-carolina-state-university": {
+    "nickname": "Bulldogs",
+    "city": "Orangeburg",
+    "state": "SC",
+    "foundingYear": 1896,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 2650,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "South Carolina State University traces its roots to 1896 in Orangeburg. The Bulldogs compete in the Mid-Eastern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Garnet",
+        "hex": "#841A2B",
+        "approximate": true
+      },
+      {
+        "name": "Blue",
+        "hex": "#1E4692",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/scsuathletics.com/documents/2024/7/18/Revised2024Quickfacts.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.scsu.edu/sc_state_about/fast-facts.php"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/south-carolina-state-university-colors/"
+      }
+    ]
+  },
+  "university-of-maryland-eastern-shore": {
+    "nickname": "Hawks",
+    "city": "Princess Anne",
+    "state": "MD",
+    "foundingYear": 1886,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 3166,
+    "enrollmentPeriod": "Fall 2025 university announcement",
+    "intro": "University of Maryland Eastern Shore traces its roots to 1886 in Princess Anne. The Hawks compete in the Mid-Eastern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#822433",
+        "approximate": true
+      },
+      {
+        "name": "Gray",
+        "hex": "#8B8D8E",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.umes.edu/about/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.umes.edu/scm/student-success-is-everyones-responsibility/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://bceagles.com/documents/download/2026/11/9/2025_Men_s_Basketball_11.9.26.pdf#page=8"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/university-of-maryland-eastern-shore-colors/"
+      }
+    ]
+  },
+  "belmont-university": {
+    "nickname": "Bruins",
+    "city": "Nashville",
+    "state": "TN",
+    "foundingYear": 1890,
+    "universityType": "Private Christian university",
+    "enrollment": 9026,
+    "enrollmentPeriod": "Fall 2026, first day",
+    "intro": "Belmont University traces its roots to 1890 in Nashville. The Bruins compete in the Missouri Valley Conference.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#002469",
+        "approximate": true
+      },
+      {
+        "name": "Red",
+        "hex": "#C9262D",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/belmontbruins.com/documents/2026/1/30/BelmontWBBNotes_2025-26_MurrayState2.pdf#page=5"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.belmont.edu/stories/articles/2026/belmont-university-hits-record-breaking-enrollment.html"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.belmont.edu/umac/brand/visual/colors.html"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/belmont-university-colors/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.belmont.edu/about/history.html"
+      }
+    ]
+  },
+  "bradley-university": {
+    "nickname": "Braves",
+    "city": "Peoria",
+    "state": "IL",
+    "foundingYear": 1897,
+    "universityType": "Private university",
+    "enrollment": 3576,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Bradley University traces its roots to 1897 in Peoria. The Braves compete in the Missouri Valley Conference.",
+    "colors": [
+      {
+        "name": "Red"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bradley.sidearmsports.com/documents/2025/7/22/MSOC_Prospectus_2025.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://bradleybraves.com/sports/2016/5/27/bradley-unveils-new-brand-marks"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.bradley.edu/wp-content/uploads/BU-Guidelines_0526.pdf#page=12"
+      }
+    ]
+  },
+  "drake-university": {
+    "nickname": "Bulldogs",
+    "city": "Des Moines",
+    "state": "IA",
+    "foundingYear": 1881,
+    "universityType": "Private university",
+    "enrollment": 4504,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Drake University traces its roots to 1881 in Des Moines. The Bulldogs compete in the Missouri Valley Conference and play football in the Pioneer Football League.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#003B73",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.drake.edu/about/at-a-glance"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2018/10/12/2018_19_MVC_MBB_Guide.pdf#page=56"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/drake-university-colors/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/drake.sidearmsports.com/documents/2024/1/30/Drake_MBB_Game_Notes_Valparaiso_1-31-24.pdf#page=3"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://pioneer-football.org/standings.aspx?path=football"
+      }
+    ],
+    "footballConference": {
+      "slug": "pioneer-football-league",
+      "name": "Pioneer Football League"
+    }
+  },
+  "illinois-state-university": {
+    "nickname": "Redbirds",
+    "city": "Normal",
+    "state": "IL",
+    "foundingYear": 1857,
+    "universityType": "Public university",
+    "enrollment": 21577,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "Illinois State University traces its roots to 1857 in Normal. The Redbirds compete in the Missouri Valley Conference and play football in the Missouri Valley Football Conference.",
+    "colors": [
+      {
+        "name": "Redbird Red",
+        "hex": "#CE1126"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goredbirds.com/documents/2026/8/28/FB26_MediaGuideCover-combined.pdf#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://emas.illinoisstate.edu/"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goredbirds.com/documents/2024/6/25/24-28504_Athletics_Brand_Guidelines_2024_ADA_PDF.pdf#page=5"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "missouri-valley-football",
+      "name": "Missouri Valley Football Conference"
+    }
+  },
+  "indiana-state-university": {
+    "nickname": "Sycamores",
+    "city": "Terre Haute",
+    "state": "IN",
+    "foundingYear": 1865,
+    "universityType": "Public university",
+    "enrollment": 8541,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Indiana State University traces its roots to 1865 in Terre Haute. The Sycamores compete in the Missouri Valley Conference and play football in the Missouri Valley Football Conference.",
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#224E92"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Cool Gray",
+        "hex": "#CECFCE"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://gosycamores.com/sports/2021/5/10/athletic-communications.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/indstate.sidearmsports.com/documents/2025/10/14/NDSU_Program.pdf#page=2"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "missouri-valley-football",
+      "name": "Missouri Valley Football Conference"
+    }
+  },
+  "murray-state-university": {
+    "nickname": "Racers",
+    "city": "Murray",
+    "state": "KY",
+    "foundingYear": 1922,
+    "universityType": "Public university",
+    "enrollment": 9932,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Murray State University traces its roots to 1922 in Murray. The Racers compete in the Missouri Valley Conference and play football in the Missouri Valley Football Conference.",
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#002144"
+      },
+      {
+        "name": "Gold",
+        "hex": "#ECAC00"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/murraystate.sidearmsports.com/documents/2026/8/25/MSU_Notes_8.27.pdf?timestamp=20260825024137#page=4"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://murraystate.edu/about/index.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2026/9/15/Style_Guide_Full_Version_Updated_9_15_26_.pdf#page=26"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "missouri-valley-football",
+      "name": "Missouri Valley Football Conference"
+    }
+  },
+  "southern-illinois-university-at-carbondale": {
+    "nickname": "Salukis",
+    "city": "Carbondale",
+    "state": "IL",
+    "foundingYear": 1869,
+    "universityType": "Public research university",
+    "enrollment": 12066,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "Southern Illinois University traces its roots to 1869 in Carbondale. The Salukis compete in the Missouri Valley Conference and play football in the Missouri Valley Football Conference.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#720000",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://siusalukis.com/documents/download/2026/9/30/NotesYSUSIU.pdf#page=8"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/southern-illinois-university-colors/"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "missouri-valley-football",
+      "name": "Missouri Valley Football Conference"
+    }
+  },
+  "university-of-evansville": {
+    "nickname": "Purple Aces",
+    "city": "Evansville",
+    "state": "IN",
+    "foundingYear": 1854,
+    "universityType": "Private university",
+    "enrollment": 2822,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "University of Evansville traces its roots to 1854 in Evansville. The Purple Aces compete in the Missouri Valley Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#470A68"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Orange",
+        "hex": "#ED8B00"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://siusalukis.com/documents/download/2026/2/11/2-11-26-mbbnotes-atSIU.pdf#page=5"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2026/9/15/Style_Guide_Full_Version_Updated_9_15_26_.pdf#page=22"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.evansville.edu/aboutue/facts.cfm"
+      }
+    ]
+  },
+  "university-of-illinois-chicago": {
+    "nickname": "Flames",
+    "city": "Chicago",
+    "state": "IL",
+    "foundingYear": 1982,
+    "universityType": "Public research university",
+    "enrollment": 34199,
+    "enrollmentPeriod": "Fall 2025 census",
+    "intro": "The University of Illinois Chicago took its present form in 1982 through the merger of two University of Illinois campuses in Chicago. Its Flames compete in the Missouri Valley Conference.",
+    "colors": [
+      {
+        "name": "Navy Pier Blue",
+        "hex": "#091F40",
+        "approximate": true
+      },
+      {
+        "name": "Fire Engine Red",
+        "hex": "#AC1E2D",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uicflames.com/documents/2025/12/2/UAPB_Game_Notes_12.3.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://oir.uic.edu/wp-content/uploads/sites/213/2025/09/Fall-2025-Ten-day-Census-Official-Enrollment-Data-FINAL-COPY.pdf#page=15"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.encyclopedia.chicagohistory.org/pages/1290.html"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/university-of-illinois-chicago-colors/"
+      }
+    ]
+  },
+  "university-of-northern-iowa": {
+    "nickname": "Panthers",
+    "city": "Cedar Falls",
+    "state": "IA",
+    "foundingYear": 1876,
+    "universityType": "Public university",
+    "enrollment": 9204,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "University of Northern Iowa traces its roots to 1876 in Cedar Falls. The Panthers compete in the Missouri Valley Conference and play football in the Missouri Valley Football Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#500778"
+      },
+      {
+        "name": "Old Gold",
+        "hex": "#FFB500"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://unipanthers.com/sports/2019/5/14/uni-athletics-overview"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2026/9/15/Style_Guide_Full_Version_Updated_9_15_26_.pdf#page=27"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "missouri-valley-football",
+      "name": "Missouri Valley Football Conference"
+    }
+  },
+  "valparaiso-university": {
+    "nickname": "Beacons",
+    "city": "Valparaiso",
+    "state": "IN",
+    "foundingYear": 1859,
+    "universityType": "Private Lutheran university",
+    "enrollment": 3136,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Valparaiso University traces its roots to 1859 in Valparaiso. The Beacons compete in the Missouri Valley Conference and play football in the Pioneer Football League.",
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#381E0E",
+        "approximate": true
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFCC00",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uni.sidearmsports.com/documents/2026/8/13/2026_VB_Media_Guide.pdf?timestamp=20260813023229#page=96"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2021/8/17/2021_VB_Media_Guide.pdf#page=25"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.valpo.edu/stories/valparaiso-university-unveils-new-nickname/"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/valparaiso-university-colors/"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://pioneer-football.org/standings.aspx?path=football"
+      }
+    ],
+    "footballConference": {
+      "slug": "pioneer-football-league",
+      "name": "Pioneer Football League"
+    }
+  },
+  "central-connecticut-state-university": {
+    "nickname": "Blue Devils",
+    "city": "New Britain",
+    "state": "CT",
+    "foundingYear": 1849,
+    "universityType": "Public university",
+    "enrollment": 10000,
+    "enrollmentPeriod": "Athletics quick facts, approximate",
+    "intro": "Central Connecticut State University traces its roots to 1849 in New Britain. The Blue Devils compete in the Northeast Conference.",
+    "colors": [
+      {
+        "name": "Blue (PMS 287)",
+        "hex": "#205999"
+      },
+      {
+        "name": "Gray (PMS 428)"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wagnerathletics.com/documents/2026/3/4/2025-26_MBB_NECT_QF.pdf#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://scarletknights.com/documents/download/2025/11/19/2025-26_MBB_Week3_251121__1_.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://docs.ccsu.edu/Central-Brand-Guidelines.pdf#page=34"
+      }
+    ]
+  },
+  "chicago-state-university": {
+    "nickname": "Cougars",
+    "city": "Chicago",
+    "state": "IL",
+    "foundingYear": 1867,
+    "universityType": "Public university",
+    "enrollment": 3100,
+    "enrollmentPeriod": "Athletics quick facts, approximate",
+    "intro": "Chicago State University dates to 1867. The Cougars compete in the Northeast Conference and began playing football as an FCS independent in 2026.",
+    "colors": [
+      {
+        "name": "CSU Green",
+        "hex": "#0D5540"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.gocsucougars.com/sports/2008/4/3/GEN_0403080402.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/northeastconference.org/documents/2024/8/26/2425_NEC_BrandGuidelines_RGB_v1.pdf#page=23"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.csu.edu/externalaffairs/documents/CSU_Brand_Guide.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.csu.edu/news/new_era_football.htm"
+      }
+    ]
+  },
+  "fairleigh-dickinson-university-metropolitan-campus": {
+    "nickname": "Knights",
+    "city": "Teaneck and Hackensack",
+    "state": "NJ",
+    "foundingYear": 1942,
+    "universityType": "Private university",
+    "enrollment": 6464,
+    "enrollmentPeriod": "Athletics quick facts, Metropolitan Campus",
+    "intro": "Fairleigh Dickinson University traces its roots to 1942 in Teaneck and Hackensack. The Knights compete in the Northeast Conference.",
+    "colors": [
+      {
+        "name": "Burgundy",
+        "hex": "#72293C"
+      },
+      {
+        "name": "Blue",
+        "hex": "#28334A"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://fduknights.com/sports/2017/6/6/media-relations.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.fdu.edu/campuses/metropolitan-campus/about-metropolitan-campus/"
+      }
+    ]
+  },
+  "le-moyne-college": {
+    "nickname": "Dolphins",
+    "city": "Syracuse",
+    "state": "NY",
+    "foundingYear": 1946,
+    "universityType": "Private Jesuit college",
+    "enrollment": 2911,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "Le Moyne College traces its roots to 1946 in Syracuse. The Dolphins compete in the Northeast Conference.",
+    "colors": [
+      {
+        "name": "Green (PMS 349)"
+      },
+      {
+        "name": "Gold (PMS 872)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lemoyne.sidearmsports.com/documents/2025/1/28/BB_Visitors_Guide_2025.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.lemoyne.edu/institutional-research/"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.lemoyne.edu/marketing-toolbox/"
+      }
+    ]
+  },
+  "long-island-university": {
+    "nickname": "Sharks",
+    "city": "Brookville",
+    "state": "NY",
+    "foundingYear": 1926,
+    "universityType": "Private university",
+    "enrollment": 15000,
+    "enrollmentPeriod": "2025–26 catalog, approximate annual enrollment across campuses",
+    "intro": "Long Island University traces its roots to 1926 in Brookville. The Sharks compete in the Northeast Conference.",
+    "colors": [
+      {
+        "name": "LIU Blue",
+        "hex": "#69B3E7"
+      },
+      {
+        "name": "LIU Gold",
+        "hex": "#FFC72C"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.liuathletics.com/sports/2019/7/24/sid-downloads?path=general"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.liu.edu/CWPost/~/media/1A2BACAC63D4417D9EED5FFDE46F2C1B.ashx#page=5"
+      }
+    ]
+  },
+  "stonehill-college": {
+    "nickname": "Skyhawks",
+    "city": "Easton",
+    "state": "MA",
+    "foundingYear": 1948,
+    "universityType": "Private Catholic college",
+    "enrollment": 2505,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Stonehill College traces its roots to 1948 in Easton. The Skyhawks compete in the Northeast Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#2F2975",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-1.amazonaws.com/sidearm.sites/stonehill.sidearmsports.com/documents/2026/2/3/Game_Notes_WBB_FDU2.pdf#page=5"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://stonehillskyhawks.com/sports/2025/5/1/stonehill-athletics-brand-guidelines.aspx"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/stonehill-college-colors/"
+      }
+    ]
+  },
+  "wagner-college": {
+    "nickname": "Seahawks",
+    "city": "Staten Island",
+    "state": "NY",
+    "foundingYear": 1883,
+    "universityType": "Private college",
+    "enrollment": 2100,
+    "enrollmentPeriod": "Athletics quick facts, approximate",
+    "intro": "Wagner College traces its roots to 1883 in Staten Island. The Seahawks compete in the Northeast Conference.",
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#004331"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wagnerathletics.com/documents/2026/9/2/Wagner_Football_2026_Game_Notes_-_Game_2_vs_SCSU.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://wagner.edu/communications/files/2018/09/2018_WagnerIdentity_FINAL-REV-09-web.pdf#page=18"
+      }
+    ]
+  },
+  "eastern-illinois-university": {
+    "nickname": "Panthers",
+    "city": "Charleston",
+    "state": "IL",
+    "foundingYear": 1895,
+    "universityType": "Public university",
+    "enrollment": 8857,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Eastern Illinois University traces its roots to 1895 in Charleston. The Panthers compete in the Ohio Valley Conference and play football in the Big South–OVC Football Association.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#003594"
+      },
+      {
+        "name": "Cool Gray",
+        "hex": "#BBBCBC"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.eiu.edu/about/glance.php"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://static.eiupanthers.com/custompages/baseball/BaseballNotes_2024_BU.pdf#page=4"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/ovcsports.com/documents/2025/6/26/OVC_Style_Guide.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://ovcsports.com/sports/2012/6/13/GEN_0613122043.aspx"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://ovcsports.com/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "big-south-ovc",
+      "name": "Big South–OVC Football Association"
+    }
+  },
+  "lindenwood-university": {
+    "nickname": "Lions",
+    "city": "St. Charles",
+    "state": "MO",
+    "foundingYear": 1832,
+    "universityType": "Private university",
+    "enrollment": 6845,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Lindenwood University traces its roots to 1832 in St. Charles. The Lions compete in the Ohio Valley Conference and play football in the Big South–OVC Football Association.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Gold",
+        "hex": "#B5A36A"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lindenwoodlions.com/documents/2026/8/24/Game_Notes_CSU.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.lindenwood.edu/brand-identity-guidelines/33-34/"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://ovcsports.com/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "big-south-ovc",
+      "name": "Big South–OVC Football Association"
+    }
+  },
+  "morehead-state-university": {
+    "nickname": "Eagles",
+    "city": "Morehead",
+    "state": "KY",
+    "foundingYear": 1887,
+    "universityType": "Public university",
+    "enrollment": 8351,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Morehead State University traces its roots to 1887 in Morehead. The Eagles compete in the Ohio Valley Conference and play football in the Pioneer Football League.",
+    "colors": [
+      {
+        "name": "Blue (PMS 286)"
+      },
+      {
+        "name": "Gold (PMS 116)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/msueagles.com/documents/2026/8/26/Game1-OhioDominican.pdf#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/msueagles.com/documents/2025/9/8/Game3-APSU.pdf#page=3"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://ovcsports.com/sports/2012/6/13/GEN_0613122043.aspx"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://pioneer-football.org/standings.aspx?path=football"
+      }
+    ],
+    "footballConference": {
+      "slug": "pioneer-football-league",
+      "name": "Pioneer Football League"
+    }
+  },
+  "southeast-missouri-state-university": {
+    "nickname": "Redhawks",
+    "city": "Cape Girardeau",
+    "state": "MO",
+    "foundingYear": 1873,
+    "universityType": "Public university",
+    "enrollment": 8454,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Southeast Missouri State University traces its roots to 1873 in Cape Girardeau. The Redhawks compete in the Ohio Valley Conference and play football in the Big South–OVC Football Association.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#C8102E"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gosoutheast.com/documents/2026/7/21/2026SEMOFBGUIDE.pdf?timestamp=20260721030300#page=15"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gosoutheast.com/documents/2020/6/29/SEMO_Logo_Style_Guidelines_20_08_EXTERNAL.pdf#page=13"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://ovcsports.com/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "big-south-ovc",
+      "name": "Big South–OVC Football Association"
+    }
+  },
+  "southern-illinois-university-edwardsville": {
+    "nickname": "Cougars",
+    "city": "Edwardsville",
+    "state": "IL",
+    "foundingYear": 1957,
+    "universityType": "Public university",
+    "enrollment": 12813,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Southern Illinois University Edwardsville traces its roots to 1957 in Edwardsville. The Cougars compete in the Ohio Valley Conference.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#CC0000",
+        "approximate": true
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/siuecougars.com/documents/2026/8/14/2026-27_Visitors_Guide.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.amazonaws.com/sidearm.sites/ovcsports.com/documents/2025/6/26/OVC_Style_Guide.pdf#page=1"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/southern-illinois-university-edwardsville-colors/"
+      }
+    ]
+  },
+  "tennessee-state-university": {
+    "nickname": "Tigers",
+    "city": "Nashville",
+    "state": "TN",
+    "foundingYear": 1912,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 8088,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Tennessee State University traces its roots to 1912 in Nashville. The Tigers compete in the Ohio Valley Conference and play football in the Big South–OVC Football Association.",
+    "colors": [
+      {
+        "name": "Reflex Blue",
+        "hex": "#00539F"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://utmsports.com/documents/download/2025/11/4/TSU_Game_Notes_vs_UT_Martin.pdf#page=8"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://tnstatenewsroom.com/wp-content/plugins/tsu-brand-guide/web/downloads/TSU-Style-Branding-Editorial-Guide-v2.0-DRAFT.pdf#page=9"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://ovcsports.com/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "big-south-ovc",
+      "name": "Big South–OVC Football Association"
+    }
+  },
+  "university-of-southern-indiana": {
+    "nickname": "Screaming Eagles",
+    "city": "Evansville",
+    "state": "IN",
+    "foundingYear": 1965,
+    "universityType": "Public university",
+    "enrollment": 9399,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "University of Southern Indiana traces its roots to 1965 in Evansville. The Screaming Eagles compete in the Ohio Valley Conference.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#CF102D"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Blue",
+        "hex": "#002856"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://usiscreamingeagles.com/sports/2018/7/13/usi-athletic-communications.aspx"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.usi.edu/media/aj5lc1m5/usi_athletics_brand_manual_fall_2026.pdf#page=3"
+      }
+    ]
+  },
+  "university-of-tennessee-at-martin": {
+    "nickname": "Skyhawks",
+    "city": "Martin",
+    "state": "TN",
+    "foundingYear": 1900,
+    "universityType": "Public university",
+    "enrollment": 8253,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "University of Tennessee at Martin traces its roots to 1900 in Martin. The Skyhawks compete in the Ohio Valley Conference and play football in the Big South–OVC Football Association.",
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#0B2341"
+      },
+      {
+        "name": "Orange",
+        "hex": "#FF8200"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://utmsports.com/sports/2018/4/26/quick-facts"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utm.sidearmsports.com/documents/2026/10/27/2026-27_media_guide.pdf?timestamp=20261027024242#page=3"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://utm.edu/offices-and-services/office-of-university-relations/_media/UR_StyleGuide_24-1.pdf#page=9"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.kfvs12.com/2026/09/16/fall-enrollment-2nd-highest-ut-martin-history/"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://ovcsports.com/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "big-south-ovc",
+      "name": "Big South–OVC Football Association"
+    }
+  },
+  "western-illinois-university": {
+    "nickname": "Fighting Leathernecks",
+    "city": "Macomb",
+    "state": "IL",
+    "foundingYear": 1899,
+    "universityType": "Public university",
+    "enrollment": 5337,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Western Illinois University traces its roots to 1899 in Macomb. The Fighting Leathernecks compete in the Ohio Valley Conference and play football in the Big South–OVC Football Association.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#663399",
+        "approximate": true
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFCC00",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.wiu.edu/about/traditions.php"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goleathernecks.com/documents/2026/9/5/FB_GameNotes_2026_copy.pdf#page=2"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/western-illinois-university-colors/"
+      },
+      {
+        "label": "2026 football conference membership",
+        "url": "https://ovcsports.com/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "big-south-ovc",
+      "name": "Big South–OVC Football Association"
+    }
+  },
+  "east-tennessee-state-university": {
+    "nickname": "Buccaneers",
+    "city": "Johnson City",
+    "state": "TN",
+    "foundingYear": 1911,
+    "universityType": "Public university",
+    "enrollment": 14506,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "East Tennessee State University traces its roots to 1911 in Johnson City. The Buccaneers compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#041E42"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFC72C"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.etsu.edu/fachistory/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.etsu.edu/trustees/documents/board-meeting/2026/etsu-board-of-trustees-agenda-11-06-26.pdf#page=19"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.etsu.edu/brand/athletics.php"
+      },
+      {
+        "label": "Official athletics identity standards",
+        "url": "https://www.etsu.edu/brand/documents/etsu_athletic_standards_guide.pdf#page=7"
+      }
+    ]
+  },
+  "furman-university": {
+    "nickname": "Paladins",
+    "city": "Greenville",
+    "state": "SC",
+    "foundingYear": 1826,
+    "universityType": "Private liberal arts university",
+    "enrollment": 2500,
+    "enrollmentPeriod": "Athletics quick facts, approximate",
+    "intro": "Furman University traces its roots to 1826 in Greenville. The Paladins compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#582C83"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/furmanpaladins.com/documents/2026/7/20/2026_Preseason_Information_-_Media_Days.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/furmanpaladins.com/documents/2023/6/30/1953_Furman_Media_Guide.pdf#page=3"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.furman.edu/offices-services/university-communications/wp-content/uploads/sites/54/2024/03/UCOM23-24-Branding-Style-Guide-%E2%80%93-Trademark-and-Licensing-Update.pdf#page=9"
+      }
+    ]
   }
 }
