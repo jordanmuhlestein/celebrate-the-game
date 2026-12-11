@@ -2,6 +2,7 @@ import athleticsColors from "@/lib/verifiedAthleticColorPalettes.json";
 import initial from "./stories.json";
 import expanded from "./expanded-stories.json";
 import accGroupOne from "./acc-group-one-stories.json";
+import pac12Opening from "./pac-12-opening-stories.json";
 import accGroupTwo from "./acc-group-two-stories.json";
 import { accGroupOneLineup, accGroupTwoLineup, basketballLineup } from "./lineup";
 import { teamLabels, type BasketballTeam } from "./sports";
@@ -11,16 +12,18 @@ export const basketballFixtureEnabled = () =>
 
 const accGroupOneEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_ACC_GROUP_ONE === "1";
 const accGroupTwoEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_ACC_GROUP_TWO === "1";
+const gonzagaEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_GONZAGA === "1";
 const activeLineup = {
   ...basketballLineup,
   ...(accGroupOneEnabled ? accGroupOneLineup : {}),
   ...(accGroupTwoEnabled ? accGroupTwoLineup : {}),
+  ...(gonzagaEnabled ? { gonzaga: { label: "Gonzaga", name: "Gonzaga University" } } : {}),
 };
 
 const data = {
-  sources: { ...initial.sources, ...expanded.sources, ...accGroupOne.sources, ...accGroupTwo.sources },
-  articles: { ...initial.articles, ...expanded.articles, ...(accGroupOneEnabled ? accGroupOne.articles : {}), ...(accGroupTwoEnabled ? accGroupTwo.articles : {}) },
-  experiences: [...initial.experiences, ...expanded.experiences, ...(accGroupOneEnabled ? accGroupOne.experiences : []), ...(accGroupTwoEnabled ? accGroupTwo.experiences : [])],
+  sources: { ...initial.sources, ...expanded.sources, ...accGroupOne.sources, ...accGroupTwo.sources, ...pac12Opening.sources },
+  articles: { ...initial.articles, ...expanded.articles, ...(accGroupOneEnabled ? accGroupOne.articles : {}), ...(accGroupTwoEnabled ? accGroupTwo.articles : {}), ...(gonzagaEnabled ? pac12Opening.articles : {}) },
+  experiences: [...initial.experiences, ...expanded.experiences, ...(accGroupOneEnabled ? accGroupOne.experiences : []), ...(accGroupTwoEnabled ? accGroupTwo.experiences : []), ...(gonzagaEnabled ? pac12Opening.experiences : [])],
 };
 
 export const basketballPreviewEnabled = () =>
@@ -34,7 +37,7 @@ export function basketballLaunchFeatureVisible(now: Date) {
 
 export const basketballSchools: Record<string, { label: string; name: string; color: string }> =
   Object.fromEntries(Object.entries(activeLineup).map(([slug, school]) => [
-    slug, { ...school, color: athleticsColors[slug as keyof typeof athleticsColors].primary[0].hex },
+    slug, { ...school, color: athleticsColors[slug as keyof typeof athleticsColors]?.primary[0]?.hex ?? "#234448" },
   ]));
 
 export const basketballTeams = ["men", "women"] as const;

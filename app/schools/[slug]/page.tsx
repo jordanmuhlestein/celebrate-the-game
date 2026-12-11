@@ -1,3 +1,4 @@
+import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
 import { returningBasketballExperiences, returningFootball } from "@/lib/basketball/lineup";
 import { footballPilots } from "@/lib/basketball/football";
 import athleticsColors from "@/lib/verifiedAthleticColorPalettes.json";
@@ -39,7 +40,8 @@ export default async function SchoolPage({
   }] : [];
   const pilotSlugs = new Set([...basketballExperiences, ...footballExperience].map(({ experience_slug }) => experience_slug));
   const supabase = getSupabase();
-  const { data: school } = await supabase
+  const independentProfile = getAdditionalBasketballSchool(slug);
+  const schoolQuery = independentProfile ? null : await supabase
     .from("schools")
     .select(`
       *,
@@ -55,9 +57,10 @@ export default async function SchoolPage({
     .eq("SchoolSlug", slug)
     .single();
 
+  const school = independentProfile ?? schoolQuery?.data;
   if (!school) notFound();
 
-  const { data: experiences } = await supabase
+  const { data: experiences } = independentProfile ? { data: [] } : await supabase
     .from("experiences")
     .select("*")
     .eq("school_id", school.SchoolID);
@@ -113,6 +116,7 @@ export default async function SchoolPage({
   });
   const location = [school.City, school.State].filter(Boolean).join(", ");
   const reviewedIntroductions: Record<string, string> = {
+    gonzaga: "In Spokane, Gonzaga’s basketball teams share McCarthey Athletic Center, better known to fans as the Kennel.",
     "brigham-young": "At the foot of the Wasatch Mountains in Provo, BYU is a campus shaped by learning, faith, and generations of Cougar traditions. Its blue and white have a story that reaches far beyond game day.",
     "utah": "Above Salt Lake City, the University of Utah pairs a foothill campus with the energy of the state capital. Its red-and-white traditions welcome a community of Utes from across Utah and beyond.",
     "alabama": "In Tuscaloosa, the University of Alabama combines a historic campus with generations of Crimson Tide traditions. That familiar crimson color is one of many ways this community recognizes home.",
