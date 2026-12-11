@@ -41,7 +41,10 @@ const sunflower = { id: "sunflower-showdown", name: "Sunflower Showdown", teams:
 const huskiesLadyVols = { id: "tennessee-uconn-womens-basketball", name: "Tennessee–UConn rivalry", teams: ["women"] } as const;
 const bay = { id: "big-game", name: "Cal–Stanford rivalry", teams: ["men", "women"], schools: ["cal", "stanford"] } as const;
 const commonwealth = { id: "commonwealth-cup", name: "Commonwealth Clash", teams: ["men", "women"], schools: ["virginia", "virginia-tech"] } as const;
+const barnBurner = { id: "old-oaken-bucket", name: "Barn Burner Trophy", teams: ["women"], schools: ["indiana", "purdue"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
+  indiana: barnBurner,
+  purdue: barnBurner,
   "san-diego-state": { id: "byu-sdsu-basketball", name: "BYU–San Diego State rivalry", teams: ["men"], standalone: true },
   cal: bay,
   stanford: bay,
@@ -58,6 +61,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "indiana-candy-stripes": { school: "indiana", sports: ["men"] },
   "san-diego-state-the-show": { school: "san-diego-state", sports: ["men"] },
   "pittsburgh-oakland-zoo": { school: "pittsburgh", sports: ["men"] },
   roc: { school: "brigham-young", sports: ["men", "women"] },
@@ -70,6 +74,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  indiana: { feature: "indiana-heps-rock", experience: "indiana-the-walk", rivalry: "old-oaken-bucket", title: "Old Oaken Bucket" },
+  purdue: { feature: "purdue-big-bass-drum", experience: "purdue-boilermaker-special", rivalry: "old-oaken-bucket", title: "Old Oaken Bucket" },
   "boise-state": { feature: "boise-state-the-blue", experience: "boise-state-bronco-walk", rivalry: "fresno-boise-milk-can", title: "Milk Can rivalry" },
   "colorado-state": { feature: "colorado-state-comatose-cannon", experience: "colorado-state-cam-the-ram", rivalry: "byu-colorado-state", title: "BYU–Colorado State rivalry" },
   "fresno-state": { feature: "fresno-state-red-tractor-entrance", experience: "fresno-state-victor-e-bulldog", rivalry: "fresno-boise-milk-can", title: "Milk Can rivalry" },
