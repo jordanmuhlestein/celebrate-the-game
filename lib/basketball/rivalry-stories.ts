@@ -4,6 +4,63 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "iron-bowl": {
+    men: {
+      schoolSlugs: ["alabama", "auburn"],
+      body: [
+        "Alabama welcomed rival Auburn to Coleman Coliseum on its 2026 men’s Senior Night. The teams also announced a 2026 exhibition in Birmingham and league meetings back on campus. That gives people who grew up watching the rivalry in autumn a reason to learn what fans look for in more than one basketball building.",
+        "At Auburn, ask a host to point out the Jungle at Neville Arena. At Alabama, give the person from Tuscaloosa the chance to tell you when they learned to call Coleman the Plaid Palace. Both fans can go home with a new detail to look for when they make the other trip.",
+      ],
+      sources: [
+        { label: "Alabama Athletics · Men’s Auburn rivalry game", href: "https://rolltide.com/news/2026/3/7/mens-basketball-no-16-16-alabama-defeats-auburn-96-84-to-sweep-season-series" },
+        { label: "Auburn Athletics · Birmingham exhibition and conference meetings", href: "https://auburntigers.com/news/2026/08/26/auburn-and-alabama-to-meet-in-exhibition-contest-in-birmingham-1" },
+      ],
+    },
+  },
+  "governors-cup-kentucky-louisville": {
+    men: {
+      schoolSlugs: ["kentucky", "louisville"],
+      body: [
+        "Kentucky has described Louisville as an intrastate men’s basketball rival. A visit to Rupp gives people who know the football matchup a chance to see the same two schools through the customs of a basketball crowd. For a return visit in Louisville, let a Cardinals fan show you the part of town they’ve come to associate with the game.",
+        "If a friend on the other side has never seen your team at home, have them choose one thing to look at from the seats. At the next break ask what they noticed first. You might get a more specific answer about the room than either of you usually has time for when you’re both following the ball.",
+      ],
+      sources: [
+        { label: "Kentucky Athletics · Men’s Kentucky–Louisville rivalry", href: "https://ukathletics.com/news/2017/12/30/mens-basketball-cats-out-to-prove-progress-in-sec-opener/" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["kentucky", "louisville"],
+      body: [
+        "Louisville called its December 2026 women’s visit to Lexington the Battle of the Bluegrass. That game was at Rupp Arena, giving fans a good reason to check the listed venue when they choose a date for the Kentucky women. The two programs’ history also gives a family a reason to follow the matchup back to Louisville.",
+        "A visit can start with two invitations. Ask a Kentucky fan where they like to meet in Lexington and let a Louisville fan offer the same help on the return trip. If you’re bringing a young spectator, give them a chance to say which player they’ll look for again, even if she plays for the other side.",
+      ],
+      sources: [
+        { label: "Louisville Athletics · Women’s Battle of the Bluegrass", href: "https://gocards.com/news/2026/12/8/womens-basketball-no-5-louisville-travels-to-no-11-8-kentucky-for-battle-of-the-bluegrass" },
+      ],
+    },
+  },
+  "tennessee-vandy": {
+    men: {
+      schoolSlugs: ["tennessee", "vanderbilt"],
+      body: [
+        "Vanderbilt welcomed Tennessee to a sold-out Memorial Gymnasium in February 2026. The benches at the ends give someone from Knoxville an immediate detail to look for. When Vanderbilt visits Tennessee, let a Volunteers fan describe what they look for on the walk into Food City Center.",
+        "A pair of relatives who follow different sides can trade invitations. Each gets to be the person who knows where to go and which part of the crowd is easiest to hear from the seats. Give the visitor room to decide which detail they’ll want to remember after the teams have gone home.",
+      ],
+      sources: [
+        { label: "Vanderbilt Athletics · Tennessee men’s visit to Memorial", href: "https://vucommodores.com/news/2026/02/20/dores-and-vols-meet-saturday" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["tennessee", "vanderbilt"],
+      body: [
+        "Vanderbilt remembers a January 1985 game at Memorial as its first women’s basketball win over Tennessee. That memory belongs to a longer in-state rivalry and gives someone at a current game a reason to ask fans from both programs when they first made the trip.",
+        "A visitor to Nashville can find the benches behind the baskets. A visitor headed to Knoxville can ask a Lady Vols fan to show them the approach to the arena. Once the ball goes up, give the current teams a little time to show you what the next generation might remember about sitting in the same room.",
+      ],
+      sources: [
+        { label: "Vanderbilt Athletics · Women’s rivalry in Memorial history", href: "https://vucommodores.com/news/2012/02/29/60-moments-at-memorial-gym-37-48-2" },
+      ],
+    },
+  },
   "victory-bell-usc-ucla": {
     men: {
       schoolSlugs: ["usc", "ucla"],
