@@ -93,3 +93,26 @@
 .spotlightThumbnailRow { display: grid; grid-template-columns: clamp(64px, 22%, 96px) minmax(0, 1fr); gap: .8rem; align-items: start; }
 .spotlightThumbnail { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: 6px; margin-top: .5rem; }
 .spotlightLeadPhoto img, .spotlightThumbnail img { object-fit: cover; }
+
+/* Invite visitors to continue the conversation after reading the founder's story. */
+.socialInvite {
+  max-width: 820px;
+  margin: 40px auto 18px;
+  padding: clamp(24px, 4vw, 34px);
+  border: 1px solid #e1d7c4;
+  border-left: 4px solid var(--ctg-celebratory-brass);
+  border-radius: 12px;
+  background: var(--ctg-warm-ivory);
+  color: var(--ctg-heritage-teal);
+}
+.socialInviteTitle {
+  font: 600 clamp(1.5rem, 2.7vw, 2rem)/1.25 Georgia, "Times New Roman", serif;
+  margin: 0 0 12px;
+  color: var(--ctg-heritage-teal);
+}
+.socialInviteCopy {
+  font: normal 1rem/1.7 Arial, Helvetica, sans-serif;
+  margin: 0 0 18px;
+  max-width: 650px;
+  color: #405752;
+}

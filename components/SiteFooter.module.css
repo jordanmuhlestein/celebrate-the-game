@@ -124,3 +124,9 @@
 @media (max-width: 640px) {
   .pledgeInvite { padding: 18px; flex-direction: column; align-items: flex-start; }
 }
+
+/* Consistent, labeled social links throughout the site. */
+.socialRow {
+  max-width: 1200px;
+  margin: 18px auto 0;
+}
