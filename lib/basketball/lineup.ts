@@ -70,6 +70,10 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "boise-state": { feature: "boise-state-the-blue", experience: "boise-state-bronco-walk", rivalry: "fresno-boise-milk-can", title: "Milk Can rivalry" },
+  "colorado-state": { feature: "colorado-state-comatose-cannon", experience: "colorado-state-cam-the-ram", rivalry: "byu-colorado-state", title: "BYU–Colorado State rivalry" },
+  "fresno-state": { feature: "fresno-state-red-tractor-entrance", experience: "fresno-state-victor-e-bulldog", rivalry: "fresno-boise-milk-can", title: "Milk Can rivalry" },
+  "texas-state": { feature: "texas-state-victory-ball", experience: "texas-state-victory-star", rivalry: "i35-rivalry", title: "I-35 rivalry" },
   "oregon-state": { feature: "oregon-state-chainsaw-at-reser", experience: "oregon-state-miley-singalong", rivalry: "oregon-state-rivalry", title: "Oregon–Oregon State rivalry" },
   "washington-state": { feature: "washington-state-gameday-pullman", experience: "washington-state-ol-crimson", rivalry: "apple-cup", title: "Apple Cup" },
   "utah-state": { feature: "utah-state-scotsman", rivalry: "battle-of-the-brothers", title: "The Battle of the Brothers" },
