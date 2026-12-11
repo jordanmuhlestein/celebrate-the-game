@@ -46,7 +46,16 @@ const illinoisNorthwestern = { id: "land-of-lincoln", name: "Illinois–Northwes
 const michiganMichiganState = { id: "paul-bunyan", name: "Michigan–Michigan State rivalry", teams: ["men", "women"], schools: ["michigan", "michigan-state"] } as const;
 const borderBattle = { id: "paul-bunyans-axe", name: "Border Battle", teams: ["men", "women"], schools: ["minnesota", "wisconsin"] } as const;
 const michiganOhioState = { id: "michigan-ohio-state", name: "Michigan–Ohio State rivalry", teams: ["men", "women"], schools: ["michigan", "ohio-state"] } as const;
+const oregonOregonState = { id: "oregon-state-rivalry", name: "Oregon–Oregon State rivalry", teams: ["men", "women"], schools: ["oregon", "oregon-state"] } as const;
+const washingtonWashingtonState = { id: "apple-cup", name: "Washington–Washington State rivalry", teams: ["men", "women"], schools: ["washington", "washington-state"] } as const;
+const losAngeles = { id: "victory-bell-usc-ucla", name: "USC–UCLA rivalry", teams: ["men", "women"], schools: ["usc", "ucla"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  oregon: oregonOregonState,
+  "oregon-state": oregonOregonState,
+  washington: washingtonWashingtonState,
+  "washington-state": washingtonWashingtonState,
+  ucla: losAngeles,
+  usc: losAngeles,
   "ohio-state": michiganOhioState,
   minnesota: borderBattle,
   wisconsin: borderBattle,
@@ -72,6 +81,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "ucla-eight-clap": { school: "ucla", sports: ["men", "women"] },
   "maryland-flash-mob": { school: "maryland", sports: ["men"] },
   "maize-rage": { school: "michigan", sports: ["men"] },
   "indiana-candy-stripes": { school: "indiana", sports: ["men"] },
@@ -87,6 +97,10 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  oregon: { feature: "oregon-motorcycle-entrance", experience: "oregon-shout", rivalry: "oregon-state-rivalry", title: "Oregon–Oregon State rivalry" },
+  washington: { feature: "washington-sailgating", experience: "washington-the-wave", rivalry: "apple-cup", title: "Apple Cup" },
+  ucla: { feature: "ucla-victory-bell", experience: "ucla-eight-clap", rivalry: "victory-bell-usc-ucla", title: "Victory Bell" },
+  usc: { feature: "usc-traveler", experience: "usc-spirit-of-troy", rivalry: "victory-bell-usc-ucla", title: "Victory Bell" },
   "ohio-state": { feature: "skull-session", experience: "script-ohio", rivalry: "michigan-ohio-state", title: "The Game" },
   "penn-state": { feature: "penn-state-white-out", experience: "penn-state-blue-band-floating-lions", rivalry: "penn-state-syracuse", title: "Penn State–Syracuse rivalry" },
   maryland: { feature: "maryland-flag-unfurling", rivalry: "maryland-west-virginia", title: "Maryland–West Virginia rivalry" },
