@@ -2204,5 +2204,284 @@
         "url": "https://www.xavier.edu/student-involvement/clubs/documents/xavier-brand-onepager_2020.pdf#page=1"
       }
     ]
+  },
+  "american-university": {
+    "nickname": "Eagles",
+    "city": "Washington",
+    "state": "DC",
+    "foundingYear": 1893,
+    "universityType": "Private research university",
+    "enrollment": 13000,
+    "enrollmentPeriod": "2025 athletics visitor guide, approximate",
+    "intro": "Founded in 1893 in Washington, D.C., American University is home to the Eagles, who wear red, white, and blue in the Patriot League.",
+    "colors": [
+      {
+        "name": "AU Red",
+        "hex": "#E0263C"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "AU Blue",
+        "hex": "#004FA2"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University fast facts",
+        "url": "https://www.american.edu/about/fast-facts.cfm"
+      },
+      {
+        "label": "Athletics visitor guide",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/aueagles.com/documents/2025/8/5/VisitorsGuide_2025.pdf#page=2"
+      },
+      {
+        "label": "University digital palette",
+        "url": "https://www.american.edu/ucm/creative-style-guide.cfm"
+      }
+    ]
+  },
+  "boston-university": {
+    "nickname": "Terriers",
+    "city": "Boston",
+    "state": "MA",
+    "foundingYear": 1839,
+    "universityType": "Private research university",
+    "enrollment": 38093,
+    "enrollmentPeriod": "University facts and statistics",
+    "intro": "Boston University traces its founding to 1839. The Terriers wear scarlet and white, competing in the Patriot League and in Hockey East for men’s and women’s ice hockey.",
+    "colors": [
+      {
+        "name": "Scarlet",
+        "hex": "#CC0000"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University facts and statistics",
+        "url": "https://www.bu.edu/president/boston-university-facts-stats/"
+      },
+      {
+        "label": "Athletics quick facts",
+        "url": "https://goterriers.com/sports/2016/6/22/bu-athletic-quick-facts"
+      },
+      {
+        "label": "University digital branding reference",
+        "url": "https://www.bu.edu/ssw/files/2025/03/2025-SSW-BrandingGuide.pdf#page=1"
+      }
+    ]
+  },
+  "bucknell-university": {
+    "nickname": "Bison",
+    "city": "Lewisburg",
+    "state": "PA",
+    "foundingYear": 1846,
+    "universityType": "Private university",
+    "enrollment": 3950,
+    "enrollmentPeriod": "2026 football media notes",
+    "intro": "Bucknell dates to 1846 in Lewisburg, Pennsylvania. The Bison wear blue and orange and compete in the Patriot League, including in football.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#003865",
+        "approximate": true
+      },
+      {
+        "name": "Orange",
+        "hex": "#E87722",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026 football media notes",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/villanova.com/documents/2026/9/4/26fbnotesg2o.pdf#page=2"
+      },
+      {
+        "label": "Third-party reference for approximate digital swatches",
+        "url": "https://teamcolorcodes.com/bucknell-bison-colors/"
+      }
+    ]
+  },
+  "colgate-university": {
+    "nickname": "Raiders",
+    "city": "Hamilton",
+    "state": "NY",
+    "foundingYear": 1819,
+    "universityType": "Private liberal arts university",
+    "enrollment": 3143,
+    "enrollmentPeriod": "University at-a-glance profile",
+    "intro": "Colgate University was chartered in 1819. Its Raiders represent Hamilton, New York, in the Patriot League, where the school also competes in football.",
+    "colors": [
+      {
+        "name": "Colgate Maroon",
+        "hex": "#821019"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University at a glance",
+        "url": "https://www.colgate.edu/about/colgate-glance"
+      },
+      {
+        "label": "University charter history",
+        "url": "https://www.colgate.edu/about/offices-centers-institutes/university-events/charter-day"
+      },
+      {
+        "label": "Colgate brand guide hosted by athletics",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gocolgateraiders.com/documents/2020/10/14/Colgate_Guidelines_Final_LR.pdf#page=47"
+      }
+    ]
+  },
+  "college-of-the-holy-cross": {
+    "nickname": "Crusaders",
+    "city": "Worcester",
+    "state": "MA",
+    "foundingYear": 1843,
+    "universityType": "Private Jesuit liberal arts college",
+    "enrollment": 3219,
+    "enrollmentPeriod": "2026 athletics media notes",
+    "intro": "The Society of Jesus founded Holy Cross in Worcester, Massachusetts, in 1843. Its Crusaders wear purple and white and compete in the Patriot League, including in football.",
+    "colors": [
+      {
+        "name": "Royal Purple",
+        "hex": "#582C83"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "College at a glance",
+        "url": "https://www.holycross.edu/about-holy-cross/at-a-glance"
+      },
+      {
+        "label": "Athletics media notes",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goholycross.com/documents/2026/5/28/HC_Baseball_Notes.pdf#page=2"
+      },
+      {
+        "label": "Athletics brand book",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goholycross.com/documents/2025/2/25/Holy_Cross_Athletics_Brand_Book_-_2023__1_.pdf#page=3"
+      }
+    ]
+  },
+  "lafayette-college": {
+    "nickname": "Leopards",
+    "city": "Easton",
+    "state": "PA",
+    "foundingYear": 1826,
+    "universityType": "Private liberal arts college",
+    "enrollment": 2675,
+    "enrollmentPeriod": "College at-a-glance profile, undergraduate",
+    "intro": "Lafayette College was chartered in 1826 in Easton, Pennsylvania. The Leopards wear maroon and white and compete in the Patriot League, including in football.",
+    "colors": [
+      {
+        "name": "Maroon (PMS 202)"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "College at a glance",
+        "url": "https://about.lafayette.edu/lafayette-at-a-glance/"
+      },
+      {
+        "label": "2026 football media guide",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goleopards.com/documents/2026/8/25/2026LafayetteFootballMediaGuide.pdf#page=2"
+      },
+      {
+        "label": "College visual identity guide",
+        "url": "https://communications.lafayette.edu/wp-content/uploads/sites/10/2011/08/IdentityManual4.pdf#page=16"
+      }
+    ]
+  },
+  "lehigh-university": {
+    "nickname": "Mountain Hawks",
+    "city": "Bethlehem",
+    "state": "PA",
+    "foundingYear": 1865,
+    "universityType": "Private research university",
+    "enrollment": 7972,
+    "enrollmentPeriod": "University statistics, undergraduate and graduate",
+    "intro": "Founded in 1865, Lehigh University overlooks Bethlehem, Pennsylvania, from South Mountain. The Mountain Hawks wear brown and white and meet fellow Patriot League member Lafayette in their long-running football rivalry.",
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#653819"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University statistics",
+        "url": "https://www2.lehigh.edu/about/university-statistics"
+      },
+      {
+        "label": "University traditions and motto",
+        "url": "https://www2.lehigh.edu/about"
+      },
+      {
+        "label": "Licensing palette and athletics marks",
+        "url": "https://auxiliaryservices.lehigh.edu/sites/businessservices.lehigh.edu/files/Licensing/Documents/Lehigh%20University%20Art%20Sheet_May%202020.pdf#page=1"
+      }
+    ],
+    "motto": "Homo Minister et Interpres Naturae (Man, the servant and interpreter of nature)"
+  },
+  "loyola-university-maryland": {
+    "nickname": "Greyhounds",
+    "city": "Baltimore",
+    "state": "MD",
+    "foundingYear": 1852,
+    "universityType": "Private Jesuit university",
+    "enrollment": 5100,
+    "enrollmentPeriod": "2025–26 financial statements, approximate",
+    "intro": "Loyola University Maryland was founded in Baltimore in 1852. The Greyhounds compete in the Patriot League and wear green and grey.",
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#006848"
+      },
+      {
+        "name": "Grey",
+        "hex": "#C7C9C8"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University overview",
+        "url": "https://www.loyola.edu/about/"
+      },
+      {
+        "label": "2025–26 financial statements",
+        "url": "https://www.loyola.edu/_media/department/financial-services/documents/fs2026.pdf#page=9"
+      },
+      {
+        "label": "School traditions and motto",
+        "url": "https://www.loyola.edu/life-at-loyola/school-spirit-traditions.html"
+      },
+      {
+        "label": "Athletics branding quick guide",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/loyolagreyhounds.com/documents/2025/8/12/Loyola_Maryland_Greyhounds_Branding_Quick_Guide.pdf#page=1"
+      }
+    ],
+    "motto": "Strong Truths Well Lived"
   }
 }
