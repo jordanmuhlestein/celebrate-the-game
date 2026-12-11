@@ -4,6 +4,22 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "old-oaken-bucket": {
+    women: {
+      schoolSlugs: ["indiana", "purdue"],
+      body: [
+        "Indiana and Purdue have a traveling trophy with a basketball hoop on it. The Barn Burner Trophy is a wooden plaque shaped like a barn. Indiana’s athletics traditions guide takes it back to the 1993–94 season. Look for the colors when you see a photo of it. Red and gold marks tell you which school took the trophy home on a particular date, giving a pair of basketball families different places to start telling the same story.",
+        "For a fan who has only visited one side of the matchup, a game at the other school is a chance to see what people recognize in their own building. At Mackey Arena, ask a Purdue fan where they would take a visitor to get a sense of the room. At Simon Skjodt Assembly Hall, let an Indiana fan tell you where they would meet before walking in. Fans who spend time in both places come away with two ways to picture a game they used to know from only one set of seats.",
+        "Check the teams’ announcements to find the designated trophy game in a season when they play twice. For 2026–27, Purdue identified the trip to Bloomington as the Barn Burner game. Both campuses still had a home date to put on the calendar. That gives friends on opposite sides a practical way to trade invitations. Each person can take a turn being the one who knows the building and where the group should meet afterward.",
+        "The football teams have their own trophy, the Old Oaken Bucket. The barn and its little hoop belong to women’s basketball. If your group includes someone who grew up playing on a hoop in a driveway or against a garage, ask them how much light they had when they took their last shot of the day. Their answer can open up another way to look at what the two schools chose to put on a plaque.",
+      ],
+      sources: [
+        { label: "Indiana Athletics · Barn Burner Trophy history", href: "https://iuhoosiers.com/sports/2018/12/14/traditions" },
+        { label: "Purdue Athletics · Governor’s Cup traveling trophies", href: "https://purduesports.com/governors-cup-2026-27" },
+        { label: "Purdue Athletics · 2026–27 women’s basketball matchups", href: "https://purduesports.com/news/2026/06/09/2026-27-big-ten-womens-basketball-matchups-announced" },
+      ],
+    },
+  },
   "holy-war": {
     men: {
       schoolSlugs: ["brigham-young", "utah"],
