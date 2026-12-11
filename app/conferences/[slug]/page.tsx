@@ -15,7 +15,8 @@ if (pilot) {
   return <ConferencePilotPage conference={pilot} />;
 }
 
-const { supabase } = await import("@/lib/supabase");
+const { getSupabase } = await import("@/lib/supabase");
+const supabase = getSupabase();
 const { data } = await supabase
   .from("conferences")
   .select("*")
