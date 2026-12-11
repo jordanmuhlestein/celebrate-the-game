@@ -4,6 +4,30 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "territorial-cup": {
+    men: {
+      schoolSlugs: ["arizona", "arizona-state"],
+      body: [
+        "Arizona State called its January 2026 men’s trip to Tucson the first rivalry round of the season. Arizona’s McKale floor already carried a piece of that history. The school announced the first naming of the court for Lute Olson after an Arizona State game in 2000, and added Bobbi Olson’s name the following year.",
+        "If the game takes you to Tempe, ask a Sun Devil fan how they find their way to Desert Financial Arena. Let a Wildcat fan return the favor in Tucson. You can learn both walks from someone who knows where they like to meet before seeing what the next meeting adds to their story.",
+      ],
+      sources: [
+        { label: "Arizona State Athletics · January 2026 men’s rivalry game", href: "https://thesundevils.com/news/2026/01/13/rivalry-round-one-mens-basketball-takes-on-arizona-in-tucson" },
+        { label: "Arizona Athletics · McKale and the Olson Court names", href: "https://arizonawildcats.com/documents/download/2026/11/10/Game_Program__NAU.pdf#page=7" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["arizona", "arizona-state"],
+      body: [
+        "Arizona State’s student publication has invited fans to see the women meet Arizona as part of a basketball rivalry week in Tempe. The two school names give a family another way to see the in-state matchup, with a different home crowd and a different seat from the one they know for football.",
+        "Before the game, find a Wildcats fan and a Sun Devils fan who can describe their regular walk to basketball. At a break, ask someone seeing the women for the first time which teammate they most want to follow. The rivalry gives them a date to start with. The women on the floor can give them their own reason to take the trip again.",
+      ],
+      sources: [
+        { label: "Arizona State Student Life · Women’s and men’s rivalry week", href: "https://studentlife.asu.edu/sun-devil-spirit/cheer-on-the-sun-devils-as-they-take-no-pity-on-the-kitty-this-week" },
+        { label: "Arizona Athletics · Women’s basketball home schedule", href: "https://arizonawildcats.com/sports/wbball/schedule/" },
+      ],
+    },
+  },
   "missouri-kansas": {
     men: {
       schoolSlugs: ["missouri", "kansas"],
