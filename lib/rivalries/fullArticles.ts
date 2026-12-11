@@ -1,3 +1,4 @@
+import { baylorTcuBasketball, baylorTcuBasketballArticle } from "./baylor-tcu-basketball";
 import { battleOfTheBrothers, battleOfTheBrothersArticle } from "./battleOfTheBrothers";
 import featuresWaveOne from "./featuresWaveOne.json";
 import featuresWaveTwo from "./featuresWaveTwo.json";
@@ -19,6 +20,7 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [baylorTcuBasketball.id]: baylorTcuBasketballArticle,
   [battleOfTheBrothers.id]: battleOfTheBrothersArticle,
 };
 

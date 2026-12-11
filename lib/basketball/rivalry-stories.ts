@@ -4,6 +4,16 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "bayou-bucket": {
+    men: {
+      schoolSlugs: ["houston"],
+      body: [
+        "Rice welcomed crosstown rival Houston to Tudor Fieldhouse for a men’s basketball game in November 2019. The two campuses give somebody who knows the football trophy another reason to take a basketball trip across the city when the schedules meet.",
+        "Ask the visiting fan how they would show you around their own basketball home. If you get to see the Cougars at Fertitta and the Owls at Tudor, each friend can choose where you’ll meet and what to look for from the stands before the first pass.",
+      ],
+      sources: [{ label: "Rice Athletics · Houston men’s crosstown visit", href: "https://riceowls.com/news/2019/11/18/mens-basketball-mens-hoops-welcomes-crosstown-rival-houston-to-tudor-fieldhouse" }],
+    },
+  },
   "territorial-cup": {
     men: {
       schoolSlugs: ["arizona", "arizona-state"],

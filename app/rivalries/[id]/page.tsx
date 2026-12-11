@@ -16,7 +16,7 @@ import ContributionLinks from "@/components/contributions/ContributionLinks";
 type ArticlePageProps = { params: Promise<{ id: string }> };
 
 export function generateStaticParams() {
-  return Object.keys(fullRivalryArticles).map((id) => ({ id }));
+  return allVerifiedRivalries.filter(({ id }) => Object.hasOwn(fullRivalryArticles, id)).map(({ id }) => ({ id }));
 }
 
 export async function generateMetadata({ params }: ArticlePageProps): Promise<Metadata> {

@@ -1,3 +1,5 @@
+import { hasBasketballCoverage } from "@/lib/basketball/pilot";
+import { baylorTcuBasketball } from "./baylor-tcu-basketball";
 import { battleOfTheBrothers } from "./battleOfTheBrothers";
 import { expandedRivalries } from "./expandedPairs";
 import { curatedRivalries } from "./curatedPairs";
@@ -217,6 +219,7 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(baylorTcuBasketball.schools.every(hasBasketballCoverage) ? [baylorTcuBasketball] : []),
 ];
 
 /** These universities are intentionally outside the 138-school directory. */
