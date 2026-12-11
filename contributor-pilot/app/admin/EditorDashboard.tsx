@@ -10,6 +10,8 @@ type Submission={
  description:string;evidence_notes:string|null;contributor_name:string|null;
  contributor_email:string|null;proposed_correction_url:string|null;
  status:string;received_at:string;photo_count:number;photos:Photo[];
+ published_url:string|null;
+ review_history?:{id:string;status:string;occurred_at:string}[];
 };
 
 export default function EditorDashboard(){
@@ -19,6 +21,7 @@ export default function EditorDashboard(){
  const [items,setItems]=useState<Submission[]>([]);
  const [selected,setSelected]=useState<string|null>(null);
  const [notes,setNotes]=useState("");
+ const [publishedUrl,setPublishedUrl]=useState("");
  const [filter,setFilter]=useState("inbox");
  const [search,setSearch]=useState("");
  const [sortOrder,setSortOrder]=useState("recommended");
@@ -77,7 +80,7 @@ export default function EditorDashboard(){
  }
  async function signOut(){
    await client?.auth.signOut();
-   setItems([]);setToken("");setEmail("");setUserId("");setSelected(null);
+   setItems([]);setToken("");setEmail("");setUserId("");setSelected(null);setNotes("");setPublishedUrl("");
  }
  async function decide(action:string){
    if(!selected||!token||loading)return;
@@ -86,7 +89,7 @@ export default function EditorDashboard(){
      const response=await fetch("/api/editor",{
        method:"POST",cache:"no-store",
        headers:{"content-type":"application/json",Authorization:`Bearer ${token}`},
-       body:JSON.stringify({id:selected,action,notes})
+       body:JSON.stringify({id:selected,action,notes,publishedUrl})
      });
      const result=await response.json();
      if(!response.ok)throw new Error(result.error||"Unable to record review.");
@@ -94,7 +97,10 @@ export default function EditorDashboard(){
      await fetchQueue(token);
      setSelected(nextItem?.id||null);
      setNotes("");
-     setMessage(nextItem
+     setPublishedUrl("");
+     setMessage(action==="mark_published"
+       ?"Publication recorded. Find this submission and its history under All."
+       :nextItem
        ?"Decision saved privately. Next submission is ready below. Nothing was published."
        :"Decision saved privately. You have reached the end of this view. Nothing was published.");
    }catch(x){setMessage(x instanceof Error?x.message:"Review failed.");}
@@ -107,8 +113,8 @@ export default function EditorDashboard(){
  const visible=filterAndSortQueue(items,filter,search,sortOrder,queueRefreshedAt);
  function chooseItem(id:string){
    if(id===selected)return;
-   if(notes.trim()&&!window.confirm("Discard unsaved notes for this submission?"))return;
-   setSelected(id);setNotes("");setMessage("");
+   if((notes.trim()||publishedUrl.trim())&&!window.confirm("Discard unsaved changes for this submission?"))return;
+   setSelected(id);setNotes("");setPublishedUrl("");setMessage("");
  }
  const current=items.find(i=>i.id===selected);
 
@@ -194,6 +200,7 @@ export default function EditorDashboard(){
            <option value="needs_information">Needs information</option>
            <option value="approved_for_draft">Approved for draft only</option>
            <option value="declined">Declined</option>
+           <option value="published">Published</option>
          </select>
        </label>
        <p role="status" className={styles.hint}>{visible.length} of {items.length} loaded submission{items.length===1?"":"s"} shown. Search and counts only cover this private queue response (up to 70 items). {sortOrder==="recommended"?"Recommended puts items 14+ days old first, then corrections, review-ready and new submissions.":"Your selected date sort overrides recommended priorities."} You choose every decision.</p>
@@ -236,6 +243,16 @@ export default function EditorDashboard(){
              <p className={styles.hint}>A checklist is guidance, not a certification. Draft approval never publishes content.</p>
            </div>}
          </div>
+         {current.published_url&&<p><a href={current.published_url} target="_blank" rel="noreferrer">View live story</a></p>}
+         {current.review_history?.length ? <section aria-label="Review history">
+           <h3>Review history</h3>
+           <ol>
+             {current.review_history.map(entry=><li key={entry.id}>
+               {entry.status.replaceAll("_"," ")} · <time dateTime={entry.occurred_at}>{new Date(entry.occurred_at).toLocaleString()}</time>
+             </li>)}
+           </ol>
+         </section> : null}
+         {current.status!=="published"&&<>
          <label className={styles.field}>Private editorial notes
            <textarea value={notes} onChange={e=>setNotes(e.target.value)} maxLength={3000} rows={3} placeholder="What should we verify, and why?"/>
          </label>
@@ -251,8 +268,19 @@ export default function EditorDashboard(){
           <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("request_information")}>Request information</button>
           <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("decline")}>Decline</button>
          </div>
+         {current.status==="approved_for_draft" && current.kind!=="photo" && (
+           <form onSubmit={event=>{event.preventDefault();void decide("mark_published");}}>
+             <label className={styles.field}>Live story URL
+               <input type="url" required maxLength={2048} value={publishedUrl}
+                 onChange={event=>setPublishedUrl(event.target.value)}
+                 placeholder="https://celebratethegame.org/…" />
+             </label>
+             <button type="submit" disabled={loading} className={styles.primaryButton}>Mark as published</button>
+           </form>
+         )}
+         </>}
          {message&&<p role="status" aria-live="polite" className={styles.reviewResult}>{message}</p>}
-         <p className={styles.hint}>Draft approval is not publication. Published CTG stories remain unchanged.</p>
+
        </section>}
      </section>
    </div>}
