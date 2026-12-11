@@ -14,6 +14,11 @@ export const supabase = {
   },
 };
 
+/** Mirror the live client's lazy entrypoint without allowing network access. */
+export function getSupabase() {
+  return supabase;
+}
+
 class FixtureQuery implements PromiseLike<{ data: FixtureRow[]; error: null }> {
   private rows: FixtureRow[];
 

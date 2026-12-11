@@ -1,4 +1,4 @@
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 import { byuExperiencePilots } from "@/lib/experiences/byuPilots";
 import { featuredPhoto } from "@/lib/experiences/featuredPhoto";
 import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
@@ -18,6 +18,7 @@ export type SpotlightFeature = {
 
 /** Server-generated palette data; no invented or fallback school colors. */
 export async function getDailySpotlightFeatures(): Promise<SpotlightFeature[]> {
+  const supabase = getSupabase();
   const experienceSlug = (href: string) => href.startsWith("/experiences/") ? href.slice("/experiences/".length) : "";
   const databaseSlugs = entries.map(({ href }) => experienceSlug(href))
     .filter((slug) => slug && !byuExperiencePilots[slug]);
