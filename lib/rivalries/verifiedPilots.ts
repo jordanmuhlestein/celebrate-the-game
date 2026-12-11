@@ -1,3 +1,4 @@
+import { battleOfTheBrothers } from "./battleOfTheBrothers";
 import { expandedRivalries } from "./expandedPairs";
 import { curatedRivalries } from "./curatedPairs";
 import { waveOneRivalries } from "./waveOnePairs";
@@ -215,7 +216,7 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 };
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
-  ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries,
+  ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
 ];
 
 /** These universities are intentionally outside the 138-school directory. */

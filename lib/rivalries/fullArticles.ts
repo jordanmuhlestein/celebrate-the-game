@@ -1,3 +1,4 @@
+import { battleOfTheBrothers, battleOfTheBrothersArticle } from "./battleOfTheBrothers";
 import featuresWaveOne from "./featuresWaveOne.json";
 import featuresWaveTwo from "./featuresWaveTwo.json";
 import featuresWaveThree from "./featuresWaveThree.json";
@@ -18,6 +19,7 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [battleOfTheBrothers.id]: battleOfTheBrothersArticle,
 };
 
 export function getFullRivalryArticle(id: string): readonly string[] | null {
