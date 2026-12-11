@@ -1506,6 +1506,43 @@
     ],
     "supportingSources": []
   },
+  "gonzaga": {
+    "context": "Gonzaga’s approved athletic logo palette",
+    "note": "Gonzaga publishes these digital values for its athletic marks. Blue and red lead the page, with gray shown as an approved supporting logo color.",
+    "checkedOn": "2026-12-11",
+    "primary": [
+      {
+        "name": "Athletic Blue",
+        "hex": "#041E42",
+        "classification": "primary"
+      },
+      {
+        "name": "Athletic Red",
+        "hex": "#C8102E",
+        "classification": "primary"
+      }
+    ],
+    "additional": [
+      {
+        "name": "Athletic Gray",
+        "hex": "#C1C6C8",
+        "classification": "identity-support"
+      }
+    ],
+    "useSources": [
+      {
+        "title": "Gonzaga University — Athletic Logo Guide, page 6",
+        "href": "https://www.gonzaga.edu/__data/assets/file/0023/217184/AthleticLogoGuide-FINAL.pdf#page=6"
+      }
+    ],
+    "digitalSources": [
+      {
+        "title": "Gonzaga University — Athletic Logo Guide, page 6",
+        "href": "https://www.gonzaga.edu/__data/assets/file/0023/217184/AthleticLogoGuide-FINAL.pdf#page=6"
+      }
+    ],
+    "supportingSources": []
+  },
   "hawaii": {
     "context": "Hawaiʻi Athletics mark colors and football black",
     "note": "Green and white lead the current conference athletics color specification for Hawaiʻi. Black is also part of the approved H mark and has been worn as a football uniform base.",

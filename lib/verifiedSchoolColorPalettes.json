@@ -2876,5 +2876,24 @@
         }
       ]
     }
+  },
+  "gonzaga": {
+    "profile": {
+      "context": "Gonzaga’s athletics identity",
+      "first": {
+        "name": "Athletic Blue",
+        "hex": "#041E42"
+      },
+      "second": {
+        "name": "Athletic Red",
+        "hex": "#C8102E"
+      },
+      "explanation": "Gonzaga’s athletic logo guide specifies Athletic Blue and Athletic Red along with an approved supporting gray.",
+      "source": {
+        "title": "Gonzaga University — Athletic Logo Guide, page 6",
+        "href": "https://www.gonzaga.edu/__data/assets/file/0023/217184/AthleticLogoGuide-FINAL.pdf#page=6",
+        "checkedOn": "2026-12-11"
+      }
+    }
   }
 }
