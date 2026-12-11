@@ -36,6 +36,7 @@ export default function BasketballSections({ slug, experiences }: { slug: string
       const article = pilotArticles.find((entry) => entry.school === slug && entry.team === team);
       if (!article) return [];
       const rivalry = teamRivalries[slug];
+      const rivalries = Array.isArray(rivalry) ? rivalry : rivalry ? [rivalry] : [];
       return [{
         id: `basketball-${team}`, label: teamLabels[team], title: article.title, deck: article.deck,
         href: `/schools/${slug}/basketball/${article.slug}`,
@@ -44,7 +45,8 @@ export default function BasketballSections({ slug, experiences }: { slug: string
             .map((entry) => ({ href: `#${entry.experience_slug}`, label: `${entry.experience_name} ↓` })),
           ...pilotExperiences.filter((entry) => entry.school === slug && entry.sports.includes(team)).map((entry) =>
             ({ href: `#${entry.id}`, label: `${entry.title} ↓` })),
-          ...(rivalry?.teams.includes(team) && (!rivalry.schools || rivalry.schools.every(hasBasketballCoverage)) ? [{ href: `/rivalries/${rivalry.id}${rivalry.standalone ? "" : `#basketball-${team}`}`, label: `${rivalry.name} →` }] : []),
+          ...rivalries.filter((entry) => entry.teams.includes(team) && (!entry.schools || entry.schools.every(hasBasketballCoverage)))
+            .map((entry) => ({ href: `/rivalries/${entry.id}${entry.standalone ? "" : `#basketball-${team}`}`, label: `${entry.name} →` })),
         ],
       }];
     }),
