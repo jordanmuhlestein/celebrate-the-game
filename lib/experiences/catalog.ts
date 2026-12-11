@@ -26,7 +26,8 @@ export async function getExperiences(): Promise<Experience[]> {
     });
   }
   try {
-    const { supabase } = await import("@/lib/supabase");
+    const { getSupabase } = await import("@/lib/supabase");
+    const supabase = getSupabase();
     const { data, error } = await supabase
       .from("experiences")
       .select("experience_slug,experience_name,short_description,experience_type,schools(SchoolName,SchoolSlug,PrimaryColor,SecondaryColor,SchoolColors)")
