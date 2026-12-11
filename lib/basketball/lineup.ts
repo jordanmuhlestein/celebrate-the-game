@@ -57,7 +57,10 @@ const mississippiRivalry = { id: "golden-egg", name: "Mississippi State–Ole Mi
 const borderShowdown = { id: "missouri-kansas", name: "Missouri–Kansas rivalry", teams: ["men", "women"], schools: ["missouri", "kansas"] } as const;
 const redRiver = { id: "red-river-rivalry", name: "Red River Rivalry", teams: ["men", "women"], schools: ["oklahoma", "texas"] } as const;
 const loneStar = { id: "lone-star-showdown", name: "Lone Star Showdown", teams: ["men", "women"], schools: ["texas", "texas-am"] } as const;
+const arizonaArizonaState = { id: "territorial-cup", name: "Arizona–Arizona State rivalry", teams: ["men", "women"], schools: ["arizona", "arizona-state"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  arizona: arizonaArizonaState,
+  "arizona-state": arizonaArizonaState,
   missouri: borderShowdown,
   oklahoma: redRiver,
   texas: [redRiver, loneStar],
@@ -102,6 +105,8 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "arizona-mckale-center-zonazoo": { school: "arizona", sports: ["men", "women"] },
+  "ucf-addition-financial-arena": { school: "ucf", sports: ["men", "women"] },
   "arkansas-bud-walton-arena": { school: "arkansas", sports: ["men", "women"] },
   "missouri-mizzou-arena": { school: "missouri", sports: ["men", "women"] },
   "auburn-neville-arena": { school: "auburn", sports: ["men", "women"] },
@@ -123,6 +128,10 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  arizona: { feature: "arizona-arizona-stadium-bear-down", experience: "arizona-territorial-cup-rivalry", rivalry: "territorial-cup", title: "Territorial Cup" },
+  "arizona-state": { feature: "sun-devil-walk", experience: "mountain-america-stadium", rivalry: "territorial-cup", title: "Territorial Cup" },
+  colorado: { feature: "colorado-ralphie-run", experience: "colorado-folsom-field", rivalry: "colorado-nebraska", title: "Colorado–Nebraska rivalry" },
+  ucf: { feature: "ucf-bounce-house", experience: "ucf-knight-walk-march-to-victory", rivalry: "i4-rivalry", title: "War on I-4" },
   arkansas: { feature: "arkansas-hog-walk", experience: "arkansas-donald-w-reynolds-razorback-stadium", rivalry: "golden-boot-arkansas-lsu", title: "Battle for the Golden Boot" },
   missouri: { feature: "missouri-tiger-walk", experience: "missouri-faurot-field-rock-m", rivalry: "missouri-kansas", title: "Missouri–Kansas rivalry" },
   oklahoma: { feature: "oklahoma-sooner-schooner", experience: "oklahoma-walk-of-champions", rivalry: "red-river-rivalry", title: "Red River Rivalry" },
