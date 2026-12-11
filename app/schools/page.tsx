@@ -1,3 +1,4 @@
+import { expansionDirectorySchool, getExpansionSchools } from "@/lib/division-i/catalog";
 import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
 import { basketballPreviewEnabled, hasBasketballCoverage } from "@/lib/basketball/pilot";
 import Link from "next/link";
@@ -51,9 +52,14 @@ export default async function SchoolsPage({ searchParams }: { searchParams: Prom
   const classificationBySlug: Readonly<Partial<Record<string, FootballClassification>>> = footballClassifications as Record<
     keyof typeof footballClassifications, FootballClassification
   >;
-  const schoolList = withAdditional
+  const existing = withAdditional
     .filter((school) => !basketball || hasBasketballCoverage(school.SchoolSlug))
     .map((school) => ({ ...school, footballClassification: classificationBySlug[school.SchoolSlug] }));
+  const existingSlugs = new Set(existing.map((school) => school.SchoolSlug));
+  const additions = basketball ? [] : getExpansionSchools()
+    .filter((school) => !existingSlugs.has(school.slug))
+    .map(expansionDirectorySchool);
+  const schoolList = [...existing, ...additions].sort((a, b) => a.SchoolName.localeCompare(b.SchoolName));
   const conferenceNames = new Set(
     schoolList.flatMap((school) => {
       // Supabase may return a many-to-one relation as an object, not an array.

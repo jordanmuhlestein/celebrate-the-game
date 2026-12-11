@@ -1,0 +1,235 @@
+{
+  "utah-valley": {
+    "nickname": "Wolverines",
+    "city": "Orem",
+    "state": "UT",
+    "foundingYear": 1941,
+    "universityType": "Public university",
+    "enrollment": 47685,
+    "enrollmentPeriod": "Fall 2026, including concurrent enrollment",
+    "intro": "The Wolverines call Orem home. Utah Valley University started as a small vocational school in 1941 and has grown into a public university that combines the roles of a university and a community college.",
+    "colors": [
+      {
+        "name": "UVU Green",
+        "hex": "#185C33"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UVU annual report",
+        "url": "https://www.uvu.edu/annual-report/index.html"
+      },
+      {
+        "label": "Fall 2026 enrollment",
+        "url": "https://www.uvu.edu/news/2026/fall-enrollment-update-2026.html"
+      },
+      {
+        "label": "UVU brand guidelines",
+        "url": "https://www.uvu.edu/marketing/guidelines/"
+      },
+      {
+        "label": "Big West membership",
+        "url": "https://bigwest.org/news/2026/7/1/california-baptist-sacramento-state-and-utah-valley-officially-join-the-big-west.aspx"
+      }
+    ]
+  },
+  "wichita-state": {
+    "nickname": "Shockers",
+    "city": "Wichita",
+    "state": "KS",
+    "foundingYear": 1895,
+    "universityType": "Public university",
+    "enrollment": 24640,
+    "enrollmentPeriod": "Fall 2026, all university locations",
+    "intro": "Wichita State began as Fairmount College in 1895. Today, fans across Wichita know the university’s teams as the Shockers and cheer for them in yellow and black.",
+    "colors": [
+      {
+        "name": "Shocker Yellow",
+        "hex": "#FFDB00"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Athletics fact book",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2026/2/6/2026_Fact_Book.pdf#page=4"
+      },
+      {
+        "label": "Fall 2026 enrollment",
+        "url": "https://www.wichita.edu/about/wsunews/news/2026/09-sept/2026enrollment_1.php"
+      },
+      {
+        "label": "Wichita State visual standards",
+        "url": "https://www.wichita.edu/services/strategic_communications/brand_standards/_documents/visual-standards-2022.pdf#page=8"
+      }
+    ]
+  },
+  "grand-canyon": {
+    "nickname": "Lopes",
+    "city": "Phoenix",
+    "state": "AZ",
+    "foundingYear": 1949,
+    "universityType": "Private Christian university",
+    "enrollment": 132486,
+    "enrollmentPeriod": "Fall 2025, online and ground students",
+    "intro": "The Lopes call Phoenix home, though Grand Canyon University’s story began in Prescott in 1949. The university’s antelope mascot recalls the area around that first campus.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#522398"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history",
+        "url": "https://www.gcu.edu/why-gcu/history-of-gcu"
+      },
+      {
+        "label": "Fall 2025 enrollment disclosure",
+        "url": "https://www.gcu.edu/sites/default/files/media/documents/financial-disclosures/fy-2026-continuous-disclosure-operational-data-v1.pdf#page=1"
+      },
+      {
+        "label": "Athletics quick facts",
+        "url": "https://gculopes.com/sports/2010/1/19/GEN_0119104352"
+      }
+    ]
+  },
+  "uc-davis": {
+    "nickname": "Aggies",
+    "city": "Davis",
+    "state": "CA",
+    "foundingYear": 1908,
+    "universityType": "Public university",
+    "enrollment": 40617,
+    "enrollmentPeriod": "Fall 2025, including interns and residents",
+    "motto": "Fiat Lux (Let There Be Light), University of California system",
+    "footballConference": {
+      "slug": "big-sky",
+      "name": "Big Sky Conference"
+    },
+    "intro": "The Aggies call Davis home, a college town west of Sacramento where bikes are a familiar sight. UC Davis began in 1908 with a mission to serve California. Today its teams compete in the Mountain West, with football in the Big Sky.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#002855"
+      },
+      {
+        "name": "Gold",
+        "hex": "#B3A369"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Campus history",
+        "url": "https://www.ucdavis.edu/about"
+      },
+      {
+        "label": "Campus enrollment",
+        "url": "https://chancellor.ucdavis.edu/news/state-campus-2026"
+      },
+      {
+        "label": "University of California seal and motto",
+        "url": "https://invest.universityofcalifornia.edu/introduction"
+      },
+      {
+        "label": "Conference memberships",
+        "url": "https://ucdavisaggies.com/news/2026/2/9/uc-davis-reaffirms-big-sky-commitment-as-football-program-continues-to-rise.aspx"
+      },
+      {
+        "label": "Mountain West athletics style guide",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mountainwest.sidearmsports.com/documents/2026/6/30/MW_Style_Guide_One_Sheeter.pdf#page=1"
+      }
+    ]
+  },
+  "utah-tech-university": {
+    "nickname": "Trailblazers",
+    "city": "St. George",
+    "state": "UT",
+    "foundingYear": 1911,
+    "universityType": "Public university",
+    "enrollment": 12733,
+    "enrollmentPeriod": "Fall 2026, including concurrent enrollment",
+    "intro": "The Trailblazers call St. George home. Utah Tech dates to 1911 and now brings its teams to the Big Sky, with baseball and men’s soccer competing in the Mountain West.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#BA1C21"
+      },
+      {
+        "name": "Navy Blue",
+        "hex": "#003058"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Utah Tech Athletics quick facts",
+        "url": "https://utahtechtrailblazers.com/sports/2011/8/10/GEN_0810112905.aspx"
+      },
+      {
+        "label": "Fall 2026 institutional enrollment",
+        "url": "https://ie.utahtech.edu/datablaze/"
+      },
+      {
+        "label": "Mountain West athletics style guide",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mountainwest.sidearmsports.com/documents/2026/6/30/MW_Style_Guide_One_Sheeter.pdf#page=1"
+      }
+    ]
+  },
+  "california-baptist-university": {
+    "nickname": "Lancers",
+    "city": "Riverside",
+    "state": "CA",
+    "foundingYear": 1950,
+    "universityType": "Private Christian university",
+    "enrollment": 11902,
+    "enrollmentPeriod": "Fall 2024, undergraduate and graduate students",
+    "intro": "California Baptist University’s Lancers call Riverside home. Founded in 1950, CBU joined the Big West in 2026, giving its fans new conference opponents across California and Utah.",
+    "colors": [
+      {
+        "name": "CBU Blue",
+        "hex": "#002554"
+      },
+      {
+        "name": "CBU Gold",
+        "hex": "#A07400"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBU Athletics quick facts",
+        "url": "https://cbulancers.com/documents/download/2025/8/1/2025-26_Visitors_Guide_-_Van_Dyne_and_Outdoors.pdf#page=3"
+      },
+      {
+        "label": "University Common Data Set",
+        "url": "https://calbaptist.edu/about/leadership/provost/educational-effectiveness/institutional-research/pdfs/CDS_2024_2025_Completed_2_11_25.pdf#page=4"
+      },
+      {
+        "label": "Lancer Athletics brand guide",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/calbaptist.sidearmsports.com/documents/2020/9/9/California_Baptist_University_Operations_Manual_2020_21.pdf#page=8"
+      },
+      {
+        "label": "Big West membership announcement",
+        "url": "https://bigwest.org/news/2026/7/1/california-baptist-sacramento-state-and-utah-valley-officially-join-the-big-west.aspx"
+      }
+    ]
+  }
+}

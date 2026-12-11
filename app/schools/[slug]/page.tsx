@@ -1,3 +1,5 @@
+import ExpansionSchoolProfile from "./ExpansionSchoolProfile";
+import { getExpansionSchools } from "@/lib/division-i/catalog";
 import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
 import { returningBasketballExperiences, returningFootball } from "@/lib/basketball/lineup";
 import { footballPilots } from "@/lib/basketball/football";
@@ -28,6 +30,8 @@ export default async function SchoolPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const expansionSchool = getExpansionSchools().find((school) => school.slug === slug);
+  if (expansionSchool) return <ExpansionSchoolProfile school={expansionSchool} />;
   const basketball = hasBasketballCoverage(slug);
   const basketballExperiences = basketball ? pilotExperiences.filter((entry) => entry.school === slug).map((entry) => ({
     experience_id: entry.id, experience_slug: entry.id, experience_name: entry.title,

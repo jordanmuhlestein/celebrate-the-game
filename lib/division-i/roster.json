@@ -1,0 +1,2000 @@
+[
+  {
+    "id": 62,
+    "slug": "binghamton-university",
+    "name": "Binghamton University",
+    "conference": "america-east",
+    "conferenceName": "America East Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=62"
+  },
+  {
+    "id": 81,
+    "slug": "bryant-university",
+    "name": "Bryant University",
+    "conference": "america-east",
+    "conferenceName": "America East Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=81"
+  },
+  {
+    "id": 471,
+    "slug": "new-jersey-institute-of-technology",
+    "name": "New Jersey Institute of Technology",
+    "conference": "america-east",
+    "conferenceName": "America East Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=471"
+  },
+  {
+    "id": 14,
+    "slug": "university-at-albany",
+    "name": "University at Albany",
+    "conference": "america-east",
+    "conferenceName": "America East Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=14"
+  },
+  {
+    "id": 380,
+    "slug": "university-of-maine",
+    "name": "University of Maine",
+    "conference": "america-east",
+    "conferenceName": "America East Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=380"
+  },
+  {
+    "id": 391,
+    "slug": "university-of-maryland-baltimore-county",
+    "name": "University of Maryland, Baltimore County",
+    "conference": "america-east",
+    "conferenceName": "America East Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=391"
+  },
+  {
+    "id": 368,
+    "slug": "university-of-massachusetts-lowell",
+    "name": "University of Massachusetts Lowell",
+    "conference": "america-east",
+    "conferenceName": "America East Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=368"
+  },
+  {
+    "id": 469,
+    "slug": "university-of-new-hampshire",
+    "name": "University of New Hampshire",
+    "conference": "america-east",
+    "conferenceName": "America East Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=469"
+  },
+  {
+    "id": 738,
+    "slug": "university-of-vermont",
+    "name": "University of Vermont",
+    "conference": "america-east",
+    "conferenceName": "America East Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=738"
+  },
+  {
+    "id": 782,
+    "slug": "wichita-state",
+    "name": "Wichita State University",
+    "conference": "aac",
+    "conferenceName": "American Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=782"
+  },
+  {
+    "id": 173,
+    "slug": "davidson-college",
+    "name": "Davidson College",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=173"
+  },
+  {
+    "id": 194,
+    "slug": "duquesne-university",
+    "name": "Duquesne University",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=194"
+  },
+  {
+    "id": 236,
+    "slug": "fordham-university",
+    "name": "Fordham University",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=236"
+  },
+  {
+    "id": 248,
+    "slug": "george-mason-university",
+    "name": "George Mason University",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=248"
+  },
+  {
+    "id": 249,
+    "slug": "george-washington-university",
+    "name": "George Washington University",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=249"
+  },
+  {
+    "id": 340,
+    "slug": "la-salle-university",
+    "name": "La Salle University",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=340"
+  },
+  {
+    "id": 371,
+    "slug": "loyola-university-chicago",
+    "name": "Loyola University Chicago",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=371"
+  },
+  {
+    "id": 606,
+    "slug": "saint-joseph-s-university",
+    "name": "Saint Joseph's University",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=606"
+  },
+  {
+    "id": 609,
+    "slug": "saint-louis-university",
+    "name": "Saint Louis University",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=609"
+  },
+  {
+    "id": 596,
+    "slug": "st-bonaventure-university",
+    "name": "St. Bonaventure University",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=596"
+  },
+  {
+    "id": 175,
+    "slug": "university-of-dayton",
+    "name": "University of Dayton",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=175"
+  },
+  {
+    "id": 572,
+    "slug": "university-of-rhode-island",
+    "name": "University of Rhode Island",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=572"
+  },
+  {
+    "id": 575,
+    "slug": "university-of-richmond",
+    "name": "University of Richmond",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=575"
+  },
+  {
+    "id": 740,
+    "slug": "virginia-commonwealth-university",
+    "name": "Virginia Commonwealth University",
+    "conference": "atlantic-10",
+    "conferenceName": "Atlantic 10 Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=740"
+  },
+  {
+    "id": 52,
+    "slug": "bellarmine-university",
+    "name": "Bellarmine University",
+    "conference": "atlantic-sun",
+    "conferenceName": "Atlantic Sun Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=52"
+  },
+  {
+    "id": 28755,
+    "slug": "florida-gulf-coast-university",
+    "name": "Florida Gulf Coast University",
+    "conference": "atlantic-sun",
+    "conferenceName": "Atlantic Sun Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=28755"
+  },
+  {
+    "id": 316,
+    "slug": "jacksonville-university",
+    "name": "Jacksonville University",
+    "conference": "atlantic-sun",
+    "conferenceName": "Atlantic Sun Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=316"
+  },
+  {
+    "id": 28600,
+    "slug": "lipscomb-university",
+    "name": "Lipscomb University",
+    "conference": "atlantic-sun",
+    "conferenceName": "Atlantic Sun Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=28600"
+  },
+  {
+    "id": 11504,
+    "slug": "queens-university-of-charlotte",
+    "name": "Queens University of Charlotte",
+    "conference": "atlantic-sun",
+    "conferenceName": "Atlantic Sun Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=11504"
+  },
+  {
+    "id": 678,
+    "slug": "stetson-university",
+    "name": "Stetson University",
+    "conference": "atlantic-sun",
+    "conferenceName": "Atlantic Sun Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=678"
+  },
+  {
+    "id": 2711,
+    "slug": "university-of-north-florida",
+    "name": "University of North Florida",
+    "conference": "atlantic-sun",
+    "conferenceName": "Atlantic Sun Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=2711"
+  },
+  {
+    "id": 87,
+    "slug": "butler-university",
+    "name": "Butler University",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=87"
+  },
+  {
+    "id": 169,
+    "slug": "creighton-university",
+    "name": "Creighton University",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=169"
+  },
+  {
+    "id": 176,
+    "slug": "depaul-university",
+    "name": "DePaul University",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=176"
+  },
+  {
+    "id": 251,
+    "slug": "georgetown-university",
+    "name": "Georgetown University",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=251"
+  },
+  {
+    "id": 387,
+    "slug": "marquette-university",
+    "name": "Marquette University",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=387"
+  },
+  {
+    "id": 556,
+    "slug": "providence-college",
+    "name": "Providence College",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=556"
+  },
+  {
+    "id": 635,
+    "slug": "seton-hall-university",
+    "name": "Seton Hall University",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=635"
+  },
+  {
+    "id": 603,
+    "slug": "st-john-s-university-new-york",
+    "name": "St. John's University (New York)",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=603"
+  },
+  {
+    "id": 739,
+    "slug": "villanova-university",
+    "name": "Villanova University",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=739"
+  },
+  {
+    "id": 812,
+    "slug": "xavier-university",
+    "name": "Xavier University",
+    "conference": "big-east",
+    "conferenceName": "BIG EAST Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=812"
+  },
+  {
+    "id": 207,
+    "slug": "eastern-washington-university",
+    "name": "Eastern Washington University",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=207"
+  },
+  {
+    "id": 294,
+    "slug": "idaho-state-university",
+    "name": "Idaho State University",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=294"
+  },
+  {
+    "id": 440,
+    "slug": "montana-state-university-bozeman",
+    "name": "Montana State University-Bozeman",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=440"
+  },
+  {
+    "id": 501,
+    "slug": "northern-arizona-university",
+    "name": "Northern Arizona University",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=501"
+  },
+  {
+    "id": 550,
+    "slug": "portland-state-university",
+    "name": "Portland State University",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=550"
+  },
+  {
+    "id": 667,
+    "slug": "southern-utah-university",
+    "name": "Southern Utah University",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=667"
+  },
+  {
+    "id": 295,
+    "slug": "university-of-idaho",
+    "name": "University of Idaho",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=295"
+  },
+  {
+    "id": 441,
+    "slug": "university-of-montana",
+    "name": "University of Montana",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=441"
+  },
+  {
+    "id": 502,
+    "slug": "university-of-northern-colorado",
+    "name": "University of Northern Colorado",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=502"
+  },
+  {
+    "id": 30095,
+    "slug": "utah-tech-university",
+    "name": "Utah Tech University",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=30095"
+  },
+  {
+    "id": 758,
+    "slug": "weber-state-university",
+    "name": "Weber State University",
+    "conference": "big-sky",
+    "conferenceName": "Big Sky Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=758"
+  },
+  {
+    "id": 48,
+    "slug": "charleston-southern-university",
+    "name": "Charleston Southern University",
+    "conference": "big-south",
+    "conferenceName": "Big South Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=48"
+  },
+  {
+    "id": 1092,
+    "slug": "gardner-webb-university",
+    "name": "Gardner-Webb University",
+    "conference": "big-south",
+    "conferenceName": "Big South Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=1092"
+  },
+  {
+    "id": 19651,
+    "slug": "high-point-university",
+    "name": "High Point University",
+    "conference": "big-south",
+    "conferenceName": "Big South Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=19651"
+  },
+  {
+    "id": 363,
+    "slug": "longwood-university",
+    "name": "Longwood University",
+    "conference": "big-south",
+    "conferenceName": "Big South Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=363"
+  },
+  {
+    "id": 1320,
+    "slug": "presbyterian-college",
+    "name": "Presbyterian College",
+    "conference": "big-south",
+    "conferenceName": "Big South Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=1320"
+  },
+  {
+    "id": 563,
+    "slug": "radford-university",
+    "name": "Radford University",
+    "conference": "big-south",
+    "conferenceName": "Big South Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=563"
+  },
+  {
+    "id": 456,
+    "slug": "university-of-north-carolina-asheville",
+    "name": "University of North Carolina Asheville",
+    "conference": "big-south",
+    "conferenceName": "Big South Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=456"
+  },
+  {
+    "id": 10411,
+    "slug": "university-of-south-carolina-upstate",
+    "name": "University of South Carolina Upstate",
+    "conference": "big-south",
+    "conferenceName": "Big South Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=10411"
+  },
+  {
+    "id": 792,
+    "slug": "winthrop-university",
+    "name": "Winthrop University",
+    "conference": "big-south",
+    "conferenceName": "Big South Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=792"
+  },
+  {
+    "id": 30135,
+    "slug": "california-baptist-university",
+    "name": "California Baptist University",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=30135"
+  },
+  {
+    "id": 90,
+    "slug": "california-polytechnic-state-university",
+    "name": "California Polytechnic State University",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=90"
+  },
+  {
+    "id": 94,
+    "slug": "california-state-university-bakersfield",
+    "name": "California State University, Bakersfield",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=94"
+  },
+  {
+    "id": 97,
+    "slug": "california-state-university-fullerton",
+    "name": "California State University, Fullerton",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=97"
+  },
+  {
+    "id": 101,
+    "slug": "california-state-university-northridge",
+    "name": "California State University, Northridge",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=101"
+  },
+  {
+    "id": 99,
+    "slug": "long-beach-state-university",
+    "name": "Long Beach State University",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=99"
+  },
+  {
+    "id": 109,
+    "slug": "university-of-california-irvine",
+    "name": "University of California, Irvine",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=109"
+  },
+  {
+    "id": 111,
+    "slug": "university-of-california-riverside",
+    "name": "University of California, Riverside",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=111"
+  },
+  {
+    "id": 112,
+    "slug": "university-of-california-san-diego",
+    "name": "University of California, San Diego",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=112"
+  },
+  {
+    "id": 104,
+    "slug": "university-of-california-santa-barbara",
+    "name": "University of California, Santa Barbara",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=104"
+  },
+  {
+    "id": 30024,
+    "slug": "utah-valley",
+    "name": "Utah Valley University",
+    "conference": "big-west",
+    "conferenceName": "Big West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=30024"
+  },
+  {
+    "id": 115,
+    "slug": "campbell-university",
+    "name": "Campbell University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=115"
+  },
+  {
+    "id": 1014,
+    "slug": "college-of-charleston-south-carolina",
+    "name": "College of Charleston (South Carolina)",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=1014"
+  },
+  {
+    "id": 191,
+    "slug": "drexel-university",
+    "name": "Drexel University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=191"
+  },
+  {
+    "id": 1068,
+    "slug": "elon-university",
+    "name": "Elon University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=1068"
+  },
+  {
+    "id": 270,
+    "slug": "hampton-university",
+    "name": "Hampton University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=270"
+  },
+  {
+    "id": 283,
+    "slug": "hofstra-university",
+    "name": "Hofstra University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=283"
+  },
+  {
+    "id": 439,
+    "slug": "monmouth-university",
+    "name": "Monmouth University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=439"
+  },
+  {
+    "id": 488,
+    "slug": "north-carolina-a-t-state-university",
+    "name": "North Carolina A&T State University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=488"
+  },
+  {
+    "id": 500,
+    "slug": "northeastern-university",
+    "name": "Northeastern University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=500"
+  },
+  {
+    "id": 683,
+    "slug": "stony-brook-university",
+    "name": "Stony Brook University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=683"
+  },
+  {
+    "id": 711,
+    "slug": "towson-university",
+    "name": "Towson University",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=711"
+  },
+  {
+    "id": 460,
+    "slug": "university-of-north-carolina-wilmington",
+    "name": "University of North Carolina Wilmington",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=460"
+  },
+  {
+    "id": 786,
+    "slug": "william-mary",
+    "name": "William & Mary",
+    "conference": "coastal-athletic-association",
+    "conferenceName": "Coastal Athletic Association",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=786"
+  },
+  {
+    "id": 148,
+    "slug": "cleveland-state-university",
+    "name": "Cleveland State University",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=148"
+  },
+  {
+    "id": 2699,
+    "slug": "indiana-university-indianapolis",
+    "name": "Indiana University Indianapolis",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=2699"
+  },
+  {
+    "id": 505,
+    "slug": "northern-kentucky-university",
+    "name": "Northern Kentucky University",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=505"
+  },
+  {
+    "id": 514,
+    "slug": "oakland-university",
+    "name": "Oakland University",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=514"
+  },
+  {
+    "id": 308,
+    "slug": "purdue-university-fort-wayne",
+    "name": "Purdue University Fort Wayne",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=308"
+  },
+  {
+    "id": 579,
+    "slug": "robert-morris-university",
+    "name": "Robert Morris University",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=579"
+  },
+  {
+    "id": 184,
+    "slug": "university-of-detroit-mercy",
+    "name": "University of Detroit Mercy",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=184"
+  },
+  {
+    "id": 794,
+    "slug": "university-of-wisconsin-green-bay",
+    "name": "University of Wisconsin-Green Bay",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=794"
+  },
+  {
+    "id": 797,
+    "slug": "university-of-wisconsin-milwaukee",
+    "name": "University of Wisconsin-Milwaukee",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=797"
+  },
+  {
+    "id": 810,
+    "slug": "wright-state-university",
+    "name": "Wright State University",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=810"
+  },
+  {
+    "id": 817,
+    "slug": "youngstown-state-university",
+    "name": "Youngstown State University",
+    "conference": "horizon-league",
+    "conferenceName": "Horizon League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=817"
+  },
+  {
+    "id": 116,
+    "slug": "canisius-university",
+    "name": "Canisius University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=116"
+  },
+  {
+    "id": 220,
+    "slug": "fairfield-university",
+    "name": "Fairfield University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=220"
+  },
+  {
+    "id": 310,
+    "slug": "iona-university",
+    "name": "Iona University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=310"
+  },
+  {
+    "id": 381,
+    "slug": "manhattan-university",
+    "name": "Manhattan University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=381"
+  },
+  {
+    "id": 386,
+    "slug": "marist-university",
+    "name": "Marist University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=386"
+  },
+  {
+    "id": 410,
+    "slug": "merrimack-college",
+    "name": "Merrimack College",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=410"
+  },
+  {
+    "id": 450,
+    "slug": "mount-st-mary-s-university",
+    "name": "Mount St. Mary's University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=450"
+  },
+  {
+    "id": 482,
+    "slug": "niagara-university",
+    "name": "Niagara University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=482"
+  },
+  {
+    "id": 562,
+    "slug": "quinnipiac-university",
+    "name": "Quinnipiac University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=562"
+  },
+  {
+    "id": 576,
+    "slug": "rider-university",
+    "name": "Rider University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=576"
+  },
+  {
+    "id": 590,
+    "slug": "sacred-heart-university",
+    "name": "Sacred Heart University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=590"
+  },
+  {
+    "id": 617,
+    "slug": "saint-peter-s-university",
+    "name": "Saint Peter's University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=617"
+  },
+  {
+    "id": 639,
+    "slug": "siena-university",
+    "name": "Siena University",
+    "conference": "metro",
+    "conferenceName": "Metro Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=639"
+  },
+  {
+    "id": 165,
+    "slug": "coppin-state-university",
+    "name": "Coppin State University",
+    "conference": "meac",
+    "conferenceName": "Mid-Eastern Athletic Conf.",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=165"
+  },
+  {
+    "id": 178,
+    "slug": "delaware-state-university",
+    "name": "Delaware State University",
+    "conference": "meac",
+    "conferenceName": "Mid-Eastern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=178"
+  },
+  {
+    "id": 290,
+    "slug": "howard-university",
+    "name": "Howard University",
+    "conference": "meac",
+    "conferenceName": "Mid-Eastern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=290"
+  },
+  {
+    "id": 446,
+    "slug": "morgan-state-university",
+    "name": "Morgan State University",
+    "conference": "meac",
+    "conferenceName": "Mid-Eastern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=446"
+  },
+  {
+    "id": 485,
+    "slug": "norfolk-state-university",
+    "name": "Norfolk State University",
+    "conference": "meac",
+    "conferenceName": "Mid-Eastern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=485"
+  },
+  {
+    "id": 489,
+    "slug": "north-carolina-central-university",
+    "name": "North Carolina Central University",
+    "conference": "meac",
+    "conferenceName": "Mid-Eastern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=489"
+  },
+  {
+    "id": 647,
+    "slug": "south-carolina-state-university",
+    "name": "South Carolina State University",
+    "conference": "meac",
+    "conferenceName": "Mid-Eastern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=647"
+  },
+  {
+    "id": 393,
+    "slug": "university-of-maryland-eastern-shore",
+    "name": "University of Maryland Eastern Shore",
+    "conference": "meac",
+    "conferenceName": "Mid-Eastern Athletic Conf.",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=393"
+  },
+  {
+    "id": 14927,
+    "slug": "belmont-university",
+    "name": "Belmont University",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=14927"
+  },
+  {
+    "id": 72,
+    "slug": "bradley-university",
+    "name": "Bradley University",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=72"
+  },
+  {
+    "id": 189,
+    "slug": "drake-university",
+    "name": "Drake University",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=189"
+  },
+  {
+    "id": 299,
+    "slug": "illinois-state-university",
+    "name": "Illinois State University",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=299"
+  },
+  {
+    "id": 305,
+    "slug": "indiana-state-university",
+    "name": "Indiana State University",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=305"
+  },
+  {
+    "id": 454,
+    "slug": "murray-state-university",
+    "name": "Murray State University",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=454"
+  },
+  {
+    "id": 659,
+    "slug": "southern-illinois-university-at-carbondale",
+    "name": "Southern Illinois University at Carbondale",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=659"
+  },
+  {
+    "id": 219,
+    "slug": "university-of-evansville",
+    "name": "University of Evansville",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=219"
+  },
+  {
+    "id": 302,
+    "slug": "university-of-illinois-chicago",
+    "name": "University of Illinois Chicago",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=302"
+  },
+  {
+    "id": 504,
+    "slug": "university-of-northern-iowa",
+    "name": "University of Northern Iowa",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=504"
+  },
+  {
+    "id": 735,
+    "slug": "valparaiso-university",
+    "name": "Valparaiso University",
+    "conference": "missouri-valley",
+    "conferenceName": "Missouri Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=735"
+  },
+  {
+    "id": 1104,
+    "slug": "grand-canyon",
+    "name": "Grand Canyon University",
+    "conference": "mountain-west",
+    "conferenceName": "Mountain West Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=1104"
+  },
+  {
+    "id": 108,
+    "slug": "uc-davis",
+    "name": "University of California, Davis",
+    "conference": "mountain-west",
+    "conferenceName": "Mountain West Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=108"
+  },
+  {
+    "id": 127,
+    "slug": "central-connecticut-state-university",
+    "name": "Central Connecticut State University",
+    "conference": "northeast",
+    "conferenceName": "Northeast Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=127"
+  },
+  {
+    "id": 136,
+    "slug": "chicago-state-university",
+    "name": "Chicago State University",
+    "conference": "northeast",
+    "conferenceName": "Northeast Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=136"
+  },
+  {
+    "id": 222,
+    "slug": "fairleigh-dickinson-university-metropolitan-campus",
+    "name": "Fairleigh Dickinson University, Metropolitan Campus",
+    "conference": "northeast",
+    "conferenceName": "Northeast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=222"
+  },
+  {
+    "id": 349,
+    "slug": "le-moyne-college",
+    "name": "Le Moyne College",
+    "conference": "northeast",
+    "conferenceName": "Northeast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=349"
+  },
+  {
+    "id": 361,
+    "slug": "long-island-university",
+    "name": "Long Island University",
+    "conference": "northeast",
+    "conferenceName": "Northeast Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=361"
+  },
+  {
+    "id": 682,
+    "slug": "stonehill-college",
+    "name": "Stonehill College",
+    "conference": "northeast",
+    "conferenceName": "Northeast Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=682"
+  },
+  {
+    "id": 748,
+    "slug": "wagner-college",
+    "name": "Wagner College",
+    "conference": "northeast",
+    "conferenceName": "Northeast Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=748"
+  },
+  {
+    "id": 201,
+    "slug": "eastern-illinois-university",
+    "name": "Eastern Illinois University",
+    "conference": "ohio-valley",
+    "conferenceName": "Ohio Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=201"
+  },
+  {
+    "id": 30136,
+    "slug": "lindenwood-university",
+    "name": "Lindenwood University",
+    "conference": "ohio-valley",
+    "conferenceName": "Ohio Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=30136"
+  },
+  {
+    "id": 444,
+    "slug": "morehead-state-university",
+    "name": "Morehead State University",
+    "conference": "ohio-valley",
+    "conferenceName": "Ohio Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=444"
+  },
+  {
+    "id": 654,
+    "slug": "southeast-missouri-state-university",
+    "name": "Southeast Missouri State University",
+    "conference": "ohio-valley",
+    "conferenceName": "Ohio Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=654"
+  },
+  {
+    "id": 660,
+    "slug": "southern-illinois-university-edwardsville",
+    "name": "Southern Illinois University Edwardsville",
+    "conference": "ohio-valley",
+    "conferenceName": "Ohio Valley Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=660"
+  },
+  {
+    "id": 691,
+    "slug": "tennessee-state-university",
+    "name": "Tennessee State University",
+    "conference": "ohio-valley",
+    "conferenceName": "Ohio Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=691"
+  },
+  {
+    "id": 661,
+    "slug": "university-of-southern-indiana",
+    "name": "University of Southern Indiana",
+    "conference": "ohio-valley",
+    "conferenceName": "Ohio Valley Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=661"
+  },
+  {
+    "id": 695,
+    "slug": "university-of-tennessee-at-martin",
+    "name": "University of Tennessee at Martin",
+    "conference": "ohio-valley",
+    "conferenceName": "Ohio Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=695"
+  },
+  {
+    "id": 771,
+    "slug": "western-illinois-university",
+    "name": "Western Illinois University",
+    "conference": "ohio-valley",
+    "conferenceName": "Ohio Valley Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=771"
+  },
+  {
+    "id": 23,
+    "slug": "american-university",
+    "name": "American University",
+    "conference": "patriot-league",
+    "conferenceName": "Patriot League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=23"
+  },
+  {
+    "id": 68,
+    "slug": "boston-university",
+    "name": "Boston University",
+    "conference": "patriot-league",
+    "conferenceName": "Patriot League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=68"
+  },
+  {
+    "id": 83,
+    "slug": "bucknell-university",
+    "name": "Bucknell University",
+    "conference": "patriot-league",
+    "conferenceName": "Patriot League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=83"
+  },
+  {
+    "id": 153,
+    "slug": "colgate-university",
+    "name": "Colgate University",
+    "conference": "patriot-league",
+    "conferenceName": "Patriot League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=153"
+  },
+  {
+    "id": 285,
+    "slug": "college-of-the-holy-cross",
+    "name": "College of the Holy Cross",
+    "conference": "patriot-league",
+    "conferenceName": "Patriot League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=285"
+  },
+  {
+    "id": 342,
+    "slug": "lafayette-college",
+    "name": "Lafayette College",
+    "conference": "patriot-league",
+    "conferenceName": "Patriot League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=342"
+  },
+  {
+    "id": 352,
+    "slug": "lehigh-university",
+    "name": "Lehigh University",
+    "conference": "patriot-league",
+    "conferenceName": "Patriot League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=352"
+  },
+  {
+    "id": 369,
+    "slug": "loyola-university-maryland",
+    "name": "Loyola University Maryland",
+    "conference": "patriot-league",
+    "conferenceName": "Patriot League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=369"
+  },
+  {
+    "id": 198,
+    "slug": "east-tennessee-state-university",
+    "name": "East Tennessee State University",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=198"
+  },
+  {
+    "id": 244,
+    "slug": "furman-university",
+    "name": "Furman University",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=244"
+  },
+  {
+    "id": 406,
+    "slug": "mercer-university",
+    "name": "Mercer University",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=406"
+  },
+  {
+    "id": 625,
+    "slug": "samford-university",
+    "name": "Samford University",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=625"
+  },
+  {
+    "id": 692,
+    "slug": "tennessee-technological-university",
+    "name": "Tennessee Technological University",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=692"
+  },
+  {
+    "id": 141,
+    "slug": "the-citadel",
+    "name": "The Citadel",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=141"
+  },
+  {
+    "id": 459,
+    "slug": "the-university-of-north-carolina-at-greensboro",
+    "name": "The University of North Carolina at Greensboro",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=459"
+  },
+  {
+    "id": 693,
+    "slug": "university-of-tennessee-at-chattanooga",
+    "name": "University of Tennessee at Chattanooga",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=693"
+  },
+  {
+    "id": 741,
+    "slug": "virginia-military-institute",
+    "name": "Virginia Military Institute",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=741"
+  },
+  {
+    "id": 769,
+    "slug": "western-carolina-university",
+    "name": "Western Carolina University",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=769"
+  },
+  {
+    "id": 2915,
+    "slug": "wofford-college",
+    "name": "Wofford College",
+    "conference": "southern",
+    "conferenceName": "Southern Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=2915"
+  },
+  {
+    "id": 199,
+    "slug": "east-texas-a-m-university",
+    "name": "East Texas A&M University",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=199"
+  },
+  {
+    "id": 287,
+    "slug": "houston-christian-university",
+    "name": "Houston Christian University",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=287"
+  },
+  {
+    "id": 346,
+    "slug": "lamar-university",
+    "name": "Lamar University",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=346"
+  },
+  {
+    "id": 474,
+    "slug": "lsu-new-orleans",
+    "name": "LSU New Orleans",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=474"
+  },
+  {
+    "id": 402,
+    "slug": "mcneese-state-university",
+    "name": "McNeese State University",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=402"
+  },
+  {
+    "id": 483,
+    "slug": "nicholls-state-university",
+    "name": "Nicholls State University",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=483"
+  },
+  {
+    "id": 508,
+    "slug": "northwestern-state-university",
+    "name": "Northwestern State University",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=508"
+  },
+  {
+    "id": 655,
+    "slug": "southeastern-louisiana-university",
+    "name": "Southeastern Louisiana University",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=655"
+  },
+  {
+    "id": 676,
+    "slug": "stephen-f-austin-state-university",
+    "name": "Stephen F. Austin State University",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=676"
+  },
+  {
+    "id": 26172,
+    "slug": "texas-a-m-university-corpus-christi",
+    "name": "Texas A&M University-Corpus Christi",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=26172"
+  },
+  {
+    "id": 536,
+    "slug": "the-university-of-texas-rio-grande-valley",
+    "name": "The University of Texas Rio Grande Valley",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=536"
+  },
+  {
+    "id": 2743,
+    "slug": "university-of-the-incarnate-word",
+    "name": "University of the Incarnate Word",
+    "conference": "southland",
+    "conferenceName": "Southland Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=2743"
+  },
+  {
+    "id": 6,
+    "slug": "alabama-a-m-university",
+    "name": "Alabama A&M University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=6"
+  },
+  {
+    "id": 7,
+    "slug": "alabama-state-university",
+    "name": "Alabama State University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=7"
+  },
+  {
+    "id": 17,
+    "slug": "alcorn-state-university",
+    "name": "Alcorn State University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=17"
+  },
+  {
+    "id": 61,
+    "slug": "bethune-cookman-university",
+    "name": "Bethune-Cookman University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=61"
+  },
+  {
+    "id": 228,
+    "slug": "florida-a-m-university",
+    "name": "Florida A&M University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=228"
+  },
+  {
+    "id": 261,
+    "slug": "grambling-state-university",
+    "name": "Grambling State University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=261"
+  },
+  {
+    "id": 314,
+    "slug": "jackson-state-university",
+    "name": "Jackson State University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=314"
+  },
+  {
+    "id": 432,
+    "slug": "mississippi-valley-state-university",
+    "name": "Mississippi Valley State University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=432"
+  },
+  {
+    "id": 553,
+    "slug": "prairie-view-a-m-university",
+    "name": "Prairie View A&M University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=553"
+  },
+  {
+    "id": 665,
+    "slug": "southern-university-baton-rouge",
+    "name": "Southern University, Baton Rouge",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=665"
+  },
+  {
+    "id": 699,
+    "slug": "texas-southern-university",
+    "name": "Texas Southern University",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=699"
+  },
+  {
+    "id": 2678,
+    "slug": "university-of-arkansas-pine-bluff",
+    "name": "University of Arkansas, Pine Bluff",
+    "conference": "swac",
+    "conferenceName": "Southwestern Athletic Conf.",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=2678"
+  },
+  {
+    "id": 80,
+    "slug": "brown-university",
+    "name": "Brown University",
+    "conference": "ivy-league",
+    "conferenceName": "The Ivy League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=80"
+  },
+  {
+    "id": 158,
+    "slug": "columbia-university-barnard-college",
+    "name": "Columbia University-Barnard College",
+    "conference": "ivy-league",
+    "conferenceName": "The Ivy League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=158"
+  },
+  {
+    "id": 167,
+    "slug": "cornell-university",
+    "name": "Cornell University",
+    "conference": "ivy-league",
+    "conferenceName": "The Ivy League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=167"
+  },
+  {
+    "id": 172,
+    "slug": "dartmouth-college",
+    "name": "Dartmouth College",
+    "conference": "ivy-league",
+    "conferenceName": "The Ivy League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=172"
+  },
+  {
+    "id": 275,
+    "slug": "harvard-university",
+    "name": "Harvard University",
+    "conference": "ivy-league",
+    "conferenceName": "The Ivy League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=275"
+  },
+  {
+    "id": 554,
+    "slug": "princeton-university",
+    "name": "Princeton University",
+    "conference": "ivy-league",
+    "conferenceName": "The Ivy League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=554"
+  },
+  {
+    "id": 540,
+    "slug": "university-of-pennsylvania",
+    "name": "University of Pennsylvania",
+    "conference": "ivy-league",
+    "conferenceName": "The Ivy League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=540"
+  },
+  {
+    "id": 813,
+    "slug": "yale-university",
+    "name": "Yale University",
+    "conference": "ivy-league",
+    "conferenceName": "The Ivy League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=813"
+  },
+  {
+    "id": 527,
+    "slug": "oral-roberts-university",
+    "name": "Oral Roberts University",
+    "conference": "summit-league",
+    "conferenceName": "The Summit League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=527"
+  },
+  {
+    "id": 649,
+    "slug": "south-dakota-state-university",
+    "name": "South Dakota State University",
+    "conference": "summit-league",
+    "conferenceName": "The Summit League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=649"
+  },
+  {
+    "id": 2707,
+    "slug": "university-of-missouri-kansas-city",
+    "name": "University of Missouri-Kansas City",
+    "conference": "summit-league",
+    "conferenceName": "The Summit League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=2707"
+  },
+  {
+    "id": 464,
+    "slug": "university-of-nebraska-at-omaha",
+    "name": "University of Nebraska at Omaha",
+    "conference": "summit-league",
+    "conferenceName": "The Summit League",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=464"
+  },
+  {
+    "id": 494,
+    "slug": "university-of-north-dakota",
+    "name": "University of North Dakota",
+    "conference": "summit-league",
+    "conferenceName": "The Summit League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=494"
+  },
+  {
+    "id": 650,
+    "slug": "university-of-south-dakota",
+    "name": "University of South Dakota",
+    "conference": "summit-league",
+    "conferenceName": "The Summit League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=650"
+  },
+  {
+    "id": 620,
+    "slug": "university-of-st-thomas-minnesota",
+    "name": "University of St. Thomas (Minnesota)",
+    "conference": "summit-league",
+    "conferenceName": "The Summit League",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=620"
+  },
+  {
+    "id": 2,
+    "slug": "abilene-christian-university",
+    "name": "Abilene Christian University",
+    "conference": "united-athletic",
+    "conferenceName": "United Athletic Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=2"
+  },
+  {
+    "id": 43,
+    "slug": "austin-peay-state-university",
+    "name": "Austin Peay State University",
+    "conference": "united-athletic",
+    "conferenceName": "United Athletic Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=43"
+  },
+  {
+    "id": 202,
+    "slug": "eastern-kentucky-university",
+    "name": "Eastern Kentucky University",
+    "conference": "united-athletic",
+    "conferenceName": "United Athletic Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=202"
+  },
+  {
+    "id": 1395,
+    "slug": "tarleton-state-university",
+    "name": "Tarleton State University",
+    "conference": "united-athletic",
+    "conferenceName": "United Athletic Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=1395"
+  },
+  {
+    "id": 32,
+    "slug": "university-of-arkansas-at-little-rock",
+    "name": "University of Arkansas at Little Rock",
+    "conference": "united-athletic",
+    "conferenceName": "United Athletic Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=32"
+  },
+  {
+    "id": 1004,
+    "slug": "university-of-central-arkansas",
+    "name": "University of Central Arkansas",
+    "conference": "united-athletic",
+    "conferenceName": "United Athletic Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=1004"
+  },
+  {
+    "id": 487,
+    "slug": "university-of-north-alabama",
+    "name": "University of North Alabama",
+    "conference": "united-athletic",
+    "conferenceName": "United Athletic Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=487"
+  },
+  {
+    "id": 702,
+    "slug": "university-of-texas-at-arlington",
+    "name": "University of Texas at Arlington",
+    "conference": "united-athletic",
+    "conferenceName": "United Athletic Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=702"
+  },
+  {
+    "id": 370,
+    "slug": "loyola-marymount-university",
+    "name": "Loyola Marymount University",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=370"
+  },
+  {
+    "id": 541,
+    "slug": "pepperdine-university",
+    "name": "Pepperdine University",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=541"
+  },
+  {
+    "id": 610,
+    "slug": "saint-mary-s-college-of-california",
+    "name": "Saint Mary's College of California",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=610"
+  },
+  {
+    "id": 631,
+    "slug": "santa-clara-university",
+    "name": "Santa Clara University",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=631"
+  },
+  {
+    "id": 1356,
+    "slug": "seattle-university",
+    "name": "Seattle University",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=1356"
+  },
+  {
+    "id": 183,
+    "slug": "university-of-denver",
+    "name": "University of Denver",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=183"
+  },
+  {
+    "id": 551,
+    "slug": "university-of-portland",
+    "name": "University of Portland",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=551"
+  },
+  {
+    "id": 627,
+    "slug": "university-of-san-diego",
+    "name": "University of San Diego",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "fcs",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=627"
+  },
+  {
+    "id": 629,
+    "slug": "university-of-san-francisco",
+    "name": "University of San Francisco",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=629"
+  },
+  {
+    "id": 534,
+    "slug": "university-of-the-pacific",
+    "name": "University of the Pacific",
+    "conference": "west-coast",
+    "conferenceName": "West Coast Conference",
+    "football": "none",
+    "source": "https://web3.ncaa.org/directory/orgDetail?id=534"
+  }
+]
