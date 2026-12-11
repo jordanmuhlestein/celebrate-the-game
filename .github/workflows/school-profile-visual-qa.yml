@@ -152,5 +152,5 @@ jobs:
         with:
           name: ctg-school-profile-fixture-screenshots
           path: out/profile-qa/*.png
-          retention-days: 10
+          retention-days: 3
           if-no-files-found: error
