@@ -58,7 +58,11 @@ const borderShowdown = { id: "missouri-kansas", name: "Missouri–Kansas rivalry
 const redRiver = { id: "red-river-rivalry", name: "Red River Rivalry", teams: ["men", "women"], schools: ["oklahoma", "texas"] } as const;
 const loneStar = { id: "lone-star-showdown", name: "Lone Star Showdown", teams: ["men", "women"], schools: ["texas", "texas-am"] } as const;
 const arizonaArizonaState = { id: "territorial-cup", name: "Arizona–Arizona State rivalry", teams: ["men", "women"], schools: ["arizona", "arizona-state"] } as const;
+const baylorTcu = { id: "baylor-tcu-basketball", name: "Baylor–TCU rivalry", teams: ["men", "women"], schools: ["baylor", "tcu"], standalone: true } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  baylor: baylorTcu,
+  tcu: baylorTcu,
+  houston: { id: "bayou-bucket", name: "Houston–Rice rivalry", teams: ["men"] },
   arizona: arizonaArizonaState,
   "arizona-state": arizonaArizonaState,
   missouri: borderShowdown,
@@ -105,6 +109,10 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "foster-pavilion": { school: "baylor", sports: ["men", "women"] },
+  "tcu-schollmaier-arena": { school: "tcu", sports: ["men", "women"] },
+  "texas-tech-united-supermarkets-arena": { school: "texas-tech", sports: ["men", "women"] },
+  "houston-fertitta-center": { school: "houston", sports: ["men", "women"] },
   "arizona-mckale-center-zonazoo": { school: "arizona", sports: ["men", "women"] },
   "ucf-addition-financial-arena": { school: "ucf", sports: ["men", "women"] },
   "arkansas-bud-walton-arena": { school: "arkansas", sports: ["men", "women"] },
@@ -128,6 +136,10 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  baylor: { feature: "baylor-line", experience: "mclane-stadium", rivalry: "baylor-texas-tech", title: "Baylor–Texas Tech rivalry" },
+  tcu: { feature: "tcu-frog-walk", experience: "tcu-amon-g-carter-stadium", rivalry: "iron-skillet", title: "Iron Skillet" },
+  "texas-tech": { feature: "texas-tech-masked-rider-tradition", experience: "texas-tech-raider-walk", rivalry: "baylor-texas-tech", title: "Baylor–Texas Tech rivalry" },
+  houston: { feature: "houston-tdecu-stadium-cougar-walk", experience: "houston-cougar-red-friday", rivalry: "bayou-bucket", title: "Bayou Bucket Classic" },
   arizona: { feature: "arizona-arizona-stadium-bear-down", experience: "arizona-territorial-cup-rivalry", rivalry: "territorial-cup", title: "Territorial Cup" },
   "arizona-state": { feature: "sun-devil-walk", experience: "mountain-america-stadium", rivalry: "territorial-cup", title: "Territorial Cup" },
   colorado: { feature: "colorado-ralphie-run", experience: "colorado-folsom-field", rivalry: "colorado-nebraska", title: "Colorado–Nebraska rivalry" },
