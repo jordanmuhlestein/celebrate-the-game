@@ -44,7 +44,7 @@ export default async function ConferencesPage() {
         ConferenceID, ConferenceSlug, ConferenceName: group.name, ConferenceAbbreviation: group.name,
         ConferencePrimaryColor: null, ConferenceSecondaryColor: null, FoundedYear: null, ConferenceDescription: null,
       });
-      schoolCounts[ConferenceID] = group.schools.length;
+      schoolCounts[ConferenceID] = group.schools.length || group.footballAffiliates.length;
     }
   }
 

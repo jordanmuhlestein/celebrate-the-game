@@ -52,11 +52,23 @@ export function expansionDirectorySchool(school: ReturnType<typeof getExpansionS
 }
 
 export function getExpansionConferences() {
-  const groups = new Map<string, { name: string; schools: ReturnType<typeof getExpansionSchools> }>();
-  for (const school of getExpansionSchools()) {
+  const groups = new Map<string, {
+    name: string;
+    schools: ReturnType<typeof getExpansionSchools>;
+    footballAffiliates: ReturnType<typeof getExpansionSchools>;
+  }>();
+  const schools = getExpansionSchools();
+  for (const school of schools) {
     const group = groups.get(school.conference);
     if (group) group.schools.push(school);
-    else groups.set(school.conference, { name: school.conferenceName, schools: [school] });
+    else groups.set(school.conference, { name: school.conferenceName, schools: [school], footballAffiliates: [] });
+  }
+  for (const school of schools) {
+    const football = school.profile?.footballConference;
+    if (!football || football.slug === school.conference) continue;
+    const group = groups.get(football.slug);
+    if (group) group.footballAffiliates.push(school);
+    else groups.set(football.slug, { name: football.name, schools: [], footballAffiliates: [school] });
   }
   return groups;
 }

@@ -25,7 +25,10 @@ if (options.includes("--require-complete")) {
 
 
 const [home, directory, conferences] = await Promise.all(["/", "/schools", "/conferences"].map(getPage));
-const conferenceRoutes = [...new Set(roster.map((school) => school.conference))];
+const conferenceRoutes = new Set(roster.map((school) => school.conference));
+for (const profile of Object.values(profiles)) {
+  if (profile.footballConference) conferenceRoutes.add(profile.footballConference.slug);
+}
 const conferencePages = new Map();
 for (const conference of conferenceRoutes) {
   const path = `/conferences/${conference}`;

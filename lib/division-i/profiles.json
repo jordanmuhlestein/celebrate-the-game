@@ -1271,5 +1271,938 @@
         "url": "https://licensing.yale.edu/sites/default/files/mn116039_yale_brand_guidelines_2026_8.5x11_0.pdf#page=6"
       }
     ]
+  },
+  "davidson-college": {
+    "nickname": "Wildcats",
+    "city": "Davidson",
+    "state": "NC",
+    "foundingYear": 1837,
+    "universityType": "Private liberal arts college",
+    "enrollment": 2073,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "Davidson College dates to 1837. Its Wildcats compete in the Atlantic 10, and their football team wears Davidson red and black in the Pioneer Football League.",
+    "colors": [
+      {
+        "name": "Davidson Red",
+        "hex": "#D42121"
+      },
+      {
+        "name": "Black",
+        "hex": "#0F1012"
+      }
+    ],
+    "sources": [
+      {
+        "label": "College fast facts",
+        "url": "https://www.davidson.edu/about/fast-facts"
+      },
+      {
+        "label": "Wildcats athletics quick facts",
+        "url": "https://davidsonwildcats.com/sports/2009/7/9/WTEN_0709092413"
+      },
+      {
+        "label": "2026 football membership",
+        "url": "https://pioneer-football.org/standings.aspx?path=football&year=2026"
+      },
+      {
+        "label": "Davidson College digital brand palette",
+        "url": "https://marketing-toolbox.dcreate.domains/branding-assets/color/"
+      }
+    ],
+    "footballConference": {
+      "slug": "pioneer-football-league",
+      "name": "Pioneer Football League"
+    }
+  },
+  "duquesne-university": {
+    "nickname": "Dukes",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "foundingYear": 1878,
+    "universityType": "Private Catholic university",
+    "enrollment": 8294,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Duquesne was founded in Pittsburgh in 1878 by the Holy Ghost Fathers. The Dukes play in the Atlantic 10, while their football team competes in the Northeast Conference.",
+    "colors": [
+      {
+        "name": "Red (PMS 200)",
+        "hex": "#BA0C2F",
+        "approximate": true
+      },
+      {
+        "name": "Blue (PMS 282)",
+        "hex": "#041E42",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "University fast facts",
+        "url": "https://www.duq.edu/documents/institutionalresearch/institutional-and-misc-data-2025-2026.pdf#page=3"
+      },
+      {
+        "label": "Dukes athletics facts and colors",
+        "url": "https://goduquesne.com/documents/download/2026/11/6/Game_2_-_Clarion.pdf#page=2"
+      },
+      {
+        "label": "2026 football membership",
+        "url": "https://goduquesne.com/news/2026/3/31/2026-duq-football-schedule-is-set"
+      },
+      {
+        "label": "Third-party reference for approximate digital swatches",
+        "url": "https://teamcolorcodes.com/duquesne-dukes-color-codes/"
+      }
+    ],
+    "footballConference": {
+      "slug": "northeast",
+      "name": "Northeast Conference"
+    }
+  },
+  "fordham-university": {
+    "nickname": "Rams",
+    "city": "Bronx",
+    "state": "NY",
+    "foundingYear": 1841,
+    "universityType": "Private Jesuit university",
+    "enrollment": 16800,
+    "enrollmentPeriod": "Fall 2025, university census rounded",
+    "intro": "Fordham began at Rose Hill in the Bronx in 1841. Its maroon-and-white Rams compete in the Atlantic 10, with football in the Patriot League.",
+    "colors": [
+      {
+        "name": "Athletics Maroon",
+        "hex": "#72253D"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Rams Maroon",
+        "hex": "#5A0414"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fordham facts",
+        "url": "https://www.fordham.edu/about/fordham-facts/"
+      },
+      {
+        "label": "Jesuit history",
+        "url": "https://www.fordham.edu/about/fordhams-history/fordham-heraldry/"
+      },
+      {
+        "label": "Fordham Athletics brand standards",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fordham.sidearmsports.com/documents/2023/8/30/Brand_Standards-Fordham_Athletics_8.22.23.pdf#page=3"
+      },
+      {
+        "label": "2026 football membership",
+        "url": "https://admin.patriotleague.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "patriot-league",
+      "name": "Patriot League"
+    }
+  },
+  "george-mason-university": {
+    "nickname": "Patriots",
+    "city": "Fairfax",
+    "state": "VA",
+    "foundingYear": 1957,
+    "universityType": "Public university",
+    "enrollment": 40390,
+    "enrollmentPeriod": "2026 athletics media guide",
+    "intro": "George Mason traces its start to 1957 and gained university status in 1972. Its Patriots call Fairfax home and bring the green and gold to Atlantic 10 competition.",
+    "colors": [
+      {
+        "name": "Mason Green",
+        "hex": "#005239"
+      },
+      {
+        "name": "Mason Gold",
+        "hex": "#FFC733"
+      },
+      {
+        "name": "Black",
+        "hex": "#333333"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Patriots media guide",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/georgemason.sidearmsports.com/documents/2026/8/18/2026_WVB_Media_Guide.pdf#page=2"
+      },
+      {
+        "label": "George Mason Athletics brand guide",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/georgemason.sidearmsports.com/documents/2026/8/27/2026_George_Mason_Athletics_Brand_Guidelines_8-2026.pdf#page=5"
+      }
+    ]
+  },
+  "george-washington-university": {
+    "nickname": "Revolutionaries",
+    "city": "Washington",
+    "state": "DC",
+    "foundingYear": 1821,
+    "universityType": "Private nonprofit university",
+    "enrollment": 24500,
+    "enrollmentPeriod": "Fall 2025, university census",
+    "intro": "George Washington University dates to 1821 and is based in the nation’s capital. Its Atlantic 10 teams are the Revolutionaries, and buff and blue are their signature colors.",
+    "colors": [
+      {
+        "name": "GW Blue",
+        "hex": "#002D62"
+      },
+      {
+        "name": "GW Buff",
+        "hex": "#E4CF9F"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Athletics visiting team guide",
+        "url": "https://gwsports.com/documents/download/2026/8/26/8.26_GW_Visiting_Teamm_Guide_Partner_Update-compressed.pdf#page=5"
+      },
+      {
+        "label": "University enrollment census",
+        "url": "https://facultysenate.gwu.edu/sites/g/files/zaxdzs6626/files/2025-12/faculty_senate_fall_2025_enrollment_update_pre_read.pdf#page=5"
+      },
+      {
+        "label": "GW athletics identity and palette",
+        "url": "https://moniker.gwu.edu/guidelines"
+      }
+    ]
+  },
+  "la-salle-university": {
+    "nickname": "Explorers",
+    "city": "Philadelphia",
+    "state": "PA",
+    "foundingYear": 1863,
+    "universityType": "Private Catholic university",
+    "enrollment": 3285,
+    "enrollmentPeriod": "Fall 2025, reported campus population",
+    "intro": "La Salle dates to 1863 and is based in Philadelphia. Its Explorers wear blue and gold in Atlantic 10 competition.",
+    "colors": [
+      {
+        "name": "La Salle Blue",
+        "hex": "#003356"
+      },
+      {
+        "name": "Explorer Gold",
+        "hex": "#FFCE00"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Explorers athletics record book",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lasalle.sidearmsports.com/documents/2025/7/10/La_Salle_Men_s_Track___Field_Record_Book-May_25.pdf#page=2"
+      },
+      {
+        "label": "Fall 2025 campus population",
+        "url": "https://www.lasalle.edu/wp-content/uploads/2026/09/2026_Annual_Security-Report_Final.pdf#page=11"
+      },
+      {
+        "label": "University color guide",
+        "url": "https://www.lasalle.edu/wp-content/uploads/2024/01/LaSalle_BrandGuidelines_CR1-1.pdf#page=43"
+      }
+    ]
+  },
+  "loyola-university-chicago": {
+    "nickname": "Ramblers",
+    "city": "Chicago",
+    "state": "IL",
+    "foundingYear": 1870,
+    "universityType": "Private Jesuit university",
+    "enrollment": 17384,
+    "enrollmentPeriod": "2024 university facts at a glance",
+    "intro": "Loyola University Chicago dates to 1870. Its teams are the Ramblers, and their maroon and gold are also the colors of the house of Loyola.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#5A0722"
+      },
+      {
+        "name": "Gold",
+        "hex": "#EAAA00"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Loyola university facts and enrollment",
+        "url": "https://www.luc.edu/media/lucedu/enrollmentmarketing/pdfs/undergrad/2025/250226_UAO_FactsAtAGlance_OneSheet_SPREADS_f2.pdf#page=1"
+      },
+      {
+        "label": "Ramblers athletics quick facts",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/loyolaramblers.com/documents/2026/4/29/LUC_Notes_NCAA_Regional_SFs.pdf#page=2"
+      },
+      {
+        "label": "Loyola color guidelines",
+        "url": "https://www.luc.edu/umc/brandidentity/brandcomponents/colors/"
+      }
+    ]
+  },
+  "saint-joseph-s-university": {
+    "nickname": "Hawks",
+    "city": "Philadelphia",
+    "state": "PA",
+    "foundingYear": 1851,
+    "universityType": "Private Jesuit university",
+    "enrollment": 7861,
+    "enrollmentPeriod": "2025–26 athletics record book",
+    "intro": "Saint Joseph’s dates to 1851 and calls Philadelphia home. The Hawks wear crimson and gray in the Atlantic 10.",
+    "colors": [
+      {
+        "name": "Crimson",
+        "hex": "#9E1B32"
+      },
+      {
+        "name": "Gray",
+        "hex": "#6C6F70"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history",
+        "url": "https://www.sju.edu/about"
+      },
+      {
+        "label": "Hawks basketball record book",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/sjuhawks.com/documents/2025/10/30/2025-26_MBB_Record_Book.pdf#page=2"
+      },
+      {
+        "label": "Athletics brand book",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/sjuhawks.com/documents/2024/3/28/Updated_Athletics_Brand_Book_v4_10_24.pdf#page=5"
+      }
+    ]
+  },
+  "saint-louis-university": {
+    "nickname": "Billikens",
+    "city": "St. Louis",
+    "state": "MO",
+    "foundingYear": 1818,
+    "universityType": "Private Catholic university",
+    "enrollment": 15334,
+    "enrollmentPeriod": "Fall 2024",
+    "intro": "Saint Louis University was founded in 1818. Its Atlantic 10 teams take their name from the Billiken, a good-luck figure the university describes as representing things as they ought to be.",
+    "colors": [
+      {
+        "name": "SLU Blue",
+        "hex": "#003DA5"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University fast facts and Billiken",
+        "url": "https://enroll.slu.edu/about/key-facts/index.php"
+      },
+      {
+        "label": "University enrollment report",
+        "url": "https://www.slu.edu/business-finance/departments-and-offices/financial-services/-pdf/fy25-summary.pdf#page=1"
+      },
+      {
+        "label": "SLU color standards",
+        "url": "https://enroll.slu.edu/marcom/brand-tools/colors-fonts.php"
+      }
+    ]
+  },
+  "st-bonaventure-university": {
+    "nickname": "Bonnies",
+    "city": "St. Bonaventure",
+    "state": "NY",
+    "foundingYear": 1858,
+    "universityType": "Private Franciscan university",
+    "enrollment": 3018,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "St. Bonaventure dates to 1858 in southwestern New York. The Bonnies represent the university in the Atlantic 10 and wear brown and white.",
+    "colors": [
+      {
+        "name": "Bona Brown (PMS 476 C)",
+        "hex": "#4E3227"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University enrollment announcement",
+        "url": "https://www.sbu.edu/life-at-sbu/university-ministries/news-publications-research/2026/06/24/st.-bonaventure-tops-3-000-students-highest-in-school-history"
+      },
+      {
+        "label": "Bonnies athletics fact book",
+        "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gobonnies.sbu.edu/documents/2026/10/16/2026-27_MBB_Media_Guide.pdf#page=2"
+      },
+      {
+        "label": "University snapshot",
+        "url": "https://www.sbu.edu/about/university-information/sbu-facts"
+      },
+      {
+        "label": "University brand guide digital palette",
+        "url": "https://www.sbu.edu/docs/default-source/about-section/university-brand-style-guide-fall-2024.pdf?sfvrsn=33821522_2"
+      }
+    ]
+  },
+  "university-of-dayton": {
+    "nickname": "Flyers",
+    "city": "Dayton",
+    "state": "OH",
+    "foundingYear": 1850,
+    "universityType": "Private Catholic university",
+    "enrollment": 9410,
+    "enrollmentPeriod": "2025–26 annual report, approximate",
+    "intro": "The University of Dayton was established in 1850. Its Flyers compete in the Atlantic 10 and play football in the Pioneer Football League, with red and blue representing the school in both.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#CE1141",
+        "approximate": true
+      },
+      {
+        "name": "Blue",
+        "hex": "#004B8D",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "University at a glance",
+        "url": "https://udayton.edu/about/facts.php"
+      },
+      {
+        "label": "2025–26 financial report and student population",
+        "url": "https://udayton.edu/compliance/_resources/files/financial-reports/2025-26-financial-report-accessible.pdf#page=9"
+      },
+      {
+        "label": "Flyers athletics colors",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/udayton.sidearmsports.com/documents/2026/3/24/38_-_NIT_R3.pdf#page=2"
+      },
+      {
+        "label": "Official university motto",
+        "url": "https://udayton.edu/policies/mission/Motto,%20Colors,%20University%20Seal,%20and%20Coat%20of%20Arms.php"
+      },
+      {
+        "label": "2026 football membership",
+        "url": "https://pioneer-football.org/standings.aspx?path=football&year=2026"
+      },
+      {
+        "label": "Third-party reference for approximate digital swatches",
+        "url": "https://teamcolorcodes.com/dayton-flyers-color-codes/"
+      }
+    ],
+    "footballConference": {
+      "slug": "pioneer-football-league",
+      "name": "Pioneer Football League"
+    },
+    "motto": "Pro Deo et Patria (For God and Country)"
+  },
+  "university-of-rhode-island": {
+    "nickname": "Rams",
+    "city": "Kingston",
+    "state": "RI",
+    "foundingYear": 1892,
+    "universityType": "Public university",
+    "enrollment": 17000,
+    "enrollmentPeriod": "Fall 2026, university estimate",
+    "intro": "The Rhode Island Rams call Kingston home. They compete in the Atlantic 10 and play football in the CAA. Their athletics palette includes the lighter blue known as Keaney Blue.",
+    "colors": [
+      {
+        "name": "Keaney Blue"
+      },
+      {
+        "name": "Dark Blue",
+        "hex": "#002147"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rhode Island fall enrollment announcement",
+        "url": "https://www.uri.edu/news/2026/08/uri-prepares-to-welcome-17000-new-and-returning-students-to-its-campuses/"
+      },
+      {
+        "label": "Rams athletics quick facts",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gorhody.com/documents/2026/8/25/Matches_1-3_-_at_CCSU_Tournament.pdf#page=2"
+      },
+      {
+        "label": "URI blue specifications",
+        "url": "https://web.uri.edu/business/wp-content/uploads/sites/1235/URI-Branding-style-guide.pdf#page=11"
+      },
+      {
+        "label": "2026 football membership",
+        "url": "https://caasports.com/standings.aspx?path=football"
+      }
+    ],
+    "footballConference": {
+      "slug": "coastal-athletic-association",
+      "name": "CAA Football"
+    }
+  },
+  "university-of-richmond": {
+    "nickname": "Spiders",
+    "city": "Richmond",
+    "state": "VA",
+    "foundingYear": 1830,
+    "universityType": "Private liberal arts university",
+    "enrollment": 3722,
+    "enrollmentPeriod": "2026 university facts and rankings",
+    "intro": "The University of Richmond dates to 1830. Its Spiders wear red and blue, compete primarily in the Atlantic 10, and play football in the Patriot League.",
+    "colors": [
+      {
+        "name": "Richmond Red",
+        "hex": "#990000"
+      },
+      {
+        "name": "Richmond Blue",
+        "hex": "#000066"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history and type",
+        "url": "https://president.richmond.edu/university/"
+      },
+      {
+        "label": "University facts and enrollment",
+        "url": "https://www.richmond.edu/about/facts.html"
+      },
+      {
+        "label": "Richmond official palette",
+        "url": "https://brand.richmond.edu/visual/color/"
+      },
+      {
+        "label": "2026 football membership",
+        "url": "https://admin.patriotleague.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "patriot-league",
+      "name": "Patriot League"
+    }
+  },
+  "virginia-commonwealth-university": {
+    "nickname": "Rams",
+    "city": "Richmond",
+    "state": "VA",
+    "foundingYear": 1838,
+    "universityType": "Public university",
+    "enrollment": 29275,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "VCU traces its roots to 1838 in Richmond. The Rams wear black and gold and compete in the Atlantic 10.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "VCU Gold (PMS 130)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "VCU facts and enrollment",
+        "url": "https://www.vcu.edu/about-vcu/facts-and-rankings/"
+      },
+      {
+        "label": "Rams athletics quick facts",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/vcuathletics.com/documents/2026/4/17/26VCUBSB_Notes-GW.pdf#page=2"
+      },
+      {
+        "label": "VCU brand palette",
+        "url": "https://brand.vcu.edu/vcu-university/guidelines/visual-identity-components/color"
+      }
+    ]
+  },
+  "butler-university": {
+    "nickname": "Bulldogs",
+    "city": "Indianapolis",
+    "state": "IN",
+    "foundingYear": 1855,
+    "universityType": "Private nonprofit university",
+    "enrollment": 5746,
+    "enrollmentPeriod": "University enrollment snapshot",
+    "intro": "Butler University dates to 1855 and calls Indianapolis home. The blue-and-white Bulldogs compete in the Big East, with football in the Pioneer Football League.",
+    "colors": [
+      {
+        "name": "Butler Blue",
+        "hex": "#13294B"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University facts and enrollment",
+        "url": "https://www.butler.edu/about-butler/"
+      },
+      {
+        "label": "Bulldogs athletics notes",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/butler.sidearmsports.com/documents/2026/4/30/2026_Butler_SB_-_PROVIDENCE_-_Game_Notes.pdf#page=3"
+      },
+      {
+        "label": "Butler brand colors",
+        "url": "https://cdn.butler.edu/www/2024/11/08092518/24-25-Brand-Guidelines-.pdf#page=19"
+      },
+      {
+        "label": "Butler 2026 football affiliation",
+        "url": "https://butlersports.com/sports/football/schedule/2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "pioneer-football-league",
+      "name": "Pioneer Football League"
+    }
+  },
+  "creighton-university": {
+    "nickname": "Bluejays",
+    "city": "Omaha",
+    "state": "NE",
+    "foundingYear": 1878,
+    "universityType": "Private Jesuit university",
+    "enrollment": 8948,
+    "enrollmentPeriod": "Fall 2026, all university programs",
+    "intro": "Creighton was founded in Omaha in 1878. Its teams were often known as the Blue and White before they became the Bluejays, the name fans now cheer in the Big East.",
+    "colors": [
+      {
+        "name": "Blue"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history",
+        "url": "https://alumni.creighton.edu/alumni-community/history-and-tradition"
+      },
+      {
+        "label": "Fall 2026 university enrollment",
+        "url": "https://www.creighton.edu/news/creighton-reaches-record-enrollment-class-2030-begins"
+      },
+      {
+        "label": "Creighton athletic nickname and school colors",
+        "url": "https://alumni.creighton.edu/news-events/news/creighton-dictionary-letter-b"
+      }
+    ]
+  },
+  "depaul-university": {
+    "nickname": "Blue Demons",
+    "city": "Chicago",
+    "state": "IL",
+    "foundingYear": 1898,
+    "universityType": "Private Catholic university",
+    "enrollment": 19645,
+    "enrollmentPeriod": "Fall 2026, institutional headcount",
+    "intro": "DePaul dates to 1898 and is based in Chicago. Its Blue Demons compete in the Big East and represent the school in blue and red.",
+    "colors": [
+      {
+        "name": "DePaul Blue",
+        "hex": "#003DA5"
+      },
+      {
+        "name": "Red",
+        "hex": "#CE112D"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Blue Demons athletics quick facts",
+        "url": "https://depaulbluedemons.com/documents/download/2026/11/5/2_USF.pdf#page=3"
+      },
+      {
+        "label": "Fall 2026 institutional enrollment",
+        "url": "https://irma.l.depaul.edu/FFPlus/factfile/sect1/table1_5.aspx?year=2026"
+      },
+      {
+        "label": "DePaul spirit color guidelines",
+        "url": "https://resources.depaul.edu/brand/brand-guidelines/Documents/brand-guidelines-06-2025.pdf#page=11"
+      }
+    ]
+  },
+  "marquette-university": {
+    "nickname": "Golden Eagles",
+    "city": "Milwaukee",
+    "state": "WI",
+    "foundingYear": 1881,
+    "universityType": "Private Jesuit university",
+    "enrollment": 11999,
+    "enrollmentPeriod": "Fall 2026, undergraduate plus graduate and professional students",
+    "intro": "Marquette University dates to 1881 and calls Milwaukee home. The Golden Eagles wear blue and gold in the Big East, and their men’s basketball team shares a home arena with the Milwaukee Bucks.",
+    "colors": [
+      {
+        "name": "Marquette Blue",
+        "hex": "#003366"
+      },
+      {
+        "name": "Marquette Gold",
+        "hex": "#FFCC00"
+      },
+      {
+        "name": "Championship Blue",
+        "hex": "#7AA8E4"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history",
+        "url": "https://www.marquette.edu/about/"
+      },
+      {
+        "label": "Annual report enrollment and athletics facts",
+        "url": "https://www.marquette.edu/chief-operating-officer/documents/annual-report-2026.pdf#page=7"
+      },
+      {
+        "label": "Marquette Athletics uniform standards",
+        "url": "https://gomarquette.com/documents/download/2026/3/25/Marquette_Athletics_Brand_Standards_Guide_-_8-25.pdf#page=14"
+      }
+    ]
+  },
+  "georgetown-university": {
+    "nickname": "Hoyas",
+    "city": "Washington",
+    "state": "DC",
+    "foundingYear": 1789,
+    "universityType": "Private Jesuit university",
+    "enrollment": 20301,
+    "enrollmentPeriod": "2025–26 athletics quick facts",
+    "intro": "Georgetown dates to 1789 and calls Washington home. Its blue-and-gray Hoyas compete in the Big East and play football in the Patriot League.",
+    "colors": [
+      {
+        "name": "Georgetown Blue",
+        "hex": "#041E42"
+      },
+      {
+        "name": "Georgetown Gray",
+        "hex": "#63666A"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Athletics quick facts",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/guhoyas.com/documents/2026/2/23/2025-26_MBB_Game_Notes_-_GM_28_-_Marquette.pdf#page=7"
+      },
+      {
+        "label": "University color guide",
+        "url": "https://www.georgetown.edu/color-guide/"
+      },
+      {
+        "label": "2026 Patriot League football standings",
+        "url": "https://admin.patriotleague.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "patriot-league",
+      "name": "Patriot League"
+    }
+  },
+  "providence-college": {
+    "nickname": "Friars",
+    "city": "Providence",
+    "state": "RI",
+    "foundingYear": 1917,
+    "universityType": "Private Catholic college",
+    "enrollment": 5197,
+    "enrollmentPeriod": "Fall 2026, all student categories",
+    "intro": "Providence College dates to 1917. Its Friars represent Rhode Island’s capital in the Big East and wear black, white, and silver.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Silver",
+        "hex": "#A3A19E"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fall 2026 college census",
+        "url": "https://about.providence.edu/fast-facts/"
+      },
+      {
+        "label": "Friars athletics facts",
+        "url": "https://www.ncaa.com/schools/providence"
+      },
+      {
+        "label": "Friars basketball record book",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/friars.com/documents/2026/10/22/PC_RECORD_BOOK.pdf#page=1"
+      },
+      {
+        "label": "Providence color standards",
+        "url": "https://web-services.providence.edu/wp-content/uploads/sites/180/2024/08/OptimizedAccessiblePDF-1.pdf#page=39"
+      }
+    ]
+  },
+  "seton-hall-university": {
+    "nickname": "Pirates",
+    "city": "South Orange",
+    "state": "NJ",
+    "foundingYear": 1856,
+    "universityType": "Private Catholic university",
+    "enrollment": 10000,
+    "enrollmentPeriod": "2026–27 admissions handbook, approximate",
+    "intro": "Seton Hall dates to 1856 and is based in South Orange. Its Pirates are Big East members and wear the school’s blue and white.",
+    "colors": [
+      {
+        "name": "Seton Hall Blue",
+        "hex": "#0060A9"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University admissions facts",
+        "url": "https://www.shu.edu/undergraduate-admissions/counselor-handbook.html"
+      },
+      {
+        "label": "Pirates athletics quick facts",
+        "url": "https://shupirates.com/documents/download/2026/10/30/1._SETON_HALL_Games_Notes_-_Mercyhurst_-_11.3.26.pdf#page=3"
+      },
+      {
+        "label": "Seton Hall brand guidelines",
+        "url": "https://www.shu.edu/documents/brand-guidelines.pdf"
+      }
+    ]
+  },
+  "st-john-s-university-new-york": {
+    "nickname": "Red Storm",
+    "city": "Queens",
+    "state": "NY",
+    "foundingYear": 1870,
+    "universityType": "Private Catholic university",
+    "enrollment": 20435,
+    "enrollmentPeriod": "2025 institutional fast facts",
+    "intro": "St. John’s University was founded in 1870 and is based in Queens. The Red Storm compete in the Big East, with basketball home games on campus at Carnesecca Arena and in Manhattan at Madison Square Garden.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#CF102D"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University institutional fast facts",
+        "url": "https://www.stjohns.edu/sites/default/files/2026-05/fast_fact_card_2025%20FINAL.pdf#page=1"
+      },
+      {
+        "label": "Red Storm basketball quick facts",
+        "url": "https://redstormsports.com/documents/download/2026/11/16/2026-27_WBB_Media_Guide_Final.pdf#page=4"
+      },
+      {
+        "label": "University red color specification",
+        "url": "https://www.stjohns.edu/sites/default/files/uploads/W503852%20150%20Anniversary%20Style%20Guide_FINAL.pdf#page=3"
+      }
+    ]
+  },
+  "villanova-university": {
+    "nickname": "Wildcats",
+    "city": "Villanova",
+    "state": "PA",
+    "foundingYear": 1842,
+    "universityType": "Private Catholic university",
+    "enrollment": 10107,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Villanova was founded in 1842. The Wildcats wear blue and white in the Big East and compete in the Patriot League in football.",
+    "colors": [
+      {
+        "name": "Villanova Blue",
+        "hex": "#002664"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Villanova enrollment census",
+        "url": "https://www.villanova.edu/content/dam/villanova/provost/decision_support/CDS-2025-2026-v3.pdf#page=3"
+      },
+      {
+        "label": "Wildcats football quick facts",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/villanova.com/documents/2026/9/9/26fbnotesg3v.pdf#page=2"
+      },
+      {
+        "label": "University colors",
+        "url": "https://www.villanova.edu/university/comm-marketing/guidelines/villanova-visual-identity/university-colors.html"
+      },
+      {
+        "label": "2026 Patriot League football standings",
+        "url": "https://admin.patriotleague.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "patriot-league",
+      "name": "Patriot League"
+    }
+  },
+  "xavier-university": {
+    "nickname": "Musketeers",
+    "city": "Cincinnati",
+    "state": "OH",
+    "foundingYear": 1831,
+    "universityType": "Private Jesuit university",
+    "enrollment": 4989,
+    "enrollmentPeriod": "2026–27 athletics quick facts",
+    "intro": "Xavier University dates to 1831 and calls Cincinnati home. The Musketeers compete in the Big East, and the athletics department pairs Xavier Blue with silver and white.",
+    "colors": [
+      {
+        "name": "Xavier Blue",
+        "hex": "#0C2340"
+      },
+      {
+        "name": "Silver Metallic (PMS 877)"
+      },
+      {
+        "name": "Silver Gray",
+        "hex": "#9EA2A2"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Musketeers athletics quick facts",
+        "url": "https://goxavier.com/documents/download/2026/12/3/26WBBvsMarquette1204.pdf#page=3"
+      },
+      {
+        "label": "Official athletics colors",
+        "url": "https://goxavier.com/sports/2015/7/15/athletics_0715153235"
+      },
+      {
+        "label": "University digital color values",
+        "url": "https://www.xavier.edu/student-involvement/clubs/documents/xavier-brand-onepager_2020.pdf#page=1"
+      }
+    ]
   }
 }

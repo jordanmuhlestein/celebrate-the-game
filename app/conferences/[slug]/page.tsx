@@ -40,16 +40,18 @@ const { data } = await supabase
 
 if (!data) {
   if (!expansion) notFound();
-  const affiliates = getExpansionSchools().filter((school) => school.profile?.footballConference?.slug === slug);
+  const affiliates = expansion.footballAffiliates;
   return (
     <main className={pageStyles.page}>
       <div className={pageStyles.shell}>
         <p><Link href="/conferences">All Division I conferences</Link></p>
         <h1 className="mt-5 font-serif text-4xl font-bold">{expansion.name}</h1>
-        <h2 className="mt-6 font-serif text-2xl font-bold">Member schools</h2>
-        <ul className="mt-3 list-disc space-y-2 pl-5">
-          {expansion.schools.map((school) => <li key={school.id}><Link href={`/schools/${school.slug}`}>{school.name}</Link></li>)}
-        </ul>
+        {expansion.schools.length > 0 && <>
+          <h2 className="mt-6 font-serif text-2xl font-bold">Member schools</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5">
+            {expansion.schools.map((school) => <li key={school.id}><Link href={`/schools/${school.slug}`}>{school.name}</Link></li>)}
+          </ul>
+        </>}
         {affiliates.length > 0 && <>
           <h2 className="mt-6 font-serif text-2xl font-bold">Football affiliates</h2>
           <ul className="mt-3 list-disc pl-5">
@@ -200,6 +202,12 @@ if (!data) {
   ))}
   
 </div>
+{expansion && expansion.footballAffiliates.length > 0 && <>
+  <h2>Football affiliates</h2>
+  <ul>
+    {expansion.footballAffiliates.map((school) => <li key={school.id}><Link href={`/schools/${school.slug}`}>{school.name}</Link></li>)}
+  </ul>
+</>}
 <Link
   href={`/feedback?page=${encodeURIComponent(
     `/conferences/${slug}`
