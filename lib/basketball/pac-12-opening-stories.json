@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "gonzaga-1": [
+      "Gonzaga Athletics, McCarthey Athletic Center",
+      "https://gozags.com/facilities/mccarthey-athletic-center/1?path=tickets"
+    ],
+    "gonzaga-2": [
+      "Kennel Club",
+      "https://gozags.com/sports/2024/6/18/kennel-club"
+    ],
+    "gonzaga-3": [
+      "Women’s basketball ticket access",
+      "https://gozags.com/sports/2018/7/11/zag-basketball-access"
+    ]
+  },
+  "articles": {
+    "gonzaga-men": {
+      "school": "gonzaga",
+      "title": "Find out why Spokane calls it the Kennel",
+      "deck": "Meet the student section that helps turn McCarthey Athletic Center into the Kennel.",
+      "refs": [
+        "gonzaga-1",
+        "gonzaga-2"
+      ],
+      "body": [
+        "A person visiting Gonzaga for the first time might hear two names for the basketball building. McCarthey Athletic Center is what you look for on the map. The Kennel is what a fan might call it while explaining where to meet. Gonzaga opened the building in 2004. If you go for a men’s game, the student section can tell you something about why the second name has stuck.",
+        "The school calls that group the Kennel Club. It is run by students, who can support Gonzaga teams throughout the year. When you find your seats, look for where those students have gathered before the men take the floor. The building holds about 6,000 people, and from one part of the room you can look across to another and see when the people there begin to stand. The sound can make it easier for a first-time visitor to follow what other people are noticing.",
+        "McCarthey has a family story in its name. The university says brothers Phil and Tom McCarthey pledged support for the arena after Gonzaga’s men made their run into the closing rounds of the national tournament. A person who remembers those years may be able to tell you what changed when there was a new place for the crowd to gather. Someone who has only known the Kennel can tell you what makes the current trip feel worth repeating.",
+        "For a first visit, see what you can learn from the people who already know the way around. Ask where they like to meet or what a child should try to watch before the ball goes up. Give your group enough time to spot the student section and talk about what they have seen. Another Gonzaga team plays here, too. A first trip for the men makes the route for a women’s game familiar, and the return gives your group a chance to see the student crowd put the same room to work for different players."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "gonzaga-women": {
+      "school": "gonzaga",
+      "title": "The students who camped out for the women",
+      "deck": "A student campout shows how the Gonzaga women’s crowd gets ready for a game.",
+      "refs": [
+        "gonzaga-2",
+        "gonzaga-3"
+      ],
+      "body": [
+        "A Gonzaga fan can learn something about a basketball game from what students do before the doors open. The Kennel Club describes organizing a campout for a women’s game so students could get priority seating. For a first-time visitor, the detail says something about where women’s basketball sits in campus life. A group of students made plans together before they ever reached the section where they could see the game.",
+        "If you are bringing a child to McCarthey Athletic Center, talk about what it would take to get their friends to make the same plan. They may ask about the tents, but they might be more interested in how everybody chose to spend the time while they were waiting. Give them a little time at the arena to see where the student fans go once there is a court to look at. It is a different way to get to know a basketball crowd from waiting until somebody makes a shot.",
+        "Gonzaga’s ticket information notes that the women have drawn sellout crowds at the Kennel. Find a current game listing before promising a particular date, and choose an afternoon or evening that lets everybody arrive with time to settle in. You do not have to be part of a student event to watch the same game or join in from your seat. You can start by learning the name of one person you see playing and asking a friend what they notice about her when she does not have the ball.",
+        "On the way out, see whether the rest of the group wants to tell you about a play, the crowd, or the person they were sitting with. Their answer gives you a way to make a second trip feel familiar. Choose another women’s game if that is what they want to see, and give the youngest fan the chance to invite somebody new. A student club made that sort of invitation visible outside the building. You can start a smaller tradition of your own by choosing the next date together."
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "gonzaga",
+      "title": "Catch a game at the Kennel",
+      "deck": "Get to know the Spokane arena that both Gonzaga teams call home.",
+      "refs": [
+        "gonzaga-1",
+        "gonzaga-3"
+      ],
+      "body": [
+        "When somebody tells you to meet at the Kennel, look up McCarthey Athletic Center on the Gonzaga campus. The name on the map and the one you hear from a friend will bring you to the same basketball building. Give the youngest person in your group the first chance to find a place where you can all wait together. If you come back for another game, ask whether they remember how to get there.",
+        "Find out what kind of outing is available before you set a date. Gonzaga describes different ticket options for the men’s and women’s games and reports strong demand for both. The schedule leaves you room to make two separate trips if you cannot get the seats you want for the same week. If your group wants to see the Kennel, check which team everyone can get together for and learn a little about the players you are going to watch.",
+        "Take a look across the stands before the game starts. The arena’s own history gives its capacity at about 6,000 and identifies the Kennel Club as the student section. See if you can tell where the students gathered. If a younger visitor wants to know what they are cheering, give them a moment to listen. They may hear something at the end of the first possession that makes sense of what everybody was doing before tipoff.",
+        "Use the walk out to make a plan for a return. The first person to describe a thing worth telling somebody back home can choose the next game they hope to attend. Perhaps they want to see another matchup for the same team. They might want to use what they already know about the building to come for the other. That is one good reason to learn how to get to the Kennel before you decide which version of a game you like best. One address can give your group two different kinds of game night."
+      ],
+      "id": "gonzaga-basketball-kennel",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "McCarthey Athletic Center, Spokane",
+      "visit": "Check Gonzaga’s ticketing information for the specific game before scheduling a trip to Spokane."
+    },
+    {
+      "school": "gonzaga",
+      "title": "Watch the student section at a Gonzaga women’s game",
+      "deck": "See what the Kennel Club brings to a women’s basketball game.",
+      "refs": [
+        "gonzaga-2",
+        "gonzaga-3"
+      ],
+      "body": [
+        "Make a little room before tipoff to look for the Kennel Club when you go to a Gonzaga women’s home game. The student organization has described holding a campout for priority seating at one of the women’s games. Visitors can see what the student crowd sounds like once people have their places, whether or not another campout happens before the game they choose.",
+        "On your way in, ask anyone in your group who went to college whether they had a place where they liked to watch with friends. They may have a story about waiting together or making a last-minute plan to come. Give the youngest visitor a chance to say whether that sounds like something they would enjoy. If they ask how the campout works, look up what the school says about its student events. Entry rules for those events can differ from the tickets a visiting family needs to attend a game.",
+        "Once you find your seats, start with one quiet minute to look around. See how the people you are with recognize where the students are sitting. If there is time for warmups, choose one player whose name you want to remember. Ask a companion to watch what happens on the far side of the floor. How much of the game can the two of you explain together when you have been paying attention to something different?",
+        "After the game, have the person who was there for the first time choose a detail to take home. It may be the way the crowd got involved or how close they felt to the players warming up. It could be the name of someone they want to follow in another game. The students have their own routines for showing up to watch the women. A visit gives the people you came with a little time to decide which parts they want to make a routine for themselves."
+      ],
+      "id": "gonzaga-womens-kennel-club",
+      "sports": [
+        "women"
+      ],
+      "venue": "McCarthey Athletic Center, Spokane",
+      "visit": "Check Gonzaga for game tickets and current event details. The student campout is useful context for the crowd and may only be available to eligible students when scheduled."
+    }
+  ]
+}

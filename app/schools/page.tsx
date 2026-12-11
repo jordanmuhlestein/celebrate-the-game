@@ -1,3 +1,4 @@
+import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
 import { basketballPreviewEnabled, hasBasketballCoverage } from "@/lib/basketball/pilot";
 import Link from "next/link";
 import { getSupabase } from "@/lib/supabase";
@@ -40,7 +41,12 @@ export default async function SchoolsPage({ searchParams }: { searchParams: Prom
   }
 
   const basketball = basketballPreviewEnabled() && (await searchParams).sport === "basketball";
-  const schoolList = (schools ?? []).filter((school) => !basketball || hasBasketballCoverage(school.SchoolSlug));
+  const gonzaga = getAdditionalBasketballSchool("gonzaga");
+  const directory = schools ?? [];
+  const withAdditional = gonzaga && !directory.some((school) => school.SchoolSlug === gonzaga.SchoolSlug)
+    ? [...directory, gonzaga].sort((a, b) => a.SchoolName.localeCompare(b.SchoolName))
+    : directory;
+  const schoolList = withAdditional.filter((school) => !basketball || hasBasketballCoverage(school.SchoolSlug));
   const conferenceNames = new Set(
     schoolList.flatMap((school) => {
       // Supabase may return a many-to-one relation as an object, not an array.

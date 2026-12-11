@@ -1,3 +1,4 @@
+import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { fixtureTables } from "@/lib/preview/fixtures";
@@ -32,6 +33,10 @@ export default async function HomePage(){
  const localDayIndex = Date.parse(localDate) / 86_400_000;
  const [schools, spotlightFeatures] = await Promise.all([findSchools(), getDailySpotlightFeatures()]);
  const basketball = basketballPreviewEnabled();
+ const gonzaga = getAdditionalBasketballSchool("gonzaga");
+ if (gonzaga && !schools.some((school) => school.slug === gonzaga.SchoolSlug)) {
+   schools.push({ slug: gonzaga.SchoolSlug, name: gonzaga.SchoolName, nickname: gonzaga.Nickname, aliases: ["Zags"] });
+ }
  const rotation = basketball ? withBasketballRotation(spotlightFeatures, pilotArticles.map((article) => {
    const school = basketballSchools[article.school];
    const profile = getSchoolColorPresentation(article.school, {}).profile;

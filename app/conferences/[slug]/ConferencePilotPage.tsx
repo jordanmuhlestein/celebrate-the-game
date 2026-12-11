@@ -11,18 +11,19 @@ import { getConferenceSchoolAppearance, schoolIdFromConferenceHref } from "@/lib
 import SchoolColorAccent from "@/components/conferences/SchoolColorAccent";
 
 function InstitutionCard({ institution }: { institution: ConferenceInstitution }) {
-  const isExternal = institution.href.startsWith("http");
-  const schoolId = schoolIdFromConferenceHref(institution.href);
+  const href = institution.name === "Gonzaga" && hasBasketballCoverage("gonzaga") ? "/schools/gonzaga" : institution.href;
+  const isExternal = href.startsWith("http");
+  const schoolId = schoolIdFromConferenceHref(href);
   const appearance = getConferenceSchoolAppearance(schoolId);
   return (
     <li className={`${styles.member} ${appearance.hasApprovedLogo ? styles.memberWithLogo : ""}`} style={appearance.style}>
       <SchoolColorAccent schoolId={schoolId}/>
       <div>
-        <h3>{isExternal ? <a href={institution.href} target="_blank" rel="noopener noreferrer">{institution.name}</a> : <Link href={institution.href}>{institution.name}</Link>}</h3>
+        <h3>{isExternal ? <a href={href} target="_blank" rel="noopener noreferrer">{institution.name}</a> : <Link href={href}>{institution.name}</Link>}</h3>
         <p>{institution.scope}</p>
         {!isExternal && hasBasketballCoverage(schoolId ?? "") && <p className="flex flex-wrap gap-x-3 text-sm">
-          <Link href={`${institution.href}#basketball-men`}>Men’s Basketball</Link>
-          <Link href={`${institution.href}#basketball-women`}>Women’s Basketball</Link>
+          <Link href={`${href}#basketball-men`}>Men’s Basketball</Link>
+          <Link href={`${href}#basketball-women`}>Women’s Basketball</Link>
         </p>}
       </div>
           <span className={styles.memberType}>{institution.kind === "independent" ? "Independent FBS program" : institution.kind === "football-only" ? "Football-only" : institution.kind === "affiliate" ? "Sport affiliate" : "Full member"}</span>
