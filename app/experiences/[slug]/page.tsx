@@ -6,7 +6,7 @@ import { canWatchFromAfar } from "@/components/bucket-list/watchable";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Image from "next/image";
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
 import ExperienceGallery from "@/components/experiences/ExperienceGallery";
 import { byuExperiencePilots, type ExperiencePhoto } from "@/lib/experiences/byuPilots";
@@ -23,6 +23,7 @@ export default async function ExperiencePage({
   searchParams: Promise<{ from?: string | string[] }>;
 }) {
   const [{ slug }, { from }] = await Promise.all([params, searchParams]);
+  const supabase = getSupabase();
   const { data: experience } = await supabase
     .from("experiences")
     .select(`*, schools (SchoolID, SchoolName, SchoolSlug, PrimaryColor, SecondaryColor, SchoolColors)`)
