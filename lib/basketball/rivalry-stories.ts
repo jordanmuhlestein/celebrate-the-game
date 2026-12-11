@@ -4,6 +4,74 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "missouri-kansas": {
+    men: {
+      schoolSlugs: ["missouri", "kansas"],
+      body: [
+        "Missouri and Kansas brought their men’s Border Showdown to Kansas City in December 2026. A game there gives two campus crowds a place to gather while neither group can simply follow the familiar route to its own seats.",
+        "If you know the matchup from one university’s side, ask a visitor what they would show you on their own campus. They may describe where they first saw Norm Stewart Court or what a walk into Allen Fieldhouse sounds like. Each person can add a place to the story that the other hasn’t yet visited.",
+      ],
+      sources: [
+        { label: "Missouri Athletics · Men’s Border Showdown in Kansas City", href: "https://mutigers.com/news/2026/12/05/mens-basketball-faces-no-10-kansas-in-storagemart-border-showdown" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["missouri", "kansas"],
+      body: [
+        "Missouri’s women announced a renewal of their rivalry with Kansas in 2025. The teams scheduled the game at T-Mobile Center in Kansas City, their first regular-season meeting since 2012. A fan who had been waiting to put these names back on the same schedule could bring somebody who had never seen them play.",
+        "Ask someone in your group how they first came to follow either team. A first-time spectator can hear the history and then choose a player to watch for themselves. Let them tell you what they saw after the teams take the floor.",
+      ],
+      sources: [
+        { label: "Missouri Athletics · Women’s rivalry renewal", href: "https://mutigers.com/news/2025/06/24/womens-basketball-to-renew-rivalry-with-kansas" },
+      ],
+    },
+  },
+  "red-river-rivalry": {
+    men: {
+      schoolSlugs: ["oklahoma", "texas"],
+      body: [
+        "Oklahoma hosted the men’s Red River Rivalry at Lloyd Noble Center in January 2026. Texas reported on the return in Austin to close the regular season. The basketball matchup gives someone who follows the football rivalry a reason to learn a winter walk in each college town.",
+        "On a trip to Norman, ask a Sooners fan where they like to meet. At Moody Center, give a Longhorn the same chance. The people on each side can trade notes about what they first heard or saw as soon as the other team stepped onto the floor.",
+      ],
+      sources: [
+        { label: "Oklahoma Athletics · Men’s rivalry at Lloyd Noble", href: "https://soonersports.com/news/2026/1/30/mens-basketball-red-river-on-hardwood-hits-norman-on-saturday-afternoon" },
+        { label: "Texas Athletics · Return men’s game at Moody", href: "https://texaslonghorns.com/news/2026/3/10/forty-acres-insider-march-10" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["oklahoma", "texas"],
+      body: [
+        "Texas has described its women’s basketball meetings with Oklahoma as the Red River Rivalry. Its account of a 2023 game at Moody Center remembered how many students came to see the Longhorns in the new building. Oklahoma’s schedule places a 2026–27 meeting in Norman.",
+        "A family can follow two teams on this trip. Let the person who knows the host arena show the visitor where they like to sit. At the break, ask which player they would keep an eye on if they had never seen the other team before. The matchup gives both sides a reason to pay attention.",
+      ],
+      sources: [
+        { label: "Texas Athletics · Women’s Red River game at Moody", href: "https://texaslonghorns.com/news/2023/1/27/moody-center-gives-texas-womens-basketball-home-court-advantage" },
+        { label: "Oklahoma Athletics · Women’s 2026–27 home opponents", href: "https://soonersports.com/news/2026/6/16/sec-announces-womens-basketball-home-and-away-matchups" },
+      ],
+    },
+  },
+  "lone-star-showdown": {
+    men: {
+      schoolSlugs: ["texas", "texas-am"],
+      body: [
+        "Texas hosted Texas A&M for a men’s Lone Star Showdown at Moody Center in January 2026. A person with a football memory of the matchup can follow the same people to a much smaller floor, where the students give visitors a place to look as the teams warm up.",
+        "If you take the trip the other way, ask an Aggie where they would meet somebody who has never been to Reed Arena. Show them the Austin route on a later visit. The friends who make both walks can tell distinct stories about where they sat when the schools met on the court.",
+      ],
+      sources: [
+        { label: "Texas Athletics · Men’s Lone Star Showdown at Moody", href: "https://texaslonghorns.com/news/2026/1/16/mens-basketball-preview-texas-am-cotton-holdings-lone-star-showdown" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["texas", "texas-am"],
+      body: [
+        "Texas A&M also called its January 2026 women’s trip to Moody Center a Lone Star Showdown. That gives fans in both colors another chance to make an invitation around a matchup they may already know from elsewhere.",
+        "If the date brings you to Austin, ask a Longhorn which part of the arena they would point out to a visitor. If you’re heading to Reed, let the Aggie describe their favorite part of that walk instead. A young fan can start with the directions and choose a player they’ll want to go back and see.",
+      ],
+      sources: [
+        { label: "Texas A&M Athletics · Women’s Lone Star Showdown", href: "https://12thman.com/news/2026/01/18/womens-hoops-falls-at-no-4-texas" },
+      ],
+    },
+  },
   "florida-georgia": {
     men: {
       schoolSlugs: ["florida", "georgia"],

@@ -1,3 +1,4 @@
+import secFinalReturning from "./sec-final-returning-experiences.json";
 import secMiddleReturning from "./sec-middle-returning-experiences.json";
 import secOpeningReturning from "./sec-opening-returning-experiences.json";
 import bigTenPacificReturning from "./big-ten-pacific-returning-experiences.json";
@@ -289,7 +290,7 @@ const additionalSchoolFixtures = Object.entries(additionalSchoolNames)
     school_aliases: [],
   }));
 
-const existingPilotExperiences = [...returningExperiences, ...accGroupOneFootball, ...accGroupTwoExperiences, ...pac12ReturningExperiences, ...pac12NorthwestReturning, ...pac12FinalReturning, ...bigTenOpeningReturning, ...bigTenIllinoisReturning, ...bigTenMichiganReturning, ...bigTenWestReturning, ...bigTenEastReturning, ...bigTenPacificReturning, ...secOpeningReturning, ...secMiddleReturning]
+const existingPilotExperiences = [...returningExperiences, ...accGroupOneFootball, ...accGroupTwoExperiences, ...pac12ReturningExperiences, ...pac12NorthwestReturning, ...pac12FinalReturning, ...bigTenOpeningReturning, ...bigTenIllinoisReturning, ...bigTenMichiganReturning, ...bigTenWestReturning, ...bigTenEastReturning, ...bigTenPacificReturning, ...secOpeningReturning, ...secMiddleReturning, ...secFinalReturning]
   .filter((story) => !byuExperiences.some((experience) => experience.experience_slug === story.slug))
   .map((story, index) => {
     const school = [...schools, ...additionalSchoolFixtures].find((entry) => entry.SchoolSlug === story.school);

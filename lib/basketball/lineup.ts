@@ -54,7 +54,14 @@ const kentuckyLouisville = { id: "governors-cup-kentucky-louisville", name: "Ken
 const vanderbiltTennessee = { id: "tennessee-vandy", name: "Tennessee–Vanderbilt rivalry", teams: ["men", "women"], schools: ["tennessee", "vanderbilt"] } as const;
 const floridaGeorgia = { id: "florida-georgia", name: "Florida–Georgia rivalry", teams: ["men"], schools: ["florida", "georgia"] } as const;
 const mississippiRivalry = { id: "golden-egg", name: "Mississippi State–Ole Miss rivalry", teams: ["men", "women"], schools: ["mississippi-state", "ole-miss"] } as const;
+const borderShowdown = { id: "missouri-kansas", name: "Missouri–Kansas rivalry", teams: ["men", "women"], schools: ["missouri", "kansas"] } as const;
+const redRiver = { id: "red-river-rivalry", name: "Red River Rivalry", teams: ["men", "women"], schools: ["oklahoma", "texas"] } as const;
+const loneStar = { id: "lone-star-showdown", name: "Lone Star Showdown", teams: ["men", "women"], schools: ["texas", "texas-am"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  missouri: borderShowdown,
+  oklahoma: redRiver,
+  texas: [redRiver, loneStar],
+  "texas-am": loneStar,
   florida: floridaGeorgia,
   georgia: floridaGeorgia,
   "mississippi-state": mississippiRivalry,
@@ -88,13 +95,15 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   "north-carolina": { id: "duke-unc", name: "Duke–Carolina rivalry", teams: ["men", "women"] },
   "brigham-young": holyWar,
   utah: holyWar,
-  kansas: sunflower,
+  kansas: [sunflower, borderShowdown],
   "kansas-state": sunflower,
   tennessee: [huskiesLadyVols, vanderbiltTennessee],
   uconn: huskiesLadyVols,
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "arkansas-bud-walton-arena": { school: "arkansas", sports: ["men", "women"] },
+  "missouri-mizzou-arena": { school: "missouri", sports: ["men", "women"] },
   "auburn-neville-arena": { school: "auburn", sports: ["men", "women"] },
   "kentucky-rupp-arena-basketball": { school: "kentucky", sports: ["men"] },
   "kentucky-big-blue-madness": { school: "kentucky", sports: ["men", "women"] },
@@ -114,6 +123,11 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  arkansas: { feature: "arkansas-hog-walk", experience: "arkansas-donald-w-reynolds-razorback-stadium", rivalry: "golden-boot-arkansas-lsu", title: "Battle for the Golden Boot" },
+  missouri: { feature: "missouri-tiger-walk", experience: "missouri-faurot-field-rock-m", rivalry: "missouri-kansas", title: "Missouri–Kansas rivalry" },
+  oklahoma: { feature: "oklahoma-sooner-schooner", experience: "oklahoma-walk-of-champions", rivalry: "red-river-rivalry", title: "Red River Rivalry" },
+  texas: { feature: "texas-bevo", experience: "texas-hook-em-horns", rivalry: "lone-star-showdown", title: "Lone Star Showdown" },
+  "texas-am": { feature: "texas-am-kyle-field", experience: "texas-am-midnight-yell-practice", rivalry: "lone-star-showdown", title: "Lone Star Showdown" },
   florida: { feature: "florida-gator-walk", experience: "florida-the-swamp-ben-hill-griffin-stadium", rivalry: "florida-georgia", title: "Florida–Georgia rivalry" },
   georgia: { feature: "georgia-dawg-walk", experience: "georgia-sanford-stadium-between-the-hedges", rivalry: "florida-georgia", title: "Florida–Georgia rivalry" },
   "ole-miss": { feature: "olemiss-the-grove", experience: "olemiss-walk-of-champions", rivalry: "golden-egg", title: "Egg Bowl" },
