@@ -45,10 +45,12 @@ const barnBurner = { id: "old-oaken-bucket", name: "Barn Burner Trophy", teams: 
 const illinoisNorthwestern = { id: "land-of-lincoln", name: "Illinois–Northwestern rivalry", teams: ["men", "women"], schools: ["illinois", "northwestern"] } as const;
 const michiganMichiganState = { id: "paul-bunyan", name: "Michigan–Michigan State rivalry", teams: ["men", "women"], schools: ["michigan", "michigan-state"] } as const;
 const borderBattle = { id: "paul-bunyans-axe", name: "Border Battle", teams: ["men", "women"], schools: ["minnesota", "wisconsin"] } as const;
-export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
+const michiganOhioState = { id: "michigan-ohio-state", name: "Michigan–Ohio State rivalry", teams: ["men", "women"], schools: ["michigan", "ohio-state"] } as const;
+export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  "ohio-state": michiganOhioState,
   minnesota: borderBattle,
   wisconsin: borderBattle,
-  michigan: michiganMichiganState,
+  michigan: [michiganMichiganState, michiganOhioState],
   "michigan-state": michiganMichiganState,
   illinois: illinoisNorthwestern,
   northwestern: illinoisNorthwestern,
@@ -70,6 +72,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "maryland-flash-mob": { school: "maryland", sports: ["men"] },
   "maize-rage": { school: "michigan", sports: ["men"] },
   "indiana-candy-stripes": { school: "indiana", sports: ["men"] },
   "san-diego-state-the-show": { school: "san-diego-state", sports: ["men"] },
@@ -84,6 +87,10 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "ohio-state": { feature: "skull-session", experience: "script-ohio", rivalry: "michigan-ohio-state", title: "The Game" },
+  "penn-state": { feature: "penn-state-white-out", experience: "penn-state-blue-band-floating-lions", rivalry: "penn-state-syracuse", title: "Penn State–Syracuse rivalry" },
+  maryland: { feature: "maryland-flag-unfurling", rivalry: "maryland-west-virginia", title: "Maryland–West Virginia rivalry" },
+  rutgers: { feature: "rutgers-first-game", experience: "rutgers-scarlet-walk", rivalry: "temple-rutgers", title: "Temple–Rutgers rivalry" },
   iowa: { feature: "iowa-hawkeye-wave", experience: "iowa-swarm", rivalry: "cy-hawk", title: "Cy-Hawk rivalry" },
   minnesota: { feature: "minnesota-minnesota-rouser", rivalry: "paul-bunyans-axe", title: "Paul Bunyan’s Axe" },
   nebraska: { feature: "nebraska-tunnel-walk", experience: "nebraska-sea-of-red", rivalry: "heroes-game", title: "Heroes Game" },

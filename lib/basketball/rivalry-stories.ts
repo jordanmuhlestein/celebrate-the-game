@@ -4,6 +4,27 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "michigan-ohio-state": {
+    men: {
+      schoolSlugs: ["michigan", "ohio-state"],
+      body: [
+        "Ohio State’s 2026–27 men’s basketball announcement put rival Michigan on the schedule in both Columbus and Ann Arbor. Two dates give fans a chance to compare how students get involved in each building. Find the Buckeye Nut House in Columbus and see where the Maize Rage has gathered when you reach Crisler.",
+        "If you follow the matchup with someone who wears the other colors, give each person a home game to show the other. Start with the walk in and let your host tell you what they grew up watching. Each of you can go home with a story about how the other team’s fans experience the same winter meeting.",
+      ],
+      sources: [{ label: "Ohio State Athletics · 2026–27 men’s home-and-home", href: "https://ohiostatebuckeyes.com/news/2026/5/12/mens-basketball-2026-27-big-ten-single-double-play-opponents-announced" }],
+    },
+    women: {
+      schoolSlugs: ["michigan", "ohio-state"],
+      body: [
+        "Ohio State also recognizes Michigan as a women’s basketball rival. Michigan’s opponent history gives fans a way to find old games, and its 2026–27 schedule lists the Buckeyes at Crisler in January. Think of someone who’d enjoy seeing how the same two names look on a women’s basketball ticket.",
+        "Ask a fan from the other campus which arena visit they remember first. Someone may talk about who came with them or describe a view of the court they hadn’t seen on television. Take those details with you when you get the chance to visit. They give you something else to notice before the two teams take the floor.",
+      ],
+      sources: [
+        { label: "Ohio State Athletics · Women’s rivalry at Ohio State", href: "https://ohiostatebuckeyes.com/news/2021/1/21/buckeyes-hand-rival-michigan-first-loss-of-the-season" },
+        { label: "Michigan Athletics · January 2027 women’s matchup", href: "https://mgoblue.com/game-center/30912" },
+      ],
+    },
+  },
   "paul-bunyans-axe": {
     men: {
       schoolSlugs: ["minnesota", "wisconsin"],
