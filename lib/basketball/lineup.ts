@@ -43,7 +43,10 @@ const bay = { id: "big-game", name: "Cal–Stanford rivalry", teams: ["men", "wo
 const commonwealth = { id: "commonwealth-cup", name: "Commonwealth Clash", teams: ["men", "women"], schools: ["virginia", "virginia-tech"] } as const;
 const barnBurner = { id: "old-oaken-bucket", name: "Barn Burner Trophy", teams: ["women"], schools: ["indiana", "purdue"] } as const;
 const illinoisNorthwestern = { id: "land-of-lincoln", name: "Illinois–Northwestern rivalry", teams: ["men", "women"], schools: ["illinois", "northwestern"] } as const;
+const michiganMichiganState = { id: "paul-bunyan", name: "Michigan–Michigan State rivalry", teams: ["men", "women"], schools: ["michigan", "michigan-state"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
+  michigan: michiganMichiganState,
+  "michigan-state": michiganMichiganState,
   illinois: illinoisNorthwestern,
   northwestern: illinoisNorthwestern,
   indiana: barnBurner,
@@ -64,6 +67,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "maize-rage": { school: "michigan", sports: ["men"] },
   "indiana-candy-stripes": { school: "indiana", sports: ["men"] },
   "san-diego-state-the-show": { school: "san-diego-state", sports: ["men"] },
   "pittsburgh-oakland-zoo": { school: "pittsburgh", sports: ["men"] },
@@ -77,6 +81,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  michigan: { feature: "michigan-stadium", experience: "michigan-tunnel-entrance", rivalry: "paul-bunyan", title: "Paul Bunyan Trophy" },
+  "michigan-state": { feature: "michigan-state-go-green-go-white", rivalry: "paul-bunyan", title: "Paul Bunyan Trophy" },
   illinois: { feature: "illinois-block-i", experience: "illinois-three-in-one", rivalry: "land-of-lincoln", title: "Land of Lincoln Trophy" },
   northwestern: { feature: "northwestern-walk-with-us", rivalry: "land-of-lincoln", title: "Land of Lincoln Trophy" },
   indiana: { feature: "indiana-heps-rock", experience: "indiana-the-walk", rivalry: "old-oaken-bucket", title: "Old Oaken Bucket" },
