@@ -4,6 +4,32 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "land-of-lincoln": {
+    men: {
+      schoolSlugs: ["illinois", "northwestern"],
+      body: [
+        "When Illinois visits Welsh-Ryan Arena, the men’s basketball rivalry gives two groups of fans a chance to compare their home courts. Northwestern has billed the matchup in Evanston as an in-state rivalry. Across the state in Champaign, the dome over State Farm Center gives the return trip its own landmark. If you’ve only seen the two schools meet on a football field, the first trip into either basketball arena gives you a whole new set of things to look for.",
+        "A student section can tell you a lot about the host. At Illinois, look for the orange before the players come out. At Northwestern, arrive with enough time for somebody who knows Welsh-Ryan to point out a view they like. If you can make both trips, trade the job of showing a visiting friend where to meet. The school names on the ticket are the same. The experience of finding your row, watching the game and hearing the people around you gives each visit its own story.",
+      ],
+      sources: [
+        { label: "Northwestern Athletics · Men’s rivalry at Welsh-Ryan", href: "https://nusports.com/news/2021/01/06/cats-return-home-for-rivalry-game-against-no-12-illinois" },
+        { label: "Illinois Athletics · State Farm Center", href: "https://fightingillini.com/facilities/gies-memorial-stadium/2" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["illinois", "northwestern"],
+      body: [
+        "Northwestern’s women’s basketball schedule for 2026–27 gave the in-state rivalry a date in Evanston and a return date in Champaign. That gives families who root for different teams a way to make a pair of invitations. Pick a game on your campus and let the other person show you the way when it’s your turn to visit. Take a younger fan along and ask them to help pick one thing to find in each building.",
+        "Both programs have also welcomed school groups to home games. Those outings have their own place on the calendar, and they give kids a way into a rivalry they may follow later. A child who first saw the Wildcats at Welsh-Ryan or the Illini at State Farm Center already has a place to put the home team when somebody mentions the matchup. The next time the teams meet, ask what they would want a visiting fan to see at the court they know.",
+      ],
+      sources: [
+        { label: "Northwestern Athletics · 2026–27 women’s conference schedule", href: "https://nusports.com/news/2026/09/16/big-ten-conference-releases-2026-27-womens-basketball-schedule" },
+        { label: "Northwestern Athletics · Women’s broadcast schedule and Champaign rivalry date", href: "https://nusports.com/news/2026/10/6/northwestern-womens-basketball-announces-2026-27-tv-schedule" },
+        { label: "Illinois Athletics · Women’s Field Trip Day", href: "https://fightingillini.com/sports/2022/10/6/illini-womens-basketball-field-trip-day" },
+        { label: "Northwestern Athletics · Women’s Field Trip Day", href: "https://nusports.com/wbb-field-trip-day-page" },
+      ],
+    },
+  },
   "old-oaken-bucket": {
     women: {
       schoolSlugs: ["indiana", "purdue"],
