@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import styles from "../WelcomeHome.module.css";
+import SocialLinks from "@/components/SocialLinks";
 export const metadata: Metadata={title:"About | Celebrate The Game",description:"Why we celebrate the game, respect the opponent, and welcome every fan."};
 export default function AboutPage(){
 return <main className={styles.page}>
@@ -23,6 +24,11 @@ return <main className={styles.page}>
   <p>And bring your family. There&apos;s plenty to discover together.</p>
   <p><strong>This is a place for everyone who loves college sports—and everyone who might discover that they do.</strong></p>
   <Link className={styles.storyLink} href="/about/founders-story"><p className={styles.eyebrow}>A note from the founder</p><h2>There&apos;s More to Love Than the Final Score</h2><p>My love of college sports began with my parents, grew through experiences at Duke, BYU, and Ohio State, and eventually became a dream of helping people enjoy the game together.</p><p>I&apos;d love to share that story with you.</p><span>Read my story ↗</span></Link>
+  <section className={styles.socialInvite} aria-labelledby="social-follow-heading">
+    <h2 id="social-follow-heading" className={styles.socialInviteTitle}>The conversation continues beyond game day.</h2>
+    <p className={styles.socialInviteCopy}>Follow along as we discover remarkable traditions, share stories from every school, and celebrate what brings fans together.</p>
+    <SocialLinks placement="about" />
+  </section>
  </div></div></section>
  <section className={styles.invitation}><h2>Cheer for your team. Respect your opponent. Celebrate the game.</h2><p>You&apos;re welcome here. Start with the school you love, then discover something wonderful about another.</p><Link href="/schools">Explore the schools ↗</Link></section>
  </main>
