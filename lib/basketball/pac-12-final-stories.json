@@ -1,0 +1,385 @@
+{
+  "sources": {
+    "pac12-final-1": [
+      "Boise State Athletics, The Corral",
+      "https://broncosports.com/sports/2025/8/13/the-corral"
+    ],
+    "pac12-final-2": [
+      "Boise State Athletics, ExtraMile Arena basketball information",
+      "https://broncosports.com/sports/2026/9/15/ema-w"
+    ],
+    "pac12-final-3": [
+      "Boise State Athletics, Women’s basketball home schedule and promotions",
+      "https://broncosports.com/sports/wbball/schedule/Free%20Admission"
+    ],
+    "pac12-final-4": [
+      "Colorado State Athletics, Moby Arena",
+      "https://csurams.com/facilities/moby-arena/1"
+    ],
+    "pac12-final-5": [
+      "Colorado State Athletics, Women’s basketball promotions",
+      "https://csurams.com/sports/2022/5/4/wbb-promotions"
+    ],
+    "pac12-final-6": [
+      "Fresno State Athletics, Save Mart Center",
+      "https://gobulldogs.com/facilities/detail/2"
+    ],
+    "pac12-final-7": [
+      "Fresno State Athletics, Men’s basketball notes and arena history",
+      "https://gobulldogs.com/documents/download/2020/1/6/19_20_MBB_Notes_16_UNM.pdf#page=16"
+    ],
+    "pac12-final-8": [
+      "Fresno State Athletics, Women’s basketball notes and school-day game",
+      "https://gobulldogs.com/documents/download/2020/2/12/Game_25_SJSU.pdf#page=29"
+    ],
+    "pac12-final-9": [
+      "Texas State Athletics, Strahan Arena",
+      "https://txst.com/facilities/strahan-arena-at-the-university-events-center/274"
+    ],
+    "pac12-final-10": [
+      "Texas State Athletics, Women’s basketball schedule",
+      "https://txst.com/schedule.aspx?path=mbball&season=2026-2027"
+    ],
+    "pac12-final-11": [
+      "Texas State Athletics, Womens basketball home for kids game swt throwback",
+      "https://txst.com/news/2025/1/22/womens-basketball-home-for-kids-game-swt-throwback.aspx"
+    ],
+    "pac12-final-12": [
+      "Boise State Athletics, Bronco Express Lane",
+      "https://broncosports.com/sports/2026/1/26/bronco-express-lane"
+    ],
+    "pac12-final-13": [
+      "Colorado State Athletics, Womens basketball rams to pack moby for rivalry matchup with wyoming",
+      "https://csurams.com/news/2026/2/2/womens-basketball-rams-to-pack-moby-for-rivalry-matchup-with-wyoming"
+    ],
+    "pac12-final-14": [
+      "Fresno State Athletics, Save mart center gameday information basketball",
+      "https://gobulldogs.com/sports/2021/10/11/save-mart-center-gameday-information-basketball"
+    ],
+    "pac12-final-15": [
+      "Fresno State Athletics, Women’s basketball schedule",
+      "https://gobulldogs.com/sports/womens-basketball/schedule"
+    ],
+    "pac12-final-16": [
+      "Texas State Athletics, Womens basketball 2025 2026 season promotional schedule",
+      "https://txst.com/news/2025/11/4/womens-basketball-2025-2026-season-promotional-schedule.aspx"
+    ]
+  },
+  "articles": {
+    "boise-state-men": {
+      "title": "Find the Corral",
+      "refs": [
+        "pac12-final-1",
+        "pac12-final-2"
+      ],
+      "body": [
+        "At a Boise State men’s basketball game, one of the first things worth finding is a section of seats. Boise State calls its student section the Corral. The name fits the Broncos, of course, but it also tells a first-time visitor where to look for a little instruction in how the building works. A student section knows when to stand, when to turn toward the floor and when something that looked ordinary from the upper rows deserves another look.",
+        "ExtraMile Arena is the shared home of Boise State’s men’s and women’s teams. At a men’s game, the Corral gives that big room a smaller place to start. Find the students from your seat before tipoff. Then watch how quickly the same play can send a reaction through a section. A player gets a hand on a pass. Someone sees an open teammate. A possession that looked like it was going nowhere turns into a reason to get up. You can learn as much by looking up for those few seconds as you can by keeping your eyes fixed on the ball.",
+        "Bring a younger fan and let them pick a moment to watch for. Maybe they want to see who gets back on defense first or who helps a teammate up. They’ll have a reason to follow the players away from the ball, and you’ll have something to compare on the way out. If you’re following from home, try the same thing for a few possessions. When the camera cuts to the crowd, see how much of the previous play you can read in the faces.",
+        "The Corral belongs to the students. Part of the pleasure of sitting elsewhere is hearing how their reactions travel and adding yours when a moment calls for it. A good Boise night can give you a whole new appreciation for a deflection, a clever pass or a teammate who remembered to look back."
+      ],
+      "school": "boise-state",
+      "sports": [
+        "men"
+      ],
+      "deck": "Start in the stands with the Broncos’ student section."
+    },
+    "boise-state-women": {
+      "title": "An invitation to ExtraMile Arena",
+      "refs": [
+        "pac12-final-3",
+        "pac12-final-2"
+      ],
+      "body": [
+        "There are plenty of ways to choose your first Boise State women’s basketball game. You might find an opponent you recognize, a weekend that lines up with a visit or a theme that gives the whole family something to talk about before you leave the house. In its home promotions, Boise State has listed a Pink Out and a game called Love and Basketball. The theme gives you a date to circle. The players give you a reason to come back.",
+        "The Broncos share ExtraMile Arena with the men’s team. If you’ve already been for a men’s game, you get to walk into a familiar building and learn a different team. If this is your first game there, give yourself enough time to sit down for some of warmups. Even a young fan can follow a shooting line, count the passes in a drill or look for the teammates who keep talking when everyone else is quiet. You can each pick a player to watch and see what she does the first time her team loses possession.",
+        "The best discoveries are often the ones you can describe without looking up the score. A player makes an extra pass when she already had room to shoot. A teammate notices a screen coming and calls out in time. Someone on the bench sees a play develop and stands up before anyone in your row. Ask the person you came with what they saw. Odds are you caught different parts of the same possession.",
+        "Boise State posts its home schedule and promotions, so check the current listings when you’re picking a game. If a theme gets your family through the door, take it as an invitation to notice everything else going on inside. By the end of the evening you may have a favorite thing to watch for the next time the Broncos take the floor."
+      ],
+      "school": "boise-state",
+      "sports": [
+        "women"
+      ],
+      "deck": "Find a home date that draws your family into the arena."
+    },
+    "colorado-state-men": {
+      "title": "Inside Moby",
+      "refs": [
+        "pac12-final-4"
+      ],
+      "body": [
+        "Ask for the home of Colorado State basketball and you’ll probably hear a single word. Moby. Colorado State’s facilities history traces that nickname to the shape of the building. Even before you go inside, there’s something to look for. Take a moment outside and decide for yourself whether you can see the whale in the roofline. If you brought kids, wait to ask until everyone has had a chance to guess.",
+        "The Rams’ men and women share the arena. Colorado State also uses the name Moby Madness for the crowd that has made the bowl part of the experience. Once you find your seat for a men’s game, see how much of the room you can take in without turning your head. The useful thing about knowing where the crowd sits is that you can tell where a sound begins. A few people catch a good defensive possession early. Others join when the shot goes up or when the players turn to run the other way. The applause can last the length of the court.",
+        "For a stretch, watch the Rams when the other team has the ball. Pick a player away from the action and see how much ground he covers. He might start by following his own assignment, step over to help a teammate and then hurry back out before the next pass. There’s a lot to appreciate in a possession where the biggest cheer comes for a shot that never happened.",
+        "If someone asks what they missed while they were getting to their seat, tell them about the best hustle you saw. You’ll have a better basketball story to offer than the score alone. And the next time you hear someone say they’ll see you at Moby, you can picture the building from the outside and remember the particular sound it makes once the Rams get a stop."
+      ],
+      "school": "colorado-state",
+      "sports": [
+        "men"
+      ],
+      "deck": "Learn the story of the Rams’ whale-shaped basketball home."
+    },
+    "colorado-state-women": {
+      "title": "Pack Moby",
+      "refs": [
+        "pac12-final-4",
+        "pac12-final-5"
+      ],
+      "body": [
+        "Colorado State’s women’s basketball promotions have used a two-word invitation for a home game against Wyoming. Pack Moby. The name puts the job in the hands of everyone who has been meaning to bring a friend, take a child to a first game or finally see the Rams in a building whose nickname they already know. Look for the current schedule if you’d like to join them. The invitation makes sense on any date you can get there together.",
+        "Moby Arena is home to both Rams basketball teams, and a women’s game is its own way to learn the place. Get settled before tipoff if you can and give the people beside you a team to follow for the first few minutes. Watch who takes charge of getting everyone into position when the ball changes hands. Notice who looks back after starting the run. One player can make the next pass possible a few seconds before anyone in the stands sees the opening.",
+        "A game with Wyoming gives people another reason to look up when the date comes round. If you’re sharing the evening with someone in Wyoming colors, ask what they watch when their team needs a good possession. You might pick up something to follow when Colorado State has the ball again. The more you know about both teams, the more there is to see in the stretch between the big plays.",
+        "Come back to Moby on another date and try finding the action you talked about on the way out. If your first game came with a friend, bring somebody new and let your friend point out the little things they saw from their seats. Packing the building starts with filling the seats next to you. Learning what to watch can be the part you all take home."
+      ],
+      "school": "colorado-state",
+      "sports": [
+        "women"
+      ],
+      "deck": "An invitation to bring a friend to a Rams home game."
+    },
+    "fresno-state-men": {
+      "title": "A new home for the Bulldogs",
+      "refs": [
+        "pac12-final-6",
+        "pac12-final-7"
+      ],
+      "body": [
+        "A Fresno State fan who remembers December 5, 2003, can tell you something a photo of the Save Mart Center can’t. They can tell you what it felt like to take their seat for the first men’s game in a new building. Fresno State’s game notes mark that date as the Bulldogs’ first men’s game in the arena. The building has been home to both basketball teams since 2003. For another generation of Fresno fans, a night there has always been part of what it means to follow the Bulldogs.",
+        "If you’re taking someone to a Fresno State game for the first time, see what they notice as you get to your row. They might ask how the players can hear each other, or why one person near the floor has stood up while everybody else is still sitting. Those are good questions. One way to enjoy the building is to spend some time paying attention to the people whose job it is to make things happen away from the ball. Watch a defender point out where help is needed. Then watch what his teammate does with that information.",
+        "You can do this over a whole evening or for three possessions before a timeout. Trade notes with the person sitting beside you. What did you see first, and what did you only notice when they pointed it out? Years from now they might remember something that you didn’t catch at all. A first game has a way of keeping a detail or two that everyone else has already forgotten.",
+        "The folks who took their seats in 2003 had the chance to see the building become a basketball home. Everybody who’s come since then has had a chance to add one ordinary, memorable visit of their own. There’s room for yours, too."
+      ],
+      "school": "fresno-state",
+      "sports": [
+        "men"
+      ],
+      "deck": "The first game in a new arena gave fans a new place to call home."
+    },
+    "fresno-state-women": {
+      "title": "When the school day comes to the arena",
+      "refs": [
+        "pac12-final-6",
+        "pac12-final-8"
+      ],
+      "body": [
+        "Fresno State’s women have welcomed elementary school students to a game at the Save Mart Center. The Bulldogs’ media notes record the occasion. Picture how many people in the room might be seeing a college basketball game for the first time. Some already know what a screen is. Some are trying to figure out why the clock stopped. A school-day visit can make both sets of questions feel right at home.",
+        "The Save Mart Center gives Fresno State’s women and men a shared home floor. It has also hosted NCAA women’s regional basketball. Those games brought visitors in for a different occasion, but both parts of the arena’s history give you a way to think about a Fresno home game. Who gets to walk in, and what do they get to see once they’re there? For a student who has spent the morning in class, seeing how teammates solve a fast-moving problem together can be a pretty good change of scene.",
+        "When you take a young fan to a game, let them choose what you’ll watch for. Someone might pick the player who manages to keep a ball from going out. Someone else might notice which player is talking to her teammates on defense. Try watching the same player for two trips down the floor, even after she gives up the ball. If you were both paying attention, there’s a decent chance you’ll have two different answers when you ask what her best play was.",
+        "Check Fresno State’s current schedule to plan a visit. A regular home game offers the same chance to learn one thing about basketball you didn’t know when you walked in. If you’ve been coming for years, ask a first-time fan to tell you what they saw. You might end up looking in a different place the next time the Bulldogs play."
+      ],
+      "school": "fresno-state",
+      "sports": [
+        "women"
+      ],
+      "deck": "A school-day game brings first-time fans into the Save Mart Center."
+    },
+    "texas-state-men": {
+      "title": "Meet at Strahan",
+      "refs": [
+        "pac12-final-9",
+        "pac12-final-10"
+      ],
+      "body": [
+        "Strahan Arena gives Texas State fans a familiar place to meet in San Marcos. The building opened in 1982 and is home to both basketball teams. The university’s facility history also points visitors toward its T Association displays. If you have a few extra minutes, those displays give you another way to spend them. Look for a name, a photograph or a team that makes you curious about what came before the game you’re about to see.",
+        "The men’s home schedule has featured a White Out, an invitation that starts while you’re deciding what to wear. Check the latest schedule before picking a date. If the game you’re going to has a theme, enjoy watching how many people make it their own. If you’re introducing someone to the Bobcats, use the time before tipoff to see what catches their attention. The kid who notices a warmup drill might spend the first half watching how players move without the ball. The person taking in the room might catch how a run of good possessions pulls several rows into the game together.",
+        "Try giving the Bobcats one possession where you watch nothing but the player setting a screen. Give yourself a second possession to see how a teammate makes use of it. Then see what the visitors do to try to get around the same problem. It’s a small piece of basketball that makes a lot more sense once you can follow both sides.",
+        "A few seasons from now, the people in your group may remember the first game you took them to for a reason you’d never guess. Maybe they’ll remember a player sprinting back from the far end to help out. Maybe they’ll remember finding you in the concourse. A building stays familiar because of small things like that. Meet at Strahan again when you get the chance."
+      ],
+      "school": "texas-state",
+      "sports": [
+        "men"
+      ],
+      "deck": "Find a meeting spot, a bit of history and a game in San Marcos."
+    },
+    "texas-state-women": {
+      "title": "The kids game and the throwback",
+      "refs": [
+        "pac12-final-11",
+        "pac12-final-9"
+      ],
+      "body": [
+        "In January 2025, Texas State’s women’s basketball team welcomed kids to a game at Strahan Arena and held an SWT Throwback on the same home weekend. The initials refer to Southwest Texas, the name an older generation remembers. The two ideas fit together in a way that makes sense in the stands. Some fans could tell you what they called the school when they were young. Others were there to find out what a Bobcats game felt like for themselves.",
+        "Strahan opened in 1982, so its story crosses both names. A visit for the women’s team adds another page to that story. If your group includes somebody who remembers the initials SWT, ask where they saw them or when they first went to a game in San Marcos. Leave time for the younger fans to ask their own questions, too. They’ll probably notice something on the floor before you get to the end of the answer.",
+        "One thing to watch for is what happens just after the Bobcats get the ball back. Who runs ahead? Who turns and looks for a pass? Who stays close enough to give a teammate an easier option? A whole room can go from talking to cheering in the time it takes players to work out who has the best chance to make the next play. Follow that moment for both teams, and you’ll have something to discuss when the players take a break.",
+        "Texas State’s schedule is the place to check for the next Kids Game or themed date. If you can make it to any home game, take a few minutes afterward to ask everybody for one thing they’d tell someone who missed it. Years from now, they might be the ones explaining what it was like to come to Strahan when they were young."
+      ],
+      "school": "texas-state",
+      "sports": [
+        "women"
+      ],
+      "deck": "Kids and longtime fans find their own memories at Strahan."
+    }
+  },
+  "experiences": [
+    {
+      "title": "Make a basketball trip to ExtraMile Arena",
+      "refs": [
+        "pac12-final-2",
+        "pac12-final-12"
+      ],
+      "body": [
+        "A first trip to ExtraMile Arena starts with a choice about which Broncos you want to see. Boise State’s men and women play there, so look up the team you mean to follow before choosing tickets. If this is a family outing, let the youngest person in the group choose between two dates that work. A weekend afternoon and a later evening can feel like very different invitations to somebody who has never been to a college game.",
+        "Give yourself enough time to get in without looking at the clock every few steps. Boise State posts entry information for basketball, including details specific to Entry 1. Check the guidance for your game and your ticket. When you reach the concourse, choose a place you can find again and pass it along to everyone in your group. By the time you get to your row, the person who helped pick the date can have the fun of pointing out the floor.",
+        "Watching a bit of warmups lets you learn the geography of the game. Find your team’s basket and bench. See whether you can follow one player as they move between the two. If a younger fan has played in a school gym, ask what looks familiar. They might recognize a shooting drill or the way teammates step aside to clear a path under the basket. A big room can feel a lot more welcoming once you spot something you know.",
+        "When the game is over, ask which seats each person would pick if you made a return trip. One fan might want a different view of the floor. Another might want to be closer to where they heard the crowd. Keep the date for the Broncos team you haven’t seen yet in mind. You already know your way into the building and have a meeting place to use next time."
+      ],
+      "school": "boise-state",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "boise-state-basketball-extramile",
+      "venue": "ExtraMile Arena, Boise",
+      "deck": "Visit the shared home of the Broncos’ two basketball teams.",
+      "visit": "Choose a home date from the team’s schedule and check Boise State’s current entry guidance before you leave."
+    },
+    {
+      "title": "Hear the Corral",
+      "refs": [
+        "pac12-final-1"
+      ],
+      "body": [
+        "At Boise State, the Corral gives students a place to cheer for the Broncos throughout the school year. Athletics describes it as the official student section across sports. During basketball season you can see it at ExtraMile Arena. For a visitor, the pleasure is in finding the students early enough to hear how the evening starts, then noticing what changes when the ball goes up.",
+        "You can make a little game of it from your own seat. See who in your group spots the student section first. After a few minutes, compare which sounds are coming from there and which are coming from people around you. A pair of fans may stand after a good defensive play before most of the room sees the result. At the next break, ask what they might have caught that the rest of you missed.",
+        "If you come in the other team’s colors, you can still enjoy following the Corral’s part of the game. You already know the feeling of seeing a teammate run down a loose ball or make a pass that opens up the floor. Look for one play from the Broncos you can appreciate and one from the visitors that deserves the same attention. A close game can give both sides plenty to admire on the walk back.",
+        "The Corral is a student section. Students looking to sit there should check the current ticket instructions from Boise State. From the rest of the arena, listen for a reaction that carries across the floor and arrives where you are. If you bring someone to a second game, see if they can pick out the section on their own this time. It’s one way to remember where you were in the building and to give a new fan a detail they can share when they tell someone about the trip."
+      ],
+      "school": "boise-state",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "boise-state-basketball-corral",
+      "venue": "ExtraMile Arena, Boise",
+      "deck": "See how the Broncos’ student section gets involved from across the arena.",
+      "visit": "Students should check Boise State’s student ticket guidance. Other visitors can watch and cheer from their own seats."
+    },
+    {
+      "title": "Find the whale in Moby Arena",
+      "refs": [
+        "pac12-final-4"
+      ],
+      "body": [
+        "Before you head into Moby Arena, step back far enough to take in its outline. Colorado State’s account of the building connects its nickname to the shape. Let everyone in your group make a guess about what they see. If somebody gets the whale right away, ask what part gave it away. It’s a small piece of Fort Collins that makes a good first story about where you’re going, especially for anyone who’s been hearing the name without seeing the building.",
+        "Both Rams basketball teams play at Moby. Take a minute on your first trip to see how the room fits together. Find a spot on the concourse you’ll remember after the game. Notice what you can see from your seat, from the near corner of the floor to the people on the other side. If you come back for the other team sometime, you can use what you learned the first time to guide a new visitor to the same spot.",
+        "Colorado State’s facility history also uses the name Moby Madness. Sit through a stretch of play and see whether you can tell what gets the crowd involved. Try watching a defensive possession all the way through. Notice how the sound changes as the Rams contest a pass or force the ball farther from the basket. Next time through, follow the visitors and see what their fans pick up on. Each team brings its own reasons to pay attention, sometimes in the same few seconds.",
+        "On your way outside, look back at Moby from wherever the walk takes you. You might see the outline a little differently after spending an evening inside. If you talk somebody into coming with you next time, let them find the whale without telling them exactly where to look. Then you can show them how to find the seats."
+      ],
+      "school": "colorado-state",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "colorado-state-basketball-moby-arena",
+      "venue": "Moby Arena, Fort Collins",
+      "deck": "Look for the shape that gave the Rams’ basketball home its nickname.",
+      "visit": "Check the Rams’ home schedule and the current arena guidance for the game you choose."
+    },
+    {
+      "title": "Help pack Moby",
+      "refs": [
+        "pac12-final-13",
+        "pac12-final-5"
+      ],
+      "body": [
+        "Pack Moby is Colorado State women’s basketball’s invitation to fill its home arena. Athletics described it as an annual game when it promoted the 2026 matchup with Wyoming. The opponent, date, and ticket options are worth checking each season. The part you can decide ahead of time is who you want sitting next to you. Think of someone who has heard you talk about a Rams game and hasn’t had a chance to go.",
+        "Make that person part of picking the seats or deciding when to meet. Once the game begins, give them something easy to watch for. A player under pressure might find room because a teammate cut toward the basket at just the right time. Another might see an opening the crowd doesn’t catch until the next pass. Those little discoveries give a first-time fan something to say during a timeout, and they’ll tell you more about the game than a long explanation on the drive in.",
+        "If the visitors are Wyoming, you may see people who’ve made the trip around the same game on their own calendars. Ask a visiting fan what the matchup means to them if the conversation comes up. You don’t have to agree about which team had the better evening to enjoy hearing how a friend first found the rivalry. An arena full of fans gives a game some extra noise and leaves room for a lot of different memories.",
+        "Colorado State’s women’s basketball promotions can help you pick a different home date if Pack Moby doesn’t fit. The idea travels easily. Invite somebody to try a game with you, then give them time to decide what they like about it. If they’re already asking about another game as you reach the door, let them choose the next opponent and decide who to bring along."
+      ],
+      "school": "colorado-state",
+      "sports": [
+        "women"
+      ],
+      "id": "colorado-state-womens-pack-moby",
+      "venue": "Moby Arena, Fort Collins",
+      "deck": "Bring someone to Colorado State’s annual women’s basketball crowd night.",
+      "visit": "Check the current women’s schedule and promotions for the next Pack Moby date, ticket offers, and entry details."
+    },
+    {
+      "title": "Visit the Bulldogs at the Save Mart Center",
+      "refs": [
+        "pac12-final-6",
+        "pac12-final-14"
+      ],
+      "body": [
+        "A trip to see Fresno State basketball is a good time to ask someone how long they’ve been coming to the Save Mart Center. It’s been home to the Bulldogs’ men and women since 2003. A fan who knows the building from those early years might point out the view they remember from their old seats. A younger visitor may simply know that this is where you come to see the Bulldogs. Both can help you get your bearings before the game.",
+        "Fresno State calls its fans the Red Wave. You can look for pockets of red while you find your row, then listen for how the room reacts when a play opens up. If you and a friend are seeing the arena for the first time, try calling out what you saw to each other during the breaks. One person can watch the ball. The other can see what two players on the opposite side are doing with the space they have. Switch jobs after a timeout and see which one gives you a better feeling for the Bulldogs’ style.",
+        "A companion who’s done this before may have a favorite route back to the car or a reliable place to meet. Borrow their advice, and check the athletics game-day page before you go so the whole group has the details for that date. A little time to settle in allows you to see the building fill and makes it easier to retrace your steps afterward.",
+        "Before heading home, look at when the other Bulldogs basketball team is at the arena. Go back when you can and let the person who knew the least about your first visit choose a place to meet this time. The Save Mart Center may already look familiar from the street. The game you’re about to see will give you a second story to tell about what happens inside."
+      ],
+      "school": "fresno-state",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "fresno-state-basketball-save-mart-center",
+      "venue": "Save Mart Center, Fresno",
+      "deck": "Follow the Bulldogs into the shared home of Fresno State basketball.",
+      "visit": "Pick a home game and consult Fresno State’s basketball game-day page for current entry, parking, and ticket guidance."
+    },
+    {
+      "title": "Pick a Fresno State women’s theme game",
+      "refs": [
+        "pac12-final-15",
+        "pac12-final-6"
+      ],
+      "body": [
+        "Fresno State’s women’s basketball schedule has listed home themes such as Bulldog Day and Princess Day. Those names give a family a place to start when the schedule has several dates that might work. Let a child look through the choices with you, and see what they think the theme means. Check the listing together for what the team has planned. The group can decide what to wear or who to invite after they know what kind of day they’re headed for.",
+        "The women play at the Save Mart Center. Come early enough to let everybody look around from their seat and see how close or far away the court feels. If you brought someone who has never watched college basketball, ask them to pick out one player during warmups. When the game starts, follow what she does both with the ball and without it. A teammate who hasn’t touched the ball for a while can still be doing a surprising amount of work to create a shot.",
+        "At a break, find something you would both like to see again. It could be an especially careful pass, a player reaching a teammate in trouble or even a good play from the visitors. A simple conversation like that can give someone the confidence to explain a moment they caught on their own. It also leaves room for one person to remember the theme and another to remember the play.",
+        "Before you go, ask which date the group would pick next. The women’s schedule is the best place to check for new themes, and a game without a theme may fit the family just as well. Once a young fan has seen the team, they may have entirely new reasons for wanting to go. You could find yourself hearing a very specific request to watch the player they followed the first time you walked into the arena together."
+      ],
+      "school": "fresno-state",
+      "sports": [
+        "women"
+      ],
+      "id": "fresno-state-womens-theme-games",
+      "venue": "Save Mart Center, Fresno",
+      "deck": "Find a Bulldogs home date with a theme that gets your group talking.",
+      "visit": "Check the women’s schedule for the latest theme, ticket information, and any activities listed for your game."
+    },
+    {
+      "title": "Meet at Strahan for basketball",
+      "refs": [
+        "pac12-final-9"
+      ],
+      "body": [
+        "Tell a group of Texas State fans to meet you at Strahan and you’ve given them a place with a history. The arena opened in 1982 for men’s and women’s basketball and volleyball. Today it’s part of the University Events Center. For a first basketball trip, decide where to meet before everyone scatters to park or walks over from campus. It gives you a place to take a breath before you all head in together.",
+        "Texas State’s facility history describes space for its T Association Hall of Honor. If you can see any displays on your visit, give someone in your group time to look for a detail worth asking about. You might come away with a question for an older relative or a Texas State friend who remembers another era. If your timing or ticket doesn’t offer a chance to see the display, the facility history is a place to start.",
+        "Once you’re inside for the game, notice where the Bobcats’ bench sits and where the team heads when play stops. One person can watch how the players gather during a timeout. Another can look for what happens the next time they get the ball. It can be fun to spend a few possessions trying to guess which runner the pass is meant for. A new fan might spot the one you don’t see.",
+        "If you can make a second visit, come back to Strahan for the other basketball team. Start with the place you met the first time. Show someone new the route to the arena and ask what they’d like to find once they sit down. Each game teaches you something about a different group of Bobcats. Each trip can also make one particular corner of campus feel a little more like a place you know how to share."
+      ],
+      "school": "texas-state",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "texas-state-basketball-strahan-arena",
+      "venue": "Strahan Arena, San Marcos",
+      "deck": "Make a first visit to the Bobcats’ shared basketball home.",
+      "visit": "Use the team schedule and ticket listing for current arrival instructions. Check access separately if you plan to see the Hall of Honor displays."
+    },
+    {
+      "title": "Look for SWT at the throwback",
+      "refs": [
+        "pac12-final-11",
+        "pac12-final-16"
+      ],
+      "body": [
+        "Texas State’s women’s basketball team has hosted a throwback at Strahan Arena using the initials SWT. They stand for Southwest Texas, the name you may hear from someone who knew the university in a different era. Before picking a game, ask a longtime Bobcat which name they learned first. If they have a program, photo or shirt from those days, give them a chance to tell you what they were doing when they got it.",
+        "Texas State’s January 2025 announcement paired a Kids Game and a Throwback Weekend on the home schedule. Its following season’s promotion listing used the throwback alongside an alumni game. Check the current schedule to learn which activities are part of a particular date. A young fan can enjoy learning what three old initials mean at any home game, especially with someone who can explain what it felt like to sit in the arena before they were born.",
+        "Give your group a few minutes to hear one of those stories, then turn your attention to the people playing now. Catch one moment when a player on the bench is the first to see an opening or when a Bobcat takes the time to help a teammate get in position. Ask your guests for what they saw and what their favorite part was. They may have noticed the same play and remembered completely different details.",
+        "The throwback gives fans a date to look for, and the conversation can carry on any time you return. When you leave, see whether your youngest visitor can explain one old detail and one current detail in the same breath. They might tell you what SWT stands for, then point out the player who kept finding an open teammate. A little later, ask if they’d like to invite somebody else to a game and tell them both stories on the way in."
+      ],
+      "school": "texas-state",
+      "sports": [
+        "women"
+      ],
+      "id": "texas-state-womens-swt-throwback",
+      "venue": "Strahan Arena, San Marcos",
+      "deck": "Ask a longtime Bobcat what the Southwest Texas initials bring back.",
+      "visit": "Check Texas State’s current women’s promotions for a throwback date and any separately listed school-group or alumni activities."
+    }
+  ]
+}
