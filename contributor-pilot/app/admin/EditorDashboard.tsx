@@ -111,6 +111,25 @@ export default function EditorDashboard(){
    setSelected(id);setNotes("");setMessage("");
  }
  const current=items.find(i=>i.id===selected);
+
+ async function copyEditorialBrief(submission: Submission) {
+   const brief = [
+     `Editorial brief: ${submission.title || submission.school_name}`,
+     `School: ${submission.school_name}`,
+     `Submission type: ${submission.kind}`,
+     `Suggestion:\n${submission.description}`,
+     `Sources / memories:\n${submission.evidence_notes?.trim() || "None provided"}`,
+     submission.proposed_correction_url && `Page to review: ${submission.proposed_correction_url}`,
+     notes.trim() && `Editorial notes:\n${notes.trim()}`,
+   ].filter(Boolean).join("\n\n");
+   try {
+     await navigator.clipboard.writeText(brief);
+     setMessage("Editorial brief copied.");
+   } catch {
+     setMessage("Could not copy the editorial brief. Check clipboard permissions and try again.");
+   }
+ }
+
  return <main className={styles.page}>
    <header className={styles.hero}>
      <span className={styles.eyebrow}>CELEBRATE THE GAME · EDITORIAL</span>
@@ -222,6 +241,11 @@ export default function EditorDashboard(){
          </label>
          <p className={styles.hint}>Notes are saved when you choose a review action; switching submissions asks before discarding unsaved notes.</p>
          <div className={styles.actions}>
+          {current.status === "approved_for_draft" && (
+            <button type="button" className={styles.secondaryButton} onClick={() => void copyEditorialBrief(current)}>
+              Copy editorial brief
+            </button>
+          )}
           <button disabled={loading} type="button" className={styles.primaryButton} onClick={()=>void decide("approve_draft")}>{loading?"Saving…":"Approve for draft"}</button>
           <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("research")}>Needs research</button>
           <button disabled={loading} type="button" className={styles.secondaryButton} onClick={()=>void decide("request_information")}>Request information</button>
