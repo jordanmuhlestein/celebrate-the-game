@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
 import ConferencePilotPage from "./ConferencePilotPage";
 import { getConferencePilot } from "@/lib/conferences/pilotMemberships";
@@ -22,10 +23,7 @@ const { data } = await supabase
   .eq("ConferenceSlug", slug)
   .single();
 
-if (!data) {
-  return <div>Conference not found.</div>;
-}
-console.log(data);
+if (!data) notFound();
 
   const { data: schools } = await supabase
     .from("schools")

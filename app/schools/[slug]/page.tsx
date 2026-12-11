@@ -1,6 +1,7 @@
 import CampusPlaces from "@/components/around-campus/CampusPlaces";
 import { campusPlaces } from "@/lib/around-campus";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
@@ -37,9 +38,7 @@ export default async function SchoolPage({
     .eq("SchoolSlug", slug)
     .single();
 
-  if (!school) {
-    return <div>School not found.</div>;
-  }
+  if (!school) notFound();
 
   const { data: experiences } = await supabase
     .from("experiences")

@@ -4,6 +4,7 @@ import { featuredPhoto } from "@/lib/experiences/featuredPhoto";
 import BucketListButton from "@/components/bucket-list/BucketListButton";
 import { canWatchFromAfar } from "@/components/bucket-list/watchable";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import Image from "next/image";
 import { supabase } from "@/lib/supabase";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
@@ -28,7 +29,7 @@ export default async function ExperiencePage({
     .eq("experience_slug", slug)
     .single();
 
-  if (!experience) return <main className={styles.page}><p>Experience not found.</p></main>;
+  if (!experience) notFound();
 
   const surpriseSlugs = from === "surprise"
     ? [...new Set((await getExperiences()).filter((story) => story.schoolSlug && story.school).map(({ slug }) => slug))]
