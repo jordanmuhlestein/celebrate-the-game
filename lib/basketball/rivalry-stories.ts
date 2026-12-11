@@ -4,6 +4,30 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "paul-bunyan": {
+    men: {
+      schoolSlugs: ["michigan", "michigan-state"],
+      body: [
+        "Michigan invited fans to wear maize for a 2024 men’s home game against Michigan State. If most of the people you know have met this rivalry through football, ask them what they saw the first time they went inside Crisler Center for it. A Maize Out gives somebody new to the game a way to join the crowd before they’ve learned where the students sit.",
+        "The other side of the trip takes you to Breslin Center, where the Izzone cheers for the Spartan men. Give someone who knows the building the job of picking an easy place to meet. At the next game in Ann Arbor, trade roles. Each fan gets a chance to show the other what they look for when a familiar team comes to town.",
+      ],
+      sources: [
+        { label: "Michigan Athletics · 2024 men’s rivalry Maize Out", href: "https://mgoblue.com/news/2024/2/15/mens-basketball-wolverines-crisler-set-for-maize-out-matchup-with-spartans" },
+        { label: "Michigan State Athletics · The Izzone", href: "https://msuspartans.com/sports/2025/6/20/the-izzone-student-section" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["michigan", "michigan-state"],
+      body: [
+        "Michigan’s women first sold out Crisler Center when Michigan State came to Ann Arbor in February 2017. If you know someone who was there, ask them what they remember about taking their seat. It’s a chance to hear what a familiar opponent meant to the people who had been watching the Wolverines from those rows for years.",
+        "The women’s 2026–27 schedule again paired a home game with a trip to the other campus. A family that follows both teams can use those dates to learn both walks into a game. Let the person who knows Breslin show you where they meet friends, then give the fan who knows Crisler the same turn. Each crowd has a part in what the next young fan will remember about the rivalry.",
+      ],
+      sources: [
+        { label: "Michigan Athletics · First women’s Crisler sellout", href: "https://mgoblue.com/news/2017/2/19/Record_Home_Crowd_Sees_Wolverines_Fall_to_Spartans" },
+        { label: "Michigan Athletics · 2026–27 women’s home-and-home", href: "https://mgoblue.com/news/2026/9/16/womens-basketball-michigan-announces-full-2026-27-schedule" },
+      ],
+    },
+  },
   "land-of-lincoln": {
     men: {
       schoolSlugs: ["illinois", "northwestern"],
