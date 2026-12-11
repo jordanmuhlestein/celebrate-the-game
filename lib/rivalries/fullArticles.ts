@@ -1,3 +1,4 @@
+import { cincinnatiXavierBasketball, cincinnatiXavierBasketballArticle } from "./cincinnati-xavier-basketball";
 import { baylorTcuBasketball, baylorTcuBasketballArticle } from "./baylor-tcu-basketball";
 import { battleOfTheBrothers, battleOfTheBrothersArticle } from "./battleOfTheBrothers";
 import featuresWaveOne from "./featuresWaveOne.json";
@@ -20,6 +21,7 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [cincinnatiXavierBasketball.id]: cincinnatiXavierBasketballArticle,
   [baylorTcuBasketball.id]: baylorTcuBasketballArticle,
   [battleOfTheBrothers.id]: battleOfTheBrothersArticle,
 };
