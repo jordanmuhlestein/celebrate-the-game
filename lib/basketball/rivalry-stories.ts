@@ -4,6 +4,72 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "cy-hawk": {
+    men: {
+      schoolSlugs: ["iowa-state", "iowa"],
+      body: [
+        "Iowa State described its December 2026 visit to Iowa City as part of the Iowa Corn Cy-Hawk Series. A winter date gives fans who’ve seen the schools meet on a football field another way to experience the visits. Start with the crowd at Carver-Hawkeye Arena and ask an Iowa State fan what they would show you on the return trip to Hilton.",
+        "A pair of friends can tell each other where they usually meet before going inside. If you’re seeing the men at the other campus, ask your host which detail from their seat they would point out first. The same rivalry can give both of you a different story to tell about a game.",
+      ],
+      sources: [
+        { label: "Iowa State Athletics · 2026 men’s Cy-Hawk game in Iowa City", href: "https://cyclones.com/news/2026/12/9/mens-basketball-primer-iowa-state-at-iowa" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["iowa-state", "iowa"],
+      body: [
+        "The Iowa State women also traveled to Iowa City for the annual Cy-Hawk game in December 2026. For a fan of the Cyclones, a first trip to Carver can start with what feels familiar from Hilton and give them something new to notice once the players come out.",
+        "Give a friend who knows the Hawkeyes a chance to choose where to meet and tell you what they hope to see. In Ames, return the invitation. A child watching the women for the first time may remember what somebody in the next seat showed them well after they’ve forgotten which school was at home.",
+      ],
+      sources: [
+        { label: "Iowa State Athletics · 2026 women’s Cy-Hawk matchup", href: "https://cyclones.com/news/2026/12/8/womens-basketball-primer-iowa-state-at-no-8-iowa" },
+      ],
+    },
+  },
+  "bedlam": {
+    men: {
+      schoolSlugs: ["oklahoma-state", "oklahoma"],
+      body: [
+        "Oklahoma State announced a December 2026 Bedlam basketball doubleheader at Paycom Center in Oklahoma City. The men follow the women on the schedule, giving families a way to see both sets of teams without making a second trip between Stillwater and Norman.",
+        "If you remember following the men at a campus site, see what stays familiar when both sets of fans have to find new seats. A visitor can trade a story about the sound of the crowd at Gallagher-Iba or a good view at Lloyd Noble without expecting the neutral building to feel the same.",
+      ],
+      sources: [
+        { label: "Oklahoma State Athletics · Bedlam hoops doubleheader", href: "https://okstate.com/news/2026/7/24/cowboy-basketball-bedlam-hoops-doubleheader-set-for-paycom-center-presale-begins-july-27" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["oklahoma-state", "oklahoma"],
+      body: [
+        "The Cowgirls and Sooners were scheduled to open the December 2026 Bedlam doubleheader in Oklahoma City. A person who usually sees one of the women’s teams at home can use the neutral date to get together with somebody who makes a different regular trip to basketball.",
+        "Ask what they’d show a visitor at their own home game, then let a young fan tell both sides what they saw once the women start moving down the floor. A doubleheader gives everyone another game to see. It also gives the women their own place on a rivalry day worth putting on the calendar.",
+      ],
+      sources: [
+        { label: "Oklahoma State Athletics · Women’s Bedlam at Paycom Center", href: "https://okstate.com/news/2026/12/10/cowgirl-basketball-renews-rivalry-with-no-21-21-oklahoma-at-paycom-center-in-okc" },
+      ],
+    },
+  },
+  "backyard-brawl": {
+    men: {
+      schoolSlugs: ["west-virginia", "pittsburgh"],
+      body: [
+        "The West Virginia men traveled to downtown Pittsburgh for the 2026 Backyard Brawl at PPG Paints Arena. West Virginia dates the basketball series to 1906. A game in a different Pittsburgh building gives longtime travelers another walk to learn before they arrive to see a familiar opponent.",
+        "If you know the matchup from either campus, ask a visitor what they first remember about finding a seat at their home court. Somebody can tell you where they used to meet in Morgantown. A Pitt fan has their own path to explain. Share both stories while everybody’s finding a place in the room.",
+      ],
+      sources: [
+        { label: "West Virginia Athletics · Men’s Backyard Brawl and series history", href: "https://wvusports.com/news/2026/6/18/mens-basketball-wvu-to-play-pitt-at-ppg-paints-arena" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["west-virginia", "pittsburgh"],
+      body: [
+        "West Virginia called its November 2024 women’s game with Pitt at the Morgantown Coliseum the Backyard Brawl. A fan who usually hears that name in the fall can see a women’s basketball version when the schedules give them a chance. The two teams offer another familiar opponent for friends who follow different campuses.",
+        "Before tipoff, give the youngest person in your row a chance to choose a player to watch. Let the person wearing the other colors tell you what they saw in the same stretch of play. More than one view of the game can give a family a reason to put the next visit on their calendar.",
+      ],
+      sources: [
+        { label: "West Virginia Athletics · Women’s Backyard Brawl in Morgantown", href: "https://wvusports.com/news/2024/11/12/womens-basketball-west-virginia-wins-seventh-straight-backyard-brawl" },
+      ],
+    },
+  },
   "bayou-bucket": {
     men: {
       schoolSlugs: ["houston"],

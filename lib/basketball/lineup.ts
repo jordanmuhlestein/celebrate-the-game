@@ -59,14 +59,23 @@ const redRiver = { id: "red-river-rivalry", name: "Red River Rivalry", teams: ["
 const loneStar = { id: "lone-star-showdown", name: "Lone Star Showdown", teams: ["men", "women"], schools: ["texas", "texas-am"] } as const;
 const arizonaArizonaState = { id: "territorial-cup", name: "Arizona–Arizona State rivalry", teams: ["men", "women"], schools: ["arizona", "arizona-state"] } as const;
 const baylorTcu = { id: "baylor-tcu-basketball", name: "Baylor–TCU rivalry", teams: ["men", "women"], schools: ["baylor", "tcu"], standalone: true } as const;
+const cyHawk = { id: "cy-hawk", name: "Cy-Hawk Series", teams: ["men", "women"], schools: ["iowa-state", "iowa"] } as const;
+const bedlam = { id: "bedlam", name: "Bedlam", teams: ["men", "women"], schools: ["oklahoma-state", "oklahoma"] } as const;
+const backyardBrawl = { id: "backyard-brawl", name: "Backyard Brawl", teams: ["men", "women"], schools: ["west-virginia", "pittsburgh"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  cincinnati: { id: "cincinnati-xavier-basketball", name: "Crosstown Shootout", teams: ["men", "women"], standalone: true },
+  iowa: cyHawk,
+  "iowa-state": cyHawk,
+  "oklahoma-state": bedlam,
+  "west-virginia": backyardBrawl,
+  pittsburgh: backyardBrawl,
   baylor: baylorTcu,
   tcu: baylorTcu,
   houston: { id: "bayou-bucket", name: "Houston–Rice rivalry", teams: ["men"] },
   arizona: arizonaArizonaState,
   "arizona-state": arizonaArizonaState,
   missouri: borderShowdown,
-  oklahoma: redRiver,
+  oklahoma: [redRiver, bedlam],
   texas: [redRiver, loneStar],
   "texas-am": loneStar,
   florida: floridaGeorgia,
@@ -109,6 +118,9 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "fifth-third-arena": { school: "cincinnati", sports: ["men", "women"] },
+  "hilton-coliseum": { school: "iowa-state", sports: ["men", "women"] },
+  "oklahoma-state-gallagher-iba-arena": { school: "oklahoma-state", sports: ["men", "women"] },
   "foster-pavilion": { school: "baylor", sports: ["men", "women"] },
   "tcu-schollmaier-arena": { school: "tcu", sports: ["men", "women"] },
   "texas-tech-united-supermarkets-arena": { school: "texas-tech", sports: ["men", "women"] },
@@ -136,6 +148,10 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  cincinnati: { feature: "nippert-stadium", experience: "down-the-drive", rivalry: "victory-bell-cincinnati-miami", title: "Victory Bell" },
+  "iowa-state": { feature: "jack-trice-stadium", experience: "spirit-walk", rivalry: "cy-hawk", title: "Cy-Hawk rivalry" },
+  "oklahoma-state": { feature: "oklahoma-state-boone-pickens-stadium", experience: "oklahoma-state-the-walk", rivalry: "bedlam", title: "Bedlam" },
+  "west-virginia": { feature: "wvu-mountaineer-mantrip", experience: "wvu-mountaineer-field-milan-puskar-stadium", rivalry: "backyard-brawl", title: "Backyard Brawl" },
   baylor: { feature: "baylor-line", experience: "mclane-stadium", rivalry: "baylor-texas-tech", title: "Baylor–Texas Tech rivalry" },
   tcu: { feature: "tcu-frog-walk", experience: "tcu-amon-g-carter-stadium", rivalry: "iron-skillet", title: "Iron Skillet" },
   "texas-tech": { feature: "texas-tech-masked-rider-tradition", experience: "texas-tech-raider-walk", rivalry: "baylor-texas-tech", title: "Baylor–Texas Tech rivalry" },
