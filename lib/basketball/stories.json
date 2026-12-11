@@ -1,0 +1,193 @@
+{
+  "sources": {
+    "cam": [
+      "Duke Athletics · Cameron Indoor Stadium",
+      "https://goduke.com/facilities/cameron-indoor-stadium/11"
+    ],
+    "tents": [
+      "Duke Athletics · Krzyzewskiville Kribs",
+      "https://goduke.com/news/2018/2/19/211701404"
+    ],
+    "smith": [
+      "Carolina Athletics · Smith Center",
+      "https://goheels.com/facilities/smith-center/136"
+    ],
+    "carm": [
+      "Carolina Athletics · Carmichael Arena",
+      "https://goheels.com/facilities/dean-e-smith-center/13"
+    ],
+    "beard": [
+      "Duke Athletics · Women’s basketball media guide",
+      "https://goduke.com/documents/download/2022/3/11/2008_09_Duke_Guide.pdf#page=155"
+    ],
+    "dukeWomenRivalry": [
+      "Duke Athletics · Women’s rivalry game notes, 2024",
+      "https://goduke.com/news/2024/3/2/womens-basketball-duke-wraps-regular-season-sunday-at-north-carolina"
+    ]
+  },
+  "articles": {
+    "duke-men": {
+      "school": "duke",
+      "sports": [
+        "men"
+      ],
+      "title": "The students who build a village",
+      "deck": "Before the Carolina game, the gathering starts outside Cameron.",
+      "refs": [
+        "tents",
+        "cam"
+      ],
+      "body": [
+        "If you took a picture of Duke’s campus on a winter day and cropped out the buildings, the tents outside Cameron Indoor Stadium might look like a campsite. Look a little closer. The neighbors are students, the destination is a basketball game, and the whole little village has a name: Krzyzewskiville.",
+        "Duke’s account of the tradition describes students spending part of the winter in tents for a chance to attend men’s games, with the North Carolina visit as the culmination. For visitors, the visible camp is a glimpse of how much of a game belongs to the people who turn up for it. A ticket gets you through the door. A tradition gives you something to talk about all the way there.",
+        "Imagine explaining the tents to someone who has never watched college basketball. You could start with the rivalry, but sooner or later you would have to talk about the neighbors. A group of classmates has to decide that a cold stretch of the semester is worth sharing. Each season a new group gets to decide whether to keep doing it. The tradition belongs to them for a while, then passes to the students who come next.",
+        "Inside Cameron, those fans join a building that Duke opened in 1940. Visitors can watch how the room changes as people fill it. Listen for the sound from the student section, then notice who else joins in. The game gives everyone a common clock, and the crowd supplies the rest of the evening’s character.",
+        "If your family has a game-day ritual, ask the youngest person in the group what they would name it. They might remember the walk, the snack somebody packed, or who taught them the cheer. Those details are how a place starts to feel like yours. At Duke, some of those memories start with a tent outside the gym."
+      ]
+    },
+    "duke-women": {
+      "school": "duke",
+      "sports": [
+        "women"
+      ],
+      "title": "Look up in Cameron",
+      "deck": "A retired jersey helps tell the story of the women who made Cameron their own.",
+      "refs": [
+        "cam",
+        "beard"
+      ],
+      "body": [
+        "The next time you sit down for a women’s game at Cameron Indoor Stadium, give yourself a minute to look above the court. The action will get your attention soon enough. Before it does, the rafters are a good place to start learning whose home you have walked into.",
+        "In 2004, Alana Beard became the first Duke women’s basketball player to have her jersey retired. That fact is worth pausing over because of what the ceremony left behind. A jersey in a wardrobe belongs to one season. A jersey raised in a home arena becomes part of the room that welcomes the people who come afterward.",
+        "A child attending their first game might know none of the names in the building. A longtime fan might remember seeing Beard play. Give them both the same question: what would make you want to come back to this gym? One person might point to a memory. The other might point to the seats, the sound, or how close they feel to the court. Each has a way into the same story.",
+        "Duke lists both its women’s and men’s teams as tenants of Cameron, which opened in 1940. A shared address makes it easy to assume you know the whole place after one visit. Try coming for a different team and see which corners of the arena you notice this time. A room can hold generations of basketball history, and each crowd gets its own evening inside it.",
+        "Bring someone who has never been. Show them the court, point out a name in the rafters, and let them choose what to watch next. If they ask to come back, you have a new tradition of your own. The old ones are still there to greet you.",
+        "A first visit gives you a name to look for the next time someone tells you a Duke basketball story."
+      ]
+    },
+    "carolina-men": {
+      "school": "north-carolina",
+      "sports": [
+        "men"
+      ],
+      "title": "Carolina basketball, from one home to the next",
+      "deck": "The move from Carmichael to the Smith Center gives fans two places to trace the team’s story.",
+      "refs": [
+        "smith",
+        "carm"
+      ],
+      "body": [
+        "One way to get to know Carolina basketball is to ask a fan where they first saw the Tar Heels play. A younger fan might tell you about the Smith Center. An older one might take you back to Carmichael. Follow both answers and you get a little tour of Chapel Hill, told through the seats people remember.",
+        "Carmichael once housed the men’s team. In 1986 the Smith Center became its home, and the new building acquired memories of its own. The addresses on a campus map help you find each arena. The stories attached to them tell you why someone might still describe a seat they sat in decades ago.",
+        "The Smith Center takes its name from coach Dean Smith. Next door, the Carolina Basketball Museum offers another kind of introduction. You can take the time to look around and ask questions before a game starts. For a first visit, that can be more memorable than trying to learn an entire team history while finding your seat.",
+        "Try making the afternoon a family scavenger hunt. Ask everyone to pick one detail they want to remember: something in the museum, the view when they first see the floor, a color that seems to follow them across campus. Compare answers afterward. What one person nearly walked past might be the first thing another wants to tell you about.",
+        "Then make room for Carmichael on a different outing. The women’s team plays there, and the old men’s home has a life that visitors can still take part in. That may be the nicest thing about learning Carolina’s history by walking around. Two buildings can connect you to the same school, and there is still basketball to go see when you get there.",
+        "You can do that on two different days and still feel as though you took one long tour."
+      ]
+    },
+    "carolina-women": {
+      "school": "north-carolina",
+      "sports": [
+        "women"
+      ],
+      "title": "The night Carmichael filled for the women",
+      "deck": "A sold-out Duke visit marks a chapter in the home court’s story.",
+      "refs": [
+        "carm"
+      ],
+      "body": [
+        "Ask someone to tell you about Carmichael Arena and you might hear a story that starts long before you were born. The building has housed different teams over the years. The story worth bringing along when you come for women’s basketball begins with a winter night and a crowd that used every seat.",
+        "Carolina’s facility history records Jan. 22, 1999, as Carmichael’s first sellout. The Tar Heels were hosting Duke in women’s basketball. That gives the rivalry a place in the building’s story that a list of final scores could never explain. People chose to spend their evening there together, and enough of them came to fill the room.",
+        "Today, Carmichael is still the home of Carolina women’s basketball. A visitor can go from reading about that night to finding a seat for a game in the same building. On a first visit, take a moment to look around before tipoff. Try to picture a fan in 1999 taking in the same room and realizing just how many people had made the same plan.",
+        "For a family, the story is an invitation to pay attention to the crowd you are part of now. Who is bringing someone for the first time? Who already knows the way to their section? You can start to recognize why a home court is built over years, one decision to show up at a time.",
+        "Duke is part of the story because an opponent can give a community an occasion it remembers. You can cheer for Carolina, welcome the Duke fan sitting nearby, and appreciate that both teams helped make Carmichael a place people wanted to be that night. The next game gives the people in the room another chance to make it their own.",
+        "Years from now, someone in that crowd may be telling a first-time visitor about the game they saw together."
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "id": "basketball-cameron",
+      "school": "duke",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "title": "Spend a game in Cameron Indoor",
+      "deck": "One historic home court, two ways to spend game day.",
+      "venue": "Cameron Indoor Stadium, Durham",
+      "refs": [
+        "cam"
+      ],
+      "body": [
+        "Walk into Cameron before tipoff and take a moment to look around. Duke opened the building in 1940, and it is home to both Blue Devils basketball teams. If you have already come for one team, try a game for the other and compare what you notice.",
+        "Find your seats while there is still time to take in the room. A kid visiting for the first time might remember being close enough to follow the players’ movements, or simply how the room sounds when everyone reacts together. Ask each person afterward what they want to remember about the visit.",
+        "The arena can be a good first lesson in how to watch without following the ball the whole time. Pick a player and watch where they move as a teammate dribbles. Then switch your attention to the bench and see who jumps to their feet when a play comes together. At the next timeout, let your group compare notes. The person who saw the least of the scoring might have the best story.",
+        "Cameron gives both Duke teams the same familiar floor and a crowd close enough to be part of the evening. The games can feel different even when you sit in the same section. Come with a favorite team if you have one, and consider coming back for the other. A visitor who knows one Blue Devils lineup well has a whole second team to discover.",
+        "Take your time on the way out. Pick a detail you want to remember, from the view of the floor to the friend who explained what everyone was reacting to. Tell someone who has never been. A game in a famous building can sound like a big occasion from far away, but the parts you keep are often the ones that would have happened only to your group that night. Those are the stories that make a second visit feel like a return."
+      ]
+    },
+    {
+      "id": "duke-krzyzewskiville",
+      "school": "duke",
+      "sports": [
+        "men"
+      ],
+      "title": "See Krzyzewskiville",
+      "deck": "The tent village outside Cameron has its own game-day story.",
+      "venue": "Outside Cameron Indoor Stadium, Durham",
+      "refs": [
+        "tents",
+        "cam"
+      ],
+      "body": [
+        "When students are tenting for a men’s game, the grounds outside Cameron offer a glimpse of a Duke tradition before anyone takes a seat. The camp is a student community. Give the residents room and follow posted campus directions as you walk past.",
+        "Duke’s account describes the Carolina game as the culmination of the season’s tenting. If you plan to visit, check the school’s information close to game day, since the date and activity can vary.",
+        "Stand a little way back and imagine the place without the tents. The walkways would lead people to a gym, just as they do on a day without a game. The students make something else of the space for a stretch of the winter. Their presence tells a visitor that game day can begin in the days before tickets are scanned and the teams take the floor.",
+        "The village takes its name from former Duke coach Mike Krzyzewski. The students are the people visitors see doing the work of keeping the custom going. For a child walking by, the best question might be what they would pack if they were going to spend time outside with classmates. An extra pair of socks is a more tangible way into the story than a season’s worth of basketball results.",
+        "You can appreciate the village during an ordinary walk around campus. Look at the stone arena behind it and think about the two kinds of home the scene brings together. One is a building that has stood for decades. The other is the temporary neighborhood students build anew. If you also get to see the game, watch for the student section and remember the tents outside. The people who helped make the afternoon distinctive were already part of the story when you walked up.",
+        "On your way back, see whether the tents change how you picture the game inside."
+      ]
+    },
+    {
+      "id": "basketball-museum",
+      "school": "north-carolina",
+      "sports": [
+        "men"
+      ],
+      "title": "Visit the Carolina Basketball Museum",
+      "deck": "Give yourself time to explore before you walk to the Smith Center.",
+      "venue": "Ernie Williamson Athletics Center, Chapel Hill",
+      "refs": [
+        "smith"
+      ],
+      "body": [
+        "Put the museum on your Chapel Hill walking route before a men’s game at the Smith Center. Carolina Athletics lists it in the neighboring Ernie Williamson Athletics Center and says that admission is free. Check for special game-day hours before you leave.",
+        "Let each person in the group find a detail they want to point out. Then make the short trip to the arena and see what else you notice with a little more of the team’s history in mind.",
+        "This is an outing you can enjoy even if your visit falls on a day with no game. The museum gives you a place to start, and the buildings around it offer a chance to get your bearings. Carolina Athletics says the Smith Center itself is generally closed outside home games and special events, so check the school’s site if seeing the court is part of your plan.",
+        "If you are visiting with someone who knows the team well, ask them to pick one moment or person they remember, and tell you how they first heard about it. Give someone new to Carolina the same opportunity to choose a detail. A family conversation can begin with what you actually saw that afternoon and grow into where everyone first learned to love a team.",
+        "The museum sits beside the home that the men’s team moved into in 1986. Its location gives your walk a natural finish. You can leave a room full of team history, head over to the building where that history continues, and imagine what a young fan might be seeing for the first time today. If your group has time for another visit to campus, make Carmichael part of it. The women’s team plays there, and the two stops give you a fuller picture of what basketball means in Chapel Hill."
+      ]
+    },
+    {
+      "id": "basketball-carmichael",
+      "school": "north-carolina",
+      "sports": [
+        "women"
+      ],
+      "title": "Take in a game at Carmichael",
+      "deck": "Visit the home of Carolina women’s basketball and the site of a memorable Duke sellout.",
+      "venue": "Carmichael Arena, Chapel Hill",
+      "refs": [
+        "carm"
+      ],
+      "body": [
+        "Carmichael is a good place to get acquainted with Carolina women’s basketball. Its first sellout came against Duke in 1999, and the team still calls the arena home. Get there with time to settle in and look over the floor before tipoff.",
+        "If this is your first trip, let your family pick one thing to watch for. It might be the first time the crowd stands together or how quickly the players get back on defense. Compare what everyone saw on the walk out.",
+        "Part of the pleasure is seeing a building that has had more than one chapter. Carmichael used to house the men’s team before that team moved to the Smith Center. Today it is home to the women’s team as well as other Carolina sports. When you take a seat for basketball, you are walking into a room people have used to make memories in several different ways.",
+        "You can make a small ritual of arriving with time to spare. Let one person lead the walk to the arena, another choose what to watch during warmups, and someone else pick the detail the group should remember on the way home. On a future visit, switch jobs. An afternoon that starts as a trip to see the Tar Heels can become a reason for the family to get together again.",
+        "At the final buzzer, give the visiting fans a little room as everybody heads for the exits. The 1999 sellout took two teams, and a game today is still richer for the people who made the trip to cheer for the other side. If you see Carolina play somewhere else later, think back to the room where you first got to know them. The crowd and the building can become as much a part of that memory as anything on the scoreboard."
+      ]
+    }
+  ]
+}

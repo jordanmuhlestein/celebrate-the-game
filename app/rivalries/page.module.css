@@ -70,7 +70,7 @@
 .searchLabel{grid-column:1;grid-row:1}.searchInput{grid-column:1;grid-row:2}
 .sportLabel{grid-column:2;grid-row:1}.sportSelect{grid-column:2;grid-row:2}
 .resultCount{color:#57715b;font-size:.84rem;margin:14px 0}
-.directoryScroller{overflow-x:auto;border:1px solid #dcd6c8;border-radius:12px;background:#fffdf8}
+.directoryScroller{position:relative;overflow-x:auto;border:1px solid #dcd6c8;border-radius:12px;background:#fffdf8}
 .directoryTable{width:100%;border-collapse:collapse;text-align:left;font-size:.91rem}
 .directoryTable th{background:#eae9df;padding:14px 18px;color:#30513b;font-weight:800;white-space:nowrap}
 .directoryTable td{padding:15px 18px;border-top:1px solid #e8e4d9;vertical-align:middle;line-height:1.5}
@@ -81,9 +81,11 @@
 .colorPips{display:flex;gap:3px;flex:none}
 .colorPips span{width:13px;height:22px;border:1px solid #0002;border-radius:2px}
 .directoryAlias{font-size:.8rem;color:#647262}
+.sportFilters{display:flex;flex-wrap:wrap;gap:8px;grid-column:1/-1;grid-row:3;margin-top:8px}
+.sportLine{display:block;font-size:.75rem;font-weight:500;color:#4f6458;margin-top:3px}
 .sportTag{display:inline-block;font-size:.72rem;background:#e9efea;color:#33563f;border-radius:4px;padding:2px 5px;margin-left:5px}
 .noResults{text-align:center!important;color:#586b60}
 .srOnly{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media (max-width:1050px){.featuredGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:670px){.featuredGrid{grid-template-columns:1fr}.searchControls{grid-template-columns:1fr}.searchLabel,.searchInput,.sportLabel,.sportSelect{grid-column:1;grid-row:auto}.sportLabel{margin-top:7px}.directoryTable td,.directoryTable th{padding:12px 10px}.directoryTable{font-size:.8rem}.directoryAlias{font-size:.72rem}}
+@media (max-width:670px){.featuredGrid{grid-template-columns:1fr}.sportFilters{grid-row:auto}.searchControls{grid-template-columns:1fr}.searchLabel,.searchInput,.sportLabel,.sportSelect{grid-column:1;grid-row:auto}.sportLabel{margin-top:7px}.directoryTable td,.directoryTable th{padding:12px 10px}.directoryTable{font-size:.8rem}.directoryAlias{font-size:.72rem}}
 @media (prefers-reduced-motion:reduce){.featuredCard{transition:none}.featuredCard:hover{transform:none}}

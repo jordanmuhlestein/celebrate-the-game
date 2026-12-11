@@ -3,7 +3,11 @@ import type { Metadata } from "next";
 import { fixtureTables } from "@/lib/preview/fixtures";
 import SchoolFinder from "@/components/home/SchoolFinder";
 import DailySpotlight from "@/components/home/DailySpotlight";
-import { getDailySpotlightFeatures } from "@/lib/home/dailySpotlight";
+import { basketballLaunchFeatureVisible, basketballPreviewEnabled, basketballSchools, pilotArticles } from "@/lib/basketball/pilot";
+import { basketballRivalryId, teamLabels } from "@/lib/basketball/sports";
+import { getSchoolColorPresentation } from "@/lib/schoolColorPresentation";
+import { readableTextOn } from "@/lib/schoolCardTheme";
+import { getDailySpotlightFeatures, withBasketballRotation } from "@/lib/home/dailySpotlight";
 import styles from "./WelcomeHome.module.css";
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Welcome Home | Celebrate The Game", description: "Every school has a story. Every fan belongs. Find your school, explore a rivalry, and experience traditions that make college sports worth celebrating." };
@@ -19,9 +23,27 @@ async function findSchools():Promise<SchoolChoice[]>{
     return (data??[]).map(s=>({slug:s.SchoolSlug,name:s.SchoolName,nickname:s.Nickname??"",aliases:(s.school_aliases??[]).map(a=>a.alias)}));
   }catch(error){console.error("Homepage schools unavailable",error);return [];}
 }
-async function getDailyIndex():Promise<number>{return Math.floor(Date.now()/86400000)}
+
 export default async function HomePage(){
- const [schools, dayIndex, spotlightFeatures]=await Promise.all([findSchools(),getDailyIndex(),getDailySpotlightFeatures()]);
+ const now = new Date();
+ const dayIndex = Math.floor(now.getTime() / 86_400_000);
+ const calendar = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Denver", year: "numeric", month: "2-digit", day: "2-digit" });
+ const localDate = calendar.format(now);
+ const localDayIndex = Date.parse(localDate) / 86_400_000;
+ const [schools, spotlightFeatures] = await Promise.all([findSchools(), getDailySpotlightFeatures()]);
+ const basketball = basketballPreviewEnabled();
+ const rotation = basketball ? withBasketballRotation(spotlightFeatures, pilotArticles.map((article) => {
+   const school = basketballSchools[article.school];
+   const profile = getSchoolColorPresentation(article.school, {}).profile;
+   const primary = profile.first.hex ?? school.color;
+   return { team: article.team, feature: {
+     title: article.title, category: teamLabels[article.team], description: article.deck,
+     href: `/schools/${article.school}/basketball/${article.slug}`,
+     schools: [{ slug: article.school, label: school.label, primary, secondary: profile.second.hex ?? "#FFFFFF",
+       primaryName: profile.first.name, secondaryName: profile.second.name, ink: readableTextOn(primary) }],
+   }};
+ }), localDayIndex, Number(localDate.slice(5, 7))) :
+   { features: spotlightFeatures, dayIndex };
  return <main className={styles.page}>
   <header className={styles.hero}>
    <div className={styles.shell}>
@@ -32,7 +54,7 @@ export default async function HomePage(){
    </div>
   <div className={styles.searchSection}><div className={styles.searchCard}>
     <p className={styles.eyebrow}>Your journey starts here</p><h2 className={styles.searchTitle}>First, find your school.</h2>
-    <SchoolFinder schools={schools}/>
+    <SchoolFinder schools={schools} basketballSchools={basketball ? Object.keys(basketballSchools) : undefined}/>
     <p className={styles.searchHint}>Search by school, nickname, or abbreviation — every school belongs here.</p>
     <Link className={styles.searchLink} href="/schools">Or browse all schools ↗</Link>
   </div></div>
@@ -49,9 +71,18 @@ export default async function HomePage(){
       <Link href="/experiences" className={styles.door}><span className={styles.doorIcon} aria-hidden="true">✦</span><h3>Experience a tradition</h3><p>From unforgettable entrances to favorite game-day treats, virtually step into the experience.</p><span>Discover traditions ↗</span></Link>
     </div>
   </div></section>
+  {basketballLaunchFeatureVisible(now) && <section className={styles.section} aria-labelledby="basketball-preview-title"><div className={styles.shell}>
+    <p className={styles.eyebrow}>Worth Celebrating · Basketball</p>
+    <h2 id="basketball-preview-title" className={styles.sectionHeading}>Ten schools. Twenty basketball teams.</h2>
+    <p className={styles.intro}>Start with a school you know, then follow a rivalry or game-day tradition to another basketball home. Our first ten schools are ready to explore.</p>
+    <div className="flex flex-wrap gap-4">
+      <Link className={styles.searchLink} href="/schools?sport=basketball">Browse basketball schools ↗</Link>
+      <Link className={styles.searchLink} href={`/rivalries/${basketballRivalryId}`}>Explore the rivalry ↗</Link>
+    </div>
+  </div></section>}
   <section className={styles.section+" "+styles.sectionAlt} aria-label="Daily editorial discoveries"><div className={styles.shell}>
     <p className={styles.eyebrow}>Today’s collegiate field guide</p><h2 className={styles.sectionHeading}>Something wonderful to discover.</h2><p className={styles.intro}>A new lead story each day, and a little more to explore whenever curiosity strikes.</p>
-    <DailySpotlight dayIndex={dayIndex} features={spotlightFeatures}/>
+    <DailySpotlight dayIndex={rotation.dayIndex} features={rotation.features}/>
   </div></section>
   <section className={styles.pledgeInvitation} aria-labelledby="pledge-invitation-heading">
     <div className={styles.pledgeInvitationInner}>

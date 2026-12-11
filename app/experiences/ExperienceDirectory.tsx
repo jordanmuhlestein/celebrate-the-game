@@ -17,6 +17,7 @@ export type ExperienceCard = {
   primary: string;
   secondary: string;
   foreground: string;
+  sportLabel?: string;
 };
 
 const PAGE_SIZE = 36;
@@ -77,11 +78,12 @@ export default function ExperienceDirectory({ experiences }: { experiences: Expe
         </div>
         <div className={styles.cardBody}>
           <h3>{experience.name}</h3>
+          {experience.sportLabel && <small>{experience.sportLabel}</small>}
           <p>{experience.description || "Discover the people and traditions that make this experience special."}</p>
           <span className={styles.cardLink}>Experience this tradition ↗</span>
         </div>
       </Link>
-      <div className="px-4 pb-4"><BucketListButton compact item={{ href: `/experiences/${experience.slug}`, title: experience.name, category: "Experiences", watchable: canWatchFromAfar(experience.slug) }} /></div>
+      <div className="px-4 pb-4"><BucketListButton compact item={{ href: `/experiences/${experience.slug}`, title: experience.name, category: "Experiences", watchable: Boolean(experience.sportLabel?.includes("Basketball")) || canWatchFromAfar(experience.slug) }} /></div>
       </article>
     )}</div> : <div className={styles.emptyState}>
       <h3>No traditions found just yet.</h3>

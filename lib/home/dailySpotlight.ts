@@ -66,3 +66,31 @@ export async function getDailySpotlightFeatures(): Promise<SpotlightFeature[]> {
     }),
   }));
 }
+
+/** Balance both basketball teams and reserve seasonal lead slots for football. */
+export function withBasketballRotation(
+  features: SpotlightFeature[],
+  basketball: readonly { team: "men" | "women"; feature: SpotlightFeature }[],
+  dayIndex: number,
+  month: number,
+) {
+  if (!features.length || !basketball.length) return { features, dayIndex };
+  const basketballDaysPerWeek = month <= 4 ? 5 : month <= 6 ? 0 : 2;
+  const weekday = dayIndex % 7;
+  const basketballLeads = basketballDaysPerWeek === 0 ? dayIndex % 2 === 0 : weekday < basketballDaysPerWeek;
+  const basketballIndex = basketballDaysPerWeek === 0
+    ? Math.floor(dayIndex / 2)
+    : Math.floor(dayIndex / 7) * basketballDaysPerWeek + Math.min(weekday, basketballDaysPerWeek - 1);
+  const men = basketball.filter(({ team }) => team === "men");
+  const women = basketball.filter(({ team }) => team === "women");
+  const rotation = Array.from({ length: Math.max(men.length, women.length) }, (_, index) =>
+    [men[index % men.length]?.feature, women[index % women.length]?.feature]
+  ).flat().filter((feature) => feature !== undefined);
+  if (!rotation.length) return { features, dayIndex };
+  const basketballLead = rotation[basketballIndex % rotation.length];
+  const football = features.filter(({ category }) => category === "Great rivalries");
+  const footballPool = football.length ? football : features;
+  const footballLead = footballPool[dayIndex % footballPool.length];
+  const lead = basketballLeads ? basketballLead : footballLead;
+  return { features: [lead, ...[...rotation, ...features].filter(({ href }) => href !== lead.href)], dayIndex: 0 };
+}

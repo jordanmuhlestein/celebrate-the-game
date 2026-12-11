@@ -1,3 +1,6 @@
+import { basketballRivalryStories, tennesseeUconnRivalry } from "@/lib/basketball/rivalry-stories";
+import { teamLabels } from "@/lib/basketball/sports";
+import { basketballPreviewEnabled } from "@/lib/basketball/pilot";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { allVerifiedRivalries, pilotSchools, externalRivalrySchools } from "@/lib/rivalries/verifiedPilots";
@@ -101,6 +104,15 @@ if (entries.filter((entry)=>entry.featured).length !== 40) {
 }
 
 export default function RivalryStoriesPage() {
+ const preview = basketballPreviewEnabled();
+ const pilotEntries = preview ? [
+   ...entries.map((entry) => {
+     const basketball = basketballRivalryStories[entry.id];
+     return basketball ? { ...entry, sport: ["Football", ...Object.keys(basketball).map((team) => teamLabels[team as keyof typeof teamLabels])].join(" · ") } : entry;
+   }),
+   { id: tennesseeUconnRivalry.id, title: tennesseeUconnRivalry.title, sport: teamLabels.women,
+     schools: ["tennessee", "uconn"].map(schoolIdentity), searchTerms: ["Lady Vols", "Huskies", "Summitt"], featured: false },
+ ] : entries;
  return (
   <main className={styles.page}>
    <header className={styles.hero}><div className={styles.heroOrnament} aria-hidden="true"/>
@@ -112,7 +124,7 @@ export default function RivalryStoriesPage() {
     </div>
    </header>
    <div className={styles.content}>
-    <RivalryDirectory entries={entries}/>
+    <RivalryDirectory entries={pilotEntries} basketball={preview}/>
     <footer className={styles.footer}><span className={styles.footerMark} aria-hidden="true">✦</span>
       <p>Cheer for your team. Respect your opponent. Celebrate the game.</p>
       <Link href="/schools">Explore the universities behind the stories</Link>
