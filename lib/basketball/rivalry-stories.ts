@@ -4,6 +4,40 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "florida-georgia": {
+    men: {
+      schoolSlugs: ["florida", "georgia"],
+      body: [
+        "Florida’s men’s basketball opponent history lists a Georgia meeting in February 1926. A century later, Florida visited a sold-out Stegeman Coliseum in February 2026. Fans who know the football game can see what the same school names sound like in Athens with a roof overhead.",
+        "If the matchup takes you to Gainesville another year, ask a Florida fan what they call the arena when they meet a friend. In Athens, let somebody who knows Stegeman pick a place to start the walk. The men give each fan a place to be a host and another arena to get to know without taking sides any less seriously.",
+      ],
+      sources: [
+        { label: "Florida Athletics · Men’s opponent history", href: "https://floridagators.com/sports/mens-basketball/opponent-history/university-of-georgia/23" },
+        { label: "Florida Athletics · 2026 men’s rivalry game at Stegeman", href: "https://floridagators.com/news/2026/2/11/mens-basketball-florida-at-georgia-feb-11-2026" },
+      ],
+    },
+  },
+  "golden-egg": {
+    men: {
+      schoolSlugs: ["mississippi-state", "ole-miss"],
+      body: [
+        "Mississippi State welcomed Ole Miss to Humphrey Coliseum for a January 2026 men’s rivalry game. A winter trip to the Hump gives somebody who knows the football matchup a chance to hear each group from inside a basketball room.",
+        "For a visit to Oxford, ask an Ole Miss fan what they first looked for when they went to the Pavilion. In Starkville, ask somebody who uses the Hump nickname to show you how they find the floor. The teams give friends on different sides a reason to trade those invitations.",
+      ],
+      sources: [{ label: "Mississippi State Athletics · 2026 men’s rivalry meeting at the Hump", href: "https://hailstate.com/news/2026/1/17/mens-basketball-postgame-notes-state-vs-ole-miss" }],
+    },
+    women: {
+      schoolSlugs: ["mississippi-state", "ole-miss"],
+      body: [
+        "Ole Miss hosted Mississippi State at SJB Pavilion in January 2026 and introduced the women’s game as a meeting of two Mississippi rivals. The programs were playing one another by January 1975. That gives longtime fans different years to think back on when a young spectator asks them when they first saw the matchup.",
+        "If you come with somebody who follows the other team, see if they’d like to show you their home court on a different date. Give each person a chance to describe where to meet and what they look for once the players come out. You can both learn something about the same rivalry from a seat on the other side.",
+      ],
+      sources: [
+        { label: "Ole Miss Athletics · 2026 women’s Magnolia State matchup", href: "https://olemisssports.com/news/2026/1/9/womens-basketball-womens-basketball-hosts-mississippi-state-in-magnolia-state-matchup" },
+        { label: "Ole Miss Athletics · Women’s series history", href: "https://olemisssports.com/sports/womens-basketball/opponent-history/mississippi-state-university/73?path=wbball" },
+      ],
+    },
+  },
   "iron-bowl": {
     men: {
       schoolSlugs: ["alabama", "auburn"],
