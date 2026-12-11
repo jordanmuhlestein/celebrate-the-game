@@ -49,7 +49,15 @@ const michiganOhioState = { id: "michigan-ohio-state", name: "Michigan–Ohio St
 const oregonOregonState = { id: "oregon-state-rivalry", name: "Oregon–Oregon State rivalry", teams: ["men", "women"], schools: ["oregon", "oregon-state"] } as const;
 const washingtonWashingtonState = { id: "apple-cup", name: "Washington–Washington State rivalry", teams: ["men", "women"], schools: ["washington", "washington-state"] } as const;
 const losAngeles = { id: "victory-bell-usc-ucla", name: "USC–UCLA rivalry", teams: ["men", "women"], schools: ["usc", "ucla"] } as const;
+const alabamaAuburn = { id: "iron-bowl", name: "Alabama–Auburn rivalry", teams: ["men"], schools: ["alabama", "auburn"] } as const;
+const kentuckyLouisville = { id: "governors-cup-kentucky-louisville", name: "Kentucky–Louisville rivalry", teams: ["men", "women"], schools: ["kentucky", "louisville"] } as const;
+const vanderbiltTennessee = { id: "tennessee-vandy", name: "Tennessee–Vanderbilt rivalry", teams: ["men", "women"], schools: ["tennessee", "vanderbilt"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  alabama: alabamaAuburn,
+  auburn: alabamaAuburn,
+  kentucky: kentuckyLouisville,
+  louisville: kentuckyLouisville,
+  vanderbilt: vanderbiltTennessee,
   oregon: oregonOregonState,
   "oregon-state": oregonOregonState,
   washington: washingtonWashingtonState,
@@ -76,11 +84,14 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   utah: holyWar,
   kansas: sunflower,
   "kansas-state": sunflower,
-  tennessee: huskiesLadyVols,
+  tennessee: [huskiesLadyVols, vanderbiltTennessee],
   uconn: huskiesLadyVols,
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "auburn-neville-arena": { school: "auburn", sports: ["men", "women"] },
+  "kentucky-rupp-arena-basketball": { school: "kentucky", sports: ["men"] },
+  "kentucky-big-blue-madness": { school: "kentucky", sports: ["men", "women"] },
   "ucla-eight-clap": { school: "ucla", sports: ["men", "women"] },
   "maryland-flash-mob": { school: "maryland", sports: ["men"] },
   "maize-rage": { school: "michigan", sports: ["men"] },
@@ -97,6 +108,10 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  alabama: { feature: "bryant-denny-stadium", experience: "rammer-jammer", rivalry: "iron-bowl", title: "Iron Bowl" },
+  auburn: { feature: "auburn-tiger-walk", experience: "auburn-jordan-hare-stadium", rivalry: "iron-bowl", title: "Iron Bowl" },
+  kentucky: { feature: "kentucky-wildcat-walk", experience: "kentucky-kroger-field", rivalry: "governors-cup-kentucky-louisville", title: "Governor’s Cup" },
+  vanderbilt: { feature: "vanderbilt-star-walk", experience: "vanderbilt-anchor", rivalry: "tennessee-vandy", title: "Tennessee–Vanderbilt rivalry" },
   oregon: { feature: "oregon-motorcycle-entrance", experience: "oregon-shout", rivalry: "oregon-state-rivalry", title: "Oregon–Oregon State rivalry" },
   washington: { feature: "washington-sailgating", experience: "washington-the-wave", rivalry: "apple-cup", title: "Apple Cup" },
   ucla: { feature: "ucla-victory-bell", experience: "ucla-eight-clap", rivalry: "victory-bell-usc-ucla", title: "Victory Bell" },
