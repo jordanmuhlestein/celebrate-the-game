@@ -4,6 +4,19 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "battle-for-the-bones": {
+    men: {
+      schoolSlugs: ["memphis"],
+      body: [
+        "Memphis and UAB renewed their men’s basketball rivalry in 2019 after stretches in different conferences. Gene Bartow helped start UAB athletics after coaching men’s basketball at Memphis, so a fan can tell part of the two schools’ history by following the same person from one campus to the other.",
+        "UAB’s 2026 preview still described the game as a rivalry. If you’re taking the trip between Birmingham and Memphis, ask a supporter of the home team where they go to meet friends before a game. The basketball visit gives you another way to get to know a school you may first have seen across a football field.",
+      ],
+      sources: [
+        { label: "Memphis Athletics · Men’s rivalry history and Gene Bartow", href: "https://gotigersgo.com/news/2019/12/6/mens-basketball-tigers-blazers-renew-longstanding-basketball-rivalry" },
+        { label: "UAB Athletics · 2026 men’s Memphis preview", href: "https://uabsports.com/news/2026/2/4/mens-basketball-uab-mens-basketball-preview-memphis" },
+      ],
+    },
+  },
   "cy-hawk": {
     men: {
       schoolSlugs: ["iowa-state", "iowa"],
