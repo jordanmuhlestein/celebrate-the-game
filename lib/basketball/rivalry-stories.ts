@@ -1,3 +1,4 @@
+import { hasBasketballCoverage } from "./pilot";
 import type { BasketballTeam } from "./sports";
 
 type Source = { label: string; href: string };
@@ -42,7 +43,51 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
       ],
     },
   },
+  "big-game": {
+    men: {
+      schoolSlugs: ["cal", "stanford"],
+      body: [
+        "The Bay Area rivalry gives fans two basketball walks to learn. Start with Pete Newell Court at Haas Pavilion, where Cal promoted its Stanford visit as part of the teams’ long rivalry. Then make the trip to Maples and let a Stanford fan tell you how they would introduce you to their home court.",
+        "A family that first learned the rivalry through football can find the same two school names on its basketball calendar. The names tell you who is coming. The different rooms give you two places to see how the fans welcome their own team and make room for the visitors.",
+      ],
+      sources: [{ label: "Cal Athletics · Stanford at Haas Pavilion", href: "https://calbears.com/news/2026/11/10/mens-basketball-acc-action-features-more-fun-themes-promotions-at-haas" }],
+    },
+    women: {
+      schoolSlugs: ["cal", "stanford"],
+      body: [
+        "A Stanford Athletics account of a 2016 women’s meeting with Cal starts with fans filing into Maples shortly after the doors opened. The game also gave Stanford an occasion to reflect on National Girls and Women in Sports Day. That is a place to begin a conversation with a child who has only known a time when they could choose which women’s game to see.",
+        "Try a visit to each campus if you can. One person can describe what brought them to the Cal home court. Another can tell you how they found Maples for the first time. The women on the floor give both fans a chance to add a new evening to what they remember of the rivalry.",
+      ],
+      sources: [{ label: "Stanford Athletics · 2016 women’s rivalry and National Girls and Women in Sports Day", href: "https://gostanford.com/news/2016/02/03/youve-come-a-long-way-1" }],
+    },
+  },
+  "commonwealth-cup": {
+    men: {
+      schoolSlugs: ["virginia", "virginia-tech"],
+      body: [
+        "Virginia’s account of the March 2026 men’s home meeting places basketball inside the Commonwealth Clash. The same matchup gives fans a reason to learn two very different walks into a game, one to John Paul Jones Arena in Charlottesville and another to Cassell Coliseum in Blacksburg.",
+        "Ask somebody who follows the other team what they would show you on your first trip to their building. They can probably name a meeting spot or tell you whose cheering to listen for while the teams warm up. The rivalry gives both of you a familiar game to put on the calendar and a way to learn another home court.",
+      ],
+      sources: [{ label: "Virginia Athletics · March 2026 men’s Commonwealth Clash", href: "https://virginiasports.com/news/2026/03/7/no-13-cavaliers-close-regular-season-on-triumphant-note" }],
+    },
+    women: {
+      schoolSlugs: ["virginia", "virginia-tech"],
+      body: [
+        "Virginia Tech’s 2026–27 basketball guide lists the home women’s date against Virginia as a Commonwealth Clash and invites fans to take part in a whiteout. That gives someone planning to attend a chance to find out what the school is asking fans to do before they walk in.",
+        "The women give a family another way to see one of Virginia’s familiar matchups. When you can, give people on each side a chance to show the other their home arena. A child seeing both crowds for the first time may be able to tell you more about the difference than a person who has watched the rivalry for years.",
+      ],
+      sources: [{ label: "Virginia Tech Athletics · Women’s Commonwealth Clash game-day guidance", href: "https://hokiesports.com/news/2026/10/21/virginia-tech-gameday-experience-elements-released-for-2026-27-basketball-season" }],
+    },
+  },
 };
+
+export function getPublishedBasketballRivalry(id: string) {
+  const story = basketballRivalryStories[id];
+  if (!story) return undefined;
+  const men = story.men?.schoolSlugs.every(hasBasketballCoverage) ? story.men : undefined;
+  const women = story.women?.schoolSlugs.every(hasBasketballCoverage) ? story.women : undefined;
+  return men || women ? { ...(men && { men }), ...(women && { women }) } : undefined;
+}
 
 export const tennesseeUconnRivalry = {
   id: "tennessee-uconn-womens-basketball",

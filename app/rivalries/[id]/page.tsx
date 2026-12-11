@@ -1,4 +1,4 @@
-import { basketballRivalryStories } from "@/lib/basketball/rivalry-stories";
+import { getPublishedBasketballRivalry } from "@/lib/basketball/rivalry-stories";
 import { basketballPreviewEnabled, basketballTeams, basketballSources, pilotArticles } from "@/lib/basketball/pilot";
 import { basketballRivalryId, teamLabels } from "@/lib/basketball/sports";
 import type { Metadata } from "next";
@@ -36,7 +36,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
   const paragraphs = getFullRivalryArticle(id);
   if (!rivalry || !paragraphs) notFound();
   const nameNote = rivalryNameNotes[id];
-  const basketballStories = basketballPreviewEnabled() ? basketballRivalryStories[id] : undefined;
+  const basketballStories = basketballPreviewEnabled() ? getPublishedBasketballRivalry(id) : undefined;
 
   const schools = rivalry.schools.map((slug) => {
     const palette = getSchoolColorPresentation(slug, {}).profile;

@@ -24,11 +24,28 @@ export const accGroupOneLineup = {
   "north-carolina-state": { label: "NC State", name: "North Carolina State University" },
 };
 
-type TeamRivalry = { id: string; name: string; teams: readonly BasketballTeam[] };
+export const accGroupTwoLineup = {
+  "notre-dame": { label: "Notre Dame", name: "University of Notre Dame" },
+  "pittsburgh": { label: "Pitt", name: "University of Pittsburgh" },
+  "smu": { label: "SMU", name: "Southern Methodist University" },
+  "stanford": { label: "Stanford", name: "Stanford University" },
+  "syracuse": { label: "Syracuse", name: "Syracuse University" },
+  "virginia": { label: "Virginia", name: "University of Virginia" },
+  "virginia-tech": { label: "Virginia Tech", name: "Virginia Tech" },
+  "wake-forest": { label: "Wake Forest", name: "Wake Forest University" },
+};
+
+type TeamRivalry = { id: string; name: string; teams: readonly BasketballTeam[]; schools?: readonly string[] };
 const holyWar = { id: "holy-war", name: "BYU–Utah rivalry", teams: ["men", "women"] } as const;
 const sunflower = { id: "sunflower-showdown", name: "Sunflower Showdown", teams: ["men", "women"] } as const;
 const huskiesLadyVols = { id: "tennessee-uconn-womens-basketball", name: "Tennessee–UConn rivalry", teams: ["women"] } as const;
+const bay = { id: "big-game", name: "Cal–Stanford rivalry", teams: ["men", "women"], schools: ["cal", "stanford"] } as const;
+const commonwealth = { id: "commonwealth-cup", name: "Commonwealth Clash", teams: ["men", "women"], schools: ["virginia", "virginia-tech"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
+  cal: bay,
+  stanford: bay,
+  virginia: commonwealth,
+  "virginia-tech": commonwealth,
   duke: { id: "duke-unc", name: "Duke–Carolina rivalry", teams: ["men", "women"] },
   "north-carolina": { id: "duke-unc", name: "Duke–Carolina rivalry", teams: ["men", "women"] },
   "brigham-young": holyWar,
@@ -40,6 +57,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "pittsburgh-oakland-zoo": { school: "pittsburgh", sports: ["men"] },
   roc: { school: "brigham-young", sports: ["men", "women"] },
   "marriott-center": { school: "brigham-young", sports: ["men", "women"] },
   "uconn-gampel-pavilion": { school: "uconn", sports: ["men", "women"] },
@@ -49,7 +67,7 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
   "kansas-state-bramlage-coliseum": { school: "kansas-state", sports: ["men", "women"] },
 };
 
-export const returningFootball: Record<string, { feature: string; experience: string; rivalry: string; title: string }> = {
+export const returningFootball: Record<string, { feature: string; experience?: string; rivalry: string; title: string }> = {
   "brigham-young": { feature: "lavell-edwards-stadium", experience: "cougar-walk", rivalry: "holy-war", title: "BYU–Utah rivalry" },
   utah: { feature: "muss", experience: "ute-walk", rivalry: "holy-war", title: "BYU–Utah rivalry" },
   uconn: { feature: "uconn-husky-walk", experience: "uconn-jonathan-husky", rivalry: "uconn-umass", title: "UConn–UMass rivalry" },
@@ -66,4 +84,12 @@ export const returningFootball: Record<string, { feature: string; experience: st
   "louisville": { feature: "louisville-card-march", experience: "louisville-johnny-unitas-statue", rivalry: "governors-cup-kentucky-louisville", title: "Governor’s Cup" },
   "miami": { feature: "miami-run-through-the-smoke", experience: "miami-hurricane-walk", rivalry: "fsu-miami", title: "Florida State–Miami rivalry" },
   "north-carolina-state": { feature: "north-carolina-state-walk-of-champions", experience: "north-carolina-state-mr-and-ms-wuf", rivalry: "unc-nc-state", title: "Carolina–NC State rivalry" },
+  "notre-dame": { feature: "notre-dame-trumpets-under-the-dome", experience: "notre-dame-player-walk", rivalry: "notre-dame-usc", title: "Notre Dame–USC rivalry" },
+  "pittsburgh": { feature: "pittsburgh-victory-lights", rivalry: "backyard-brawl", title: "Backyard Brawl" },
+  "smu": { feature: "smu-boulevarding", experience: "smu-peruna", rivalry: "iron-skillet", title: "Iron Skillet" },
+  "stanford": { feature: "stanford-band-run", experience: "stanford-stanford-tree", rivalry: "big-game", title: "The Big Game" },
+  "syracuse": { feature: "syracuse-dome-stomp", experience: "syracuse-otto-the-orange", rivalry: "penn-state-syracuse", title: "Penn State–Syracuse rivalry" },
+  "virginia": { feature: "virginia-the-good-old-song", experience: "virginia-mounted-cavalier", rivalry: "commonwealth-cup", title: "Commonwealth Cup" },
+  "virginia-tech": { feature: "virginia-tech-enter-sandman", experience: "virginia-tech-skipper-cannon", rivalry: "commonwealth-cup", title: "Commonwealth Cup" },
+  "wake-forest": { feature: "wake-forest-rolling-the-quad", experience: "wake-forest-demon-deacon", rivalry: "wake-ncstate", title: "Wake Forest–NC State rivalry" },
 };
