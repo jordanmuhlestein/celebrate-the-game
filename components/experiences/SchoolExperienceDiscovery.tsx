@@ -41,6 +41,7 @@ export default function SchoolExperienceDiscovery({
           return (
             <Link
               key={experience.experience_id}
+              id={experience.experience_slug}
               href={`/experiences/${experience.experience_slug}`}
               className={styles.card}
             >

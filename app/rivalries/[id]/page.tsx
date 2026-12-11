@@ -1,3 +1,6 @@
+import { basketballRivalryStories } from "@/lib/basketball/rivalry-stories";
+import { basketballPreviewEnabled, basketballTeams, basketballSources, pilotArticles } from "@/lib/basketball/pilot";
+import { basketballRivalryId, teamLabels } from "@/lib/basketball/sports";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -33,6 +36,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
   const paragraphs = getFullRivalryArticle(id);
   if (!rivalry || !paragraphs) notFound();
   const nameNote = rivalryNameNotes[id];
+  const basketballStories = basketballPreviewEnabled() ? basketballRivalryStories[id] : undefined;
 
   const schools = rivalry.schools.map((slug) => {
     const palette = getSchoolColorPresentation(slug, {}).profile;
@@ -67,7 +71,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
           {schools.length === 3 ? "Three academies. Distinctive traditions. One trophy shared by all." : "Two universities. Distinctive traditions. A story worth appreciating from both sides."}
         </p>
         <p className={styles.sport}>
-          {rivalry.sport} · {rivalry.status === "Historic" ? "Historic relationship" : rivalry.status === "Intermittent" ? "Intermittent meetings" : "Continuing tradition"}
+          {basketballStories ? `Football${basketballTeams.filter((team) => basketballStories[team]).map((team) => ` · ${teamLabels[team]}`).join("")}` : rivalry.sport} · {rivalry.status === "Historic" ? "Historic relationship" : rivalry.status === "Intermittent" ? "Intermittent meetings" : "Continuing tradition"}
         </p>
       </header>
       <div className={`${styles.schoolBanner} ${schools.length === 3 ? styles.threeSchoolBanner : ""}`} aria-label="Universities in this rivalry">
@@ -93,8 +97,36 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
         </p>
       )}
       <article className={styles.story} aria-label={rivalry.title + " feature story"}>
-        {paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+        {paragraphs.map((paragraph, index) => <p key={index}
+          id={basketballPreviewEnabled() && id === basketballRivalryId && paragraph.startsWith("Then there is football's Victory Bell") ? "victory-bell" : undefined}
+          className="scroll-mt-20">{paragraph}</p>)}
       </article>
+      {basketballPreviewEnabled() && id === basketballRivalryId && basketballTeams.map((team) => (
+        <section key={team} className={styles.story} aria-labelledby={`basketball-${team}`}>
+          <h2 id={`basketball-${team}`} className="scroll-mt-20">{teamLabels[team]}</h2>
+          <p>{team === "men"
+            ? "The Carolina visit gives the students in Krzyzewskiville a date to circle. In Chapel Hill, the matchup connects generations of fans who remember the Tar Heels playing in different buildings."
+            : "Carolina hosted Duke for Carmichael Arena’s first sellout in 1999. Duke also recorded a sold-out women’s meeting at Cameron in 2024. The rivalry gives both communities an evening worth showing up for."}</p>
+          <ul>{pilotArticles.filter((story) => story.team === team).map((story) =>
+            <li key={story.slug}><Link href={`/schools/${story.school}/basketball/${story.slug}`}>{story.title} →</Link></li>
+          )}</ul>
+          <p>{basketballSources(team === "men" ? ["tents", "smith"] : ["carm", "dukeWomenRivalry"]).map((source) =>
+            <a className="mr-3 underline" key={source.href} href={source.href}>{source.label}</a>
+          )}</p>
+        </section>
+      ))}
+      {basketballStories && basketballTeams.map((team) => {
+        const entry = basketballStories[team];
+        if (!entry) return null;
+        return <section key={team} className={styles.story} aria-labelledby={`basketball-${team}`}>
+          <h2 id={`basketball-${team}`} className="scroll-mt-20">{teamLabels[team]}</h2>
+          {entry.body.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          <ul>{pilotArticles.filter((story) => story.team === team && entry.schoolSlugs.includes(story.school)).map((story) =>
+            <li key={story.slug}><Link href={`/schools/${story.school}/basketball/${story.slug}`}>{story.title} →</Link></li>
+          )}</ul>
+          <ul>{entry.sources.map((source) => <li key={source.href}><a href={source.href}>{source.label}</a></li>)}</ul>
+        </section>;
+      })}
       <aside className={styles.notes} aria-label="Sources and historical context">
         <h2>Sources &amp; historical context</h2>
         {nameNote?.history && <p>{nameNote.history}</p>}

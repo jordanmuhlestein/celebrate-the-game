@@ -1,3 +1,4 @@
+import { hasBasketballCoverage } from "@/lib/basketball/pilot";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { readableTextOn } from "@/lib/schoolCardTheme";
@@ -19,6 +20,10 @@ function InstitutionCard({ institution }: { institution: ConferenceInstitution }
       <div>
         <h3>{isExternal ? <a href={institution.href} target="_blank" rel="noopener noreferrer">{institution.name}</a> : <Link href={institution.href}>{institution.name}</Link>}</h3>
         <p>{institution.scope}</p>
+        {!isExternal && hasBasketballCoverage(schoolId ?? "") && <p className="flex flex-wrap gap-x-3 text-sm">
+          <Link href={`${institution.href}#basketball-men`}>Men’s Basketball</Link>
+          <Link href={`${institution.href}#basketball-women`}>Women’s Basketball</Link>
+        </p>}
       </div>
           <span className={styles.memberType}>{institution.kind === "independent" ? "Independent FBS program" : institution.kind === "football-only" ? "Football-only" : institution.kind === "affiliate" ? "Sport affiliate" : "Full member"}</span>
     </li>

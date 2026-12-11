@@ -1,0 +1,25 @@
+.sections { display: grid; gap: .8rem; }
+.section {
+  border: 1px solid #d8d1c0;
+  border-radius: .65rem;
+  background: #faf7ed;
+  padding: clamp(1rem, 3vw, 1.65rem);
+  scroll-margin-top: 5rem;
+}
+.section h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(1.65rem, 4vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 .55rem;
+}
+.section h3 { font-size: 1.1rem; font-weight: 700; }
+.section h3 a, .links a { text-decoration: underline; text-underline-offset: .18em; }
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.15rem;
+  list-style: none;
+  margin-top: .85rem;
+  padding: 0;
+}

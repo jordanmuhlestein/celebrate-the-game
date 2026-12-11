@@ -1,3 +1,6 @@
+import returningExperiences from "./pilot-returning-experiences.json";
+import footballExperienceStories from "./football-experiences.json";
+
 const conferences = [
   { ConferenceID: 1, ConferenceName: "Atlantic Coast Conference", ConferenceSlug: "acc", ConferenceAbbreviation: "ACC", ConferencePrimaryColor: "#0B2350", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 1953 },
   { ConferenceID: 2, ConferenceName: "Big 12 Conference", ConferenceSlug: "big-12", ConferenceAbbreviation: "Big 12", ConferencePrimaryColor: "#A71930", ConferenceSecondaryColor: "#FFFFFF", FoundedYear: 1994 },
@@ -72,6 +75,7 @@ const schools = [
   { slug:"mississippi-state", name:"Mississippi State University", nickname:"Bulldogs", city:"Starkville", state:"MS", year:1878, conference: 4, colors:["Maroon","White","#5D1725","#FFFFFF"], alias:"mississippi-state" },
   { slug:"missouri", name:"University of Missouri", nickname:"Tigers", city:"Columbia", state:"MO", year:1839, conference: 4, colors:["Tiger Paw Black","Mizzou Gold","#000000","#FDB719"], alias:"missouri" },
   { slug:"south-carolina", name:"University of South Carolina", nickname:"Gamecocks", city:"Columbia", state:"SC", year:1801, conference: 4, colors:["Garnet","Black","#73000A","#000000"], alias:"south-carolina" },
+  { slug: "uconn", name: "University of Connecticut", nickname: "Huskies", city: "Storrs", state: "CT", year: null, conference: null, colors: ["Navy", "White", "#000E2F", "#FFFFFF"], alias: "UConn" },
   { slug:"tennessee", name:"University of Tennessee, Knoxville", nickname:"Volunteers", city:"Knoxville", state:"TN", year:1794, conference: 4, colors:["Tennessee Orange","White","#FF8200","#FFFFFF"], alias:"tennessee" },
   { slug:"vanderbilt", name:"Vanderbilt University", nickname:"Commodores", city:"Nashville", state:"TN", year:1873, conference: 4, colors:["Black","Flat Gold","#1C1C1C","#CFAE70"], alias:"vanderbilt" },
   { slug: "miami", name: "University of Miami", nickname: "Hurricanes", city: "Coral Gables", state: "FL", year: 1925, conference: 1, colors: ["Miami Orange", "Miami Green", "#F47321", "#005030"], alias: "miami" },
@@ -195,6 +199,32 @@ const byuExperiences = [
   display_order: index + 2,
 }));
 
+const existingPilotExperiences = returningExperiences
+  .filter((story) => !byuExperiences.some((experience) => experience.experience_slug === story.slug))
+  .map((story, index) => {
+    const school = schools.find((entry) => entry.SchoolSlug === story.school);
+    if (!school) throw new Error(`Missing preview school for ${story.slug}`);
+    return {
+      experience_id: 50 + index, experience_slug: story.slug, experience_name: story.title,
+      short_description: story.intro, full_description: story.body, official_url: story.official,
+      experience_type: "Campus tradition", sport_scope: story.football ? "Football" : "All sports",
+      school_id: school.SchoolID, schools: school, display_order: index + 15,
+    };
+  });
+
+const schoolFootballExperiences = footballExperienceStories.map((story, index) => {
+  const school = schools.find((entry) => entry.SchoolSlug === (story.slug.startsWith("duke-") ? "duke" : "north-carolina"));
+  if (!school) throw new Error(`Missing preview school for ${story.slug}`);
+  const mascot = !story.slug.endsWith("old-well");
+  return {
+    experience_id: 20 + index, experience_slug: story.slug, experience_name: story.title,
+    short_description: story.intro, full_description: story.body,
+    experience_type: mascot ? "Mascot tradition" : "Campus landmark",
+    sport_scope: mascot ? "Football" : "All sports",
+    school_id: school.SchoolID, schools: school, display_order: index + 10,
+  };
+});
+
 const additionalSchoolNames: Readonly<Record<string, string>> = {
   "utah-state": "Utah State University",
   "boise-state": "Boise State University",
@@ -218,7 +248,6 @@ const additionalSchoolNames: Readonly<Record<string, string>> = {
   "missouri-state": "Missouri State University",
   "sam-houston-state": "Sam Houston State University",
   "delaware": "University of Delaware",
-  "uconn": "University of Connecticut",
   "notre-dame": "University of Notre Dame",
   "eastern-michigan": "Eastern Michigan University",
   "sacramento-state": "Sacramento State University",
@@ -263,7 +292,7 @@ const additionalSchoolFixtures = Object.entries(additionalSchoolNames)
 export const fixtureTables = {
   conferences,
   schools: [...schools, ...additionalSchoolFixtures],
-  experiences: [...experiences, ...byuExperiences],
+  experiences: [...experiences, ...byuExperiences, ...schoolFootballExperiences, ...existingPilotExperiences],
   experience_photos: [{
     photo_id: 1,
     experience_id: 1,

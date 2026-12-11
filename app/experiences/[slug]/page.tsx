@@ -1,3 +1,8 @@
+import { footballPilots } from "@/lib/basketball/football";
+import PilotStory from "@/components/basketball/PilotStory";
+import { basketballLabels, basketballSchools, hasBasketballCoverage, pilotExperiences, basketballSources } from "@/lib/basketball/pilot";
+import { readSport } from "@/lib/basketball/sports";
+import { experiencesForSport } from "@/lib/experiences/catalog";
 import SurpriseExperience from "@/components/experiences/SurpriseExperience";
 import { getExperiences } from "@/lib/experiences/catalog";
 import { featuredPhoto } from "@/lib/experiences/featuredPhoto";
@@ -20,9 +25,46 @@ export default async function ExperiencePage({
   searchParams,
 }: {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<{ from?: string | string[] }>;
+  searchParams: Promise<{ from?: string | string[]; sport?: string | string[] }>;
 }) {
-  const [{ slug }, { from }] = await Promise.all([params, searchParams]);
+  const [{ slug }, { from, sport: requestedSport }] = await Promise.all([params, searchParams]);
+  const sport = readSport(requestedSport);
+  const surpriseSlugs = from === "surprise"
+    ? [...new Set(experiencesForSport(await getExperiences(), sport).filter((story) => story.schoolSlug && story.school).map(({ slug }) => slug))]
+    : [];
+  const basketball = pilotExperiences.find((entry) => entry.id === slug && hasBasketballCoverage(entry.school));
+  if (basketball) {
+    const school = basketballSchools[basketball.school];
+    return <PilotStory {...basketball} label={basketballLabels(basketball.sports)} school={{
+      ...school, href: `/schools/${basketball.school}#${slug}`,
+    }}>
+      <section className={styles.jumpLinks} aria-label="Plan or save this experience">
+        <BucketListButton item={{ href: `/experiences/${slug}`, title: basketball.title, category: "Experiences", watchable: true }} />
+        <SurpriseExperience slugs={surpriseSlugs} current={slug} sport={sport} />
+      </section>
+      <section className="space-y-2 pt-5" aria-labelledby="if-you-go">
+        <h2 id="if-you-go">If you go</h2>
+        <p>{basketball.venue}. Check the venue’s current hours or event schedule before leaving. For a game, arrive with enough time to find your seat before tipoff.</p>
+        <p><a href={basketballSources(basketball.refs)[0].href}>Official visitor information →</a></p>
+      </section>
+    </PilotStory>;
+  }
+  const football = Object.entries(footballPilots).find(([school, pilot]) =>
+    hasBasketballCoverage(school) && pilot.experience.id === slug);
+  if (football) {
+    const [schoolSlug, { experience }] = football;
+    return <PilotStory {...experience} label="Football"
+      school={{ ...basketballSchools[schoolSlug], href: `/schools/${schoolSlug}#football` }}
+      sources={[{ label: "Official game-day information", href: experience.official }]}>
+      <BucketListButton item={{ href: `/experiences/${slug}`, title: experience.title, category: "Experiences" }} />
+      <SurpriseExperience slugs={surpriseSlugs} current={slug} sport={sport} />
+      <section className="space-y-2 pt-5" aria-labelledby="if-you-go">
+        <h2 id="if-you-go">If you go</h2>
+        <p>{experience.venue}. Check the athletics game-day schedule for hours and access before heading out.</p>
+        <a className="underline" href={experience.official}>Official visitor information →</a>
+      </section>
+    </PilotStory>;
+  }
   const supabase = getSupabase();
   const { data: experience } = await supabase
     .from("experiences")
@@ -32,9 +74,6 @@ export default async function ExperiencePage({
 
   if (!experience) notFound();
 
-  const surpriseSlugs = from === "surprise"
-    ? [...new Set((await getExperiences()).filter((story) => story.schoolSlug && story.school).map(({ slug }) => slug))]
-    : [];
   const school = experience.schools;
   const theme = getSchoolCardTheme(school?.SchoolSlug ?? "", {
     PrimaryColor: school?.PrimaryColor,
@@ -112,7 +151,7 @@ export default async function ExperiencePage({
           <a href="#visit">Plan your visit</a>
           <BucketListButton item={{ href: `/experiences/${slug}`, title: experience.experience_name, category: "Experiences", watchable: canWatchFromAfar(slug) }} />
           <Link href="/bucket-list">My bucket list</Link>
-          {surpriseSlugs.length > 0 && <SurpriseExperience slugs={surpriseSlugs} current={slug} />}
+          {surpriseSlugs.length > 0 && <SurpriseExperience slugs={surpriseSlugs} current={slug} sport={sport} />}
         </nav>
 
         <section className={styles.quickFacts} aria-label="Experience essentials">

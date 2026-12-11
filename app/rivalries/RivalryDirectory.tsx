@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { sportChoices } from "@/lib/basketball/sports";
 import { useState } from "react";
 import styles from "./page.module.css";
 import RivalrySchoolPanels from "@/components/rivalries/RivalrySchoolPanels";
@@ -14,7 +15,7 @@ export type DirectoryEntry = {
   nameNote?: string;
   featured: boolean;
 };
-type DirectoryProps = { entries: DirectoryEntry[] };
+type DirectoryProps = { entries: DirectoryEntry[]; basketball?: boolean };
 const normalize = (value: string) => value.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
 const matches = (search: string, entry: DirectoryEntry) => {
   // Treat ordinary matchup joiners as separators, not required school/rivalry keywords.
@@ -26,12 +27,20 @@ const matches = (search: string, entry: DirectoryEntry) => {
   ].filter(Boolean).join(" "));
   return words.every((word) => haystack.includes(word));
 };
-export default function RivalryDirectory({ entries }: DirectoryProps) {
+export default function RivalryDirectory({ entries, basketball = false }: DirectoryProps) {
   const [search, setSearch] = useState("");
   const [sport, setSport] = useState("all");
-  const featured = entries.filter((item) => item.featured);
+  const sportMatches = (entry: DirectoryEntry) => {
+    const label = entry.sport.toLowerCase();
+    if (sport === "all") return true;
+    if (sport === "football") return label.includes("football");
+    if (sport === "other") return !label.includes("football");
+    if (!label.includes("basketball")) return false;
+    return sport === "men" ? /\bmen[’']s/.test(label) : /\bwomen[’']s/.test(label);
+  };
+  const featured = entries.filter((item) => item.featured && (!basketball || sportMatches(item)));
   const results = entries.filter((entry) =>
-    (sport === "all" || (sport === "football" ? entry.sport.toLowerCase().includes("football") : !entry.sport.toLowerCase().includes("football")))
+    sportMatches(entry)
     && matches(search, entry)
   ).sort((a,b) => a.schools.map(x=>x.shortName).join(" ").localeCompare(b.schools.map(x=>x.shortName).join(" ")));
 
@@ -52,6 +61,7 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
               <RivalrySchoolPanels schools={entry.schools.map((school) => ({ ...school, name: school.shortName }))} />
               <div className={styles.featuredBody}>
                 <h3>{entry.title}</h3>
+                {basketball && <span className={styles.sportLine}>{entry.sport}</span>}
                 <span className={styles.featuredLink}>Discover the story <span aria-hidden="true">→</span></span>
               </div>
             </Link>
@@ -71,10 +81,12 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
           <label className={styles.searchLabel} htmlFor="rivalry-search">Search the rivalry directory</label>
           <input className={styles.searchInput} id="rivalry-search" type="search" value={search} onChange={(event)=>setSearch(event.target.value)}
             placeholder="Try Red River Shootout, Civil War, Milk Can, Bulldogs, BYU…" autoComplete="off" />
-          <label className={styles.sportLabel} htmlFor="rivalry-sport">Sport</label>
+          {basketball ? <div className={styles.sportFilters} aria-label="Filter by sport">
+            {sportChoices.map(([value, label]) => <button type="button" key={value} aria-pressed={sport === value} className={`min-h-11 rounded-full border px-3 text-sm ${sport === value ? "bg-[#234448] text-white" : ""}`} onClick={() => setSport(value)}>{label}</button>)}
+          </div> : <><label className={styles.sportLabel} htmlFor="rivalry-sport">Sport</label>
           <select className={styles.sportSelect} id="rivalry-sport" value={sport} onChange={(event)=>setSport(event.target.value)}>
             <option value="all">All sports</option><option value="football">Football</option><option value="other">Other sports</option>
-          </select>
+          </select></>}
         </div>
         <p className={styles.resultCount} role="status" aria-live="polite">{results.length} {results.length === 1 ? "story" : "stories"} found</p>
         <div className={styles.directoryScroller}>
@@ -88,7 +100,7 @@ export default function RivalryDirectory({ entries }: DirectoryProps) {
                     <span>{entry.schools.map(s=>s.shortName).join(" – ")}</span>
                   </div></td>
                   <td><strong>{entry.title}</strong>{entry.nameNote && <span className={styles.directoryAlias}> · {entry.nameNote}</span>}
-                    {!entry.sport.toLowerCase().startsWith("football") && <span className={styles.sportTag}> {entry.sport}</span>}</td>
+                    {(basketball || !entry.sport.toLowerCase().startsWith("football")) && <span className={basketball ? styles.sportLine : styles.sportTag}> {entry.sport}</span>}</td>
                   <td><Link href={`/rivalries/${entry.id}`}>Read story <span aria-hidden="true">→</span><span className={styles.srOnly}>: {entry.title}</span></Link></td>
                 </tr>
               ))}

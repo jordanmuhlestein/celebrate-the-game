@@ -1,3 +1,4 @@
+import { basketballPreviewEnabled, hasBasketballCoverage } from "@/lib/basketball/pilot";
 import Link from "next/link";
 import { getSupabase } from "@/lib/supabase";
 import DirectoryIntro from "@/components/DirectoryIntro";
@@ -6,7 +7,7 @@ import SchoolsDirectory from "./SchoolsDirectory";
 
 export const dynamic = "force-dynamic";
 
-export default async function SchoolsPage() {
+export default async function SchoolsPage({ searchParams }: { searchParams: Promise<{ sport?: string }> }) {
   const supabase = getSupabase();
   const { data: schools, error } = await supabase
     .from("schools")
@@ -38,7 +39,8 @@ export default async function SchoolsPage() {
     return <main className={pageStyles.error} role="alert">Unable to load the schools directory. Please try again soon.</main>;
   }
 
-  const schoolList = schools ?? [];
+  const basketball = basketballPreviewEnabled() && (await searchParams).sport === "basketball";
+  const schoolList = (schools ?? []).filter((school) => !basketball || hasBasketballCoverage(school.SchoolSlug));
   const conferenceNames = new Set(
     schoolList.flatMap((school) => {
       // Supabase may return a many-to-one relation as an object, not an array.
@@ -53,8 +55,8 @@ export default async function SchoolsPage() {
       <div className={pageStyles.shell}>
         <DirectoryIntro
           edition="School directory"
-          titleLead="Explore the"
-          titleAccent="schools."
+          titleLead={basketball ? "Explore" : "Explore the"}
+          titleAccent={basketball ? "basketball schools." : "schools."}
           description="Every campus has traditions worth discovering. Start with your own team, then get to know the one across the field."
           primaryCount={schoolList.length}
           primaryLabel="Schools to discover"
@@ -63,6 +65,7 @@ export default async function SchoolsPage() {
           alternateHref="/conferences"
           alternateLabel="Browse by conference"
         />
+        {basketball && <p><Link href="/schools">See all schools →</Link></p>}
         <SchoolsDirectory schools={schoolList} />
         <p className={pageStyles.feedback}>
           Know a story or detail we should improve?{" "}

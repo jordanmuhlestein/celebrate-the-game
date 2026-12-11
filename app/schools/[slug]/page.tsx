@@ -1,3 +1,8 @@
+import { returningBasketballExperiences } from "@/lib/basketball/lineup";
+import { footballPilots } from "@/lib/basketball/football";
+import athleticsColors from "@/lib/verifiedAthleticColorPalettes.json";
+import BasketballSections from "@/components/basketball/BasketballSections";
+import { basketballLabels, hasBasketballCoverage, pilotExperiences } from "@/lib/basketball/pilot";
 import CampusPlaces from "@/components/around-campus/CampusPlaces";
 import { campusPlaces } from "@/lib/around-campus";
 import Link from "next/link";
@@ -22,6 +27,17 @@ export default async function SchoolPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const basketball = hasBasketballCoverage(slug);
+  const basketballExperiences = basketball ? pilotExperiences.filter((entry) => entry.school === slug).map((entry) => ({
+    experience_id: entry.id, experience_slug: entry.id, experience_name: entry.title,
+    experience_type: basketballLabels(entry.sports), short_description: entry.deck,
+  })) : [];
+  const football = basketball ? footballPilots[slug]?.experience : undefined;
+  const footballExperience = football ? [{
+    experience_id: football.id, experience_slug: football.id, experience_name: football.title,
+    experience_type: "Football", short_description: football.deck,
+  }] : [];
+  const pilotSlugs = new Set([...basketballExperiences, ...footballExperience].map(({ experience_slug }) => experience_slug));
   const supabase = getSupabase();
   const { data: school } = await supabase
     .from("schools")
@@ -59,7 +75,9 @@ export default async function SchoolPage({
     SecondaryColor: school.SecondaryColor,
     SchoolColors: school.SchoolColors,
   });
-  const profilePalette = colorPresentation.profile;
+  const profilePalette = basketball && slug === "duke" ? {
+    ...colorPresentation.profile, first: athleticsColors.duke.primary[0], second: athleticsColors.duke.primary[1], additionalColors: undefined,
+  } : colorPresentation.profile;
   const firstColor = profilePalette.first.hex;
   const secondColor = profilePalette.second.hex;
   // Only source-reviewed registry stories appear on public school profiles.
@@ -207,7 +225,13 @@ export default async function SchoolPage({
         </div>
       </header>
 
+      {basketball && <nav className={styles.visitLinks} aria-label="Sports at this school">
+        <a href="#football">Football ↓</a>
+        <a href="#basketball-men">Men’s Basketball ↓</a>
+        <a href="#basketball-women">Women’s Basketball ↓</a>
+      </nav>}
       <div className={styles.mainSections}>
+        {basketball && <BasketballSections slug={slug} experiences={experiences ?? []} />}
         <SchoolColorsSection schoolSlug={slug} palette={profilePalette} storyTeaser={colorStory ? { ...colorStory.profileTeaser, headline: colorStory.title } : undefined} />
         <section aria-labelledby="plan-your-visit" className={styles.visit}>
           <h2 id="plan-your-visit">Explore campus and beyond</h2>
@@ -220,7 +244,10 @@ export default async function SchoolPage({
             <h3 id="school-experiences-heading" className={styles.visitHeading}>Traditions on Campus</h3>
             <SchoolExperienceDiscovery
               schoolName={school.SchoolName}
-              experiences={experiences ?? []}
+              experiences={[...footballExperience, ...basketballExperiences, ...(experiences ?? []).filter((experience) => !pilotSlugs.has(experience.experience_slug)).map((experience) => {
+                const tags = basketball ? returningBasketballExperiences[experience.experience_slug] : undefined;
+                return tags?.school === slug ? { ...experience, experience_type: basketballLabels(tags.sports) } : experience;
+              })]}
               photoCoverById={photoCovers}
             />
           </section>
