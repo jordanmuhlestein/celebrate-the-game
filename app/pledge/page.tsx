@@ -16,7 +16,8 @@ async function schoolOptions(): Promise<SchoolOption[]> {
     return pledgeSchoolCatalog.map(s => ({ slug: s.slug, name: s.name }));
   }
   try {
-    const { supabase } = await import("@/lib/supabase");
+    const { getSupabase } = await import("@/lib/supabase");
+    const supabase = getSupabase();
     const { data, error } = await supabase.from("schools").select("SchoolSlug,SchoolName").order("SchoolName");
     if (error) throw error;
     return (data ?? []).filter(s => Boolean(s.SchoolSlug)).map(s => ({ slug: s.SchoolSlug!, name: s.SchoolName ?? s.SchoolSlug! }));
