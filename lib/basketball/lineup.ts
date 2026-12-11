@@ -44,7 +44,10 @@ const commonwealth = { id: "commonwealth-cup", name: "Commonwealth Clash", teams
 const barnBurner = { id: "old-oaken-bucket", name: "Barn Burner Trophy", teams: ["women"], schools: ["indiana", "purdue"] } as const;
 const illinoisNorthwestern = { id: "land-of-lincoln", name: "Illinois–Northwestern rivalry", teams: ["men", "women"], schools: ["illinois", "northwestern"] } as const;
 const michiganMichiganState = { id: "paul-bunyan", name: "Michigan–Michigan State rivalry", teams: ["men", "women"], schools: ["michigan", "michigan-state"] } as const;
+const borderBattle = { id: "paul-bunyans-axe", name: "Border Battle", teams: ["men", "women"], schools: ["minnesota", "wisconsin"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
+  minnesota: borderBattle,
+  wisconsin: borderBattle,
   michigan: michiganMichiganState,
   "michigan-state": michiganMichiganState,
   illinois: illinoisNorthwestern,
@@ -81,6 +84,10 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  iowa: { feature: "iowa-hawkeye-wave", experience: "iowa-swarm", rivalry: "cy-hawk", title: "Cy-Hawk rivalry" },
+  minnesota: { feature: "minnesota-minnesota-rouser", rivalry: "paul-bunyans-axe", title: "Paul Bunyan’s Axe" },
+  nebraska: { feature: "nebraska-tunnel-walk", experience: "nebraska-sea-of-red", rivalry: "heroes-game", title: "Heroes Game" },
+  wisconsin: { feature: "wisconsin-jump-around", experience: "wisconsin-fifth-quarter", rivalry: "paul-bunyans-axe", title: "Paul Bunyan’s Axe" },
   michigan: { feature: "michigan-stadium", experience: "michigan-tunnel-entrance", rivalry: "paul-bunyan", title: "Paul Bunyan Trophy" },
   "michigan-state": { feature: "michigan-state-go-green-go-white", rivalry: "paul-bunyan", title: "Paul Bunyan Trophy" },
   illinois: { feature: "illinois-block-i", experience: "illinois-three-in-one", rivalry: "land-of-lincoln", title: "Land of Lincoln Trophy" },

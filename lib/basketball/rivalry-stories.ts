@@ -4,6 +4,32 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "paul-bunyans-axe": {
+    men: {
+      schoolSlugs: ["minnesota", "wisconsin"],
+      body: [
+        "Minnesota and Wisconsin count men’s basketball in their all-sports Border Battle, which dates to the 2004–05 school year. The basketball games give fans two winter landmarks to look for. You can see Minnesota on the raised court at Williams Arena, then follow the same matchup to the Kohl Center and see where the Wisconsin students found their seats.",
+        "If you’ve only made one of those trips, ask a fan of the other team what they would point out on the way in. They may lead you straight to a view they like or tell you something about the name on the building. When you return the invitation, give the visitor enough time to see your arena from a place they can describe after the game.",
+      ],
+      sources: [
+        { label: "Wisconsin Athletics · All-sports Border Battle", href: "https://uwbadgers.com/sports/2023/2/8/border-battle" },
+        { label: "Minnesota Athletics · Williams Arena history", href: "https://gophersports.com/news/2006/6/27/williams_arena" },
+        { label: "Wisconsin Athletics · Kohl Center", href: "https://uwbadgers.com/sports/2015/08/21/GEN_2014010135" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["minnesota", "wisconsin"],
+      body: [
+        "Women’s basketball is part of the Minnesota–Wisconsin Border Battle, too. Minnesota’s 2026–27 opponent announcement placed Wisconsin among the teams coming to Williams Arena. A Gophers fan who has been making that walk for years can give a first-time visitor a place to meet before showing them what a raised court looks like with a game about to begin.",
+        "The women also give families a reason to visit Madison when the matchup is on Wisconsin’s home schedule. Trade stories about the seats you first knew or the friend who brought you along. If a child is seeing the rivalry for the first time, give them a chance to pick the most interesting view, then ask what they noticed about the team wearing the other colors.",
+      ],
+      sources: [
+        { label: "Wisconsin Athletics · Women’s basketball in the Border Battle", href: "https://uwbadgers.com/sports/2023/2/8/border-battle" },
+        { label: "Minnesota Athletics · 2026–27 women’s home opponents", href: "https://gophersports.com/news/2026/6/8/womens-basketball-big-ten-announces-minnesotas-conference-home-and-away-opponents" },
+        { label: "Wisconsin Athletics · Women’s home at the Kohl Center", href: "https://uwbadgers.com/sports/2015/08/21/GEN_2014010135" },
+      ],
+    },
+  },
   "paul-bunyan": {
     men: {
       schoolSlugs: ["michigan", "michigan-state"],
