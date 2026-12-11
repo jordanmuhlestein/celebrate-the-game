@@ -70,6 +70,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "oregon-state": { feature: "oregon-state-chainsaw-at-reser", experience: "oregon-state-miley-singalong", rivalry: "oregon-state-rivalry", title: "Oregon–Oregon State rivalry" },
+  "washington-state": { feature: "washington-state-gameday-pullman", experience: "washington-state-ol-crimson", rivalry: "apple-cup", title: "Apple Cup" },
   "utah-state": { feature: "utah-state-scotsman", rivalry: "battle-of-the-brothers", title: "The Battle of the Brothers" },
   "san-diego-state": { feature: "san-diego-state-marching-aztecs" },
   "brigham-young": { feature: "lavell-edwards-stadium", experience: "cougar-walk", rivalry: "holy-war", title: "BYU–Utah rivalry" },
