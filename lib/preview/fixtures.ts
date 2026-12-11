@@ -1,3 +1,4 @@
+import pac12ReturningExperiences from "./pac-12-returning-experiences.json";
 import accGroupTwoExperiences from "./acc-group-two-experiences.json";
 import accGroupOneFootball from "./acc-group-one-football.json";
 import returningExperiences from "./pilot-returning-experiences.json";
@@ -278,7 +279,7 @@ const additionalSchoolFixtures = Object.entries(additionalSchoolNames)
     school_aliases: [],
   }));
 
-const existingPilotExperiences = [...returningExperiences, ...accGroupOneFootball, ...accGroupTwoExperiences]
+const existingPilotExperiences = [...returningExperiences, ...accGroupOneFootball, ...accGroupTwoExperiences, ...pac12ReturningExperiences]
   .filter((story) => !byuExperiences.some((experience) => experience.experience_slug === story.slug))
   .map((story, index) => {
     const school = [...schools, ...additionalSchoolFixtures].find((entry) => entry.SchoolSlug === story.school);

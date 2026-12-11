@@ -35,13 +35,14 @@ export const accGroupTwoLineup = {
   "wake-forest": { label: "Wake Forest", name: "Wake Forest University" },
 };
 
-type TeamRivalry = { id: string; name: string; teams: readonly BasketballTeam[]; schools?: readonly string[] };
+type TeamRivalry = { id: string; name: string; teams: readonly BasketballTeam[]; schools?: readonly string[]; standalone?: boolean };
 const holyWar = { id: "holy-war", name: "BYU–Utah rivalry", teams: ["men", "women"] } as const;
 const sunflower = { id: "sunflower-showdown", name: "Sunflower Showdown", teams: ["men", "women"] } as const;
 const huskiesLadyVols = { id: "tennessee-uconn-womens-basketball", name: "Tennessee–UConn rivalry", teams: ["women"] } as const;
 const bay = { id: "big-game", name: "Cal–Stanford rivalry", teams: ["men", "women"], schools: ["cal", "stanford"] } as const;
 const commonwealth = { id: "commonwealth-cup", name: "Commonwealth Clash", teams: ["men", "women"], schools: ["virginia", "virginia-tech"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
+  "san-diego-state": { id: "byu-sdsu-basketball", name: "BYU–San Diego State rivalry", teams: ["men"], standalone: true },
   cal: bay,
   stanford: bay,
   virginia: commonwealth,
@@ -57,6 +58,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "san-diego-state-the-show": { school: "san-diego-state", sports: ["men"] },
   "pittsburgh-oakland-zoo": { school: "pittsburgh", sports: ["men"] },
   roc: { school: "brigham-young", sports: ["men", "women"] },
   "marriott-center": { school: "brigham-young", sports: ["men", "women"] },
@@ -67,7 +69,9 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
   "kansas-state-bramlage-coliseum": { school: "kansas-state", sports: ["men", "women"] },
 };
 
-export const returningFootball: Record<string, { feature: string; experience?: string; rivalry: string; title: string }> = {
+export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "utah-state": { feature: "utah-state-scotsman", rivalry: "battle-of-the-brothers", title: "The Battle of the Brothers" },
+  "san-diego-state": { feature: "san-diego-state-marching-aztecs" },
   "brigham-young": { feature: "lavell-edwards-stadium", experience: "cougar-walk", rivalry: "holy-war", title: "BYU–Utah rivalry" },
   utah: { feature: "muss", experience: "ute-walk", rivalry: "holy-war", title: "BYU–Utah rivalry" },
   uconn: { feature: "uconn-husky-walk", experience: "uconn-jonathan-husky", rivalry: "uconn-umass", title: "UConn–UMass rivalry" },

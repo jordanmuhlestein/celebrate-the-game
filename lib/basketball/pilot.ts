@@ -2,6 +2,7 @@ import athleticsColors from "@/lib/verifiedAthleticColorPalettes.json";
 import initial from "./stories.json";
 import expanded from "./expanded-stories.json";
 import accGroupOne from "./acc-group-one-stories.json";
+import pac12Next from "./pac-12-next-stories.json";
 import pac12Opening from "./pac-12-opening-stories.json";
 import accGroupTwo from "./acc-group-two-stories.json";
 import { accGroupOneLineup, accGroupTwoLineup, basketballLineup } from "./lineup";
@@ -13,17 +14,22 @@ export const basketballFixtureEnabled = () =>
 const accGroupOneEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_ACC_GROUP_ONE === "1";
 const accGroupTwoEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_ACC_GROUP_TWO === "1";
 const gonzagaEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_GONZAGA === "1";
+const pac12NextEnabled = basketballFixtureEnabled() || process.env.CTG_BASKETBALL_PAC12_NEXT === "1";
 const activeLineup = {
   ...basketballLineup,
+  ...(pac12NextEnabled ? {
+    "utah-state": { label: "Utah State", name: "Utah State University" },
+    "san-diego-state": { label: "San Diego State", name: "San Diego State University" },
+  } : {}),
   ...(accGroupOneEnabled ? accGroupOneLineup : {}),
   ...(accGroupTwoEnabled ? accGroupTwoLineup : {}),
   ...(gonzagaEnabled ? { gonzaga: { label: "Gonzaga", name: "Gonzaga University" } } : {}),
 };
 
 const data = {
-  sources: { ...initial.sources, ...expanded.sources, ...accGroupOne.sources, ...accGroupTwo.sources, ...pac12Opening.sources },
-  articles: { ...initial.articles, ...expanded.articles, ...(accGroupOneEnabled ? accGroupOne.articles : {}), ...(accGroupTwoEnabled ? accGroupTwo.articles : {}), ...(gonzagaEnabled ? pac12Opening.articles : {}) },
-  experiences: [...initial.experiences, ...expanded.experiences, ...(accGroupOneEnabled ? accGroupOne.experiences : []), ...(accGroupTwoEnabled ? accGroupTwo.experiences : []), ...(gonzagaEnabled ? pac12Opening.experiences : [])],
+  sources: { ...initial.sources, ...expanded.sources, ...accGroupOne.sources, ...accGroupTwo.sources, ...pac12Opening.sources, ...pac12Next.sources },
+  articles: { ...initial.articles, ...expanded.articles, ...(accGroupOneEnabled ? accGroupOne.articles : {}), ...(accGroupTwoEnabled ? accGroupTwo.articles : {}), ...(gonzagaEnabled ? pac12Opening.articles : {}), ...(pac12NextEnabled ? pac12Next.articles : {}) },
+  experiences: [...initial.experiences, ...expanded.experiences, ...(accGroupOneEnabled ? accGroupOne.experiences : []), ...(accGroupTwoEnabled ? accGroupTwo.experiences : []), ...(gonzagaEnabled ? pac12Opening.experiences : []), ...(pac12NextEnabled ? pac12Next.experiences : [])],
 };
 
 export const basketballPreviewEnabled = () =>

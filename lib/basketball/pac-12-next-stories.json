@@ -1,0 +1,162 @@
+{
+  "sources": {
+    "pac12-2-1": [
+      "Utah State Athletics, Spectrum seating announcement",
+      "https://utahstateaggies.com/news/2026/4/13/general-utah-state-athletics-announces-seating-changes-at-spectrum.aspx"
+    ],
+    "pac12-2-2": [
+      "Dee Glen Smith Spectrum",
+      "https://utahstateaggies.com/facilities/dee-glen-smith-spectrum/2"
+    ],
+    "pac12-2-3": [
+      "Utah State Athletics, in-state December schedule",
+      "https://utahstateaggies.com/news/2026/12/7/womens-basketball-womens-basketball-continues-nonconference-action-at-utah-valley.aspx"
+    ],
+    "pac12-2-4": [
+      "San Diego State Athletics, The Show and student traditions",
+      "https://goaztecs.com/12-for-12-student-spirit"
+    ],
+    "pac12-2-5": [
+      "San Diego State Athletics, women’s basketball promotions and Field Trip Games",
+      "https://goaztecs.com/promotions"
+    ]
+  },
+  "articles": {
+    "utah-state-men": {
+      "title": "Find the HURD at the Spectrum",
+      "refs": [
+        "pac12-2-1",
+        "pac12-2-2"
+      ],
+      "body": [
+        "If somebody brings you to a Utah State men’s basketball game for the first time, ask where the students are. The HURD has a place in the Dee Glen Smith Spectrum, but the best way to find it is to look up from the path to your seats and listen. A person who knows the room will probably be able to point you in the right direction well before the Aggies take the floor.",
+        "The place the students gather can change. Before the 2026–27 season, Utah State announced a change to the student seating layout that it worked through with HURD leadership. That detail matters to a family buying tickets, and it also tells you something about the place the students have in the room. They are a group of regulars who can give a first-time visitor a place to look when a cheer starts. Sitting somewhere else still gives you a view of how the sound travels and who stands up next.",
+        "Once the men get going, try keeping your eyes on somebody away from the ball for one possession. You might see an Aggie give a teammate enough room to get open before the people around you are ready to stand. Ask the first-time fan beside you what they were following. A young visitor who cannot explain the whole play may still know exactly when the students first reacted. Put the two accounts together and see what you can watch for again.",
+        "The same building is a home for the women. A trip for the men gives your group the route to the Spectrum and a chance to decide where you like to meet. When you return, give the newest person in your party the opportunity to decide what to watch first. Their friends may know one team well and have another to get to know. A basketball season gives you plenty of evenings to learn the building through more than one crowd."
+      ],
+      "school": "utah-state",
+      "sports": [
+        "men"
+      ],
+      "deck": "Find the student section that helps shape the Spectrum crowd."
+    },
+    "utah-state-women": {
+      "title": "An in-state visitor at the Spectrum",
+      "refs": [
+        "pac12-2-3",
+        "pac12-2-2"
+      ],
+      "body": [
+        "The Utah State women’s basketball schedule can give a family more than one place in the state to get to know a team. In December 2026, Utah State described a visit to Utah Valley followed by a home game against Weber State at the Dee Glen Smith Spectrum. If somebody in your family knows the route to Logan but has never come for the women, a game against an opponent a few relatives already follow can be a good place to start.",
+        "Find a time to meet outside the building before everybody heads to the door. One person might tell you how they first learned the way to the Spectrum. A visiting fan can answer by describing what they are used to seeing at their own home court. Give a child enough time to hear both answers. It helps explain how the same game puts people who know different buildings and stories in the same set of seats for an afternoon.",
+        "After the Aggies start playing, find an action you can watch for more than once. A younger fan may be able to see a player turn to get back on defense before they can tell you every kind of shot the team is trying to create. Ask somebody else to watch a different player during the same possession. Compare what the two of you saw at the next break and decide what to look for when the teams come back onto the floor.",
+        "The Spectrum is also home to the men, which is one reason somebody in the group may know the walk already. If you are coming to see the women with that person, ask them to point out what is familiar, then let somebody newer describe what they noticed that day. At the next game, the youngest fan may be the person with a seat or a play they want to tell somebody about. That is a good reason to ask them which date to try next."
+      ],
+      "school": "utah-state",
+      "sports": [
+        "women"
+      ],
+      "deck": "An in-state visitor gives families another reason to see the Aggies in Logan."
+    },
+    "san-diego-state-men": {
+      "title": "Hear The Show before tipoff",
+      "refs": [
+        "pac12-2-4"
+      ],
+      "body": [
+        "Give yourself time to hear a San Diego State men’s basketball crowd before the game begins. The school calls its student section The Show. In its guide to student spirit, San Diego State describes students coming together for the familiar “I Believe That We Will Win” chant at Viejas Arena. A person who has never been can look for the part of the crowd that recognizes the moment first. The first few words may make it clear where to turn your head.",
+        "A chant gives somebody who is new to the building a short lesson in how the room works. The people making the sound are easy to see even if you have not figured out where everybody else gets their seats. A younger fan may pick up the rhythm before they know the words. Let them listen and see who else in the stands has decided to join in. Ask a person who has attended over several seasons what they remember about learning it.",
+        "Once the teams take the floor, see whether your group can notice the same section when its attention moves to the game. One person can watch what an Aztec does when the ball is passed away from him. Another can listen for the first response when a defender forces a tough shot. Compare observations when play stops. Somebody who follows the crowd may have a very good account of what happened even if they did not see where the ball went on the first pass.",
+        "If you can return for a women’s game, use the same walk to the arena. The building will feel familiar, and you will know how to give a new person enough time to take in warmups. When the players come out, let the person who learned where The Show sits give the next visitor a place to start looking. A chant is a good thing to remember from a first outing. The people playing and cheering on another night can add something new to that memory."
+      ],
+      "school": "san-diego-state",
+      "sports": [
+        "men"
+      ],
+      "deck": "Listen for the Aztecs’ student section at Viejas Arena."
+    },
+    "san-diego-state-women": {
+      "title": "A field trip that ends at Viejas",
+      "refs": [
+        "pac12-2-5",
+        "pac12-2-4"
+      ],
+      "body": [
+        "A child’s first trip to San Diego State women’s basketball may start as a school outing. The athletics department has listed Field Trip Games for the women, including a December 2024 date with free admission for children in kindergarten through eighth grade. That invitation belonged to a particular game. A group planning another visit should look up the current listing to see which dates exist and what the school is asking organizers to do.",
+        "When the students get to Viejas Arena, let a first-time fan find something to watch before the game going on in front of them has their full attention. They may want to see where the bench is or watch other groups find their seats. If someone in the party has been to an Aztecs game before, let the newcomer ask how they figured out the first player they wanted to follow. A visitor can make sense of the room one little detail at a time.",
+        "Once the game starts, try following a player who is moving to help a teammate without having the ball. There will usually be a chance to look for the same player again when the teams come back the other way. At the next pause, ask one person to describe what happened near the bench and another to explain where the next pass went. A field trip can give everyone one thing to tell a friend after the game, even if they all chose to watch something different.",
+        "A family can come on another date and let somebody who has been before show them the walk into Viejas. They can pick a seat where everyone can follow the action and give a child a chance to choose what the adults should look at first. A designated field trip can introduce somebody to the Aztecs. A second game gives the younger fan a chance to see what they remember on their own and what they are ready to show to the next person who comes with them."
+      ],
+      "school": "san-diego-state",
+      "sports": [
+        "women"
+      ],
+      "deck": "A women’s basketball outing welcomes young fans to Viejas."
+    }
+  },
+  "experiences": [
+    {
+      "title": "Spend a basketball evening at the Spectrum",
+      "refs": [
+        "pac12-2-2",
+        "pac12-2-1"
+      ],
+      "body": [
+        "On your first trip for Utah State basketball, pick a spot to meet everybody outside the Spectrum. Give a person who has never been on campus a little time to look at the building and see which way other groups are going. You may have arrived from football or with a friend who usually comes for another sport. This is a chance to learn the walk that takes you to the Aggies’ basketball court.",
+        "Before choosing seats, check the event information. Utah State announced a change to its student seating layout ahead of the 2026–27 basketball season. Some people in your group may want to follow what the HURD starts, while others will want an easy view of the court. Ask which part of the game everybody hopes to get to know. The person who chooses to sit near the students may have something to tell the others the next time they all come together.",
+        "Give a first-time spectator a player to watch for one possession. Choose someone who will have to move even after passing the ball. If the child beside you sees how that movement makes room for another Aggie, let them explain it at the next timeout. A person who watched a different part of the floor can offer another version of the play. Comparing those accounts is a good way for a group to get to know a game without needing every person to watch the same thing.",
+        "The Spectrum is home to both Utah State basketball teams, so you can use the same meeting point for two visits. Give the newest person in the group an opportunity to decide which team to see second. When you get to the building again, let them show a friend where they found the court last time. A person who knew one shortcut can help the rest of the group get to the other game with enough time to find a player to follow before the ball goes up."
+      ],
+      "school": "utah-state",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "utah-state-basketball-spectrum",
+      "venue": "Dee Glen Smith Spectrum, Logan",
+      "deck": "Plan a basketball outing at Dee Glen Smith Spectrum.",
+      "visit": "Check the specific game, entrance guidance and seating information. Team ticket policies and student sections can differ."
+    },
+    {
+      "title": "See the Aggies women host an in-state team",
+      "refs": [
+        "pac12-2-3",
+        "pac12-2-2"
+      ],
+      "body": [
+        "Scan the Utah State women’s schedule and see if an in-state opponent gives your group a date to meet in Logan. Utah State’s December 2026 notes placed a home game against Weber State in a stretch of games with teams from around the state. You can make the same kind of plan in another season by looking up the actual home schedule. Pick a date that lets a friend or relative who follows the visitors get to the Spectrum and watch with you.",
+        "Get together outside before the game if your group includes people who do not usually make the same campus trips. Ask the visiting fan what building they know best, and give the Aggies fan time to tell them what they remember about learning the way into the Spectrum. Let a younger person lead the final part of the walk if they already know where to go. The first visit can begin with a detail they will want to point out to somebody else if they come back.",
+        "When you take your seats, notice which fans seem to know where the visitors are settling. Give your group a couple of possessions to watch before asking everybody what stood out. The first answer may be about a player who moved away from the ball and gave a teammate a chance to shoot. Somebody who was looking at the crowd may describe exactly when a group rose in response. Two different people can have two useful things to say about the same trip up the floor.",
+        "On your way out, ask the person who supports the visitors what you would need to know to make the trip the other way. You do not have to wait for the same opponent to see the Aggies women again. Another home game can give the younger fan a chance to use the route they just learned and see one of the players whose name they now recognize."
+      ],
+      "school": "utah-state",
+      "sports": [
+        "women"
+      ],
+      "id": "utah-state-womens-in-state-basketball",
+      "venue": "Dee Glen Smith Spectrum, Logan",
+      "deck": "Plan a basketball outing at Dee Glen Smith Spectrum.",
+      "visit": "Confirm that the in-state game is in Logan and verify the date, tipoff time and admission before making plans."
+    },
+    {
+      "title": "Look for a women’s Field Trip Game at Viejas",
+      "refs": [
+        "pac12-2-5"
+      ],
+      "body": [
+        "Check the San Diego State women’s basketball promotions when choosing a first game for a younger visitor. The school has listed Field Trip Games, including a December 2024 date with an admission offer for children in kindergarten through eighth grade. A new season may have its own dates and eligibility. Start with whatever athletics is inviting people to do now and use that information to plan the visit, particularly if you are bringing a larger group.",
+        "A child entering Viejas can begin with a view they are able to explain to a friend. Give them enough time to look for the court and find the people who will be playing for San Diego State. They may want to know where the bench is or how the players decided which side to warm up on. You can help them get their bearings while the building still has room for everybody to figure out where to sit.",
+        "When the game begins, ask the group which player they want to know more about and see if they can track that person after she passes the ball. Somebody may spot a teammate making enough room for the next player to move. Someone else might hear the crowd’s reaction before they see what happened. Let everyone take a turn telling the story of one possession at a break. A younger visitor does not need to follow the entire game to have something worth remembering about the afternoon.",
+        "If the school’s special event is intended for groups you are not part of, pick another women’s home date. A first game at Viejas does not depend on the promotion. Allow enough time for warmups and let somebody choose what to watch for before the opening tip. When you consider doing it again, ask the child whether they want to bring somebody else to see the women. They can start the next outing by showing their guest how to find the entrance and telling them which detail they remember first."
+      ],
+      "school": "san-diego-state",
+      "sports": [
+        "women"
+      ],
+      "id": "san-diego-state-womens-field-trip-game",
+      "venue": "Viejas Arena, San Diego",
+      "deck": "Plan a basketball outing at Viejas Arena.",
+      "visit": "Verify the promotion and event admission in the current season. Consult San Diego State Athletics about group arrangements."
+    }
+  ]
+}
