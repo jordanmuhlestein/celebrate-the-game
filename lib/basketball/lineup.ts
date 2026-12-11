@@ -42,7 +42,10 @@ const huskiesLadyVols = { id: "tennessee-uconn-womens-basketball", name: "Tennes
 const bay = { id: "big-game", name: "Cal–Stanford rivalry", teams: ["men", "women"], schools: ["cal", "stanford"] } as const;
 const commonwealth = { id: "commonwealth-cup", name: "Commonwealth Clash", teams: ["men", "women"], schools: ["virginia", "virginia-tech"] } as const;
 const barnBurner = { id: "old-oaken-bucket", name: "Barn Burner Trophy", teams: ["women"], schools: ["indiana", "purdue"] } as const;
+const illinoisNorthwestern = { id: "land-of-lincoln", name: "Illinois–Northwestern rivalry", teams: ["men", "women"], schools: ["illinois", "northwestern"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry>> = {
+  illinois: illinoisNorthwestern,
+  northwestern: illinoisNorthwestern,
   indiana: barnBurner,
   purdue: barnBurner,
   "san-diego-state": { id: "byu-sdsu-basketball", name: "BYU–San Diego State rivalry", teams: ["men"], standalone: true },
@@ -74,6 +77,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  illinois: { feature: "illinois-block-i", experience: "illinois-three-in-one", rivalry: "land-of-lincoln", title: "Land of Lincoln Trophy" },
+  northwestern: { feature: "northwestern-walk-with-us", rivalry: "land-of-lincoln", title: "Land of Lincoln Trophy" },
   indiana: { feature: "indiana-heps-rock", experience: "indiana-the-walk", rivalry: "old-oaken-bucket", title: "Old Oaken Bucket" },
   purdue: { feature: "purdue-big-bass-drum", experience: "purdue-boilermaker-special", rivalry: "old-oaken-bucket", title: "Old Oaken Bucket" },
   "boise-state": { feature: "boise-state-the-blue", experience: "boise-state-bronco-walk", rivalry: "fresno-boise-milk-can", title: "Milk Can rivalry" },
