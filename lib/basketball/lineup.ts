@@ -13,6 +13,17 @@ export const basketballLineup = {
   "kansas-state": { label: "Kansas State", name: "Kansas State University" },
 };
 
+export const accGroupOneLineup = {
+  "boston-college": { label: "Boston College", name: "Boston College" },
+  "cal": { label: "Cal", name: "University of California, Berkeley" },
+  "clemson": { label: "Clemson", name: "Clemson University" },
+  "florida-state": { label: "Florida State", name: "Florida State University" },
+  "georgia-institute-of-technology": { label: "Georgia Tech", name: "Georgia Institute of Technology" },
+  "louisville": { label: "Louisville", name: "University of Louisville" },
+  "miami": { label: "Miami", name: "University of Miami" },
+  "north-carolina-state": { label: "NC State", name: "North Carolina State University" },
+};
+
 type TeamRivalry = { id: string; name: string; teams: readonly BasketballTeam[] };
 const holyWar = { id: "holy-war", name: "BYU–Utah rivalry", teams: ["men", "women"] } as const;
 const sunflower = { id: "sunflower-showdown", name: "Sunflower Showdown", teams: ["men", "women"] } as const;
@@ -47,4 +58,12 @@ export const returningFootball: Record<string, { feature: string; experience: st
   lsu: { feature: "lsu-tiger-stadium-death-valley", experience: "lsu-victory-hill", rivalry: "golden-boot-arkansas-lsu", title: "Battle for the Golden Boot" },
   kansas: { feature: "kansas-memorial-stadium", experience: "jayhawk-walk", rivalry: "sunflower-showdown", title: "Sunflower Showdown" },
   "kansas-state": { feature: "kansas-state-wabash-cannonball", experience: "kansas-state-wildcat-walk", rivalry: "sunflower-showdown", title: "Sunflower Showdown" },
+  "boston-college": { feature: "boston-college-red-bandanna-game", experience: "boston-college-baldwin-the-eagle", rivalry: "boston-college-notre-dame", title: "Boston College–Notre Dame rivalry" },
+  "cal": { feature: "cal-card-stunts", experience: "cal-oski", rivalry: "big-game", title: "The Big Game" },
+  "clemson": { feature: "clemson-the-hill", experience: "clemson-howards-rock", rivalry: "palmetto-bowl", title: "Palmetto Bowl" },
+  "florida-state": { feature: "florida-state-osceola-and-renegade", experience: "florida-state-sod-cemetery", rivalry: "fsu-miami", title: "Florida State–Miami rivalry" },
+  "georgia-institute-of-technology": { feature: "georgia-tech-ramblin-wreck", experience: "georgia-tech-whistle", rivalry: "clean-old-fashioned-hate", title: "Clean, Old-Fashioned Hate" },
+  "louisville": { feature: "louisville-card-march", experience: "louisville-johnny-unitas-statue", rivalry: "governors-cup-kentucky-louisville", title: "Governor’s Cup" },
+  "miami": { feature: "miami-run-through-the-smoke", experience: "miami-hurricane-walk", rivalry: "fsu-miami", title: "Florida State–Miami rivalry" },
+  "north-carolina-state": { feature: "north-carolina-state-walk-of-champions", experience: "north-carolina-state-mr-and-ms-wuf", rivalry: "unc-nc-state", title: "Carolina–NC State rivalry" },
 };

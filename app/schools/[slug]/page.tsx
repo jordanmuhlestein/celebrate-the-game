@@ -1,4 +1,4 @@
-import { returningBasketballExperiences } from "@/lib/basketball/lineup";
+import { returningBasketballExperiences, returningFootball } from "@/lib/basketball/lineup";
 import { footballPilots } from "@/lib/basketball/football";
 import athleticsColors from "@/lib/verifiedAthleticColorPalettes.json";
 import BasketballSections from "@/components/basketball/BasketballSections";
@@ -226,7 +226,7 @@ export default async function SchoolPage({
       </header>
 
       {basketball && <nav className={styles.visitLinks} aria-label="Sports at this school">
-        <a href="#football">Football ↓</a>
+        {(football || experiences?.some((item) => item.experience_slug === returningFootball[slug]?.feature)) && <a href="#football">Football ↓</a>}
         <a href="#basketball-men">Men’s Basketball ↓</a>
         <a href="#basketball-women">Women’s Basketball ↓</a>
       </nav>}
