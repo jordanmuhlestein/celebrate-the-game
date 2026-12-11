@@ -1,0 +1,420 @@
+{
+  "sources": {
+    "big-ten-west-1": [
+      "Iowa Athletics, Carver-Hawkeye Arena anniversary history",
+      "https://hawkeyesports.com/news/2008/01/12/celebrating-25-years-of-carver-hawkeye-arena-2"
+    ],
+    "big-ten-west-2": [
+      "Iowa Athletics, 25 Years in Carver-Hawkeye Arena",
+      "https://hawkeyesports.com/news/2008/01/14/25-years-in-carver-hawkeye-arena"
+    ],
+    "big-ten-west-3": [
+      "Iowa Athletics, Crossover at Kinnick",
+      "https://hawkeyesports.com/crossover"
+    ],
+    "big-ten-west-4": [
+      "Iowa Athletics, Crossover exhibition announcement",
+      "https://hawkeyesports.com/news/2023/09/15/crossover-at-kinnick-time-tv-adjustment"
+    ],
+    "big-ten-west-5": [
+      "Iowa Athletics, women’s basketball schedule",
+      "https://hawkeyesports.com/sports/wbball/schedule"
+    ],
+    "big-ten-west-6": [
+      "Iowa Athletics, Carver-Hawkeye Arena",
+      "https://hawkeyesports.com/carver-hawkeye-arena"
+    ],
+    "big-ten-west-7": [
+      "Iowa Athletics, women’s basketball game day",
+      "https://hawkeyesports.com/wbbgameday"
+    ],
+    "big-ten-west-8": [
+      "Minnesota Athletics, Williams Arena history",
+      "https://gophersports.com/news/2006/6/27/williams_arena"
+    ],
+    "big-ten-west-9": [
+      "Minnesota Athletics, Williams floor replacement",
+      "https://gophersports.com/news/2009/6/18/williams_floor_heads_out_of_town"
+    ],
+    "big-ten-west-10": [
+      "Minnesota Athletics, raised court and women’s arena history",
+      "https://gophersports.com/documents/download/2011/7/13/_minn_w_baskbl_2007_8_misc_non_event__w-baskbl-guide-0708-part1.pdf#page=17"
+    ],
+    "big-ten-west-11": [
+      "Minnesota Athletics, January 2002 Williams Arena crowd",
+      "https://gophersports.com/news/2002/1/27/golden_gophers_defeat_indiana_in_front_of_record_crowd_at_williams"
+    ],
+    "big-ten-west-12": [
+      "Minnesota Athletics, current Williams Arena home opponents",
+      "https://gophersports.com/news/2026/6/8/womens-basketball-big-ten-announces-minnesotas-conference-home-and-away-opponents"
+    ],
+    "big-ten-west-13": [
+      "Minnesota Athletics, Field Trip Memories with the Gophers",
+      "https://gophersports.com/news/2017/12/11/field_trip_memories_with_the_gophers"
+    ],
+    "big-ten-west-14": [
+      "Nebraska Athletics, Pinnacle Bank Arena",
+      "https://huskers.com/news/2012/01/31/pinnacle-bank-arena"
+    ],
+    "big-ten-west-15": [
+      "Nebraska Athletics, historical Red Zone information",
+      "https://huskers.com/news/2013/11/04/2014-15-red-zone-information-policies"
+    ],
+    "big-ten-west-16": [
+      "Nebraska Athletics, current basketball game day",
+      "https://huskers.com/basketball-game-day"
+    ],
+    "big-ten-west-17": [
+      "Nebraska Athletics, 2026 Play4Kay Pink Game",
+      "https://huskers.com/news/2026/02/06/huskers-shoot-for-top-25-win-over-terps-in-pink-game"
+    ],
+    "big-ten-west-18": [
+      "Nebraska Athletics, women’s basketball schedule",
+      "https://huskers.com/sports/womens-basketball/schedule"
+    ],
+    "big-ten-west-19": [
+      "Nebraska Athletics, arena and shared home schedule",
+      "https://huskers.com/news/2012/02/20/pinnacle-bank-arena-frequently-asked-questions"
+    ],
+    "big-ten-west-20": [
+      "Wisconsin Athletics, Grateful Red unveiling",
+      "https://uwbadgers.com/news/2002/12/6/Badger_Students_Unveil_The_Grateful_Red_"
+    ],
+    "big-ten-west-21": [
+      "Wisconsin Athletics, Kohl Center",
+      "https://uwbadgers.com/sports/2015/08/21/GEN_2014010135"
+    ],
+    "big-ten-west-22": [
+      "Wisconsin Athletics, annual women’s Education Day",
+      "https://uwbadgers.com/sports/2025/10/31/womens-basketball-education-day"
+    ],
+    "big-ten-west-23": [
+      "Wisconsin Athletics, women’s basketball promotions",
+      "https://uwbadgers.com/sports/2025/9/26/GEN_20140101854"
+    ]
+  },
+  "articles": {
+    "iowa-men": {
+      "title": "When Carver first found its voice",
+      "refs": [
+        "big-ten-west-1",
+        "big-ten-west-2"
+      ],
+      "body": [
+        "Ask a longtime Iowa basketball fan what they noticed the first time they sat in Carver-Hawkeye Arena. The room was new to everybody when Iowa’s teams moved into it in January 1983. A season ticket brought people to a building they hadn’t learned to find their way around yet. They had to make new plans about where to meet and work out which part of the floor they could see from the seats they’d been given.",
+        "Iowa’s anniversary history tells a little of what the crowd did once it was inside. The men got their first win in the arena on January 8 against Michigan, and coach Lute Olson credited the Iowa fans. The important detail for a visitor now is that the people in the seats already felt like part of the occasion. Someone who had watched the Hawkeyes for years was learning what their voice sounded like in a bigger room. A child coming for a first game might have assumed it had always sounded that way.",
+        "If you’re going to a men’s game, give an older fan a chance to talk about how they used to get there. Then find something in the room they couldn’t see from their seat. It might be a player on the bench standing up because he sees an opening a pass away from where everybody else is looking. The two of you will have different things to say about the same game, just as people from different years can remember very different first trips into Carver.",
+        "The next time you see the arena from outside, think of the person who first showed you where to go. If you’re bringing someone new, let them choose what they want to look at once they get in. They can learn the way to your seats and come away with a Carver story they’ll want to tell in their own words."
+      ],
+      "school": "iowa",
+      "sports": [
+        "men"
+      ],
+      "deck": "The move into Carver-Hawkeye Arena gave the men’s crowd a new winter home."
+    },
+    "iowa-women": {
+      "title": "The basketball court that went outside",
+      "refs": [
+        "big-ten-west-3",
+        "big-ten-west-4",
+        "big-ten-west-5"
+      ],
+      "body": [
+        "A Hawkeye fan who knew where to find a seat at Kinnick Stadium had a different reason to use that knowledge in October 2023. Iowa scheduled a women’s basketball exhibition there under the name Crossover at Kinnick. A place most visitors knew through football was going to have a basketball court on it. A person who had walked in for years could look in a familiar direction and still be surprised by what they saw.",
+        "There was a weather plan, too. Iowa identified Carver-Hawkeye Arena as the alternate site and explained which tickets would work if the exhibition moved. That small detail tells you something about how unusual it was to plan an outdoor college basketball game. People were figuring out how to make room for a crowd in one building while keeping the regular basketball home in mind. For someone attending with a child, there was plenty to explain before anybody needed to know the rules of the game.",
+        "Ask a fan who went what they remember about seeing the floor from a place built for football. Then ask where they usually sit for the women at Carver. The answers give you two ways to picture the same team. You may hear as much about the people who went along as you do about what was happening on the court. A first visit can do that, especially if somebody had never considered making a trip to see the women play before.",
+        "Carver is where you can see the Iowa women on their regular home schedule. Pick a date that works for the people you want to bring. If one of them remembers the Kinnick game, let them describe how far they were from the floor then. Once you find your seats, ask a first-time visitor what they hope they’ll remember about this view. You’ll have one more version of an Iowa basketball story to take home."
+      ],
+      "school": "iowa",
+      "sports": [
+        "women"
+      ],
+      "deck": "Iowa’s Crossover at Kinnick gave the women’s crowd a new place to gather."
+    },
+    "minnesota-men": {
+      "title": "A floor that asks you to look up",
+      "refs": [
+        "big-ten-west-8",
+        "big-ten-west-9",
+        "big-ten-west-10"
+      ],
+      "body": [
+        "Some basketball arenas make you look down as soon as you find your row. Near the floor at Williams Arena, you may find yourself looking up. The Gophers’ court is raised, an arrangement distinctive enough that a new fan can recognize the room in a picture without seeing a score or a school name. If you bring somebody to a Minnesota men’s game for the first time, give them a moment to figure out what looks different before you tell them.",
+        "Minnesota opened the building in 1928 as the University of Minnesota Field House. Its account of the early years describes a portable basketball floor that could be removed to make room for an indoor track and tennis courts. A later Minnesota account documents the replacement of the old floor in 2009. The current surface is part of a building that has kept an unusual shape through a great deal of change.",
+        "Take that history with you into the stands. From wherever you’re sitting, compare the line at the edge of the court with the people watching nearby. A child may see why the bench looks different before they know the name Williams Arena. Someone who has been coming for a long time might tell you how it feels to sit lower down, or describe the first time they saw a player stop near the edge. Both are good ways to get a sense of the building without getting in the way of basketball.",
+        "The Minnesota women play there, too. If you can return for them, see how many of the same details you notice after a first trip. Then let the people playing give you something else to look at. A floor can stay distinctive for generations. A game on it can give you a new story on an ordinary winter night, especially if you leave a little time to hear what the person beside you saw."
+      ],
+      "school": "minnesota",
+      "sports": [
+        "men"
+      ],
+      "deck": "The raised court at Williams Arena changes what a basketball room looks like."
+    },
+    "minnesota-women": {
+      "title": "A winter crowd comes back to the Barn",
+      "refs": [
+        "big-ten-west-10",
+        "big-ten-west-11",
+        "big-ten-west-12"
+      ],
+      "body": [
+        "When people talk about the Barn, ask them when they first went there for Minnesota women’s basketball. The team’s facility history records a period in the adjacent Sports Pavilion and a return to Williams Arena. In January 2002, Minnesota reported a record home crowd for a women’s game against Indiana. A longtime fan might remember what it felt like to see people take their seats in a building they already knew from a different part of campus life.",
+        "A return to a building can make two kinds of first visit possible at once. Someone who has seen the Minnesota men can recognize the high floor and learn something about another basketball team. Someone coming to a college game for the first time can take in the room without any sense that they’re supposed to know it already. If you’re with both kinds of fan, ask them what they saw once the women came out. Each is likely to mention something the other had taken for granted.",
+        "The women still play at Williams Arena. Settle in before tipoff if you want to see where players come from and how the team gets ready to start. Then give yourself a few possessions to follow a player who does a lot of work off the ball. She may clear space for a teammate once and come back to help on defense the next time. You can understand enough to tell someone how she helped even if you missed the shot that finished the play.",
+        "If a person you know remembers the team’s years in the Pavilion, ask what they brought with them when they started coming to the Barn. Maybe they still came with the same person. Maybe the larger room gave them a reason to invite somebody new. On your own trip, make room for one new person if you can. Let them decide what part of the evening they want to tell somebody about when they get home."
+      ],
+      "school": "minnesota",
+      "sports": [
+        "women"
+      ],
+      "deck": "The women’s return to Williams Arena gave Gophers fans a bigger place to gather."
+    },
+    "nebraska-men": {
+      "title": "The students who moved downtown",
+      "refs": [
+        "big-ten-west-14",
+        "big-ten-west-15",
+        "big-ten-west-16"
+      ],
+      "body": [
+        "When Nebraska basketball moved into Pinnacle Bank Arena for the 2013–14 season, the students had a new trip to make. The Haymarket put a home game in the middle of downtown Lincoln. A person who knew how to reach a seat at the old building had to learn a new walk. Anybody coming as a student for the first time could take the same trip and think of it simply as the way to see the Huskers.",
+        "Nebraska’s early arena information described the seating and entry arrangements for its Red Zone students. Those details are useful for understanding how the section found its place in the new building. They also belong to a particular season. A fan looking to sit with the students now should check the current ticket guidance. For the rest of us, the students give a first-time visitor something to look for before either team starts warming up.",
+        "If you’re making the trip from campus with a friend, ask whether the people they know meet on the way or find one another once they get downtown. One person may remember the walk as a student more clearly than any one opponent. Another may have a particular turn they associate with seeing the arena ahead of them. When you get inside, see who can find the students first. Try to catch what they’re watching when they stand early in a possession.",
+        "A good trip to see the Nebraska men can leave you with a memory of downtown and a detail about the game. If you know somebody who remembers the move, ask what they would show a visitor on their first night at the arena. If you’ve only been with people who already know the way, invite someone who hasn’t. Give them a chance to work out where they’d meet you for the next game. The new route that fans learned in 2013 is still becoming somebody’s familiar walk."
+      ],
+      "school": "nebraska",
+      "sports": [
+        "men"
+      ],
+      "deck": "The Red Zone gives the Huskers a student section in Lincoln’s Haymarket."
+    },
+    "nebraska-women": {
+      "title": "A different color in the Haymarket",
+      "refs": [
+        "big-ten-west-17",
+        "big-ten-west-18",
+        "big-ten-west-19"
+      ],
+      "body": [
+        "Some Nebraska fans pick their basketball clothes before they’ve decided where to meet. For a Play4Kay game, a customary bit of red may share space with pink. Nebraska listed its February 2026 women’s game against Maryland as a Play4Kay Pink Game at Pinnacle Bank Arena. Find the latest announcement to see how the program is marking the occasion in the season you plan to go.",
+        "A person you bring might have their own reason for choosing that date. Give them a chance to tell you if they feel like it. If they’d rather talk about basketball, show them where the Huskers’ bench is and point out something you like to watch before tipoff. A themed game can make it easier to invite someone who wouldn’t otherwise have picked a night in the Haymarket. It gives them a way into a crowd whose habits they may only be beginning to learn.",
+        "Nebraska’s women and men share the downtown arena. If you know the building from a men’s game, use the same route and see what feels different about the evening you’ve chosen. The teammates on the floor will give you new things to look for. You might see a Husker drift into a space that lets someone else cut through, or find a player turning to help before the person next to you notices the pass. Ask a new fan what they saw and let the conversation run when the whistle gives you time.",
+        "When the game is over, take the walk back through the Haymarket at a pace that lets everyone stay together for a minute. A person who came for the first time might already be wondering which player they can follow at the next game. Let them help pick a date. They can decide whether the next trip should begin at the same place or become a chance to show a new friend a different way into the building."
+      ],
+      "school": "nebraska",
+      "sports": [
+        "women"
+      ],
+      "deck": "Nebraska’s Play4Kay game gives fans another reason to gather downtown."
+    },
+    "wisconsin-men": {
+      "title": "The night the students picked a name",
+      "refs": [
+        "big-ten-west-20",
+        "big-ten-west-21"
+      ],
+      "body": [
+        "In December 2002, the Wisconsin student fan club introduced a name for the men’s basketball student section at the Kohl Center. The Grateful Red made its public debut when Wake Forest came to Madison. It’s easy to picture a person taking their seat that night and hearing the name for the first time. The fans around them already had a team to cheer for. Now they had a way to tell somebody where some of the cheering had come from.",
+        "The Kohl Center had opened in 1998. Wisconsin’s men and women both play basketball there, and the building also hosts men’s hockey. A trip to see the men gives a visitor time to learn the way one particular group belongs in a room with many uses. Ask a Wisconsin fan who was a student when the name was new what they remember about getting into a game. The answer may be about who talked them into coming or which part of the room they went looking for once they took off their coat.",
+        "From a different part of the arena, see if you can tell which reactions begin with the students. Try watching a defensive possession before the crowd gives you a clue about what to look at. A Wisconsin player might get in front of a pass while another gets back to cover. If someone in the section stands up early, the person sitting near you may have a different idea of what caught their eye.",
+        "Afterward, ask a first-time fan what they would call the part of the room they’ll remember. They may simply say it’s where somebody stood up before everyone else. Now you can tell them what a group of students introduced back in 2002. The name is easy to carry home. So is the memory of the person who helped them figure out what they were seeing at their first Wisconsin game."
+      ],
+      "school": "wisconsin",
+      "sports": [
+        "men"
+      ],
+      "deck": "A December game gave the Wisconsin student section a name fans could remember."
+    },
+    "wisconsin-women": {
+      "title": "A school day at the Kohl Center",
+      "refs": [
+        "big-ten-west-22",
+        "big-ten-west-23",
+        "big-ten-west-21"
+      ],
+      "body": [
+        "Wisconsin’s women have set aside Kohl Center games for Education Day. For the December 2025 event, Wisconsin announced a morning tip against San Diego and looked back on students coming to the previous year’s game. If you grew up going on school outings, you can probably remember one place that felt entirely different with your class beside you. A child making a first trip to see the Badgers can find themselves memorizing which teammate their friend wants to watch before they know how to get back to the bus.",
+        "A Wisconsin home game gives a class plenty to pay attention to for a morning. Someone can watch the bench and see how teammates keep track of what’s happening. Another can follow a player who hasn’t been passed the ball. She might set a screen that makes the next pass work. At the break, compare what everybody caught. Each child can have a part of the story to tell before somebody hands them the score.",
+        "The Kohl Center is a shared building. People who know it from another sport may have their own answer when asked where they would sit for a game or what they would show a visitor first. A student seeing the women for the first time is starting with this particular team. A few years from now they may be the one in the family who can describe their first look at the Badgers from a seat nobody else has tried.",
+        "For future Education Days, check Wisconsin’s latest announcements for the date and school-group arrangements. A family may find another home game that suits them better. Bring the same kind of curiosity along. Let the youngest person pick a player to watch and give them an extra minute to say what she did when everyone else was following the ball. A good question can make a game feel like something they learned to see with their own eyes."
+      ],
+      "school": "wisconsin",
+      "sports": [
+        "women"
+      ],
+      "deck": "Education Day brings new basketball fans to Madison with their classmates."
+    }
+  },
+  "experiences": [
+    {
+      "title": "Walk into Carver-Hawkeye Arena",
+      "refs": [
+        "big-ten-west-6",
+        "big-ten-west-7"
+      ],
+      "body": [
+        "Take a minute before an Iowa home game to see if anyone in your group knows whom Carver-Hawkeye Arena is named for. Iowa identifies Roy Carver as a longtime university supporter. The arena opened in 1983 and has hosted the men’s and women’s basketball teams. If you’re coming with someone who has been there often, give them a chance to tell you when the arena became part of their own winter routine. It might have been much later than the first game in the building.",
+        "Pick a meeting spot everybody can find and leave a little time to get settled. Once you reach your seats, see how much of the floor you can take in without turning around. A first-time visitor might notice the bench before they notice which basket Iowa is warming up at. It can be fun to find both, then watch which players keep looking across the room for somebody they know.",
+        "At the first break, ask what each person can see well from their own angle. Somebody in the group might be good at noticing the work that happens before a pass. Someone else can tell you where a rebound went because they were watching the opposite side of the rim. If you come back in different seats, try looking for the same things. A room you already know can still offer a whole new view of the Hawkeyes.",
+        "Check the other Iowa team’s schedule before you put the trip behind you. If you make it back for that team, start with the meeting place you chose on the first visit. Bring a friend who has never been, and give the person who accompanied you last time the chance to show them how to find the floor. By the time the players come out, they may have already made a little Iowa City tradition of their own."
+      ],
+      "school": "iowa",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "iowa-basketball-carver",
+      "venue": "Carver-Hawkeye Arena, Iowa City",
+      "deck": "Take in the shared home of the Hawkeyes.",
+      "visit": "Check the schedule for your team and use Iowa’s current game-day information for tickets and arrival details."
+    },
+    {
+      "title": "Pick an Iowa women’s Pink Out",
+      "refs": [
+        "big-ten-west-7"
+      ],
+      "body": [
+        "Iowa’s women’s basketball promotions listed a Pink Out against UCLA for February 2027. If you’re planning a trip around the theme, start with the latest listing. That gives you the date, the opponent and the details Iowa wants fans to know. It also gives you something simple to ask a friend who has never been to Carver. Would they like to pick a game and go together?",
+        "If somebody wants to talk about why they chose the Pink Out, give them time. If they just want to see basketball, give them a window into what you like about the game. You can choose seats, decide when to meet and make sure everyone has a chance to get comfortable before the players come out. A person who has followed Iowa from home may be surprised by how much of the floor they can take in from a single seat.",
+        "Once the game begins, try watching one particular player for a whole possession. Give somebody else the ball to follow. At the next break, see whether your two accounts fit together. The person who followed the player might have seen her make space before the first pass. The other person may have noticed how quickly the ball got there. It’s a way for a new fan to see something that matters without needing to keep track of every player.",
+        "A theme can make a date easier to choose, but by the time you leave you may be thinking about one play or one person who came with you. If that person wants to come back, give them the women’s schedule and see what catches their eye. The next outing might come down to a different opponent, a time that suits a new guest or a chance to sit where they can see the bench a little better."
+      ],
+      "school": "iowa",
+      "sports": [
+        "women"
+      ],
+      "id": "iowa-womens-pink-out",
+      "venue": "Carver-Hawkeye Arena, Iowa City",
+      "deck": "Use a women’s home promotion as a reason to invite someone to Carver.",
+      "visit": "Check Iowa’s latest women’s promotions and ticket information for the date and the team’s invitation to fans."
+    },
+    {
+      "title": "Get a look at the floor at the Barn",
+      "refs": [
+        "big-ten-west-8",
+        "big-ten-west-9"
+      ],
+      "body": [
+        "The raised floor at Williams Arena is one thing you can look for on the way to your seat. Give yourself enough time to see how it fits into the rest of the room. If you’re bringing a child who has played basketball, ask what would look different from the end of their own gym. You might hear about the court’s edge, the people beside it or the way the whole thing sits above the rows nearest the floor.",
+        "Minnesota’s athletics history says the building opened in 1928 as a field house. In the early years the basketball floor could give way to tennis courts and an indoor track after the season. The wood has changed since then. If you already knew the Barn through photos, the part worth seeing in person is the relationship between the playing surface and everybody around it. You can stand in a place where you’re allowed to stop, look at it for a minute and imagine what a new visitor noticed when the building still went by its first name.",
+        "Once you sit down, find out whether your angle shows you something you don’t see as easily on television. The area near the sideline can tell you a lot about how teammates help each other find a place to go. Someone next to you can watch the other end of the action. Compare views when a whistle gives you time to talk. A visitor who has never been close to the floor may have noticed something you didn’t know to look for.",
+        "Both Minnesota teams play at Williams Arena. Try a second date for the other team and see how much of your first route you remember. Let a person who came last time tell the rest of your group where to stop and look. A view can become a shared memory as readily as a final play."
+      ],
+      "school": "minnesota",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "minnesota-basketball-williams-arena",
+      "venue": "Williams Arena, Minneapolis",
+      "deck": "Find a view of the Gophers’ raised court.",
+      "visit": "Check the team schedule and arena ticket information for the date, entrance, and seating that work for your group."
+    },
+    {
+      "title": "Bring a young fan to a Gophers women’s game",
+      "refs": [
+        "big-ten-west-13",
+        "big-ten-west-12"
+      ],
+      "body": [
+        "Minnesota has brought local students into Williams Arena for women’s basketball Field Trip Day. Before a 2017 game against Cal Poly, the Gophers expected a few thousand students and asked players to remember field trips of their own. That’s a nice detail to take along if you’re introducing a child to the Barn. Even the people they see playing once needed someone to show them how to go somewhere new with their classmates.",
+        "Check the current schedule when you make a plan. If a school group is interested in a field trip, look for the team’s latest school-group information. A family can choose any home date and make the trip their own. Let the youngest person in the group pick one thing to find once you get inside. The high floor might be the obvious answer. There’s also room to ask how the players hear each other or who is responsible for bringing everyone together when play stops.",
+        "Give that question a few minutes after tipoff. See whether someone in your row works out the answer by watching a single player. If a teammate on the bench stands early, try to tell what she spotted. If a Gopher cuts toward the basket and never receives the pass, ask where the play went instead. The person who posed the first question can tell you what they think happened at the next break.",
+        "When you’re heading out, let each person offer one observation they would pass along to somebody who stayed home. A child may remember the seats or the sound before they can remember who the opponent was. If they want to see another game, hand them the home schedule and ask which date they’d like to try. There’s a chance they’ll be ready to invite someone and ask their own question next time."
+      ],
+      "school": "minnesota",
+      "sports": [
+        "women"
+      ],
+      "id": "minnesota-womens-first-game-at-the-barn",
+      "venue": "Williams Arena, Minneapolis",
+      "deck": "Give a first-time visitor a question to take into the Barn.",
+      "visit": "Use the current women’s home schedule. Check the team’s announcements separately for any school-group event."
+    },
+    {
+      "title": "Take the Haymarket route to basketball",
+      "refs": [
+        "big-ten-west-14",
+        "big-ten-west-16"
+      ],
+      "body": [
+        "Pinnacle Bank Arena gives Nebraska basketball a home in Lincoln’s Haymarket. When the arena was planned, Nebraska identified both basketball teams as its anchor tenants. The men and women moved into the building for the 2013–14 season. If somebody in your group remembers the first winter they made that trip, let them tell you where they would meet a friend before walking toward the game.",
+        "Give yourself an easy place to start if you’re doing the walk for the first time. Check the game-day advice for your date and decide where everyone can get together without having to hurry. A person coming from campus and someone coming from another part of town can both find the same spot when they know what to look for. On the last part of the walk, let the youngest visitor point out when they can see the arena.",
+        "Once you’re in your seats, find the Nebraska bench and pick a player to follow for the first couple of trips down the floor. It helps if two people choose different players. One can watch a Husker working to get open. The other can watch the person trying to find a clear pass. When you trade observations at the break, you get more of the picture than either one of you saw alone.",
+        "See if you can make the trip for the other Nebraska team sometime. Reuse the meeting spot and let somebody in the group tell a new guest how the walk goes. It can be a small introduction to the Haymarket even before you show them a view of the floor. You might come out of the second game with a different memory of the arena, a new player to follow and a reason to pick another night to meet downtown. Let the person who has been there least decide where you should begin the next walk."
+      ],
+      "school": "nebraska",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "nebraska-basketball-pinnacle-bank-arena",
+      "venue": "Pinnacle Bank Arena, Lincoln",
+      "deck": "Work a walk through downtown Lincoln into a Huskers basketball outing.",
+      "visit": "Check Nebraska’s basketball game-day page for parking, entry details, and the listing for your team."
+    },
+    {
+      "title": "Go to a Nebraska women’s Play4Kay game",
+      "refs": [
+        "big-ten-west-17",
+        "big-ten-west-18"
+      ],
+      "body": [
+        "Look for Play4Kay when you’re choosing a Nebraska women’s game in Lincoln. In February 2026, the Huskers announced a Pink Game against Maryland at Pinnacle Bank Arena. Check the season’s listing for the opponent and for anything Nebraska is asking fans to do. If someone you know has been meaning to go to a game, the event gives you a date to consider together.",
+        "Start by finding out what your companion would like from the evening. One person might want enough time to see the whole room before it gets busy. Another might be happiest to know exactly where you’re meeting. If you want to wear pink, find out whether somebody else in the group wants to join in. Give them the same easy welcome if they come in the colors they usually wear to see the Huskers.",
+        "From your seat, look for a moment when one player takes the trouble to help someone else. You could see it in a hurried pass that gets to a teammate in a better place or in the way somebody gives a player room to get back to their feet. Trade observations during a break. What your guest picked out may be different from the detail that first made you look their way. A friend who came because of the occasion might find a reason to watch the next game in a simple moment like that.",
+        "If you have time on the way out, ask what would make another outing easy to plan. Maybe the same meeting spot would help, or a different tip time would let another friend come. Use the women’s home schedule to make the invitation practical. You can come back for a regular game with the same people and have a whole different evening to remember, starting with the part of downtown you already know how to find."
+      ],
+      "school": "nebraska",
+      "sports": [
+        "women"
+      ],
+      "id": "nebraska-womens-play4kay",
+      "venue": "Pinnacle Bank Arena, Lincoln",
+      "deck": "Bring a friend to a Huskers home game that marks Play4Kay.",
+      "visit": "Check the current team schedule and promotion for the date, ticket availability, and how to take part."
+    },
+    {
+      "title": "See a basketball game at the Kohl Center",
+      "refs": [
+        "big-ten-west-21"
+      ],
+      "body": [
+        "If you’re meeting friends at the Kohl Center for basketball, be specific about the team and the time. The building has been home to Wisconsin’s men’s and women’s basketball teams as well as hockey. It opened in 1998 and bears the name of Herb Kohl, whose gift helped make the project possible. A fan who has visited for one sport can take a different memory into the same building when they come for another.",
+        "Pick a meeting place everybody in your group can identify. Give a first-time visitor a chance to get there without having to keep up with somebody who already knows the way. Check the ticket and arena instructions before you go, especially if someone needs a particular entrance or extra time. Once you’ve made the trip, you’ll have a way to explain it to somebody else in the fewest possible turns.",
+        "Find your seats with some time to see how the room is set up for basketball. If one person in the group knows it from hockey, ask them what catches their attention first about your view of the court. The person who’s already been there for both can tell you what they listen for as the players warm up. Then choose a side of the floor to watch for the first couple of possessions. Compare with the person beside you when play stops. Everybody may have caught a different part of the same sequence.",
+        "When you get up to leave, have a look back so you’ll remember where your seats were. If you come for the other Wisconsin basketball team, compare the view from the next place you sit. Someone you bring along may already have a different Kohl Center story to add. Give them time to tell it while you head back toward the place you all learned to meet. Before long, you may have started a familiar game-night routine of your own."
+      ],
+      "school": "wisconsin",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "wisconsin-basketball-kohl-center",
+      "venue": "Kohl Center, Madison",
+      "deck": "Learn a familiar Madison arena through a basketball visit.",
+      "visit": "Pick the team and date before checking Wisconsin’s ticket and arrival instructions for that game."
+    },
+    {
+      "title": "Spend an Education Day with Wisconsin women’s basketball",
+      "refs": [
+        "big-ten-west-22",
+        "big-ten-west-23"
+      ],
+      "body": [
+        "Wisconsin has invited school groups to the Kohl Center for an annual women’s basketball Education Day. In 2025, the university announced a morning start against San Diego. It’s the sort of day when a teacher and a group of kids can arrive at a college arena before the time they usually sit down for lunch. Check Wisconsin’s current instructions for school groups before making plans to attend. A date from a previous season gives you an idea of the outing without telling you when your own visit would happen.",
+        "Give each student a question to take into the room. One could look for the first player who helps a teammate at the other end of the floor. Another could find a Wisconsin player making room for someone she never passes to. If you went together, compare what each person saw at a break. A student who hasn’t played basketball might catch the way two teammates talk before the person beside them has even figured out the play.",
+        "There’s also a lot to see just from looking around. Ask the people with you what they can see from their row that the people on the far side might miss. A student may be surprised to learn that their seat gives them a better angle on an opening than a fan who already knows the game well. Let them describe the view as carefully as they can to somebody who has never been to the Kohl Center.",
+        "If you’re planning a family visit on a different date, borrow a question from the school outing. Have one person pick a player and another look for a good example of teamwork. At the end, see if the youngest fan wants to tell the story first. They might remember the part when their friend or sibling pointed out something they had missed. That’s a lesson they can bring back to the next Wisconsin game."
+      ],
+      "school": "wisconsin",
+      "sports": [
+        "women"
+      ],
+      "id": "wisconsin-womens-education-day",
+      "venue": "Kohl Center, Madison",
+      "deck": "See how the Badgers welcome school groups into the arena.",
+      "visit": "Check the latest Wisconsin women’s Education Day announcement for reservations, arrival instructions, and game time."
+    }
+  ]
+}
