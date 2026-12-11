@@ -67,7 +67,7 @@ test("full article resolver and curated directory expose all 95 stories with no 
   assert.match(resolver, /\.\.\.featuresCurated/);
   assert.match(library, /allVerifiedRivalries\.filter/);
   assert.match(library, /getFullRivalryArticle\(rivalry\.id\)/);
-  assert.match(library, /<RivalryDirectory entries=\{entries\}\/>/);
+  assert.match(library, /<RivalryDirectory entries=\{pilotEntries\} basketball=\{preview\}\/>/);
   assert.equal(Object.keys(articles).length + Object.keys(JSON.parse(read("lib/rivalries/featuresCurated.json"))).length, 95);
   assert.doesNotMatch(library, /earlierSnapshots|additional short histories|Explore 77/);
   assert.match(articlePage, /generateStaticParams/);

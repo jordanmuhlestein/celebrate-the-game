@@ -1,16 +1,19 @@
 /* eslint-disable @typescript-eslint/no-require-imports */
 const assert = require("node:assert/strict");
 const { readFileSync } = require("node:fs");
+const { createRequire } = require("node:module");
 const { resolve } = require("node:path");
 const { test } = require("node:test");
 const ts = require("typescript");
 
 function loadTypeScript(path, env = {}) {
   const exports = {};
-  const code = ts.transpileModule(readFileSync(resolve(__dirname, "..", path), "utf8"), {
-    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
+  const filename = resolve(__dirname, "..", path);
+  const requireFromSource = createRequire(filename);
+  const code = ts.transpileModule(readFileSync(filename, "utf8"), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, esModuleInterop: true, target: ts.ScriptTarget.ES2022 },
   }).outputText;
-  const load = (name) => name === "./fixtures" ? loadTypeScript("lib/preview/fixtures.ts") : require(name);
+  const load = (name) => name === "./fixtures" ? loadTypeScript("lib/preview/fixtures.ts") : requireFromSource(name);
   new Function("exports", "require", "process", code)(exports, load, { env });
   return exports;
 }
@@ -64,7 +67,7 @@ test("BYU pilot pages resolve from read-only preview fixtures", async () => {
   assert.ok(school);
 
   const { data: experiences } = await supabase.from("experiences").select().eq("school_id", school.SchoolID).order("display_order");
-  assert.deepEqual(experiences.map((experience) => experience.experience_slug), ["cougar-walk", "cougartail"]);
+  assert.deepEqual(experiences.map((experience) => experience.experience_slug), ["cougar-walk", "cougartail", "lavell-edwards-stadium", "marriott-center", "roc"]);
   assert.ok(experiences.every((experience) => experience.schools.SchoolSlug === "brigham-young"));
 });
 

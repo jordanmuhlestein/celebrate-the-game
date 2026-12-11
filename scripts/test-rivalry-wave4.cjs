@@ -104,7 +104,7 @@ test("a beautiful accessible shared story directory lists every feature with zer
   assert.match(registry, /\.\.\.waveFourRivalries/);
   const interactive = read("app/rivalries/RivalryDirectory.tsx");
   assert.match(directory, /allVerifiedRivalries\.filter/);
-  assert.match(directory, /<RivalryDirectory entries=\{entries\}\/>/);
+  assert.match(directory, /<RivalryDirectory entries=\{pilotEntries\} basketball=\{preview\}\/>/);
   assert.match(interactive, /featured\.map/);
   assert.match(interactive, /results\.map/);
   assert.doesNotMatch(directory, /earlierSnapshots\.map/);
