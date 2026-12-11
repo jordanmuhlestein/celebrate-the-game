@@ -42,8 +42,8 @@ const activeLineup = {
 
 const data = {
   sources: { ...initial.sources, ...expanded.sources, ...accGroupOne.sources, ...accGroupTwo.sources, ...pac12Opening.sources, ...pac12Next.sources, ...pac12Northwest.sources, ...pac12Final.sources },
-  articles: { ...initial.articles, ...expanded.articles, ...(accGroupOneEnabled ? accGroupOne.articles : {}), ...(accGroupTwoEnabled ? accGroupTwo.articles : {}), ...(gonzagaEnabled ? pac12Opening.articles : {}), ...(pac12NextEnabled ? pac12Next.articles : {}), ...(pac12NorthwestEnabled ? pac12Northwest.articles : {}) },
-  experiences: [...initial.experiences, ...expanded.experiences, ...(accGroupOneEnabled ? accGroupOne.experiences : []), ...(accGroupTwoEnabled ? accGroupTwo.experiences : []), ...(gonzagaEnabled ? pac12Opening.experiences : []), ...(pac12NextEnabled ? pac12Next.experiences : []), ...(pac12NorthwestEnabled ? pac12Northwest.experiences : [])],
+  articles: { ...initial.articles, ...expanded.articles, ...(accGroupOneEnabled ? accGroupOne.articles : {}), ...(accGroupTwoEnabled ? accGroupTwo.articles : {}), ...(gonzagaEnabled ? pac12Opening.articles : {}), ...(pac12NextEnabled ? pac12Next.articles : {}), ...(pac12NorthwestEnabled ? pac12Northwest.articles : {}), ...(pac12FinalEnabled ? pac12Final.articles : {}) },
+  experiences: [...initial.experiences, ...expanded.experiences, ...(accGroupOneEnabled ? accGroupOne.experiences : []), ...(accGroupTwoEnabled ? accGroupTwo.experiences : []), ...(gonzagaEnabled ? pac12Opening.experiences : []), ...(pac12NextEnabled ? pac12Next.experiences : []), ...(pac12NorthwestEnabled ? pac12Northwest.experiences : []), ...(pac12FinalEnabled ? pac12Final.experiences : [])],
 };
 
 export const basketballPreviewEnabled = () =>
