@@ -121,3 +121,18 @@
 .photoActions button:hover{background:#316064;color:#fff;border-color:#316064}
 .photoActions button:focus-visible{outline:3px solid #d5a14a;outline-offset:3px}
 @media(max-width:650px){.photoNotice{margin:0 16px 16px;padding:20px 18px}.photoActions{flex-direction:column}.photoActions button{width:100%}}
+
+
+/* Private photo staging styles. Default photo UI remains disabled. */
+/* Per-photograph license preview. File selection remains entirely local and never submits. */
+.photoDraft{display:grid;gap:15px;margin-top:18px}
+.photoDraftIntro{background:#f6f1e7;border:1px solid #d9c99f;border-radius:7px;padding:16px;line-height:1.6}
+.photoDraftIntro strong{display:block;margin-bottom:6px;color:#234448}
+.photoDraftFine{font-size:.81rem!important;line-height:1.5!important;color:#5b665e;margin:2px 0 8px!important}
+.photoDraftCard{border:1px solid #cad2c8;border-radius:9px;padding:18px 15px;display:grid;gap:16px;min-width:0;background:#fff}
+.photoDraftCard legend{font-weight:700;color:#234448;padding:0 5px;max-width:100%;overflow-wrap:anywhere}
+.photoDraftLicense{border:1px solid #e1d5bf;background:#fcfaf6;padding:14px;border-radius:7px;max-height:250px;overflow-y:auto}
+.photoDraftLicense strong{font-size:.84rem;color:#234448}
+.photoDraftLicense p{font-size:.8rem!important;line-height:1.55!important;margin:10px 0 0!important}
+.photoDraftRemove{justify-self:start;border:1px solid #c9b29a;background:white;color:#6b4538;padding:9px 12px;border-radius:6px;cursor:pointer;font-weight:700}
+.photoDraftRemove:focus-visible{outline:3px solid #d5a14a;outline-offset:3px}

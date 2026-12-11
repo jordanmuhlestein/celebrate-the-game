@@ -1,0 +1,10 @@
+# Dockerfile-specific allowlist, **even if .private exists on the host**.
+**
+!package.json
+!package-lock.json
+!scripts/
+!scripts/photo-dev-storage-smoke.cjs
+!lib/
+!lib/contributions/
+!lib/contributions/photo-clamav-health.ts
+!lib/contributions/photo-clamav-scanner.ts

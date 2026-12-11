@@ -1,0 +1,42 @@
+# Manual, ephemeral, generated-PNG-only PRIVATE development Storage test.
+# Combine with compose.smoke.yml (same directory). Do not run on production.
+# No public ports, no production keys, no actual contributor images.
+services:
+  storage-probe:
+    build:
+      context: ../..
+      dockerfile: infra/photo-scanner/Dockerfile.storage-probe
+    network_mode: bridge
+    restart: "no"
+    depends_on:
+      clamd:
+        condition: service_healthy
+    # Only this probe has outgoing HTTPS access to development Supabase.
+    # ClamAV remains completely offline and communicates by Unix socket.
+    secrets:
+      - source: ctg_dev_key
+        target: ctg_dev_key
+    environment:
+      CTG_PHOTO_STORAGE_SMOKE_CONFIRM: DEV_SYNTHETIC_ONLY
+      CTG_CONTRIBUTE_DB_URL: https://wkgyajmdxygnbfwxdgrz.supabase.co
+      CTG_PHOTO_UPLOADS_ENABLED: "0"
+      CTG_EDITOR_PHOTO_REVIEW_ENABLED: "0"
+      CTG_PHOTO_LAUNCH_READY: "0"
+      CTG_PHOTO_EMAIL_VERIFICATION_ENABLED: "0"
+      CTG_CLAMD_SOCKET: /clamav/clamd.sock
+      CTG_CONTRIBUTE_DB_SECRET_FILE: /run/secrets/ctg_dev_key
+    volumes:
+      - clamd_socket:/clamav:ro
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    mem_limit: 768m
+    pids_limit: 96
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    ports: []
+secrets:
+  ctg_dev_key:
+    file: ../../.private/photo-smoke-dev-key.txt

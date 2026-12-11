@@ -1,0 +1,53 @@
+name: Private ClamAV smoke verification
+
+on:
+  push:
+    branches: ["work/photo-contributions-private-pilot-2026-12-04"]
+    paths:
+      - ".github/workflows/photo-clamav-smoke.yml"
+      - "infra/photo-scanner/compose.smoke.yml"
+      - "infra/photo-scanner/refresh-signatures.sh"
+      - "scripts/probe-clamav-socket.mjs"
+      - "scripts/probe-ctg-photo-adapters.cjs"
+      - "scripts/build-photo-clamav-adapters.cjs"
+      - "lib/contributions/photo-clamav-scanner.ts"
+      - "lib/contributions/photo-clamav-health.ts"
+  workflow_dispatch:
+
+concurrency:
+  group: ctg-clamav-smoke-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  local-engine-test:
+    name: Genuine ClamAV engine with harmless synthetic samples
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Set up Node.js for production-adapter compilation
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install pinned dependencies
+        run: npm ci
+      - name: Compile real scanner and health adapters for isolated no-network smoke
+        run: node scripts/build-photo-clamav-adapters.cjs
+      - name: Validate isolated scanner container configuration
+        run: docker compose -f infra/photo-scanner/compose.smoke.yml config --quiet
+      - name: Fetch current ClamAV definitions in separate updater container
+        run: docker compose -f infra/photo-scanner/compose.smoke.yml run --rm --pull always signature-refresh
+      - name: Start offline genuine ClamAV daemon
+        run: docker compose -f infra/photo-scanner/compose.smoke.yml up -d --no-deps clamd
+      - name: Run harmless engine checks with actual CTG adapter (no network)
+        run: docker compose -f infra/photo-scanner/compose.smoke.yml run --rm --no-deps probe
+      - name: Destroy test volumes and containers
+        if: always()
+        run: docker compose -f infra/photo-scanner/compose.smoke.yml down -v --remove-orphans

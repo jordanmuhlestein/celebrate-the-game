@@ -1,0 +1,71 @@
+name: ctg-photo-malware-smoke
+
+# Manual, isolated ClamAV protocol verification only. Nothing is deployed.
+# The real worker, Supabase credentials, and visitor submissions are NOT mounted.
+services:
+  signature-refresh:
+    image: clamav/clamav:stable
+    init: true
+    restart: "no"
+    # Only updater gets external access to fetch official virus signatures.
+    # No user imagery, CTG secrets, public site, or private DB is mounted.
+    network_mode: bridge
+    user: "0:0"
+    entrypoint: ["/bin/sh", "/refresh-signatures.sh"]
+    volumes:
+      - clamav_db:/signatures
+      - ./refresh-signatures.sh:/refresh-signatures.sh:ro
+    # This one-shot signature updater needs to chown the database volume and
+    # drop privileges to ClamAV; it has no access to user images or CTG keys.
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 2g
+    pids_limit: 64
+
+  clamd:
+    # CI explicitly updates definitions before starting this offline daemon.
+    image: clamav/clamav:stable
+    init: true
+    network_mode: none
+    restart: "no"
+    environment:
+      # This one-shot protocol test uses bundled definitions; production MUST
+      # enable and monitor freshclam updates with controlled network egress.
+      CLAMAV_NO_FRESHCLAMD: "true"
+    volumes:
+      - clamav_db:/var/lib/clamav
+      - clamd_socket:/tmp
+    mem_limit: 4g
+    pids_limit: 256
+    security_opt:
+      - no-new-privileges:true
+
+  probe:
+    image: node:22-alpine
+    init: true
+    network_mode: none
+    restart: "no"
+    depends_on:
+      clamd:
+        condition: service_healthy
+    command: ["sh", "-ec", "node /probe/probe-clamav-socket.mjs && node /probe/probe-ctg-photo-adapters.cjs"]
+    environment:
+      CTG_CLAMD_SOCKET: /clamav/clamd.sock
+    volumes:
+      - clamd_socket:/clamav:ro
+      - ../../scripts/probe-clamav-socket.mjs:/probe/probe-clamav-socket.mjs:ro
+      - ../../scripts/probe-ctg-photo-adapters.cjs:/probe/probe-ctg-photo-adapters.cjs:ro
+      - ./.generated:/probe/compiled:ro
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    mem_limit: 256m
+    pids_limit: 32
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  clamav_db:
+  clamd_socket:

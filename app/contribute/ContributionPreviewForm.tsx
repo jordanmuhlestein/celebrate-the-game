@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import styles from "./Contribute.module.css";
+import PhotoContributionDraft from "./PhotoContributionDraft";
 
 type Kind = "story" | "correction" | "photo";
 const kinds: { value: Kind; title: string; summary: string; symbol: string }[] = [
@@ -109,6 +110,13 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
 
       {kind === "photo" ? (
         <section className={styles.photoNotice} role="status" aria-labelledby="photo-availability-title">
+          {process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" &&
+           process.env.NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED === "1" ? (
+            <>
+              <h3 id="photo-availability-title">Private photograph submission pilot</h3>
+              <PhotoContributionDraft />
+            </>
+          ) : (<>
           <h3 id="photo-availability-title">Photograph submissions are not open yet.</h3>
           <p>
             We&apos;re finishing private image uploads, contributor permissions, and safety review
@@ -121,6 +129,9 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
               ? "You can tell us about a favorite photograph, tradition, or memory without sending the image itself."
               : "You can explore the story and correction forms, but submissions are not being accepted at the moment."}
           </p>
+          </>)}
+          {!(process.env.NEXT_PUBLIC_CTG_PHOTO_UPLOAD_UI_ENABLED === "1" &&
+             process.env.NEXT_PUBLIC_CTG_PHOTO_EMAIL_UI_ENABLED === "1") && (
           <div className={styles.photoActions}>
             <button type="button" onClick={() => { setKind("story"); setError(""); }}>
               Share a tradition or story
@@ -129,6 +140,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
               Suggest a correction
             </button>
           </div>
+          )}
         </section>
       ) : (
         <>
