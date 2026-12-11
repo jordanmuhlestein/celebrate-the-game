@@ -35,6 +35,12 @@ jobs:
           npm audit --omit=dev --json > /tmp/ctg-audit-prod.json || true
           node -e 'for (const mode of ["all","prod"]) { const a = require("/tmp/ctg-audit-" + mode + ".json"); console.log("AUDIT_" + mode.toUpperCase() + "_TOTAL", JSON.stringify(a.metadata?.vulnerabilities || {})); for (const [name, v] of Object.entries(a.vulnerabilities || {})) console.log("AUDIT_" + mode.toUpperCase() + "_PACKAGE", JSON.stringify({name,severity:v.severity,range:v.range,isDirect:v.isDirect,via:v.via,fixAvailable:v.fixAvailable})); }'
 
+      # Development advisories remain diagnostic while update PRs are tested.
+      # A missing/malformed production audit must fail closed rather than look clean.
+      - name: Block high or critical production dependency advisories
+        run: |
+          node -e 'const a = require("/tmp/ctg-audit-prod.json"); const v = a.metadata?.vulnerabilities; if (!v || !Number.isFinite(v.high) || !Number.isFinite(v.critical)) { console.error("Production dependency audit did not return valid counts."); process.exit(1); } if (v.high > 0 || v.critical > 0) { console.error("Production dependencies contain high/critical advisories:", v); process.exit(1); } console.log("Production high/critical dependency advisory gate passed:", JSON.stringify(v)); '
+
       - name: Lint
         run: npm run lint
 
