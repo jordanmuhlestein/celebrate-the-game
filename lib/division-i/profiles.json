@@ -239,5 +239,1037 @@
         "url": "https://bigwest.org/news/2026/7/1/california-baptist-sacramento-state-and-utah-valley-officially-join-the-big-west.aspx"
       }
     ]
+  },
+  "binghamton-university": {
+    "nickname": "Bearcats",
+    "city": "Vestal",
+    "state": "NY",
+    "foundingYear": 1946,
+    "universityType": "Public university",
+    "enrollment": 18669,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "Binghamton University opened in nearby Endicott in 1946 to serve veterans returning from World War II. Today its Bearcats represent SUNY’s Binghamton campus across the Susquehanna River in Vestal.",
+    "colors": [
+      {
+        "name": "Binghamton Green",
+        "hex": "#005A43"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history",
+        "url": "https://www.binghamton.edu/about/our-story.html"
+      },
+      {
+        "label": "University fact book",
+        "url": "https://www.binghamton.edu/offices/oir/institutional-data/factbook.html"
+      },
+      {
+        "label": "Athletics brand colors",
+        "url": "https://www.binghamton.edu/communications-and-marketing/branding/athletics/athletics-colors.html"
+      },
+      {
+        "label": "Bearcats athletics",
+        "url": "https://bubearcats.com/news/2026/5/16/softball-season-ends-with-6-0-loss-to-michigan-at-ncaas.aspx"
+      }
+    ]
+  },
+  "bryant-university": {
+    "nickname": "Bulldogs",
+    "city": "Smithfield",
+    "state": "RI",
+    "foundingYear": 1863,
+    "universityType": "Private nonprofit university",
+    "enrollment": 3548,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "Bryant University dates to 1863 and is now based in Smithfield, Rhode Island. The Bulldogs compete in the America East, and their football team plays in the CAA.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Gold",
+        "hex": "#B49759"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University facts and figures",
+        "url": "https://www.bryant.edu/discover-bryant/glance/facts-and-figures"
+      },
+      {
+        "label": "Ohio Valley Conference affiliate style guide",
+        "url": "https://s3.amazonaws.com/sidearm.sites/ovcsports.com/documents/2025/6/26/OVC_Style_Guide.pdf#page=2"
+      },
+      {
+        "label": "2026 CAA football standings",
+        "url": "https://caasports.com/standings.aspx?path=football"
+      }
+    ],
+    "footballConference": {
+      "slug": "coastal-athletic-association",
+      "name": "CAA Football"
+    }
+  },
+  "new-jersey-institute-of-technology": {
+    "nickname": "Highlanders",
+    "city": "Newark",
+    "state": "NJ",
+    "foundingYear": 1881,
+    "universityType": "Public university",
+    "enrollment": 12156,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "NJIT’s Highlanders take their name from the Newark Highlands, the former name of the area around the University Heights campus. The school dates to 1881 and competes in the America East.",
+    "colors": [
+      {
+        "name": "NJIT Red",
+        "hex": "#CC0000"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Blue accent",
+        "hex": "#021D49",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "NJIT enrollment",
+        "url": "https://www.njit.edu/oie/institutional-data"
+      },
+      {
+        "label": "NJIT athletics archive and school history",
+        "url": "https://archives.njit.edu/vhlib/media-guides/baseball-mg/njit-baseball-2012-mg.pdf#page=3"
+      },
+      {
+        "label": "Athletics quick facts",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/njithighlanders.com/documents/2026/1/13/NJITG18.pdf#page=2"
+      },
+      {
+        "label": "University branding guidelines",
+        "url": "https://www.njit.edu/communications/sites/njit.edu.stratcomm/files/2019%20NJIT%20Branding%20Guidelines.pdf#page=41"
+      },
+      {
+        "label": "NJIT branding guidelines, athletics marks section",
+        "url": "https://www.njit.edu/communications/sites/njit.edu.communications/files/2019%20NJIT%20Branding%20Guidelines_r1.pdf#page=58"
+      },
+      {
+        "label": "Third-party reference for the approximate blue swatch",
+        "url": "https://www.brandcolorcode.com/njit-highlanders"
+      }
+    ]
+  },
+  "university-at-albany": {
+    "nickname": "Great Danes",
+    "city": "Albany",
+    "state": "NY",
+    "foundingYear": 1844,
+    "universityType": "Public university",
+    "enrollment": 18301,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "UAlbany began in 1844 as a school for teachers. Today, the Great Danes wear purple and gold and compete in the America East, with football in the CAA.",
+    "colors": [
+      {
+        "name": "UAlbany Purple",
+        "hex": "#46166B"
+      },
+      {
+        "name": "UAlbany Gold",
+        "hex": "#EEB211"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University facts and rankings",
+        "url": "https://www.albany.edu/about-ualbany/facts-rankings"
+      },
+      {
+        "label": "University history",
+        "url": "https://www.albany.edu/sites/default/files/2019-02/Academic-Faculty-Handbook.pdf#page=8"
+      },
+      {
+        "label": "Athletics identity standards",
+        "url": "https://ualbanysports.com/sports/2020/10/6/ualbany-athletics-identity-standards?path=gdac"
+      },
+      {
+        "label": "Great Danes athletics color guide",
+        "url": "https://nyc3.digitaloceanspaces.com/sportsarchive-documents/prod/60fc4bf237e6f/UAlbany_BrandGuide_2020.pdf#page=3"
+      },
+      {
+        "label": "2026 CAA football standings",
+        "url": "https://caasports.com/standings.aspx?path=football"
+      }
+    ],
+    "footballConference": {
+      "slug": "coastal-athletic-association",
+      "name": "CAA Football"
+    }
+  },
+  "university-of-maine": {
+    "nickname": "Black Bears",
+    "city": "Orono",
+    "state": "ME",
+    "foundingYear": 1865,
+    "universityType": "Public university",
+    "enrollment": 10644,
+    "enrollmentPeriod": "Fall 2025, UMaine census",
+    "intro": "The University of Maine was founded in Orono in 1865. The Black Bears wear two shades of blue and white, a palette the university introduced with a new bear mark at Homecoming in 1999.",
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#002A5B"
+      },
+      {
+        "name": "Maine Blue",
+        "hex": "#B0D7FF"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University facts and figures",
+        "url": "https://umaine.edu/about/facts-and-figures/"
+      },
+      {
+        "label": "Black Bears school colors",
+        "url": "https://goblackbears.com/sports/2016/5/20/information-school-colors-index"
+      },
+      {
+        "label": "University brand color specifications",
+        "url": "https://extension.umaine.edu/plugged-in/wp-content/uploads/sites/54/2021/04/CooperativeExtension_Brand-Guidelines-12_2018-update_v6.pdf#page=8"
+      },
+      {
+        "label": "2026 CAA football standings",
+        "url": "https://caasports.com/standings.aspx?path=football"
+      }
+    ],
+    "footballConference": {
+      "slug": "coastal-athletic-association",
+      "name": "CAA Football"
+    }
+  },
+  "university-of-maryland-baltimore-county": {
+    "nickname": "Retrievers",
+    "city": "Catonsville",
+    "state": "MD",
+    "foundingYear": 1966,
+    "universityType": "Public university",
+    "enrollment": 13100,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "UMBC’s Retrievers represent a university founded in 1966 just outside Baltimore. The teams compete in the America East, and their Chesapeake Bay retriever mascot goes by True Grit.",
+    "colors": [
+      {
+        "name": "UMBC Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "UMBC Gold",
+        "hex": "#FDB515"
+      },
+      {
+        "name": "UMBC Red",
+        "hex": "#DA2128"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UMBC facts and athletics",
+        "url": "https://umbc.edu/about/facts-and-figures/"
+      },
+      {
+        "label": "Fall 2026 student body facts",
+        "url": "https://umbc.edu/about/"
+      },
+      {
+        "label": "Campus location",
+        "url": "https://umbc.edu/about/visit/directions/"
+      },
+      {
+        "label": "University founding",
+        "url": "https://umbc.edu/wp-content/uploads/2025/02/UMBC_About_FA24.pdf#page=1"
+      },
+      {
+        "label": "University color specifications",
+        "url": "https://styleguide.umbc.edu/umbc-colors/"
+      }
+    ]
+  },
+  "university-of-massachusetts-lowell": {
+    "nickname": "River Hawks",
+    "city": "Lowell",
+    "state": "MA",
+    "foundingYear": 1894,
+    "universityType": "Public university",
+    "enrollment": 16826,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "UMass Lowell traces its history to a teacher-training school founded in 1894. Almost a century later, students voted for the River Hawk, a mythical bird whose name reflects the campus’s ties to the Merrimack River.",
+    "colors": [
+      {
+        "name": "UML Blue",
+        "hex": "#1257D1"
+      },
+      {
+        "name": "UML Red",
+        "hex": "#C8102E"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University mission and history",
+        "url": "https://www.uml.edu/about/mission.aspx"
+      },
+      {
+        "label": "Fall 2025 student count",
+        "url": "https://www.uml.edu/diversity/progress-updates/data.aspx"
+      },
+      {
+        "label": "River Hawk history and spirit colors",
+        "url": "https://brand.uml.edu/our-brand-in-action/athletics"
+      }
+    ]
+  },
+  "university-of-new-hampshire": {
+    "nickname": "Wildcats",
+    "city": "Durham",
+    "state": "NH",
+    "foundingYear": 1866,
+    "universityType": "Public university",
+    "enrollment": 14995,
+    "enrollmentPeriod": "Fall 2026, sum of census categories across campuses and online",
+    "intro": "New Hampshire’s flagship public university began as an agricultural and mechanical college in 1866. Its main campus is in Durham, where the Wildcats play home basketball at Lundholm Gymnasium and compete in CAA football.",
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#041E42",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history and campuses",
+        "url": "https://www.unh.edu/provost/academic-administration/faculty-resource-guide/section-1-overview-university-new-hampshire"
+      },
+      {
+        "label": "Fall 2026 enrollment census",
+        "url": "https://www.unh.edu/institutional-research/sites/default/files/media/2026-10/202610%20IR37100_CENSUS%20-%20Institutional%20Summary%20-%20Enrollment%20Census.pdf"
+      },
+      {
+        "label": "Wildcats athletics quick facts",
+        "url": "https://unhwildcats.com/documents/download/2025/11/17/UNH_MBB_notes_2025-26_1118_at_PC.pdf#page=6"
+      },
+      {
+        "label": "2026 CAA football standings",
+        "url": "https://caasports.com/standings.aspx?path=football"
+      },
+      {
+        "label": "Official Wildcats color traditions",
+        "url": "https://unhwildcats.com/sports/2015/6/24/Traditions"
+      },
+      {
+        "label": "Third-party reference for the approximate navy swatch",
+        "url": "https://teamcolorcodes.com/new-hampshire-wildcats-color-codes/"
+      }
+    ],
+    "footballConference": {
+      "slug": "coastal-athletic-association",
+      "name": "CAA Football"
+    }
+  },
+  "university-of-vermont": {
+    "nickname": "Catamounts",
+    "city": "Burlington",
+    "state": "VT",
+    "foundingYear": 1791,
+    "universityType": "Public university",
+    "enrollment": 14425,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "The University of Vermont dates to 1791. Its teams are the Catamounts, and their athletics mark pairs Rally the Catamount with a green-and-gold block V.",
+    "colors": [
+      {
+        "name": "Catamount Green",
+        "hex": "#154734"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFD100"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Athletics brand guidelines",
+        "url": "https://site.uvm.edu/license/files/2024/06/Vermont_06-11-24-1.pdf#page=1"
+      },
+      {
+        "label": "University enrollment sourcebook",
+        "url": "https://www.uvm.edu/d10-files/documents/2026-01/FY2026-Sourcebook-PDF.pdf#page=22"
+      },
+      {
+        "label": "University motto and translation",
+        "url": "https://www.uvm.edu/president/presidents-ethics-statement"
+      }
+    ],
+    "motto": "Studiis et Rebus Honestis (Integrity in Theoretical and Practical Pursuits)"
+  },
+  "university-of-california-irvine": {
+    "nickname": "Anteaters",
+    "city": "Irvine",
+    "state": "CA",
+    "foundingYear": 1965,
+    "universityType": "Public university",
+    "enrollment": 36637,
+    "enrollmentPeriod": "2025–26 university enrollment",
+    "intro": "UC Irvine opened in 1965 and took on one of college sports’ most unusual nicknames: the Anteaters. Fans in Irvine cheer for the blue and gold in the Big West.",
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#0B2240"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FEC526"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history",
+        "url": "https://www.uci.edu/about/"
+      },
+      {
+        "label": "University facts and figures",
+        "url": "https://uci.edu/about/facts-and-figures.php"
+      },
+      {
+        "label": "Big West brand book",
+        "url": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf"
+      },
+      {
+        "label": "University of California seal and motto",
+        "url": "https://invest.universityofcalifornia.edu/introduction"
+      }
+    ],
+    "motto": "Fiat Lux (Let There Be Light), University of California system"
+  },
+  "university-of-california-riverside": {
+    "nickname": "Highlanders",
+    "city": "Riverside",
+    "state": "CA",
+    "foundingYear": 1954,
+    "universityType": "Public university",
+    "enrollment": 27702,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "UC Riverside grew out of the city’s Citrus Experiment Station and welcomed its first students in 1954. Students voted to become the Highlanders the following year, and that name now follows their teams through the Big West.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#003DA5"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFB81C"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Campus history and Highlanders name",
+        "url": "https://www.ucr.edu/history"
+      },
+      {
+        "label": "Fall 2026 enrollment census",
+        "url": "https://ir.ucr.edu/campus-facts-tables"
+      },
+      {
+        "label": "Big West brand book",
+        "url": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf"
+      },
+      {
+        "label": "University of California seal and motto",
+        "url": "https://invest.universityofcalifornia.edu/introduction"
+      }
+    ],
+    "motto": "Fiat Lux (Let There Be Light), University of California system"
+  },
+  "university-of-california-san-diego": {
+    "nickname": "Tritons",
+    "city": "La Jolla",
+    "state": "CA",
+    "foundingYear": 1960,
+    "universityType": "Public university",
+    "enrollment": 45087,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "UC San Diego’s La Jolla campus overlooks the Pacific, a fitting home for teams called the Tritons. The university dates to 1960, and its teams began competing in Division I in 2020–21.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#13294B"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFCD00"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University overview and enrollment",
+        "url": "https://www.ucsd.edu/about/index.html"
+      },
+      {
+        "label": "Tritons athletics history",
+        "url": "https://ucsdtritons.com/sports/2020/4/18/about-uc-san-diego-athletics"
+      },
+      {
+        "label": "Big West brand book",
+        "url": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf"
+      },
+      {
+        "label": "University of California seal and motto",
+        "url": "https://invest.universityofcalifornia.edu/introduction"
+      }
+    ],
+    "motto": "Fiat Lux (Let There Be Light), University of California system"
+  },
+  "university-of-california-santa-barbara": {
+    "nickname": "Gauchos",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "foundingYear": 1891,
+    "universityType": "Public university",
+    "enrollment": 26034,
+    "enrollmentPeriod": "Fall 2025, UC system reporting",
+    "intro": "UC Santa Barbara traces its roots to 1891 and became part of the University of California in 1944. Today the Gauchos wear blue and gold and compete in the Big West on a campus beside the Pacific.",
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#003660"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FEBC11"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Campus history and setting",
+        "url": "https://materials.ucsb.edu/sites/default/files/images/gsr_manual_2026.pdf#page=7"
+      },
+      {
+        "label": "UC fall enrollment report",
+        "url": "https://www.ucop.edu/uc-controller/annual-financial-report-2026.pdf#page=7"
+      },
+      {
+        "label": "Big West brand book",
+        "url": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf"
+      },
+      {
+        "label": "University of California seal and motto",
+        "url": "https://invest.universityofcalifornia.edu/introduction"
+      }
+    ],
+    "motto": "Fiat Lux (Let There Be Light), University of California system"
+  },
+  "california-polytechnic-state-university": {
+    "nickname": "Mustangs",
+    "city": "San Luis Obispo",
+    "state": "CA",
+    "foundingYear": 1901,
+    "universityType": "Public university",
+    "enrollment": 23245,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Cal Poly dates to 1901 and is based in San Luis Obispo on California’s Central Coast. Its Mustangs compete in the Big West, and the football team plays in the Big Sky.",
+    "colors": [
+      {
+        "name": "Poly Green",
+        "hex": "#154734"
+      },
+      {
+        "name": "Copper Gold",
+        "hex": "#B38F4F"
+      },
+      {
+        "name": "Stadium Gold",
+        "hex": "#F8E08E"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cal Poly facts and figures",
+        "url": "https://www.calpoly.edu/about/facts-and-figures"
+      },
+      {
+        "label": "Big West brand book",
+        "url": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf"
+      },
+      {
+        "label": "2026 Big Sky football results",
+        "url": "https://bigskyconf.com/stats.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "big-sky",
+      "name": "Big Sky Conference"
+    }
+  },
+  "california-state-university-bakersfield": {
+    "nickname": "Roadrunners",
+    "city": "Bakersfield",
+    "state": "CA",
+    "foundingYear": 1970,
+    "universityType": "Public university",
+    "enrollment": 11195,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "The first Cal State Bakersfield students arrived for classes in 1970. Today the Roadrunners represent Bakersfield in the Big West and wear blue and gold.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#003594"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFC72C"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Campus anniversary and history",
+        "url": "https://www.csub.edu/50/"
+      },
+      {
+        "label": "California State University enrollment",
+        "url": "https://www.calstate.edu/csu-system/about-the-csu/facts-about-the-csu/enrollment"
+      },
+      {
+        "label": "Big West brand book",
+        "url": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf"
+      }
+    ]
+  },
+  "california-state-university-fullerton": {
+    "nickname": "Titans",
+    "city": "Fullerton",
+    "state": "CA",
+    "foundingYear": 1957,
+    "universityType": "Public university",
+    "enrollment": 46845,
+    "enrollmentPeriod": "Fall 2026, state- and self-supported students",
+    "intro": "Cal State Fullerton was established in 1957. Its teams are the Titans, and their navy and orange are familiar colors around the Big West.",
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#00263A"
+      },
+      {
+        "name": "Orange",
+        "hex": "#FF8200"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fall 2026 campus census",
+        "url": "https://www.fullerton.edu/data/_resources/pdfs/institutional-research/csuf-facts-fall-26-accessible.pdf#page=1"
+      },
+      {
+        "label": "Big West brand book",
+        "url": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf"
+      }
+    ]
+  },
+  "california-state-university-northridge": {
+    "nickname": "Matadors",
+    "city": "Northridge",
+    "state": "CA",
+    "foundingYear": 1958,
+    "universityType": "Public university",
+    "enrollment": 36960,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Cal State Northridge became an independent campus in 1958 as San Fernando Valley State College. Its Matadors now represent Northridge in red and black in the Big West.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#CE1126"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CSUN history",
+        "url": "https://www.csun.edu/about"
+      },
+      {
+        "label": "California State University enrollment",
+        "url": "https://www.calstate.edu/csu-system/about-the-csu/facts-about-the-csu/enrollment"
+      },
+      {
+        "label": "Big West brand book",
+        "url": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf"
+      }
+    ]
+  },
+  "long-beach-state-university": {
+    "nickname": "Beach",
+    "city": "Long Beach",
+    "state": "CA",
+    "foundingYear": 1949,
+    "universityType": "Public university",
+    "enrollment": 41303,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "Long Beach State welcomed its first students in 1949. Fans now cheer for the Beach in black and gold as the school’s teams compete in the Big West.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Gold",
+        "hex": "#ECAA00"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history",
+        "url": "https://www.csulb.edu/about-csulb/who-we-are"
+      },
+      {
+        "label": "Fall 2026 enrollment",
+        "url": "https://www.csulb.edu/about-csulb/article/our-campus"
+      },
+      {
+        "label": "Athletics color guide",
+        "url": "https://longbeachstate.com/documents/download/2021/6/21/atheltics_styleguide.pdf#page=12"
+      },
+      {
+        "label": "Big West brand book",
+        "url": "https://s3.amazonaws.com/bigwest.org/documents/2026/1/8/OUR_TOOL_KIT.pdf"
+      }
+    ]
+  },
+  "brown-university": {
+    "nickname": "Bears",
+    "city": "Providence",
+    "state": "RI",
+    "foundingYear": 1764,
+    "universityType": "Private nonprofit university",
+    "enrollment": 11005,
+    "enrollmentPeriod": "2026 athletics quick facts",
+    "intro": "Brown dates to 1764 and calls Providence home. Its Bears compete in the Ivy League and wear brown, red, and white.",
+    "colors": [
+      {
+        "name": "Bear Brown",
+        "hex": "#4E3629"
+      },
+      {
+        "name": "Red",
+        "hex": "#C00404"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Brown athletics quick facts",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/brownuni.sidearmsports.com/documents/2026/10/22/6_Cornell_10.24.26.pdf#page=2"
+      },
+      {
+        "label": "Athletics color guide",
+        "url": "https://brownbears.com/documents/download/2022/6/17/BrownAthletics_StyleGuide_RGB_June_8_22.pdf#page=5"
+      },
+      {
+        "label": "University seal and motto",
+        "url": "https://policy.brown.edu/sites/default/files/policy/related/Brown_Visual_Identity_Policy_2016-07-22.pdf#page=19"
+      }
+    ],
+    "motto": "In Deo Speramus (In God We Hope)"
+  },
+  "columbia-university-barnard-college": {
+    "nickname": "Lions",
+    "city": "New York",
+    "state": "NY",
+    "foundingYear": 1754,
+    "universityType": "Private nonprofit university",
+    "enrollment": 35978,
+    "enrollmentPeriod": "Fall 2025, Columbia University headcount",
+    "intro": "Columbia University dates to 1754. The Lions bring Ivy League competition to New York City and wear a shade of blue specified in their athletics uniform guide.",
+    "colors": [
+      {
+        "name": "Columbia Athletics Blue",
+        "hex": "#7BA4DB"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Navy",
+        "hex": "#183863"
+      },
+      {
+        "name": "Anthracite",
+        "hex": "#373A36"
+      },
+      {
+        "name": "Light Gray (baseball and softball road uniforms)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Columbia athletics record book",
+        "url": "https://gocolumbialions.com/documents/download/2025/9/9/TF_Record_Book_-_UPDATED_September_2025.pdf#page=2"
+      },
+      {
+        "label": "Columbia fall enrollment census",
+        "url": "https://opir.columbia.edu/sites/opir.columbia.edu/files/content/Statistical%20Abstract/opir_enrollment_history%20-%20Copy.pdf#page=1"
+      },
+      {
+        "label": "Athletics uniform standards",
+        "url": "https://gocolumbialions.com/documents/download/2025/8/27/060-1964_Athletics_StyleGuide_v10.pdf#page=13"
+      },
+      {
+        "label": "Athletics digital palette",
+        "url": "https://gocolumbialions.com/documents/download/2025/8/27/060-1964_Athletics_StyleGuide_v10.pdf#page=4"
+      }
+    ]
+  },
+  "cornell-university": {
+    "nickname": "Big Red",
+    "city": "Ithaca",
+    "state": "NY",
+    "foundingYear": 1865,
+    "universityType": "Private nonprofit university",
+    "enrollment": 26561,
+    "enrollmentPeriod": "2026 athletics quick facts",
+    "intro": "Cornell was founded in 1865 in Ithaca. The university’s Ivy League teams go by Big Red, and their colors are carnelian red and white.",
+    "colors": [
+      {
+        "name": "Carnelian Red",
+        "hex": "#B31B1B"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cornell athletics quick facts",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cornellbigred.com/documents/2026/2/26/MBA_2026_W2_Richmond.pdf#page=7"
+      },
+      {
+        "label": "Cornell color specifications",
+        "url": "https://cals.cornell.edu/faculty-staff/marketing-communications/resources/brand-guide/visual-identity/color-typography"
+      }
+    ]
+  },
+  "dartmouth-college": {
+    "nickname": "Big Green",
+    "city": "Hanover",
+    "state": "NH",
+    "foundingYear": 1769,
+    "universityType": "Private nonprofit university",
+    "enrollment": 7273,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Dartmouth College dates to 1769 and calls Hanover home. Its Ivy League teams take their nickname from the shade that leads Dartmouth’s athletics palette: the Big Green.",
+    "colors": [
+      {
+        "name": "Dartmouth Green",
+        "hex": "#00693E"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Dartmouth athletics quick facts",
+        "url": "https://dartmouthsports.com/sports/2019/5/14/dartmouth-athletics-quick-facts"
+      },
+      {
+        "label": "Dartmouth Common Data Set",
+        "url": "https://www.dartmouth.edu/oir/pdfs/cds_2025-26.pdf#page=3"
+      },
+      {
+        "label": "Athletics visual identity guide",
+        "url": "https://dartmouthsports.com/documents/download/2019/3/13/Dartmouth_Athletics_Visual_Identity_Guidelines_2019.pdf#page=3"
+      },
+      {
+        "label": "Dartmouth Engineering color specifications",
+        "url": "https://engineering.dartmouth.edu/communications-creative-services/colors"
+      }
+    ]
+  },
+  "harvard-university": {
+    "nickname": "Crimson",
+    "city": "Cambridge",
+    "state": "MA",
+    "foundingYear": 1636,
+    "universityType": "Private nonprofit university",
+    "enrollment": 24317,
+    "enrollmentPeriod": "Fall 2025, degree-student headcount",
+    "intro": "Harvard dates to 1636 and is based in Cambridge. Its Ivy League teams are known by the same deep red that appears on the university’s shield: Crimson.",
+    "colors": [
+      {
+        "name": "Harvard Crimson",
+        "hex": "#A51C30"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Harvard history and university organization",
+        "url": "https://finance.harvard.edu/sites/g/files/omnuum12671/files/2025-10/fy25-financial-report.pdf#page=21"
+      },
+      {
+        "label": "Fall 2025 enrollment",
+        "url": "https://oira.harvard.edu/factbook/fact-book-enrollment/"
+      },
+      {
+        "label": "University identity standards",
+        "url": "https://www.harvard.edu/guidelines/wp-content/uploads/sites/10/2025/12/2025_11_24_Harvard_Graphic_Identity_Guidelines-1.pdf#page=37"
+      }
+    ],
+    "motto": "Veritas (Truth)"
+  },
+  "princeton-university": {
+    "nickname": "Tigers",
+    "city": "Princeton",
+    "state": "NJ",
+    "foundingYear": 1746,
+    "universityType": "Private nonprofit university",
+    "enrollment": 9332,
+    "enrollmentPeriod": "2025–26, including special students",
+    "intro": "Princeton was chartered in 1746 as the College of New Jersey and moved to Princeton a decade later. Orange made an early appearance in ribbons worn by a student baseball club in 1867. Today, the Tigers wear orange and black in the Ivy League.",
+    "colors": [
+      {
+        "name": "Princeton Orange",
+        "hex": "#EE7F2D"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "sources": [
+      {
+        "label": "University history and enrollment",
+        "url": "https://profile.princeton.edu/about-princeton-university"
+      },
+      {
+        "label": "University archives on colors",
+        "url": "https://princetoniana.princeton.edu/things-princeton/colors-shields"
+      },
+      {
+        "label": "Princeton digital orange specification",
+        "url": "https://alumni.princeton.edu/sites/default/files/2023-12/SocialMediaTipsforAlumniGroups.pdf#page=2"
+      }
+    ]
+  },
+  "university-of-pennsylvania": {
+    "nickname": "Quakers",
+    "city": "Philadelphia",
+    "state": "PA",
+    "foundingYear": 1740,
+    "universityType": "Private nonprofit university",
+    "enrollment": 29384,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Penn was founded in 1740, and its Quakers represent Philadelphia in the Ivy League. Basketball fans can see the Red and Blue at the Palestra.",
+    "colors": [
+      {
+        "name": "Penn Red",
+        "hex": "#990000"
+      },
+      {
+        "name": "Penn Blue",
+        "hex": "#011F5B"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Penn history and enrollment",
+        "url": "https://www.upenn.edu/about"
+      },
+      {
+        "label": "Quakers athletics quick facts",
+        "url": "https://pennathletics.com/sports/2016/6/30/_131485205740051183.aspx"
+      },
+      {
+        "label": "Penn color specifications",
+        "url": "https://universitylife.upenn.edu/wp-content/uploads/2021/02/Penn-Student-Brand-Guidelines_2021.pdf#page=3"
+      }
+    ]
+  },
+  "yale-university": {
+    "nickname": "Bulldogs",
+    "city": "New Haven",
+    "state": "CT",
+    "foundingYear": 1701,
+    "universityType": "Private nonprofit university",
+    "enrollment": 15657,
+    "enrollmentPeriod": "Fall 2025, university reporting",
+    "intro": "Yale was founded in 1701 and calls New Haven home. Its Ivy League teams are the Bulldogs, and the university’s distinctive dark blue carries the Yale name.",
+    "colors": [
+      {
+        "name": "Yale Blue",
+        "hex": "#00356B"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yale facts and enrollment",
+        "url": "https://www.yale.edu/about-yale/yale-facts"
+      },
+      {
+        "label": "Yale athletics marks and founding date",
+        "url": "https://licensing.yale.edu/examples-trademarks"
+      },
+      {
+        "label": "Yale color specifications",
+        "url": "https://licensing.yale.edu/sites/default/files/mn116039_yale_brand_guidelines_2026_8.5x11_0.pdf#page=6"
+      }
+    ]
   }
 }
