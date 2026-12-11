@@ -29,7 +29,7 @@ export default function BasketballSections({ slug, experiences }: { slug: string
       href: `/experiences/${story.experience_slug}`,
       links: [
         { href: `#${tradition?.experience_slug ?? "school-experiences-heading"}`, label: `${tradition?.experience_name ?? "Game-day traditions"} ↓` },
-        { href: `/rivalries/${existingFootball.rivalry}`, label: `${existingFootball.title} →` },
+        ...(existingFootball.rivalry && existingFootball.title ? [{ href: `/rivalries/${existingFootball.rivalry}`, label: `${existingFootball.title} →` }] : []),
       ],
     }] : []),
     ...basketballTeams.flatMap((team) => {
@@ -44,7 +44,7 @@ export default function BasketballSections({ slug, experiences }: { slug: string
             .map((entry) => ({ href: `#${entry.experience_slug}`, label: `${entry.experience_name} ↓` })),
           ...pilotExperiences.filter((entry) => entry.school === slug && entry.sports.includes(team)).map((entry) =>
             ({ href: `#${entry.id}`, label: `${entry.title} ↓` })),
-          ...(rivalry?.teams.includes(team) && (!rivalry.schools || rivalry.schools.every(hasBasketballCoverage)) ? [{ href: `/rivalries/${rivalry.id}#basketball-${team}`, label: `${rivalry.name} →` }] : []),
+          ...(rivalry?.teams.includes(team) && (!rivalry.schools || rivalry.schools.every(hasBasketballCoverage)) ? [{ href: `/rivalries/${rivalry.id}${rivalry.standalone ? "" : `#basketball-${team}`}`, label: `${rivalry.name} →` }] : []),
         ],
       }];
     }),
