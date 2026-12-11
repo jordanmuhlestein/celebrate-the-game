@@ -52,7 +52,13 @@ const losAngeles = { id: "victory-bell-usc-ucla", name: "USC–UCLA rivalry", te
 const alabamaAuburn = { id: "iron-bowl", name: "Alabama–Auburn rivalry", teams: ["men"], schools: ["alabama", "auburn"] } as const;
 const kentuckyLouisville = { id: "governors-cup-kentucky-louisville", name: "Kentucky–Louisville rivalry", teams: ["men", "women"], schools: ["kentucky", "louisville"] } as const;
 const vanderbiltTennessee = { id: "tennessee-vandy", name: "Tennessee–Vanderbilt rivalry", teams: ["men", "women"], schools: ["tennessee", "vanderbilt"] } as const;
+const floridaGeorgia = { id: "florida-georgia", name: "Florida–Georgia rivalry", teams: ["men"], schools: ["florida", "georgia"] } as const;
+const mississippiRivalry = { id: "golden-egg", name: "Mississippi State–Ole Miss rivalry", teams: ["men", "women"], schools: ["mississippi-state", "ole-miss"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  florida: floridaGeorgia,
+  georgia: floridaGeorgia,
+  "mississippi-state": mississippiRivalry,
+  "ole-miss": mississippiRivalry,
   alabama: alabamaAuburn,
   auburn: alabamaAuburn,
   kentucky: kentuckyLouisville,
@@ -108,6 +114,10 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  florida: { feature: "florida-gator-walk", experience: "florida-the-swamp-ben-hill-griffin-stadium", rivalry: "florida-georgia", title: "Florida–Georgia rivalry" },
+  georgia: { feature: "georgia-dawg-walk", experience: "georgia-sanford-stadium-between-the-hedges", rivalry: "florida-georgia", title: "Florida–Georgia rivalry" },
+  "ole-miss": { feature: "olemiss-the-grove", experience: "olemiss-walk-of-champions", rivalry: "golden-egg", title: "Egg Bowl" },
+  "mississippi-state": { feature: "msu-cowbell-tradition", experience: "msu-the-junction", rivalry: "golden-egg", title: "Egg Bowl" },
   alabama: { feature: "bryant-denny-stadium", experience: "rammer-jammer", rivalry: "iron-bowl", title: "Iron Bowl" },
   auburn: { feature: "auburn-tiger-walk", experience: "auburn-jordan-hare-stadium", rivalry: "iron-bowl", title: "Iron Bowl" },
   kentucky: { feature: "kentucky-wildcat-walk", experience: "kentucky-kroger-field", rivalry: "governors-cup-kentucky-louisville", title: "Governor’s Cup" },
