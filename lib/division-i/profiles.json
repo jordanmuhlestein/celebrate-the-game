@@ -6513,5 +6513,1750 @@
         "url": "https://www.furman.edu/offices-services/university-communications/wp-content/uploads/sites/54/2024/03/UCOM23-24-Branding-Style-Guide-%E2%80%93-Trademark-and-Licensing-Update.pdf#page=9"
       }
     ]
+  },
+  "mercer-university": {
+    "nickname": "Bears",
+    "city": "Macon",
+    "state": "GA",
+    "foundingYear": 1833,
+    "universityType": "Private university",
+    "enrollment": 9232,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Mercer University traces its roots to 1833 in Macon. The Bears compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Mercer Orange",
+        "hex": "#F76800"
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mercer.sidearmsports.com/documents/2026/6/13/2025_MSOC_Record_Book.pdf?timestamp=20260613020905#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.mercer.edu/about-mercer/"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.mercer.edu/university-branding/typography-and-colors/"
+      }
+    ]
+  },
+  "samford-university": {
+    "nickname": "Bulldogs",
+    "city": "Homewood",
+    "state": "AL",
+    "foundingYear": 1841,
+    "universityType": "Private Christian university",
+    "enrollment": 6522,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Samford University traces its roots to 1841 in Homewood. The Bulldogs compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Navy (PMS 289)",
+        "hex": "#002649",
+        "approximate": true
+      },
+      {
+        "name": "Red (PMS 200)",
+        "hex": "#C4161D",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://samfordsports.com/sports/2020/4/15/about-samford-university"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/samford.sidearmsports.com/documents/2026/9/18/2026_football_fact_book--full.pdf?timestamp=20260918082138#page=2"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/samford-university-colors/"
+      }
+    ]
+  },
+  "tennessee-technological-university": {
+    "nickname": "Golden Eagles",
+    "city": "Cookeville",
+    "state": "TN",
+    "foundingYear": 1915,
+    "universityType": "Public university",
+    "enrollment": 10773,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Tennessee Technological University traces its roots to 1915 in Cookeville. The Golden Eagles compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#753BBD"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFD100"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mtsu.sidearmsports.com/documents/2026/9/9/2026_MTSU_WSOC_Notes_9.10.26.pdf?timestamp=20260909102919#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.tntech.edu/iare/institutional_research/index.php"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.tntech.edu/ocm/color.php"
+      }
+    ]
+  },
+  "the-citadel": {
+    "nickname": "Bulldogs",
+    "city": "Charleston",
+    "state": "SC",
+    "foundingYear": 1842,
+    "universityType": "Public military college",
+    "enrollment": 3793,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "The Citadel traces its roots to 1842 in Charleston. The Bulldogs compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Infantry Blue (PMS 542 C)"
+      },
+      {
+        "name": "Flag Blue (PMS 295 C)"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/thecitadel.sidearmsports.com/documents/2026/7/21/FB_2026_Media_Guide.pdf?timestamp=20260813040142#page=16"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://citadelsports.com/sports/2020/5/19/athletics-communications"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://brand.citadel.edu/wp-content/uploads/2025/10/Citadel-Style-Guide-2025.pdf#page=1"
+      }
+    ]
+  },
+  "the-university-of-north-carolina-at-greensboro": {
+    "nickname": "Spartans",
+    "city": "Greensboro",
+    "state": "NC",
+    "foundingYear": 1891,
+    "universityType": "Public university",
+    "enrollment": 19078,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "The University of North Carolina at Greensboro traces its roots to 1891 in Greensboro. The Spartans compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#0F2044",
+        "approximate": true
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFB71B",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://web3.ncaa.org/directory/orgDetail?id=459"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://files.nc.gov/nc-auditor/documents/2026-12/FIN-2026-6040.pdf?VersionId=JoZ.rmAAoGXOZitVwY4ehsmAqVKhmmOV#page=17"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://static.uncgspartans.com/custompages/spirit/2019_20_cheer_packet.pdf#page=10"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/unc-greensboro-colors/"
+      }
+    ]
+  },
+  "university-of-tennessee-at-chattanooga": {
+    "nickname": "Mocs",
+    "city": "Chattanooga",
+    "state": "TN",
+    "foundingYear": 1886,
+    "universityType": "Public university",
+    "enrollment": 12060,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "University of Tennessee at Chattanooga traces its roots to 1886 in Chattanooga. The Mocs compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Navy (PMS 295)",
+        "hex": "#00386B",
+        "approximate": true
+      },
+      {
+        "name": "Old Gold (PMS 124)",
+        "hex": "#E0AA0F",
+        "approximate": true
+      },
+      {
+        "name": "Silver (PMS 429)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utc.sidearmsports.com/documents/2026/2/10/26-ETSU.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utc.sidearmsports.com/documents/2026/1/7/2026_Quick_Facts.pdf#page=1"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/university-of-tennessee-at-chattanooga-colors/"
+      }
+    ]
+  },
+  "virginia-military-institute": {
+    "nickname": "Keydets",
+    "city": "Lexington",
+    "state": "VA",
+    "foundingYear": 1839,
+    "universityType": "Public military college",
+    "enrollment": 1750,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Virginia Military Institute traces its roots to 1839 in Lexington. The Keydets compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#AE122A",
+        "approximate": true
+      },
+      {
+        "name": "Yellow",
+        "hex": "#FFD619",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.vmi.edu/about/quick-facts/index.php"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/vmikeydets.com/documents/2026/7/18/2026_VMI_Football_Quick_Facts.pdf#page=1"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/virginia-military-institute-colors/"
+      }
+    ]
+  },
+  "western-carolina-university": {
+    "nickname": "Catamounts",
+    "city": "Cullowhee",
+    "state": "NC",
+    "foundingYear": 1889,
+    "universityType": "Public university",
+    "enrollment": 12308,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "Western Carolina University traces its roots to 1889 in Cullowhee. The Catamounts compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#592C88"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C1A875"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/catamountsports.com/documents/2026/7/19/2026_WCUFB_QuickFacts_WEB.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://catamountsports.com/news/2021/4/6/western-carolina-athletics-media-relations.aspx?path=mbball"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://mercerbears.com/documents/download/2026/10/9/WCUFB26_GameNotes_atMercer.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.wcu.edu/WebFiles/PDFs/Athleticsbrandstyleguiderev07.16.pdf#page=4"
+      }
+    ]
+  },
+  "wofford-college": {
+    "nickname": "Terriers",
+    "city": "Spartanburg",
+    "state": "SC",
+    "foundingYear": 1854,
+    "universityType": "Private liberal arts college",
+    "enrollment": 1800,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Wofford College traces its roots to 1854 in Spartanburg. The Terriers compete in the Southern Conference.",
+    "colors": [
+      {
+        "name": "Old Gold (PMS 873)",
+        "hex": "#886E4C",
+        "approximate": true
+      },
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/athletics.wofford.edu/documents/2026/8/27/2026_VB_MG_V2.pdf#page=4"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://woffordterriers.com/sports/2007/11/2/GEN_1102071505.aspx"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/wofford-college-colors/"
+      }
+    ]
+  },
+  "east-texas-a-m-university": {
+    "nickname": "Lions",
+    "city": "Commerce",
+    "state": "TX",
+    "foundingYear": 1889,
+    "universityType": "Public university",
+    "enrollment": 14589,
+    "enrollmentPeriod": "Fall 2026 preliminary count",
+    "intro": "East Texas A&M University traces its roots to 1889 in Commerce. The Lions compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "Navy Blue"
+      },
+      {
+        "name": "Gold"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.etamu.edu/wp-content/uploads/2026/11/2025-2026_Fast-Facts.pdf#page=24"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tamuc.sidearmsports.com/documents/2025/10/21/8-Oct25-SFA.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.etamu.edu/news/east-texas-am-university-celebrates-record-high-enrollment/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.etamu.edu/brand/color-palette/"
+      }
+    ]
+  },
+  "houston-christian-university": {
+    "nickname": "Huskies",
+    "city": "Houston",
+    "state": "TX",
+    "foundingYear": 1960,
+    "universityType": "Private Christian university",
+    "enrollment": 3903,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Houston Christian University traces its roots to 1960 in Houston. The Huskies compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#273A80"
+      },
+      {
+        "name": "Orange",
+        "hex": "#F05123"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://hcuhuskies.com/sports/2010/11/1/quickfacts.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hbu.sidearmsports.com/documents/2025/11/4/25-26_Visiting_Team_Guide__11-4-25_.pdf#page=3"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://hc.edu/wp-content-uploads/logo-files/brand-standards/HCU-Brand-Standards-V2.pdf#page=25"
+      }
+    ]
+  },
+  "lamar-university": {
+    "nickname": "Cardinals",
+    "city": "Beaumont",
+    "state": "TX",
+    "foundingYear": 1923,
+    "universityType": "Public university",
+    "enrollment": 17300,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Lamar University traces its roots to 1923 in Beaumont. The Cardinals compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "Red (PMS 199)",
+        "hex": "#ED174C"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lamarcardinals.com/documents/2026/2/3/2025-26_Lamar_WBB_Media_Guide.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lamarcardinals.com/documents/2025/8/28/2025_FB_Fact_Book_-_FINAL.pdf#page=3"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://secure-resources.lamar.edu/_files/documents/marketing-communications/licensing-and-trademarks/athletics-brand-standards.pdf#page=3"
+      }
+    ]
+  },
+  "lsu-new-orleans": {
+    "nickname": "Privateers",
+    "city": "New Orleans",
+    "state": "LA",
+    "foundingYear": 1958,
+    "universityType": "Public university",
+    "enrollment": 6488,
+    "enrollmentPeriod": "2025 baseball media guide",
+    "intro": "LSU New Orleans opened in 1958 as Louisiana State University in New Orleans. The Privateers compete in the Southland Conference and wear royal blue and silver.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#005DA6"
+      },
+      {
+        "name": "Silver",
+        "hex": "#A3A9AD"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://web3.ncaa.org/directory/orgDetail?id=474"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/unoprivateers.com/documents/2025/3/18/LSU_Notes_031825.pdf#page=17"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.uno.edu/media/14936/download#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.lsuneworleans.edu/transition"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/unoprivateers.com/documents/2025/11/2/2025-2026_Quick_Facts.pdf#page=1"
+      }
+    ]
+  },
+  "mcneese-state-university": {
+    "nickname": "Cowboys",
+    "city": "Lake Charles",
+    "state": "LA",
+    "foundingYear": 1939,
+    "universityType": "Public university",
+    "enrollment": 6693,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "McNeese State University traces its roots to 1939 in Lake Charles. The Cowboys compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#00477F"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFD520"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mcneese.sidearmsports.com/documents/2026/8/27/2026_Football_Record_Book.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mcneese.sidearmsports.com/documents/2026/8/24/2026_VB_Match_Notes__Bearkat_Inv._.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.mcneese.edu/wp-content/uploads/2023/04/McNeese-Branding-Overview-7.24.pdf#page=1"
+      }
+    ]
+  },
+  "nicholls-state-university": {
+    "nickname": "Colonels",
+    "city": "Thibodaux",
+    "state": "LA",
+    "foundingYear": 1948,
+    "universityType": "Public university",
+    "enrollment": 6500,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Nicholls State University traces its roots to 1948 in Thibodaux. The Colonels compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#C41230",
+        "approximate": true
+      },
+      {
+        "name": "Gray",
+        "hex": "#B2B2B2",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nicholls.sidearmsports.com/documents/2026/8/26/NICH_26_-_Game_1_-_MVSU.pdf#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.nicholls.edu/about/"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/nicholls-state-university-colors/"
+      }
+    ]
+  },
+  "northwestern-state-university": {
+    "nickname": "Demons",
+    "city": "Natchitoches",
+    "state": "LA",
+    "foundingYear": 1884,
+    "universityType": "Public university",
+    "enrollment": 8402,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Northwestern State University traces its roots to 1884 in Natchitoches. The Demons compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#492F92"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Orange",
+        "hex": "#F78426"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nsudemons.com/documents/2025/12/17/25-26_WBB_media_guide.pdf#page=4"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://nsutraditions.com/our-heritage/"
+      }
+    ]
+  },
+  "southeastern-louisiana-university": {
+    "nickname": "Lions",
+    "city": "Hammond",
+    "state": "LA",
+    "foundingYear": 1925,
+    "universityType": "Public university",
+    "enrollment": 15403,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Southeastern Louisiana University traces its roots to 1925 in Hammond. The Lions compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#215732"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFC72C"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mcneese.sidearmsports.com/documents/2020/2/26/SLU_notes.pdf#page=4"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.southeastern.edu/wp-content/uploads/office-of-university-marketing-and-communications/athletics-style-guide.pdf#page=5"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lionsports.net/documents/2021/7/14/slu_style_guide_062221.pdf#page=4"
+      }
+    ]
+  },
+  "stephen-f-austin-state-university": {
+    "nickname": "Lumberjacks",
+    "city": "Nacogdoches",
+    "state": "TX",
+    "foundingYear": 1923,
+    "universityType": "Public university",
+    "enrollment": 11205,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Stephen F. Austin State University opened in Nacogdoches in 1923. The Lumberjacks compete in the Southland Conference, including in football.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#5F259F"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/sfajacks.com/documents/2026/7/24/2026_SFA_Football_SLC_Opening_Drive_One_Sheeter.pdf?timestamp=20260724023424#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://sfajacks.com/documents/download/2022/9/27/VB___TSU_Game_Notes.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.sfasu.edu/docs/procurement-business-services/internal-campus-suppliers.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.sfasu.edu/docs/financial-reporting/afr2023.pdf#page=11"
+      }
+    ]
+  },
+  "texas-a-m-university-corpus-christi": {
+    "nickname": "Islanders",
+    "city": "Corpus Christi",
+    "state": "TX",
+    "foundingYear": 1947,
+    "universityType": "Public university",
+    "enrollment": 12203,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Texas A&M University-Corpus Christi traces its roots to 1947 in Corpus Christi. The Islanders compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#0067C5",
+        "approximate": true
+      },
+      {
+        "name": "Green",
+        "hex": "#007F3E",
+        "approximate": true
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2026/11/22/7_Texas_A_M_Corpus_Christi.pdf#page=5"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.tamucc.edu/marketing-and-communications/assets/documents/2025-26_undergraduate_viewbook#page=3"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/texas-am-corpus-christi-colors/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www3.tamucc.edu/about-us/"
+      }
+    ]
+  },
+  "the-university-of-texas-rio-grande-valley": {
+    "nickname": "Vaqueros",
+    "city": "Edinburg and Brownsville",
+    "state": "TX",
+    "foundingYear": 2015,
+    "universityType": "Public university",
+    "enrollment": 36466,
+    "enrollmentPeriod": "Fall 2026, first day",
+    "intro": "The University of Texas Rio Grande Valley traces its roots to 2015 in Edinburg and Brownsville. The Vaqueros compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "UTRGV Orange",
+        "hex": "#FF5E17"
+      },
+      {
+        "name": "UTRGV Gray",
+        "hex": "#646469"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utpabroncs.com/documents/2026/1/30/UTRGV_at_UIW_Game_Notes_013126.pdf#page=2"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.utrgv.edu/newsroom/2026/08/26/seventh-consecutive-first-day-enrollment-record.htm"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utpabroncs.com/documents/2024/9/19/UTRGV_Athletics_Branding_Guide_2022_Updated.pdf#page=5"
+      }
+    ]
+  },
+  "university-of-the-incarnate-word": {
+    "nickname": "Cardinals",
+    "city": "San Antonio",
+    "state": "TX",
+    "foundingYear": 1881,
+    "universityType": "Private Catholic university",
+    "enrollment": 10319,
+    "enrollmentPeriod": "2025 State of the University, global enrollment",
+    "intro": "University of the Incarnate Word traces its roots to 1881 in San Antonio. The Cardinals compete in the Southland Conference.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#CB333B"
+      },
+      {
+        "name": "Black",
+        "hex": "#231F20"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://uiwcardinals.com/sports/2024/6/7/athletic-communications.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://my.uiw.edu/parents/uiwataglance.html"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.uiw.edu/president/_docs/state-of-the-university-uiw-2025.pdf#page=10"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cardinalathletics.com/documents/2019/4/8/2019_UIW_Athletics_Style_Guide.pdf#page=2"
+      }
+    ]
+  },
+  "alabama-a-m-university": {
+    "nickname": "Bulldogs",
+    "city": "Normal",
+    "state": "AL",
+    "foundingYear": 1875,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 7432,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Alabama A&M University traces its roots to 1875 in Normal. The Bulldogs compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#61162D"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/aamusports.com/documents/2026/5/14/AAMU_Visiting_Team_Guide26.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.aamu.edu/about/administrative-offices/marketing-communication-advancement/marketing-public-relations/brand-guidelines.html"
+      }
+    ]
+  },
+  "alabama-state-university": {
+    "nickname": "Hornets",
+    "city": "Montgomery",
+    "state": "AL",
+    "foundingYear": 1867,
+    "universityType": "Public historically Black university",
+    "enrollment": 4565,
+    "enrollmentPeriod": "Fall 2025 financial statements",
+    "intro": "Alabama State University traces its roots to 1867 in Montgomery. The Hornets compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Old Gold",
+        "hex": "#C99700",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bamastatesports.com/documents/2026/8/13/2026_Media_Day_Packet2.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.alasu.edu/administration/business-and-finance/financial-statements-fy2025.pdf#page=16"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/alabama-state-university-colors/"
+      }
+    ]
+  },
+  "alcorn-state-university": {
+    "nickname": "Braves",
+    "city": "Lorman",
+    "state": "MS",
+    "foundingYear": 1871,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 2995,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Alcorn State University traces its roots to 1871 in Lorman. The Braves compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#46166A",
+        "approximate": true
+      },
+      {
+        "name": "Gold",
+        "hex": "#E9A713",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/alcorn.sidearmsports.com/documents/2026/1/1/WBB_Game_Notes12.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.alcorn.edu/marketing-and-communication/identity-standards/"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/alcorn-state-university-colors/"
+      }
+    ]
+  },
+  "bethune-cookman-university": {
+    "nickname": "Wildcats",
+    "city": "Daytona Beach",
+    "state": "FL",
+    "foundingYear": 1904,
+    "universityType": "Private historically Black university",
+    "enrollment": 3552,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Bethune-Cookman University traces its roots to 1904 in Daytona Beach. The Wildcats compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Maroon (PMS 209)",
+        "hex": "#6F263D",
+        "approximate": true
+      },
+      {
+        "name": "Gold (PMS 130)",
+        "hex": "#F2A900",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://bcuathletics.com/sports/2022/4/6/b-cu-quick-facts.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.cookman.edu/_migrated-binaries/comms/_files/b-cu-brand-guidelines.pdf#page=4"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/bethune-cookman-university-colors/"
+      }
+    ]
+  },
+  "florida-a-m-university": {
+    "nickname": "Rattlers",
+    "city": "Tallahassee",
+    "state": "FL",
+    "foundingYear": 1887,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 9800,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Florida A&M University traces its roots to 1887 in Tallahassee. The Rattlers compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Orange",
+        "hex": "#F4811F"
+      },
+      {
+        "name": "Green",
+        "hex": "#008344"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/aamusports.com/documents/2026/7/29/2026_SWAC_Football_Media_Guide.pdf#page=13"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://static.famuathletics.com/custompages/pdf9/4488310.pdf#page=35"
+      }
+    ]
+  },
+  "grambling-state-university": {
+    "nickname": "Tigers",
+    "city": "Grambling",
+    "state": "LA",
+    "foundingYear": 1901,
+    "universityType": "Public historically Black university",
+    "enrollment": 5438,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Grambling State University traces its roots to 1901 in Grambling. The Tigers compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Gold",
+        "hex": "#ECAA00",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/aamusports.com/documents/2026/7/29/2026_SWAC_Football_Media_Guide.pdf#page=15"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://gram.edu/aboutus/facts/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://gram.edu/aboutus/administration/advancement/licensing/docs/grambling%20logo%20sheet.pdf#page=1"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/grambling-state-university-colors/"
+      }
+    ]
+  },
+  "jackson-state-university": {
+    "nickname": "Tigers",
+    "city": "Jackson",
+    "state": "MS",
+    "foundingYear": 1877,
+    "universityType": "Public historically Black university",
+    "enrollment": 7080,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Jackson State University traces its roots to 1877 in Jackson. The Tigers compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#002147"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/aamusports.com/documents/2026/7/29/2026_SWAC_Football_Media_Guide.pdf#page=17"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/jacksonstateu.sidearmsports.com/documents/2025/6/2/Brand_Style_Guide.pdf#page=14"
+      }
+    ]
+  },
+  "mississippi-valley-state-university": {
+    "nickname": "Delta Devils",
+    "city": "Itta Bena",
+    "state": "MS",
+    "foundingYear": 1950,
+    "universityType": "Public historically Black university",
+    "enrollment": 2276,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Mississippi Valley State University traces its roots to 1950 in Itta Bena. The Delta Devils compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Forest Green",
+        "hex": "#00703C"
+      },
+      {
+        "name": "Red",
+        "hex": "#E51937"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mvsusports.com/documents/2026/7/14/2026_MVSU_Media_Day.pdf#page=6"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://mvsusports.com/sports/2012/8/13/MTEN_0813124336.aspx"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mvsusports.com/documents/2026/3/25/MVSU_Style_Sheet.pdf#page=1"
+      }
+    ]
+  },
+  "prairie-view-a-m-university": {
+    "nickname": "Panthers",
+    "city": "Prairie View",
+    "state": "TX",
+    "foundingYear": 1876,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 10085,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "Prairie View A&M University traces its roots to 1876 in Prairie View. The Panthers compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#582C83"
+      },
+      {
+        "name": "Gold",
+        "hex": "#EAAA00"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pvamu.sidearmsports.com/documents/2026/7/13/Football_SWAC_Media_Day_2026_W-EDITS-final_cover.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.pvamu.edu/marcomm/resources/colors/"
+      }
+    ]
+  },
+  "southern-university-baton-rouge": {
+    "nickname": "Jaguars",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "foundingYear": 1880,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 7091,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Southern University traces its roots to 1880 in Baton Rouge. The Jaguars compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Columbia Blue",
+        "hex": "#69B3E7",
+        "approximate": true
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFC72C",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.amazonaws.com/swac.org/documents/2026/7/29/2026_SWAC_Football_Media_Guide.pdf#page=23"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.subr.edu/assets/subr/MediaRelations/SU-visual-style-guide_Oct2024.pdf#page=3"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/southern-university-colors/"
+      }
+    ]
+  },
+  "texas-southern-university": {
+    "nickname": "Tigers",
+    "city": "Houston",
+    "state": "TX",
+    "foundingYear": 1927,
+    "universityType": "Public historically Black university",
+    "enrollment": 8300,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Texas Southern University traces its roots to 1927 in Houston. The Tigers compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#6F263D",
+        "approximate": true
+      },
+      {
+        "name": "Gray",
+        "hex": "#A2AAAD",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/athletics.tsu.edu/documents/2026/7/14/26PRSPECTUSRSV.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://tsu.edu/about/administration/marketing-and-communications/documents/tsu-brand-standard-guidelines_0322.pdf#page=37"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/texas-southern-university-colors/"
+      }
+    ]
+  },
+  "university-of-arkansas-pine-bluff": {
+    "nickname": "Golden Lions",
+    "city": "Pine Bluff",
+    "state": "AR",
+    "foundingYear": 1873,
+    "universityType": "Public historically Black land-grant university",
+    "enrollment": 2625,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "University of Arkansas at Pine Bluff traces its roots to 1873 in Pine Bluff. The Golden Lions compete in the Southwestern Athletic Conference.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      },
+      {
+        "name": "Gold",
+        "hex": "#EEB310",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/aamusports.com/documents/2026/7/29/2026_SWAC_Football_Media_Guide.pdf#page=27"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://uapblionsroar.com/sports/2010/8/11/gen_0811103435.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://uapb.edu/administration/institutional-advancement/office-of-communications/branding-standards/"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/university-of-arkansas-pine-bluff-colors/"
+      }
+    ]
+  },
+  "oral-roberts-university": {
+    "nickname": "Golden Eagles",
+    "city": "Tulsa",
+    "state": "OK",
+    "foundingYear": 1963,
+    "universityType": "Private Christian university",
+    "enrollment": 6504,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Oral Roberts University traces its roots to 1963 in Tulsa. The Golden Eagles compete in the The Summit League.",
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#011E41"
+      },
+      {
+        "name": "Vegas Gold",
+        "hex": "#C6B784"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://arkansasrazorbacks.com/wp-content/uploads/2026/12/ORU-MBB-Game-Notes-UA.pdf#page=1"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/oruathletics.com/documents/2025/3/19/ORU_Style_Guide_2024__1_.pdf#page=1"
+      }
+    ]
+  },
+  "south-dakota-state-university": {
+    "nickname": "Jackrabbits",
+    "city": "Brookings",
+    "state": "SD",
+    "foundingYear": 1881,
+    "universityType": "Public land-grant university",
+    "enrollment": 12139,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "South Dakota State University traces its roots to 1881 in Brookings. The Jackrabbits compete in the The Summit League and play football in the Missouri Valley Football Conference.",
+    "colors": [
+      {
+        "name": "Yellow (PMS 109)",
+        "hex": "#FFD100",
+        "approximate": true
+      },
+      {
+        "name": "Blue (PMS 286)",
+        "hex": "#0032A0",
+        "approximate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://dezdxn3kbev13.cloudfront.net/sports/2022/7/14/quick-facts"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://gojacks.com/documents/download/2017/7/17/Logos.pdf#page=3"
+      },
+      {
+        "label": "Third-party digital swatch reference",
+        "url": "https://usteamcolors.com/south-dakota-state-university-colors/"
+      },
+      {
+        "label": "2026 football conference standings",
+        "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "missouri-valley-football",
+      "name": "Missouri Valley Football Conference"
+    }
+  },
+  "university-of-missouri-kansas-city": {
+    "nickname": "Roos",
+    "city": "Kansas City",
+    "state": "MO",
+    "foundingYear": 1933,
+    "universityType": "Public research university",
+    "enrollment": 15000,
+    "enrollmentPeriod": "Athletics quick facts, more than 15,000",
+    "intro": "University of Missouri-Kansas City traces its roots to 1933 in Kansas City. The Roos compete in the The Summit League.",
+    "colors": [
+      {
+        "name": "Roos Blue",
+        "hex": "#004B87"
+      },
+      {
+        "name": "Roos Gold",
+        "hex": "#FFC72C"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/umkckangaroos.com/documents/2026/2/20/Kansas_City_Oral_Roberts_WBB_2_21_Game_Notes.pdf?timestamp=20260220082644#page=5"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.umsystem.edu/impact/impact-data/university-missouri-kansas-city"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.umkc.edu/brand/documents/kc-roos-identity-guide.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://trustees.umkc.edu/history/"
+      }
+    ]
+  },
+  "university-of-nebraska-at-omaha": {
+    "nickname": "Mavericks",
+    "city": "Omaha",
+    "state": "NE",
+    "foundingYear": 1908,
+    "universityType": "Public university",
+    "enrollment": 14810,
+    "enrollmentPeriod": "Fall 2026",
+    "intro": "University of Nebraska at Omaha traces its roots to 1908 in Omaha. The Mavericks compete in the The Summit League.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#0A0A0A"
+      },
+      {
+        "name": "Crimson",
+        "hex": "#D71920"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://tommiesports.com/documents/download/2026/2/28/GN_MBB_31_St._Thomas.pdf#page=8"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://static.omavs.com/custompages/oldsite/documents/2008/7/8/regionals_2008.pdf#page=3"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://growomaha.com/news-briefs/uno-welcomes-nearly-15000-students-for-fall-2026/"
+      }
+    ]
+  },
+  "university-of-north-dakota": {
+    "nickname": "Fighting Hawks",
+    "city": "Grand Forks",
+    "state": "ND",
+    "foundingYear": 1883,
+    "universityType": "Public research university",
+    "enrollment": 15844,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "University of North Dakota traces its roots to 1883 in Grand Forks. The Fighting Hawks compete in the The Summit League and play football in the Missouri Valley Football Conference.",
+    "colors": [
+      {
+        "name": "Kelly Green",
+        "hex": "#009A44"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/undsports.com/documents/2026/8/26/2026_UND_Football_Media_Guide.pdf#page=8"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/undsports.com/documents/2023/4/10/Athletics_Brand_22_Media.pdf#page=7"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://campus.und.edu/brand/brand-assets/color.html"
+      },
+      {
+        "label": "2026 football conference standings",
+        "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "missouri-valley-football",
+      "name": "Missouri Valley Football Conference"
+    }
+  },
+  "university-of-south-dakota": {
+    "nickname": "Coyotes",
+    "city": "Vermillion",
+    "state": "SD",
+    "foundingYear": 1862,
+    "universityType": "Public university",
+    "enrollment": 10405,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "University of South Dakota traces its roots to 1862 in Vermillion. The Coyotes compete in the The Summit League and play football in the Missouri Valley Football Conference.",
+    "colors": [
+      {
+        "name": "Coyote Red",
+        "hex": "#D21533"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://goyotes.com/sports/2015/3/9/USDQuickFacts.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://uncbears.com/documents/download/2026/9/1/26FB_02_UNC_Notes.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.usd.edu/-/media/Project/USD/DotEdu/About/Departments-Offices-and-Resources/Marketing-Communications-and-University-Relations/University-Brand-Toolkit/USD-Brand-Guide.pdf?rev=a2f3f631409f458dbc3de34b8c682dd0#page=1"
+      },
+      {
+        "label": "2026 football conference standings",
+        "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      }
+    ],
+    "footballConference": {
+      "slug": "missouri-valley-football",
+      "name": "Missouri Valley Football Conference"
+    }
+  },
+  "university-of-st-thomas-minnesota": {
+    "nickname": "Tommies",
+    "city": "Saint Paul",
+    "state": "MN",
+    "foundingYear": 1885,
+    "universityType": "Private Catholic university",
+    "enrollment": 6784,
+    "enrollmentPeriod": "Fall 2026, undergraduate including Dougherty Family College",
+    "intro": "University of St. Thomas traces its roots to 1885 in Saint Paul. The Tommies compete in the The Summit League and play football in the Pioneer Football League.",
+    "colors": [
+      {
+        "name": "Tommie Purple",
+        "hex": "#512773"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Gray",
+        "hex": "#98999B"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tommiesports.com/documents/2024/12/9/24BrandingGuide.pdf?timestamp=20241209024917#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.stthomas.edu/about/quick-facts/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://news.stthomas.edu/st-thomas-enrollment-remains-steady-strong/"
+      },
+      {
+        "label": "2026 football conference standings",
+        "url": "https://pioneer-football.org/standings.aspx?standings=19"
+      }
+    ],
+    "footballConference": {
+      "slug": "pioneer-football-league",
+      "name": "Pioneer Football League"
+    }
+  },
+  "abilene-christian-university": {
+    "nickname": "Wildcats",
+    "city": "Abilene",
+    "state": "TX",
+    "foundingYear": 1906,
+    "universityType": "Private Christian university",
+    "enrollment": 7900,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Abilene Christian University traces its roots to 1906 in Abilene. The Wildcats compete in the United Athletic Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#4F2170"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://acusports.com/documents/download/2026/11/2/2026-27_ACU_WBB_Game_Notes_Howard_Payne.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://acu.edu/wp-content/uploads/2024/10/ACU_Branding-and-Editorial-style-guide.pdf#page=12"
+      }
+    ]
+  },
+  "austin-peay-state-university": {
+    "nickname": "Governors",
+    "city": "Clarksville",
+    "state": "TN",
+    "foundingYear": 1927,
+    "universityType": "Public university",
+    "enrollment": 11185,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Austin Peay State University traces its roots to 1927 in Clarksville. The Governors compete in the United Athletic Conference.",
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#C41E3A"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/apsugovernors.com/documents/2026/8/24/G1_GW.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://letsgopeay.com/sports/2015/1/5/GEN_0105153839.aspx?id=441"
+      }
+    ]
+  },
+  "eastern-kentucky-university": {
+    "nickname": "Colonels",
+    "city": "Richmond",
+    "state": "KY",
+    "foundingYear": 1906,
+    "universityType": "Public university",
+    "enrollment": 15008,
+    "enrollmentPeriod": "Reported in school or athletics quick facts",
+    "intro": "Eastern Kentucky University traces its roots to 1906 in Richmond. The Colonels compete in the United Athletic Conference.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#861F41"
+      },
+      {
+        "name": "Gray",
+        "hex": "#C5CFDA"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ekusports.com/documents/2026/2/26/31_-_EKU_25-26_WBB_Notes_BELL.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://www.eku.edu/in/guides/branding-information/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.eku.edu/about/eku-history/"
+      }
+    ]
+  },
+  "tarleton-state-university": {
+    "nickname": "Texans",
+    "city": "Stephenville",
+    "state": "TX",
+    "foundingYear": 1899,
+    "universityType": "Public university",
+    "enrollment": 28000,
+    "enrollmentPeriod": "Fall 2026, more than 28,000",
+    "intro": "Tarleton State University traces its roots to 1899 in Stephenville. The Texans compete in the United Athletic Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#4F2D7F"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://tarletonsports.com/sports/2014/8/13/GEN_0813145204.aspx"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.tarleton.edu/president/2026/10/08/2026-state-of-the-university-tarleton-state-made-for-more/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.tarleton.edu/brand/university-colors/"
+      }
+    ]
+  },
+  "university-of-arkansas-at-little-rock": {
+    "nickname": "Trojans",
+    "city": "Little Rock",
+    "state": "AR",
+    "foundingYear": 1927,
+    "universityType": "Public university",
+    "enrollment": 8026,
+    "enrollmentPeriod": "Fall 2025",
+    "intro": "University of Arkansas at Little Rock traces its roots to 1927 in Little Rock. The Trojans compete in the United Athletic Conference.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#6E2639"
+      },
+      {
+        "name": "Silver",
+        "hex": "#A7A9AC"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://ualr.edu/administration/fast-facts/"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://ualr.edu/communications/wp-content/uploads/sites/216/2025/06/LR-Athletics-Brand-Identity_2025-update_web.pdf#page=4"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://uacsports.com/news/2025/10/10/university-of-arkansas-at-little-rock-to-join-the-united-athletic-conference.aspx"
+      }
+    ]
+  },
+  "university-of-central-arkansas": {
+    "nickname": "Bears",
+    "city": "Conway",
+    "state": "AR",
+    "foundingYear": 1907,
+    "universityType": "Public university",
+    "enrollment": 9468,
+    "enrollmentPeriod": "2026 university profile",
+    "intro": "University of Central Arkansas traces its roots to 1907 in Conway. The Bears compete in the United Athletic Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#582C83"
+      },
+      {
+        "name": "Gray",
+        "hex": "#7C878E"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://uca.edu/president/quick-facts/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://uca.edu/about-uca/"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucasports.com/documents/2022/6/10/Branding_Guideline_DIGITAL.pdf#page=2"
+      }
+    ]
+  },
+  "university-of-north-alabama": {
+    "nickname": "Lions",
+    "city": "Florence",
+    "state": "AL",
+    "foundingYear": 1830,
+    "universityType": "Public university",
+    "enrollment": 11200,
+    "enrollmentPeriod": "2026 athletics quick facts",
+    "intro": "University of North Alabama traces its roots to 1830 in Florence. The Lions compete in the United Athletic Conference.",
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#592B8A"
+      },
+      {
+        "name": "Gold",
+        "hex": "#FFB92A"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/una.sidearmsports.com/documents/2026/7/25/2026_FB_Record_Book_Final.pdf#page=2"
+      },
+      {
+        "label": "Branding reference",
+        "url": "https://apps.una.edu/brand/visual-identity/colors/"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://catalog.una.edu/graduate/general-information/history-location/"
+      }
+    ]
+  },
+  "university-of-texas-at-arlington": {
+    "nickname": "Mavericks",
+    "city": "Arlington",
+    "state": "TX",
+    "foundingYear": 1895,
+    "universityType": "Public research university",
+    "enrollment": 31165,
+    "enrollmentPeriod": "Fall 2026 preliminary count, undergraduate",
+    "intro": "University of Texas at Arlington traces its roots to 1895 in Arlington. The Mavericks compete in the United Athletic Conference.",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#0064B1"
+      },
+      {
+        "name": "Orange",
+        "hex": "#F58025"
+      }
+    ],
+    "sources": [
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utamavs.com/documents/2026/6/25/UTA_Athletics_Quick_Facts.pdf#page=1"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.uta.edu/about/fast-facts"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.uta.edu/news/news-releases/2026/09/17/uta-sets-another-record-for-incoming-students"
+      },
+      {
+        "label": "School, athletics, or conference reference",
+        "url": "https://www.uta.edu/administration/mme/brand-standards/digital-branding"
+      }
+    ]
   }
 }
