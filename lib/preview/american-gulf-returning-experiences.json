@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "uab-blazer-walk",
+    "school": "uab",
+    "football": true,
+    "title": "Blazer Walk: The Team Arrives, and the Crowd Says Hello",
+    "intro": "Before UAB football takes the field in Birmingham, there is a moment when the day's excitement is still gathering outside the stadium.",
+    "body": "Before UAB football takes the field in Birmingham, there is a moment when the day's excitement is still gathering outside the stadium.",
+    "official": null
+  },
+  {
+    "slug": "uab-blazer-village",
+    "school": "uab",
+    "football": true,
+    "title": "Blazer Village: A Gathering Before the Birmingham Game",
+    "intro": "One of the best ways to learn about a university is to spend time with its people before a sporting event.",
+    "body": "One of the best ways to learn about a university is to spend time with its people before a sporting event.",
+    "official": null
+  },
+  {
+    "slug": "rice-train-horn",
+    "school": "rice",
+    "football": true,
+    "title": "A Train Horn for Rice: The New Sound of a Touchdown",
+    "intro": "In 2025, Rice football added something that makes a touchdown difficult to miss: a train horn.",
+    "body": "In 2025, Rice football added something that makes a touchdown difficult to miss: a train horn.",
+    "official": null
+  }
+]
