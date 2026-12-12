@@ -69,7 +69,15 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"] },
   ],
   "georgia-state": { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"], schools: ["georgia-southern"] },
+  "south-alabama": { id: "battle-for-the-belt", name: "South Alabama–Troy rivalry", teams: ["men", "women"], schools: ["south-alabama", "troy"] },
+  troy: { id: "battle-for-the-belt", name: "South Alabama–Troy rivalry", teams: ["men", "women"], schools: ["south-alabama", "troy"] },
+  "southern-mississippi": [
+    { id: "battle-for-the-bell", name: "Tulane–Southern Miss rivalry", teams: ["men"], schools: ["tulane"] },
+    { id: "southern-miss-louisiana-basketball", name: "Southern Miss–Louisiana rivalry", teams: ["men"], schools: ["louisiana"], standalone: true },
+    { id: "latech-southernmiss", name: "Louisiana Tech–Southern Miss rivalry", teams: ["women"], schools: ["louisiana-tech"] },
+  ],
   louisiana: [
+    { id: "southern-miss-louisiana-basketball", name: "Southern Miss–Louisiana rivalry", teams: ["men"], schools: ["southern-mississippi"], standalone: true },
     { id: "louisiana-louisiana-tech-basketball", name: "Louisiana–Louisiana Tech rivalry", teams: ["men", "women"], schools: ["louisiana", "louisiana-tech"], standalone: true },
     { id: "battle-on-the-bayou", name: "Louisiana–ULM rivalry", teams: ["men", "women"] },
   ],
@@ -78,6 +86,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "i-20-showdown", name: "I-20 Showdown", teams: ["men", "women"], schools: ["louisiana-tech", "louisiana-monroe"] },
   ],
   "louisiana-tech": [
+    { id: "latech-southernmiss", name: "Louisiana Tech–Southern Miss rivalry", teams: ["women"], schools: ["southern-mississippi"] },
     { id: "louisiana-louisiana-tech-basketball", name: "Louisiana–Louisiana Tech rivalry", teams: ["men", "women"], schools: ["louisiana", "louisiana-tech"], standalone: true },
     { id: "i-20-showdown", name: "I-20 Showdown", teams: ["men", "women"], schools: ["louisiana-tech", "louisiana-monroe"] },
   ],
@@ -196,6 +205,9 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "south-alabama": { feature: "south-alabama-hancock-whitney-stadium", experience: "south-alabama-jaguar-prowl", rivalry: "battle-for-the-belt", title: "Battle for the Belt" },
+  "southern-mississippi": { feature: "southern-mississippi-eagle-walk", rivalry: "battle-for-the-bell", title: "Battle for the Bell" },
+  troy: { feature: "troy-trojan-walk", rivalry: "battle-for-the-belt", title: "Battle for the Belt" },
   "louisiana-monroe": { feature: "louisiana-monroe-warhawk-walk", rivalry: "battle-on-the-bayou", title: "Battle on the Bayou" },
   "old-dominion": { feature: "old-dominion-monarch-march" },
   louisiana: { feature: "louisiana-the-swamp", rivalry: "battle-on-the-bayou", title: "Battle on the Bayou" },
