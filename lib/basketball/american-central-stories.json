@@ -1,0 +1,193 @@
+{
+  "sources": {
+    "american-central-1": [
+      "Tulsa Athletics, Donald W. Reynolds Center",
+      "https://tulsahurricane.com/sports/2015/6/5/MBB_0605150831"
+    ],
+    "american-central-2": [
+      "Tulsa Athletics, first men’s and women’s games",
+      "https://tulsahurricane.com/sports/2015/6/9/facilities"
+    ],
+    "american-central-3": [
+      "Tulsa Athletics, women’s home schedule and Education Day",
+      "https://tulsahurricane.com/sports/womens-basketball/schedule"
+    ],
+    "american-central-4": [
+      "Tulane Athletics, history of the Uptown fieldhouse and renovation",
+      "https://tulanegreenwave.com/documents/download/2017/11/8/2017_18_WBB_Media_Guide_Web.pdf#page=8"
+    ],
+    "american-central-5": [
+      "Tulane Athletics, opening date and original gymnasium name",
+      "https://tulanegreenwave.com/documents/download/2023/6/27/2022-23_WBB_Media_Guide.pdf#page=7"
+    ],
+    "american-central-6": [
+      "Tulane Athletics, 2026 Education Day with Alcorn State",
+      "https://tulanegreenwave.com/news/2026/11/20/womens-basketball-tulane-bests-alcorn-on-education-day"
+    ],
+    "american-central-7": [
+      "Tulane Athletics, Education Day venue and start time",
+      "https://tulanegreenwave.com/news/2026/11/19/womens-basketball-tulane-closes-out-homestand-with-education-day-against-alcorn-state"
+    ]
+  },
+  "articles": {
+    "tulsa-men": {
+      "title": "The December Tulsa came home to Reynolds",
+      "refs": [
+        "american-central-1",
+        "american-central-2"
+      ],
+      "body": [
+        "When Tulsa’s men played Cleveland State at the Reynolds Center in December 1998, the game gave fans their first look at the new on-campus basketball home. The building is at Harvard Avenue and 11th Street. If you go with a Tulsa fan who remembers the change, ask how they used to make plans for the game. A person who knows the center from a recent visit may be able to give you directions, while somebody who was there at the beginning can describe what it was like for everybody to learn the same walk together.",
+        "The men and women share Reynolds. If you’re bringing somebody to a men’s game, give them a minute to stand with you before you head for the row. A visitor who knows the campus from someplace other than basketball can tell you which part of the walk looks familiar. Someone who has never been can ask where they’ll be able to see the benches. Let them look out from the seats and decide which part of the floor they can follow easily.",
+        "Once play starts, give one person the ball to watch and another person the teammate running toward the outside of the court. See which player makes room for the next pass. At the whistle, compare what each of you saw. A kid who’s learning to follow the game may be able to tell you why a player was open even though they never looked at who threw the ball. It’s a good observation to take along to another game in the same room.",
+        "The next time you come to Tulsa basketball, see if the newest person in your group can show somebody how to get to their seat. They might choose a landmark from the walk you made together or point to where they want to find the floor again. The people who learned the building on that first December night had to do the same thing, one visit at a time."
+      ],
+      "school": "tulsa",
+      "sports": [
+        "men"
+      ],
+      "deck": "A new campus arena gave Tulsa men’s basketball a different place to meet in 1998."
+    },
+    "tulsa-women": {
+      "title": "A morning for new Tulsa fans",
+      "refs": [
+        "american-central-3",
+        "american-central-2"
+      ],
+      "body": [
+        "The Tulsa women’s home schedule marks an Education Day game at the Reynolds Center. A school group can use the current listing to figure out when to visit and which team the Golden Hurricane will be playing. For a child seeing college basketball for the first time, there’s something especially simple about getting to the room with friends who are also trying to find out where the floor is. Let them take their seats and choose what they want to look for before somebody explains everything already happening there.",
+        "Tulsa played its first women’s game in Reynolds in January 1999 against Air Force. Somebody who saw that game had the chance to decide what part of a new building they’d remember. A class coming in much later has the same little job. They might find out which bench Tulsa uses or where the team comes together when play stops. Ask them how much of that they can see from where they’re sitting. A more experienced fan might be used to looking somewhere else.",
+        "Once the ball is in play, give a new visitor a narrow piece of the court to follow for a minute. They may see somebody come back to help a teammate after everyone else has started to look toward the basket. At a break, let them tell you what they caught. A teammate who barely touched the ball can give them a whole possession to talk about, and another person may have noticed enough of the same thing to explain what happened next.",
+        "If a school date doesn’t work for you, use the same idea at a regular home game. Ask the youngest fan to pick out a player as the teams get ready. Let them decide what part of the building they would show somebody else next time. They can come away with a first memory of the Reynolds Center that belongs to the way they saw the women play that day."
+      ],
+      "school": "tulsa",
+      "sports": [
+        "women"
+      ],
+      "deck": "Education Day gives Tulsa’s women another way to welcome visitors to the Reynolds Center."
+    },
+    "tulane-men": {
+      "title": "What stayed at the Fieldhouse",
+      "refs": [
+        "american-central-4",
+        "american-central-5"
+      ],
+      "body": [
+        "If you’re taking a friend to Tulane men’s basketball, ask whether anybody in the group has heard the building called Tulane Gymnasium. The room now goes by Fogelman Arena in the Devlin Fieldhouse. The school traces it back to 1933 on its Uptown campus. The renovation that brought the Devlin name also sought to preserve parts of the original building. Somebody who comes to see the Green Wave can look around the room and ask which details someone from a much earlier visit would still recognize.",
+        "A fan who knows the walk to the door may be able to tell you where they used to wait for friends before going in. A visitor who hasn’t taken that walk before might already know what they want to look for once they sit down. Give them time to find the players from wherever they can see the floor. A child who has only been in a basketball gym at school can still pick out a drill or the way somebody gets ready for a pass before it’s their turn.",
+        "During the game, have one person watch the ball and another follow the teammate who keeps moving without it. See if you can explain where a pass went during the next break. The person who caught the beginning of somebody’s move may remember a very different part of the room than the person who saw the shot go up. That’s part of how two people can carry away different memories from one basketball evening.",
+        "Tulane’s women share the building. If another home date gives you a chance to come back for them, keep the meeting place that worked and give a new friend time to see where the floor opens up. They might ask what people used to call the building or which angle you like best. The room has held a lot of that conversation since the thirties. The team you chose to come and see gives you a fresh reason to keep it going."
+      ],
+      "school": "tulane",
+      "sports": [
+        "men"
+      ],
+      "deck": "Tulane renovated a basketball home that Uptown had known since 1933."
+    },
+    "tulane-women": {
+      "title": "A school morning in Uptown",
+      "refs": [
+        "american-central-6",
+        "american-central-5"
+      ],
+      "body": [
+        "When Tulane’s women hosted Alcorn State in November 2026 for Education Day, hundreds of local schoolchildren came to Fogelman Arena in the Devlin Fieldhouse. A new visitor could begin with an ordinary question about getting to their seat and end up watching which player the team looks for when someone is ready to pass. Check Tulane’s current announcements if you’re planning a school outing. The game’s date and the way groups get inside can be different from one year to another.",
+        "The Tulane women played on the formal opening date of the renovated Fieldhouse in November 2012. A person who sat with a friend when the building was rededicated might come back with a child who’s still learning the way to the court. Give that kid a chance to look around for a bit. Somebody who can see a bench clearly can tell an older fan which teammate keeps getting up when a play begins. A person elsewhere may be able to explain why somebody moved into a different part of the floor just before the ball arrived.",
+        "At the first break, ask a classmate or relative what part of the game they saw as soon as they started to pay attention. The youngest visitor might catch the moment a Green Wave player turns back to help her team. A person sitting a little farther over may recognize what that did for the next move. No one needs to remember every possession to have something meaningful to tell the group afterward.",
+        "If your family can’t make a school date, find another chance to see the women in Uptown. Bring the same questions and let the newest fan tell you what they’d like to look for. They may be ready to bring somebody else the next time they’re headed to the Fieldhouse. A young visitor who learned the route with a class can help a friend find their seat and a new thing to see from it."
+      ],
+      "school": "tulane",
+      "sports": [
+        "women"
+      ],
+      "deck": "An Education Day crowd gives the Green Wave a new group of young fans to welcome."
+    }
+  },
+  "experiences": [
+    {
+      "title": "Find your way to Reynolds Center",
+      "refs": [
+        "american-central-1",
+        "american-central-2"
+      ],
+      "body": [
+        "A good place to begin a Tulsa basketball trip is at the corner the university uses to describe the building. Reynolds Center sits near Harvard Avenue and 11th Street. It opened in December 1998, and the men and women played their first games there a few weeks apart. Pick a meeting place everybody can find before heading inside. If someone who already knows campus will bring a first-time visitor, have them agree on which part of the walk to make together.",
+        "There’s time to get your bearings once everyone has found the row. Ask a new fan whether they can tell which bench Tulsa uses and how much of the floor they can see from their seat. A person who knows the team may want to watch whichever end they expect the Golden Hurricane to attack first. Somebody else can look across the floor and see how players are moving to find space before the person with the ball decides where to pass.",
+        "If you’ve taken somebody who remembers the first seasons at Reynolds, ask whether they first came to see the men or women. They may remember where they sat and who helped them find the court long before they can tell you who scored. Let a younger fan tell you what’s easiest to see from your seats today. At a break, ask them whether a player they’ve been following had a part in a play somebody else remembered for the final shot.",
+        "Return for the other Tulsa team if you have another opening in your calendar. Use the meeting place you picked and let the person who knew the least about the building on the first trip give somebody directions. They can explain where they saw the floor and have someone new to show what the Golden Hurricane looks like once the players come out to warm up."
+      ],
+      "school": "tulsa",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "tulsa-basketball-reynolds-center",
+      "venue": "Donald W. Reynolds Center, Tulsa",
+      "deck": "Visit the Golden Hurricane’s shared campus basketball home.",
+      "visit": "Confirm your team and date and consult Tulsa’s current venue and ticket guidance."
+    },
+    {
+      "title": "Join a Tulsa women’s Education Day",
+      "refs": [
+        "american-central-3"
+      ],
+      "body": [
+        "Look for the Education Day listing when you’re deciding when to bring a class to Tulsa women’s basketball. Tulsa marks the occasion on its home schedule at Reynolds Center. A school game can give a child who has never seen basketball at a university a friendly way into the room. Find out what current instructions apply to your group. Let the students know where to meet before they have to think about finding the seats and working out which part of the floor belongs to each team.",
+        "Give each child a little time to find something they recognize. A person who has seen a warmup at their own school may be able to tell you what somebody is doing with the ball before the team ever lines up. Another child might notice a coach waiting for everybody to get together on the sideline. Ask what they think will happen when the players come out from the bench. At the next whistle, they can tell you if they found the answer.",
+        "As the game gets moving, have two people choose different parts of the floor to watch. One can follow the ball while somebody else watches a Tulsa teammate step toward a likely opening. Give both of them a chance to describe the next pass once play stops. A child who came with friends may be better at remembering what somebody did after giving the ball up than at remembering who took the shot. Both are good details to take back to school.",
+        "If your family comes on an ordinary home date, use the same idea. Let a younger visitor pick one player or one place to look, then ask what caught their attention. The game can give somebody a new thing to talk about from whatever seat they found on their first trip. They may already be able to tell a friend where to meet if they come again and what part of the building they’d like to show them before the next game begins."
+      ],
+      "school": "tulsa",
+      "sports": [
+        "women"
+      ],
+      "id": "tulsa-womens-education-day",
+      "venue": "Donald W. Reynolds Center, Tulsa",
+      "deck": "Plan a school-group outing to see the Golden Hurricane.",
+      "visit": "Check the current women’s schedule and contact Tulsa for school-group registration and arrival information."
+    },
+    {
+      "title": "Take the Uptown walk to the Fieldhouse",
+      "refs": [
+        "american-central-4",
+        "american-central-5"
+      ],
+      "body": [
+        "If a friend says they’re going to Devlin Fieldhouse for basketball, they may also use the name Fogelman Arena. Both names describe the home Tulane’s teams share in Uptown. The building dates to 1933. A renovation brought the Devlin name and kept features of the earlier gym in view. A visitor who knows New Orleans from events in other parts of town can use a basketball trip to learn a different walk with somebody who already gets to campus that way.",
+        "Give the newest person enough time to stay with the group on the last part of the walk. Pick a spot everyone can find again afterward and give yourselves a minute after finding the seats to see how the floor fits into the room. A child may want to find the bench. Somebody who’s been there before can tell you which corner they can watch most easily from this row. Ask how many times they’ve sat where they could see the same thing.",
+        "Once play begins, have somebody in your group keep following a player after the rest of you look away. They may see the player help somebody get room without ever receiving the ball back. At a break, ask what they caught and tell them what was happening where you were looking. A new visitor can have a view of the game you hadn’t expected, even if the people nearby have spent years seeing the Green Wave from the same part of the room.",
+        "If you come back for the other Tulane team, ask the first-time visitor whether they can remember how they found their seat before tipoff. Have them explain it to another guest. The name on the ticket and the route into the Fieldhouse can be familiar when the players come out again. The new game can give them something else they’ll remember about why they took the walk to campus."
+      ],
+      "school": "tulane",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "tulane-basketball-devlin-fieldhouse",
+      "venue": "Fogelman Arena in the Devlin Fieldhouse, New Orleans",
+      "deck": "See the Green Wave in a campus basketball home built in 1933.",
+      "visit": "Confirm the venue on the team schedule and check Tulane’s current tickets, entry, and accessibility information."
+    },
+    {
+      "title": "See Tulane’s women on Education Day",
+      "refs": [
+        "american-central-6",
+        "american-central-7"
+      ],
+      "body": [
+        "When Tulane scheduled Alcorn State for Education Day in November 2026, hundreds of area students came into the Devlin Fieldhouse for women’s basketball. A future listing gives a school group a date to check and details about how the team is welcoming young visitors. If your class is coming to the Uptown campus for the first time, find where they’re supposed to meet. Give somebody new enough time to ask what they’ll be able to see before they have to get comfortable in their row.",
+        "Let the group pick out one place on the floor before the team comes out. They may want to find the players waiting near the bench or see which side they use to warm up. Ask a child what they recognize from a game at school. Another might catch a teammate signaling for a pass from farther away. Both can have an idea about what happens next before the person who knows the arena starts to explain what they’re watching.",
+        "For part of a possession, give one young person the ball to follow and another one a player away from it. When the pass arrives, ask what the second person saw first. They can compare what they were looking at without needing to call it a particular play. The story somebody remembers later might be about how a teammate saw an opening before anyone else did. Give their classmates time to answer from the view they had.",
+        "For a family visit on an ordinary game date, take those questions with you. A child who already came with a class can show their family where they first saw the floor. If the group wants to return, let somebody new choose what they want to watch from the seats. The school visit can give a young fan enough of a start to help a friend feel welcome the next time the women play in the Fieldhouse."
+      ],
+      "school": "tulane",
+      "sports": [
+        "women"
+      ],
+      "id": "tulane-womens-education-day",
+      "venue": "Fogelman Arena in the Devlin Fieldhouse, New Orleans",
+      "deck": "Bring a class to an Uptown morning with the Green Wave.",
+      "visit": "Check Tulane’s current Education Day announcement for group instructions, time, and tickets."
+    }
+  ]
+}

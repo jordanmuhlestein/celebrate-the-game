@@ -4,6 +4,19 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "battle-for-the-bell": {
+    men: {
+      schoolSlugs: ["tulane"],
+      body: [
+        "Tulane called its January 2006 men’s basketball trip to Southern Miss another chapter in a longtime rivalry. Both teams were in Conference USA then. The Green Wave made another visit to Hattiesburg in December 2026, giving basketball fans a new date to follow after the schools moved to different conferences.",
+        "If you’re seeing the schools meet on the court for the first time, take a little time with the people who know the building. Ask a Golden Eagles fan what they’d point out at home and give a Green Wave fan a chance to describe the Uptown walk to Fogelman Arena. The teams can share a trip on the basketball calendar as well as a history on the football field.",
+      ],
+      sources: [
+        { label: "Tulane Athletics · Men’s rivalry history", href: "https://tulanegreenwave.com/news/2006/1/10/Tulane_Men_Open_Conference_Slate_on_Wednesday" },
+        { label: "Tulane Athletics · December 2026 men’s game in Hattiesburg", href: "https://tulanegreenwave.com/game-center/23596" },
+      ],
+    },
+  },
   "battle-for-the-bones": {
     men: {
       schoolSlugs: ["memphis"],
