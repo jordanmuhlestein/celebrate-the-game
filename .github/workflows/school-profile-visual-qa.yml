@@ -8,7 +8,12 @@ on:
       - 'app/schools/[slug]/**'
       - 'components/experiences/**'
       - 'components/schools/**'
-      - 'components/home/DailySpotlight.tsx'
+      - 'components/home/**'
+      - 'app/page.tsx'
+      - 'app/layout.tsx'
+      - 'app/globals.css'
+      - 'scripts/check-visitor-journey-browser.mjs'
+      - 'package-lock.json'
       - 'app/WelcomeHome.module.css'
       - 'app/experiences/**'
       - 'app/conferences/**'
@@ -28,6 +33,7 @@ jobs:
     timeout-minutes: 18
     env:
       CTG_PREVIEW_FIXTURES: '1'
+      CTG_VISITOR_JOURNEY_QA: '1'
       NEXT_TELEMETRY_DISABLED: '1'
     steps:
       - name: Check out branch without persisting credentials
@@ -72,6 +78,7 @@ jobs:
             echo "No browser available on GitHub-hosted runner" >&2
             exit 1
           fi
+          node scripts/check-visitor-journey-browser.mjs "$(command -v "$browser")"
           mkdir -p out/profile-qa
           # Logo readiness: inspect the other visual school-reference surfaces,
           # without loading any credentials or using unlicensed artwork.
