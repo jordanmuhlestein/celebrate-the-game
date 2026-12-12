@@ -4,6 +4,30 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "army-navy": {
+    men: {
+      schoolSlugs: ["army", "navy"],
+      body: [
+        "Army and Navy played two basketball doubleheaders in the winter of 2026. In Annapolis the two men’s teams shared Alumni Hall with the women. The Star games later took both programs to West Point.",
+        "Give an Army or Navy fan a chance to show you how they find the court. The person who knows the other academy can take a turn on the return trip.",
+      ],
+      sources: [
+        { label: "Naval Academy Athletics · Alumni Hall doubleheader", href: "https://navysports.com/news/2026/1/22/womens-basketball-fan-information-for-the-army-navy-basketball-doubleheader.aspx" },
+        { label: "Naval Academy Athletics · West Point Star games", href: "https://navysports.com/news/2026/2/22/womens-basketball-navy-womens-basketball-comes-from-behind-and-sings-second-at-army.aspx" },
+      ],
+    },
+    women: {
+      schoolSlugs: ["army", "navy"],
+      body: [
+        "Navy’s timeline traces the women’s series to the early 1980s. The two teams played for the 2026 women’s basketball Star at West Point in February.",
+        "A person who grew up knowing the fall rivalry can choose a winter game to see with a young fan. Watch both benches for the teammates who help someone else get ready to take the floor.",
+      ],
+      sources: [
+        { label: "Naval Academy Athletics · History of the women’s series", href: "https://navysports.com/news/2016/9/14/A_Timeline_Of_Women_s_Varsity_Athletics_At_The_Naval_Academy?path=me" },
+        { label: "Naval Academy Athletics · 2026 women’s Star game", href: "https://navysports.com/news/2026/2/22/womens-basketball-navy-womens-basketball-comes-from-behind-and-sings-second-at-army.aspx" },
+      ],
+    },
+  },
   "newmexico-nmsu": {
     men: {
       schoolSlugs: ["new-mexico-state"],

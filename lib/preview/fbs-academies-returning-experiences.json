@@ -1,0 +1,20 @@
+[
+  {
+    "school": "army",
+    "slug": "army-army-navy-march-on",
+    "title": "The March-On: Army and Navy Share the Field Before Competing",
+    "intro": "Army and Navy students march on before their annual game, sharing a moment of mutual respect.",
+    "body": "Army and Navy students march on before their annual game, sharing a moment of mutual respect.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "navy",
+    "slug": "navy-brigade-march-on",
+    "title": "The Brigade March-On: Navy’s Students Take Their Place",
+    "intro": "The Brigade of Midshipmen marches on before the Army–Navy game.",
+    "body": "The Brigade of Midshipmen marches on before the Army–Navy game.",
+    "football": true,
+    "official": null
+  }
+]
