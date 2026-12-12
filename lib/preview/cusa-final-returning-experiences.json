@@ -1,0 +1,20 @@
+[
+  {
+    "school": "new-mexico-state",
+    "slug": "new-mexico-state-aggie-walk",
+    "title": "Aggie Walk: A Welcome in Las Cruces",
+    "intro": "Before New Mexico State football gets underway, there's a chance for fans to greet the people who will soon take the field.",
+    "body": "Before New Mexico State football gets underway, there's a chance for fans to greet the people who will soon take the field.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "sam-houston-state",
+    "slug": "sam-houston-paw",
+    "title": "The Bearkat Paw: A Little Symbol of Shared Spirit",
+    "intro": "At Sam Houston, a simple pawprint carries a surprising amount of school spirit.",
+    "body": "At Sam Houston, a simple pawprint carries a surprising amount of school spirit.",
+    "football": true,
+    "official": null
+  }
+]
