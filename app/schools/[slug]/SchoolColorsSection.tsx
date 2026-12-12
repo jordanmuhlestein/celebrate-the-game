@@ -33,12 +33,12 @@ function needsIvoryOutline(hex: string): boolean {
 
 /** Prefer the darkest *signature* school color, so white and cream remain
  * visible without introducing separators between the touching swatches. */
-function chooseOutlineColor(colors: readonly PilotSwatch[]): string {
+export function chooseOutlineColor(colors: readonly PilotSwatch[]): string {
   const darkest = [...colors].sort((a, b) => luminance(a[1]) - luminance(b[1]))[0]?.[1];
   return darkest && luminance(darkest) < 0.22 ? darkest : "#234448";
 }
 
-function ColorRibbon({
+export function ColorRibbon({
   colors,
   compact = false,
   outlineColor,

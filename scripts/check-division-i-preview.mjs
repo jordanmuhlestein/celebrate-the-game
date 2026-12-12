@@ -44,7 +44,9 @@ for (let cursor = 0; cursor < roster.length; cursor += 8) {
     const profile = await getPage(path);
     assert.ok(profile.includes(school.source), `NCAA source: ${path}`);
     const researched = profiles[school.slug];
-    assert.ok(profile.includes(researched ? "Athletic colors" : "Profile research in progress."), path);
+    assert.ok(profile.includes(researched ? "The Colors We Wear" : "Profile research in progress."), path);
+    assert.ok(profile.includes("school-colors-title"), `Color section: ${path}`);
+    if (researched) assert.ok(profile.includes('aria-label="School Snapshot"'), `School snapshot: ${path}`);
     if (researched) {
       assert.ok(researched.intro && researched.sources.length >= 2 && researched.colors.length > 0, `Editorial fields: ${path}`);
       assert.ok(profile.includes(researched.enrollment.toLocaleString("en-US")), `Enrollment: ${path}`);
