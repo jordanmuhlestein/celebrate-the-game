@@ -20,8 +20,6 @@ type Profile = {
 const research: Partial<Record<string, Profile>> = profiles;
 
 export function getExpansionSchools() {
-  if (process.env.CTG_PREVIEW_FIXTURES !== "1" || process.env.VERCEL_ENV === "production") return [];
-
   return roster.map((school) => ({
     ...school,
     football: school.football as FootballClassification,
