@@ -3,7 +3,7 @@ import { teamLabels } from "@/lib/basketball/sports";
 import { basketballPreviewEnabled } from "@/lib/basketball/pilot";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { allVerifiedRivalries, pilotSchools, externalRivalrySchools } from "@/lib/rivalries/verifiedPilots";
+import { allVerifiedRivalries, rivalrySchoolName } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { featuredRivalryIds, rivalryNameNotes, extraRivalrySearchTerms } from "@/lib/rivalries/featuredCollection";
 import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
@@ -82,7 +82,7 @@ function schoolIdentity(slug: string) {
  const verified = isReviewedColorSelection(profile);
  const primary = (verified && profile.first.hex) || "#234448";
  const secondary = (verified && profile.second.hex) || "#EFE3C7";
- const name = pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug.replaceAll("-", " ");
+ const name = rivalrySchoolName(slug) ?? slug.replaceAll("-", " ");
  const shortName = shortNames[slug] ?? name.replace(/^University of /,"").replace(/ University$/,"");
  return {slug,name,shortName,primary,secondary,searchTerms:[mascots[slug]??"", shortName]};
 }

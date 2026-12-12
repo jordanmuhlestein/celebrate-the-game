@@ -9,7 +9,7 @@ import { readableTextOn } from "@/lib/schoolCardTheme";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 import { fullRivalryArticles, getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { rivalryNameNotes } from "@/lib/rivalries/featuredCollection";
-import { allVerifiedRivalries, pilotSchools, externalRivalrySchools } from "@/lib/rivalries/verifiedPilots";
+import { allVerifiedRivalries, rivalrySchoolName, externalRivalrySchools } from "@/lib/rivalries/verifiedPilots";
 import styles from "./page.module.css";
 import ContributionLinks from "@/components/contributions/ContributionLinks";
 
@@ -45,7 +45,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
     const secondary = isReviewedColorSelection(palette) && palette.second.hex ? palette.second.hex : "#efe1b6";
     return {
       slug,
-      name: pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug,
+      name: rivalrySchoolName(slug) ?? slug,
       externalUrl: externalRivalrySchools[slug]?.url,
       background,
       secondary,

@@ -1,3 +1,5 @@
+import { getExpansionSchools } from "../division-i/catalog";
+import { wichitaTulsaBasketball } from "./wichita-tulsa-basketball";
 import { ecuUncwBasketball, hornetsNestBasketball } from "./carolina-basketball";
 import { cincinnatiXavierBasketball } from "./cincinnati-xavier-basketball";
 import { hasBasketballCoverage } from "@/lib/basketball/pilot";
@@ -221,6 +223,7 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(wichitaTulsaBasketball.schools.every(hasBasketballCoverage) ? [wichitaTulsaBasketball] : []),
   ...(hasBasketballCoverage("charlotte") ? [hornetsNestBasketball] : []),
   ...(hasBasketballCoverage("east-carolina") ? [ecuUncwBasketball] : []),
   ...(hasBasketballCoverage("cincinnati") ? [cincinnatiXavierBasketball] : []),
@@ -236,13 +239,19 @@ export const externalRivalrySchools: Readonly<Record<string, {name: string; url:
   "south-dakota-state": { name: "South Dakota State University", url: "https://gojacks.com/" },
 };
 
+const expansionRivalrySchoolNames = new Map(getExpansionSchools().map(({ slug, name }) => [slug, name]));
+
+export function rivalrySchoolName(slug: string) {
+  return pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? expansionRivalrySchoolNames.get(slug);
+}
+
 export function getPilotRivalriesForSchool(slug: string) {
   const pairs = allVerifiedRivalries.flatMap((rivalry) => {
     if (!rivalry.schools.includes(slug)) return [];
     const opponentSlugs = rivalry.schools.filter((school) => school !== slug);
-    if (!opponentSlugs.length || opponentSlugs.some((opponent) => !pilotSchools[opponent] && !externalRivalrySchools[opponent])) return [];
+    if (!opponentSlugs.length || opponentSlugs.some((opponent) => !rivalrySchoolName(opponent))) return [];
     const opponentSlug = opponentSlugs[0];
-    const opponentNames = opponentSlugs.map((opponent) => pilotSchools[opponent] ?? externalRivalrySchools[opponent].name);
+    const opponentNames = opponentSlugs.map((opponent) => rivalrySchoolName(opponent));
     return [{ rivalry, opponentSlug, opponentSlugs, opponentName: opponentNames.join(" and ") }];
   });
 

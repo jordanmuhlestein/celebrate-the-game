@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "north-texas-mean-green-march",
+    "school": "north-texas",
+    "football": true,
+    "title": "The Mean Green March: The Team Comes Through Denton",
+    "intro": "The trip to a stadium can be as memorable as the game once a university decides to turn the walk into a celebration.",
+    "body": "The trip to a stadium can be as memorable as the game once a university decides to turn the walk into a celebration.",
+    "official": null
+  },
+  {
+    "slug": "utsa-spirit-walk",
+    "school": "utsa",
+    "football": true,
+    "title": "Spirit Walk: The Roadrunners' Welcome Outside the Alamodome",
+    "intro": "For UTSA supporters, the football team doesn't need to wait until it reaches the Alamodome field to hear a welcome.",
+    "body": "For UTSA supporters, the football team doesn't need to wait until it reaches the Alamodome field to hear a welcome.",
+    "official": null
+  }
+]
