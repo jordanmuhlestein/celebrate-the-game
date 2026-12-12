@@ -17,7 +17,7 @@ type Conference = {
 
 const fbsConferenceSlugs = new Set([
   "aac", "acc", "big-12", "big-ten", "cusa", "mac",
-  "mountain-west", "pac-12", "sec", "sun-belt",
+  "independents", "mountain-west", "pac-12", "sec", "sun-belt",
 ]);
 
 export default function ConferencesDirectory({
@@ -34,8 +34,7 @@ export default function ConferencesDirectory({
   const groups = [
     { title: "FBS conferences", entries: sorted.filter(({ ConferenceSlug }) => fbsConferenceSlugs.has(ConferenceSlug)) },
     { title: "Other Division I conferences", entries: sorted.filter(({ ConferenceSlug }) =>
-      !fbsConferenceSlugs.has(ConferenceSlug) && ConferenceSlug !== "independents") },
-    { title: "Football independents", entries: sorted.filter(({ ConferenceSlug }) => ConferenceSlug === "independents") },
+      !fbsConferenceSlugs.has(ConferenceSlug)) },
   ];
   return (
     <section className={styles.section} aria-labelledby="conference-list-heading">
