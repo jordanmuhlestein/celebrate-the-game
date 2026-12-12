@@ -22,6 +22,24 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
       sources: [{ label: "ULM Athletics · Women’s visit to an in-state rival", href: "https://ulmwarhawks.com/news/2019/1/18/womens-basketball-visits-in-state-rival-ragin-cajuns.aspx" }],
     },
   },
+  "battle-i75": {
+    men: {
+      schoolSlugs: ["bowling-green", "toledo"],
+      body: [
+        "Toledo called its men’s February 2026 trip to Stroh Center a Battle of I-75 game. The Rockets and Falcons meet on a court each school can show a visitor, with a short drive between the two campuses.",
+        "Ask a Toledo fan what they remember from their first trip to Stroh. In Savage Arena, give a Bowling Green visitor a chance to look around and tell you which part of the room they’d want to show someone from home.",
+      ],
+      sources: [{ label: "Toledo Athletics · Men’s Battle of I-75 at Stroh", href: "https://utrockets.com/news/2026/2/13/mens-basketball-toledo-to-visit-bowling-green-on-saturday-for-second-battle-of-i-75-this-season" }],
+    },
+    women: {
+      schoolSlugs: ["bowling-green", "toledo"],
+      body: [
+        "Toledo’s 2026–27 women’s schedule gave fans two dates for the Battle of I-75. One was in Bowling Green, the other in Toledo. The familiar opposition gave each school a chance to host the women’s series.",
+        "Pick a meeting place with someone who knows the home arena. On the return trip, swap who gives directions and leave time to see what the other school’s crowd does before tipoff.",
+      ],
+      sources: [{ label: "Toledo Athletics · Women’s Battle of I-75 dates", href: "https://utrockets.com/news/2026/8/12/womens-basketball-toledo-announces-2026-27-mid-american-conference-schedule" }],
+    },
+  },
   "battle-wagon-wheel": {
     men: {
       schoolSlugs: ["akron", "kent-state"],

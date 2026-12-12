@@ -1,0 +1,20 @@
+[
+  {
+    "school": "bowling-green",
+    "slug": "bowling-green-falcon-marching-band",
+    "title": "The Falcon Marching Band: More Than a Halftime Show",
+    "intro": "The Falcon Marching Band is one of the busiest groups of students at Bowling Green State University.",
+    "body": "The Falcon Marching Band is one of the busiest groups of students at Bowling Green State University.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "toledo",
+    "slug": "toledo-rocket-cannon",
+    "title": "The Rocket Cannon: Toledo's Surprisingly Loud Student Idea",
+    "intro": "Toledo's booming football cannon started with a fraternity student's idea in 1966.",
+    "body": "Toledo's booming football cannon started with a fraternity student's idea in 1966.",
+    "football": true,
+    "official": null
+  }
+]
