@@ -1,3 +1,4 @@
+import { arkansasStateCentralArkansasBasketball, arkansasStateCentralArkansasBasketballArticle, arkansasStateLittleRockBasketball, arkansasStateLittleRockBasketballArticle } from "./arkansas-state-basketball";
 import { wichitaTulsaBasketball, wichitaTulsaBasketballArticle } from "./wichita-tulsa-basketball";
 import { ecuUncwBasketball, ecuUncwBasketballArticle, hornetsNestBasketball, hornetsNestBasketballArticle } from "./carolina-basketball";
 import { cincinnatiXavierBasketball, cincinnatiXavierBasketballArticle } from "./cincinnati-xavier-basketball";
@@ -23,6 +24,8 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [arkansasStateLittleRockBasketball.id]: arkansasStateLittleRockBasketballArticle,
+  [arkansasStateCentralArkansasBasketball.id]: arkansasStateCentralArkansasBasketballArticle,
   [wichitaTulsaBasketball.id]: wichitaTulsaBasketballArticle,
   [hornetsNestBasketball.id]: hornetsNestBasketballArticle,
   [ecuUncwBasketball.id]: ecuUncwBasketballArticle,

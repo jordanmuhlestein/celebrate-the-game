@@ -1,3 +1,4 @@
+import { arkansasStateCentralArkansasBasketball, arkansasStateLittleRockBasketball } from "./arkansas-state-basketball";
 import { getExpansionSchools } from "../division-i/catalog";
 import { wichitaTulsaBasketball } from "./wichita-tulsa-basketball";
 import { ecuUncwBasketball, hornetsNestBasketball } from "./carolina-basketball";
@@ -223,6 +224,7 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(hasBasketballCoverage("arkansas-state") ? [arkansasStateLittleRockBasketball, arkansasStateCentralArkansasBasketball] : []),
   ...(wichitaTulsaBasketball.schools.every(hasBasketballCoverage) ? [wichitaTulsaBasketball] : []),
   ...(hasBasketballCoverage("charlotte") ? [hornetsNestBasketball] : []),
   ...(hasBasketballCoverage("east-carolina") ? [ecuUncwBasketball] : []),

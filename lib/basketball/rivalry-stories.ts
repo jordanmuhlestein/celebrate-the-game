@@ -4,6 +4,16 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "appstate-georgia-southern": {
+    men: {
+      schoolSlugs: ["appalachian-state"],
+      body: [
+        "App State called Georgia Southern a rival when the men traveled to Statesboro in February 2026. The move from a fall football visit to a winter game gives fans another reason to learn where the Eagles and Mountaineers meet on campus.",
+        "Ask a home fan what they would point out from a seat in the Hill Convocation Center or in the Holmes Center. When you make the other trip, let a person who usually watches the host team choose where to meet. There’s room in a familiar rivalry to learn a new walk.",
+      ],
+      sources: [{ label: "App State Athletics · Men’s basketball rivalry in Statesboro", href: "https://appstatesports.com/news/2026/2/10/mens-basketball-game-day-primer-app-state-hits-the-road-to-square-off-with-rival-georgia-southern.aspx" }],
+    },
+  },
   "i4-rivalry": {
     men: {
       schoolSlugs: ["usf", "ucf"],
