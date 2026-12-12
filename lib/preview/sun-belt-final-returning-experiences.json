@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "georgia-state-panther-walk",
+    "school": "georgia-state",
+    "football": true,
+    "title": "Panther Walk: A Team Parade Through Atlanta",
+    "intro": "At Georgia State, the football team doesn't simply appear at kickoff.",
+    "body": "At Georgia State, the football team doesn't simply appear at kickoff.",
+    "official": null
+  },
+  {
+    "slug": "georgia-state-panther-pregame",
+    "school": "georgia-state",
+    "football": true,
+    "title": "Panther Pregame: Atlanta's Gathering Before Kickoff",
+    "intro": "There's more to a Georgia State football Saturday than the part shown on television.",
+    "body": "There's more to a Georgia State football Saturday than the part shown on television.",
+    "official": null
+  },
+  {
+    "slug": "james-madison-purple-streamers",
+    "school": "james-madison",
+    "football": true,
+    "title": "Purple Streamers: James Madison Throws a Celebration into the Air",
+    "intro": "JMU's purple and gold streamers turn Bridgeforth Stadium into a shared fan celebration.",
+    "body": "JMU's purple and gold streamers turn Bridgeforth Stadium into a shared fan celebration.",
+    "official": null
+  },
+  {
+    "slug": "marshall-for-the-75",
+    "school": "marshall",
+    "football": true,
+    "title": "For the 75: Marshall’s Football Remembrance",
+    "intro": "Marshall's For the 75 tributes honor people whose loss changed the university forever.",
+    "body": "Marshall's For the 75 tributes honor people whose loss changed the university forever.",
+    "official": null
+  },
+  {
+    "slug": "marshall-thunder-walk",
+    "school": "marshall",
+    "football": true,
+    "title": "Thunder Walk: Marshall’s Pregame Welcome in Huntington",
+    "intro": "Marshall's Thunder Walk brings supporters close to their football team before kickoff.",
+    "body": "Marshall's Thunder Walk brings supporters close to their football team before kickoff.",
+    "official": null
+  }
+]

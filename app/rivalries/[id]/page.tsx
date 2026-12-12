@@ -71,7 +71,7 @@ export default async function RivalryArticlePage({ params }: ArticlePageProps) {
           {schools.length === 3 ? "Three academies. Distinctive traditions. One trophy shared by all." : "Two universities. Distinctive traditions. A story worth appreciating from both sides."}
         </p>
         <p className={styles.sport}>
-          {basketballStories ? `Football${basketballTeams.filter((team) => basketballStories[team]).map((team) => ` · ${teamLabels[team]}`).join("")}` : rivalry.sport} · {rivalry.status === "Historic" ? "Historic relationship" : rivalry.status === "Intermittent" ? "Intermittent meetings" : "Continuing tradition"}
+          {basketballStories ? `${rivalry.sport}${basketballTeams.filter((team) => basketballStories[team]).map((team) => ` · ${teamLabels[team]}`).join("")}` : rivalry.sport} · {rivalry.status === "Historic" ? "Historic relationship" : rivalry.status === "Intermittent" ? "Intermittent meetings" : "Continuing tradition"}
         </p>
       </header>
       <div className={`${styles.schoolBanner} ${schools.length === 3 ? styles.threeSchoolBanner : ""}`} aria-label="Universities in this rivalry">

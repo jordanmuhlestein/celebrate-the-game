@@ -108,7 +108,7 @@ export default function RivalryStoriesPage() {
  const pilotEntries = preview ? [
    ...entries.map((entry) => {
      const basketball = getPublishedBasketballRivalry(entry.id);
-     return basketball ? { ...entry, sport: ["Football", ...Object.keys(basketball).map((team) => teamLabels[team as keyof typeof teamLabels])].join(" · ") } : entry;
+     return basketball ? { ...entry, sport: [entry.sport, ...Object.keys(basketball).map((team) => teamLabels[team as keyof typeof teamLabels])].join(" · ") } : entry;
    }),
    { id: tennesseeUconnRivalry.id, title: tennesseeUconnRivalry.title, sport: teamLabels.women,
      schools: ["tennessee", "uconn"].map(schoolIdentity), searchTerms: ["Lady Vols", "Huskies", "Summitt"], featured: false },
