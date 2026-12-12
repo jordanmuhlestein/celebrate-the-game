@@ -64,7 +64,15 @@ const bedlam = { id: "bedlam", name: "Bedlam", teams: ["men", "women"], schools:
 const backyardBrawl = { id: "backyard-brawl", name: "Backyard Brawl", teams: ["men", "women"], schools: ["west-virginia", "pittsburgh"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
   "appalachian-state": { id: "appstate-georgia-southern", name: "App State–Georgia Southern rivalry", teams: ["men"] },
-  "georgia-southern": { id: "appstate-georgia-southern", name: "App State–Georgia Southern rivalry", teams: ["men"], schools: ["appalachian-state"] },
+  "georgia-southern": [
+    { id: "appstate-georgia-southern", name: "App State–Georgia Southern rivalry", teams: ["men"], schools: ["appalachian-state"] },
+    { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"] },
+  ],
+  "georgia-state": { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"], schools: ["georgia-southern"] },
+  "coastal-carolina": [
+    { id: "coastal-carolina-winthrop-basketball", name: "Coastal Carolina–Winthrop rivalry", teams: ["men"], standalone: true },
+    { id: "coastal-carolina-charleston-southern-basketball", name: "Coastal Carolina–Charleston Southern rivalry", teams: ["women"], standalone: true },
+  ],
   "arkansas-state": [
     { id: "arkansas-state-little-rock-basketball", name: "Arkansas State–Little Rock rivalry", teams: ["men", "women"], standalone: true },
     { id: "arkansas-state-central-arkansas-basketball", name: "Arkansas State–Central Arkansas rivalry", teams: ["women"], standalone: true },
@@ -167,6 +175,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "coastal-carolina": { feature: "coastal-carolina-chant-walk", experience: "coastal-carolina-teal-turf" },
+  "georgia-southern": { feature: "georgia-southern-one-more-time", rivalry: "appstate-georgia-southern", title: "App State–Georgia Southern rivalry" },
   "appalachian-state": { feature: "appalachian-state-mountaineer-walk", experience: "appalachian-state-the-rock", rivalry: "appstate-georgia-southern", title: "App State–Georgia Southern rivalry" },
   "arkansas-state": { feature: "arkansas-state-red-wolf-walk", experience: "arkansas-state-tailgate-city" },
   "north-texas": { feature: "north-texas-mean-green-march" },

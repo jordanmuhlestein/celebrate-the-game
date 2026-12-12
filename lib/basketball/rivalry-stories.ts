@@ -4,6 +4,24 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "georgia-grown-bowl": {
+    men: {
+      schoolSlugs: ["georgia-southern"],
+      body: [
+        "Georgia Southern and Georgia State announced a multi-sport rivalry series in 2015, a year after the schools returned to a shared conference. The men’s basketball teams were part of it. Fans who make the trip between Statesboro and Atlanta can get to know two basketball crowds in the same state.",
+        "Ask someone who has seen the Eagles in Statesboro and the Panthers in Atlanta which route they would show a visitor first. Leave room for someone who knows the other building to tell their own version of the trip.",
+      ],
+      sources: [{ label: "Georgia Southern Athletics · The multi-sport Georgia Southern–Georgia State rivalry", href: "https://gseagles.com/news/2015/10/1/BSB_1001154200" }],
+    },
+    women: {
+      schoolSlugs: ["georgia-southern"],
+      body: [
+        "The 2015 Georgia Southern–Georgia State rivalry announcement included women’s basketball. The schools put the series together to recognize competition in several sports as well as academics and service, giving the Eagles and Panthers more than one way to share a date on the calendar.",
+        "Bring a young fan to see the women when the schedules allow. Let a person who knows the home team explain the walk in, then ask a visitor what their group would see first in the other building.",
+      ],
+      sources: [{ label: "Georgia Southern Athletics · Announces series with women’s basketball", href: "https://gseagles.com/news/2015/10/1/BSB_1001154200" }],
+    },
+  },
   "appstate-georgia-southern": {
     men: {
       schoolSlugs: ["appalachian-state"],

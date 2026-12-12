@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "coastal-carolina-chant-walk",
+    "school": "coastal-carolina",
+    "football": true,
+    "title": "The Chant Walk: Meet the Team Before Kickoff",
+    "intro": "Football players eventually emerge from a tunnel in every stadium.",
+    "body": "Football players eventually emerge from a tunnel in every stadium.",
+    "official": null
+  },
+  {
+    "slug": "coastal-carolina-teal-turf",
+    "school": "coastal-carolina",
+    "football": true,
+    "title": "The Teal Turf: A Football Field Like No Other",
+    "intro": "When Coastal Carolina football appears on television, you might notice something is different before the opening kickoff.",
+    "body": "When Coastal Carolina football appears on television, you might notice something is different before the opening kickoff.",
+    "official": null
+  },
+  {
+    "slug": "georgia-southern-one-more-time",
+    "school": "georgia-southern",
+    "football": true,
+    "title": "One More Time: Georgia Southern's Three-Word Challenge",
+    "intro": "Most coaches have a phrase that their players learn to recognize.",
+    "body": "Most coaches have a phrase that their players learn to recognize.",
+    "official": null
+  }
+]
