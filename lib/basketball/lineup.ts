@@ -91,6 +91,15 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
   ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
+  hawaii: { id: "hawaii-hilo-basketball", name: "Hawai‘i–Hawai‘i Hilo rivalry", teams: ["men"], standalone: true },
+  "san-jose-state-": { id: "valley-trophy-fresno-san-jose", name: "San José State–Fresno State rivalry", teams: ["men"], schools: ["fresno-state"] },
+  "fresno-state": { id: "valley-trophy-fresno-san-jose", name: "San José State–Fresno State rivalry", teams: ["men"], schools: ["san-jose-state-"] },
+  "northern-illinois": [
+    { id: "niu-uic-mens-basketball", name: "Northern Illinois–UIC rivalry", teams: ["men"], standalone: true },
+    { id: "niu-western-illinois-womens-basketball", name: "Northern Illinois–Western Illinois rivalry", teams: ["women"], standalone: true },
+  ],
+  "north-dakota-state": { id: "ndsu-sdsu", name: "North Dakota State–South Dakota State rivalry", teams: ["men", "women"] },
+  "sacramento-state": { id: "sacstate-ucdavis", name: "Causeway rivalry", teams: ["men", "women"] },
   "nevada-reno": { id: "fremont-cannon", name: "Nevada–UNLV Silver State Series", teams: ["men", "women"], schools: ["nevada---las-vegas"] },
   "nevada---las-vegas": { id: "fremont-cannon", name: "Nevada–UNLV Silver State Series", teams: ["men", "women"], schools: ["nevada-reno"] },
   army: [
@@ -280,6 +289,11 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  hawaii: { feature: "hawaii-rainbow-warriors", rivalry: "hawaii-wyoming", title: "Hawai‘i–Wyoming rivalry" },
+  "san-jose-state-": { feature: "san-jose-state-the-charge", rivalry: "valley-trophy-fresno-san-jose", title: "Valley Trophy" },
+  "northern-illinois": { feature: "northern-illinois-homecoming", rivalry: "bronze-stalk", title: "Bronze Stalk" },
+  "north-dakota-state": { feature: "north-dakota-state-stampede-march", rivalry: "ndsu-sdsu", title: "Dakota Marker" },
+  "sacramento-state": { feature: "sacramento-state-hornet-walk", rivalry: "sacstate-ucdavis", title: "Causeway Classic" },
   "new-mexico": { feature: "new-mexico-stand-until-score", rivalry: "newmexico-nmsu", title: "Rio Grande Rivalry" },
   utep: { feature: "utep-miner-walk", rivalry: "battle-i10", title: "Battle of I-10" },
   "nevada-reno": { feature: "nevada-wolf-pack-name", rivalry: "fremont-cannon", title: "The Fremont Cannon" },

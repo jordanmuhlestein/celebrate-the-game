@@ -1,0 +1,47 @@
+[
+  {
+    "school": "northern-illinois",
+    "slug": "northern-illinois-homecoming",
+    "title": "Homecoming in DeKalb: Illinois's Long-Running Reunion",
+    "intro": "A Homecoming can be a football game, a parade, or a reunion with old friends.",
+    "body": "A Homecoming can be a football game, a parade, or a reunion with old friends.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "north-dakota-state",
+    "slug": "north-dakota-state-stampede-march",
+    "title": "Stampede March: The Bison Arrive Together",
+    "intro": "For North Dakota State fans, the familiar excitement of a football afternoon begins well before the Fargodome doors fill with spectators.",
+    "body": "For North Dakota State fans, the familiar excitement of a football afternoon begins well before the Fargodome doors fill with spectators.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "hawaii",
+    "slug": "hawaii-rainbow-warriors",
+    "title": "Rainbow Warriors: Hawaiʻi’s Name and Its Island Context",
+    "intro": "Hawaiʻi's Rainbow Warriors identity has a distinct history and deeper cultural context.",
+    "body": "Hawaiʻi's Rainbow Warriors identity has a distinct history and deeper cultural context.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "san-jose-state-",
+    "slug": "san-jose-state-the-charge",
+    "title": "The Charge: San José State Students Rush Into Football",
+    "intro": "Imagine arriving at your first college football game and discovering that students are invited to take part in the opening show.",
+    "body": "Imagine arriving at your first college football game and discovering that students are invited to take part in the opening show.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "sacramento-state",
+    "slug": "sacramento-state-hornet-walk",
+    "title": "Hornet Walk: Sacramento State's Pregame Welcome",
+    "intro": "At Sacramento State, the team arrives at Hornet Stadium by way of a gathering that gives fans an opportunity to greet the players up close.",
+    "body": "At Sacramento State, the team arrives at Hornet Stadium by way of a gathering that gives fans an opportunity to greet the players up close.",
+    "football": true,
+    "official": null
+  }
+]
