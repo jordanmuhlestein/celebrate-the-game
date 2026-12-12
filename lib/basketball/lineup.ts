@@ -63,6 +63,12 @@ const cyHawk = { id: "cy-hawk", name: "Cy-Hawk Series", teams: ["men", "women"],
 const bedlam = { id: "bedlam", name: "Bedlam", teams: ["men", "women"], schools: ["oklahoma-state", "oklahoma"] } as const;
 const backyardBrawl = { id: "backyard-brawl", name: "Backyard Brawl", teams: ["men", "women"], schools: ["west-virginia", "pittsburgh"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  "appalachian-state": { id: "appstate-georgia-southern", name: "App State–Georgia Southern rivalry", teams: ["men"] },
+  "georgia-southern": { id: "appstate-georgia-southern", name: "App State–Georgia Southern rivalry", teams: ["men"], schools: ["appalachian-state"] },
+  "arkansas-state": [
+    { id: "arkansas-state-little-rock-basketball", name: "Arkansas State–Little Rock rivalry", teams: ["men", "women"], standalone: true },
+    { id: "arkansas-state-central-arkansas-basketball", name: "Arkansas State–Central Arkansas rivalry", teams: ["women"], standalone: true },
+  ],
   tulsa: { id: "wichita-state-tulsa-basketball", name: "Wichita State–Tulsa rivalry", teams: ["men"], schools: ["wichita-state", "tulsa"], standalone: true },
   "wichita-state": { id: "wichita-state-tulsa-basketball", name: "Wichita State–Tulsa rivalry", teams: ["men"], schools: ["wichita-state", "tulsa"], standalone: true },
   usf: { id: "i4-rivalry", name: "War on I-4", teams: ["men", "women"], schools: ["usf", "ucf"] },
@@ -161,6 +167,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "appalachian-state": { feature: "appalachian-state-mountaineer-walk", experience: "appalachian-state-the-rock", rivalry: "appstate-georgia-southern", title: "App State–Georgia Southern rivalry" },
+  "arkansas-state": { feature: "arkansas-state-red-wolf-walk", experience: "arkansas-state-tailgate-city" },
   "north-texas": { feature: "north-texas-mean-green-march" },
   utsa: { feature: "utsa-spirit-walk" },
   "florida-atlantic": { feature: "florida-atlantic-owl-walk" },

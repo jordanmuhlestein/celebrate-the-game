@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "appalachian-state-mountaineer-walk",
+    "school": "appalachian-state",
+    "football": true,
+    "title": "Mountaineer Walk",
+    "intro": "There is a moment before an Appalachian State football game when the team is still on campus but has not yet reached the stadium. The Mountaineer Walk has turned the short approach to Kidd.",
+    "body": "There is a moment before an Appalachian State football game when the team is still on campus but has not yet reached the stadium. The Mountaineer Walk has turned the short approach to Kidd.",
+    "official": null
+  },
+  {
+    "slug": "appalachian-state-the-rock",
+    "school": "appalachian-state",
+    "football": true,
+    "title": "The Rock",
+    "intro": "Long before Appalachian State's football stadium was called The Rock, its team had a season without a home game in Boone. In 1961, while the stadium in Boone was under construction.",
+    "body": "Long before Appalachian State's football stadium was called The Rock, its team had a season without a home game in Boone. In 1961, while the stadium in Boone was under construction.",
+    "official": null
+  },
+  {
+    "slug": "arkansas-state-red-wolf-walk",
+    "school": "arkansas-state",
+    "football": true,
+    "title": "Red Wolf Walk: Through the Heart of Tailgate City",
+    "intro": "Before Arkansas State football begins in Jonesboro, there is a parade with a distinctly local personality.",
+    "body": "Before Arkansas State football begins in Jonesboro, there is a parade with a distinctly local personality.",
+    "official": null
+  },
+  {
+    "slug": "arkansas-state-tailgate-city",
+    "school": "arkansas-state",
+    "football": true,
+    "title": "Tailgate City: Jonesboro's Pregame Neighborhood",
+    "intro": "Arkansas State has a name for the gathering that forms outside its football stadium: Tailgate City.",
+    "body": "Arkansas State has a name for the gathering that forms outside its football stadium: Tailgate City.",
+    "official": null
+  }
+]
