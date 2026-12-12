@@ -1,0 +1,29 @@
+[
+  {
+    "school": "miami-(ohio)",
+    "slug": "miami-ohio-cradle-of-coaches",
+    "title": "The Cradle of Coaches: A Walk Among Miami Legends",
+    "intro": "At Miami University in Oxford, Ohio, an ordinary walk toward the football stadium can become a lesson in how one school helped shape a sport.",
+    "body": "At Miami University in Oxford, Ohio, an ordinary walk toward the football stadium can become a lesson in how one school helped shape a sport.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "ohio",
+    "slug": "ohio-marching-110",
+    "title": "The Marching 110: More Than a Number",
+    "intro": "If you visit Ohio University on a football Saturday, listen for the band.",
+    "body": "If you visit Ohio University on a football Saturday, listen for the band.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "umass",
+    "slug": "umass-minuteman-band",
+    "title": "The Minuteman Band: Power and Class After the Game",
+    "intro": "There is a wonderful thing about college marching bands: they don't always stop when the final whistle blows.",
+    "body": "There is a wonderful thing about college marching bands: they don't always stop when the final whistle blows.",
+    "football": true,
+    "official": null
+  }
+]
