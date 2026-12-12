@@ -1,0 +1,195 @@
+{
+  "sources": {
+    "american-gulf-1": [
+      "UAB Athletics, Bartow Arena",
+      "https://uabsports.com/sports/2017/6/10/facilities-bartow-arena-html"
+    ],
+    "american-gulf-2": [
+      "Memphis Athletics, Tigers and Blazers renew their basketball rivalry",
+      "https://gotigersgo.com/news/2019/12/6/mens-basketball-tigers-blazers-renew-longstanding-basketball-rivalry"
+    ],
+    "american-gulf-3": [
+      "UAB Athletics, 2026 Education Day game preview",
+      "https://uabsports.com/news/2026/11/30/womens-basketball-uab-womens-basketball-preview-murray-state"
+    ],
+    "american-gulf-4": [
+      "Rice Athletics, Tudor Fieldhouse",
+      "https://riceowls.com/facilities/tudor-fieldhouse/4"
+    ],
+    "american-gulf-5": [
+      "Rice Athletics, men’s basketball welcomes crosstown rival Houston",
+      "https://riceowls.com/news/2019/11/18/mens-basketball-mens-hoops-welcomes-crosstown-rival-houston-to-tudor-fieldhouse"
+    ],
+    "american-gulf-6": [
+      "Rice Athletics, Schoolhouse Mania against Houston",
+      "https://riceowls.com/news/2026/12/10/womens-basketball-owls-host-houston-on-schoolhouse-mania-day"
+    ],
+    "american-gulf-bartow-statue": [
+      "UAB Athletics, Bartow Arena renovation and Gene Bartow statue",
+      "https://uabsports.com/news/2026/12/2/mens-basketball-uab-celebrates-renovated-bartow-arena-unveils-statue-honoring-gene-bartow"
+    ]
+  },
+  "articles": {
+    "uab-men": {
+      "title": "The name over the door at Bartow Arena",
+      "refs": [
+        "american-gulf-1",
+        "american-gulf-2"
+      ],
+      "body": [
+        "The name on UAB’s basketball arena tells you where to start. Before Gene Bartow’s name went on the building, his job was to help give Birmingham a college basketball team to call its own. The Blazers played their first season in 1978. A decade later, the arena now named for him opened on campus. For a fan walking up to a game today, those two facts make the name over the door a little more personal.",
+        "Bartow had already coached at Memphis before he came to UAB. That connection helps explain why a meeting with the Tigers can carry an extra note of recognition on both sides. Fans in Memphis have their memories of his time there. In Birmingham, they can point to a building and a program that took shape during his years at UAB. A visiting Tigers fan and a Blazers fan can cheer for different teams and still have something to talk about.",
+        "UAB renamed the arena for Bartow in 1997. There’s a satisfying difference between reading that date and walking into the building on a game night. You might see a kid taking in the court from the concourse while someone beside them is already scanning the stands for familiar faces. The name belongs to the history of the program. The people finding their seats are the ones putting it to use.",
+        "If you’re bringing a young fan, tell them the short version before you go inside. A coach helped start a team, the team grew into a home on campus, and the school eventually put his name on the building. Let them decide what they’d want to name if they got to start a team of their own.",
+        "Then settle in and see what catches their attention. It might be the first warmup shot they see go in, or the sound of shoes on the floor before the seats fill. In Birmingham, that ordinary pleasure has a name over the door."
+      ],
+      "school": "uab",
+      "sports": [
+        "men"
+      ],
+      "deck": "The coach who helped start the Blazers’ program gave their campus arena its name."
+    },
+    "uab-women": {
+      "title": "A school day at a Blazers game",
+      "refs": [
+        "american-gulf-3"
+      ],
+      "body": [
+        "On Education Day, a UAB women’s basketball game can be part of a school day. The Blazers’ announcement for their 2026 game against Murray State put that invitation right alongside the usual game information. For the young people in the stands, it’s a chance to learn the sound of a college basketball game from inside Bartow Arena.",
+        "A first game comes with a lot to take in. Which way is UAB going this half? Why did everyone suddenly stand up? Is it possible to follow the ball while also keeping an eye on the bench? A classmate who has been to a game before might know the answer to one question. The next kid might be the first to notice how hard the team works to get the ball back after a missed shot.",
+        "That’s a good way to meet a team. Follow one person on defense for a possession. Watch where the players move when a teammate drives toward the basket. Look at the bench when a player who has just checked in makes a good pass. You can leave knowing something about how the Blazers play together, even if the score has already slipped your mind.",
+        "Education Day also gives the building another place in Birmingham life. Many of the people who walk into Bartow Arena for basketball know UAB through a student or graduate in the family. A trip with school gives kids a story of their own to bring home. Someone at dinner might hear about the noise a section made together or get a much more detailed account of a particular rebound than they were expecting.",
+        "Families can borrow the idea at any home game. Before tipoff, let everyone pick one thing to watch. At halftime, see what each person noticed. The youngest fan may have spotted the best moment in the building."
+      ],
+      "school": "uab",
+      "sports": [
+        "women"
+      ],
+      "deck": "A weekday home game gives Birmingham schoolchildren an introduction to the Blazers."
+    },
+    "rice-men": {
+      "title": "The old walls around Autry Court",
+      "refs": [
+        "american-gulf-4",
+        "american-gulf-5"
+      ],
+      "body": [
+        "At Rice, the building and the basketball floor answer to different names. The building is Tudor Fieldhouse. The floor is Autry Court. If you hear a longtime Owls fan use the old name, listen a little longer. There’s a good chance they have a memory of the gym that stood here before a renovation gave the teams the room they play in today.",
+        "Rice Athletics traces the fieldhouse to 1950. The renovation in 2007 and 2008 kept the original exterior walls while making substantial changes inside. That is a history you can see for yourself on a game day. Give the outside a look before you head through the doors. Once you’ve found your seat, look back up from the court and imagine coming in when the room looked different.",
+        "The men’s series with Houston adds another layer to that experience. The Cougars have their own home across town, and Rice Athletics has called them a crosstown rival. When Houston visits, the away supporters can bring along people who know this city as well as the fans wearing Rice blue. It makes for good conversation on the walk in. Two fans may agree on the best route to campus and disagree completely about what the next two hours should bring.",
+        "On any game day, the easiest way to get to know the Owls is to pick a seat and watch a few possessions without trying to explain them all. Listen for the moment a loose ball brings the crowd to life. Notice whether the people near you are watching a player with the ball or already looking toward the teammate about to get it.",
+        "On your way out, look at those walls again. A building can keep its place on campus through a great many changes. The court inside gives the people coming back something else to recognize. Tell a friend you caught a game at Autry, and see which version of the room they describe."
+      ],
+      "school": "rice",
+      "sports": [
+        "men"
+      ],
+      "deck": "A Houston basketball home kept its old walls and gave the Owls a new room inside."
+    },
+    "rice-women": {
+      "title": "When the school day comes to Tudor",
+      "refs": [
+        "american-gulf-6"
+      ],
+      "body": [
+        "The Rice women’s basketball team sets aside a home game for Schoolhouse Mania. In December 2026, the Owls welcomed the Houston Cougars to Tudor Fieldhouse for the annual event. The game was scheduled for 11:15 on a Friday morning. That start time is part of what makes the invitation interesting. Somewhere in the middle of a regular Houston school day, there was room for a college basketball game.",
+        "A fieldhouse is a good place for the kind of learning that happens when you have time to look around. Everyone sees the player with the ball. A kid who watches the other four Owls might catch a teammate cutting into space or holding a screen just long enough for a friend to get free. Try it for a possession or two and see how much more interesting the next pass becomes.",
+        "Houston’s visit also gave the crowd two local teams to get acquainted with. Rice called the Cougars a crosstown rival in its game announcement. That shared city ties the teams together, even when the fans in the stands have different reasons for coming. A young fan might recognize the name of a school from a family member’s sweatshirt and see its team play in person for the first time.",
+        "Schoolhouse Mania gives Rice women’s basketball a place in a young visitor’s memory that can outlast the details of the game. They might remember sitting in a row with their friends or hearing a sound they’d only heard through a television before. When they come back with family later, they get to be the person who already knows what the room looks like when the players run onto the floor.",
+        "If you’re heading to a game with a young fan, let them pick one Owl to follow for a few minutes. Ask what they noticed on the walk out. You may come home with a better description of the game than the one you would have given yourself."
+      ],
+      "school": "rice",
+      "sports": [
+        "women"
+      ],
+      "deck": "The Owls make room for a young Houston crowd during the school day."
+    }
+  },
+  "experiences": [
+    {
+      "title": "Meet at the Gene Bartow statue",
+      "refs": [
+        "american-gulf-1",
+        "american-gulf-bartow-statue"
+      ],
+      "body": [
+        "Before a Blazers basketball game, give yourself a few minutes to find the bronze figure of Gene Bartow outside the arena that bears his name. UAB unveiled the statue during its December 2026 celebration of the renovated building. You can use it as a place to meet the people going to the game with you. If a child asks who it is, tell them that when UAB needed somebody to start a men’s basketball team, Bartow had to build the program from the beginning.",
+        "Take a moment to see how the statue changes your sense of the building. UAB Arena was dedicated in 1988 and renamed for Bartow in 1997. A fan who remembers those days might know the building by both names. Ask that person who brought them to their first game or which entrance they used when they first started coming. A young visitor can pick where they’d want to stand for a group picture before you all head inside.",
+        "Once you’re through the doors, let someone who hasn’t been to Bartow point out the first thing they want to see. Some will want to get straight to a spot where they can look down at the floor. Others may have a question about the room or want to know where the two teams warm up. Keep time for their questions by checking where your section is before the game starts.",
+        "Both UAB basketball teams play here, so there’s a reason to keep that meeting place in mind after your first visit. If you’ve been to a men’s game, find a women’s date on the calendar and invite the same group. You already know where to meet and how long it takes to find your seats. Give the youngest person in the group the job of bringing somebody new from the statue to the court."
+      ],
+      "school": "uab",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "uab-bartow-arena",
+      "venue": "Bartow Arena, Birmingham",
+      "deck": "Start a Blazers basketball visit with a stop honoring the coach who helped build UAB athletics.",
+      "visit": "Check UAB’s current schedule, ticket information and arena guidance before heading to 617 13th Street South."
+    },
+    {
+      "title": "Plan an Education Day with UAB",
+      "refs": [
+        "american-gulf-3",
+        "american-gulf-1"
+      ],
+      "body": [
+        "Start by checking the women’s basketball calendar with the person who plans trips for your school or group. UAB marked its December 2026 home game against Murray State as Education Day. That date gives you an example of what to look for when a new schedule comes out. Check with the Blazers about participation before you set a departure time or tell the class it’s going.",
+        "On the way to Bartow Arena, let each child come up with a question they can answer from their seat. How do you know when the teams are ready to restart play? Who talks to a teammate after the whistle? Which end should you be watching when UAB comes out after halftime? Some questions will be easier to answer with a friend who can watch the other end of the floor.",
+        "If you have time during a break, ask a few people to explain what happened on a play they all saw. A shot might be the part everybody remembers. One student may have seen the player who made room for it. A classmate may have spotted someone from the other team get there just a little late. Put those views together and see how much of the play your group can reconstruct. No one needs to have kept a scorebook.",
+        "Let the trip home be as simple as naming a moment worth telling somebody about at dinner. If a child wants to go to a second game, check the regular home schedule together. They can look for a date that works for the family and decide which question they want to try next. If you’re bringing siblings or a friend, let the child who already knows Bartow explain where the court is and what they remember about looking down on it for the first time. That gives the new fan someone their own age to ask."
+      ],
+      "school": "uab",
+      "sports": [
+        "women"
+      ],
+      "id": "uab-womens-education-day",
+      "venue": "Bartow Arena, Birmingham",
+      "deck": "Follow the Blazers’ school-day invitation to a women’s home game.",
+      "visit": "Check UAB’s current announcements for the Education Day date, group arrangements and ticket availability."
+    },
+    {
+      "title": "Find Autry Court inside Tudor Fieldhouse",
+      "refs": [
+        "american-gulf-4"
+      ],
+      "body": [
+        "Make your first stop outside Tudor Fieldhouse. You don’t need a photo of the old building to begin looking, although it’s fun to compare one if you have it. Rice kept the exterior walls through a major renovation in 2007 and 2008. They’re a good starting point for talking about what a school keeps when the people who play and watch in a building grow to need a different room.",
+        "Try a small assignment before you go in. Ask a young fan to choose one feature of the outside that they think they’ll recognize on the way back. It could be part of the wall or simply the way the building sits beside the route you took to it. That will give them an easy thing to tell you about when you’re heading out with the rest of the crowd.",
+        "Inside, find your seats and look down toward Autry Court. If you’re with somebody who saw games here before the renovations, ask how they used to get to the floor and where they could see it best. Let the newest fan in your group describe the view today. Look for one detail the two accounts have in common. Perhaps it’s as simple as the first look at the basket when you come into the seating area.",
+        "You can make the same visit for a men’s or women’s home game. Try the other team on your next trip and notice how much more you see when you’ve already figured out your route and where to find your row. Before you turn away from the fieldhouse at the end of the evening, give that first-time fan a chance to point to the feature they picked on the way in. Ask what they’d tell a friend who wants to find it. Next time they can be the person who leads the walk to the game."
+      ],
+      "school": "rice",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "rice-tudor-fieldhouse",
+      "venue": "Tudor Fieldhouse, Houston",
+      "deck": "Take a look at the old fieldhouse walls before seeing the court they surround today.",
+      "visit": "Confirm your home game and consult Rice’s current venue, parking and ticket information."
+    },
+    {
+      "title": "Make a Schoolhouse Mania game day",
+      "refs": [
+        "american-gulf-6",
+        "american-gulf-4"
+      ],
+      "body": [
+        "Rice welcomed Houston for Schoolhouse Mania on a Friday morning in December 2026. On a visit of your own, start by finding the current Schoolhouse Mania listing rather than using that Friday as a rule. Make sure you know where your group will meet after getting to campus and how you’ll find one another when the game is over. A child who is new to Tudor Fieldhouse can ask what the building looks like from the street.",
+        "Give everyone a quick way to get involved from the seats. Instead of counting points, pick something you can spot more than once. You could look for the first Owl back on defense, a teammate calling for the ball, or someone from either side helping a player to their feet. Compare notes at halftime. See whether a classmate who chose something different can help you put the two bits of play together.",
+        "If you see fans in the visiting team’s colors, give them a little room to enjoy the game, too. A child can try asking which player the visitor came to see or what it’s like in the stands where their team usually plays. The 2026 matchup with Houston gave the people in the room two nearby campuses to talk about. Another opponent may give you a chance to hear about a part of the country your group hasn’t visited.",
+        "Give the youngest person in your row a last look at the whole room when the game ends. They might want to remember part of the noise, the people from their class who sat nearby, or the player they kept noticing. If they ask about going again, see when the Owls have another home date. Even a regular game gives them a chance to find the same court and watch with a new question in mind. This time they can show someone else where to look."
+      ],
+      "school": "rice",
+      "sports": [
+        "women"
+      ],
+      "id": "rice-schoolhouse-mania",
+      "venue": "Tudor Fieldhouse, Houston",
+      "deck": "Spend a school morning getting to know the Rice women at their campus home.",
+      "visit": "Confirm the next Schoolhouse Mania date and group attendance details with Rice Athletics. Check the current schedule for another home game if the school date does not fit."
+    }
+  ]
+}

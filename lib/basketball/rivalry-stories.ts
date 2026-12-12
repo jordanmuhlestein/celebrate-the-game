@@ -105,6 +105,14 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
       ],
       sources: [{ label: "Rice Athletics · Houston men’s crosstown visit", href: "https://riceowls.com/news/2019/11/18/mens-basketball-mens-hoops-welcomes-crosstown-rival-houston-to-tudor-fieldhouse" }],
     },
+    women: {
+      schoolSlugs: ["houston", "rice"],
+      body: [
+        "When Rice brought its annual Schoolhouse Mania game to Tudor Fieldhouse in December 2026, the visiting team came from across Houston. The Owls called the Cougars their crosstown rival in the announcement. The Friday morning start put a local matchup in front of a crowd that included Houston-area schoolchildren.",
+        "A young fan seeing the women play can learn about both campuses in one room. Ask an Owls supporter what they would show somebody coming to Tudor for the first time. Let the Cougars fan describe a visit to Fertitta Center. When the game comes to the other end of town, you’ll already have somebody’s directions.",
+      ],
+      sources: [{ label: "Rice Athletics · Schoolhouse Mania against crosstown rival Houston", href: "https://riceowls.com/news/2026/12/10/womens-basketball-owls-host-houston-on-schoolhouse-mania-day" }],
+    },
   },
   "territorial-cup": {
     men: {

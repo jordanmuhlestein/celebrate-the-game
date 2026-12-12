@@ -73,7 +73,12 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   pittsburgh: backyardBrawl,
   baylor: baylorTcu,
   tcu: baylorTcu,
-  houston: { id: "bayou-bucket", name: "Houston–Rice rivalry", teams: ["men"] },
+  uab: { id: "battle-for-the-bones", name: "Memphis–UAB rivalry", teams: ["men"], schools: ["memphis", "uab"] },
+  rice: { id: "bayou-bucket", name: "Houston–Rice rivalry", teams: ["men", "women"], schools: ["houston", "rice"] },
+  houston: [
+    { id: "bayou-bucket", name: "Houston–Rice rivalry", teams: ["men"] },
+    { id: "bayou-bucket", name: "Houston–Rice rivalry", teams: ["women"], schools: ["houston", "rice"] },
+  ],
   arizona: arizonaArizonaState,
   "arizona-state": arizonaArizonaState,
   missouri: borderShowdown,
@@ -150,6 +155,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  uab: { feature: "uab-blazer-walk", experience: "uab-blazer-village", rivalry: "battle-for-the-bones", title: "Battle for the Bones" },
+  rice: { feature: "rice-train-horn", rivalry: "bayou-bucket", title: "Bayou Bucket Classic" },
   tulsa: { feature: "tulsa-wave-the-flag", rivalry: "tulsa-okstate", title: "Tulsa–Oklahoma State rivalry" },
   tulane: { feature: "tulane-riptide", rivalry: "battle-for-the-bell", title: "Battle for the Bell" },
   memphis: { feature: "memphis-tiger-lane", rivalry: "battle-for-the-bones", title: "Battle for the Bones" },
