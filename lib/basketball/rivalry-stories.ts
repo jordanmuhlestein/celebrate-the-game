@@ -22,6 +22,34 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
       sources: [{ label: "ULM Athletics · Women’s visit to an in-state rival", href: "https://ulmwarhawks.com/news/2019/1/18/womens-basketball-visits-in-state-rival-ragin-cajuns.aspx" }],
     },
   },
+  "battle-for-the-belt": {
+    men: {
+      schoolSlugs: ["south-alabama", "troy"],
+      body: [
+        "South Alabama called its February 2026 men’s game against Troy a rivalry rematch. The Mitchell Center gave the matchup a winter home in Mobile, and Troy’s campus gives the visitors another court to learn.",
+        "Ask a person who knows the host school where they would meet a guest before tipoff. Let somebody who usually cheers for the other team choose where to meet for the return trip.",
+      ],
+      sources: [{ label: "South Alabama Athletics · Men’s rivalry rematch", href: "https://usajaguars.com/news/2026/2/21/mens-basketball-jaguars-take-rivalry-rematch-down-troy-65-54-at-the-mitchell-center.aspx" }],
+    },
+    women: {
+      schoolSlugs: ["south-alabama", "troy"],
+      body: [
+        "South Alabama called Troy a rival when it announced its 2026–27 women’s Sun Belt schedule. The Jaguars and Trojans have another way to see one another in winter, with their own seats and gatherings on both campuses.",
+        "Bring a young fan to watch the women. Give them a chance to hear a host describe the court and tell a visitor what they would choose to watch from the stands.",
+      ],
+      sources: [{ label: "South Alabama Athletics · Women’s Sun Belt schedule and Troy rivalry", href: "https://usajaguars.com/news/2026/8/6/womens-basketball-announces-2026-27-sun-belt-schedule.aspx" }],
+    },
+  },
+  "latech-southernmiss": {
+    women: {
+      schoolSlugs: ["louisiana-tech", "southern-mississippi"],
+      body: [
+        "Louisiana Tech included Southern Miss among the women’s rivalries returning to its schedule in 2026–27. The Lady Techsters announced a January home game in Ruston as the schools shared the Sun Belt again.",
+        "Ask a Lady Eagles fan what they’d show you at Reed Green Coliseum. In Ruston, give a Lady Techsters supporter a chance to explain the walk to the TAC.",
+      ],
+      sources: [{ label: "Louisiana Tech Athletics · Lady Techsters’ renewed rivalries", href: "https://latechsports.com/news/2026/11/2/mens-basketball-one-house-every-rivalry" }],
+    },
+  },
   "i-20-showdown": {
     men: {
       schoolSlugs: ["louisiana-tech", "louisiana-monroe"],
@@ -112,7 +140,7 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
   },
   "battle-for-the-bell": {
     men: {
-      schoolSlugs: ["tulane"],
+      schoolSlugs: ["tulane", ...(hasBasketballCoverage("southern-mississippi") ? ["southern-mississippi"] : [])],
       body: [
         "Tulane called its January 2006 men’s basketball trip to Southern Miss another chapter in a longtime rivalry. Both teams were in Conference USA then. The Green Wave made another visit to Hattiesburg in December 2026, giving basketball fans a new date to follow after the schools moved to different conferences.",
         "If you’re seeing the schools meet on the court for the first time, take a little time with the people who know the building. Ask a Golden Eagles fan what they’d point out at home and give a Green Wave fan a chance to describe the Uptown walk to Fogelman Arena. The teams can share a trip on the basketball calendar as well as a history on the football field.",

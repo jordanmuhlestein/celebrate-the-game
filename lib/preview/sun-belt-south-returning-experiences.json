@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "south-alabama-hancock-whitney-stadium",
+    "school": "south-alabama",
+    "football": true,
+    "title": "Hancock Whitney Stadium: The Day Football Came Home to Campus",
+    "intro": "For its first eleven seasons, South Alabama football played away from the university's main campus at Ladd-Peebles Stadium.",
+    "body": "For its first eleven seasons, South Alabama football played away from the university's main campus at Ladd-Peebles Stadium.",
+    "official": null
+  },
+  {
+    "slug": "south-alabama-jaguar-prowl",
+    "school": "south-alabama",
+    "football": true,
+    "title": "Jaguar Prowl: The Early Years of a Mobile Team Walk",
+    "intro": "South Alabama football is a relatively young addition to the college landscape, and its early supporters built traditions that helped make the new program feel like home.",
+    "body": "South Alabama football is a relatively young addition to the college landscape, and its early supporters built traditions that helped make the new program feel like home.",
+    "official": null
+  },
+  {
+    "slug": "southern-mississippi-eagle-walk",
+    "school": "southern-mississippi",
+    "football": true,
+    "title": "Eagle Walk: Southern Miss Paints a Street Gold",
+    "intro": "At Southern Miss, one football tradition involves a street that receives an annual makeover.",
+    "body": "At Southern Miss, one football tradition involves a street that receives an annual makeover.",
+    "official": null
+  },
+  {
+    "slug": "troy-trojan-walk",
+    "school": "troy",
+    "football": true,
+    "title": "Trojan Walk: A Parade of Welcome at Troy",
+    "intro": "In Troy, Alabama, football game day isn't just about the first whistle.",
+    "body": "In Troy, Alabama, football game day isn't just about the first whistle.",
+    "official": null
+  }
+]
