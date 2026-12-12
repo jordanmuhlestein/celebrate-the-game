@@ -1,3 +1,4 @@
+import { ballStateMiamiBasketball, ballStateMiamiBasketballArticle, buffaloCanisiusBasketball, buffaloCanisiusBasketballArticle } from "./mac-cardinals-bulls";
 import { southernMissLouisianaBasketball, southernMissLouisianaBasketballArticle } from "./southern-miss-louisiana-basketball";
 import { i20Showdown, i20ShowdownArticle } from "./i-20-showdown";
 import { louisianaLouisianaTechBasketball, louisianaLouisianaTechBasketballArticle } from "./louisiana-louisiana-tech-basketball";
@@ -29,6 +30,8 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [ballStateMiamiBasketball.id]: ballStateMiamiBasketballArticle,
+  [buffaloCanisiusBasketball.id]: buffaloCanisiusBasketballArticle,
   [southernMissLouisianaBasketball.id]: southernMissLouisianaBasketballArticle,
   [i20Showdown.id]: i20ShowdownArticle,
   [louisianaLouisianaTechBasketball.id]: louisianaLouisianaTechBasketballArticle,
