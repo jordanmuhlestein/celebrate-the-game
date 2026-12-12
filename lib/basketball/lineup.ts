@@ -91,6 +91,8 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
   ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
+  army: { id: "army-navy", name: "Army–Navy rivalry", teams: ["men", "women"], schools: ["navy"] },
+  navy: { id: "army-navy", name: "Army–Navy rivalry", teams: ["men", "women"], schools: ["army"] },
   "new-mexico-state": [
     { id: "newmexico-nmsu", name: "New Mexico–New Mexico State rivalry", teams: ["men", "women"] },
     { id: "battle-i10", name: "Battle of I-10", teams: ["men", "women"] },
@@ -263,6 +265,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  army: { feature: "army-army-navy-march-on", rivalry: "army-navy", title: "Army–Navy" },
+  navy: { feature: "navy-brigade-march-on", rivalry: "army-navy", title: "Army–Navy" },
   "new-mexico-state": { feature: "new-mexico-state-aggie-walk", rivalry: "newmexico-nmsu", title: "Rio Grande Rivalry" },
   "sam-houston-state": { feature: "sam-houston-paw", rivalry: "samhouston-texasstate", title: "A Century Renewed" },
   "florida-international": { feature: "fiu-panther-walk", rivalry: "shula-bowl", title: "Shula Bowl" },

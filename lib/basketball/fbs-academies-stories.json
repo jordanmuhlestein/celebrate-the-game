@@ -1,0 +1,190 @@
+{
+  "sources": {
+    "fbs-academies-1": [
+      "Army West Point Athletics · Christl Arena and its opening",
+      "https://goarmywestpoint.com/documents/download/2025/12/31/12_AWP_Notes_Lehigh.pdf#page=6"
+    ],
+    "fbs-academies-2": [
+      "Naval Academy Athletics · 2026 Army–Navy Star games at West Point",
+      "https://navysports.com/news/2026/2/22/womens-basketball-navy-womens-basketball-comes-from-behind-and-sings-second-at-army.aspx"
+    ],
+    "fbs-academies-3": [
+      "Army West Point Athletics · 2026 Women’s Basketball Education Day",
+      "https://goarmywestpoint.com/news/2026/2/4/womens-basketball-womens-basketball-uses-dominant-defense-to-defeat-colgate"
+    ],
+    "fbs-academies-4": [
+      "Naval Academy Athletics · Alumni Hall and Dave Smalley Court",
+      "https://navysports.com/sports/2022/5/25/alumni-hall.aspx"
+    ],
+    "fbs-academies-5": [
+      "Naval Academy Athletics · Timeline of women’s varsity athletics",
+      "https://navysports.com/news/2016/9/14/A_Timeline_Of_Women_s_Varsity_Athletics_At_The_Naval_Academy?path=me"
+    ],
+    "fbs-academies-6": [
+      "Naval Academy Athletics · January 2026 Alumni Hall doubleheader",
+      "https://navysports.com/news/2026/1/22/womens-basketball-fan-information-for-the-army-navy-basketball-doubleheader.aspx"
+    ]
+  },
+  "articles": {
+    "army-men": {
+      "school": "army",
+      "title": "Inside the Holleder Center",
+      "body": [
+        "Army’s Christl Arena opened in 1988. You can find it inside the Holleder Center at West Point, where the Black Knights’ two basketball teams make their winter home. To a new fan, that’s an address to look up before you go. To a person who has come for years, the name can bring back a face from the next row or the feeling of getting close enough to see the court on their first trip through the building.",
+        "There’s a way to tell a building’s history with a set of dates. There’s another way to tell it with the names of the people you came to see. For a cadet, both might come naturally. You might have a friend in the stands and know someone else whose day is spent going from class to practice. A young visitor can ask how ordinary those hours can feel, even at an academy they know mostly from the big game each December.",
+        "When Navy came to Christl Arena in February 2026, the teams shared the building for men’s and women’s Star games. The name gives one afternoon two stories to follow. Someone who has seen Army and Navy on a football field can be a first-time visitor to their basketball series. The trip lets you see the same schools from close enough to follow a conversation on the bench when the room goes quiet.",
+        "If you visit for another Black Knights home game, ask the person who brought you what they remember about their first winter in the arena. The answer might be a little thing, like the walk after a close game or the friend they had to meet at a particular door. Give the youngest person in your group a little time to find the part of Christl that they’d like to show somebody later. They can pick something new out of a room that a lot of people already know by heart."
+      ],
+      "refs": [
+        "fbs-academies-1",
+        "fbs-academies-2"
+      ],
+      "sports": [
+        "men"
+      ],
+      "deck": "Christl Arena gives the Black Knights a winter home inside the Holleder Center."
+    },
+    "army-women": {
+      "school": "army",
+      "title": "Before Christl Had a Home Crowd",
+      "body": [
+        "Army West Point’s women’s basketball notes date the team’s first season to 1977–78. Christl Arena, where the team plays today, opened in 1988. Those two dates give you a decade of Army basketball to ask about before you even get to the room where fans come to watch the team now. A person who remembers the first few seasons could tell you what it was like to follow a program that was just finding out how to make a winter together.",
+        "There are ordinary things to wonder about when you think about the early players. Who knew the way across campus when practice ended? Who helped a teammate learn where to look before she passed? Somebody in the rest of the school surely learned that there would be a game and asked a friend if they could get there in time. A team takes a lot of those small decisions to get through its first winter. A crowd does too.",
+        "At Christl today, one afternoon can bring in a set of fans who are new to West Point. In February 2026, the Army women hosted Colgate for an Education Day game. The school’s account mentions the young people who were there to cheer. Someone in that group could get their first idea of college basketball by seeing the Army women play. The early team and a first-time fan today share the experience of learning what a game at West Point can be like.",
+        "If you bring a younger person yourself, give them time to see who comes onto the floor. They can pick a player to follow for the first several minutes. Ask them to tell you whether somebody else helped her get into a position she liked. That lets you hear the team described by a person who has never seen it before. There’s something fitting about hearing that first account from a child at a program that has been making room for new fans since 1977."
+      ],
+      "refs": [
+        "fbs-academies-1",
+        "fbs-academies-3"
+      ],
+      "sports": [
+        "women"
+      ],
+      "deck": "Army’s first women’s basketball season came a decade before Christl Arena opened."
+    },
+    "navy-men": {
+      "school": "navy",
+      "title": "The Name on the Floor at Alumni Hall",
+      "body": [
+        "The main room at Alumni Hall was dedicated in October 1991. The basketball floor carries the name of Dave Smalley. The Naval Academy remembers him as a player, coach, professor and administrator whose time at the school stretched across more than fifty years. You can look down from your seat at a Navy men’s game and have a reason to ask about someone who knew the academy from as many points of view as you’re likely to see in one afternoon.",
+        "A long career can include a lot of small jobs that the people watching a game seldom see. There’s the person who helps a student get settled, the one who knows what to say when a teammate has a hard practice and the one who gives you a place to go when you need to ask a question. In Smalley’s case, the same name can come up when you’re talking about a student, a classroom or the team. A kid looking at the court can learn all of that from asking one question about a name.",
+        "Alumni Hall also belongs to parts of the academy beyond the basketball teams. The school lists wrestling there and describes memorial plazas outside the hall. Spend a minute there with a first-time visitor before you take your seats. See what they wonder about when they look at the different things people have asked the building to remember.",
+        "If you come with someone who already knows their way through the hall, ask where they like to meet before a game. Then see if they know somebody who remembers basketball at Navy before the hall opened. If you find that person, let them tell the younger visitor which part of an older game they can still picture. It puts a little of the academy’s basketball past into a trip that begins with the people finding seats around you today."
+      ],
+      "refs": [
+        "fbs-academies-4"
+      ],
+      "sports": [
+        "men"
+      ],
+      "deck": "Dave Smalley’s name on the court connects generations of Navy basketball."
+    },
+    "navy-women": {
+      "school": "navy",
+      "title": "The Year the Mids Went Varsity",
+      "body": [
+        "The Naval Academy traces its women’s basketball team to a junior varsity season in 1976–77. One year later, the Mids became a varsity program under Dave Smalley. Look for his name when you come to Alumni Hall. The basketball floor is dedicated to him, and it gives a first-time visitor somewhere to start learning about the women who built a team in Annapolis.",
+        "The academy’s timeline puts those players in a wider group of women trying different things on campus. Volleyball and fencing had junior varsity teams in that first year, and women began competing in sailing. A student who wanted to play basketball was one among a number of people learning how to take part in academy sports. The room the older generation made for one another became a place people could find again in the next season. Ask someone who remembers those years if they recall what it was like to know a woman who represented Navy in a sport for the first time.",
+        "The same timeline records the basketball team’s first game with Army in the early 1980s. In February 2026, the schools played a women’s Star game at West Point and a men’s game in the same building later that day. These dates show just how much time the two teams have had to give their fans a set of winter memories. You can go to see Navy today and talk about the series with someone who remembers another generation wearing the same colors.",
+        "Take somebody younger to sit with you and give them the chance to keep their own account of the game. Who helped a player make a clean pass? Did they see anything a teammate did from the bench? The women who started varsity basketball in Annapolis had an entire season of days like the one you are watching. This time your young guest can see the program from a seat they know and tell you which part of the game they want to see again."
+      ],
+      "refs": [
+        "fbs-academies-5",
+        "fbs-academies-4",
+        "fbs-academies-2"
+      ],
+      "sports": [
+        "women"
+      ],
+      "deck": "Navy’s first varsity team took the floor in 1977–78."
+    }
+  },
+  "experiences": [
+    {
+      "school": "army",
+      "title": "A Game at Christl Arena",
+      "body": [
+        "Christl Arena is the basketball home inside West Point’s Holleder Center. The arena opened in 1988, and you can watch either Black Knights team there today. Give a first-time visitor both names when you make plans. They can recognize the name of the larger building as they approach it and know exactly which room they came to see once they get inside.",
+        "Before you go, use Army Athletics’ game listing and West Point’s current visitor instructions to confirm admission to the installation, parking and tickets. Give the people you are coming with time to learn the route. If there’s a kid in your party who wants to see the players warm up, check when the doors open, then try to get everybody together early enough to see the court before the arena settles into the game.",
+        "Once you’re in the seats, find the people who make those first few minutes feel like a home date. One person might be greeting a friend. Another might be getting a group organized before the team comes out. On the floor, see if the players are doing anything a younger fan would recognize from their own school gym. The ball travels a little faster at this level, but a kid can watch the person who puts out a hand when they are ready for a pass and understand the whole thing.",
+        "Afterward, ask everyone what they would want to see the next time they come. Somebody might remember the sight of a player coming up the floor without the ball. Somebody else can tell you which part of the building gave them a full view of both benches. If your group comes to see the other Army team, let someone who learned the route that first time help the rest of you. They can point out the spot where they first knew they’d made it to Christl and then take the lead all the way to their next set of seats."
+      ],
+      "refs": [
+        "fbs-academies-1",
+        "fbs-academies-3"
+      ],
+      "id": "army-christl-arena-basketball",
+      "venue": "Christl Arena, West Point",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Get to know the Army basketball court inside the Holleder Center.",
+      "visit": "Check game tickets and West Point visitor requirements before you travel."
+    },
+    {
+      "school": "army",
+      "title": "Education Day at West Point",
+      "body": [
+        "West Point’s women’s basketball team played Colgate in front of an Education Day crowd in February 2026. The visit brought kids into Christl Arena for part of a school day. A student who knew Army as a name or had seen the academy from outside had the chance to spend time watching a team inside one of the places the cadets play. Coming with friends from school makes it easier for a first-time basketball fan to recognize somebody near them even on a new campus.",
+        "If you’re planning a school group visit, check the current women’s basketball promotions and ask Army Athletics about group arrangements. Check West Point’s visitor instructions, too, and confirm what your school needs to do to bring a group before making transportation plans. A family interested in the matchup can check whether tickets for that date are available and whether there are any changes to the usual entrance or arrival process.",
+        "Give the class a chance to decide what to notice. A student who plays basketball can watch a Black Knight get ready to take a pass. Another might want to see what it looks like when a teammate offers help after a fall. Someone in the class might want to learn how the people in the next set of seats know when to cheer. Ask the students on the way back whether the person next to them saw the same part of the game.",
+        "If a child comes home wanting to go again, get them to describe where they sat before anyone looks at a map. Give them time to start the account wherever the story begins for them, maybe on the way into the building or when they saw Army take the floor. The next time the family makes the trip, the child can help explain what there is to see. West Point will be a place they remember from a day they spent there with their friends."
+      ],
+      "refs": [
+        "fbs-academies-3"
+      ],
+      "id": "army-womens-basketball-education-day",
+      "venue": "Christl Arena, West Point",
+      "sports": [
+        "women"
+      ],
+      "deck": "Find a school-day outing with the Black Knights.",
+      "visit": "Confirm the current date, group registration and West Point access."
+    },
+    {
+      "school": "navy",
+      "title": "Meet at Alumni Hall",
+      "body": [
+        "Alumni Hall has been part of the Naval Academy since 1991. For a basketball visit, look for the schedule for the Navy men or women and give your group the name of the hall. If you meet somebody who knows the academy, ask them for a landmark to look for once you’re close. The facility has memorial plazas outside, so you may have something to stop and see before it’s time to get to your seats.",
+        "Look up the current event instructions for visitors to the Naval Academy and check ticket and entrance details before you set out. If you are coming with somebody who has never been to Annapolis, make a plan for where everyone will meet if you arrive separately. Leave time to see the building from the outside. An older Navy fan can tell a child what the hall is used for when basketball is away, and the child can see which details they would remember if they ever came back.",
+        "Inside, look for Dave Smalley’s name. Navy dedicated the basketball court to a person who spent decades at the academy in several different roles. His name also has a place in the women’s program history. If you’re there for warmups, give everyone a few minutes to watch a different player. A younger visitor might be able to describe the first thing they noticed about the way two teammates helped each other get ready to shoot.",
+        "After the game, try asking everyone what they would point out on a second trip. Someone might pick an exterior detail while another remembers the point where they first got a view of the floor. Take a minute to find that spot again. The next time you make the trip for Navy’s other team, the person who was new today can get everyone settled. They’ll have a place to show a younger visitor and a name on the court to remember the next time they hear people talk about Navy basketball."
+      ],
+      "refs": [
+        "fbs-academies-4",
+        "fbs-academies-5"
+      ],
+      "id": "navy-basketball-alumni-hall",
+      "venue": "Alumni Hall, Annapolis",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Find the home court of both Navy teams in Annapolis.",
+      "visit": "Check the game listing and current Naval Academy visitor requirements."
+    },
+    {
+      "school": "navy",
+      "title": "Two Army–Navy Games in One Day",
+      "body": [
+        "At Alumni Hall in January 2026, Navy welcomed Army for a basketball doubleheader. The announcement gave visitors one trip to Annapolis and two teams to see from each academy. A person in your family who already likes the Army–Navy football game has the names they need to find their way to a different sport. The college basketball calendar also gives them time between games to talk about an entirely different set of people playing for those schools.",
+        "Check the current Army and Navy schedules before making plans. In February 2026 the Star games were at West Point, so the two academies gave fans separate occasions to make the trip that winter. The sites and formats can change. Find the host’s current announcements and confirm base or academy access, whether there’s a shared ticket for the two games and when everybody needs to arrive. Bring along somebody who knows the area if they’re free.",
+        "When you’re inside, pick one thing each person can watch in both games. A kid might want to see who is the first player off the bench. Another can watch the person who makes sure the team knows where every other player is when the ball goes up. If your party knows either school, give a person from the other side a chance to tell you about their favorite player. They’ll probably have something in mind that you wouldn’t have noticed on your own.",
+        "During the break, talk about what you’ve seen so far and leave a little room to hear what the next game might add. Anyone who stays for the two games can go home with a different picture of the schools than they had at the start. For somebody who grew up hearing the rivalry name every fall, it can be fun to remember the first time it meant two good reasons to find a seat inside a basketball gym."
+      ],
+      "refs": [
+        "fbs-academies-6",
+        "fbs-academies-2"
+      ],
+      "id": "navy-army-basketball-doubleheader",
+      "venue": "Annapolis and West Point",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "See how Army and Navy can share two basketball games in one day.",
+      "visit": "Check the host school, venue access and ticket requirements for both games."
+    }
+  ]
+}
