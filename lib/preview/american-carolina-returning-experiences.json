@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "charlotte-niner-walk",
+    "school": "charlotte",
+    "football": true,
+    "title": "Niner Walk: Charlotte's Welcome to Football",
+    "intro": "Before Charlotte football players arrive on the field, fans have traditionally gathered to greet them on the way to the stadium.",
+    "body": "Before Charlotte football players arrive on the field, fans have traditionally gathered to greet them on the way to the stadium.",
+    "official": null
+  },
+  {
+    "slug": "east-carolina-no-quarter-flag",
+    "school": "east-carolina",
+    "football": true,
+    "title": "Fourth Quarter, One More Flag",
+    "intro": "At a home football game at East Carolina, the beginning isn't the only time to watch the flagpole.",
+    "body": "At a home football game at East Carolina, the beginning isn't the only time to watch the flagpole.",
+    "official": null
+  },
+  {
+    "slug": "east-carolina-jolly-roger",
+    "school": "east-carolina",
+    "football": true,
+    "title": "The Jolly Roger Goes Up in Greenville",
+    "intro": "A few minutes before kickoff in Greenville, North Carolina, you can look up and see the Pirates announce themselves.",
+    "body": "A few minutes before kickoff in Greenville, North Carolina, you can look up and see the Pirates announce themselves.",
+    "official": null
+  }
+]

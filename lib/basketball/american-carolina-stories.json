@@ -1,0 +1,218 @@
+{
+  "sources": {
+    "carolina-1": [
+      "Charlotte Athletics, men’s basketball records and venue history",
+      "https://charlotte49ers.com/documents/download/2024/2/1/23-24_Complete_MBK_Records.pdf#page=23"
+    ],
+    "carolina-2": [
+      "Charlotte Athletics, women’s media supplement and arena opening date",
+      "https://static.charlotte49ers.com/custompages/Stats/Women%27s%20Basketball/2021-22/2021-22CLTMediaSupplement.pdf#page=6"
+    ],
+    "carolina-3": [
+      "Charlotte Athletics, 2026–27 promotions schedule",
+      "https://app.charlotte49ers.com/MBB2627"
+    ],
+    "carolina-4": [
+      "East Carolina Athletics, women’s record book and retired number",
+      "https://ecupirates.com/documents/download/2025/4/11/WBB_Record_Book_April2025.pdf#page=2"
+    ],
+    "carolina-5": [
+      "East Carolina Athletics, Rosie Thompson Hall of Fame biography",
+      "https://ecupirates.com/honors/ecu-athletics-hall-of-fame/rosie-thompson/138"
+    ],
+    "carolina-6": [
+      "East Carolina Athletics, Catherine Bolton Hall of Fame biography",
+      "https://ecupirates.com/sports/2016/7/7/hallfame-catherine-bolton-html"
+    ],
+    "carolina-7": [
+      "East Carolina Athletics, Debbie Freeman tribute",
+      "https://ecupirates.com/news/2024/10/16/general-ecu-mourns-the-passing-of-hall-of-fame-athlete-debbie-freeman"
+    ],
+    "carolina-8": [
+      "Charlotte Athletics, basketball yearbook and coaching record",
+      "https://charlotte49ers.com/documents/download/2023/11/6/MBK_WBK_Yearbook_w_edits.pdf#page=16"
+    ],
+    "carolina-9": [
+      "UNC Charlotte, Judy W. Rose oral history",
+      "https://goldmine.charlotte.edu/record/27019/files/uncc_7892.pdf#page=2"
+    ],
+    "carolina-10": [
+      "East Carolina Athletics, arena dedication and facility history",
+      "https://ecupirates.com/sports/2016/7/7/facilities-minges-html"
+    ],
+    "carolina-11": [
+      "East Carolina Athletics, North Carolina high school regional finals at Minges",
+      "https://ecupirates.com/news/2018/1/25/general-nchsaa-eastern-regional-basketball-finals-returns-to-minges-coliseum"
+    ]
+  },
+  "articles": {
+    "charlotte-men": {
+      "title": "The night the 49ers came back to campus",
+      "refs": [
+        "carolina-1",
+        "carolina-2",
+        "carolina-3"
+      ],
+      "body": [
+        "When Dale F. Halton Arena opened on Dec. 2, 1996, Charlotte men’s basketball came back to campus. Students could see the 49ers in a building that was part of their own student activity center. The address changed what it meant to go to a game. Seeing the team could fit into an ordinary day on campus, with friends meeting after class or bringing a family member who wanted to see where they spent their week.",
+        "The men had played in Belk Gym, an earlier campus home, before spending years in larger buildings away from campus. Ask someone who remembers those years where they used to meet. A fan who came along after Halton opened may associate Charlotte basketball with a different set of directions altogether. Together, those two fans can tell the story of a team whose home court has moved as the university has grown.",
+        "Charlotte made room for both memories when it highlighted Halton’s 30th anniversary at the men’s game against Charleston on Dec. 2, 2026. The date was a reminder that a student who walked into the building when it opened could now bring somebody who’s deciding where they want to go to college. There’s plenty to catch up on before the teams even start shooting. The older fan can describe the walk they used to make. The younger one gets to decide which part of campus they want to see for themselves.",
+        "Before a game, look for the name of the student activity center and see how the arena fits into the building around it. If you’re coming with a student, let them choose where to meet. They may take you past a favorite doorway or a landmark that wouldn’t show up in a set of driving directions. When you come back, you have somewhere to start. You’ll have learned a little of the campus on the way to learning how Charlotte watches basketball."
+      ],
+      "school": "charlotte",
+      "sports": [
+        "men"
+      ],
+      "deck": "The 49ers’ move to Halton Arena gave students a team to meet on campus again."
+    },
+    "east-carolina-women": {
+      "title": "What No. 10 stayed to build",
+      "refs": [
+        "carolina-4",
+        "carolina-5",
+        "carolina-6",
+        "carolina-7"
+      ],
+      "body": [
+        "East Carolina retired Rosie Thompson’s No. 10 on a winter night at Minges Coliseum. The Pirates were playing George Mason on Feb. 9, 1980, and Thompson was still in her senior season. The school called it Rosie Thompson Night. A crowd that had watched her play for years had a chance to see the school make the number part of the team’s history while she was still there to wear it.",
+        "The story is worth telling from the stands because Thompson came back to the program in other roles. She joined the coaching staff as an assistant in 1987 and became head coach in 1992. She then took a role in East Carolina’s athletics administration. A person who first saw her wearing No. 10 could follow her through different jobs around the same school, meeting younger Pirates who knew her in entirely different ways.",
+        "Her playing years also give fans a way to meet the early women’s teams. Catherine Bolton, East Carolina’s first women’s basketball coach, coached Thompson and Debbie Freeman. Freeman arrived in 1974 as the athletics department’s first Black woman student-athlete and played three sports. Those names put people around Thompson’s number. Returning for another game today gives you a chance to see which names a young visitor learns without having to look at an old program.",
+        "If you’re going with a child, tell them about the night in 1980 before you head down to your seats. Then ask what job they would want to do if they could come back to help their own team years later. They may choose to coach. They might want to show new players around or help a family find its row. Let them watch the people doing those things while the teams warm up. Some fans met Rosie Thompson as a player. Others knew her as the person getting the next group ready to play."
+      ],
+      "school": "east-carolina",
+      "sports": [
+        "women"
+      ],
+      "deck": "A retired number tells the story of a Pirate who stayed to coach and lead."
+    },
+    "charlotte-women": {
+      "title": "When Judy Rose had a team to start",
+      "refs": [
+        "carolina-8",
+        "carolina-9",
+        "carolina-2"
+      ],
+      "body": [
+        "Judy Wilkins Rose arrived at UNC Charlotte in 1975 with teams to coach and an athletics department to help run. One of her jobs was women’s basketball. In the team’s record book, her name is the first one on the coaching list, beside the 1975–76 season. Before there were decades of Charlotte basketball seasons to look back on, that first group needed a coach and a schedule. A few people had to decide they would be the ones who would start.",
+        "Charlotte’s library preserves an oral history interview Rose gave in 1993. By then the first coach of the women’s team had become the university’s athletic director. Her work at the school continued until 2018. For a fan who sees only what a coach does during games, that career holds a surprise. The person working out a practice in one decade can be the person facing a whole department’s decisions in another.",
+        "Take that story along to Halton Arena. The women play in a building that opened in 1996, two decades after the first season in the record book. You might bring somebody who remembers a team from before Halton and somebody young enough to have always known the game in this room. Give both of them a chance to say what they expect to see. Their memories and questions can tell you a little about how much has changed since the first 49ers wore the uniform.",
+        "If you’re watching with a child, ask which part of starting a team they would want to help with. They might name the people they want beside them at the first practice, or tell you where they’d ask families to sit. See what they notice about the people carrying out those jobs at the game. Fifty seasons of coming back to see a team can grow from the work of a few people who had to make those choices the first time."
+      ],
+      "school": "charlotte",
+      "sports": [
+        "women"
+      ],
+      "deck": "The team’s first coach helped shape the university’s athletics for decades."
+    },
+    "east-carolina-men": {
+      "title": "A winter meeting place on the edge of campus",
+      "refs": [
+        "carolina-10",
+        "carolina-11"
+      ],
+      "body": [
+        "When East Carolina dedicated Minges Coliseum in January 1968, the men played West Virginia. A first visit to a new building is a particular kind of game night. Everybody has to learn where to go. Finding the right door or seeing the court from a new spot can be as much a part of what a person tells their friends as anything that happened after the opening tip.",
+        "Years later, Greenville families have had other reasons to learn where those doors are. East Carolina hosted games in North Carolina’s eastern regional high school basketball finals at Minges. For those games, people came to see teams from their own towns or schools. Some arrived already knowing the building from Pirate games. Others came to see a neighbor, a friend or a player they had followed to gyms all over eastern North Carolina. They had a college arena to remember the day by.",
+        "That shared building gives East Carolina basketball a place in more than the university’s own calendar. A person who first saw Minges for a high school game can come back and see where the Pirates sit. A fan who usually goes to East Carolina games can ask a neighbor what it felt like to arrive behind a bus full of classmates. They may describe the same row of seats with entirely different people beside them.",
+        "If you’re going to see the Pirates, ask a Greenville friend what first brought them to Minges. You can learn a useful route to the entrance and hear whom they once came to watch. Bring your own story in return, even if it’s just about the gym where you learned to follow the game. On the way out, see if a young fan can tell you where they want to meet next time. They may have been measuring the room from the moment they walked in, the way the first visitors did when the Pirates and West Virginia got it started in 1968."
+      ],
+      "school": "east-carolina",
+      "sports": [
+        "men"
+      ],
+      "deck": "Minges Coliseum gave the Pirates and eastern North Carolina’s school teams a place to meet."
+    }
+  },
+  "experiences": [
+    {
+      "title": "Find your way to Halton Arena",
+      "refs": [
+        "carolina-1",
+        "carolina-2",
+        "carolina-3"
+      ],
+      "body": [
+        "If you’ve never seen the 49ers at home, give yourself time to see where the arena sits. Halton is part of the James M. Barnhardt Student Activity Center. The arena and center opened together in December 1996. Start by telling everyone in your group which part of the building you’ll meet at so the person who gets there first has an easy place to wait.",
+        "If you meet a friend who went to Charlotte before Halton opened, ask which building they remember when they first think of basketball. Somebody else might tell you what it was like to see games come back to campus in 1996. Let a student describe their own route to the arena. They can tell you where they start from and which part of the walk feels like the beginning of game night. You’ll get a better sense of the school from hearing a few versions than from following one set of instructions.",
+        "Once you’ve found your row, look for the parts of the floor you can see without getting up. A new fan can learn where the benches are and watch the players take the court. Give them one minute to pick a player who doesn’t have the ball. Afterwards, ask them what that player did to make room for someone else. That tiny bit of observation can give them a reason to look out for the same player in the second half.",
+        "Try that walk for the other Charlotte team when there’s another home game you can make. Invite somebody who hasn’t seen the building. The friend who was new last time can choose where you’ll meet and tell everybody what they noticed in the arena. A child may remember the turn they took to see the whole court. Let them lead the last few steps and see whether the new visitor notices the same thing."
+      ],
+      "school": "charlotte",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "charlotte-halton-arena",
+      "venue": "Halton Arena, Charlotte",
+      "deck": "Start at the student activity center and follow the 49ers inside.",
+      "visit": "Check Charlotte’s current basketball schedule and ticket and parking guidance before visiting."
+    },
+    {
+      "title": "Meet the 49ers on Education Day",
+      "refs": [
+        "carolina-8",
+        "carolina-9",
+        "carolina-2"
+      ],
+      "body": [
+        "Put Charlotte’s women’s basketball schedule in front of the people who plan outings for your class. Education Day has brought a school-day audience to Halton Arena before. The program’s media guide remembers a particularly large crowd for the December 2019 game against Wright State. A child arriving for their first college game might have heard the whole room before their group settled into its row.",
+        "Help young fans choose one moment to pay attention to before they get there. Have one look for what happens as the teams line up for the opening tip. Another can watch how a player rejoins her teammates after a substitution. A third might listen for the moment a cheer spreads farther than the section it started in. At the next break, have them compare what they noticed. The group can come home with a few different stories about the same game.",
+        "Give the visiting team some attention while you’re there. Ask a child to pick one good play by each team, even if that means following somebody whose uniform they didn’t come to cheer for. Ask what made those plays possible. Watching both sides gives the class a richer account of what happened. It also makes space to enjoy something a visitor might want to talk about afterward.",
+        "A family can do the same thing at a regular home game if the school-day date doesn’t work for them. Let a child who’s already seen the 49ers choose where the group will meet and which part of the floor to watch first. Ask whether they want to come back with a friend who has never been. They can explain what the court looks like when you first get a clear view of it, and how they knew the home crowd had seen the start of a good play. Those are useful things to learn from a fan your own age."
+      ],
+      "school": "charlotte",
+      "sports": [
+        "women"
+      ],
+      "id": "charlotte-womens-education-day",
+      "venue": "Halton Arena, Charlotte",
+      "deck": "A school-day crowd brings a different sound to Charlotte women’s basketball.",
+      "visit": "Check with Charlotte Athletics for a current Education Day date, school-group arrangements and general admission details."
+    },
+    {
+      "title": "Make a winter trip to Minges",
+      "refs": [
+        "carolina-10",
+        "carolina-11"
+      ],
+      "body": [
+        "Begin your visit with the full name on the East Carolina schedule. Williams Arena at Minges Coliseum is the home of both Pirate basketball teams. Minges was dedicated in January 1968, so somebody you meet in Greenville may have been coming to this part of campus long before you learned to read a basketball schedule. Ask that person what their own first walk to the arena was like.",
+        "There is more than one reason a local fan might recognize the room. Minges has also hosted some of North Carolina’s eastern regional high school basketball finals. Ask whether a friend remembers a school game here and where their people sat. The stories can be a way into the building for a child who follows a neighborhood team but has never seen the Pirates play. They already know what it’s like to walk into a gym looking for someone they want to cheer for.",
+        "When you find your row, take a minute to see which parts of the court each of you notices first. To someone who plays, a corner might look like the interesting spot. A young fan might want to see the teams huddle or follow the person bringing the ball up the floor. Try trading observations after the first few possessions. A detail your friend caught from beside you can explain something you didn’t see.",
+        "If you have a chance to see the other Pirate team, use the same meeting point and try a new place in the stands. Decide which view you’d recommend to somebody who has never watched college basketball in person. Include the information that helped you, such as when you arrived or which landmarks you passed. On the way out, give a new fan a chance to choose one part of the trip they’d repeat. It can be as simple as walking up to Minges with the same person who knew the way the first time."
+      ],
+      "school": "east-carolina",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "east-carolina-minges-coliseum",
+      "venue": "Williams Arena at Minges Coliseum, Greenville",
+      "deck": "Get to know the Pirates’ basketball home and the eastern North Carolina fans who visit it.",
+      "visit": "Confirm the game and current venue, accessible entry, parking and ticket information with East Carolina Athletics."
+    },
+    {
+      "title": "Tell the story of No. 10 at a Pirates game",
+      "refs": [
+        "carolina-4",
+        "carolina-5",
+        "carolina-6",
+        "carolina-7"
+      ],
+      "body": [
+        "Pick a women’s home game at Minges Coliseum and take one number with you. On Feb. 9, 1980, East Carolina retired Rosie Thompson’s No. 10 during a game against George Mason. You can read about the evening in the team’s record book before you go. A child might ask what it means to retire a jersey. In this case, a number that used to identify one player became a permanent way for her school to remember her.",
+        "Let the child choose a number from the roster to follow once you’re seated. Spend a couple of possessions watching what that player does when the ball is on the other side of the floor. They might help a teammate get free or call out something that a fan can see but can’t hear. After a timeout, see whether the player comes back out with a different job. It’s an easy way for a first-time visitor to follow one piece of the game without trying to understand every play at once.",
+        "There’s another part of Thompson’s story to share at a break. She returned as an assistant coach and later coached the team. See if a young fan can point out one thing a coach does between plays that helps the group get ready. A family that has coached a team of its own might have a story about a short conversation or a bit of encouragement that helped somebody come back for another practice.",
+        "When you leave, ask which number the youngest person remembers and what they noticed about the player. They can tell somebody at home why East Carolina remembers No. 10 and give them one detail from the team they just saw. The two stories belong in the same conversation. Both started with people looking out at the floor in Greenville and deciding there was somebody worth paying attention to."
+      ],
+      "school": "east-carolina",
+      "sports": [
+        "women"
+      ],
+      "id": "east-carolina-rosie-thompson-night",
+      "venue": "Williams Arena at Minges Coliseum, Greenville",
+      "deck": "Take the story of Rosie Thompson’s retired number to a women’s game at Minges.",
+      "visit": "Choose a women’s home game and check East Carolina’s current schedule, venue guidance and ticket information."
+    }
+  ]
+}
