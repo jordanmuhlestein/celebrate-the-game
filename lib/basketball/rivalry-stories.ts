@@ -4,6 +4,16 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "odu-jmu": {
+    women: {
+      schoolSlugs: ["james-madison"],
+      body: [
+        "James Madison put the Royal Rivalry on its 2026–27 women’s basketball calendar for Old Dominion’s January visit. The Dukes announced plans to display the trophy before the game and welcome women’s basketball alumni back to Harrisonburg.",
+        "Ask a first-time visitor what they want to know about the trophy, then give a Monarchs supporter a chance to describe a home game in Norfolk. Each campus gives the women’s matchup its own crowd and a different walk to the court.",
+      ],
+      sources: [{ label: "James Madison Athletics · Women’s Royal Rivalry and trophy plans", href: "https://jmusports.com/news/2026/10/30/james-madison-athletics-announces-its-full-promotional-schedule-for-the-2026-27-womens-basketball-season" }],
+    },
+  },
   "georgia-grown-bowl": {
     men: {
       schoolSlugs: ["georgia-southern"],

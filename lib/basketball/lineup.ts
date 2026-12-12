@@ -69,6 +69,11 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"] },
   ],
   "georgia-state": { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"], schools: ["georgia-southern"] },
+  "james-madison": [
+    { id: "james-madison-george-mason-basketball", name: "James Madison–George Mason rivalry", teams: ["men"], standalone: true },
+    { id: "odu-jmu", name: "Royal Rivalry", teams: ["women"] },
+  ],
+  marshall: { id: "marshall-ohio-basketball", name: "Marshall–Ohio rivalry", teams: ["men"], standalone: true },
   "coastal-carolina": [
     { id: "coastal-carolina-winthrop-basketball", name: "Coastal Carolina–Winthrop rivalry", teams: ["men"], standalone: true },
     { id: "coastal-carolina-charleston-southern-basketball", name: "Coastal Carolina–Charleston Southern rivalry", teams: ["women"], standalone: true },
@@ -175,6 +180,9 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "georgia-state": { feature: "georgia-state-panther-walk", experience: "georgia-state-panther-pregame", rivalry: "georgia-grown-bowl", title: "Georgia Southern–Georgia State rivalry" },
+  "james-madison": { feature: "james-madison-purple-streamers" },
+  marshall: { feature: "marshall-for-the-75", experience: "marshall-thunder-walk" },
   "coastal-carolina": { feature: "coastal-carolina-chant-walk", experience: "coastal-carolina-teal-turf" },
   "georgia-southern": { feature: "georgia-southern-one-more-time", rivalry: "appstate-georgia-southern", title: "App State–Georgia Southern rivalry" },
   "appalachian-state": { feature: "appalachian-state-mountaineer-walk", experience: "appalachian-state-the-rock", rivalry: "appstate-georgia-southern", title: "App State–Georgia Southern rivalry" },
