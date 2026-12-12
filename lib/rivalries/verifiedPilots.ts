@@ -1,3 +1,4 @@
+import { airForceArmyBasketball, airForceNavyBasketball, wyomingColoradoStateBasketball } from "./fbs-air-force-wyoming-basketball";
 import { samHoustonSfaBasketball } from "./sam-houston-sfa-basketball";
 import { libertyRadfordBasketball } from "./liberty-radford-basketball";
 import { delawareRouteOne, missouriWomensBasketball, missouriStateSouthernIllinois } from "./cusa-newcomers-basketball";
@@ -235,6 +236,9 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(hasBasketballCoverage("air-force") && hasBasketballCoverage("army") ? [airForceArmyBasketball] : []),
+  ...(hasBasketballCoverage("air-force") && hasBasketballCoverage("navy") ? [airForceNavyBasketball] : []),
+  ...(hasBasketballCoverage("wyoming") && hasBasketballCoverage("colorado-state") ? [wyomingColoradoStateBasketball] : []),
   ...(hasBasketballCoverage("sam-houston-state") ? [samHoustonSfaBasketball] : []),
   ...(hasBasketballCoverage("liberty") ? [libertyRadfordBasketball] : []),
   ...(hasBasketballCoverage("delaware") ? [delawareRouteOne] : []),

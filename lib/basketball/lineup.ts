@@ -91,8 +91,20 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
   ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
-  army: { id: "army-navy", name: "Army–Navy rivalry", teams: ["men", "women"], schools: ["navy"] },
-  navy: { id: "army-navy", name: "Army–Navy rivalry", teams: ["men", "women"], schools: ["army"] },
+  army: [
+    { id: "army-navy", name: "Army–Navy rivalry", teams: ["men", "women"], schools: ["navy"] },
+    { id: "air-force-army-womens-basketball", name: "Air Force–Army Silver Star", teams: ["women"], schools: ["air-force"], standalone: true },
+  ],
+  navy: [
+    { id: "army-navy", name: "Army–Navy rivalry", teams: ["men", "women"], schools: ["army"] },
+    { id: "air-force-navy-mens-basketball", name: "Air Force–Navy rivalry", teams: ["men"], schools: ["air-force"], standalone: true },
+  ],
+  "air-force": [
+    { id: "air-force-army-womens-basketball", name: "Air Force–Army Silver Star", teams: ["women"], schools: ["army"], standalone: true },
+    { id: "air-force-navy-mens-basketball", name: "Air Force–Navy rivalry", teams: ["men"], schools: ["navy"], standalone: true },
+  ],
+  wyoming: { id: "wyoming-colorado-state-basketball", name: "Border War", teams: ["men", "women"], schools: ["colorado-state"], standalone: true },
+  "colorado-state": { id: "wyoming-colorado-state-basketball", name: "Border War", teams: ["men", "women"], schools: ["wyoming"], standalone: true },
   "new-mexico-state": [
     { id: "newmexico-nmsu", name: "New Mexico–New Mexico State rivalry", teams: ["men", "women"] },
     { id: "battle-i10", name: "Battle of I-10", teams: ["men", "women"] },
@@ -265,6 +277,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "air-force": { feature: "air-force-cadet-march-on" },
+  wyoming: { feature: "wyoming-cowboy-walk", rivalry: "byu-wyoming", title: "BYU–Wyoming rivalry" },
   army: { feature: "army-army-navy-march-on", rivalry: "army-navy", title: "Army–Navy" },
   navy: { feature: "navy-brigade-march-on", rivalry: "army-navy", title: "Army–Navy" },
   "new-mexico-state": { feature: "new-mexico-state-aggie-walk", rivalry: "newmexico-nmsu", title: "Rio Grande Rivalry" },
