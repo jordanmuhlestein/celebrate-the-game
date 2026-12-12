@@ -10,18 +10,18 @@ import { getHistoryForConference } from "@/lib/conferences/membershipHistory";
 import { getConferenceSchoolAppearance, schoolIdFromConferenceHref } from "@/lib/conferences/conferenceSchoolVisuals";
 import SchoolColorAccent from "@/components/conferences/SchoolColorAccent";
 
-function InstitutionCard({ institution }: { institution: ConferenceInstitution }) {
+function InstitutionCard({ institution, compact }: { institution: ConferenceInstitution; compact: boolean }) {
   const href = institution.name === "Gonzaga" && hasBasketballCoverage("gonzaga") ? "/schools/gonzaga" : institution.href;
   const isExternal = href.startsWith("http");
   const schoolId = schoolIdFromConferenceHref(href);
-  const appearance = getConferenceSchoolAppearance(schoolId);
+  const appearance = getConferenceSchoolAppearance(schoolId, false, institution.colors);
   return (
     <li className={`${styles.member} ${appearance.hasApprovedLogo ? styles.memberWithLogo : ""}`} style={appearance.style}>
       <SchoolColorAccent schoolId={schoolId}/>
       <div>
-        <h3>{isExternal ? <a href={href} target="_blank" rel="noopener noreferrer">{institution.name}</a> : <Link href={href}>{institution.name}</Link>}</h3>
+        <h3 className={compact ? styles.cardLink : undefined}>{isExternal ? <a href={href} target="_blank" rel="noopener noreferrer">{institution.name}{compact && <> ↗<span className="sr-only"> (official athletics site, opens in a new tab)</span></>}</a> : <Link href={href}>{institution.name}</Link>}</h3>
         <p>{institution.scope}</p>
-        {!isExternal && hasBasketballCoverage(schoolId ?? "") && <p className="flex flex-wrap gap-x-3 text-sm">
+        {!compact && !isExternal && hasBasketballCoverage(schoolId ?? "") && <p className="flex flex-wrap gap-x-3 text-sm">
           <Link href={`${href}#basketball-men`}>Men’s Basketball</Link>
           <Link href={`${href}#basketball-women`}>Women’s Basketball</Link>
         </p>}
@@ -31,7 +31,7 @@ function InstitutionCard({ institution }: { institution: ConferenceInstitution }
   );
 }
 
-export default function ConferencePilotPage({ conference }: { conference: ConferencePilot }) {
+export default function ConferencePilotPage({ conference, compact = false }: { conference: ConferencePilot; compact?: boolean }) {
   const history = getHistoryForConference(conference.slug);
   const relatedHistory: Record<string, {slug:string;name:string}[]> = {
     "pac-12": [{slug:"pcc",name:"Pacific Coast Conference"},{slug:"wac",name:"Western Athletic Conference"}],
@@ -95,17 +95,17 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
             <div><p className={styles.kicker}>{conference.isCategory ? "2026 FBS football classification" : "Membership in 2026–27"}</p><h2 id="members-heading">{conference.isCategory ? "The programs" : "The institutions"}</h2></div>
             <a href={conference.membershipSource} target="_blank" rel="noopener noreferrer">Verify against the conference ↗</a>
           </div>
-          <ul className={styles.grid}>{conference.fullMembers.map((institution) => <InstitutionCard key={institution.name} institution={institution} />)}</ul>
+          <ul className={styles.grid}>{conference.fullMembers.map((institution) => <InstitutionCard key={institution.name} institution={institution} compact={compact} />)}</ul>
           {conference.affiliates.length > 0 && (
             <div className={styles.affiliateSection}>
-              <h3>Other membership roles</h3>
-              <p>Each entry shows the sports in which the institution competes in this conference and its membership category.</p>
-              <ul className={styles.grid}>{conference.affiliates.map((institution) => <InstitutionCard key={institution.name} institution={institution} />)}</ul>
+              <h3>{compact ? "Sport affiliates" : "Other membership roles"}</h3>
+              {!compact && <p>Each entry shows the sports in which the institution competes in this conference and its membership category.</p>}
+              <ul className={styles.grid}>{conference.affiliates.map((institution) => <InstitutionCard key={institution.name} institution={institution} compact={compact} />)}</ul>
             </div>
           )}
         </section>
 
-        {history && <ConferenceTimeline history={history} />}
+        {!compact && history && <ConferenceTimeline history={history} />}
         {related.length > 0 && (
           <p style={{margin:"18px 0 12px",color:"#426063",lineHeight:1.8}}>
             Explore related conference histories:{" "}
@@ -115,7 +115,7 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
           </p>
         )}
 
-        <section className={styles.editorial} aria-labelledby="stories-heading">
+        {conference.stories.length > 0 && <section className={styles.editorial} aria-labelledby="stories-heading">
           <p className={styles.kicker}>{conference.isCategory ? "Separate football journeys" : "The stories behind the league"}</p>
           <h2 id="stories-heading">{conference.isCategory ? "Two programs, two histories." : "A conference is made of people and places."}</h2>
           <p>Each story offers a different way into the league’s history, places, and people. Follow a link for the full feature and its sources.</p>
@@ -136,7 +136,7 @@ export default function ConferencePilotPage({ conference }: { conference: Confer
               </article>
             ))}
           </div>
-        </section>
+        </section>}
       </div>
     </main>
   );

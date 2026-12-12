@@ -29,11 +29,11 @@ function blendedWash(primary: string, secondary: string): string {
   ).toString(16).padStart(2, "0")).join("").toUpperCase()}`;
 }
 
-export function getConferenceSchoolAppearance(schoolId: string, historical = false): {
+export function getConferenceSchoolAppearance(schoolId: string, historical = false, colors?: { primary: string; secondary: string }): {
   style: CSSProperties;
   hasApprovedLogo: boolean;
 } {
-  const school = historySchoolColors[schoolId];
+  const school = colors ?? historySchoolColors[schoolId];
   const primary = valid(school?.primary, "#28545A");
   const secondary = valid(school?.secondary, "#C69647");
   return {

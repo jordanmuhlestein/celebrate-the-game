@@ -8,6 +8,7 @@ export type ConferenceInstitution = {
   name: string;
   href: string;
   kind: MembershipKind;
+  colors?: { primary: string; secondary: string };
   scope: string;
 };
 
