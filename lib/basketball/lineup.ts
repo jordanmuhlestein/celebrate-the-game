@@ -73,11 +73,21 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "louisiana-louisiana-tech-basketball", name: "Louisiana–Louisiana Tech rivalry", teams: ["men", "women"], schools: ["louisiana", "louisiana-tech"], standalone: true },
     { id: "battle-on-the-bayou", name: "Louisiana–ULM rivalry", teams: ["men", "women"] },
   ],
-  "louisiana-monroe": { id: "battle-on-the-bayou", name: "Louisiana–ULM rivalry", teams: ["men", "women"], schools: ["louisiana"] },
-  "louisiana-tech": { id: "louisiana-louisiana-tech-basketball", name: "Louisiana–Louisiana Tech rivalry", teams: ["men", "women"], schools: ["louisiana", "louisiana-tech"], standalone: true },
+  "louisiana-monroe": [
+    { id: "battle-on-the-bayou", name: "Louisiana–ULM rivalry", teams: ["men", "women"], schools: ["louisiana"] },
+    { id: "i-20-showdown", name: "I-20 Showdown", teams: ["men", "women"], schools: ["louisiana-tech", "louisiana-monroe"] },
+  ],
+  "louisiana-tech": [
+    { id: "louisiana-louisiana-tech-basketball", name: "Louisiana–Louisiana Tech rivalry", teams: ["men", "women"], schools: ["louisiana", "louisiana-tech"], standalone: true },
+    { id: "i-20-showdown", name: "I-20 Showdown", teams: ["men", "women"], schools: ["louisiana-tech", "louisiana-monroe"] },
+  ],
+  "old-dominion": [
+    { id: "odu-jmu", name: "Royal Rivalry", teams: ["men", "women"], schools: ["james-madison"] },
+  ],
   "james-madison": [
     { id: "james-madison-george-mason-basketball", name: "James Madison–George Mason rivalry", teams: ["men"], standalone: true },
     { id: "odu-jmu", name: "Royal Rivalry", teams: ["women"] },
+    { id: "odu-jmu", name: "Royal Rivalry", teams: ["men"], schools: ["old-dominion"] },
   ],
   marshall: { id: "marshall-ohio-basketball", name: "Marshall–Ohio rivalry", teams: ["men"], standalone: true },
   "coastal-carolina": [
@@ -186,6 +196,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "louisiana-monroe": { feature: "louisiana-monroe-warhawk-walk", rivalry: "battle-on-the-bayou", title: "Battle on the Bayou" },
+  "old-dominion": { feature: "old-dominion-monarch-march" },
   louisiana: { feature: "louisiana-the-swamp", rivalry: "battle-on-the-bayou", title: "Battle on the Bayou" },
   "louisiana-tech": { feature: "louisiana-tech-spirit-of-88", experience: "louisiana-tech-fire-bell" },
   "georgia-state": { feature: "georgia-state-panther-walk", experience: "georgia-state-panther-pregame", rivalry: "georgia-grown-bowl", title: "Georgia Southern–Georgia State rivalry" },

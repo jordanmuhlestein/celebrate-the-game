@@ -1,3 +1,4 @@
+import sunBeltUlmOduReturning from "./sun-belt-ulm-odu-returning-experiences.json";
 import sunBeltLouisianaReturning from "./sun-belt-louisiana-returning-experiences.json";
 import sunBeltFinalReturning from "./sun-belt-final-returning-experiences.json";
 import sunBeltCoastalGeorgiaReturning from "./sun-belt-coastal-georgia-returning-experiences.json";
@@ -303,7 +304,7 @@ const additionalSchoolFixtures = Object.entries(additionalSchoolNames)
     school_aliases: [],
   }));
 
-const existingPilotExperiences = [...returningExperiences, ...accGroupOneFootball, ...accGroupTwoExperiences, ...pac12ReturningExperiences, ...pac12NorthwestReturning, ...pac12FinalReturning, ...bigTenOpeningReturning, ...bigTenIllinoisReturning, ...bigTenMichiganReturning, ...bigTenWestReturning, ...bigTenEastReturning, ...bigTenPacificReturning, ...secOpeningReturning, ...secMiddleReturning, ...secFinalReturning, ...big12OpeningReturning, ...big12MiddleReturning, ...big12FinalReturning, ...americanOpeningReturning, ...americanCentralReturning, ...americanGulfReturning, ...americanCarolinaReturning, ...americanFloridaReturning, ...americanFinalReturning, ...sunBeltOpeningReturning, ...sunBeltCoastalGeorgiaReturning, ...sunBeltFinalReturning, ...sunBeltLouisianaReturning]
+const existingPilotExperiences = [...returningExperiences, ...accGroupOneFootball, ...accGroupTwoExperiences, ...pac12ReturningExperiences, ...pac12NorthwestReturning, ...pac12FinalReturning, ...bigTenOpeningReturning, ...bigTenIllinoisReturning, ...bigTenMichiganReturning, ...bigTenWestReturning, ...bigTenEastReturning, ...bigTenPacificReturning, ...secOpeningReturning, ...secMiddleReturning, ...secFinalReturning, ...big12OpeningReturning, ...big12MiddleReturning, ...big12FinalReturning, ...americanOpeningReturning, ...americanCentralReturning, ...americanGulfReturning, ...americanCarolinaReturning, ...americanFloridaReturning, ...americanFinalReturning, ...sunBeltOpeningReturning, ...sunBeltCoastalGeorgiaReturning, ...sunBeltFinalReturning, ...sunBeltLouisianaReturning, ...sunBeltUlmOduReturning]
   .filter((story) => !byuExperiences.some((experience) => experience.experience_slug === story.slug))
   .map((story, index) => {
     const school = [...schools, ...additionalSchoolFixtures].find((entry) => entry.SchoolSlug === story.school);

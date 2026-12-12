@@ -22,7 +22,36 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
       sources: [{ label: "ULM Athletics · Women’s visit to an in-state rival", href: "https://ulmwarhawks.com/news/2019/1/18/womens-basketball-visits-in-state-rival-ragin-cajuns.aspx" }],
     },
   },
+  "i-20-showdown": {
+    men: {
+      schoolSlugs: ["louisiana-tech", "louisiana-monroe"],
+      body: [
+        "Louisiana Tech and ULM put their men’s basketball series into the I-20 Showdown when they launched the all-sports competition in 2026. The announcement treats the season series as one event in the overall standings.",
+        "The two campus courts give the fans in Ruston and Monroe different places to watch the same matchup. On a trip along I-20, ask the person who knows the host’s building where they usually meet friends.",
+      ],
+      sources: [{ label: "Louisiana Tech Athletics · I-20 Showdown scoring and sports", href: "https://latechsports.com/news/2026/8/18/general-louisiana-tech-ulm-introduce-radiance-technologies-i-20-showdown-rivalry-series" }],
+    },
+    women: {
+      schoolSlugs: ["louisiana-tech", "louisiana-monroe"],
+      body: [
+        "Women’s basketball also counts toward the I-20 Showdown. Louisiana Tech announced meetings in Monroe and Ruston for its first season back in the Sun Belt in 2026–27.",
+        "Make the trip with someone who can show you one of the courts. On the next visit, switch who chooses the place to meet and who gets to point out the best view.",
+      ],
+      sources: [
+        { label: "Louisiana Tech Athletics · Includes the women’s basketball series", href: "https://latechsports.com/news/2026/8/18/general-louisiana-tech-ulm-introduce-radiance-technologies-i-20-showdown-rivalry-series" },
+        { label: "Louisiana Tech Athletics · Women’s rivalry games in Monroe and Ruston", href: "https://latechsports.com/news/2026/8/6/louisiana-tech-announces-womens-basketball-schedule" },
+      ],
+    },
+  },
   "odu-jmu": {
+    men: {
+      schoolSlugs: ["james-madison", "old-dominion"],
+      body: [
+        "Old Dominion’s Royal Rivalry results include men’s basketball. The all-sports challenge gives Monarchs and Dukes supporters a winter reason to make the trip between Norfolk and Harrisonburg.",
+        "Ask somebody who knows the home court how they’d guide a visiting friend in. Give the person who usually watches the other team a chance to describe what the same series looks like from their own seats.",
+      ],
+      sources: [{ label: "Old Dominion Athletics · Royal Rivalry men’s basketball results", href: "https://odusports.com/the-townebank-royal-rivalry" }],
+    },
     women: {
       schoolSlugs: ["james-madison"],
       body: [

@@ -1,3 +1,4 @@
+import { i20Showdown, i20ShowdownArticle } from "./i-20-showdown";
 import { louisianaLouisianaTechBasketball, louisianaLouisianaTechBasketballArticle } from "./louisiana-louisiana-tech-basketball";
 import { jamesMadisonGeorgeMason, jamesMadisonGeorgeMasonArticle, marshallOhioBasketball, marshallOhioBasketballArticle } from "./sun-belt-final-basketball";
 import { coastalCharlestonSouthernBasketball, coastalCharlestonSouthernBasketballArticle, coastalWinthropBasketball, coastalWinthropBasketballArticle } from "./coastal-basketball";
@@ -27,6 +28,7 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [i20Showdown.id]: i20ShowdownArticle,
   [louisianaLouisianaTechBasketball.id]: louisianaLouisianaTechBasketballArticle,
   [jamesMadisonGeorgeMason.id]: jamesMadisonGeorgeMasonArticle,
   [marshallOhioBasketball.id]: marshallOhioBasketballArticle,
