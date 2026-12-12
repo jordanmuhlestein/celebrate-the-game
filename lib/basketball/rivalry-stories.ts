@@ -4,6 +4,24 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "wku-mtsu": {
+    men: {
+      schoolSlugs: ["middle-tennessee-state", "western-kentucky"],
+      body: [
+        "Western Kentucky counted its February 2026 home game against Middle Tennessee as the 151st men’s meeting. The teams bring people from Bowling Green and Murfreesboro into one room over a stretch of winter when both towns have their own basketball routines.",
+        "Start at Diddle Arena and see how long it takes to spot the red towel in the school’s marks. On the return trip to Murphy Center, ask a Blue Raider to show you the windows that gave the Glass House its name.",
+      ],
+      sources: [{ label: "WKU Athletics · Men’s rivalry game at Diddle", href: "https://wkusports.com/news/2026/2/13/mens-basketball-wku-hosts-middle-tennessee-in-valentines-day-matchup" }],
+    },
+    women: {
+      schoolSlugs: ["middle-tennessee-state", "western-kentucky"],
+      body: [
+        "Western Kentucky’s women’s series archive with Middle Tennessee reaches back to February 1977. Both universities were still in the early years of the women’s programs that play today. In February 2026 the teams met in Bowling Green again.",
+        "If you travel to see the Lady Toppers and Blue Raiders, think about what a short drive has made possible for the players and families in both programs. You can spend a night watching the teams at one school and make the trip the other way when the schedule brings them back.",
+      ],
+      sources: [{ label: "WKU Athletics · Women’s series history", href: "https://wkusports.com/sports/womens-basketball/opponent-history/middle-tennessee/40" }],
+    },
+  },
   "battle-on-the-bayou": {
     men: {
       schoolSlugs: ["louisiana"],

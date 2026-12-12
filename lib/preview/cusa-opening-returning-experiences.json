@@ -1,0 +1,20 @@
+[
+  {
+    "school": "western-kentucky",
+    "slug": "western-kentucky-the-hill",
+    "title": "The Hill: How a Campus Became a Team Name",
+    "intro": "The nickname Hilltoppers sounds like it might have come from a mountain-climbing club.",
+    "body": "The nickname Hilltoppers sounds like it might have come from a mountain-climbing club.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "middle-tennessee-state",
+    "slug": "middle-tennessee-raider-walk",
+    "title": "Raider Walk: Follow the Lightning Bolts",
+    "intro": "At Middle Tennessee, the route to a football stadium has its own signposts: lightning bolts painted along the sidewalk.",
+    "body": "At Middle Tennessee, the route to a football stadium has its own signposts: lightning bolts painted along the sidewalk.",
+    "football": true,
+    "official": null
+  }
+]
