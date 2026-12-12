@@ -4,6 +4,24 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "fremont-cannon": {
+    men: {
+      schoolSlugs: ["nevada-reno", "nevada---las-vegas"],
+      body: [
+        "Nevada and UNLV play men’s basketball in the Silver State Series. UNLV’s recap called its January 2026 visit to Reno a rivalry game and counted it in the schools’ broader competition.",
+        "A crowd can learn both sides of the same game from Lawlor or the Thomas & Mack. Ask a visitor what they notice first about the room you know best.",
+      ],
+      sources: [{ label: "UNLV Athletics · Men’s basketball Silver State Series", href: "https://unlvrebels.com/news/2026/1/30/mens-basketball-runnin-rebels-drop-rivalry-game-in-reno-89-76.aspx" }],
+    },
+    women: {
+      schoolSlugs: ["nevada-reno", "nevada---las-vegas"],
+      body: [
+        "Women’s basketball is also part of the Silver State Series between the Wolf Pack and Lady Rebels. The schools formalized the all-sports competition under the Governor’s Series name in 2012.",
+        "Ask a Reno fan what they remember about seeing the teams at Lawlor. A Las Vegas fan can help you find the Pavilion and tell you what the game looks like from the other home court.",
+      ],
+      sources: [{ label: "Nevada Athletics · 2026–27 Silver State Series", href: "https://nevadawolfpack.com/sports/2026/10/22/2026-27-silver-state-series.aspx" }],
+    },
+  },
   "army-navy": {
     men: {
       schoolSlugs: ["army", "navy"],

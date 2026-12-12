@@ -1,0 +1,20 @@
+[
+  {
+    "school": "nevada-reno",
+    "slug": "nevada-wolf-pack-name",
+    "title": "From Sagebrushers to the Wolf Pack",
+    "intro": "Before the University of Nevada became known as the Wolf Pack, its teams had some rather different names.",
+    "body": "Before the University of Nevada became known as the Wolf Pack, its teams had some rather different names.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "nevada---las-vegas",
+    "slug": "unlv-fremont-cannon",
+    "title": "The Fremont Cannon: A Rivalry Trophy With a Big Personality",
+    "intro": "Some rivalry trophies are small enough to lift with one hand.",
+    "body": "Some rivalry trophies are small enough to lift with one hand.",
+    "football": true,
+    "official": null
+  }
+]

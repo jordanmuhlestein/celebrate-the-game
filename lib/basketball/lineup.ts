@@ -91,6 +91,8 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
   ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
+  "nevada-reno": { id: "fremont-cannon", name: "Nevada–UNLV Silver State Series", teams: ["men", "women"], schools: ["nevada---las-vegas"] },
+  "nevada---las-vegas": { id: "fremont-cannon", name: "Nevada–UNLV Silver State Series", teams: ["men", "women"], schools: ["nevada-reno"] },
   army: [
     { id: "army-navy", name: "Army–Navy rivalry", teams: ["men", "women"], schools: ["navy"] },
     { id: "air-force-army-womens-basketball", name: "Air Force–Army Silver Star", teams: ["women"], schools: ["air-force"], standalone: true },
@@ -277,6 +279,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "nevada-reno": { feature: "nevada-wolf-pack-name", rivalry: "fremont-cannon", title: "The Fremont Cannon" },
+  "nevada---las-vegas": { feature: "unlv-fremont-cannon", rivalry: "fremont-cannon", title: "The Fremont Cannon" },
   "air-force": { feature: "air-force-cadet-march-on" },
   wyoming: { feature: "wyoming-cowboy-walk", rivalry: "byu-wyoming", title: "BYU–Wyoming rivalry" },
   army: { feature: "army-army-navy-march-on", rivalry: "army-navy", title: "Army–Navy" },
