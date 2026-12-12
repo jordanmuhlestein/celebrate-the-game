@@ -1,3 +1,5 @@
+import { getExpansionConferences, getExpansionSchools, expansionDirectorySchool } from "@/lib/division-i/catalog";
+import pageStyles from "@/components/DirectoryPage.module.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
@@ -11,9 +13,21 @@ export default async function ConferencePage({
 }) {
 const { slug } = await params;
 
+const expansion = getExpansionConferences().get(slug);
 const pilot = getConferencePilot(slug);
 if (pilot) {
-  return <ConferencePilotPage conference={pilot} />;
+  const bySlug = new Map(getExpansionSchools().map((school) => [school.slug, school]));
+  const previewLinks: Record<string, string> = {
+    "https://www.wichita.edu/": "wichita-state",
+    "https://www.gcu.edu/": "grand-canyon",
+    "https://www.ucdavis.edu/": "uc-davis",
+    "https://utahtech.edu/": "utah-tech-university",
+  };
+  const linkMembers = (members: typeof pilot.fullMembers) => members.map((member) => {
+    const school = bySlug.get(previewLinks[member.href]);
+    return school ? { ...member, href: `/schools/${school.slug}` } : member;
+  });
+  return <ConferencePilotPage conference={{ ...pilot, fullMembers: linkMembers(pilot.fullMembers), affiliates: linkMembers(pilot.affiliates) }} />;
 }
 
 const { getSupabase } = await import("@/lib/supabase");
@@ -24,7 +38,30 @@ const { data } = await supabase
   .eq("ConferenceSlug", slug)
   .single();
 
-if (!data) notFound();
+if (!data) {
+  if (!expansion) notFound();
+  const affiliates = expansion.footballAffiliates;
+  return (
+    <main className={pageStyles.page}>
+      <div className={pageStyles.shell}>
+        <p><Link href="/conferences">All Division I conferences</Link></p>
+        <h1 className="mt-5 font-serif text-4xl font-bold">{expansion.name}</h1>
+        {expansion.schools.length > 0 && <>
+          <h2 className="mt-6 font-serif text-2xl font-bold">Member schools</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5">
+            {expansion.schools.map((school) => <li key={school.id}><Link href={`/schools/${school.slug}`}>{school.name}</Link></li>)}
+          </ul>
+        </>}
+        {affiliates.length > 0 && <>
+          <h2 className="mt-6 font-serif text-2xl font-bold">Football affiliates</h2>
+          <ul className="mt-3 list-disc pl-5">
+            {affiliates.map((school) => <li key={school.id}><Link href={`/schools/${school.slug}`}>{school.name}</Link></li>)}
+          </ul>
+        </>}
+      </div>
+    </main>
+  );
+}
 
   const { data: schools } = await supabase
     .from("schools")
@@ -40,6 +77,9 @@ if (!data) notFound();
     .eq("ConferenceID", data.ConferenceID)
     .order("SchoolName");
 
+  const existingSlugs = new Set((schools ?? []).map((school) => school.SchoolSlug));
+  const members = [...(schools ?? []), ...(expansion?.schools ?? [])
+    .filter((school) => !existingSlugs.has(school.slug)).map(expansionDirectorySchool)];
   return (
     <main style={{ padding: "20px" }}>
       <p>
@@ -83,7 +123,7 @@ if (!data) notFound();
     fontWeight: "bold",
   }}
 >
-  {schools?.length} Member Schools
+  {members.length} Member Schools
 </p>
 
       
@@ -109,7 +149,7 @@ if (!data) notFound();
       </p>
 
       <h2>
-  Member Schools ({schools?.length})
+  Member Schools ({members.length})
 </h2>
 
 <div
@@ -121,7 +161,7 @@ if (!data) notFound();
     marginTop: "20px",
   }}
 >
-  {schools?.map((school) => (
+  {members.map((school) => (
     <Link
       key={school.SchoolID}
       href={`/schools/${school.SchoolSlug}`}
@@ -162,6 +202,12 @@ if (!data) notFound();
   ))}
   
 </div>
+{expansion && expansion.footballAffiliates.length > 0 && <>
+  <h2>Football affiliates</h2>
+  <ul>
+    {expansion.footballAffiliates.map((school) => <li key={school.id}><Link href={`/schools/${school.slug}`}>{school.name}</Link></li>)}
+  </ul>
+</>}
 <Link
   href={`/feedback?page=${encodeURIComponent(
     `/conferences/${slug}`

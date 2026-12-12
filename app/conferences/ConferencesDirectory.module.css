@@ -4,10 +4,8 @@
 .heading { margin: 0; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 3.6vw, 2.9rem); font-weight: 700; letter-spacing: -0.035em; line-height: 1.12; }
 .results { margin: 0 0 3px; color: #425b5d; font-size: 0.91rem; }
 .results strong { color: #234448; font-weight: 800; }
-.listHeading { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; margin: 0 0 17px; padding: 14px 0; border-top: 1px solid rgb(35 68 72 / 23%); border-bottom: 1px solid rgb(35 68 72 / 23%); }
-.listHeading p { margin: 0; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: 1.29rem; font-weight: 700; }
-.listHeading p span { color: #ab8446; }
-.listHeading > span { color: #506265; font-size: 0.85rem; }
+.group + .group { margin-top: 32px; }
+.groupHeading { margin: 0 0 17px; padding: 14px 0; border-block: 1px solid rgb(35 68 72 / 23%); color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: 1.29rem; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px; }
 .card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid #d4dad4; border-radius: 13px; background: #fffefa; color: #263c40; text-decoration: none; box-shadow: 0 3px 9px rgb(35 68 72 / 5%); transition: box-shadow 160ms ease, transform 160ms ease, border-color 160ms ease; }
 .card:hover { border-color: #9bad9e; box-shadow: 0 13px 24px rgb(35 68 72 / 12%); transform: translateY(-3px); }
@@ -22,7 +20,7 @@
 .conferenceMark span:first-child { position: relative; z-index: 1; }
 .conferenceMarkNeutral { border: 1px solid #d4dad4; background: #f4f0e6; color: #234448; }
 .conferenceMarkStripe { position: absolute; bottom: 0; left: 0; right: 0; height: 6px; }
-.cardIdentity h3 { margin: 0; min-width: 0; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.05rem, 1.35vw, 1.35rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.18; overflow-wrap: normal; word-break: normal; hyphens: none; }
+.cardIdentity h4 { margin: 0; min-width: 0; color: #234448; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.05rem, 1.35vw, 1.35rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.18; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .description { margin: 0; color: #536365; font-size: 0.9rem; line-height: 1.64; }
 .details { display: flex; justify-content: space-between; align-items: end; gap: 14px; margin-top: auto; padding-top: 23px; }
 .schoolCount, .founded { display: flex; align-items: baseline; flex-wrap: wrap; gap: 7px; }

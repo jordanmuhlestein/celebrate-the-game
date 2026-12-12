@@ -1,3 +1,4 @@
+import { getExpansionConferences } from "@/lib/division-i/catalog";
 import Link from "next/link";
 import { getSupabase } from "@/lib/supabase";
 import DirectoryIntro from "@/components/DirectoryIntro";
@@ -29,7 +30,23 @@ export default async function ConferencesPage() {
   }, {});
 
   const totalSchools = Object.values(schoolCounts).reduce((sum, count) => sum + count, 0);
-  const conferenceList = conferences ?? [];
+  const conferenceList = [...(conferences ?? [])];
+  let nextId = -100000;
+  let expansionCount = 0;
+  for (const [ConferenceSlug, group] of getExpansionConferences()) {
+    expansionCount += group.schools.length;
+    const existing = conferenceList.find((conference) => conference.ConferenceSlug === ConferenceSlug);
+    if (existing) {
+      schoolCounts[existing.ConferenceID] = (schoolCounts[existing.ConferenceID] ?? 0) + group.schools.length;
+    } else {
+      const ConferenceID = nextId--;
+      conferenceList.push({
+        ConferenceID, ConferenceSlug, ConferenceName: group.name, ConferenceAbbreviation: group.name,
+        ConferencePrimaryColor: null, ConferenceSecondaryColor: null, FoundedYear: null, ConferenceDescription: null,
+      });
+      schoolCounts[ConferenceID] = group.schools.length || group.footballAffiliates.length;
+    }
+  }
 
   return (
     <main className={pageStyles.page}>
@@ -41,7 +58,7 @@ export default async function ConferencesPage() {
           description="The leagues bring schools together. Explore their histories and the campuses, communities, and traditions that make each one distinct."
           primaryCount={conferenceList.length}
           primaryLabel="Leagues and categories"
-          secondaryCount={totalSchools}
+          secondaryCount={totalSchools + expansionCount}
           secondaryLabel="Schools in our guide"
           alternateHref="/schools"
           alternateLabel="Browse every school"

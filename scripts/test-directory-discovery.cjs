@@ -53,6 +53,20 @@ test('conference filter combines with search and handles missing relation', () =
   assert.equal(filterDirectorySchools(schools, 'Tempe', 'MW').length, 0);
   assert.equal(filterDirectorySchools(schools, '', 'Big 12').length, 1);
 });
+test('football classification combines with conference and school search', () => {
+  const classified = [
+    { ...schools[0], footballClassification: 'fbs' },
+    { ...schools[1], footballClassification: 'fcs' },
+    { ...schools[2], footballClassification: 'none' },
+    { ...schools[2], SchoolSlug: 'classification-pending' },
+  ];
+  assert.deepEqual(filterDirectorySchools(classified, '', '', 'fbs').map((school) => school.SchoolSlug), ['arizona-state']);
+  assert.deepEqual(filterDirectorySchools(classified, 'Colorado', 'MW', 'fcs').map((school) => school.SchoolSlug), ['air-force']);
+  assert.deepEqual(filterDirectorySchools(classified, '', '', 'none').map((school) => school.SchoolSlug), ['independent']);
+  assert.equal(filterDirectorySchools(classified, 'Arizona', 'Big 12', 'fcs').length, 0);
+  assert.deepEqual(filterDirectorySchools(classified, '', ''), classified);
+});
+
 test('clearing filters restores the full original list and order', () => {
   assert.deepEqual(filterDirectorySchools(schools, '', ''), schools);
 });
@@ -83,5 +97,29 @@ test('contrast-safe badges, visible labels, keyboard styles and responsive grids
     const css = fs.readFileSync(path.join(root, filename), 'utf8');
     assert.match(css, /focus-visible/);
     assert.match(css, /@media \(max-width:/);
+  }
+});
+
+
+test('all expansion schools are searchable and classified in the production catalog', () => {
+  const filename = path.join(root, 'lib/division-i/catalog.ts');
+  const catalog = new Module(filename, module);
+  catalog.filename = filename;
+  catalog.paths = Module._nodeModulePaths(path.dirname(filename));
+  catalog._compile(ts.transpileModule(fs.readFileSync(filename, 'utf8'), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, esModuleInterop: true },
+  }).outputText, filename);
+  const { getExpansionSchools, expansionDirectorySchool } = catalog.exports;
+  const expansion = getExpansionSchools();
+  assert.equal(expansion.length, 222);
+  assert.ok(expansion.every((school) => school.profile));
+  const directory = expansion.map(expansionDirectorySchool);
+  assert.equal(filterDirectorySchools(directory, '', '', 'fcs').length, 124);
+  assert.equal(filterDirectorySchools(directory, '', '', 'none').length, 98);
+  assert.equal(filterDirectorySchools(directory, '', '', 'fbs').length, 0);
+  for (const school of directory) {
+    const conference = school.conferences.ConferenceAbbreviation;
+    const filtered = filterDirectorySchools(directory, school.SchoolName, conference, school.footballClassification);
+    assert.ok(filtered.some((result) => result.SchoolSlug === school.SchoolSlug), school.SchoolSlug);
   }
 });

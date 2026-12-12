@@ -1,9 +1,12 @@
+import { expansionDirectorySchool, getExpansionSchools } from "@/lib/division-i/catalog";
 import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
 import { basketballPreviewEnabled, hasBasketballCoverage } from "@/lib/basketball/pilot";
 import Link from "next/link";
 import { getSupabase } from "@/lib/supabase";
 import DirectoryIntro from "@/components/DirectoryIntro";
 import pageStyles from "@/components/DirectoryPage.module.css";
+import footballClassifications from "@/lib/footballClassifications.json";
+import type { FootballClassification } from "@/lib/schoolDirectory";
 import SchoolsDirectory from "./SchoolsDirectory";
 
 export const dynamic = "force-dynamic";
@@ -46,7 +49,17 @@ export default async function SchoolsPage({ searchParams }: { searchParams: Prom
   const withAdditional = gonzaga && !directory.some((school) => school.SchoolSlug === gonzaga.SchoolSlug)
     ? [...directory, gonzaga].sort((a, b) => a.SchoolName.localeCompare(b.SchoolName))
     : directory;
-  const schoolList = withAdditional.filter((school) => !basketball || hasBasketballCoverage(school.SchoolSlug));
+  const classificationBySlug: Readonly<Partial<Record<string, FootballClassification>>> = footballClassifications as Record<
+    keyof typeof footballClassifications, FootballClassification
+  >;
+  const existing = withAdditional
+    .filter((school) => !basketball || hasBasketballCoverage(school.SchoolSlug))
+    .map((school) => ({ ...school, footballClassification: classificationBySlug[school.SchoolSlug] }));
+  const existingSlugs = new Set(existing.map((school) => school.SchoolSlug));
+  const additions = basketball ? [] : getExpansionSchools()
+    .filter((school) => !existingSlugs.has(school.slug))
+    .map(expansionDirectorySchool);
+  const schoolList = [...existing, ...additions].sort((a, b) => a.SchoolName.localeCompare(b.SchoolName));
   const conferenceNames = new Set(
     schoolList.flatMap((school) => {
       // Supabase may return a many-to-one relation as an object, not an array.

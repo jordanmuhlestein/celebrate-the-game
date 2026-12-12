@@ -1,3 +1,4 @@
+import { getExpansionSchools } from "@/lib/division-i/catalog";
 import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -36,6 +37,12 @@ export default async function HomePage(){
  const gonzaga = getAdditionalBasketballSchool("gonzaga");
  if (gonzaga && !schools.some((school) => school.slug === gonzaga.SchoolSlug)) {
    schools.push({ slug: gonzaga.SchoolSlug, name: gonzaga.SchoolName, nickname: gonzaga.Nickname, aliases: ["Zags"] });
+ }
+ const knownSlugs = new Set(schools.map((school) => school.slug));
+ for (const school of getExpansionSchools()) {
+   if (!knownSlugs.has(school.slug)) schools.push({
+     slug: school.slug, name: school.name, nickname: school.profile?.nickname ?? "", aliases: [],
+   });
  }
  const rotation = basketball ? withBasketballRotation(spotlightFeatures, pilotArticles.map((article) => {
    const school = basketballSchools[article.school];
