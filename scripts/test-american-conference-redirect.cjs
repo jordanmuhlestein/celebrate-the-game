@@ -24,5 +24,5 @@ test("AAC remains the canonical conference slug and renders the real guide", () 
   assert.match(pilot, /aac:\s*\{\s*slug:\s*"aac"/);
   assert.match(pilot, /name:\s*"American Conference"/);
   assert.match(page, /getConferencePilot\(slug\)/);
-  assert.match(page, /if \(pilot\)\s*\{\s*return <ConferencePilotPage conference=\{pilot\}/);
+  assert.match(page, /if \(pilot\)\s*\{[\s\S]*?return <ConferencePilotPage conference=\{\{\s*\.\.\.pilot,\s*fullMembers: linkMembers\(pilot\.fullMembers\)/);
 });
