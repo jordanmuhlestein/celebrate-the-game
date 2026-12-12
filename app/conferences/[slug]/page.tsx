@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
 import ConferencePilotPage from "./ConferencePilotPage";
-import { getAtlantic10FieldGuide } from "@/lib/conferences/atlantic10";
+import { getDivisionIFieldGuide } from "@/lib/conferences/divisionIFieldGuides";
 import { getConferencePilot } from "@/lib/conferences/pilotMemberships";
 
 export default async function ConferencePage({
@@ -14,8 +14,9 @@ export default async function ConferencePage({
 }) {
 const { slug } = await params;
 
-if (slug === "atlantic-10") {
-  return <ConferencePilotPage conference={getAtlantic10FieldGuide()} compact />;
+const fieldGuide = getDivisionIFieldGuide(slug);
+if (fieldGuide) {
+  return <ConferencePilotPage conference={fieldGuide} compact />;
 }
 
 const expansion = getExpansionConferences().get(slug);

@@ -1,3 +1,4 @@
+import { divisionIFieldGuideSlugs, getDivisionIFieldGuide } from "@/lib/conferences/divisionIFieldGuides";
 import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
 import { getExpansionConferences } from "@/lib/division-i/catalog";
 import Link from "next/link";
@@ -48,6 +49,17 @@ export default async function ConferencesPage() {
       });
       schoolCounts[ConferenceID] = group.schools.length || group.footballAffiliates.length;
     }
+  }
+
+  for (const slug of divisionIFieldGuideSlugs) {
+    if (conferenceList.some((conference) => conference.ConferenceSlug === slug)) continue;
+    const guide = getDivisionIFieldGuide(slug);
+    if (!guide) continue;
+    conferenceList.push({
+      ConferenceID: nextId--, ConferenceSlug: slug, ConferenceName: guide.name,
+      ConferenceAbbreviation: guide.shortName, ConferencePrimaryColor: null,
+      ConferenceSecondaryColor: null, FoundedYear: null, ConferenceDescription: null,
+    });
   }
 
   return (

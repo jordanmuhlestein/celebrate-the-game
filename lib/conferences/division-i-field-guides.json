@@ -1,0 +1,1622 @@
+{
+  "conferences": {
+    "america-east": {
+      "shortName": "America East",
+      "introduction": "From the Maine coast to the campuses of New York and New Jersey, America East brings a northeastern footprint to basketball, baseball, field hockey and more.",
+      "historySource": "https://americaeast.com/sports/2013/7/24/208811760.aspx",
+      "membershipSource": "https://americaeast.com/standings.aspx?path=mbball",
+      "colors": {
+        "primary": "#201646",
+        "secondary": "#FF4438",
+        "accent": "#D8DFE1"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://s3.amazonaws.com/sidearm.sites/americaeast.sidearmsports.com/documents/2024/2/21/AmericaEast_StyleGuide.pdf",
+      "affiliates": [
+        {
+          "slug": "virginia-military-institute",
+          "scope": "Men’s and women’s swimming & diving"
+        },
+        {
+          "slug": "merrimack-college",
+          "scope": "Baseball"
+        }
+      ]
+    },
+    "atlantic-sun": {
+      "shortName": "ASUN",
+      "introduction": "The ASUN brings together campuses across the Southeast, from Kentucky to Florida. Its eight schools compete for conference championships across the academic year.",
+      "historySource": "https://asunsports.org/news/2026/5/18/general-creating-whats-next-asun-and-uac-partner-to-launch-unisun-sports.aspx",
+      "membershipSource": "https://asunsports.org/sports/2023/7/7/Affiliate%20Members.aspx",
+      "colors": {
+        "primary": "#55575B",
+        "secondary": "#EADC34"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://s3.amazonaws.com/asunsports.org/documents/2026/6/30/2026_ASUN_Brand_Standards_Guide.pdf#page=21",
+      "additions": [
+        {
+          "slug": "west-florida"
+        }
+      ],
+      "affiliates": [
+        {
+          "slug": "abilene-christian-university",
+          "scope": "Men’s tennis"
+        },
+        {
+          "slug": "air-force",
+          "scope": "Men’s lacrosse"
+        },
+        {
+          "slug": "coastal-carolina",
+          "scope": "Women’s lacrosse"
+        },
+        {
+          "slug": "delaware",
+          "scope": "Women’s lacrosse and men’s and women’s swimming & diving"
+        },
+        {
+          "slug": "florida-atlantic",
+          "scope": "Men’s swimming & diving"
+        },
+        {
+          "slug": "gardner-webb-university",
+          "scope": "Men’s and women’s swimming & diving"
+        },
+        {
+          "slug": "georgia-southern",
+          "scope": "Women’s swimming & diving"
+        },
+        {
+          "slug": "kennesaw-state",
+          "scope": "Women’s lacrosse"
+        },
+        {
+          "slug": "liberty",
+          "scope": "Women’s lacrosse"
+        },
+        {
+          "slug": "lindenwood-university",
+          "scope": "Women’s lacrosse"
+        },
+        {
+          "slug": "mercer-university",
+          "scope": "Men’s lacrosse"
+        },
+        {
+          "slug": "university-of-north-carolina-asheville",
+          "scope": "Women’s swimming & diving"
+        },
+        {
+          "slug": "old-dominion",
+          "scope": "Men’s and women’s swimming & diving"
+        },
+        {
+          "slug": "university-of-texas-at-arlington",
+          "scope": "Men’s tennis"
+        },
+        {
+          "slug": "utah",
+          "scope": "Men’s lacrosse"
+        }
+      ]
+    },
+    "big-east": {
+      "shortName": "BIG EAST",
+      "introduction": "Basketball brings the BIG EAST’s city campuses together each winter, and Madison Square Garden is the home of its men’s tournament. There’s more to discover across the league’s 11 schools.",
+      "historySource": "https://bigeast.com/sports/2026/9/10/BE_history_090926.aspx",
+      "membershipSource": "https://bigeast.com/sports/2015/10/29/Affiliate_Members.aspx",
+      "colors": {
+        "primary": "#E41C39",
+        "secondary": "#1A427D"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://s3.amazonaws.com/sidearm.sites/bigeast.com/documents/2026/1/7/BIGEASTBrandIdentity_August2025.pdf#page=3",
+      "additions": [
+        {
+          "slug": "uconn"
+        }
+      ],
+      "affiliates": [
+        {
+          "slug": "akron",
+          "scope": "Men’s soccer"
+        },
+        {
+          "slug": "university-of-denver",
+          "scope": "Men’s and women’s lacrosse"
+        },
+        {
+          "slug": "old-dominion",
+          "scope": "Field hockey"
+        },
+        {
+          "slug": "temple",
+          "scope": "Field hockey"
+        },
+        {
+          "slug": "liberty",
+          "scope": "Field hockey"
+        }
+      ]
+    },
+    "big-sky": {
+      "shortName": "Big Sky",
+      "introduction": "The Big Sky stretches across seven Western states. Its fall Saturdays feature FCS football, and its campuses come together in 16 conference sports.",
+      "historySource": "https://bigskyconf.com/sports/2008/6/5/BSHISTORY060508.aspx",
+      "membershipSource": "https://bigskyconf.com/sports/2008/6/5/BSHISTORY060508.aspx",
+      "colors": {
+        "primary": "#005DAA",
+        "secondary": "#70CDE3"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/bigskyconf.com/images/responsive_2021/logo_main.svg",
+      "affiliates": [
+        {
+          "slug": "california-polytechnic-state-university",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "uc-davis",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "francis-marion",
+          "scope": "Men’s golf"
+        }
+      ]
+    },
+    "big-south": {
+      "shortName": "Big South",
+      "introduction": "The Big South brings together campuses in the Carolinas and Virginia. Basketball, baseball and softball are among the sports that connect its nine member schools.",
+      "historySource": "https://bigsouthsports.com/sports/2016/6/30/ALL_0630161346.aspx",
+      "membershipSource": "https://bigsouthsports.com/standings.aspx?path=mbball",
+      "colors": {
+        "primary": "#0082CA",
+        "secondary": "#EE7623",
+        "accent": "#0A2240"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://s3.amazonaws.com/sidearm.sites/bigsouth.sidearmsports.com/documents/2025/7/8/2025_26_Big_South_Brand_Standards_Guide.pdf#page=28",
+      "membershipNote": "Charleston Southern and Gardner-Webb play football through the OVC–Big South Football Association.",
+      "affiliates": [
+        {
+          "slug": "furman-university",
+          "scope": "Women’s lacrosse"
+        },
+        {
+          "slug": "mercer-university",
+          "scope": "Women’s lacrosse"
+        },
+        {
+          "slug": "wofford-college",
+          "scope": "Women’s lacrosse"
+        }
+      ]
+    },
+    "big-west": {
+      "shortName": "Big West",
+      "introduction": "California campuses anchor the Big West, with Utah Valley extending the league inland. Alongside basketball and baseball, the conference brings fans together for sports such as volleyball and water polo.",
+      "historySource": "https://bigwest.org/sports/2016/12/22/about.aspx",
+      "membershipSource": "https://s3.amazonaws.com/bigwest.org/documents/2021/9/13/Section_1_Constitution.pdf",
+      "colors": {
+        "primary": "#010101",
+        "secondary": "#A2A9AD"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://bigwest.org/sports/2025/8/19/the_big_west_brand.aspx",
+      "additions": [
+        {
+          "slug": "sacramento-state"
+        }
+      ],
+      "affiliates": [
+        {
+          "slug": "hawaii",
+          "scope": "Beach volleyball, men’s volleyball, men’s swimming & diving and women’s water polo"
+        }
+      ]
+    },
+    "coastal-athletic-association": {
+      "shortName": "CAA",
+      "introduction": "The CAA connects East Coast campuses from New England to the Carolinas. The league sponsors a broad mix of sports, including field hockey, rowing and FCS football.",
+      "historySource": "https://caasports.com/sports/2014/5/16/caabio.aspx",
+      "membershipSource": "https://caasports.com/sports/2014/5/16/membership.aspx",
+      "colors": {
+        "primary": "#002663",
+        "secondary": "#FFFFFF"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://caasports.com/sports/2018/6/6/GEN_0606181801.aspx",
+      "affiliates": [
+        {
+          "slug": "university-at-albany",
+          "scope": "Football and women’s rowing"
+        },
+        {
+          "slug": "bryant-university",
+          "scope": "Football and women’s rowing"
+        },
+        {
+          "slug": "uconn",
+          "scope": "Women’s rowing"
+        },
+        {
+          "slug": "eastern-michigan",
+          "scope": "Women’s rowing"
+        },
+        {
+          "slug": "fairfield-university",
+          "scope": "Field hockey and men’s lacrosse"
+        },
+        {
+          "slug": "university-of-maine",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "university-of-new-hampshire",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "university-of-rhode-island",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "sacred-heart-university",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "villanova-university",
+          "scope": "Women’s rowing"
+        }
+      ]
+    },
+    "horizon-league": {
+      "shortName": "Horizon",
+      "introduction": "From Green Bay to Northern Kentucky, the Horizon League links campuses across the Great Lakes and Ohio Valley. The league’s schools meet in basketball, soccer, and a range of other sports.",
+      "historySource": "https://horizonleague.org/sports/2017/9/5/GEN_0905170006.aspx",
+      "membershipSource": "https://horizonleague.org/standings.aspx?path=mbball",
+      "colors": {
+        "primary": "#FFA400",
+        "secondary": "#000000"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://gomastodons.com/documents/download/2025/6/20/092-ATHL-Brand-Standards-COMPv2.pdf#page=38",
+      "additions": [
+        {
+          "slug": "northern-illinois"
+        }
+      ],
+      "affiliates": [
+        {
+          "slug": "belmont-university",
+          "scope": "Men’s tennis"
+        },
+        {
+          "slug": "oral-roberts-university",
+          "scope": "Men’s tennis"
+        },
+        {
+          "slug": "tennessee-state-university",
+          "scope": "Men’s tennis"
+        },
+        {
+          "slug": "university-of-southern-indiana",
+          "scope": "Men’s tennis"
+        }
+      ]
+    },
+    "ivy-league": {
+      "shortName": "Ivy League",
+      "introduction": "Eight campuses share the Ivy League. From fall football and soccer to winter basketball and spring rowing, its school rivalries stretch across the sports calendar.",
+      "historySource": "https://ivyleague.com/sports/2017/8/13/HISTORY_0813173057.aspx",
+      "membershipSource": "https://ivyleague.com/standings.aspx?path=mbball",
+      "colors": {
+        "primary": "#026937",
+        "secondary": "#FFFFFF"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/ivyleague.sidearmsports.com/images/responsive_2021/header_leaf_logo.svg"
+    },
+    "meac": {
+      "shortName": "MEAC",
+      "introduction": "Eight historically Black institutions make up the MEAC. Its football champion earns a place in the Celebration Bowl, and its campuses meet in sports from basketball to bowling.",
+      "historySource": "https://meacsports.com/sports/2017/9/8/About%20The%20MEAC_0908173619.aspx",
+      "membershipSource": "https://meacsports.com/sports/2017/9/8/About%20The%20MEAC_0908173619.aspx",
+      "colors": {
+        "primary": "#382468",
+        "secondary": "#EDAD1F"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://meacsports.com/news/2026/9/2/about-the-meac-meac-introduces-new-brand-identity-built-by-us.aspx",
+      "name": "Mid-Eastern Athletic Conference",
+      "affiliates": [
+        {
+          "slug": "monmouth-university",
+          "scope": "Women’s bowling"
+        },
+        {
+          "slug": "gardner-webb-university",
+          "scope": "Women’s flag football"
+        },
+        {
+          "slug": "mississippi-valley-state-university",
+          "scope": "Women’s flag football"
+        }
+      ]
+    },
+    "metro": {
+      "shortName": "Metro",
+      "introduction": "The Metro connects 13 campuses from western New York to Maryland. The league brings together basketball, soccer, rowing, water polo and more.",
+      "historySource": "https://themetro.org/sports/2017/6/20/GEN_0620175706.aspx",
+      "membershipSource": "https://themetro.org/sports/2022/4/6/About%20The%20MAAC_0406224417.aspx",
+      "colors": {
+        "primary": "#002D74",
+        "secondary": "#EA0A2A"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://maacsports.com/sports/2026/6/23/metro%20branding%20guide.aspx",
+      "affiliates": [
+        {
+          "slug": "la-salle-university",
+          "scope": "Women’s water polo"
+        },
+        {
+          "slug": "long-island-university",
+          "scope": "Women’s water polo and women’s rowing"
+        },
+        {
+          "slug": "villanova-university",
+          "scope": "Women’s water polo"
+        },
+        {
+          "slug": "virginia-military-institute",
+          "scope": "Women’s water polo"
+        },
+        {
+          "slug": "wagner-college",
+          "scope": "Women’s water polo"
+        },
+        {
+          "slug": "drake-university",
+          "scope": "Women’s rowing"
+        },
+        {
+          "slug": "jacksonville-university",
+          "scope": "Women’s rowing"
+        },
+        {
+          "slug": "robert-morris-university",
+          "scope": "Women’s rowing"
+        },
+        {
+          "slug": "stetson-university",
+          "scope": "Women’s rowing"
+        },
+        {
+          "slug": "university-at-albany",
+          "scope": "Women’s golf"
+        }
+      ]
+    },
+    "missouri-valley": {
+      "shortName": "MVC",
+      "introduction": "The Valley connects 11 campuses across the Midwest and Tennessee. Its basketball calendar comes together at Arch Madness in St. Louis and Hoops in the Heartland on the women’s side.",
+      "historySource": "https://mvc-sports.com/sports/2017/5/16/GEN_0516170649.aspx",
+      "membershipSource": "https://mvc-sports.com/standings.aspx?path=mbball",
+      "colors": {
+        "primary": "#001D54",
+        "secondary": "#B21029"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2026/9/15/Style_Guide_Full_Version_Updated_9_15_26_.pdf",
+      "membershipNote": "Several Valley schools play football in the separately organized Missouri Valley Football Conference.",
+      "affiliates": [
+        {
+          "slug": "umass",
+          "scope": "Men’s swimming & diving"
+        },
+        {
+          "slug": "university-of-arkansas-at-little-rock",
+          "scope": "Women’s swimming & diving"
+        }
+      ]
+    },
+    "northeast": {
+      "shortName": "NEC",
+      "introduction": "The NEC brings together campuses from New England and the New York area to Pennsylvania and Chicago. Follow its schools through a full calendar that includes basketball, football and volleyball.",
+      "historySource": "https://northeastconference.org/sports/2026/7/1/gen_aboutnec_2627.aspx",
+      "membershipSource": "https://northeastconference.org/sports/2026/7/1/gen_aboutnec_2627.aspx",
+      "colors": {
+        "primary": "#006BA3",
+        "secondary": "#A7A9AC"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://s3.amazonaws.com/sidearm.sites/northeastconference.org/documents/2025/4/14/2425_NEC_BrandGuidelines_RGB_v3.pdf#page=5",
+      "name": "NEC",
+      "membershipNote": "Mercyhurst and New Haven compete in the NEC while reclassifying to Division I.",
+      "additions": [
+        {
+          "slug": "mercyhurst",
+          "kind": "reclassifying",
+          "scope": "Conference-sponsored sports"
+        },
+        {
+          "slug": "new-haven",
+          "kind": "reclassifying",
+          "scope": "Conference-sponsored sports"
+        }
+      ],
+      "affiliates": [
+        {
+          "slug": "binghamton-university",
+          "scope": "Men’s golf and men’s and women’s tennis"
+        },
+        {
+          "slug": "cleveland-state-university",
+          "scope": "Men’s lacrosse"
+        },
+        {
+          "slug": "coppin-state-university",
+          "scope": "Baseball"
+        },
+        {
+          "slug": "daemen",
+          "scope": "Men’s volleyball"
+        },
+        {
+          "slug": "delaware-state-university",
+          "scope": "Baseball, women’s lacrosse and women’s soccer"
+        },
+        {
+          "slug": "university-of-detroit-mercy",
+          "scope": "Men’s lacrosse"
+        },
+        {
+          "slug": "duquesne-university",
+          "scope": "Football and women’s bowling"
+        },
+        {
+          "slug": "dyouville",
+          "scope": "Men’s volleyball"
+        },
+        {
+          "slug": "howard-university",
+          "scope": "Men’s golf, women’s lacrosse, and men’s and women’s soccer and swimming & diving"
+        },
+        {
+          "slug": "manhattan-university",
+          "scope": "Men’s volleyball"
+        },
+        {
+          "slug": "university-of-maryland-eastern-shore",
+          "scope": "Baseball, men’s golf and men’s volleyball"
+        },
+        {
+          "slug": "merrimack-college",
+          "scope": "Field hockey and men’s volleyball"
+        },
+        {
+          "slug": "monmouth-university",
+          "scope": "Women’s bowling"
+        },
+        {
+          "slug": "niagara-university",
+          "scope": "Women’s bowling"
+        },
+        {
+          "slug": "norfolk-state-university",
+          "scope": "Baseball"
+        },
+        {
+          "slug": "north-carolina-central-university",
+          "scope": "Men’s golf"
+        },
+        {
+          "slug": "quinnipiac-university",
+          "scope": "Field hockey"
+        },
+        {
+          "slug": "rider-university",
+          "scope": "Field hockey"
+        },
+        {
+          "slug": "robert-morris-university",
+          "scope": "Football and men’s lacrosse"
+        },
+        {
+          "slug": "sacred-heart-university",
+          "scope": "Field hockey"
+        },
+        {
+          "slug": "virginia-military-institute",
+          "scope": "Men’s lacrosse and men’s and women’s swimming & diving"
+        }
+      ],
+      "programCountLabel": "Member institutions"
+    },
+    "ohio-valley": {
+      "shortName": "OVC",
+      "introduction": "The Ohio Valley connects Midwestern and Southern campuses through basketball, spring championships and a football partnership with the Big South.",
+      "historySource": "https://ovcsports.com/sports/2012/6/13/GEN_0613124325.aspx",
+      "membershipSource": "https://ovcsports.com/sports/2012/6/13/GEN_0613124325.aspx",
+      "colors": {
+        "primary": "#9C243F",
+        "secondary": "#887744",
+        "accent": "#000000"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://s3.amazonaws.com/sidearm.sites/ovcsports.com/documents/2025/6/17/OVC_Branding_Policy_and_Style_Guide_June_2025.pdf#page=4",
+      "affiliates": [
+        {
+          "slug": "university-of-tennessee-at-chattanooga",
+          "scope": "Beach volleyball"
+        },
+        {
+          "slug": "tennessee-technological-university",
+          "scope": "Beach volleyball"
+        },
+        {
+          "slug": "bryant-university",
+          "scope": "Men’s and women’s golf and tennis"
+        },
+        {
+          "slug": "murray-state-university",
+          "scope": "Rifle"
+        },
+        {
+          "slug": "houston-christian-university",
+          "scope": "Men’s soccer"
+        },
+        {
+          "slug": "university-of-the-incarnate-word",
+          "scope": "Men’s soccer"
+        },
+        {
+          "slug": "the-university-of-texas-rio-grande-valley",
+          "scope": "Men’s soccer"
+        },
+        {
+          "slug": "charleston-southern-university",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "gardner-webb-university",
+          "scope": "Football",
+          "kind": "football-only"
+        }
+      ]
+    },
+    "patriot-league": {
+      "shortName": "Patriot",
+      "introduction": "The Patriot League brings together ten schools from Massachusetts to Maryland, including Army and Navy. Its football and rowing fields also welcome teams from outside the league’s full membership.",
+      "historySource": "https://patriotleague.org/sports/2016/6/13/school-bio-patr-school-bio-history-html.aspx",
+      "membershipSource": "https://s3.amazonaws.com/sidearm.sites/patriotleague.org/documents/2025/8/26/Article_11_Sport_Sponsorship.pdf",
+      "colors": {
+        "primary": "#25355F",
+        "secondary": "#D72633"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://s3.amazonaws.com/sidearm.sites/patriotleague.org/documents/2024/8/12/2024_25PL_IdentityGuideAug2024FINAL.pdf#page=7",
+      "additions": [
+        {
+          "slug": "army",
+          "scope": "Conference-sponsored sports except football"
+        },
+        {
+          "slug": "navy",
+          "scope": "Conference-sponsored sports except football"
+        }
+      ],
+      "affiliates": [
+        {
+          "slug": "fordham-university",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "georgetown-university",
+          "scope": "Football and women’s rowing"
+        },
+        {
+          "slug": "mit",
+          "scope": "Women’s rowing"
+        },
+        {
+          "slug": "university-of-richmond",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "villanova-university",
+          "scope": "Football",
+          "kind": "football-only"
+        },
+        {
+          "slug": "william-mary",
+          "scope": "Football",
+          "kind": "football-only"
+        }
+      ]
+    },
+    "southern": {
+      "shortName": "SoCon",
+      "introduction": "The SoCon’s schools span the Southeast, from the mountains of Virginia and Tennessee to Charleston and Macon. Explore the campuses behind its FCS football, basketball and spring championships.",
+      "historySource": "https://soconsports.com/ViewArticle.dbml?ATCLID=177772",
+      "membershipSource": "https://soconsports.com/standings.aspx?path=mbball",
+      "colors": {
+        "primary": "#102C53",
+        "secondary": "#BB2636"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://soconsports.com/",
+      "affiliates": [
+        {
+          "slug": "appalachian-state",
+          "scope": "Wrestling"
+        },
+        {
+          "slug": "bellarmine-university",
+          "scope": "Wrestling"
+        },
+        {
+          "slug": "campbell-university",
+          "scope": "Wrestling"
+        },
+        {
+          "slug": "davidson-college",
+          "scope": "Wrestling"
+        },
+        {
+          "slug": "gardner-webb-university",
+          "scope": "Wrestling"
+        },
+        {
+          "slug": "georgia-southern",
+          "scope": "Rifle"
+        },
+        {
+          "slug": "uab",
+          "scope": "Rifle"
+        },
+        {
+          "slug": "north-georgia",
+          "scope": "Rifle"
+        }
+      ]
+    },
+    "southland": {
+      "shortName": "Southland",
+      "introduction": "Louisiana and Texas campuses make up the Southland. Their fans meet for FCS football in the fall and a spring calendar that includes baseball and beach volleyball.",
+      "historySource": "https://southland.org/sports/2013/10/24/GEN_1024130130.aspx",
+      "membershipSource": "https://southland.org/allstandings.aspx?path=general",
+      "colors": {
+        "primary": "#C2A553",
+        "secondary": "#000000",
+        "accent": "#FFFFFF"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://s3.amazonaws.com/sidearm.sites/southland.org/documents/2024/6/14/2024_25_SLC_Identity_Standards.pdf#page=4",
+      "affiliates": []
+    },
+    "summit-league": {
+      "shortName": "The Summit",
+      "introduction": "The Summit League connects eight campuses across the central United States. Its basketball championships bring fans to Sioux Falls, and sport affiliates widen the league’s reach.",
+      "historySource": "https://thesummitleague.org/sports/2020/5/6/about-history-index.aspx",
+      "membershipSource": "https://thesummitleague.org/sports/2020/5/26/Quick%20Facts.aspx",
+      "colors": {
+        "primary": "#003494",
+        "secondary": "#7E868C"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://s3.amazonaws.com/thesummitleague.org/documents/2026/7/19/2026_27_Summit_League_Brand_Style_Guide.pdf#page=4",
+      "additions": [
+        {
+          "slug": "north-dakota-state"
+        }
+      ],
+      "affiliates": [
+        {
+          "slug": "delaware",
+          "scope": "Men’s soccer"
+        },
+        {
+          "slug": "eastern-illinois-university",
+          "scope": "Men’s and women’s swimming & diving"
+        },
+        {
+          "slug": "umass",
+          "scope": "Men’s soccer"
+        },
+        {
+          "slug": "university-of-northern-colorado",
+          "scope": "Baseball"
+        },
+        {
+          "slug": "university-of-southern-indiana",
+          "scope": "Men’s and women’s swimming & diving"
+        }
+      ]
+    },
+    "swac": {
+      "shortName": "SWAC",
+      "introduction": "Twelve historically Black universities make up the SWAC. From marching bands and football classics to basketball and baseball, each campus brings its own traditions to the conference.",
+      "historySource": "https://swac.org/sports/2020/5/21/GEN_0521200905.aspx",
+      "membershipSource": "https://swac.org/standings.aspx?path=mbball",
+      "colors": {
+        "primary": "#4D4D4D",
+        "secondary": "#B0B0B0"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://dbukjj6eu5tsf.cloudfront.net/swac.org/images/responsive_2020/logo_main.svg",
+      "name": "Southwestern Athletic Conference"
+    },
+    "united-athletic": {
+      "shortName": "UAC",
+      "introduction": "The UAC brings together schools from Texas to Georgia. It competes as a multisport league in 2026–27, with FCS football also welcoming West Florida.",
+      "historySource": "https://asunsports.org/news/2026/5/18/general-creating-whats-next-asun-and-uac-partner-to-launch-unisun-sports.aspx",
+      "membershipSource": "https://uacsports.com/news/2026/4/1/football-university-of-west-florida-to-join-the-atlantic-sun-conference-united-athletic-conference.aspx",
+      "colors": {
+        "primary": "#001F5F",
+        "secondary": "#E40032"
+      },
+      "colorsVerified": true,
+      "colorSource": "https://s3.amazonaws.com/asunwac.sidearmsports.com/documents/2026/6/24/UAC_Brand_Guide.pdf",
+      "additions": [
+        {
+          "slug": "west-georgia"
+        }
+      ],
+      "affiliates": [
+        {
+          "slug": "west-florida",
+          "scope": "Football",
+          "kind": "football-only"
+        }
+      ]
+    },
+    "west-coast": {
+      "shortName": "WCC",
+      "introduction": "The WCC pairs its Pacific coast campuses with Denver in a league that competes on the court, on the water and on the beach. Start with a campus, then follow a sport to see who else competes.",
+      "historySource": "https://wccsports.com/sports/2018/6/26/ot-history-html.aspx",
+      "membershipSource": "https://wccsports.com/news/2026/7/24/womens-rowing-uc-san-diego-joins-the-west-coast-conference-as-affiliate-member-in-rowing.aspx",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#FFFFFF"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://s3.amazonaws.com/wccsports.com/documents/2025/10/21/Brand_Pillars2.pdf",
+      "affiliates": [
+        {
+          "slug": "air-force",
+          "scope": "Men’s water polo"
+        },
+        {
+          "slug": "augusta",
+          "scope": "Men’s and women’s golf"
+        },
+        {
+          "slug": "san-jose-state-",
+          "scope": "Men’s water polo"
+        },
+        {
+          "slug": "uc-davis",
+          "scope": "Beach volleyball and men’s water polo"
+        },
+        {
+          "slug": "university-of-california-san-diego",
+          "scope": "Women’s rowing"
+        },
+        {
+          "slug": "creighton-university",
+          "scope": "Women’s rowing"
+        }
+      ]
+    },
+    "missouri-valley-football": {
+      "shortName": "MVFC",
+      "introduction": "Nine programs from the Plains and the Midwest come together in the Missouri Valley Football Conference. Fall Saturdays take fans from the Dakotas to Illinois, Indiana, Iowa, Kentucky and Ohio.",
+      "historySource": "https://valley-football.org/documents/2026/6/8/This_it_the_MVFC_2026.pdf",
+      "membershipSource": "https://valley-football.org/standings.aspx?standings=16",
+      "colors": {
+        "primary": "#00457C",
+        "secondary": "#E51937"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://valley-football.org/images/main_logo.png",
+      "name": "Missouri Valley Football Conference",
+      "programCountLabel": "Football programs",
+      "memberScope": "Football",
+      "roster": [
+        {
+          "slug": "youngstown-state-university"
+        },
+        {
+          "slug": "illinois-state-university"
+        },
+        {
+          "slug": "indiana-state-university"
+        },
+        {
+          "slug": "murray-state-university"
+        },
+        {
+          "slug": "southern-illinois-university-at-carbondale"
+        },
+        {
+          "slug": "university-of-northern-iowa"
+        },
+        {
+          "slug": "south-dakota-state-university"
+        },
+        {
+          "slug": "university-of-north-dakota"
+        },
+        {
+          "slug": "university-of-south-dakota"
+        }
+      ]
+    },
+    "pioneer-football-league": {
+      "shortName": "PFL",
+      "introduction": "The Pioneer Football League brings together programs that play non-scholarship FCS football. Its campuses span the country from San Diego to New York’s Hudson Valley.",
+      "historySource": "https://pioneer-football.org/sports/2024/5/21/pfl_0521244447.aspx",
+      "membershipSource": "https://pioneer-football.org/standings.aspx?path=football",
+      "colors": {
+        "primary": "#9A735A",
+        "secondary": "#FFFFFF"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://dbukjj6eu5tsf.cloudfront.net/pioneer-football.org/images/responsive_2024/scroll_logo.svg",
+      "name": "Pioneer Football League",
+      "programCountLabel": "Football programs",
+      "memberScope": "Football",
+      "roster": [
+        {
+          "slug": "davidson-college"
+        },
+        {
+          "slug": "university-of-dayton"
+        },
+        {
+          "slug": "butler-university"
+        },
+        {
+          "slug": "stetson-university"
+        },
+        {
+          "slug": "presbyterian-college"
+        },
+        {
+          "slug": "university-of-san-diego"
+        },
+        {
+          "slug": "marist-university"
+        },
+        {
+          "slug": "drake-university"
+        },
+        {
+          "slug": "valparaiso-university"
+        },
+        {
+          "slug": "morehead-state-university"
+        },
+        {
+          "slug": "university-of-st-thomas-minnesota"
+        }
+      ]
+    },
+    "big-south-ovc": {
+      "shortName": "OVC–Big South",
+      "introduction": "The OVC–Big South Football Association brings football programs from the two conferences together on one FCS schedule.",
+      "historySource": "https://ovcsports.com/sports/2012/6/13/GEN_0613124325.aspx",
+      "membershipSource": "https://ovcsports.com/standings.aspx?path=football&year=2026",
+      "colors": {
+        "primary": "#8B2332",
+        "secondary": "#003B70"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://ovcsports.com/sports/2023/6/22/GEN_0622234521.aspx",
+      "name": "OVC–Big South Football Association",
+      "programCountLabel": "Football programs",
+      "memberScope": "Football",
+      "roster": [
+        {
+          "slug": "charleston-southern-university"
+        },
+        {
+          "slug": "gardner-webb-university"
+        },
+        {
+          "slug": "eastern-illinois-university"
+        },
+        {
+          "slug": "lindenwood-university"
+        },
+        {
+          "slug": "southeast-missouri-state-university"
+        },
+        {
+          "slug": "tennessee-state-university"
+        },
+        {
+          "slug": "university-of-tennessee-at-martin"
+        },
+        {
+          "slug": "western-illinois-university"
+        }
+      ]
+    },
+    "atlantic-hockey-america": {
+      "shortName": "AHA",
+      "introduction": "Atlantic Hockey America brings together two Division I hockey competitions, with campuses from Colorado Springs to New England.",
+      "historySource": "https://atlantichockeyamerica.com/news/2024/4/29/womens-ice-hockey-atlantic-hockey-and-college-hockey-america-join-to-form-atlantic-hockey-america.aspx",
+      "membershipSource": "https://atlantichockeyamerica.com/standings.aspx?path=mhockey",
+      "colors": {
+        "primary": "#002169",
+        "secondary": "#AF8738"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/atlantichockeyamerica.com/images/responsive_2024/logo_white_text.svg",
+      "name": "Atlantic Hockey America",
+      "programCountLabel": "Member schools",
+      "roster": [
+        {
+          "slug": "army",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "bentley",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "robert-morris-university",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "niagara-university",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "college-of-the-holy-cross",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "air-force",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "sacred-heart-university",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "rit",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "canisius-university",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "penn-state",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "mercyhurst",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "syracuse",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "lindenwood-university",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "delaware",
+          "scope": "Women’s ice hockey"
+        }
+      ],
+      "membershipNote": "9 men’s programs and 7 women’s programs compete in 2026–27."
+    },
+    "ccha": {
+      "shortName": "CCHA",
+      "introduction": "Eight programs play men’s hockey in the CCHA, linking campuses around the Great Lakes with schools in Minnesota and South Dakota.",
+      "historySource": "https://ccha.com/news/2021/5/11/mens-ice-hockey-ccha-unveils-new-logo.aspx",
+      "membershipSource": "https://ccha.com/standings.aspx?path=mhockey",
+      "colors": {
+        "primary": "#002D5D",
+        "secondary": "#CE0E2D"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://dbukjj6eu5tsf.cloudfront.net/ccha.com/responsive_2021/images/svgs/primary-logo.svg",
+      "name": "Central Collegiate Hockey Association",
+      "programCountLabel": "Member schools",
+      "roster": [
+        {
+          "slug": "augustana-sd",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "michigan-tech",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "minnesota-state-mankato",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "northern-michigan",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "lake-superior-state",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "bowling-green",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "ferris-state",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "bemidji-state",
+          "scope": "Men’s ice hockey"
+        }
+      ]
+    },
+    "ecac-hockey": {
+      "shortName": "ECAC Hockey",
+      "introduction": "Twelve campuses share ECAC Hockey’s men’s and women’s leagues. Its schedule connects Ivy League rinks with hockey programs from across the Northeast.",
+      "historySource": "https://ecachockey.com/",
+      "membershipSource": "https://ecachockey.com/standings.aspx?path=mhockey",
+      "colors": {
+        "primary": "#12477A",
+        "secondary": "#CF202F",
+        "accent": "#BCC4C9"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://dbukjj6eu5tsf.cloudfront.net/ecachockey.com/images/responsive_2022/main_logo.svg",
+      "name": "ECAC Hockey",
+      "programCountLabel": "Member schools",
+      "roster": [
+        {
+          "slug": "brown-university",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "clarkson",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "colgate-university",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "cornell-university",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "dartmouth-college",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "harvard-university",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "princeton-university",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "quinnipiac-university",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "rpi",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "st-lawrence",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "union-ny",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "yale-university",
+          "scope": "Men’s and Women’s ice hockey"
+        }
+      ],
+      "membershipNote": "12 men’s programs and 12 women’s programs compete in 2026–27."
+    },
+    "hockey-east": {
+      "shortName": "Hockey East",
+      "introduction": "Hockey East connects New England rinks through separate men’s and women’s leagues. Fans can follow the schools that share both schedules and the programs that join in one.",
+      "historySource": "https://hockeyeastonline.com/articles/2023/08/hockey-east-unveils-40th-anniversary-branding.php",
+      "membershipSource": "https://hockeyeastonline.com/men/standings/index.php",
+      "colors": {
+        "primary": "#00539F",
+        "secondary": "#FFFFFF"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://hockeyeastonline.com/images/design23/healogo-300.png",
+      "name": "Hockey East Association",
+      "programCountLabel": "Member schools",
+      "roster": [
+        {
+          "slug": "boston-college",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "boston-university",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "merrimack-college",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "northeastern-university",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "providence-college",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "uconn",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "university-of-maine",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "university-of-new-hampshire",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "university-of-vermont",
+          "scope": "Men’s and Women’s ice hockey"
+        },
+        {
+          "slug": "university-of-massachusetts-lowell",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "umass",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "college-of-the-holy-cross",
+          "scope": "Women’s ice hockey"
+        }
+      ],
+      "membershipNote": "11 men’s programs and 10 women’s programs compete in 2026–27."
+    },
+    "nchc": {
+      "shortName": "NCHC",
+      "introduction": "The NCHC brings together ten men’s hockey programs. Its rinks span from Arizona and Colorado to the Upper Midwest, Michigan and Ohio.",
+      "historySource": "https://nchchockey.com/sports/2022/6/21/Conference%20Info.aspx",
+      "membershipSource": "https://nchchockey.com/standings.aspx?path=mhockey",
+      "colors": {
+        "primary": "#002B54",
+        "secondary": "#B5121B",
+        "accent": "#949CA1"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://dbukjj6eu5tsf.cloudfront.net/nchchockey.com/images/responsive_2022/logo_main.svg",
+      "name": "National Collegiate Hockey Conference",
+      "programCountLabel": "Member schools",
+      "roster": [
+        {
+          "slug": "arizona-state",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "colorado-college",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "university-of-denver",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "miami-(ohio)",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "university-of-north-dakota",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "university-of-nebraska-at-omaha",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "minnesota-duluth",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "st-cloud-state",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "university-of-st-thomas-minnesota",
+          "scope": "Men’s ice hockey"
+        },
+        {
+          "slug": "western-michigan",
+          "scope": "Men’s ice hockey"
+        }
+      ]
+    },
+    "wcha": {
+      "shortName": "WCHA",
+      "introduction": "Eight women’s hockey programs compete in the WCHA. Its campuses are concentrated in Minnesota, with league games also taking fans to Wisconsin and Ohio.",
+      "historySource": "https://wcha.com/sports/2022/7/12/History.aspx",
+      "membershipSource": "https://wcha.com/standings.aspx?path=whockey",
+      "colors": {
+        "primary": "#0A0905",
+        "secondary": "#EE2D24",
+        "accent": "#A8A9AD"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/wcha.sidearmsports.com/images/responsive_2022/primarylogo.png",
+      "name": "Western Collegiate Hockey Association",
+      "programCountLabel": "Member schools",
+      "roster": [
+        {
+          "slug": "bemidji-state",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "minnesota",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "minnesota-duluth",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "minnesota-state-mankato",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "ohio-state",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "st-cloud-state",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "university-of-st-thomas-minnesota",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "wisconsin",
+          "scope": "Women’s ice hockey"
+        }
+      ]
+    },
+    "eiwa": {
+      "shortName": "EIWA",
+      "introduction": "The EIWA brings together men’s wrestling programs from the Northeast and Mid-Atlantic. Its championship gives these campuses a shared stage each spring.",
+      "historySource": "https://web3.ncaa.org/directory/orgDetail?id=850",
+      "membershipSource": "https://web3.ncaa.org/directory/orgDetail?id=850",
+      "colors": {
+        "primary": "#16417D",
+        "secondary": "#C4262C"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://longislandwrestling.org/liwa/college/result24/EIWA_Newsletter_120523.pdf#page=1",
+      "name": "Eastern Intercollegiate Wrestling Association",
+      "programCountLabel": "Member schools",
+      "roster": [
+        {
+          "slug": "american-university",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "army",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "binghamton-university",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "bucknell-university",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "drexel-university",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "franklin-marshall",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "hofstra-university",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "lehigh-university",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "long-island-university",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "morgan-state-university",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "navy",
+          "scope": "Men’s wrestling"
+        },
+        {
+          "slug": "sacred-heart-university",
+          "scope": "Men’s wrestling"
+        }
+      ]
+    }
+  },
+  "outsideProfiles": {
+    "augusta": {
+      "name": "Augusta University",
+      "href": "https://augustajags.com/",
+      "colors": {
+        "primary": "#003057",
+        "secondary": "#A3AAAE"
+      }
+    },
+    "daemen": {
+      "name": "Daemen University",
+      "href": "https://daemenwildcats.com/",
+      "colors": {
+        "primary": "#1B3C6C",
+        "secondary": "#FFFFFF"
+      }
+    },
+    "dyouville": {
+      "name": "D’Youville University",
+      "href": "https://athletics.dyc.edu/",
+      "colors": {
+        "primary": "#C8102E",
+        "secondary": "#000000"
+      }
+    },
+    "francis-marion": {
+      "name": "Francis Marion University",
+      "href": "https://fmupatriots.com/",
+      "colors": {
+        "primary": "#C41230",
+        "secondary": "#002D62"
+      }
+    },
+    "mercyhurst": {
+      "name": "Mercyhurst University",
+      "href": "https://hurstathletics.com/",
+      "colors": {
+        "primary": "#005A43",
+        "secondary": "#002D62"
+      }
+    },
+    "mit": {
+      "name": "MIT",
+      "href": "https://mitathletics.com/sports/womens-crew",
+      "colors": {
+        "primary": "#A31F34",
+        "secondary": "#8A8B8C"
+      }
+    },
+    "new-haven": {
+      "name": "University of New Haven",
+      "href": "https://newhavenchargers.com/",
+      "colors": {
+        "primary": "#003B71",
+        "secondary": "#FFCC00"
+      }
+    },
+    "west-florida": {
+      "name": "University of West Florida",
+      "href": "https://goargos.com/",
+      "colors": {
+        "primary": "#00205B",
+        "secondary": "#00A346"
+      }
+    },
+    "west-georgia": {
+      "name": "University of West Georgia",
+      "href": "https://uwgathletics.com/",
+      "colors": {
+        "primary": "#0065A6",
+        "secondary": "#E22B28"
+      }
+    },
+    "north-georgia": {
+      "name": "University of North Georgia",
+      "href": "https://ungathletics.com/sports/rifle",
+      "colors": {
+        "primary": "#003A5D",
+        "secondary": "#FFCB05"
+      }
+    },
+    "augustana-sd": {
+      "name": "Augustana University",
+      "href": "https://goaugie.com/sports/mens-ice-hockey",
+      "colors": {
+        "primary": "#002D62",
+        "secondary": "#FFC82E"
+      }
+    },
+    "bemidji-state": {
+      "name": "Bemidji State University",
+      "href": "https://bsubeavers.com/",
+      "colors": {
+        "primary": "#00573D",
+        "secondary": "#FFFFFF"
+      }
+    },
+    "bentley": {
+      "name": "Bentley University",
+      "href": "https://bentleyfalcons.com/",
+      "colors": {
+        "primary": "#004A8D",
+        "secondary": "#CACED0"
+      }
+    },
+    "clarkson": {
+      "name": "Clarkson University",
+      "href": "https://clarksonathletics.com/",
+      "colors": {
+        "primary": "#004B32",
+        "secondary": "#FFC72C"
+      }
+    },
+    "colorado-college": {
+      "name": "Colorado College",
+      "href": "https://cctigers.com/",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#FFC72C"
+      }
+    },
+    "ferris-state": {
+      "name": "Ferris State University",
+      "href": "https://ferrisstatebulldogs.com/",
+      "colors": {
+        "primary": "#BA0C2F",
+        "secondary": "#FFC72C"
+      }
+    },
+    "franklin-marshall": {
+      "name": "Franklin & Marshall College",
+      "href": "https://godiplomats.com/sports/wrestling",
+      "colors": {
+        "primary": "#002B5C",
+        "secondary": "#5B7F95"
+      }
+    },
+    "lake-superior-state": {
+      "name": "Lake Superior State University",
+      "href": "https://lssulakers.com/",
+      "colors": {
+        "primary": "#003DA5",
+        "secondary": "#FFCC00"
+      }
+    },
+    "michigan-tech": {
+      "name": "Michigan Technological University",
+      "href": "https://michigantechhuskies.com/",
+      "colors": {
+        "primary": "#FFCD00",
+        "secondary": "#000000"
+      }
+    },
+    "minnesota-duluth": {
+      "name": "University of Minnesota Duluth",
+      "href": "https://umdbulldogs.com/",
+      "colors": {
+        "primary": "#7A0019",
+        "secondary": "#FFCC33"
+      }
+    },
+    "minnesota-state-mankato": {
+      "name": "Minnesota State University, Mankato",
+      "href": "https://msumavericks.com/",
+      "colors": {
+        "primary": "#4F2683",
+        "secondary": "#FFC72C"
+      }
+    },
+    "northern-michigan": {
+      "name": "Northern Michigan University",
+      "href": "https://nmuwildcats.com/",
+      "colors": {
+        "primary": "#007A53",
+        "secondary": "#FFCC00"
+      }
+    },
+    "rit": {
+      "name": "Rochester Institute of Technology",
+      "href": "https://ritathletics.com/",
+      "colors": {
+        "primary": "#F76902",
+        "secondary": "#000000"
+      }
+    },
+    "rpi": {
+      "name": "Rensselaer Polytechnic Institute",
+      "href": "https://rpiathletics.com/",
+      "colors": {
+        "primary": "#D6001C",
+        "secondary": "#222222"
+      }
+    },
+    "st-cloud-state": {
+      "name": "St. Cloud State University",
+      "href": "https://scsuhuskies.com/",
+      "colors": {
+        "primary": "#C8102E",
+        "secondary": "#000000"
+      }
+    },
+    "st-lawrence": {
+      "name": "St. Lawrence University",
+      "href": "https://saintsathletics.com/",
+      "colors": {
+        "primary": "#A6192E",
+        "secondary": "#B38B4D"
+      }
+    },
+    "union-ny": {
+      "name": "Union College",
+      "href": "https://unionathletics.com/",
+      "colors": {
+        "primary": "#862633",
+        "secondary": "#FFFFFF"
+      }
+    }
+  },
+  "schoolPaletteOverrides": {
+    "xavier-university": {
+      "primary": "#0C233F",
+      "secondary": "#9EA2A2"
+    },
+    "harvard-university": {
+      "primary": "#A51C30",
+      "secondary": "#1E1E1E"
+    },
+    "fairfield-university": {
+      "primary": "#C8102E",
+      "secondary": "#FFFFFF"
+    },
+    "chicago-state-university": {
+      "primary": "#006341",
+      "secondary": "#FFFFFF"
+    },
+    "army": {
+      "primary": "#000000",
+      "secondary": "#D4BF91"
+    }
+  }
+}

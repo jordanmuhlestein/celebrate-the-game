@@ -2,6 +2,7 @@ import Link from "next/link";
 import { readableTextOn } from "@/lib/schoolCardTheme";
 import { validColorHex } from "@/lib/schoolColorPresentation";
 import { getConferencePilot } from "@/lib/conferences/pilotMemberships";
+import { getDivisionIFieldGuide } from "@/lib/conferences/divisionIFieldGuides";
 import styles from "./ConferencesDirectory.module.css";
 
 type Conference = {
@@ -14,6 +15,8 @@ type Conference = {
   FoundedYear: number | null;
   ConferenceDescription: string | null;
 };
+
+const getConferenceGuide = (slug: string) => getConferencePilot(slug) ?? getDivisionIFieldGuide(slug);
 
 const fbsConferenceSlugs = new Set([
   "aac", "acc", "big-12", "big-ten", "cusa", "mac",
@@ -28,8 +31,8 @@ export default function ConferencesDirectory({
   schoolCounts: Record<number, number>;
 }) {
   const sorted = [...conferences].sort((a, b) =>
-    (getConferencePilot(a.ConferenceSlug)?.name ?? a.ConferenceName)
-      .localeCompare(getConferencePilot(b.ConferenceSlug)?.name ?? b.ConferenceName, "en-US"),
+    (getConferenceGuide(a.ConferenceSlug)?.name ?? a.ConferenceName)
+      .localeCompare(getConferenceGuide(b.ConferenceSlug)?.name ?? b.ConferenceName, "en-US"),
   );
   const groups = [
     { title: "FBS conferences", entries: sorted.filter(({ ConferenceSlug }) => fbsConferenceSlugs.has(ConferenceSlug)) },
@@ -50,7 +53,7 @@ export default function ConferencesDirectory({
           <h3 className={styles.groupHeading}>{title}</h3>
           <div className={styles.grid}>
             {entries.map((conference) => {
-              const pilot = getConferencePilot(conference.ConferenceSlug);
+              const pilot = getConferenceGuide(conference.ConferenceSlug);
               const hasPilotColors = pilot ? pilot.colors != null : true;
               const first = validColorHex(pilot ? pilot.colors?.primary : conference.ConferencePrimaryColor) ?? "#234448";
               const second = validColorHex(pilot ? pilot.colors?.secondary : conference.ConferenceSecondaryColor) ?? "#D5A14A";

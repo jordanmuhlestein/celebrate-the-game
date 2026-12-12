@@ -26,7 +26,7 @@ function InstitutionCard({ institution, compact }: { institution: ConferenceInst
           <Link href={`${href}#basketball-women`}>Women’s Basketball</Link>
         </p>}
       </div>
-          <span className={styles.memberType}>{institution.kind === "independent" ? "Independent FBS program" : institution.kind === "football-only" ? "Football-only" : institution.kind === "affiliate" ? "Sport affiliate" : "Full member"}</span>
+          <span className={styles.memberType}>{institution.kind === "independent" ? "Independent FBS program" : institution.kind === "football-only" ? "Football-only" : institution.kind === "affiliate" ? "Sport affiliate" : institution.kind === "reclassifying" ? "Reclassifying" : "Full member"}</span>
     </li>
   );
 }
@@ -65,7 +65,7 @@ export default function ConferencePilotPage({ conference, compact = false }: { c
           <p className={styles.kicker}>{conference.isCategory ? "Football category" : "Conference field guide"}</p>
           <h1>{conference.name}</h1>
           <p className={styles.intro}>{conference.introduction}</p>
-          <p className={styles.membershipNote}>{conference.membershipNote}</p>
+          {conference.membershipNote && <p className={styles.membershipNote}>{conference.membershipNote}</p>}
           <p className={styles.motto}>Cheer for your team. Respect your opponent. Celebrate the game.</p>
           <div className={styles.metrics}>
             <div><strong>{conference.fullMembers.length}</strong><span>{conference.programCountLabel ?? "Full institutions"}</span></div>
@@ -80,9 +80,9 @@ export default function ConferencePilotPage({ conference, compact = false }: { c
             <p>{conference.colorNote}</p>
           </div>
           {conference.colors && <div className={styles.swatches} aria-label={`${conference.shortName} colors`}>
-            <div style={{ background: conference.colors.primary, color: readableTextOn(conference.colors.primary) }}><span>{conference.colorsVerified ? "Primary" : "Provisional primary"}</span><code>{conference.colors.primary}</code></div>
-            <div style={{ background: conference.colors.secondary, color: readableTextOn(conference.colors.secondary) }}><span>{conference.colorsVerified ? "Secondary" : "Provisional secondary"}</span><code>{conference.colors.secondary}</code></div>
-            {conference.colors.accent && <div style={{ background: conference.colors.accent, color: readableTextOn(conference.colors.accent) }}><span>Accent</span><code>{conference.colors.accent}</code></div>}
+            <div style={{ background: conference.colors.primary, color: readableTextOn(conference.colors.primary) }}><span>{conference.colorsVerified ? "Primary" : compact ? "Approximate primary" : "Provisional primary"}</span><code>{conference.colors.primary}</code></div>
+            <div style={{ background: conference.colors.secondary, color: readableTextOn(conference.colors.secondary) }}><span>{conference.colorsVerified ? "Secondary" : compact ? "Approximate secondary" : "Provisional secondary"}</span><code>{conference.colors.secondary}</code></div>
+            {conference.colors.accent && <div style={{ background: conference.colors.accent, color: readableTextOn(conference.colors.accent) }}><span>{!conference.colorsVerified && compact ? "Approximate accent" : "Accent"}</span><code>{conference.colors.accent}</code></div>}
           </div>}
           <div className={styles.sourceLinks}>
             {conference.colorSource && <a href={conference.colorSource} target="_blank" rel="noopener noreferrer">{conference.colors ? "Color evidence source" : "Brand identity source"} ↗</a>}
@@ -92,7 +92,7 @@ export default function ConferencePilotPage({ conference, compact = false }: { c
 
         <section className={styles.roster} aria-labelledby="members-heading">
           <div className={styles.sectionHeading}>
-            <div><p className={styles.kicker}>{conference.isCategory ? "2026 FBS football classification" : "Membership in 2026–27"}</p><h2 id="members-heading">{conference.isCategory ? "The programs" : "The institutions"}</h2></div>
+            <div><p className={styles.kicker}>{conference.isCategory ? "2026 FBS football classification" : "Membership in 2026–27"}</p><h2 id="members-heading">{conference.isCategory || conference.programCountLabel === "Football programs" ? "The programs" : "The institutions"}</h2></div>
             <a href={conference.membershipSource} target="_blank" rel="noopener noreferrer">Verify against the conference ↗</a>
           </div>
           <ul className={styles.grid}>{conference.fullMembers.map((institution) => <InstitutionCard key={institution.name} institution={institution} compact={compact} />)}</ul>
