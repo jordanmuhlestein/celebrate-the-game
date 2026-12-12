@@ -5140,13 +5140,11 @@
     "colors": [
       {
         "name": "Green",
-        "hex": "#006747",
-        "approximate": true
+        "hex": "#006B54"
       },
       {
         "name": "Gold",
-        "hex": "#FFC20F",
-        "approximate": true
+        "hex": "#FCC917"
       }
     ],
     "sources": [
@@ -5159,8 +5157,8 @@
         "url": "https://www.siena.edu/offices/presidents-office/exploring-the-transition-to-university-status/"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/siena-college-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://www.siena.edu/files/resources/medium-colors1.png"
       }
     ]
   },
@@ -7755,8 +7753,7 @@
     "colors": [
       {
         "name": "Maroon",
-        "hex": "#6F263D",
-        "approximate": true
+        "hex": "#75263B"
       },
       {
         "name": "Gray",
@@ -7776,6 +7773,10 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/texas-southern-university-colors/"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://tsu.edu/about/administration/marketing-and-communications/documents/tsu-brand-standard-guidelines_0322.pdf"
       }
     ]
   },
