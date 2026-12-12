@@ -1673,13 +1673,11 @@
     "colors": [
       {
         "name": "Red",
-        "hex": "#CE1141",
-        "approximate": true
+        "hex": "#D50032"
       },
       {
         "name": "Blue",
-        "hex": "#004B8D",
-        "approximate": true
+        "hex": "#002554"
       }
     ],
     "sources": [
@@ -1704,8 +1702,8 @@
         "url": "https://pioneer-football.org/standings.aspx?path=football&year=2026"
       },
       {
-        "label": "Third-party reference for approximate digital swatches",
-        "url": "https://teamcolorcodes.com/dayton-flyers-color-codes/"
+        "label": "Published digital color specifications",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/udayton.sidearmsports.com/documents/2014/11/12/Dayton_Flyers_Style_Guide_public.pdf#page=4"
       }
     ],
     "footballConference": {
@@ -3068,8 +3066,7 @@
       },
       {
         "name": "Gold",
-        "hex": "#F6B000",
-        "approximate": true
+        "hex": "#F6B000"
       }
     ],
     "sources": [
@@ -3086,8 +3083,8 @@
         "url": "https://uncbears.com/documents/download/2026/11/9/MBB_Game_Notes_2026-27_NE_New_Mexico_G3.pdf#page=2"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-northern-colorado-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://www.unco.edu/marketing-communications/pdf/UNC-Style-Guide-2018.pdf#page=24"
       }
     ]
   },
@@ -3348,9 +3345,8 @@
     "intro": "University of North Carolina Asheville traces its roots to 1927 in Asheville. The Bulldogs compete in the Big South Conference.",
     "colors": [
       {
-        "name": "Royal Blue",
-        "hex": "#003DA5",
-        "approximate": true
+        "name": "Bulldog Blue",
+        "hex": "#003DA5"
       },
       {
         "name": "White",
@@ -3363,8 +3359,8 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uncash.sidearmsports.com/documents/2026/1/29/uncavlmbbgame-22.pdf?timestamp=20260129043543#page=2"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/unc-asheville-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uncash.sidearmsports.com/documents/2025/6/3/UNCA.Identity.Standards.pdf#page=2"
       }
     ]
   },
@@ -3380,8 +3376,7 @@
     "colors": [
       {
         "name": "Green",
-        "hex": "#046A38",
-        "approximate": true
+        "hex": "#00833E"
       },
       {
         "name": "White",
@@ -3402,8 +3397,8 @@
         "url": "https://uscupstate.edu/about/campus-resources/visitor-information/"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-south-carolina-upstate-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://upstatespartans.com/documents/download/2021/4/26/_4_21_BrandStandardsGuide_PAGES.pdf"
       }
     ]
   },
@@ -3772,8 +3767,7 @@
     "colors": [
       {
         "name": "Red",
-        "hex": "#990000",
-        "approximate": true
+        "hex": "#990000"
       },
       {
         "name": "New York Navy",
@@ -3797,6 +3791,10 @@
       {
         "label": "CAA Football standings",
         "url": "https://caasports.com/standings.aspx?path=football"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://www.stonybrook.edu/marcom/design-visual-identity/colors.html"
       }
     ]
   },
@@ -3816,8 +3814,7 @@
       },
       {
         "name": "Gold",
-        "hex": "#FFCC00",
-        "approximate": true
+        "hex": "#FFBB00"
       }
     ],
     "sources": [
@@ -3834,12 +3831,12 @@
         "url": "https://www.towson.edu/about/facts-figures/"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/towson-university-colors/"
-      },
-      {
         "label": "CAA Football standings",
         "url": "https://caasports.com/standings.aspx?path=football"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://www.towson.edu/brand/visual-guidelines/color.html"
       }
     ]
   },
@@ -4206,8 +4203,7 @@
     "colors": [
       {
         "name": "Phoenix Green",
-        "hex": "#006633",
-        "approximate": true
+        "hex": "#115740"
       },
       {
         "name": "White",
@@ -4228,8 +4224,8 @@
         "url": "https://blog.uwgb.edu/catl/who-are-our-students-a-look-at-the-numbers/"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-wisconsin-green-bay-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/uwgreen.sidearmsports.com/documents/2023/8/15/Athletic_Branding_Guide_Final.pdf"
       }
     ]
   },
@@ -4403,13 +4399,11 @@
     "colors": [
       {
         "name": "Red",
-        "hex": "#D80024",
-        "approximate": true
+        "hex": "#D82732"
       },
       {
         "name": "Navy Blue",
-        "hex": "#06315B",
-        "approximate": true
+        "hex": "#143257"
       }
     ],
     "sources": [
@@ -4422,8 +4416,8 @@
         "url": "https://www.stmarys-ca.edu/sites/default/files/2023-09/SMC%20Brand%20Guidelines_FINAL_August%202023_0.pdf#page=28"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/st-marys-college-of-california-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://www.stmarys-ca.edu/brand-guidelines/visual-identity-toolkit/color-palette"
       }
     ]
   },
@@ -4503,13 +4497,11 @@
     "colors": [
       {
         "name": "Crimson",
-        "hex": "#8B2332",
-        "approximate": true
+        "hex": "#BA0C2F"
       },
       {
         "name": "Gold",
-        "hex": "#8B6F4B",
-        "approximate": true
+        "hex": "#A89968"
       }
     ],
     "sources": [
@@ -4522,12 +4514,12 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/denverpioneers.com/documents/2025/10/4/2025-26_Hockey_Media_Guide_HQP.pdf?timestamp=20251004040254#page=3"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-denver-colors/"
-      },
-      {
         "label": "West Coast Conference membership",
         "url": "https://denverpioneers.com/news/2026/7/1/athletics-denver-completes-transition-becomes-competing-member-of-west-coast-conference"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/denverpioneers.com/documents/2025/5/31/2025-26_Denver_Logo_Sheet.pdf#page=2"
       }
     ]
   },
@@ -4543,8 +4535,7 @@
     "colors": [
       {
         "name": "Purple",
-        "hex": "#1E1656",
-        "approximate": true
+        "hex": "#1E1656"
       },
       {
         "name": "White",
@@ -4561,8 +4552,8 @@
         "url": "https://www.up.edu/marketing/files/brand-boook-2024-05-09.pdf#page=20"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-portland-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://www.up.edu/marketing/files/brand-boook-2024-05-09.pdf#page=19"
       }
     ]
   },
@@ -4624,13 +4615,11 @@
     "colors": [
       {
         "name": "Green (PMS 3435)",
-        "hex": "#00543C",
-        "approximate": true
+        "hex": "#00543C"
       },
       {
         "name": "Gold (PMS 123)",
-        "hex": "#FDBB30",
-        "approximate": true
+        "hex": "#FDBB30"
       }
     ],
     "sources": [
@@ -4639,12 +4628,12 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/usfca.sidearmsports.com/documents/2023/2/23/MBB_Game_Notes_Feb.23.pdf#page=4"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-san-francisco-colors/"
-      },
-      {
         "label": "Athletics quick facts and official color names",
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/usfca.sidearmsports.com/documents/2016/3/1/16_POST_SEASON_GUIDE.pdf?timestamp=20160312073913#page=2"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://myusf.usfca.edu/sites/default/files/documents/OMC/graphic-standards-manual.pdf"
       }
     ]
   },
@@ -5029,8 +5018,7 @@
     "colors": [
       {
         "name": "Cranberry",
-        "hex": "#981E32",
-        "approximate": true
+        "hex": "#981E32"
       },
       {
         "name": "White",
@@ -5038,8 +5026,7 @@
       },
       {
         "name": "Gray",
-        "hex": "#6C6F70",
-        "approximate": true
+        "hex": "#6C6F70"
       }
     ],
     "sources": [
@@ -5052,8 +5039,8 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/rider.sidearmsports.com/documents/2025/11/14/2526MBBGameNotes-Game3-Eastern.pdf#page=2"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/rider-university-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://doczz.net/doc/5478033/rider-university-graphic-standards"
       }
     ]
   },
@@ -5114,13 +5101,16 @@
     "intro": "Saint Peter's University traces its roots to 1872 in Jersey City. The Peacocks compete in the Metro Conference.",
     "colors": [
       {
-        "name": "Blue",
-        "hex": "#0072CE",
-        "approximate": true
+        "name": "SP Blue",
+        "hex": "#003C71"
       },
       {
         "name": "White",
         "hex": "#FFFFFF"
+      },
+      {
+        "name": "SP Light Blue",
+        "hex": "#0072CE"
       }
     ],
     "sources": [
@@ -5133,8 +5123,8 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/saintpete.sidearmsports.com/documents/2020/12/30/Saint_Peter_s_Athletics_Visual_Identity_Guidelines_122020.pdf#page=37"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/saint-peters-university-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/saintpete.sidearmsports.com/documents/2020/12/30/Saint_Peter_s_Athletics_Visual_Identity_Guidelines_122020.pdf"
       }
     ]
   },
@@ -5150,13 +5140,11 @@
     "colors": [
       {
         "name": "Green",
-        "hex": "#006747",
-        "approximate": true
+        "hex": "#006B54"
       },
       {
         "name": "Gold",
-        "hex": "#FFC20F",
-        "approximate": true
+        "hex": "#FCC917"
       }
     ],
     "sources": [
@@ -5169,8 +5157,8 @@
         "url": "https://www.siena.edu/offices/presidents-office/exploring-the-transition-to-university-status/"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/siena-college-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://www.siena.edu/files/resources/medium-colors1.png"
       }
     ]
   },
@@ -5402,13 +5390,11 @@
     "colors": [
       {
         "name": "Garnet",
-        "hex": "#841A2B",
-        "approximate": true
+        "hex": "#740000"
       },
       {
         "name": "Blue",
-        "hex": "#1E4692",
-        "approximate": true
+        "hex": "#002F70"
       }
     ],
     "sources": [
@@ -5421,8 +5407,8 @@
         "url": "https://www.scsu.edu/sc_state_about/fast-facts.php"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/south-carolina-state-university-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://scsu.edu/strategic_communications-marketing/SCSU%20Branding-revised.pdf"
       }
     ]
   },
@@ -5438,13 +5424,11 @@
     "colors": [
       {
         "name": "Maroon",
-        "hex": "#822433",
-        "approximate": true
+        "hex": "#651D32"
       },
       {
         "name": "Gray",
-        "hex": "#8B8D8E",
-        "approximate": true
+        "hex": "#888B8D"
       }
     ],
     "sources": [
@@ -5461,8 +5445,8 @@
         "url": "https://bceagles.com/documents/download/2026/11/9/2025_Men_s_Basketball_11.9.26.pdf#page=8"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-maryland-eastern-shore-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://www.umes.edu/about/wp-content/uploads/sites/24/2025/06/9537-UMES-Brandguidelines.pdf"
       }
     ]
   },
@@ -5738,8 +5722,7 @@
     "colors": [
       {
         "name": "Maroon",
-        "hex": "#720000",
-        "approximate": true
+        "hex": "#6C0633"
       },
       {
         "name": "White",
@@ -5752,12 +5735,12 @@
         "url": "https://siusalukis.com/documents/download/2026/9/30/NotesYSUSIU.pdf#page=8"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/southern-illinois-university-colors/"
-      },
-      {
         "label": "2026 football conference membership",
         "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://ucomm.siu.edu/brand/visuals/colors.php"
       }
     ],
     "footballConference": {
@@ -5815,13 +5798,11 @@
     "colors": [
       {
         "name": "Navy Pier Blue",
-        "hex": "#091F40",
-        "approximate": true
+        "hex": "#001E62"
       },
       {
         "name": "Fire Engine Red",
-        "hex": "#AC1E2D",
-        "approximate": true
+        "hex": "#D50032"
       }
     ],
     "sources": [
@@ -5838,8 +5819,8 @@
         "url": "https://www.encyclopedia.chicagohistory.org/pages/1290.html"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-illinois-chicago-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/uicflames.com/documents/2020/11/10/UIC_Brand_Guide_2023_Updated_3.30.23.pdf"
       }
     ]
   },
@@ -5893,13 +5874,11 @@
     "colors": [
       {
         "name": "Brown",
-        "hex": "#381E0E",
-        "approximate": true
+        "hex": "#5C3000"
       },
       {
         "name": "Gold",
-        "hex": "#FFCC00",
-        "approximate": true
+        "hex": "#FFE300"
       }
     ],
     "sources": [
@@ -5916,12 +5895,12 @@
         "url": "https://www.valpo.edu/stories/valparaiso-university-unveils-new-nickname/"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/valparaiso-university-colors/"
-      },
-      {
         "label": "2026 football conference membership",
         "url": "https://pioneer-football.org/standings.aspx?path=football"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2024/9/16/Style_Guide_Full_Version_Updated_9_16_2024_.pdf#page=41"
       }
     ],
     "footballConference": {
@@ -6369,8 +6348,7 @@
     "colors": [
       {
         "name": "Red",
-        "hex": "#CC0000",
-        "approximate": true
+        "hex": "#E5182D"
       },
       {
         "name": "Black",
@@ -6391,8 +6369,8 @@
         "url": "https://s3.amazonaws.com/sidearm.sites/ovcsports.com/documents/2025/6/26/OVC_Style_Guide.pdf#page=1"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/southern-illinois-university-edwardsville-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/siuecougars.com/documents/2025/7/29/SIUE_Athletics_Style_Guide.pdf"
       }
     ]
   },
@@ -6530,13 +6508,11 @@
     "colors": [
       {
         "name": "Purple",
-        "hex": "#663399",
-        "approximate": true
+        "hex": "#663399"
       },
       {
         "name": "Gold",
-        "hex": "#FFCC00",
-        "approximate": true
+        "hex": "#FFCC00"
       }
     ],
     "sources": [
@@ -6549,12 +6525,12 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goleathernecks.com/documents/2026/9/5/FB_GameNotes_2026_copy.pdf#page=2"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/western-illinois-university-colors/"
-      },
-      {
         "label": "2026 football conference membership",
         "url": "https://ovcsports.com/standings.aspx?path=football&year=2026"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://www.wiu.edu/brand_guidelines/visual_identity.php"
       }
     ],
     "footballConference": {
@@ -6684,13 +6660,11 @@
     "colors": [
       {
         "name": "Navy (PMS 289)",
-        "hex": "#002649",
-        "approximate": true
+        "hex": "#0C2340"
       },
       {
         "name": "Red (PMS 200)",
-        "hex": "#C4161D",
-        "approximate": true
+        "hex": "#BD1F2D"
       }
     ],
     "sources": [
@@ -6703,8 +6677,8 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/samford.sidearmsports.com/documents/2026/9/18/2026_football_fact_book--full.pdf?timestamp=20260918082138#page=2"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/samford-university-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://www.samford.edu/departments/files/Marketing/Samford-Brand-Standards.pdf"
       }
     ]
   },
@@ -6796,13 +6770,11 @@
     "colors": [
       {
         "name": "Navy",
-        "hex": "#0F2044",
-        "approximate": true
+        "hex": "#0F2044"
       },
       {
         "name": "Gold",
-        "hex": "#FFB71B",
-        "approximate": true
+        "hex": "#FFB71B"
       }
     ],
     "sources": [
@@ -6819,8 +6791,8 @@
         "url": "https://static.uncgspartans.com/custompages/spirit/2019_20_cheer_packet.pdf#page=10"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/unc-greensboro-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://uc.uncg.edu/brand-guide/university-colors/"
       }
     ]
   },
@@ -6836,13 +6808,11 @@
     "colors": [
       {
         "name": "Navy (PMS 295)",
-        "hex": "#00386B",
-        "approximate": true
+        "hex": "#112E51"
       },
       {
         "name": "Old Gold (PMS 124)",
-        "hex": "#E0AA0F",
-        "approximate": true
+        "hex": "#FDB736"
       },
       {
         "name": "Silver (PMS 429)",
@@ -6859,12 +6829,12 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utc.sidearmsports.com/documents/2026/1/7/2026_Quick_Facts.pdf#page=1"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-tennessee-at-chattanooga-colors/"
-      },
-      {
         "label": "Color specification",
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utc.sidearmsports.com/documents/2023/5/24/UTC-Athletics-Brand-2022.pdf#page=4"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://www.utc.edu/sites/default/files/2022-01/UTC-Color-Reference.pdf"
       }
     ]
   },
@@ -6880,13 +6850,11 @@
     "colors": [
       {
         "name": "Red",
-        "hex": "#AE122A",
-        "approximate": true
+        "hex": "#AE122A"
       },
       {
         "name": "Yellow",
-        "hex": "#FFD619",
-        "approximate": true
+        "hex": "#FFD619"
       },
       {
         "name": "White",
@@ -6903,8 +6871,8 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/vmikeydets.com/documents/2026/7/18/2026_VMI_Football_Quick_Facts.pdf#page=1"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/virginia-military-institute-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://www.vmi.edu/wp-content/uploads/2026/06/VMI-Brand-Guide.pdf"
       }
     ]
   },
@@ -6958,8 +6926,7 @@
     "colors": [
       {
         "name": "Old Gold (PMS 873)",
-        "hex": "#886E4C",
-        "approximate": true
+        "hex": "#886E4C"
       },
       {
         "name": "Black",
@@ -6976,8 +6943,8 @@
         "url": "https://woffordterriers.com/sports/2007/11/2/GEN_1102071505.aspx"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/wofford-college-colors/"
+        "label": "Published digital color specifications",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/athletics.wofford.edu/documents/2015/8/4/SoCon_Branding_Guideline_2015_16.pdf#page=115"
       }
     ]
   },
@@ -7325,13 +7292,11 @@
     "colors": [
       {
         "name": "Royal Blue",
-        "hex": "#0067C5",
-        "approximate": true
+        "hex": "#0067C5"
       },
       {
         "name": "Green",
-        "hex": "#007F3E",
-        "approximate": true
+        "hex": "#007F3E"
       },
       {
         "name": "White",
@@ -7348,12 +7313,12 @@
         "url": "https://www.tamucc.edu/marketing-and-communications/assets/documents/2025-26_undergraduate_viewbook#page=3"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/texas-am-corpus-christi-colors/"
-      },
-      {
         "label": "School, athletics, or conference reference",
         "url": "https://www3.tamucc.edu/about-us/"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://www.tamucc.edu/marketing-and-communications/style-guide/color-palette.php"
       }
     ]
   },
@@ -7788,8 +7753,7 @@
     "colors": [
       {
         "name": "Maroon",
-        "hex": "#6F263D",
-        "approximate": true
+        "hex": "#75263B"
       },
       {
         "name": "Gray",
@@ -7809,6 +7773,10 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/texas-southern-university-colors/"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://tsu.edu/about/administration/marketing-and-communications/documents/tsu-brand-standard-guidelines_0322.pdf"
       }
     ]
   },
@@ -7893,13 +7861,11 @@
     "colors": [
       {
         "name": "Yellow (PMS 109)",
-        "hex": "#FFD100",
-        "approximate": true
+        "hex": "#FFD100"
       },
       {
         "name": "Blue (PMS 286)",
-        "hex": "#0032A0",
-        "approximate": true
+        "hex": "#0033A0"
       }
     ],
     "sources": [
@@ -7912,12 +7878,12 @@
         "url": "https://gojacks.com/documents/download/2017/7/17/Logos.pdf#page=3"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/south-dakota-state-university-colors/"
-      },
-      {
         "label": "2026 football conference standings",
         "url": "https://valley-football.org/standings.aspx?path=football&year=2026"
+      },
+      {
+        "label": "Published digital color specifications",
+        "url": "https://www.sdstate.edu/university-marketing-communications/sdstate-graphic-identity-standards/university-colors"
       }
     ],
     "footballConference": {
