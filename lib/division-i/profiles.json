@@ -6107,8 +6107,7 @@
     "colors": [
       {
         "name": "Purple",
-        "hex": "#2F2975",
-        "approximate": true
+        "hex": "#342A7B"
       },
       {
         "name": "White",
@@ -6125,8 +6124,8 @@
         "url": "https://stonehillskyhawks.com/sports/2025/5/1/stonehill-athletics-brand-guidelines.aspx"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/stonehill-college-colors/"
+        "label": "Stonehill Athletics published digital color chart",
+        "url": "https://stonehillskyhawks.com/images/2025/4/30/AthleticsBrandColorsLONG.png"
       }
     ]
   },
