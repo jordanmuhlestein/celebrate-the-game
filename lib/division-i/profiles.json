@@ -336,8 +336,7 @@
       },
       {
         "name": "Blue accent",
-        "hex": "#021D49",
-        "approximate": true
+        "hex": "#1C1475"
       }
     ],
     "sources": [
@@ -362,8 +361,8 @@
         "url": "https://www.njit.edu/communications/sites/njit.edu.communications/files/2019%20NJIT%20Branding%20Guidelines_r1.pdf#page=58"
       },
       {
-        "label": "Third-party reference for the approximate blue swatch",
-        "url": "https://www.brandcolorcode.com/njit-highlanders"
+        "label": "NJIT branding guidelines, accent blue digital value",
+        "url": "https://www.njit.edu/communications/sites/njit.edu.communications/files/2019%20NJIT%20Branding%20Guidelines_r1.pdf#page=41"
       }
     ]
   },
@@ -3251,8 +3250,7 @@
     "colors": [
       {
         "name": "Navy Blue",
-        "hex": "#041E42",
-        "approximate": true
+        "hex": "#041E42"
       },
       {
         "name": "White",
@@ -3269,8 +3267,8 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/longwoodlancers.com/documents/2025/4/30/LAX_Record_Book_25.pdf#page=2"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/longwood-university-colors/"
+        "label": "Longwood visual brand guide, PMS 282 digital value",
+        "url": "https://www.longwood.edu/media/printing-services/solomon/VisualBrandGuide.pdf#page=7"
       }
     ]
   },
@@ -4030,8 +4028,7 @@
       },
       {
         "name": "Gold",
-        "hex": "#FFC72C",
-        "approximate": true
+        "hex": "#FFC72C"
       },
       {
         "name": "White",
@@ -4052,8 +4049,8 @@
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nkunorse.com/documents/2026/6/16/MBB_Record_Book_6_16_26.pdf#page=2"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/northern-kentucky-university-colors/"
+        "label": "NKU current brand palette, PMS 123 digital gold",
+        "url": "https://www.nku.edu/marcomm/creative-services/brand/index.html"
       }
     ]
   },
@@ -4813,8 +4810,7 @@
     "colors": [
       {
         "name": "Green",
-        "hex": "#00703C",
-        "approximate": true
+        "hex": "#00703C"
       },
       {
         "name": "White",
@@ -4833,10 +4829,6 @@
       {
         "label": "Branding reference",
         "url": "https://content.manhattan.edu/marcom/athletic_colors_0.pdf#page=1"
-      },
-      {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/manhattan-college-colors/"
       }
     ]
   },
@@ -4852,8 +4844,7 @@
     "colors": [
       {
         "name": "Red",
-        "hex": "#C8102E",
-        "approximate": true
+        "hex": "#E31837"
       },
       {
         "name": "White",
@@ -4874,12 +4865,12 @@
         "url": "https://www.marist.edu/documents/d/guest/mu_style-guide_2-12-1#page=21"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/marist-college-colors/"
-      },
-      {
         "label": "2026 football conference membership",
         "url": "https://pioneer-football.org/standings.aspx?path=football"
+      },
+      {
+        "label": "Marist athletics style guide, web RGB values",
+        "url": "https://goredfoxes.com/documents/2025/5/14/MaristAthletics-Branding-082019_23144_.pdf#page=14"
       }
     ],
     "footballConference": {
@@ -5322,13 +5313,11 @@
     "colors": [
       {
         "name": "Blue (PMS 288)",
-        "hex": "#002D74",
-        "approximate": true
+        "hex": "#1B4383"
       },
       {
         "name": "Orange (PMS 1655)",
-        "hex": "#FF4E00",
-        "approximate": true
+        "hex": "#F47937"
       }
     ],
     "sources": [
@@ -5343,10 +5332,6 @@
       {
         "label": "Branding reference",
         "url": "https://www1.morgan.edu/toolkit/official-colors/"
-      },
-      {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/morgan-state-university-colors/"
       }
     ]
   },
@@ -5392,13 +5377,11 @@
     "colors": [
       {
         "name": "Maroon",
-        "hex": "#862633",
-        "approximate": true
+        "hex": "#862633"
       },
       {
         "name": "Gray",
-        "hex": "#898D8D",
-        "approximate": true
+        "hex": "#A2AAAD"
       }
     ],
     "sources": [
@@ -5411,8 +5394,8 @@
         "url": "https://www.nccu.edu/nccu-quick-facts"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/north-carolina-central-university-colors/"
+        "label": "NCCU branding and identity guidelines, color palette",
+        "url": "https://myeol.nccu.edu/sites/default/files/2025-04/Branding_and_Identity_Guidelines.pdf#page=18"
       }
     ]
   },
