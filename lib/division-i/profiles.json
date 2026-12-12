@@ -2680,13 +2680,11 @@
     "colors": [
       {
         "name": "Navy Blue",
-        "hex": "#243167",
-        "approximate": true
+        "hex": "#00205B"
       },
       {
         "name": "Vegas Gold",
-        "hex": "#857040",
-        "approximate": true
+        "hex": "#A89968"
       }
     ],
     "sources": [
@@ -2699,8 +2697,8 @@
         "url": "https://queensathletics.com/documents/download/2026/11/20/Queens_Notes_at_LSU.pdf#page=4"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/queens-university-of-charlotte-colors/"
+        "label": "Queens Royals athletics site brand guide",
+        "url": "https://queensathletics.com/documents/download/2023/8/28/AthleticsSiteBrandGuide__1_.pdf"
       }
     ]
   },
@@ -3288,18 +3286,13 @@
       },
       {
         "name": "Garnet (PMS 201)",
-        "hex": "#9D2235",
-        "approximate": true
+        "hex": "#9D2235"
       }
     ],
     "sources": [
       {
         "label": "School or athletics quick facts",
         "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobluehose.com/documents/2025/1/24/PC_game_notes_for_Radford_home_game.pdf#page=2"
-      },
-      {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/presbyterian-college-colors/"
       },
       {
         "label": "2026 football conference standings",
@@ -4104,8 +4097,7 @@
     "colors": [
       {
         "name": "Gold",
-        "hex": "#C28E0E",
-        "approximate": true
+        "hex": "#CFB991"
       },
       {
         "name": "Black",
@@ -4126,8 +4118,8 @@
         "url": "https://www.pfw.edu/about-pfw/numbers"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/purdue-university-fort-wayne-colors/"
+        "label": "Purdue Fort Wayne Athletics brand standards",
+        "url": "https://gomastodons.com/sports/2025/6/6/brand"
       }
     ]
   },
