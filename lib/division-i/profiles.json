@@ -1332,13 +1332,11 @@
     "colors": [
       {
         "name": "Red (PMS 200)",
-        "hex": "#BA0C2F",
-        "approximate": true
+        "hex": "#BA0C2F"
       },
       {
         "name": "Blue (PMS 282)",
-        "hex": "#041E42",
-        "approximate": true
+        "hex": "#041E42"
       }
     ],
     "sources": [
@@ -1357,6 +1355,10 @@
       {
         "label": "Third-party reference for approximate digital swatches",
         "url": "https://teamcolorcodes.com/duquesne-dukes-color-codes/"
+      },
+      {
+        "label": "Duquesne Athletics visual identity guide, color specifications",
+        "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/documents/2019/10/18/DUQ_Guidelines_20190807.pdf#page=26"
       }
     ],
     "footballConference": {
@@ -3480,9 +3482,8 @@
     "intro": "College of Charleston traces its roots to 1770 in Charleston. The Cougars compete in the Coastal Athletic Association.",
     "colors": [
       {
-        "name": "Maroon",
-        "hex": "#76232F",
-        "approximate": true
+        "name": "Maroon (PMS 188)",
+        "hex": "#660000"
       },
       {
         "name": "White",
@@ -3501,6 +3502,10 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/college-of-charleston-colors/"
+      },
+      {
+        "label": "College of Charleston digital color palette",
+        "url": "https://charleston.edu/marketing-communications/university-marketing/brand-guidelines/colors.php"
       }
     ]
   },
@@ -3516,13 +3521,11 @@
     "colors": [
       {
         "name": "Navy Blue",
-        "hex": "#07294D",
-        "approximate": true
+        "hex": "#07294D"
       },
       {
         "name": "Gold",
-        "hex": "#FFC600",
-        "approximate": true
+        "hex": "#FFC600"
       }
     ],
     "sources": [
@@ -3537,6 +3540,10 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/drexel-university-colors/"
+      },
+      {
+        "label": "Drexel digital identity colors",
+        "url": "https://drexel.edu/identity/drexel/color"
       }
     ]
   },
@@ -4718,9 +4725,8 @@
     "intro": "Fairfield University traces its roots to 1942 in Fairfield. The Stags compete in the Metro Conference.",
     "colors": [
       {
-        "name": "Cardinal Red",
-        "hex": "#E0143E",
-        "approximate": true
+        "name": "Cardinal Red (PMS 186)",
+        "hex": "#C8102E"
       }
     ],
     "sources": [
@@ -4735,6 +4741,14 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/fairfield-university-colors/"
+      },
+      {
+        "label": "Fairfield University brand standards, web palette (pages 24–25)",
+        "url": "https://www.fairfield.edu/brand/"
+      },
+      {
+        "label": "Fairfield Stags athletics palette, PMS 186 C",
+        "url": "https://s3.amazonaws.com/sidearm.sites/northeastconference.org/documents/2025/4/14/2425_NEC_BrandGuidelines_RGB_v3.pdf#page=42"
       }
     ],
     "motto": "Per Fidem Ad Plenam Veritatem (Through Faith to Full Truth)"
@@ -5559,9 +5573,8 @@
     "intro": "Drake University traces its roots to 1881 in Des Moines. The Bulldogs compete in the Missouri Valley Conference and play football in the Pioneer Football League.",
     "colors": [
       {
-        "name": "Blue",
-        "hex": "#003B73",
-        "approximate": true
+        "name": "Drake Blue",
+        "hex": "#0E3F75"
       },
       {
         "name": "White",
@@ -5588,6 +5601,10 @@
       {
         "label": "2026 football conference membership",
         "url": "https://pioneer-football.org/standings.aspx?path=football"
+      },
+      {
+        "label": "Missouri Valley Conference Drake athletics branding, published HEX",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2026/9/15/Style_Guide_Full_Version_Updated_9_15_26_.pdf#page=21"
       }
     ],
     "footballConference": {
