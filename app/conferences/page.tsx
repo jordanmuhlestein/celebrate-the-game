@@ -1,3 +1,4 @@
+import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
 import { getExpansionConferences } from "@/lib/division-i/catalog";
 import Link from "next/link";
 import { getSupabase } from "@/lib/supabase";
@@ -16,7 +17,7 @@ export default async function ConferencesPage() {
 
   const { data: schools } = await supabase
     .from("schools")
-    .select("ConferenceID");
+    .select("ConferenceID, SchoolSlug");
 
   if (error) {
     return <main className={pageStyles.error} role="alert">Unable to load the conferences directory. Please try again soon.</main>;
@@ -29,12 +30,13 @@ export default async function ConferencesPage() {
     return counts;
   }, {});
 
-  const totalSchools = Object.values(schoolCounts).reduce((sum, count) => sum + count, 0);
+  const schoolSlugs = new Set((schools ?? []).map((school) => school.SchoolSlug));
+  const gonzaga = getAdditionalBasketballSchool("gonzaga");
+  if (gonzaga) schoolSlugs.add(gonzaga.SchoolSlug);
   const conferenceList = [...(conferences ?? [])];
   let nextId = -100000;
-  let expansionCount = 0;
   for (const [ConferenceSlug, group] of getExpansionConferences()) {
-    expansionCount += group.schools.length;
+    for (const school of group.schools) schoolSlugs.add(school.slug);
     const existing = conferenceList.find((conference) => conference.ConferenceSlug === ConferenceSlug);
     if (existing) {
       schoolCounts[existing.ConferenceID] = (schoolCounts[existing.ConferenceID] ?? 0) + group.schools.length;
@@ -58,7 +60,7 @@ export default async function ConferencesPage() {
           description="The leagues bring schools together. Explore their histories and the campuses, communities, and traditions that make each one distinct."
           primaryCount={conferenceList.length}
           primaryLabel="Leagues and categories"
-          secondaryCount={totalSchools + expansionCount}
+          secondaryCount={schoolSlugs.size}
           secondaryLabel="Schools in our guide"
           alternateHref="/schools"
           alternateLabel="Browse every school"
