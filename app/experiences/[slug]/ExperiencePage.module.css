@@ -62,3 +62,14 @@
 
 .surpriseButton { border: 1px solid currentColor; border-radius: 7px; padding: .45rem .75rem; color: #234448; font-weight: 750; cursor: pointer; }
 .surpriseButton:hover { background: #fffdf8; }
+
+/* Continue from an Experience into a published rivalry without losing the school context. */
+.breadcrumb{flex-wrap:wrap;overflow-wrap:anywhere}
+.rivalryNext{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.25rem 2rem;margin:2.5rem 0;padding:clamp(1.25rem,3vw,2rem);border:1px solid #d7d0c0;border-radius:12px;background:#fffdf8}
+.rivalryNext>div{flex:1 1 300px;max-width:680px}
+.rivalryNext h2{font:700 clamp(1.5rem,3vw,2.1rem)/1.2 Georgia,serif;margin:.55rem 0 .75rem;color:#234448}
+.rivalryNext p:not(.sectionEyebrow){line-height:1.6;color:#405956}
+.rivalryNext>a{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;max-width:100%;min-height:44px;padding:.7rem 1rem;border:1px solid #234448;border-radius:8px;color:#fff;background:#234448;text-decoration:none;font-weight:750;overflow-wrap:anywhere}
+.rivalryNext>a:hover{background:#345b5c}
+.rivalryNext>a:focus-visible{outline:3px solid #b4883e;outline-offset:4px}
+@media(max-width:450px){.rivalryNext>a{width:100%}}

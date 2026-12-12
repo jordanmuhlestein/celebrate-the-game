@@ -1,4 +1,5 @@
 import { footballPilots } from "@/lib/basketball/football";
+import ExperienceRivalryNext from "./ExperienceRivalryNext";
 import PilotStory from "@/components/basketball/PilotStory";
 import { basketballLabels, basketballSchools, hasBasketballCoverage, pilotExperiences, basketballSources } from "@/lib/basketball/pilot";
 import { readSport } from "@/lib/basketball/sports";
@@ -35,7 +36,7 @@ export default async function ExperiencePage({
   const basketball = pilotExperiences.find((entry) => entry.id === slug && hasBasketballCoverage(entry.school));
   if (basketball) {
     const school = basketballSchools[basketball.school];
-    return <PilotStory {...basketball} label={basketballLabels(basketball.sports)} school={{
+    return <PilotStory {...basketball} experience label={basketballLabels(basketball.sports)} school={{
       ...school, href: `/schools/${basketball.school}#${slug}`,
     }}>
       <section className={styles.jumpLinks} aria-label="Plan or save this experience">
@@ -48,13 +49,14 @@ export default async function ExperiencePage({
         <p>{"visit" in basketball && typeof basketball.visit === "string" ? basketball.visit : "Check the venue’s current hours or event schedule before leaving. For a game, arrive with enough time to find your seat before tipoff."}</p>
         <p><a href={basketballSources(basketball.refs)[0].href}>Official visitor information →</a></p>
       </section>
+      <ExperienceRivalryNext schoolSlug={basketball.school} />
     </PilotStory>;
   }
   const football = Object.entries(footballPilots).find(([school, pilot]) =>
     hasBasketballCoverage(school) && pilot.experience.id === slug);
   if (football) {
     const [schoolSlug, { experience }] = football;
-    return <PilotStory {...experience} label="Football"
+    return <PilotStory {...experience} experience label="Football"
       school={{ ...basketballSchools[schoolSlug], href: `/schools/${schoolSlug}#football` }}
       sources={[{ label: "Official game-day information", href: experience.official }]}>
       <BucketListButton item={{ href: `/experiences/${slug}`, title: experience.title, category: "Experiences" }} />
@@ -64,6 +66,7 @@ export default async function ExperiencePage({
         <p>{experience.venue}. Check the athletics game-day schedule for hours and access before heading out.</p>
         <a className="underline" href={experience.official}>Official visitor information →</a>
       </section>
+      <ExperienceRivalryNext schoolSlug={schoolSlug} />
     </PilotStory>;
   }
   const supabase = getSupabase();
@@ -119,11 +122,20 @@ export default async function ExperiencePage({
   const storyParagraphs = !pilot && storyText ? storyText.split(/\n\s*\n/).map((paragraph: string) => paragraph.trim()).filter(Boolean) : null;
   return (
     <main className={styles.page}>
-      <div className={styles.breadcrumb}>
-        <Link href={`/schools/${school?.SchoolSlug}`} className={styles.schoolCrumb}><SchoolIdentityMark schoolSlug={school?.SchoolSlug ?? ""} schoolName={school?.SchoolName ?? ""} primary={theme.backgroundColor} secondary={school?.SecondaryColor} context="experience" variant="banner" fallback="none" />← {school?.SchoolName || "School"}</Link>
+      <nav className={styles.breadcrumb} aria-label="Breadcrumb">
+        {school?.SchoolSlug && (
+          <>
+            <Link href={`/schools/${school.SchoolSlug}`} className={styles.schoolCrumb}>
+              <SchoolIdentityMark schoolSlug={school.SchoolSlug} schoolName={school.SchoolName ?? ""} primary={theme.backgroundColor} secondary={school.SecondaryColor} context="experience" variant="banner" fallback="none" />
+              ← {school.SchoolName || "School"}
+            </Link>
+            <span aria-hidden="true">/</span>
+          </>
+        )}
+        <Link href="/experiences">On Campus</Link>
         <span aria-hidden="true">/</span>
-        <span>Experiences</span>
-      </div>
+        <span aria-current="page">{experience.experience_name}</span>
+      </nav>
 
       <header className={`${styles.hero} ${portraitHero ? styles.heroPortrait : ""} ${hero ? "" : styles.heroNoPhoto}`} style={{ backgroundColor: hero ? theme.backgroundColor : "#234448" }}>
         {hero && (
@@ -244,6 +256,8 @@ export default async function ExperiencePage({
             {officialUrl && <a href={officialUrl} target="_blank" rel="noopener noreferrer">{officialLabel} ↗</a>}
           </div>
         </section>
+
+        <ExperienceRivalryNext schoolSlug={school?.SchoolSlug} />
 
         {relatedExperiences && relatedExperiences.length > 0 && (
           <section className={styles.more}>

@@ -3,7 +3,7 @@ import { readableTextOn } from "@/lib/schoolCardTheme";
 import { basketballSources } from "@/lib/basketball/pilot";
 import styles from "@/app/experiences/[slug]/ExperiencePage.module.css";
 
-export default function PilotStory({ school, label, title, deck, body, refs, sources = basketballSources(refs ?? []), children }: {
+export default function PilotStory({ school, label, title, deck, body, refs, sources = basketballSources(refs ?? []), experience = false, children }: {
   school: { href: string; name: string; color: string };
   label: string;
   title: string;
@@ -11,11 +11,22 @@ export default function PilotStory({ school, label, title, deck, body, refs, sou
   body: readonly string[];
   refs?: readonly string[];
   sources?: { label: string; href: string }[];
+  experience?: boolean;
   children?: React.ReactNode;
 }) {
   const ink = readableTextOn(school.color);
   return <main className={styles.page}>
-    <p className={styles.breadcrumb}><Link href={school.href}>← {school.name}</Link></p>
+    {experience ? (
+      <nav className={styles.breadcrumb} aria-label="Breadcrumb">
+        <Link href={school.href}>← {school.name}</Link>
+        <span aria-hidden="true">/</span>
+        <Link href="/experiences">On Campus</Link>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{title}</span>
+      </nav>
+    ) : (
+      <p className={styles.breadcrumb}><Link href={school.href}>← {school.name}</Link></p>
+    )}
     <header className={`${styles.hero} ${styles.heroNoPhoto}`} style={{ background: school.color }}>
       <div className={styles.heroText} style={{ color: ink, textShadow: "none" }}>
         <p className={styles.heroEyebrow} style={{ color: ink }}>{label}</p>
