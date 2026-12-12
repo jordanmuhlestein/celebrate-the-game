@@ -1,0 +1,189 @@
+{
+  "sources": {
+    "mac-opening-1": [
+      "Akron Athletics, men’s media guide and first game at Rhodes Arena",
+      "https://gozips.com/documents/download/2017/5/16/2011-12_Akron_Men-s_Basketball_Media_Guide.pdf#page=4"
+    ],
+    "mac-opening-2": [
+      "Akron Athletics, the second Education Day in 2014",
+      "https://gozips.com/news/2014/11/25/11_25_2014_9465"
+    ],
+    "mac-opening-3": [
+      "Akron Athletics, the 2019 Education Day game",
+      "https://gozips.com/news/2019/12/4/womens-basketball-akron-falls-to-duquesne-88-63-on-education-day"
+    ],
+    "mac-opening-4": [
+      "Kent State Athletics, MAC Center history and dedication",
+      "https://kentstatesports.com/sports/2013/7/18/mac%20center"
+    ],
+    "mac-opening-5": [
+      "Kent State Athletics, Lindsay Shearer’s Hall of Fame biography",
+      "https://kentstatesports.com/honors/hall-of-fame/lindsay-shearer/270"
+    ],
+    "mac-opening-6": [
+      "Kent State Athletics, MAC Center fan guide",
+      "https://kentstatesports.com/sports/2022/8/13/mac-center-fan-guide"
+    ],
+    "mac-opening-7": [
+      "Kent State Athletics, 2026 Flashes Tip-Off and Fan Fest",
+      "https://kentstatesports.com/news/2026/10/7/mens-basketball-kent-state-basketball-to-host-flashes-tip-off-event-october-20-at-the-mac-center"
+    ]
+  },
+  "articles": {
+    "akron-men": {
+      "school": "akron",
+      "title": "The first crowd at Rhodes Arena",
+      "body": [
+        "Eastern Michigan came to Akron on Dec. 3, 1983, for the first game at James A. Rhodes Arena. The name of the visitor is an easy detail to pass along to a young Zips fan who knows the room only from a recent game. An opening night has a way of making an old question new. People who could already name the players had to work out where to meet friends, where their tickets would take them and when they would first see the floor.",
+        "Ask somebody who knows the arena what part of the walk they’d show a guest. A person who’s been coming for years may remember the turn where they first heard the people inside. Someone who came for the first time last month may want to tell you which part of the room they could see from their seat. Fans of the same team can have different directions for the same place, even when they end up watching the game from the same row.",
+        "An opening night also gives the visiting school a place in the story. If an Eastern Michigan fan comes with you, ask what they’d show a first-time guest at a game in Ypsilanti. Give them a chance to describe their own walk in before anybody gets to the score. A family may find that both schools have a fan whose first memory of the matchup has more to do with who took them to the game than who had the ball at the end.",
+        "When you go to see Akron, give the newest person in the group a minute to choose what they want to watch. Perhaps they want to see where the players go when the teams take a timeout. Ask what they picked up on the way out. Next time, let them point out where they first saw the court. The people who came in December 1983 started with one night to learn the same room."
+      ],
+      "refs": [
+        "mac-opening-1"
+      ],
+      "sports": [
+        "men"
+      ],
+      "deck": "Akron opened its basketball home against Eastern Michigan in 1983."
+    },
+    "akron-women": {
+      "school": "akron",
+      "title": "A school morning with the Zips",
+      "body": [
+        "James A. Rhodes Arena sounds different when the people arriving include whole elementary school classes. Akron counted students and teachers from 19 area schools at its second women’s basketball Education Day in November 2014. Five years later the school reported another crowd of more than a thousand fifth-graders for a morning game against Duquesne. Those visits gave Akron children a way to learn their way to a college basketball court with people they already knew.",
+        "Think of what it’s like to be one of those children. Your teacher can point out which section to go to. The friend beside you might be the first person to notice which end the Zips are warming up at. Before a whistle means much to you, another person in the row might have worked out why a player went over to talk with the coach. A class can hear the same noise and come home with several accounts of what was happening when the room got loud.",
+        "A family can take the same curiosity to an evening game. Let a child choose a player to watch while another person looks for a teammate away from the ball. See what happens when one of them is ready to receive a pass. At a break, give the child time to tell you what they caught. A person new to basketball can have a good account of part of a play without having to know who is keeping track of all the points.",
+        "After a game, ask a young visitor what they would show somebody who had never been to Rhodes Arena. They may know where the Zips sit or want to explain what they heard when a crowd of classmates saw the team do something together. The school-day games helped give local students a place to start. A kid returning with their family can be the person who already knows what the floor looks like from the stands."
+      ],
+      "refs": [
+        "mac-opening-2",
+        "mac-opening-3"
+      ],
+      "sports": [
+        "women"
+      ],
+      "deck": "Education Day gave a generation of local students a way to meet the Zips."
+    },
+    "kent-state-men": {
+      "school": "kent-state",
+      "title": "The gym that became the MAC Center",
+      "body": [
+        "Kent State’s basketball home opened in 1950 as a memorial to students and alumni who fought in World War II. People who have been coming for different parts of the building’s life may give you different names for the same place. It was Memorial Gymnasium before a 1992 renovation and name change. Today the Golden Flashes play in the Memorial Athletic and Convocation Center. A longtime fan might simply say the MAC Center and start explaining where to meet on the way in.",
+        "The history of the room matters to more people than the ones who have seen the men play. It also hosts women’s basketball and other Kent State sports. Ask somebody sitting near you whether they first went inside to watch the team you’re seeing today. They might have learned their way to the building for a different sport or for something else on campus. Give the newest visitor time to decide what they think of when they hear the building’s name.",
+        "Once you find a seat, try looking out at the floor with somebody who remembers what the gym looked like before its renovation. Ask how much they could see from their row. A child at a current game can tell them which part of the court they want to watch as the players get ready. Let them find one detail on their own, then see whether a longtime fan would have pointed them to the same spot.",
+        "On your way out, try using the full name of the building with someone who has already been. It can start a short conversation about a university that put a memorial and a place to gather in the same room. If you’re coming back for another team, give a first-time visitor a chance to lead the last part of the walk. They can show a friend one of the many ways people at Kent State have come to know the building."
+      ],
+      "refs": [
+        "mac-opening-4"
+      ],
+      "sports": [
+        "men"
+      ],
+      "deck": "A campus memorial grew into a home for generations of Golden Flashes fans."
+    },
+    "kent-state-women": {
+      "school": "kent-state",
+      "title": "The two places Lindsay Shearer did her work",
+      "body": [
+        "Lindsay Shearer gave Kent State fans another way to talk about the work of a basketball player. In 2006, she was recognized as the MAC Player of the Year and the CoSIDA Academic All-American of the Year. One honor could lead a fan into a story about the women’s team. The other makes room for the part of a student’s day most people in the stands don’t see. Kent State’s Hall of Fame tells both parts when it remembers the player from Minerva, Ohio.",
+        "Take a child’s question about that second part with you when you see the Golden Flashes. They might want to know when a college player gets to do schoolwork, or whether she has teammates who can help her catch up after a trip. A fan with a story about balancing two jobs or learning to make time for a class might have something to offer. It can be a useful thing to talk about while you are walking on a campus where both kinds of work take place.",
+        "When the women warm up, let the child pick out something a player had to learn before she could do it in front of a crowd. They could notice the way her feet are set when a pass arrives or how a teammate lets her know where to move. Ask them to explain it at a break. Give the person beside them a chance to add what they noticed, too. Getting to see part of the work up close makes it easier to wonder about the parts the players do away from the game.",
+        "Afterward, ask what the youngest fan would tell somebody who thinks a college basketball story starts when the ball goes up. They might describe an ordinary thing they noticed a teammate doing. Share Shearer’s name again if it comes up. A person who knows Kent State through a game can take home a story about how many things one student can learn to do well."
+      ],
+      "refs": [
+        "mac-opening-5"
+      ],
+      "sports": [
+        "women"
+      ],
+      "deck": "A Kent State player’s two honors tell a story about life on and off the floor."
+    }
+  },
+  "experiences": [
+    {
+      "school": "akron",
+      "title": "Find your seats at the JAR",
+      "body": [
+        "Look for James A. Rhodes Arena when you choose an Akron basketball game. A local fan may call it the JAR. Pick a home date for the Zips and check the current ticket, entrance and parking information before settling on a meeting point. If you’re bringing somebody new, tell them both names and give them a place to wait if they arrive before you. It takes everybody less time to find the court when they’re looking for the same building.",
+        "In December 1983, the men played Eastern Michigan in the first game in the arena. Share that piece of history on your way in and ask a longtime Akron fan what they’d want to remember about an opening night. They may know a person who went to games in the early years or remember learning to find the seats themselves. Then give a child the chance to tell you where they think they will get their first look at the floor. See what they notice on the way to their row.",
+        "When the players get ready, look for a spot on the court that everybody in your group can see. Give one person the job of following it when the game starts. They might see a player get a little more space just before a pass. Somebody beside them can watch the other end of the play. Compare notes at a break. Even somebody who’s never seen a game can have something to tell you about how the Zips got ready for their next chance.",
+        "Come back for the other Akron team if you can find a date. Choose the same meeting place and let the person who was new last time explain how they got to the seats. Someone else might want to use a different part of the building for their first look at the game. On your way out, ask which part of the trip they’d show a friend. A first game at the JAR gives them an answer they can use the next time somebody asks what basketball in Akron is like."
+      ],
+      "refs": [
+        "mac-opening-1"
+      ],
+      "id": "akron-rhodes-arena",
+      "venue": "James A. Rhodes Arena, Akron",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Learn the walk to the arena the Zips share.",
+      "visit": "Confirm the home date, parking, tickets and entrance guidance with Akron Athletics."
+    },
+    {
+      "school": "akron",
+      "title": "Bring a class to an Akron women’s game",
+      "body": [
+        "If you help plan trips for a local school, check Akron’s women’s schedule for an Education Day. At the 2014 event, elementary school students and teachers came from 19 schools. This gives you an idea of what a weekday game can do with the space at James A. Rhodes Arena. Check the current listing and confirm the school-group arrangements before making a trip. Give the children enough time to ask about what they want to watch once everyone has found a seat.",
+        "You can hand them a small question on the way. Let one group find the person who takes the first shot for Akron. Another can look for the teammate who did something to help set up the chance. A friend may be watching how the visitors got back to defend. Have two people tell you what they saw when there’s a break. They may have followed the exact same stretch of the game and come away with different details the whole class can put together.",
+        "Make time for the crowd, too. Ask a student when they first heard the people around them respond to the same thing. Maybe their classmates saw something someone at home wouldn’t have noticed on television. If the child wants to tell a family member about the trip afterward, let them start with that moment. The friend beside them may remember something entirely different and still know exactly why the first child wanted to talk about it.",
+        "If an Education Day doesn’t work for your group, take those questions to another Zips home game. Let somebody who’s never been choose a player to watch on the first few possessions. Have them explain what the court looked like from their seat or whether they could see a teammate trying to help on the other side of the floor. They may want to go back with a sibling and show them the answer. A first trip to the arena gives a child a chance to be the person who already knows the way on the second one."
+      ],
+      "refs": [
+        "mac-opening-2"
+      ],
+      "id": "akron-womens-education-day",
+      "venue": "James A. Rhodes Arena, Akron",
+      "sports": [
+        "women"
+      ],
+      "deck": "Plan an introduction to the Zips with an Akron-area school group.",
+      "visit": "Check Akron’s current Education Day schedule and school-group arrangements."
+    },
+    {
+      "school": "kent-state",
+      "title": "Walk to the MAC Center",
+      "body": [
+        "Make sure your group knows the full name of Kent State’s basketball home when you plan a game. The Memorial Athletic and Convocation Center sits on the Kent campus. Check the current fan guide for directions, entry, ticketing and parking. If somebody in your group has been to the building for gymnastics, volleyball or wrestling, ask where they would meet you. They may already know the walk even when this is the first time they’ve come to see the Golden Flashes play basketball.",
+        "Before you go through the doors, give a child time to see where they are on campus. Tell them that the building dates to 1950 and that it honors people connected to the university who fought in World War II. It was also known as Memorial Gymnasium. If you’re with an older fan, see whether they heard another name when somebody used to give them directions. Then ask the youngest person what part of the building they’re going to remember when your group comes back.",
+        "Pick a seat or section you can all get to together. Once you’ve settled in, see where you can watch the team get ready. One person may have a better view of the bench than the other. A child who has never been might want to know which team runs out first or where the players go when the teams call a timeout. Ask them what they worked out before you tell them something they weren’t looking for yet.",
+        "When it’s time to go, let a new visitor show somebody else how to find the spot where you agreed to meet. That group can use the same directions for a men’s or women’s game. Check each schedule and give the person who chose the first game a chance to come along to the second. See what they remember when they can make the walk without asking for help. They may already have a piece of MAC Center history of their own to pass on."
+      ],
+      "refs": [
+        "mac-opening-6",
+        "mac-opening-4"
+      ],
+      "id": "kent-state-mac-center",
+      "venue": "Memorial Athletic and Convocation Center, Kent",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Find the campus memorial that both Kent State teams call home.",
+      "visit": "Check the current Kent State fan guide, home schedule, parking and admission."
+    },
+    {
+      "school": "kent-state",
+      "title": "Look for the Flashes Tip-Off",
+      "body": [
+        "Look for a Kent State basketball announcement before the season when you’re picking a first visit to the MAC Center. In October 2026, the school advertised a Flashes Tip-Off and an earlier Fan Fest. Start with the current announcement for dates and what will be on offer. Tell a first-time guest that a preseason event can be a good chance to learn a little about the teams before their regular home schedule gets underway. Find out what they’d like to see when you get inside.",
+        "Arrive in time to find your way as a group. A young visitor may want to look around before anyone points them toward a particular spot. Let them see where people are gathering and whether they recognize the teams when they come out. Somebody who’s been to a Kent State game can tell them which part of the room usually has their attention. A person who’s never been can point out what they’d want to see if they returned for a home game a few weeks later.",
+        "If there are on-court activities, pick a part to watch without trying to follow everything. A child might spot a player helping someone else get ready to try something. Ask what the child thought was going on and let another person fill in what they saw from their angle. It’s an easy thing to try before the regular season, when the same people in your group may be learning how to watch a whole game together.",
+        "Once you’ve been to the Tip-Off, look at the two home schedules and give everyone a chance to choose a game they’d like to see. If there’s no preseason event on the calendar, start with the same questions at an early home date. Pick out somewhere to meet before you go inside. Next time, let the newest fan guide somebody from that spot to where they first saw the floor. They can tell you what made them curious about the team before they ever knew which opponent would be in town."
+      ],
+      "refs": [
+        "mac-opening-7"
+      ],
+      "id": "kent-state-flashes-tip-off",
+      "venue": "Memorial Athletic and Convocation Center, Kent",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Get to know Kent State basketball at a preseason fan event.",
+      "visit": "Check the current event announcement for dates and entry details."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "school": "akron",
+    "slug": "akron-wagon-wheel",
+    "title": "The Wagon Wheel: Akron and Kent State Share a Trophy",
+    "intro": "A rivalry trophy is often a silver cup or a carved plaque.",
+    "body": "A rivalry trophy is often a silver cup or a carved plaque.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "kent-state",
+    "slug": "kent-state-wagon-wheel",
+    "title": "The Wagon Wheel: Two Neighbors and One Trophy",
+    "intro": "A rivalry trophy doesn't have to be polished silver or a carved wooden statue.",
+    "body": "A rivalry trophy doesn't have to be polished silver or a carved wooden statue.",
+    "football": true,
+    "official": null
+  }
+]

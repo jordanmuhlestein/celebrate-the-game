@@ -22,6 +22,27 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
       sources: [{ label: "ULM Athletics · Women’s visit to an in-state rival", href: "https://ulmwarhawks.com/news/2019/1/18/womens-basketball-visits-in-state-rival-ragin-cajuns.aspx" }],
     },
   },
+  "battle-wagon-wheel": {
+    men: {
+      schoolSlugs: ["akron", "kent-state"],
+      body: [
+        "Akron described Kent State as a rival ahead of the men’s game at Rhodes Arena in January 2026. The programs can bring neighbors together in winter long after the football trophy has been awarded.",
+        "Ask an Akron fan where they first see the court at the JAR. On the return trip, let the person who knows Kent State point out the best way to find the MAC Center.",
+      ],
+      sources: [{ label: "Akron Athletics · Men’s rivalry preview", href: "https://gozips.com/news/2026/1/29/mens-basketball-akron-battles-rival-kent-state-on-friday" }],
+    },
+    women: {
+      schoolSlugs: ["akron", "kent-state"],
+      body: [
+        "The Akron women also called Kent State a rival ahead of a January 2026 meeting. Both basketball teams had a place in the schools’ former all-sports Wagon Wheel Challenge. The wooden trophy itself belongs to the football series.",
+        "A fan who knows the fall matchup can bring a friend to a winter game and let someone who follows the women choose where to meet. Give a visitor from the other campus a chance to tell you what a game looks like from their seats.",
+      ],
+      sources: [
+        { label: "Akron Athletics · Women’s rivalry preview", href: "https://gozips.com/news/2026/1/16/womens-basketball-akron-battles-rival-kent-state" },
+        { label: "Kent State Athletics · Original all-sports challenge", href: "https://kentstatesports.com/news/2011/8/24/8_24_2011_1668" },
+      ],
+    },
+  },
   "battle-for-the-belt": {
     men: {
       schoolSlugs: ["south-alabama", "troy"],

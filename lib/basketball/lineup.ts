@@ -69,6 +69,8 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"] },
   ],
   "georgia-state": { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"], schools: ["georgia-southern"] },
+  akron: { id: "battle-wagon-wheel", name: "Akron–Kent State rivalry", teams: ["men", "women"], schools: ["akron", "kent-state"] },
+  "kent-state": { id: "battle-wagon-wheel", name: "Akron–Kent State rivalry", teams: ["men", "women"], schools: ["akron", "kent-state"] },
   "south-alabama": { id: "battle-for-the-belt", name: "South Alabama–Troy rivalry", teams: ["men", "women"], schools: ["south-alabama", "troy"] },
   troy: { id: "battle-for-the-belt", name: "South Alabama–Troy rivalry", teams: ["men", "women"], schools: ["south-alabama", "troy"] },
   "southern-mississippi": [
@@ -205,6 +207,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  akron: { feature: "akron-wagon-wheel", rivalry: "battle-wagon-wheel", title: "Battle for the Wagon Wheel" },
+  "kent-state": { feature: "kent-state-wagon-wheel", rivalry: "battle-wagon-wheel", title: "Battle for the Wagon Wheel" },
   "south-alabama": { feature: "south-alabama-hancock-whitney-stadium", experience: "south-alabama-jaguar-prowl", rivalry: "battle-for-the-belt", title: "Battle for the Belt" },
   "southern-mississippi": { feature: "southern-mississippi-eagle-walk", rivalry: "battle-for-the-bell", title: "Battle for the Bell" },
   troy: { feature: "troy-trojan-walk", rivalry: "battle-for-the-belt", title: "Battle for the Belt" },
