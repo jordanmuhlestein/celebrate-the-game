@@ -12,16 +12,7 @@
       },
       "colorsVerified": true,
       "colorSource": "https://s3.amazonaws.com/sidearm.sites/americaeast.sidearmsports.com/documents/2024/2/21/AmericaEast_StyleGuide.pdf",
-      "affiliates": [
-        {
-          "slug": "virginia-military-institute",
-          "scope": "Men’s and women’s swimming & diving"
-        },
-        {
-          "slug": "merrimack-college",
-          "scope": "Baseball"
-        }
-      ]
+      "affiliates": []
     },
     "atlantic-sun": {
       "shortName": "ASUN",
@@ -99,6 +90,10 @@
         {
           "slug": "utah",
           "scope": "Men’s lacrosse"
+        },
+        {
+          "slug": "university-of-central-arkansas",
+          "scope": "Men’s soccer"
         }
       ]
     },
@@ -194,6 +189,14 @@
         {
           "slug": "wofford-college",
           "scope": "Women’s lacrosse"
+        },
+        {
+          "slug": "bryant-university",
+          "scope": "Men’s tennis"
+        },
+        {
+          "slug": "new-jersey-institute-of-technology",
+          "scope": "Men’s and women’s tennis"
         }
       ]
     },
@@ -339,16 +342,20 @@
       "name": "Mid-Eastern Athletic Conference",
       "affiliates": [
         {
-          "slug": "monmouth-university",
-          "scope": "Women’s bowling"
-        },
-        {
           "slug": "gardner-webb-university",
           "scope": "Women’s flag football"
         },
         {
           "slug": "mississippi-valley-state-university",
           "scope": "Women’s flag football"
+        },
+        {
+          "slug": "north-carolina-a-t-state-university",
+          "scope": "Women’s bowling"
+        },
+        {
+          "slug": "uab",
+          "scope": "Women’s bowling"
         }
       ]
     },
@@ -426,6 +433,14 @@
         {
           "slug": "university-of-arkansas-at-little-rock",
           "scope": "Women’s swimming & diving"
+        },
+        {
+          "slug": "bowling-green",
+          "scope": "Men’s soccer"
+        },
+        {
+          "slug": "western-michigan",
+          "scope": "Men’s soccer"
         }
       ]
     },
@@ -690,6 +705,10 @@
         {
           "slug": "north-georgia",
           "scope": "Rifle"
+        },
+        {
+          "slug": "liberty",
+          "scope": "Men’s soccer"
         }
       ]
     },
@@ -1080,7 +1099,7 @@
     "ecac-hockey": {
       "shortName": "ECAC Hockey",
       "introduction": "Twelve campuses share ECAC Hockey’s men’s and women’s leagues. Its schedule connects Ivy League rinks with hockey programs from across the Northeast.",
-      "historySource": "https://ecachockey.com/",
+      "historySource": "https://ecachockey.com/sports/2023/2/9/womenshistory.aspx",
       "membershipSource": "https://ecachockey.com/standings.aspx?path=mhockey",
       "colors": {
         "primary": "#12477A",
@@ -1268,7 +1287,7 @@
     "wcha": {
       "shortName": "WCHA",
       "introduction": "Eight women’s hockey programs compete in the WCHA. Its campuses are concentrated in Minnesota, with league games also taking fans to Wisconsin and Ohio.",
-      "historySource": "https://wcha.com/sports/2022/7/12/History.aspx",
+      "historySource": "https://wcha.com/news/2024/2/21/hockey-wcha-celebrates-25-seasons-of-excellence-on-the-ice.aspx",
       "membershipSource": "https://wcha.com/standings.aspx?path=whockey",
       "colors": {
         "primary": "#0A0905",
@@ -1375,6 +1394,54 @@
         {
           "slug": "sacred-heart-university",
           "scope": "Men’s wrestling"
+        }
+      ]
+    },
+    "newha": {
+      "shortName": "NEWHA",
+      "introduction": "Eight programs from New England and Long Island share the NEWHA’s women’s hockey schedule. League play leads to a conference tournament and a place for its champion in the national field.",
+      "historySource": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/saintanselmhawks.com/documents/2026/2/26/022726_SHU_Game_Notes.pdf#page=1",
+      "membershipSource": "https://stonehillskyhawks.com/news/2026/9/9/womens-ice-hockey-womens-hockey-looks-ahead-to-2026-27-season-after-being-picked-fourth-in-newha-preseason-poll.aspx",
+      "colors": {
+        "primary": "#002D55",
+        "secondary": "#00A6A5"
+      },
+      "colorsVerified": false,
+      "colorSource": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/saintanselmhawks.com/documents/2026/2/26/022726_SHU_Game_Notes.pdf#page=1",
+      "name": "New England Women’s Hockey Alliance",
+      "programCountLabel": "Member schools",
+      "roster": [
+        {
+          "slug": "assumption",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "franklin-pierce",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "long-island-university",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "post-university",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "sacred-heart-university",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "saint-anselm",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "saint-michaels",
+          "scope": "Women’s ice hockey"
+        },
+        {
+          "slug": "stonehill-college",
+          "scope": "Women’s ice hockey"
         }
       ]
     }
@@ -1594,6 +1661,46 @@
       "colors": {
         "primary": "#862633",
         "secondary": "#FFFFFF"
+      }
+    },
+    "assumption": {
+      "name": "Assumption University",
+      "href": "https://assumptiongreyhounds.com/sports/womens-ice-hockey",
+      "colors": {
+        "primary": "#003B70",
+        "secondary": "#FFFFFF"
+      }
+    },
+    "franklin-pierce": {
+      "name": "Franklin Pierce University",
+      "href": "https://fpuravens.com/sports/womens-ice-hockey",
+      "colors": {
+        "primary": "#8B2332",
+        "secondary": "#D2D3D5"
+      }
+    },
+    "post-university": {
+      "name": "Post University",
+      "href": "https://posteagles.com/sports/womens-ice-hockey",
+      "colors": {
+        "primary": "#166936",
+        "secondary": "#FFC72C"
+      }
+    },
+    "saint-anselm": {
+      "name": "Saint Anselm College",
+      "href": "https://saintanselmhawks.com/sports/womens-ice-hockey",
+      "colors": {
+        "primary": "#002D62",
+        "secondary": "#FFFFFF"
+      }
+    },
+    "saint-michaels": {
+      "name": "Saint Michael’s College",
+      "href": "https://smcathletics.com/sports/womens-ice-hockey",
+      "colors": {
+        "primary": "#512888",
+        "secondary": "#FFC72C"
       }
     }
   },
