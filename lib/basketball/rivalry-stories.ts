@@ -4,6 +4,27 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "i4-rivalry": {
+    men: {
+      schoolSlugs: ["usf", "ucf"],
+      body: [
+        "South Florida visited UCF in Orlando in February 2023 for a men’s basketball chapter of the War on I-4. Both were American Conference members at the time. A Florida basketball fan who knew the two campuses from football could follow a familiar route and spend the evening in a different kind of crowd.",
+        "The schools later moved into different leagues. Ask someone who remembers those conference games which direction they usually drove and whom they went to see. An hour in another school’s seats can be as much a part of the memory as anything the scoreboard says.",
+      ],
+      sources: [{ label: "South Florida Athletics · Men’s War on I-4 in Orlando", href: "https://gousfbulls.com/news/2023/2/23/mens-basketball-usf-mens-basketball-sweeps-war-on-i-4-series-at-ucf" }],
+    },
+    women: {
+      schoolSlugs: ["usf", "ucf"],
+      body: [
+        "The South Florida women hosted UCF at the Yuengling Center in February 2022 for their own War on I-4 game. The official series announced in 2016 gave several sports a place in the rivalry. For basketball families, that meant another chance to follow the Knights and Bulls between Orlando and Tampa.",
+        "A fan who was there can tell you what the women’s game felt like in that room. Ask what they heard from the next row, or whether they knew someone on the other side of the rivalry. Give a UCF fan a chance to describe a similar trip from their side of the interstate.",
+      ],
+      sources: [
+        { label: "South Florida Athletics · Women’s War on I-4 in Tampa", href: "https://gousfbulls.com/news/2022/2/13/womens-basketball-south-florida-falls-to-central-florida-in-war-on-i-4" },
+        { label: "South Florida Athletics · Official multi-sport rivalry announcement", href: "https://gousfbulls.com/news/2016/9/21/211180079" },
+      ],
+    },
+  },
   "battle-for-the-bell": {
     men: {
       schoolSlugs: ["tulane"],
