@@ -1,3 +1,4 @@
+import { louisianaLouisianaTechBasketball } from "./louisiana-louisiana-tech-basketball";
 import { jamesMadisonGeorgeMason, marshallOhioBasketball } from "./sun-belt-final-basketball";
 import { coastalCharlestonSouthernBasketball, coastalWinthropBasketball } from "./coastal-basketball";
 import { arkansasStateCentralArkansasBasketball, arkansasStateLittleRockBasketball } from "./arkansas-state-basketball";
@@ -226,6 +227,7 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(louisianaLouisianaTechBasketball.schools.every(hasBasketballCoverage) ? [louisianaLouisianaTechBasketball] : []),
   ...(hasBasketballCoverage("james-madison") ? [jamesMadisonGeorgeMason] : []),
   ...(hasBasketballCoverage("marshall") ? [marshallOhioBasketball] : []),
   ...(hasBasketballCoverage("coastal-carolina") ? [coastalWinthropBasketball, coastalCharlestonSouthernBasketball] : []),

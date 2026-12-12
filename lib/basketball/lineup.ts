@@ -69,6 +69,12 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"] },
   ],
   "georgia-state": { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"], schools: ["georgia-southern"] },
+  louisiana: [
+    { id: "louisiana-louisiana-tech-basketball", name: "Louisiana–Louisiana Tech rivalry", teams: ["men", "women"], schools: ["louisiana", "louisiana-tech"], standalone: true },
+    { id: "battle-on-the-bayou", name: "Louisiana–ULM rivalry", teams: ["men", "women"] },
+  ],
+  "louisiana-monroe": { id: "battle-on-the-bayou", name: "Louisiana–ULM rivalry", teams: ["men", "women"], schools: ["louisiana"] },
+  "louisiana-tech": { id: "louisiana-louisiana-tech-basketball", name: "Louisiana–Louisiana Tech rivalry", teams: ["men", "women"], schools: ["louisiana", "louisiana-tech"], standalone: true },
   "james-madison": [
     { id: "james-madison-george-mason-basketball", name: "James Madison–George Mason rivalry", teams: ["men"], standalone: true },
     { id: "odu-jmu", name: "Royal Rivalry", teams: ["women"] },
@@ -180,6 +186,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  louisiana: { feature: "louisiana-the-swamp", rivalry: "battle-on-the-bayou", title: "Battle on the Bayou" },
+  "louisiana-tech": { feature: "louisiana-tech-spirit-of-88", experience: "louisiana-tech-fire-bell" },
   "georgia-state": { feature: "georgia-state-panther-walk", experience: "georgia-state-panther-pregame", rivalry: "georgia-grown-bowl", title: "Georgia Southern–Georgia State rivalry" },
   "james-madison": { feature: "james-madison-purple-streamers" },
   marshall: { feature: "marshall-for-the-75", experience: "marshall-thunder-walk" },

@@ -4,6 +4,24 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "battle-on-the-bayou": {
+    men: {
+      schoolSlugs: ["louisiana"],
+      body: [
+        "Louisiana called ULM an in-state rival when the men met at the Cajundome in January 2025. Fans who know the football trip can make a winter visit and learn which doors and seats people use for basketball.",
+        "Ask a Warhawks fan what they would show you first in Monroe. In Lafayette, let a Cajuns supporter explain where they meet friends before heading inside.",
+      ],
+      sources: [{ label: "Louisiana Athletics · Men’s rivalry at the Cajundome", href: "https://ragincajuns.com/news/2025/1/11/mens-basketball-louisiana-earns-hard-fought-win-over-in-state-rival" }],
+    },
+    women: {
+      schoolSlugs: ["louisiana"],
+      body: [
+        "ULM called the Cajuns an in-state rival when its women traveled to Lafayette in January 2019. Fans from Monroe and Lafayette have a version of the rivalry they can follow from the basketball stands.",
+        "Let a child choose what to watch while each team warms up. At a break, give someone who follows the other school a chance to tell you what they saw from their seat.",
+      ],
+      sources: [{ label: "ULM Athletics · Women’s visit to an in-state rival", href: "https://ulmwarhawks.com/news/2019/1/18/womens-basketball-visits-in-state-rival-ragin-cajuns.aspx" }],
+    },
+  },
   "odu-jmu": {
     women: {
       schoolSlugs: ["james-madison"],
