@@ -1,6 +1,6 @@
 import { conferenceStoryExtensions } from "./conferenceStoryExtensions";
 
-export type MembershipKind = "full" | "football-only" | "affiliate" | "independent";
+export type MembershipKind = "full" | "football-only" | "affiliate" | "independent" | "reclassifying";
 
 export type ConferenceStoryTheme = "Origins" | "Moments" | "Community" | "Traditions" | "Evolution";
 
@@ -8,6 +8,7 @@ export type ConferenceInstitution = {
   name: string;
   href: string;
   kind: MembershipKind;
+  colors?: { primary: string; secondary: string };
   scope: string;
 };
 
