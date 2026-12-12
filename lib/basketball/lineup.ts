@@ -91,6 +91,9 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
   ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
+  "florida-international": { id: "shula-bowl", name: "FIU–Florida Atlantic rivalry", teams: ["men", "women"], schools: ["florida-atlantic"] },
+  "florida-atlantic": { id: "shula-bowl", name: "FIU–Florida Atlantic rivalry", teams: ["men", "women"], schools: ["florida-international"] },
+  liberty: { id: "liberty-radford-basketball", name: "Liberty–Radford rivalry", teams: ["men", "women"], standalone: true },
   "jacksonville-state": { id: "jaxstate-kennesaw", name: "Jax State–Kennesaw State rivalry", teams: ["men", "women"], schools: ["kennesaw-state"] },
   "kennesaw-state": { id: "jaxstate-kennesaw", name: "Jax State–Kennesaw State rivalry", teams: ["men", "women"], schools: ["jacksonville-state"] },
   delaware: { id: "delaware-delaware-state-basketball", name: "Delaware–Delaware State rivalry", teams: ["men", "women"], standalone: true },
@@ -253,6 +256,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "florida-international": { feature: "fiu-panther-walk", rivalry: "shula-bowl", title: "Shula Bowl" },
+  liberty: { feature: "liberty-flames-walk" },
   "jacksonville-state": { feature: "jacksonville-state-marching-southerners", rivalry: "jaxstate-kennesaw", title: "Growing Together" },
   "kennesaw-state": { feature: "kennesaw-state-owl-walk", rivalry: "jaxstate-kennesaw", title: "Growing Together" },
   delaware: { feature: "delaware-west-stands-march" },

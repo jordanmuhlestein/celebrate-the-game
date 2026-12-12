@@ -4,6 +4,24 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "shula-bowl": {
+    men: {
+      schoolSlugs: ["florida-international", "florida-atlantic"],
+      body: [
+        "FIU announced it was renewing its men’s basketball rivalry when Florida Atlantic visited the Ocean Bank Convocation Center in December 2026. The schools once shared a conference and still give South Florida fans a short trip to see familiar colors.",
+        "Ask a Panther to show you the way to the OBCC in Miami. A Florida Atlantic fan can tell you what they remember from the other end of the trip in Boca Raton.",
+      ],
+      sources: [{ label: "FIU Athletics · Men’s rivalry renewal in December 2026", href: "https://fiusports.com/story.aspx?file_date=11%2F30%2F2026&filename=mens-basketball-to-renew-rivalry-with-florida-atlantic-wednesday" }],
+    },
+    women: {
+      schoolSlugs: ["florida-international", "florida-atlantic"],
+      body: [
+        "FIU called its December 2026 women’s home game the 59th edition of this basketball rivalry. The Panthers and Owls give fans another date to get to know the people who follow the other school.",
+        "If somebody brought you to see the teams on a football field, invite them to watch the women on a basketball court. A kid can learn both teams’ names from a game that gives the crowd a view of every pass.",
+      ],
+      sources: [{ label: "FIU Athletics · Women’s rivalry matinee", href: "https://fiusports.com/news/2026/12/4/womens-basketball-welcomes-in-state-rival-florida-atlantic-for-a-saturday-matinee.aspx" }],
+    },
+  },
   "jaxstate-kennesaw": {
     men: {
       schoolSlugs: ["jacksonville-state", "kennesaw-state"],
