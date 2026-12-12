@@ -1,0 +1,20 @@
+[
+  {
+    "school": "florida-international",
+    "slug": "fiu-panther-walk",
+    "title": "Panther Walk: When FIU Players Meet Their Fans",
+    "intro": "Before FIU football players step onto the field, there is a moment when the university community gets to welcome them face to face.",
+    "body": "Before FIU football players step onto the field, there is a moment when the university community gets to welcome them face to face.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "liberty",
+    "slug": "liberty-flames-walk",
+    "title": "The Flames Walk: A Team Meets Its Community",
+    "intro": "Liberty football players don't have to enter the stadium without a greeting.",
+    "body": "Liberty football players don't have to enter the stadium without a greeting.",
+    "football": true,
+    "official": null
+  }
+]

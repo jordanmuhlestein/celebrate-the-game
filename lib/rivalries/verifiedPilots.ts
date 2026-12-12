@@ -1,3 +1,4 @@
+import { libertyRadfordBasketball } from "./liberty-radford-basketball";
 import { delawareRouteOne, missouriWomensBasketball, missouriStateSouthernIllinois } from "./cusa-newcomers-basketball";
 import { umassRhodeIslandBasketball } from "./umass-rhode-island-basketball";
 import { michiganMacBasketball } from "./michigan-mac-basketball";
@@ -233,6 +234,7 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(hasBasketballCoverage("liberty") ? [libertyRadfordBasketball] : []),
   ...(hasBasketballCoverage("delaware") ? [delawareRouteOne] : []),
   ...(hasBasketballCoverage("missouri-state") ? [missouriWomensBasketball, missouriStateSouthernIllinois] : []),
   ...(hasBasketballCoverage("umass") ? [umassRhodeIslandBasketball] : []),
@@ -255,6 +257,7 @@ export const allVerifiedRivalries: readonly RivalryPilot[] = [
 
 /** These universities are intentionally outside the 138-school directory. */
 export const externalRivalrySchools: Readonly<Record<string, {name: string; url: string}>> = {
+  radford: { name: "Radford University", url: "https://radfordathletics.com/" },
   "southern-illinois": { name: "Southern Illinois University Carbondale", url: "https://siusalukis.com/" },
   "delaware-state": { name: "Delaware State University", url: "https://dsuhornets.com/" },
   davidson: { name: "Davidson College", url: "https://davidsonwildcats.com/" },
