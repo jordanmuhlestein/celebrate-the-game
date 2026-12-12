@@ -1,3 +1,4 @@
+import { samHoustonSfaBasketball, samHoustonSfaBasketballArticle } from "./sam-houston-sfa-basketball";
 import { libertyRadfordBasketball, libertyRadfordBasketballArticle } from "./liberty-radford-basketball";
 import { delawareRouteOne, delawareRouteOneArticle, missouriWomensBasketball, missouriWomensBasketballArticle, missouriStateSouthernIllinois, missouriStateSouthernIllinoisArticle } from "./cusa-newcomers-basketball";
 import { umassRhodeIslandBasketball, umassRhodeIslandBasketballArticle } from "./umass-rhode-island-basketball";
@@ -34,6 +35,7 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [samHoustonSfaBasketball.id]: samHoustonSfaBasketballArticle,
   [libertyRadfordBasketball.id]: libertyRadfordBasketballArticle,
   [delawareRouteOne.id]: delawareRouteOneArticle,
   [missouriStateSouthernIllinois.id]: missouriStateSouthernIllinoisArticle,

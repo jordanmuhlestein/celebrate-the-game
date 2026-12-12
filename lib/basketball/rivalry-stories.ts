@@ -4,6 +4,42 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "newmexico-nmsu": {
+    men: {
+      schoolSlugs: ["new-mexico-state"],
+      body: [
+        "New Mexico State called the Lobos’ November 2025 visit to Las Cruces the 230th men’s Battle of I-25. Fans who know the drive for one sport can see the same colors on a basketball court.",
+        "Let a Lobos fan describe the way they get to a game in Albuquerque. At the Pan American Center, the Aggies fan can explain where they stop to look across the floor.",
+      ],
+      sources: [{ label: "New Mexico State Athletics · Men’s Battle of I-25", href: "https://nmstatesports.com/news/2025/11/14/mens-basketball-aggies-set-to-host-rival-new-mexico-in-the-battle-of-i-25.aspx" }],
+    },
+    women: {
+      schoolSlugs: ["new-mexico-state"],
+      body: [
+        "New Mexico State reported a second installment of the women’s Battle of I-25 when it played New Mexico in November 2016. Women’s basketball gives the schools an additional winter date with a name fans of both teams can recognize.",
+        "Ask someone who has seen this matchup in both cities what they noticed about the crowds. You can add what the room felt like the first time you visited.",
+      ],
+      sources: [{ label: "New Mexico State Athletics · Women’s Battle of I-25", href: "https://nmstatesports.com/news/2016/11/30/womens-basketball-nmstatewbb-took-down-battle-of-i-25-opponent-new-mexico.aspx" }],
+    },
+  },
+  "battle-i10": {
+    men: {
+      schoolSlugs: ["new-mexico-state"],
+      body: [
+        "New Mexico State counted its February 2026 visit to El Paso as the 226th men’s Battle of I-10. The Aggies and Miners have been able to build a long winter series over a short stretch of road.",
+        "Give somebody who has seen the teams in both cities a chance to tell you what they’d show a visitor in each arena.",
+      ],
+      sources: [{ label: "New Mexico State Athletics · 226th men’s Battle of I-10", href: "https://nmstatesports.com/news/2026/2/7/mens-basketball-aggies-fall-in-overtime-thriller-at-utep-in-226th-battle-of-i-10.aspx" }],
+    },
+    women: {
+      schoolSlugs: ["new-mexico-state"],
+      body: [
+        "The Aggies also used Battle of I-10 for the women’s November 2026 rivalry game. Fans in Las Cruces and El Paso can look for two versions of the basketball matchup when the schools put their schedules together.",
+        "If it’s your first trip, ask a fan who knows the arena where you can see the teams warm up. You can return the favor when it’s their turn to come your way.",
+      ],
+      sources: [{ label: "New Mexico State Athletics · Women’s Battle of I-10 in 2026", href: "https://nmstatesports.com/news/2026/11/16/womens-basketball-raina-tomasicka-earns-conference-usa-player-of-the-week.aspx" }],
+    },
+  },
   "shula-bowl": {
     men: {
       schoolSlugs: ["florida-international", "florida-atlantic"],

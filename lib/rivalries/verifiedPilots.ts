@@ -1,3 +1,4 @@
+import { samHoustonSfaBasketball } from "./sam-houston-sfa-basketball";
 import { libertyRadfordBasketball } from "./liberty-radford-basketball";
 import { delawareRouteOne, missouriWomensBasketball, missouriStateSouthernIllinois } from "./cusa-newcomers-basketball";
 import { umassRhodeIslandBasketball } from "./umass-rhode-island-basketball";
@@ -234,6 +235,7 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(hasBasketballCoverage("sam-houston-state") ? [samHoustonSfaBasketball] : []),
   ...(hasBasketballCoverage("liberty") ? [libertyRadfordBasketball] : []),
   ...(hasBasketballCoverage("delaware") ? [delawareRouteOne] : []),
   ...(hasBasketballCoverage("missouri-state") ? [missouriWomensBasketball, missouriStateSouthernIllinois] : []),
