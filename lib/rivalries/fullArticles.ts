@@ -1,3 +1,4 @@
+import { delawareRouteOne, delawareRouteOneArticle, missouriWomensBasketball, missouriWomensBasketballArticle, missouriStateSouthernIllinois, missouriStateSouthernIllinoisArticle } from "./cusa-newcomers-basketball";
 import { umassRhodeIslandBasketball, umassRhodeIslandBasketballArticle } from "./umass-rhode-island-basketball";
 import { michiganMacBasketball, michiganMacBasketballArticle } from "./michigan-mac-basketball";
 import { ballStateMiamiBasketball, ballStateMiamiBasketballArticle, buffaloCanisiusBasketball, buffaloCanisiusBasketballArticle } from "./mac-cardinals-bulls";
@@ -32,6 +33,9 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [delawareRouteOne.id]: delawareRouteOneArticle,
+  [missouriStateSouthernIllinois.id]: missouriStateSouthernIllinoisArticle,
+  [missouriWomensBasketball.id]: missouriWomensBasketballArticle,
   [umassRhodeIslandBasketball.id]: umassRhodeIslandBasketballArticle,
   [michiganMacBasketball.id]: michiganMacBasketballArticle,
   [ballStateMiamiBasketball.id]: ballStateMiamiBasketballArticle,

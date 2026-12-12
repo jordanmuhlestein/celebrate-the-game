@@ -1,0 +1,20 @@
+[
+  {
+    "school": "delaware",
+    "slug": "delaware-west-stands-march",
+    "title": "The Band Under the West Stands",
+    "intro": "The University of Delaware marching band doesn't have to wait until halftime to become part of a football fan's day.",
+    "body": "The University of Delaware marching band doesn't have to wait until halftime to become part of a football fan's day.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "missouri-state",
+    "slug": "missouri-state-bear-walk",
+    "title": "Bear Walk: Two Paths, One Missouri State Team",
+    "intro": "At Missouri State, the familiar pregame Bear Walk took an interesting turn in 2026.",
+    "body": "At Missouri State, the familiar pregame Bear Walk took an interesting turn in 2026.",
+    "football": true,
+    "official": null
+  }
+]

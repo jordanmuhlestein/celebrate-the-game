@@ -91,6 +91,11 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
   ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
+  delaware: { id: "delaware-delaware-state-basketball", name: "Delaware–Delaware State rivalry", teams: ["men", "women"], standalone: true },
+  "missouri-state": [
+    { id: "missouri-state-southern-illinois-basketball", name: "Missouri State–Southern Illinois rivalry", teams: ["men"], standalone: true },
+    { id: "missouri-state-missouri-womens-basketball", name: "Missouri State–Missouri rivalry", teams: ["women"], standalone: true },
+  ],
   "middle-tennessee-state": { id: "wku-mtsu", name: "Western Kentucky and Middle Tennessee", teams: ["men", "women"], schools: ["western-kentucky"] },
   "western-kentucky": { id: "wku-mtsu", name: "Western Kentucky and Middle Tennessee", teams: ["men", "women"], schools: ["middle-tennessee-state"] },
   "miami-(ohio)": [
@@ -169,7 +174,10 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   ],
   arizona: arizonaArizonaState,
   "arizona-state": arizonaArizonaState,
-  missouri: borderShowdown,
+  missouri: [
+    borderShowdown,
+    { id: "missouri-state-missouri-womens-basketball", name: "Missouri State–Missouri rivalry", teams: ["women"], schools: ["missouri-state"], standalone: true },
+  ],
   oklahoma: [redRiver, bedlam],
   texas: [redRiver, loneStar],
   "texas-am": loneStar,
@@ -243,6 +251,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  delaware: { feature: "delaware-west-stands-march" },
+  "missouri-state": { feature: "missouri-state-bear-walk", rivalry: "missouri-state-arkstate", title: "Missouri State–Arkansas State" },
   "middle-tennessee-state": { feature: "middle-tennessee-raider-walk", rivalry: "wku-mtsu", title: "Western Kentucky and Middle Tennessee" },
   "western-kentucky": { feature: "western-kentucky-the-hill", rivalry: "wku-mtsu", title: "Western Kentucky and Middle Tennessee" },
   "miami-(ohio)": { feature: "miami-ohio-cradle-of-coaches", rivalry: "battle-of-the-bricks", title: "Battle of the Bricks" },
