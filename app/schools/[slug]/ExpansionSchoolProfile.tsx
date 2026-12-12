@@ -1,4 +1,7 @@
 import Link from "next/link";
+import BasketballSections from "@/components/basketball/BasketballSections";
+import SchoolExperienceDiscovery from "@/components/experiences/SchoolExperienceDiscovery";
+import { basketballLabels, hasBasketballCoverage, pilotExperiences } from "@/lib/basketball/pilot";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 import type { PilotSwatch } from "@/lib/colorFeaturePilots";
@@ -8,7 +11,15 @@ import colorStyles from "./SchoolColorsSection.module.css";
 import styles from "./SchoolProfileOpening.module.css";
 
 export default function ExpansionSchoolProfile({ school }: { school: ReturnType<typeof getExpansionSchools>[number] }) {
-  const { profile } = school;
+  const { profile, slug } = school;
+  const basketball = hasBasketballCoverage(slug);
+  const experiences = basketball ? pilotExperiences.filter((entry) => entry.school === slug).map((entry) => ({
+    experience_id: entry.id,
+    experience_slug: entry.id,
+    experience_name: entry.title,
+    experience_type: basketballLabels(entry.sports),
+    short_description: entry.deck,
+  })) : [];
   const footballConference = profile?.footballConference;
   const colors = profile?.colors ?? [];
   const [primary, secondary] = colors.map((color) => color.hex);
@@ -75,6 +86,13 @@ export default function ExpansionSchoolProfile({ school }: { school: ReturnType<
           )}
         </div>
       </header>
+      {basketball && <>
+        <nav className={styles.visitLinks} aria-label="Sports at this school">
+          <a href="#basketball-men">Men’s Basketball ↓</a>
+          <a href="#basketball-women">Women’s Basketball ↓</a>
+        </nav>
+        <BasketballSections slug={slug} experiences={[]} />
+      </>}
       <section className={colorStyles.section} aria-labelledby="school-colors-title">
         <p className={colorStyles.eyebrow}>A shared school identity</p>
         <h2 className={colorStyles.title} id="school-colors-title">The Colors We Wear</h2>
@@ -109,6 +127,13 @@ export default function ExpansionSchoolProfile({ school }: { school: ReturnType<
           </div>
         </details>
       </section>
+      {experiences.length > 0 && (
+        <section className={styles.visit} aria-labelledby="school-experiences-heading">
+          <p className={styles.visitLabel}>On Campus</p>
+          <h2 id="school-experiences-heading" className={styles.visitHeading}>Traditions on Campus</h2>
+          <SchoolExperienceDiscovery schoolName={school.name} experiences={experiences} />
+        </section>
+      )}
     </main>
   );
 }
