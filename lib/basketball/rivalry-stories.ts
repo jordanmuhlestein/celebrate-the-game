@@ -4,6 +4,27 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "jaxstate-kennesaw": {
+    men: {
+      schoolSlugs: ["jacksonville-state", "kennesaw-state"],
+      body: [
+        "Kennesaw State described its March 2025 trip to Jacksonville as a men’s rivalry game between former Atlantic Sun opponents. The game closed the regular season for both teams in their new shared league, Conference USA.",
+        "Go with somebody who knew the series in the ASUN and ask where they watched their first meeting. A young visitor who knows the trip from CUSA play can give them a new detail to remember.",
+      ],
+      sources: [{ label: "Kennesaw State Athletics · 2025 men’s rivalry game", href: "https://ksuowls.com/news/2025/3/7/mens-basketball-rivalry-game-saturday-at-jax-state-for-owls.aspx" }],
+    },
+    women: {
+      schoolSlugs: ["jacksonville-state", "kennesaw-state"],
+      body: [
+        "Kennesaw State referred to Jax State as a CUSA rival while introducing its women’s team in 2024. In March 2025, Jacksonville State visited Kennesaw for Senior Day and a Blue Out, when the Owls planned to thank six seniors.",
+        "The two schools give fans an arena to learn in each town. Give the person who knows Jacksonville or Kennesaw a chance to show you around before tipoff.",
+      ],
+      sources: [
+        { label: "Kennesaw State Athletics · The CUSA women’s rivalry", href: "https://ksuowls.com/news/2024/11/8/womens-basketball-kennesaw-state-welcomes-utah-valley-saturday.aspx" },
+        { label: "Kennesaw State Athletics · Senior Day and Blue Out", href: "https://ksuowls.com/news/2025/3/7/womens-basketball-ksu-hosts-jax-state-for-senior-day-saturday.aspx" },
+      ],
+    },
+  },
   "wku-mtsu": {
     men: {
       schoolSlugs: ["middle-tennessee-state", "western-kentucky"],

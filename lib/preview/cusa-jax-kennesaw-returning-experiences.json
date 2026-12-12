@@ -1,0 +1,20 @@
+[
+  {
+    "school": "jacksonville-state",
+    "slug": "jacksonville-state-marching-southerners",
+    "title": "The Marching Southerners: A Band That Travels the World",
+    "intro": "If you know Jacksonville State only from a football schedule, you might be surprised to discover how far its marching band has traveled.",
+    "body": "If you know Jacksonville State only from a football schedule, you might be surprised to discover how far its marching band has traveled.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "kennesaw-state",
+    "slug": "kennesaw-state-owl-walk",
+    "title": "Owl Walk: A Friendly Parade Toward the Field",
+    "intro": "Football players usually reach a stadium through a private entrance, but Kennesaw State gives its supporters a chance to be part of the arrival.",
+    "body": "Football players usually reach a stadium through a private entrance, but Kennesaw State gives its supporters a chance to be part of the arrival.",
+    "football": true,
+    "official": null
+  }
+]
