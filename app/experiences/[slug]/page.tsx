@@ -1,4 +1,6 @@
 import { footballPilots } from "@/lib/basketball/football";
+import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
+import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import PilotStory from "@/components/basketball/PilotStory";
 import { basketballLabels, basketballSchools, hasBasketballCoverage, pilotExperiences, basketballSources } from "@/lib/basketball/pilot";
 import { readSport } from "@/lib/basketball/sports";
@@ -76,6 +78,12 @@ export default async function ExperiencePage({
   if (!experience) notFound();
 
   const school = experience.schools;
+  // Offer a natural next stop only when the school has a published rivalry article.
+  // The founder-curated school ordering keeps the strongest relationship first.
+  const featuredRivalry = school?.SchoolSlug
+    ? getPilotRivalriesForSchool(school.SchoolSlug)
+        .find(({ rivalry }) => Boolean(getFullRivalryArticle(rivalry.id)))?.rivalry
+    : undefined;
   const theme = getSchoolCardTheme(school?.SchoolSlug ?? "", {
     PrimaryColor: school?.PrimaryColor,
     SecondaryColor: school?.SecondaryColor,
@@ -119,11 +127,13 @@ export default async function ExperiencePage({
   const storyParagraphs = !pilot && storyText ? storyText.split(/\n\s*\n/).map((paragraph: string) => paragraph.trim()).filter(Boolean) : null;
   return (
     <main className={styles.page}>
-      <div className={styles.breadcrumb}>
+      <nav className={styles.breadcrumb} aria-label="Breadcrumb">
         <Link href={`/schools/${school?.SchoolSlug}`} className={styles.schoolCrumb}><SchoolIdentityMark schoolSlug={school?.SchoolSlug ?? ""} schoolName={school?.SchoolName ?? ""} primary={theme.backgroundColor} secondary={school?.SecondaryColor} context="experience" variant="banner" fallback="none" />← {school?.SchoolName || "School"}</Link>
         <span aria-hidden="true">/</span>
-        <span>Experiences</span>
-      </div>
+        <Link href="/experiences">On Campus</Link>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{experience.experience_name}</span>
+      </nav>
 
       <header className={`${styles.hero} ${portraitHero ? styles.heroPortrait : ""} ${hero ? "" : styles.heroNoPhoto}`} style={{ backgroundColor: hero ? theme.backgroundColor : "#234448" }}>
         {hero && (
@@ -244,6 +254,19 @@ export default async function ExperiencePage({
             {officialUrl && <a href={officialUrl} target="_blank" rel="noopener noreferrer">{officialLabel} ↗</a>}
           </div>
         </section>
+
+        {featuredRivalry && (
+          <section className={styles.rivalryNext} aria-label="Another story worth discovering">
+            <div>
+              <p className={styles.sectionEyebrow}>Keep celebrating</p>
+              <h2>Discover another side of the story.</h2>
+              <p>There is more to every school than one tradition. Get to know a rivalry through the communities on both sides.</p>
+            </div>
+            <Link href={`/rivalries/${featuredRivalry.id}`}>
+              Explore {featuredRivalry.title} <span aria-hidden="true">→</span>
+            </Link>
+          </section>
+        )}
 
         {relatedExperiences && relatedExperiences.length > 0 && (
           <section className={styles.more}>
