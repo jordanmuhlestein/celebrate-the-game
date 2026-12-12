@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "louisiana-the-swamp",
+    "school": "louisiana",
+    "football": true,
+    "title": "The Swamp: A Football Stadium Below Sea Level",
+    "intro": "A stadium nickname can sound grand and mysterious until somebody explains how it started.",
+    "body": "A stadium nickname can sound grand and mysterious until somebody explains how it started.",
+    "official": null
+  },
+  {
+    "slug": "louisiana-tech-spirit-of-88",
+    "school": "louisiana-tech",
+    "football": true,
+    "title": "Spirit of '88: A Bronze Bulldog's Pregame Greeting",
+    "intro": "Before Louisiana Tech football players take the field, they pass a bronze Bulldog with a very particular meaning.",
+    "body": "Before Louisiana Tech football players take the field, they pass a bronze Bulldog with a very particular meaning.",
+    "official": null
+  },
+  {
+    "slug": "louisiana-tech-fire-bell",
+    "school": "louisiana-tech",
+    "football": true,
+    "title": "The Fire Bell: Louisiana Tech Remembers a Brave Bulldog",
+    "intro": "A bell has a natural way of capturing attention.",
+    "body": "A bell has a natural way of capturing attention.",
+    "official": null
+  }
+]

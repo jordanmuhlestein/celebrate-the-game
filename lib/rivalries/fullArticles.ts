@@ -1,3 +1,4 @@
+import { louisianaLouisianaTechBasketball, louisianaLouisianaTechBasketballArticle } from "./louisiana-louisiana-tech-basketball";
 import { jamesMadisonGeorgeMason, jamesMadisonGeorgeMasonArticle, marshallOhioBasketball, marshallOhioBasketballArticle } from "./sun-belt-final-basketball";
 import { coastalCharlestonSouthernBasketball, coastalCharlestonSouthernBasketballArticle, coastalWinthropBasketball, coastalWinthropBasketballArticle } from "./coastal-basketball";
 import { arkansasStateCentralArkansasBasketball, arkansasStateCentralArkansasBasketballArticle, arkansasStateLittleRockBasketball, arkansasStateLittleRockBasketballArticle } from "./arkansas-state-basketball";
@@ -26,6 +27,7 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [louisianaLouisianaTechBasketball.id]: louisianaLouisianaTechBasketballArticle,
   [jamesMadisonGeorgeMason.id]: jamesMadisonGeorgeMasonArticle,
   [marshallOhioBasketball.id]: marshallOhioBasketballArticle,
   [coastalWinthropBasketball.id]: coastalWinthropBasketballArticle,
