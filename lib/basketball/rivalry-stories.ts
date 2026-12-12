@@ -22,6 +22,29 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
       sources: [{ label: "ULM Athletics · Women’s visit to an in-state rival", href: "https://ulmwarhawks.com/news/2019/1/18/womens-basketball-visits-in-state-rival-ragin-cajuns.aspx" }],
     },
   },
+  "victory-cannon": {
+    women: {
+      schoolSlugs: ["central-michigan", "western-michigan"],
+      body: [
+        "Western Michigan called Central Michigan an in-state women’s basketball rival after their January 2026 meeting. Central’s promotion calendar also announced an Alumni Day against Western, making a home game in Mount Pleasant a chance to welcome earlier Chippewas players back.",
+        "A person who knows University Arena can give a visitor a look at the court in Kalamazoo. Give the Central Michigan fan a turn describing McGuirk and ask where they get their first look at the floor.",
+      ],
+      sources: [
+        { label: "Western Michigan Athletics · Women’s rivalry recap", href: "https://wmubroncos.com/news/2026/1/24/womens-basketball-womens-basketball-falls-to-in-state-rival-central-michigan.aspx" },
+        { label: "Central Michigan Athletics · Women’s rivalry and Alumni Day", href: "https://cmuchippewas.com/news/2026/12/3/wbb_promo-schedule" },
+      ],
+    },
+  },
+  "emu-cmu": {
+    women: {
+      schoolSlugs: ["central-michigan", "eastern-michigan"],
+      body: [
+        "Eastern Michigan’s 2026–27 women’s notes call Central Michigan a rival and list the Chippewas as a visitor to Ypsilanti. The teams give people who know the football matchup a second way to find one another during basketball season.",
+        "Ask a friend who knows the Gervin Center what they’d show a guest. At McGuirk, let the Central Michigan fan explain the walk and where they like to see the teams come out.",
+      ],
+      sources: [{ label: "Eastern Michigan Athletics · Women’s basketball notes name Central a rival", href: "https://emueagles.com/documents/download/2026/11/4/WBBNotes_2627_02_Purdue.pdf#page=5" }],
+    },
+  },
   "battle-i75": {
     men: {
       schoolSlugs: ["bowling-green", "toledo"],

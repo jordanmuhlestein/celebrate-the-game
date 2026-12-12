@@ -62,6 +62,14 @@ const baylorTcu = { id: "baylor-tcu-basketball", name: "Baylor–TCU rivalry", t
 const cyHawk = { id: "cy-hawk", name: "Cy-Hawk Series", teams: ["men", "women"], schools: ["iowa-state", "iowa"] } as const;
 const bedlam = { id: "bedlam", name: "Bedlam", teams: ["men", "women"], schools: ["oklahoma-state", "oklahoma"] } as const;
 const backyardBrawl = { id: "backyard-brawl", name: "Backyard Brawl", teams: ["men", "women"], schools: ["west-virginia", "pittsburgh"] } as const;
+const michiganMacTrophy: TeamRivalry = {
+  id: "michigan-mac-basketball",
+  name: "Michigan MAC Trophy",
+  teams: ["men"],
+  schools: ["central-michigan", "eastern-michigan", "western-michigan"],
+  standalone: true,
+};
+
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
   "appalachian-state": { id: "appstate-georgia-southern", name: "App State–Georgia Southern rivalry", teams: ["men"] },
   "georgia-southern": [
@@ -69,6 +77,19 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"] },
   ],
   "georgia-state": { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"], schools: ["georgia-southern"] },
+  "central-michigan": [
+    michiganMacTrophy,
+    { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
+    { id: "emu-cmu", name: "Central Michigan–Eastern Michigan rivalry", teams: ["women"] },
+  ],
+  "eastern-michigan": [
+    michiganMacTrophy,
+    { id: "emu-cmu", name: "Central Michigan–Eastern Michigan rivalry", teams: ["women"] },
+  ],
+  "western-michigan": [
+    michiganMacTrophy,
+    { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
+  ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
   "miami-(ohio)": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], schools: ["ball-state"], standalone: true },
   buffalo: { id: "buffalo-canisius-basketball", name: "Buffalo–Canisius rivalry", teams: ["men", "women"], standalone: true },
@@ -212,6 +233,9 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "central-michigan": { feature: "central-michigan-fire-up-chips", rivalry: "victory-cannon", title: "Victory Cannon" },
+  "eastern-michigan": { feature: "eastern-michigan-gray-turf", rivalry: "emu-cmu", title: "Eastern Michigan–Central Michigan rivalry" },
+  "western-michigan": { feature: "western-michigan-bronco-marching-band", rivalry: "victory-cannon", title: "Victory Cannon" },
   "ball-state": { feature: "ball-state-cardinal-walk" },
   buffalo: { feature: "buffalo-victory-walk" },
   "bowling-green": { feature: "bowling-green-falcon-marching-band", rivalry: "battle-i75", title: "Battle of I-75" },

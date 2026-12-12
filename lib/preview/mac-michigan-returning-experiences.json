@@ -1,0 +1,29 @@
+[
+  {
+    "school": "central-michigan",
+    "slug": "central-michigan-fire-up-chips",
+    "title": "Fire Up Chips: A Greeting Heard Across Mount Pleasant",
+    "intro": "A greeting becomes a university tradition when people can recognize it without even seeing who spoke.",
+    "body": "A greeting becomes a university tradition when people can recognize it without even seeing who spoke.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "eastern-michigan",
+    "slug": "eastern-michigan-gray-turf",
+    "title": "The Gray Field: Eastern Michigan's Football Parking Lot",
+    "intro": "Most football fields are green.",
+    "body": "Most football fields are green.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "western-michigan",
+    "slug": "western-michigan-bronco-marching-band",
+    "title": "The Bronco Marching Band: The Sound of Waldo Stadium",
+    "intro": "A football stadium can be seen from far away, but you learn what it feels like by listening.",
+    "body": "A football stadium can be seen from far away, but you learn what it feels like by listening.",
+    "football": true,
+    "official": null
+  }
+]

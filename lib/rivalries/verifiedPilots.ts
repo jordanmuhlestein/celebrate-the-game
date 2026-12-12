@@ -1,3 +1,4 @@
+import { michiganMacBasketball } from "./michigan-mac-basketball";
 import { ballStateMiamiBasketball, buffaloCanisiusBasketball } from "./mac-cardinals-bulls";
 import { southernMissLouisianaBasketball } from "./southern-miss-louisiana-basketball";
 import { i20Showdown } from "./i-20-showdown";
@@ -230,6 +231,7 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(michiganMacBasketball.schools.every(hasBasketballCoverage) ? [michiganMacBasketball] : []),
   ...(hasBasketballCoverage("ball-state") ? [ballStateMiamiBasketball] : []),
   ...(hasBasketballCoverage("buffalo") ? [buffaloCanisiusBasketball] : []),
   ...(southernMissLouisianaBasketball.schools.every(hasBasketballCoverage) ? [southernMissLouisianaBasketball] : []),
