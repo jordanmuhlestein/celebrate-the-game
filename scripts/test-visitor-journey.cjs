@@ -15,9 +15,11 @@ test("BYU-to-Utah rivalry journey has a published article", () => {
 
 test("Experience next-step only links to published rivalry articles", () => {
   const page = read("app/experiences/[slug]/page.tsx");
-  assert.match(page, /getPilotRivalriesForSchool\(school\.SchoolSlug\)/);
-  assert.match(page, /getFullRivalryArticle\(rivalry\.id\)/);
-  assert.match(page, /href=\{`\/rivalries\/\$\{featuredRivalry\.id\}`\}/);
+  const nextStory = read("app/experiences/[slug]/ExperienceRivalryNext.tsx");
+  assert.match(nextStory, /getPilotRivalriesForSchool\(schoolSlug\)/);
+  assert.match(nextStory, /getFullRivalryArticle\(rivalry\.id\)/);
+  assert.match(nextStory, /href=\{`\/rivalries\/\$\{featuredRivalry\.id\}`\}/);
+  assert.equal([...page.matchAll(/<ExperienceRivalryNext schoolSlug=/g)].length, 3);
   assert.match(page, /aria-label="Breadcrumb"/);
   assert.match(page, /href="\/experiences">On Campus<\/Link>/);
 });
