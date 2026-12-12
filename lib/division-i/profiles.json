@@ -2534,9 +2534,8 @@
         "hex": "#752936"
       },
       {
-        "name": "Silver",
-        "hex": "#BDBCBC",
-        "approximate": true
+        "name": "Silver (30% Gray)",
+        "hex": "#B3B3B3"
       }
     ],
     "sources": [
@@ -2551,6 +2550,10 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/bellarmine-university-colors/"
+      },
+      {
+        "label": "University brand standards, 30% gray representation of Silver",
+        "url": "https://www.bellarmine.edu/university-communication/brand-standard/university-colors.php"
       }
     ]
   },
@@ -3439,9 +3442,8 @@
     "intro": "Campbell University traces its roots to 1887 in Buies Creek. The Fighting Camels compete in the Coastal Athletic Association.",
     "colors": [
       {
-        "name": "Orange",
-        "hex": "#E87722",
-        "approximate": true
+        "name": "Orange (PMS 172 C)",
+        "hex": "#FB471F"
       },
       {
         "name": "Black",
@@ -4678,14 +4680,12 @@
     "intro": "Canisius University traces its roots to 1870 in Buffalo. The Golden Griffins compete in the Metro Conference.",
     "colors": [
       {
-        "name": "Blue (PMS 289)",
-        "hex": "#0E2756",
-        "approximate": true
+        "name": "Blue",
+        "hex": "#00306B"
       },
       {
-        "name": "Gold (PMS 124)",
-        "hex": "#FFBA00",
-        "approximate": true
+        "name": "Gold",
+        "hex": "#ECAC00"
       }
     ],
     "sources": [
@@ -4700,6 +4700,10 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/canisius-college-colors/"
+      },
+      {
+        "label": "GoGriffs athletics color post, September 12, 2025",
+        "url": "https://www.instagram.com/gogriffs/"
       }
     ]
   },
@@ -5471,14 +5475,12 @@
     "intro": "Belmont University traces its roots to 1890 in Nashville. The Bruins compete in the Missouri Valley Conference.",
     "colors": [
       {
-        "name": "Blue",
-        "hex": "#002469",
-        "approximate": true
+        "name": "Belmont Blue",
+        "hex": "#001D54"
       },
       {
-        "name": "Red",
-        "hex": "#C9262D",
-        "approximate": true
+        "name": "Belmont Red",
+        "hex": "#B21029"
       }
     ],
     "sources": [
@@ -5501,6 +5503,10 @@
       {
         "label": "School, athletics, or conference reference",
         "url": "https://www.belmont.edu/about/history.html"
+      },
+      {
+        "label": "Missouri Valley Conference athletics brand guide",
+        "url": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2026/9/15/Style_Guide_Full_Version_Updated_9_15_26_.pdf#page=19"
       }
     ]
   },
@@ -7468,8 +7474,7 @@
       },
       {
         "name": "Old Gold",
-        "hex": "#C99700",
-        "approximate": true
+        "hex": "#C99700"
       }
     ],
     "sources": [
@@ -7484,6 +7489,10 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/alabama-state-university-colors/"
+      },
+      {
+        "label": "University brand guidelines, Old Gold",
+        "url": "https://www.alasu.edu/administration/institutional-effectiveness/marketing-and-strategic-communications/brand-guidelines.pdf#page=13"
       }
     ]
   },
@@ -7528,14 +7537,12 @@
     "intro": "Bethune-Cookman University traces its roots to 1904 in Daytona Beach. The Wildcats compete in the Southwestern Athletic Conference.",
     "colors": [
       {
-        "name": "Maroon (PMS 209)",
-        "hex": "#6F263D",
-        "approximate": true
+        "name": "Maroon",
+        "hex": "#6F263D"
       },
       {
-        "name": "Gold (PMS 130)",
-        "hex": "#F2A900",
-        "approximate": true
+        "name": "Florida Sun Gold (PMS 130)",
+        "hex": "#F2A900"
       }
     ],
     "sources": [
@@ -7550,6 +7557,10 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/bethune-cookman-university-colors/"
+      },
+      {
+        "label": "Bethune-Cookman Athletics color palette",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bcuathletics.com/documents/2024/12/5/BCU_Style_Guide_2025_26.pdf#page=5"
       }
     ]
   },
