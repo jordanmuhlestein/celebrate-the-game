@@ -1,3 +1,4 @@
+import { ecuUncwBasketball, hornetsNestBasketball } from "./carolina-basketball";
 import { cincinnatiXavierBasketball } from "./cincinnati-xavier-basketball";
 import { hasBasketballCoverage } from "@/lib/basketball/pilot";
 import { baylorTcuBasketball } from "./baylor-tcu-basketball";
@@ -220,12 +221,16 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(hasBasketballCoverage("charlotte") ? [hornetsNestBasketball] : []),
+  ...(hasBasketballCoverage("east-carolina") ? [ecuUncwBasketball] : []),
   ...(hasBasketballCoverage("cincinnati") ? [cincinnatiXavierBasketball] : []),
   ...(baylorTcuBasketball.schools.every(hasBasketballCoverage) ? [baylorTcuBasketball] : []),
 ];
 
 /** These universities are intentionally outside the 138-school directory. */
 export const externalRivalrySchools: Readonly<Record<string, {name: string; url: string}>> = {
+  davidson: { name: "Davidson College", url: "https://davidsonwildcats.com/" },
+  "unc-wilmington": { name: "University of North Carolina Wilmington", url: "https://uncwsports.com/" },
   xavier: { name: "Xavier University", url: "https://goxavier.com/" },
   "uc-davis": { name: "University of California, Davis", url: "https://ucdavisaggies.com/" },
   "south-dakota-state": { name: "South Dakota State University", url: "https://gojacks.com/" },

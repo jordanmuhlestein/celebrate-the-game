@@ -63,6 +63,8 @@ const cyHawk = { id: "cy-hawk", name: "Cy-Hawk Series", teams: ["men", "women"],
 const bedlam = { id: "bedlam", name: "Bedlam", teams: ["men", "women"], schools: ["oklahoma-state", "oklahoma"] } as const;
 const backyardBrawl = { id: "backyard-brawl", name: "Backyard Brawl", teams: ["men", "women"], schools: ["west-virginia", "pittsburgh"] } as const;
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  charlotte: { id: "battle-for-the-hornets-nest", name: "Battle for the Hornets’ Nest", teams: ["men"], standalone: true },
+  "east-carolina": { id: "east-carolina-uncw-basketball", name: "East Carolina–UNCW rivalry", teams: ["men"], standalone: true },
   tulane: { id: "battle-for-the-bell", name: "Tulane–Southern Miss rivalry", teams: ["men"] },
   memphis: { id: "battle-for-the-bones", name: "Memphis–UAB rivalry", teams: ["men"] },
   cincinnati: { id: "cincinnati-xavier-basketball", name: "Crosstown Shootout", teams: ["men", "women"], standalone: true },
@@ -155,6 +157,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  charlotte: { feature: "charlotte-niner-walk" },
+  "east-carolina": { feature: "east-carolina-no-quarter-flag", experience: "east-carolina-jolly-roger" },
   uab: { feature: "uab-blazer-walk", experience: "uab-blazer-village", rivalry: "battle-for-the-bones", title: "Battle for the Bones" },
   rice: { feature: "rice-train-horn", rivalry: "bayou-bucket", title: "Bayou Bucket Classic" },
   tulsa: { feature: "tulsa-wave-the-flag", rivalry: "tulsa-okstate", title: "Tulsa–Oklahoma State rivalry" },
