@@ -7796,8 +7796,7 @@
       },
       {
         "name": "Gold",
-        "hex": "#EEB310",
-        "approximate": true
+        "hex": "#FDB913"
       }
     ],
     "sources": [
@@ -7814,8 +7813,8 @@
         "url": "https://uapb.edu/administration/institutional-advancement/office-of-communications/branding-standards/"
       },
       {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/university-of-arkansas-pine-bluff-colors/"
+        "label": "UAPB branding standards, primary digital colors",
+        "url": "https://uapb.edu/administration/institutional-advancement/office-of-communications/branding-standards/#colors"
       }
     ]
   },
