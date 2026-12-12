@@ -703,10 +703,6 @@
           "scope": "Rifle"
         },
         {
-          "slug": "north-georgia",
-          "scope": "Rifle"
-        },
-        {
           "slug": "liberty",
           "scope": "Men’s soccer"
         }
@@ -1336,7 +1332,7 @@
     "eiwa": {
       "shortName": "EIWA",
       "introduction": "The EIWA brings together men’s wrestling programs from the Northeast and Mid-Atlantic. Its championship gives these campuses a shared stage each spring.",
-      "historySource": "https://web3.ncaa.org/directory/orgDetail?id=850",
+      "historySource": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lehighsports.com/documents/2026/10/22/Wrestling_Record_Book_102226.pdf#page=6",
       "membershipSource": "https://web3.ncaa.org/directory/orgDetail?id=850",
       "colors": {
         "primary": "#16417D",
@@ -1489,7 +1485,7 @@
     },
     "mit": {
       "name": "MIT",
-      "href": "https://mitathletics.com/sports/womens-crew",
+      "href": "https://mitathletics.com/sports/womens-openweight-crew",
       "colors": {
         "primary": "#A31F34",
         "secondary": "#8A8B8C"
@@ -1517,14 +1513,6 @@
       "colors": {
         "primary": "#0065A6",
         "secondary": "#E22B28"
-      }
-    },
-    "north-georgia": {
-      "name": "University of North Georgia",
-      "href": "https://ungathletics.com/sports/rifle",
-      "colors": {
-        "primary": "#003A5D",
-        "secondary": "#FFCB05"
       }
     },
     "augustana-sd": {
@@ -1569,7 +1557,7 @@
     },
     "ferris-state": {
       "name": "Ferris State University",
-      "href": "https://ferrisstatebulldogs.com/",
+      "href": "https://www.ferrisstatebulldogs.com/sports/mice/2026-27/schedule",
       "colors": {
         "primary": "#BA0C2F",
         "secondary": "#FFC72C"
