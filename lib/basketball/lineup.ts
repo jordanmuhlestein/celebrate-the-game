@@ -91,7 +91,15 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
   ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
-  "miami-(ohio)": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], schools: ["ball-state"], standalone: true },
+  "miami-(ohio)": [
+    { id: "battle-of-the-bricks", name: "Battle of the Bricks", teams: ["men", "women"], schools: ["miami-(ohio)", "ohio"] },
+    { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], schools: ["ball-state"], standalone: true },
+  ],
+  ohio: [
+    { id: "battle-of-the-bricks", name: "Battle of the Bricks", teams: ["men", "women"], schools: ["miami-(ohio)", "ohio"] },
+    { id: "marshall-ohio-basketball", name: "Marshall–Ohio rivalry", teams: ["men"], schools: ["marshall"], standalone: true },
+  ],
+  umass: { id: "umass-rhode-island-basketball", name: "UMass–Rhode Island rivalry", teams: ["men", "women"], standalone: true },
   buffalo: { id: "buffalo-canisius-basketball", name: "Buffalo–Canisius rivalry", teams: ["men", "women"], standalone: true },
   "bowling-green": { id: "battle-i75", name: "Battle of I-75", teams: ["men", "women"], schools: ["bowling-green", "toledo"] },
   toledo: { id: "battle-i75", name: "Battle of I-75", teams: ["men", "women"], schools: ["bowling-green", "toledo"] },
@@ -233,6 +241,9 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "miami-(ohio)": { feature: "miami-ohio-cradle-of-coaches", rivalry: "battle-of-the-bricks", title: "Battle of the Bricks" },
+  ohio: { feature: "ohio-marching-110", rivalry: "battle-of-the-bricks", title: "Battle of the Bricks" },
+  umass: { feature: "umass-minuteman-band" },
   "central-michigan": { feature: "central-michigan-fire-up-chips", rivalry: "victory-cannon", title: "Victory Cannon" },
   "eastern-michigan": { feature: "eastern-michigan-gray-turf", rivalry: "emu-cmu", title: "Eastern Michigan–Central Michigan rivalry" },
   "western-michigan": { feature: "western-michigan-bronco-marching-band", rivalry: "victory-cannon", title: "Victory Cannon" },

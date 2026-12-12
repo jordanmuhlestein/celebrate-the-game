@@ -22,6 +22,24 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
       sources: [{ label: "ULM Athletics · Women’s visit to an in-state rival", href: "https://ulmwarhawks.com/news/2019/1/18/womens-basketball-visits-in-state-rival-ragin-cajuns.aspx" }],
     },
   },
+  "battle-of-the-bricks": {
+    men: {
+      schoolSlugs: ["miami-(ohio)", "ohio"],
+      body: [
+        "Ohio announced that its March 2026 men’s regular-season finale against Miami would be televised nationally as the Battle of the Bricks. The schools gave people another reason to watch the rivalry from the Convo in Athens or from home.",
+        "Ask somebody from Oxford what they would point out to a guest at Millett Hall. In Athens, let an Ohio fan take the lead on the walk to the court.",
+      ],
+      sources: [{ label: "Ohio Athletics · The 2026 men’s and women’s Battle of the Bricks", href: "https://ohiobobcats.com/news/2026/2/23/mens-basketball-both-mens-and-womens-basketball-battle-of-the-bricks-regular-season-finales-selected-for-national-television" }],
+    },
+    women: {
+      schoolSlugs: ["miami-(ohio)", "ohio"],
+      body: [
+        "The Ohio women welcomed Miami to the Convo for a Battle of the Bricks game in March 2026. Basketball gives fans in both towns a winter trip with its own crowds and meeting places.",
+        "Take a young fan and give them a chance to hear what a visitor usually sees at their home arena. They can choose something to look for on a return trip.",
+      ],
+      sources: [{ label: "Ohio Athletics · Women’s rivalry game in Athens", href: "https://ohiobobcats.com/news/2026/3/8/womens-basketball-ohio-womens-basketball-ends-regular-season-with-77-62-victory-over-rival-miami" }],
+    },
+  },
   "victory-cannon": {
     women: {
       schoolSlugs: ["central-michigan", "western-michigan"],
