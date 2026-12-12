@@ -69,6 +69,9 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"] },
   ],
   "georgia-state": { id: "georgia-grown-bowl", name: "Georgia Southern–Georgia State rivalry", teams: ["men", "women"], schools: ["georgia-southern"] },
+  "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
+  "miami-(ohio)": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], schools: ["ball-state"], standalone: true },
+  buffalo: { id: "buffalo-canisius-basketball", name: "Buffalo–Canisius rivalry", teams: ["men", "women"], standalone: true },
   "bowling-green": { id: "battle-i75", name: "Battle of I-75", teams: ["men", "women"], schools: ["bowling-green", "toledo"] },
   toledo: { id: "battle-i75", name: "Battle of I-75", teams: ["men", "women"], schools: ["bowling-green", "toledo"] },
   akron: { id: "battle-wagon-wheel", name: "Akron–Kent State rivalry", teams: ["men", "women"], schools: ["akron", "kent-state"] },
@@ -209,6 +212,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "ball-state": { feature: "ball-state-cardinal-walk" },
+  buffalo: { feature: "buffalo-victory-walk" },
   "bowling-green": { feature: "bowling-green-falcon-marching-band", rivalry: "battle-i75", title: "Battle of I-75" },
   toledo: { feature: "toledo-rocket-cannon", rivalry: "battle-i75", title: "Battle of I-75" },
   akron: { feature: "akron-wagon-wheel", rivalry: "battle-wagon-wheel", title: "Battle for the Wagon Wheel" },

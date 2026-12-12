@@ -1,0 +1,20 @@
+[
+  {
+    "school": "ball-state",
+    "slug": "ball-state-cardinal-walk",
+    "title": "Cardinal Walk: A Welcome Through CharlieTown",
+    "intro": "At Ball State football games, one of the first celebrations happens before the players put on their helmets.",
+    "body": "At Ball State football games, one of the first celebrations happens before the players put on their helmets.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "buffalo",
+    "slug": "buffalo-victory-walk",
+    "title": "Victory Walk: A Buffalo Welcome Before Kickoff",
+    "intro": "Long before the football reaches the air, Buffalo has another moment worth watching.",
+    "body": "Long before the football reaches the air, Buffalo has another moment worth watching.",
+    "football": true,
+    "official": null
+  }
+]
