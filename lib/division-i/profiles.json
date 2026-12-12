@@ -7498,14 +7498,12 @@
     "intro": "Alcorn State University traces its roots to 1871 in Lorman. The Braves compete in the Southwestern Athletic Conference.",
     "colors": [
       {
-        "name": "Purple",
-        "hex": "#46166A",
-        "approximate": true
+        "name": "Purple (PMS 269)",
+        "hex": "#512D6D"
       },
       {
-        "name": "Gold",
-        "hex": "#E9A713",
-        "approximate": true
+        "name": "Gold (PMS 131)",
+        "hex": "#CC8A00"
       }
     ],
     "sources": [
@@ -7516,10 +7514,6 @@
       {
         "label": "Branding reference",
         "url": "https://www.alcorn.edu/marketing-and-communication/identity-standards/"
-      },
-      {
-        "label": "Third-party digital swatch reference",
-        "url": "https://usteamcolors.com/alcorn-state-university-colors/"
       }
     ]
   },
