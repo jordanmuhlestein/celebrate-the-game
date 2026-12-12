@@ -1,3 +1,4 @@
+import { hawaiiHiloBasketball, niuUicBasketball, niuWesternIllinoisBasketball } from "./fbs-completion-basketball";
 import { airForceArmyBasketball, airForceNavyBasketball, wyomingColoradoStateBasketball } from "./fbs-air-force-wyoming-basketball";
 import { samHoustonSfaBasketball } from "./sam-houston-sfa-basketball";
 import { libertyRadfordBasketball } from "./liberty-radford-basketball";
@@ -236,6 +237,8 @@ export const pilotSchools: Readonly<Record<string, string>> = {
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
+  ...(hasBasketballCoverage("hawaii") ? [hawaiiHiloBasketball] : []),
+  ...(hasBasketballCoverage("northern-illinois") ? [niuUicBasketball, niuWesternIllinoisBasketball] : []),
   ...(hasBasketballCoverage("air-force") && hasBasketballCoverage("army") ? [airForceArmyBasketball] : []),
   ...(hasBasketballCoverage("air-force") && hasBasketballCoverage("navy") ? [airForceNavyBasketball] : []),
   ...(hasBasketballCoverage("wyoming") && hasBasketballCoverage("colorado-state") ? [wyomingColoradoStateBasketball] : []),
@@ -263,6 +266,7 @@ export const allVerifiedRivalries: readonly RivalryPilot[] = [
 
 /** These universities are intentionally outside the 138-school directory. */
 export const externalRivalrySchools: Readonly<Record<string, {name: string; url: string}>> = {
+  "hawaii-hilo": { name: "University of Hawai‘i at Hilo", url: "https://hiloathletics.com/" },
   radford: { name: "Radford University", url: "https://radfordathletics.com/" },
   "southern-illinois": { name: "Southern Illinois University Carbondale", url: "https://siusalukis.com/" },
   "delaware-state": { name: "Delaware State University", url: "https://dsuhornets.com/" },

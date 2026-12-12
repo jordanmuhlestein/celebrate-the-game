@@ -1,3 +1,4 @@
+import { hawaiiHiloBasketball, hawaiiHiloBasketballArticle, niuUicBasketball, niuUicBasketballArticle, niuWesternIllinoisBasketball, niuWesternIllinoisBasketballArticle } from "./fbs-completion-basketball";
 import { airForceArmyBasketball, airForceArmyBasketballArticle, airForceNavyBasketball, airForceNavyBasketballArticle, wyomingColoradoStateBasketball, wyomingColoradoStateBasketballArticle } from "./fbs-air-force-wyoming-basketball";
 import { samHoustonSfaBasketball, samHoustonSfaBasketballArticle } from "./sam-houston-sfa-basketball";
 import { libertyRadfordBasketball, libertyRadfordBasketballArticle } from "./liberty-radford-basketball";
@@ -36,6 +37,9 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [hawaiiHiloBasketball.id]: hawaiiHiloBasketballArticle,
+  [niuUicBasketball.id]: niuUicBasketballArticle,
+  [niuWesternIllinoisBasketball.id]: niuWesternIllinoisBasketballArticle,
   [airForceArmyBasketball.id]: airForceArmyBasketballArticle,
   [airForceNavyBasketball.id]: airForceNavyBasketballArticle,
   [wyomingColoradoStateBasketball.id]: wyomingColoradoStateBasketballArticle,

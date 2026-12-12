@@ -4,6 +4,55 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "valley-trophy-fresno-san-jose": {
+    men: {
+      schoolSlugs: ["san-jose-state-", "fresno-state"],
+      body: [
+        "San José State called out Fresno State as Rivalry Game on its 2026–27 men’s basketball promotions calendar. Basketball gives Spartans and Bulldogs fans a winter trip with a different set of seats and stories.",
+        "Ask a visitor which court they know better. At Seventh and San Carlos, give the newest person in the group time to take their first look across the floor.",
+      ],
+      sources: [{ label: "San José State Athletics · Men’s basketball rivalry promotion", href: "https://app.sjsuspartans.com/MBB26Promotions" }],
+    },
+  },
+  "ndsu-sdsu": {
+    men: {
+      schoolSlugs: ["north-dakota-state"],
+      body: [
+        "North Dakota State called South Dakota State a league rival ahead of a December 2012 men’s game in Fargo. The two schools have a basketball history that gives Bison and Jackrabbits fans a winter trip.",
+        "Give each fan a chance to tell you which home court they know and what they would show a visitor sitting with them for the first time.",
+      ],
+      sources: [{ label: "North Dakota State Athletics · Men’s Summit League rivalry", href: "https://gobison.com/news/2012/10/16/51161" }],
+    },
+    women: {
+      schoolSlugs: ["north-dakota-state"],
+      body: [
+        "North Dakota State also called South Dakota State a women’s league rival when the Bison traveled to see the Jackrabbits in February 2016. NDSU put a Stripe Out on its schedule for the January 2027 home game with South Dakota State.",
+        "Ask the person who made the trip what they saw from their seats, then give a visitor from the other school a turn describing the game.",
+      ],
+      sources: [
+        { label: "North Dakota State Athletics · Women’s Summit League rivalry", href: "https://gobison.com/news/2016/2/5/WBB_0205162629" },
+        { label: "North Dakota State Athletics · 2026–27 women’s basketball promotions", href: "https://gobison.com/news/2026/10/20/womens-basketball-ndsu-womens-basketball-announces-promotional-schedule-for-2026-27-season" },
+      ],
+    },
+  },
+  "sacstate-ucdavis": {
+    men: {
+      schoolSlugs: ["sacramento-state"],
+      body: [
+        "Sacramento State called the December 2024 men’s matchup at the Nest the basketball version of the Causeway Classic. The Hornets counted it as their 122nd meeting with the Aggies.",
+        "A person who remembers the Nest can describe what the old basketball home looked like. In Davis, ask an Aggies fan what they’d point out to a Hornets visitor.",
+      ],
+      sources: [{ label: "Sacramento State Athletics · Men’s Causeway Classic at the Nest", href: "https://hornetsports.com/news/2024/12/12/mens-basketball-mens-basketball-hosts-uc-davis-on-saturday-at-7-pm-122nd-meeting-between-rivals.aspx" }],
+    },
+    women: {
+      schoolSlugs: ["sacramento-state"],
+      body: [
+        "The Hornets called UC Davis a Causeway rival ahead of the women’s November 2024 game in Davis. Making the trip for the women gives both schools a chance to tell a basketball story about their neighbor.",
+        "Let an Aggies fan tell you where they would meet someone at home. A Hornet who knows the Pavilion can do the same for a first-time visitor in Sacramento.",
+      ],
+      sources: [{ label: "Sacramento State Athletics · Women’s Causeway rivalry", href: "https://hornetsports.com/news/2024/11/19/womens-basketball-causeway-rivals-next-for-womens-basketball.aspx" }],
+    },
+  },
   "fremont-cannon": {
     men: {
       schoolSlugs: ["nevada-reno", "nevada---las-vegas"],
