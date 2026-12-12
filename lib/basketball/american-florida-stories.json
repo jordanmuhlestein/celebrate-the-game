@@ -1,0 +1,195 @@
+{
+  "sources": {
+    "american-florida-1": [
+      "Florida Atlantic Athletics, arena history and opening dates",
+      "https://fausports.com/sports/2018/5/25/facilities-fau-arena-html"
+    ],
+    "american-florida-2": [
+      "Florida Atlantic Athletics, women’s basketball record book",
+      "https://fausports.com/documents/download/2025/12/28/2025-26_Florida_Atlantic_WBB_Record_Book.pdf#page=1"
+    ],
+    "american-florida-3": [
+      "Yuengling Center, opening, original roof and current tenants",
+      "https://www.yuenglingcenter.com/about/"
+    ],
+    "american-florida-4": [
+      "Florida Atlantic Athletics, 2023 alumni watch parties",
+      "https://fausports.com/news/2023/3/29/fau-alumni-association-to-host-final-four-watch-parties"
+    ],
+    "american-florida-5": [
+      "South Florida Athletics, international roster history in 2025–26 game notes",
+      "https://gousfbulls.com/documents/download/2026/3/6/USF_WBB_Game_Notes_-_31_-_Tulane.pdf#page=7"
+    ],
+    "florida-baldwin": [
+      "Florida Atlantic Foundation, Eleanor R. Baldwin Arena naming",
+      "https://fauf.fau.edu/articles/eleanor-r-baldwin-makes-7-5-million-gift-to-name-arena/"
+    ],
+    "florida-promos": [
+      "South Florida Athletics, 2026–27 promotions and home-opening doubleheader",
+      "https://gousfbulls.com/news/2026/11/4/south-florida-womens-basketball-unveils-2026-27-promotional-schedule"
+    ]
+  },
+  "articles": {
+    "florida-atlantic-women": {
+      "title": "The Owls who opened the Burrow",
+      "refs": [
+        "american-florida-1",
+        "american-florida-2"
+      ],
+      "body": [
+        "Ask an Owls fan when basketball started in the Burrow and they can give you two answers. Florida Atlantic’s women played there in December 1984. The men joined them four years later. The first women’s game was Dec. 6, and that winter was the program’s first season. If you’re taking a child to a game in Boca Raton today, tell them who got to see the room first and ask what it would be like to be the first team to play there.",
+        "A court can feel familiar to people who have only known the building by one name. The names on this one have changed. Florida Atlantic now calls it Abessinio Court at Eleanor R. Baldwin Arena. The athletics department still uses the Burrow, a name a young fan can carry away after one visit. Ask somebody who came in earlier years which name they say when they make plans with friends. You might hear two people talk about the same building as if they remembered a different place.",
+        "The women’s first year gives you a reason to pay attention to the people seeing it all for the first time. Somebody at that December game had to find out which way the Owls would go in the first half. People picking seats together now still get to have that little moment of discovery. Let the youngest fan decide what they want to see while the teams are warming up. They may choose to watch somebody making passes near the basket or see where the players go when it’s time to come off the floor.",
+        "On your way home, ask what would make them want to come back. They may tell you about a sound they remember, or a friend they’d like to bring along. You can give them a piece of school history in return. The next time someone asks who opened the Burrow for basketball, they’ll know which Owls got there first."
+      ],
+      "school": "florida-atlantic",
+      "sports": [
+        "women"
+      ],
+      "deck": "The women played the first basketball game in the Burrow."
+    },
+    "usf-men": {
+      "title": "The building Tampa knew as the Sun Dome",
+      "refs": [
+        "american-florida-3"
+      ],
+      "body": [
+        "A longtime Bulls fan can tell you where to go for a South Florida men’s basketball game and call the building by a name you won’t see on the ticket. The Yuengling Center opened in November 1980 as the USF Sun Dome. The first event was an Alice Cooper concert. For somebody who knows the place from a game, that’s a good reminder that other people in Tampa learned their way to the same doors for their own reasons.",
+        "The original building had an inflatable roof. It has since been replaced with a permanent structure, one of several changes made during the arena’s life. The shape of the story is familiar to anybody who has showed up to an old home gym after being away for a long time. The person they went with may remember the roof first. They might remember a spot where everybody used to wait or how quickly they could see the court when they found the right aisle.",
+        "Ask two South Florida fans who know different versions of the building to show you their usual route. A student may call the place the Yuengling Center because that’s the name they read when they look for a ticket. A family member who came years earlier might still say Sun Dome. Ask when each of them first walked inside and what they came to see. The same building can hold both answers.",
+        "There’s still a game to watch while you’re there. Give a new fan a minute to choose something they can follow, such as where South Florida’s players go after a timeout. Let them tell you what they caught during the next break. When you come back for another Bulls game, see if that person can show you where they sat or which part of the court they were watching. They’ll have their own story to add the next time somebody explains what the Sun Dome was like."
+      ],
+      "school": "usf",
+      "sports": [
+        "men"
+      ],
+      "deck": "A Tampa basketball home carries memories of its days as the Sun Dome."
+    },
+    "florida-atlantic-men": {
+      "title": "When watching the Owls became a night out",
+      "refs": [
+        "american-florida-4",
+        "american-florida-1"
+      ],
+      "body": [
+        "In the spring of 2023, a Florida Atlantic fan could look for a place to watch the Owls in a city far from Boca Raton. The university’s alumni association announced watch parties around the country for the men’s Final Four game against San Diego State. That part of the trip is worth remembering alongside what happened on the floor. People who had never shared a game night could look for the same address and spend an evening getting to know each other.",
+        "The team already had a home with room for people to find their own routines. The men played their first game in the arena now known as the Burrow in 1988. Some Florida Atlantic graduates might have known the building from another team or a different part of their time on campus. A watch party offered a different way for those memories to come up. A fan who had been to the Burrow could explain what the court looks like from the stands to somebody who had heard about it from family.",
+        "You can borrow the idea on an ordinary night during the season. Ask a few fans what they would do if they were going to the game in Boca Raton. Let one person choose where to gather, and another bring a story about the first Owls game they saw. A new fan can find the broadcast details on the team’s schedule and take charge of making sure everybody knows when to come.",
+        "When the teams start to warm up, give the youngest person time to learn which side to follow. They can tell you the things that stand out when they don’t know the whole story yet. Then, if you do find a date to visit the Burrow together, ask them to spot something familiar from that evening. Florida Atlantic’s 2023 watch parties began with a game on a screen. There’s a straightforward pleasure in finding a few people to watch the next one with, wherever you live."
+      ],
+      "school": "florida-atlantic",
+      "sports": [
+        "men"
+      ],
+      "deck": "The Owls’ 2023 run brought alumni together around the country."
+    },
+    "usf-women": {
+      "title": "How far the Bulls brought their game",
+      "refs": [
+        "american-florida-5",
+        "american-florida-3"
+      ],
+      "body": [
+        "Before a South Florida women’s game, take a look at the hometowns on the roster. The city written beside a player’s name might be somewhere you’ve passed through, or it might give you a place to look up with a child before the game. South Florida’s 2025–26 notes collected examples of players who came from outside the United States over the years. That list is one way to see how much traveling can be involved before teammates share a floor in Tampa.",
+        "For a fan in Florida, the first thing the roster can do is start a conversation. A child who knows somebody from a different part of the world may wonder what basketball looks like there. Someone who used to play in another country might remember a smaller court or the people who would meet them outside after a game. Give them time to describe the place before everybody turns their attention back to what’s happening in Tampa.",
+        "Once you’re in your seats at the Yuengling Center, ask everyone in your group to pick a Bull to follow for a few minutes. Tell them to watch the way that player lets somebody else know where to move. A player can point toward a spot, react to a teammate’s gesture or come back to help on defense. At the break, see if each person followed the same play or came away with a different idea about how the team worked together.",
+        "An international roster also gives somebody watching from home a reason to ask where a South Florida game will be shown. A relative may be following from a different time zone. A visitor in Tampa may see an athlete from somewhere that means something to their family. When you talk about the game afterward, tell someone how you came to pick the player you watched. A city’s name in a program can lead to a story about how many paths can end up on the same basketball floor."
+      ],
+      "school": "usf",
+      "sports": [
+        "women"
+      ],
+      "deck": "The Bulls’ roster gives Tampa fans a reason to look farther afield."
+    }
+  },
+  "experiences": [
+    {
+      "title": "Find the Burrow on the Boca Raton campus",
+      "refs": [
+        "american-florida-1",
+        "american-florida-2",
+        "florida-baldwin"
+      ],
+      "body": [
+        "Start by comparing the name on your ticket with the name a Florida Atlantic fan gives you when you ask where to meet. The Burrow is the nickname for the building the university calls Eleanor R. Baldwin Arena. The floor inside is Abessinio Court. If someone in your group is getting directions from a friend who knows the campus, having the names together makes it easier to know you are all heading for the same game.",
+        "Make time to get your bearings on the way there. The arena’s official visitor page gives directions, parking information and links for both teams. Give the first person to arrive a landmark to look for and decide how you will find everyone else before going inside. A young fan can tell you which of the names they remembered on the walk and look for it again when they find the court.",
+        "Come through the doors with one bit of history to share. Florida Atlantic’s women opened the building for basketball with a game against Bethune-Cookman in December 1984. The men played their first game there in November 1988. A Boca Raton supporter, Eleanor R. Baldwin, gave the university a different story to tell about the same building when it announced the naming in her honor in 2022. Ask somebody who has visited more than once what they still call the room.",
+        "Once you’re seated, give the new visitor a few minutes to look around. They might remember the place from where they could see the benches or from the first time they heard the ball hit the floor. You can make the same trip to see the other Owls team later in the season. Ask the person who learned the way on the first visit to take the lead next time. They can show somebody where you met and tell them what to look for when the floor comes into view."
+      ],
+      "school": "florida-atlantic",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "fau-find-the-burrow",
+      "venue": "Eleanor R. Baldwin Arena, Boca Raton",
+      "deck": "Find the home of both Owls basketball teams and learn the names fans use for it.",
+      "visit": "Check Florida Atlantic’s current game listing and the arena’s directions, parking and ticket guidance."
+    },
+    {
+      "title": "Make an Owls basketball watch party",
+      "refs": [
+        "american-florida-4",
+        "american-florida-1"
+      ],
+      "body": [
+        "In 2023, the Florida Atlantic alumni association announced watch parties for the men’s game against San Diego State in the Final Four. Fans could look for a gathering without having to travel to the tournament. You can use that same idea on a night when the Owls are playing and the person you want to watch with lives far from Boca Raton. Check the schedule and see which date gives everybody a chance to join.",
+        "Pick the place and confirm how you’ll watch before you invite the whole group. If you’re meeting somewhere public, ask whether the game will be available and whether a family can sit together. If you’re at someone’s home, give the newest fan a job they can do without knowing the roster. They can make a welcome sign or help someone who’s joining from another time zone figure out when to call.",
+        "A watch party also gives somebody a chance to tell a story about the crowd at the Burrow. If there’s an Owls fan who has been there, ask what they remember about the room. A visitor who saw Florida Atlantic play at a different school may have a story about the people they sat beside. Give someone who is new to Florida Atlantic the first chance to say what catches their attention when the game comes on.",
+        "Leave a little time afterward for everyone to choose something they’d remember if you watched together again. It might be a good play that started with a pass, a kid who learned a new player’s name, or a friend who got to tell a story they rarely get asked about. The alumni events in 2023 had one date to gather around. A group that has found an easy way to watch the Owls together can keep an eye out for another one. Next time, let somebody else choose where to meet."
+      ],
+      "school": "florida-atlantic",
+      "sports": [
+        "men"
+      ],
+      "id": "fau-basketball-watch-party",
+      "venue": "Wherever Florida Atlantic fans gather",
+      "deck": "Bring a little of the Florida Atlantic alumni watch-party experience to a game you can share from home.",
+      "visit": "Use Florida Atlantic’s current men’s schedule for the time and broadcast, and check the alumni association for organized gatherings."
+    },
+    {
+      "title": "See both Bulls teams at the old Sun Dome",
+      "refs": [
+        "american-florida-3",
+        "florida-promos"
+      ],
+      "body": [
+        "Start with two South Florida schedules and look for dates you can share. The women’s 2026 home opener against Furman was part of a doubleheader celebration at the Yuengling Center. A game like that gives a group an unusual chance to see both sets of Bulls on the same trip. Check the current schedules to see whether a doubleheader is on offer, and confirm ticket and entry details before promising anyone a second game.",
+        "There’s also a way to do it over two visits. Have one person pick a women’s game and ask someone else to choose a men’s date. Decide where you’ll meet before the first game. When you return, give whoever was new to the building a chance to lead the way. They may know exactly where they want to stop when the court first comes into view.",
+        "The Yuengling Center opened as the Sun Dome in 1980. Ask a longtime Tampa visitor what they call the building and what they first went there to see. They could have met it through a concert or a different sport. Somebody whose introduction is a Bulls doubleheader can add two basketball memories in the same room. If you make separate visits, notice whether the same detail comes up in both stories. It could be the angle on the far basket or just the place where everyone waited.",
+        "Give a child a question to bring to both games. They might watch what someone on the bench does when a teammate makes a particularly good pass. See what the child remembers from each team and give them time to explain why it caught their attention. They can come home with two ways to describe basketball in a building they had only seen from the outside before. The next time they bring a friend, let them decide which Bulls team they want the visitor to see first."
+      ],
+      "school": "usf",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "id": "usf-yuengling-center-two-teams",
+      "venue": "Yuengling Center, Tampa",
+      "deck": "Use a doubleheader or two home dates to get to know the Bulls’ shared basketball building.",
+      "visit": "Check both South Florida schedules and confirm the ticket, entry and parking arrangements for each game."
+    },
+    {
+      "title": "Pick a Bulls women’s autograph game",
+      "refs": [
+        "american-florida-5",
+        "american-florida-3",
+        "florida-promos"
+      ],
+      "body": [
+        "Look at the South Florida women’s promotions when you choose a game. The team announced postgame autographs for its November 2026 home game against FIU. The next invitation may be on a different date, so check the current game announcement for the details. If a young fan wants to bring something to sign, find out what is allowed before you leave for Tampa’s Yuengling Center.",
+        "Give them a way to enjoy the whole game before the autograph session. They can look through the roster on the way and see which Bull they want to follow. Let them choose something a player does that doesn’t show up in the score. They could watch how she calls for the ball or turns toward a teammate when the whistle blows. At a break, ask what they caught and how they knew where to look. They might have seen part of a play that you missed.",
+        "After the game, follow the arena’s instructions and give other fans room. A child may be trying to work out what to say in a short moment with a player. Help them choose one simple thing they can tell her about the afternoon. It can be as little as saying they enjoyed the chance to come. A photo or a signature makes a keepsake, and there’s also a nice memory in finding a few words to say to someone they just watched play.",
+        "When you get home, ask the child what they would tell a friend who’s never been to a Bulls game. Their answer may be about something they saw from the seats or something a player said after the game. If you look at another date together, see whether they’re curious about a different promotion or want to come back just to watch the team they met. Either visit gives them a place to start when the Bulls come back down the floor."
+      ],
+      "school": "usf",
+      "sports": [
+        "women"
+      ],
+      "id": "usf-womens-autograph-game",
+      "venue": "Yuengling Center, Tampa",
+      "deck": "Find a home promotion that gives young fans a chance to meet the team.",
+      "visit": "Confirm the current promotion and postgame autograph instructions with South Florida Athletics before bringing anything to sign."
+    }
+  ]
+}
