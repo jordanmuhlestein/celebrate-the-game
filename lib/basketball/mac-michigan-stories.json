@@ -1,0 +1,286 @@
+{
+  "sources": {
+    "mac-michigan-1": [
+      "Central Michigan Athletics, McGuirk Arena’s opening month",
+      "https://cmuchippewas.com/news/2011/1/5/McGuirk_Arena_M_Basketball_"
+    ],
+    "mac-michigan-2": [
+      "Eastern Michigan Athletics, men’s Michigan MAC Trophy history",
+      "https://emueagles.com/documents/download/2023/1/8/Game16_Western_Michigan.pdf#page=3"
+    ],
+    "mac-michigan-3": [
+      "Central Michigan Athletics, the 2018 team reached the Sweet Sixteen",
+      "https://cmuchippewas.com/news/2018/3/19/Sweet_16_Bound_"
+    ],
+    "mac-michigan-4": [
+      "Central Michigan Athletics, Sue Guevara’s recognition",
+      "https://cmuchippewas.com/news/2018/4/19/Guevara_To_Enter_Saginaw_County_Sports_Hall_of_Fame"
+    ],
+    "mac-michigan-5": [
+      "Eastern Michigan Athletics, the Gervin naming ceremony",
+      "https://emueagles.com/news/2021/12/10/general-eastern-michigan-to-rename-arena-in-honor-of-george-gervin"
+    ],
+    "mac-michigan-6": [
+      "Eastern Michigan Athletics, George Gervin GameAbove Center facility history",
+      "https://emueagles.com/facilities/convocation-center/1"
+    ],
+    "mac-michigan-7": [
+      "Eastern Michigan Athletics, record book account of the 2003–04 team",
+      "https://emueagles.com/documents/download/2025/10/30/2025-26_Record_Book.pdf#page=12"
+    ],
+    "mac-michigan-8": [
+      "Western Michigan Athletics, University Arena and Read Fieldhouse",
+      "https://wmubroncos.com/facilities/read-fieldhouse-university-arena/5"
+    ],
+    "mac-michigan-9": [
+      "Western Michigan Athletics, 2004 women’s postseason history",
+      "https://wmubroncos.com/sports/2024/6/24/womens-basketball-postseason-history.aspx"
+    ],
+    "mac-michigan-10": [
+      "Central Michigan Athletics, 2026–27 promotions and doubleheader information",
+      "https://cmuchippewas.com/news/2026/12/3/wbb_promo-schedule"
+    ],
+    "mac-michigan-11": [
+      "Eastern Michigan Athletics, shootarounds and women’s promotions",
+      "https://emueagles.com/news/2026/10/30/womens-basketball-womens-basketball-announces-2026-27-promotional-schedule"
+    ],
+    "mac-michigan-12": [
+      "Western Michigan Athletics, Class at The Court",
+      "https://wmubroncos.com/news/2026/9/21/womens-basketball-class-at-the-court-returns-to-university-arena-in-2026.aspx"
+    ]
+  },
+  "articles": {
+    "central-michigan-men": {
+      "school": "central-michigan",
+      "title": "A new December at McGuirk",
+      "body": [
+        "Central Michigan dates the opening of McGuirk Arena to December 2010. The building gave men’s basketball fans a room in Mount Pleasant they could learn together. The university’s description of the new place talks about changes a visitor could see, including seating and a video scoreboard. For somebody who came in those first weeks, the part that stayed with them may be something simpler. Ask what they noticed before they knew how to find their row without looking down at a ticket.",
+        "A first-time fan still gets to have a version of that moment. If you’re with somebody who saw the Chippewas years ago, ask them where they like to get their first look at the court. Then give the person who’s just come in a chance to tell you where they would stop with a friend. They might want to see both baskets from the same spot or look toward the bench to find the teams getting ready. Somebody can follow the same team for years and get used to looking in one direction before anybody notices they have a choice.",
+        "The men’s games also connect Mount Pleasant with Eastern and Western Michigan. Eastern’s basketball notes describe the Michigan MAC Trophy as competition among the three schools. If a visitor comes in from Ypsilanti or Kalamazoo, ask what they would show you on the walk to a game at their place. The person who knows McGuirk can point out one thing about home and listen to another fan explain how they get ready for the same matchup.",
+        "After the teams have played, give a young fan a chance to say what they saw from tonight’s seats. They might have watched somebody moving without the ball while another person spotted the beginning of a pass. Give them time to put those details together. A fan who arrived in December 2010 was starting a story about a new basketball home. Somebody stepping out of the stands in Mount Pleasant now has their own first detail to bring back next time."
+      ],
+      "refs": [
+        "mac-michigan-1",
+        "mac-michigan-2"
+      ],
+      "sports": [
+        "men"
+      ],
+      "deck": "The Chippewas opened McGuirk Arena in December 2010."
+    },
+    "central-michigan-women": {
+      "school": "central-michigan",
+      "title": "A March that invited people to follow the Chippewas",
+      "body": [
+        "In March 2018, the Central Michigan women reached the Sweet Sixteen under Sue Guevara. People who had watched the team at home in Mount Pleasant had another game to find on the calendar. A fan who knew the women from a winter night at McGuirk could now invite a friend to watch them on a tournament trip. An older person might remember where they were when they heard the team was moving on. Ask who they wanted to tell about it before you ask whether they remember the score.",
+        "A tournament date can be a first introduction to a school for somebody who lives far from the court. A child who didn’t see the 2018 games can listen to how someone found the team that season. They may have had a friend from campus who told them to put the game on. Somebody else might have been following the women for years and remember one group of people they watched with at home. Let both versions belong to the team’s story.",
+        "On a current home visit, give a new fan a chance to choose a player to follow away from the ball. Let another person watch how somebody else helps clear space. When the players stop for the next break, tell each other what you saw. A person who has never been to McGuirk before can get to know how the Chippewas work together in a few minutes. Give them a little time to talk before you decide what they ought to remember.",
+        "After the game, ask whom they would invite to see the women next. They can tell that guest what part of the room they first caught sight of when they came through the doors. A person who followed the program in 2018 can add where they were when the Chippewas went into the second weekend of the tournament. Both memories make room for someone else to watch the women and find their own way to follow the next game."
+      ],
+      "refs": [
+        "mac-michigan-3",
+        "mac-michigan-4"
+      ],
+      "sports": [
+        "women"
+      ],
+      "deck": "The 2018 Chippewas took their fans into the second weekend of the NCAA tournament."
+    },
+    "eastern-michigan-men": {
+      "school": "eastern-michigan",
+      "title": "The old Convo got a new name at halftime",
+      "body": [
+        "The Eastern Michigan men were playing Florida International on Dec. 11, 2021, when the university announced a new name for the building at halftime. The Convocation Center became the George Gervin GameAbove Center. Gervin had played for Eastern Michigan, and the school gave people a reason to tell that part of its story while a current team was getting ready to play the second half. A child who hears the name today can ask who it belongs to before they even walk inside.",
+        "A longtime Eagles fan may still call the building the Convo. It opened in December 1998 and has served more than the basketball teams. Ask somebody who knows Ypsilanti what first brought them through the doors. A person who came to a different event might remember what the space looked like before they ever saw a basketball game. Give a first-time visitor a chance to describe where they think the players will come out and how they’ll know which end of the court to watch.",
+        "If you know a fan who remembers the renaming, ask what they would tell a guest about Gervin. That person may have learned about him from an older fan or found out that someone they knew from professional basketball had first played at Eastern. Let a child make one of those connections on a game night. Then give them time to look for a player from the current team they would want to follow for a few minutes.",
+        "Ask the child what they picked up while they were watching on the way home. They can talk about a teammate working to get open or a pass that changed where everybody’s attention went. Give the older fan room to add what they remember about hearing the new name at halftime. The ceremony put an earlier player’s name on a room where somebody had come to see the Eagles that day. Years later, the person who’s new to the building can take home a story about both."
+      ],
+      "refs": [
+        "mac-michigan-5",
+        "mac-michigan-6"
+      ],
+      "sports": [
+        "men"
+      ],
+      "deck": "A halftime ceremony put George Gervin’s name on a familiar campus court."
+    },
+    "eastern-michigan-women": {
+      "school": "eastern-michigan",
+      "title": "The year the Eagles found a new March date",
+      "body": [
+        "The 2003–04 Eastern Michigan women made it to the NCAA tournament under Suzy Merchant. The school’s record book remembers a team with one senior and a group of underclassmen. It was a chance for people who had learned to find the women in the Convocation Center to invite someone else to follow them on a new date. A person who had never planned an evening around Eastern could hear from a friend that there was a game to put on.",
+        "Ask somebody who followed the women then how they first heard the news. They might remember a voice on the radio or a friend who brought it up when they were trying to decide where to watch. A child who has only known the building by the Gervin name can ask what the Convocation Center looked like when people were following Merchant’s team. Let the person with the older memory tell the story from where they were when it happened.",
+        "Once you get to your seats for a current women’s game, give the youngest fan time to decide what they want to learn about the team. They may be interested in seeing what an athlete does after she gives the ball to a teammate. A person sitting close by can watch how the other players move. Compare views during the next stop in play. That is a good way to see parts of the team even if you’ve only just learned who is wearing the uniform.",
+        "On the way home, ask what the child would tell a friend about the Eagles. They could start with the piece of a play they saw or say where they first saw the players get ready. An older fan who followed the program in 2004 can add the part about making its first NCAA trip. Give both stories enough time. They came out of different seasons, and each can make a person curious about coming back to Ypsilanti to see the women play."
+      ],
+      "refs": [
+        "mac-michigan-7"
+      ],
+      "sports": [
+        "women"
+      ],
+      "deck": "Eastern’s first NCAA trip gave the Eagles another game to share with fans."
+    },
+    "western-michigan-men": {
+      "school": "western-michigan",
+      "title": "A court inside Read Fieldhouse",
+      "body": [
+        "Look for Read Fieldhouse when you come to see the Western Michigan men. The Broncos play at University Arena inside the fieldhouse in Kalamazoo. Western Michigan lists it as a home for a number of other teams and describes it as part of the campus recreation, physical education and athletics project completed in 1994. A person who knows the building may have learned their way there long before they had a seat for men’s basketball.",
+        "Before you go inside, ask somebody who spends time on campus where they’d meet a guest. They might give you directions to Read Fieldhouse and use University Arena when they tell you which court you’re looking for. A young fan can learn both names and decide what they would tell a friend who has just arrived. Give them a moment to look around when the floor first comes into view. Somebody who has been to a lot of games can wait to point out their favorite place until the first-time visitor has found something of their own.",
+        "The men have a short list of Michigan opponents that can bring a different group of people into the same room. Central Michigan and Eastern Michigan join the Broncos in the basketball competition for the Michigan MAC Trophy. A person coming in from one of those schools can tell you what a home game is like on their campus before they take their seats in Kalamazoo. Let them talk through the walk and see whether it reminds the Western Michigan fan of anything.",
+        "On the way out, ask the visitor what they’d show somebody who comes back for the women or for another sport in the arena. They might be able to tell you about the approach to the floor before they know the rules of every game that can happen inside. A fan who learned the room from another team still has something to say about what it’s like to watch the Broncos here. Give the newest person a chance to choose where your group will meet for another game."
+      ],
+      "refs": [
+        "mac-michigan-8",
+        "mac-michigan-2"
+      ],
+      "sports": [
+        "men"
+      ],
+      "deck": "A court inside Read Fieldhouse has given Kalamazoo fans several reasons to visit."
+    },
+    "western-michigan-women": {
+      "school": "western-michigan",
+      "title": "When the postseason came to Kalamazoo",
+      "body": [
+        "Western Michigan’s women played Charlotte in Kalamazoo during the 2004 WNIT. The game went to overtime. Earlier in the tournament the Broncos had traveled to Louisville, so the next date gave a home crowd a chance to see the trip continue in a room they knew. Somebody who went may remember what they saw when they arrived in the stands. A fan who had followed the first game from a distance could spend the next one surrounded by people looking at the same floor.",
+        "Take that story to a current game if you’re coming with a person who remembers the women in those years. Ask what they heard when the game kept going. A child may want to know if people usually meet outside or if it’s easy to see the other bench from the row. Give the older fan room to answer one question at a time. A story about a postseason game can make it easier for a person who just learned the way to University Arena to picture somebody else in the same room.",
+        "When the Broncos take the floor, ask the youngest person to choose a player to watch away from the ball. Someone else can follow the person setting up the next pass. At a break, let the child tell what they saw before the rest of the group adds details. They may catch something an older fan had started to take for granted. The team on the court today gives them a way to keep learning what Western Michigan looks like when the ball is only part of the play.",
+        "On the way back, let the youngest fan choose the moment they would tell somebody about if they went home to a person who has never been to the arena. An older relative can add what the crowd looked like the last time they came for a big game. The two accounts can fit together without trying to compare the teams. They each start with a person stepping into a Kalamazoo room to see the women play."
+      ],
+      "refs": [
+        "mac-michigan-9"
+      ],
+      "sports": [
+        "women"
+      ],
+      "deck": "The 2004 WNIT gave the Broncos’ fans a home date that went to overtime."
+    }
+  },
+  "experiences": [
+    {
+      "school": "central-michigan",
+      "title": "Get to McGuirk for a doubleheader",
+      "body": [
+        "Start with both Central Michigan basketball schedules. Some dates give the men and women a chance to play in the same building on the same day. For example, the 2026–27 promotion list paired a women’s game against Massachusetts with a men’s game against Western Michigan in January 2027. Check the current plans and ticket rules before telling anyone they can see two games with one trip. If the schedules don’t line up, book two dates and make the walk into McGuirk as familiar as you can.",
+        "Give a first-time visitor a chance to choose where to meet. Check the current venue guidance and find a marker someone can spot from the path to the building. Ask a person who remembers the arena when it opened in December 2010 how they decided where to gather on their own first trip. They may have a place in mind that everybody could see when they got close. Let the visitor tell them if the same directions would help them now.",
+        "Ask a young fan to notice one part of the floor during the first game that they can watch again in the second. They might want to see where teammates stand when someone gets ready to pass. At a break, let them tell you what they could see from the seats you chose. If the two teams play on different days, try the same question from another row. The child may notice something they couldn’t see on the first trip, even though the court didn’t move.",
+        "On the way out, ask everybody which game they would tell a friend about first. A longtime fan might remember the crowd for a rivalry game or the first time they were inside McGuirk. The child could describe what they learned about one of the current teams from the stands. Give the newest visitor the job of explaining where you’ll meet the next time you make plans. They now have a route they can show someone who’s new to Chippewas basketball."
+      ],
+      "refs": [
+        "mac-michigan-10"
+      ],
+      "id": "central-michigan-mcguirk-doubleheader",
+      "venue": "McGuirk Arena, Mount Pleasant",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Find a doubleheader or make two trips to the Chippewas’ home.",
+      "visit": "Check current dates, parking, tickets and whether a doubleheader uses separate admission."
+    },
+    {
+      "school": "central-michigan",
+      "title": "Meet the Chippewas’ returning players",
+      "body": [
+        "Check for a Central Michigan women’s Alumni Day when you look for a home game. The 2026–27 promotions listed one against Western Michigan, with returning players to be recognized on the court at halftime. The notice also planned a short postgame shootaround for children 12 and under. Check the details for the game you’re attending, since activities and access can vary. A child can choose which part they want to learn about before they ever get to the arena.",
+        "Invite somebody who remembers a team from another season if you know someone. Ask them what they can tell a young fan about a player they once watched, or find out what they would have wanted somebody to point out if they were just learning the court. If members of the program are introduced at halftime, let the child listen for the parts of the story they haven’t heard. Find out whether somebody beside them recognizes a name. Give that person time to explain what they used to see from their seats.",
+        "During the game, ask the youngest guest to choose a Chippewa to follow for a few possessions. They might look at how she gets ready to catch a pass or see a teammate trying to help. Compare what you caught at the next break. If a shootaround is part of the event, confirm how to take part and what the arena asks families to do. A young fan who noticed something on the floor may have a small piece of it they want to try.",
+        "If you come to a regular game instead, give the same idea a try from the stands. Ask a longtime fan what they can say about the team they first saw at Central Michigan. Let the child tell somebody what the current team looked like doing something together. A family can leave McGuirk with two stories about the women. Before you head home, find out what each person would want to show a guest the next time they come."
+      ],
+      "refs": [
+        "mac-michigan-10"
+      ],
+      "id": "central-michigan-womens-alumni-day",
+      "venue": "McGuirk Arena, Mount Pleasant",
+      "sports": [
+        "women"
+      ],
+      "deck": "Choose a game that welcomes past Chippewas players back.",
+      "visit": "Confirm the Alumni Day schedule and whether any postgame activity is available."
+    },
+    {
+      "school": "eastern-michigan",
+      "title": "Find the Convo under its new name",
+      "body": [
+        "Check the Eastern Michigan home schedule for the George Gervin GameAbove Center. A fan who knew the building when it opened in 1998 may still give you directions to the Convocation Center. Tell your group both names before settling on a place to meet. Check current venue and parking guidance, especially if someone in your group has only been to the building for something other than basketball. Give them one detail on the walk they can recognize when they arrive.",
+        "Tell a young fan that the school announced the arena name honoring George Gervin at halftime in 2021. Let the older person who knows the most about Eastern explain what they knew about him before the school put his name on the building. The child can ask which person first told them about the player or where they would bring a visitor who wanted to see Eastern basketball today. Let them decide what they’d want to see when the floor comes into view.",
+        "Once everybody is in the seats, see which part of the court the child can follow without having to keep their eyes on the ball. They could look for somebody trying to move close enough to help a teammate. A second fan can watch how the rest of the court opens up. Compare what you noticed on the way out. A person who came with the question about Gervin might now have something to say about how the current Eagles move together.",
+        "Find a home date for the other Eastern Michigan team if you want an excuse to come back. The person who was new last time can choose which place to meet. Tell the new guest how you found your section and give them a minute to find their own first view before you point out yours. A fan can learn the names of the old Convo and its newer one on the same trip. It only takes one game to start telling somebody else where to look."
+      ],
+      "refs": [
+        "mac-michigan-6",
+        "mac-michigan-5"
+      ],
+      "id": "eastern-michigan-gervin-center",
+      "venue": "George Gervin GameAbove Center, Ypsilanti",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Learn the route to the Eagles’ home and the name it carried before 2021.",
+      "visit": "Check the current schedule, venue entry, tickets and parking."
+    },
+    {
+      "school": "eastern-michigan",
+      "title": "Stay for a young Eagles shootaround",
+      "body": [
+        "Choose an Eastern Michigan women’s home game and check for a postgame shootaround. The 2026–27 promotions included weekend shootarounds for young fans as well as autograph opportunities and an atrium fan zone. See what’s available for your date and confirm the age, entry and timing details before telling a child they can go down to the court. Ask whether they want to watch a player get ready to shoot while everybody is looking for their seats.",
+        "Get to the George Gervin GameAbove Center with enough time to learn where you’ll be going after the game. If an arena activity is listed in the atrium or on the floor, follow Eastern’s current instructions and check whether your group needs to line up or meet at a particular spot. A new visitor may want to know how the floor looks to a person standing beside the basket. Give them a chance to see how much they can make out from the seats first.",
+        "During the game, let them watch a single Eastern player get ready to receive a pass. See what the young fan can explain about where her feet were or how the teammate knew where to pass it. A second person can watch the teammate making room. Give both people time to compare what they saw. If your child gets to take part in the shootaround, ask what they recognized from that first look at the game. They may find out the basket looks different from the floor.",
+        "If you can’t attend a shootaround, give your youngest visitor time to follow the same few movements during a regular game. Take their description home and see whether they want to try it with a friend on a court they know. A fan can learn about a college team by watching one simple bit of play closely. Ask them whether there’s a date when they’d like to come see the Eagles again and find out what else they can see from the seats."
+      ],
+      "refs": [
+        "mac-michigan-11"
+      ],
+      "id": "eastern-michigan-womens-shootaround",
+      "venue": "George Gervin GameAbove Center, Ypsilanti",
+      "sports": [
+        "women"
+      ],
+      "deck": "Look for a home game with a postgame opportunity for young fans.",
+      "visit": "Confirm whether a shootaround is scheduled and check all participation requirements."
+    },
+    {
+      "school": "western-michigan",
+      "title": "Find University Arena at Read Fieldhouse",
+      "body": [
+        "Start with the address Western Michigan gives you for University Arena. The basketball court is in Read Fieldhouse, and both names can come up when someone tells you how to get to a game. Check the current Kalamazoo home schedule and parking advice. Choose a place where somebody who has never been to the campus will know they can wait for the rest of your group. A fan who has only been to the building for another sport can still help you find it.",
+        "After you arrive, give the first-time visitor enough time to see where the building sits before going through the doors. A person who knows the campus can tell them what else has happened in the room. Western Michigan’s facility history names several sports that have used it. Ask an older fan if basketball was what first brought them to Read Fieldhouse. A child can tell the group what they were expecting before they saw the floor and what surprised them once they got to their seats.",
+        "Spend a stretch of the game looking at a part of the court you may usually overlook. Ask a young guest whether they can see a player moving to help a teammate off the ball. An older fan can watch what happened to the player who had been waiting to receive it. Let each person tell what they saw during a stoppage. It can be the kind of small detail they’d want to point out to a friend if someone ever asks what it was like to see the Broncos.",
+        "If you are able to return for the other team, use the same meeting spot and give the visitor a chance to guide somebody else. They can explain where they first saw the court or which part of the row let them see the players get ready. A person from the first game may also tell them about another sport they once came to see. Both people can add a detail about how they know the building before they head to their seats again."
+      ],
+      "refs": [
+        "mac-michigan-8"
+      ],
+      "id": "western-michigan-university-arena",
+      "venue": "University Arena, Kalamazoo",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Find the court both Bronco teams call home.",
+      "visit": "Check the current home schedule and venue, parking and ticket information."
+    },
+    {
+      "school": "western-michigan",
+      "title": "Take a class to the court",
+      "body": [
+        "Look for Class at The Court on the Western Michigan women’s schedule if you plan outings for elementary or middle school students. The Broncos announced the return of the event for their November 2026 home opener against Coastal Carolina. The plans gave students basketball alongside educational activities. Check the current date and group arrangements, including when and where your class needs to arrive. Give the children time to find out which part of the day interests them before everyone gets to Kalamazoo.",
+        "Take a question about the game with you. One child might want to know when the teams start looking toward the bench after the whistle. Somebody else can look for what happens after the person with the ball passes it to another player. Let them choose an angle they think they can follow without having to get up from their seat. Then give them a chance to see whether the same part of a play happens again before asking what they saw.",
+        "At a break, let small groups compare what they noticed. One student can tell you what the Broncos were doing before a shot. A friend may have seen where the visitor moved at the same time. They can tell more of the story of the game when you let them put those details together. If there are other activities, follow the instructions and find out what the class can do in the time you have. Leave the kids enough room to ask what they want to know.",
+        "If a school-day game doesn’t fit your schedule, use the same questions at another Western Michigan home date. Give a child who already found the floor at University Arena the chance to explain how the rest of the family will get there. They can ask a sibling to watch a different part of a play and tell them what they got to see at the game with their class. Someone who has gone once can be the person who shows another new fan where to begin watching."
+      ],
+      "refs": [
+        "mac-michigan-12"
+      ],
+      "id": "western-michigan-class-at-the-court",
+      "venue": "University Arena, Kalamazoo",
+      "sports": [
+        "women"
+      ],
+      "deck": "See how a women’s game brings local classes to University Arena.",
+      "visit": "Check the current event announcement, registration and school-group details."
+    }
+  ]
+}
