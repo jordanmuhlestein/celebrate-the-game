@@ -91,6 +91,8 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
   ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
+  "jacksonville-state": { id: "jaxstate-kennesaw", name: "Jax State–Kennesaw State rivalry", teams: ["men", "women"], schools: ["kennesaw-state"] },
+  "kennesaw-state": { id: "jaxstate-kennesaw", name: "Jax State–Kennesaw State rivalry", teams: ["men", "women"], schools: ["jacksonville-state"] },
   delaware: { id: "delaware-delaware-state-basketball", name: "Delaware–Delaware State rivalry", teams: ["men", "women"], standalone: true },
   "missouri-state": [
     { id: "missouri-state-southern-illinois-basketball", name: "Missouri State–Southern Illinois rivalry", teams: ["men"], standalone: true },
@@ -251,6 +253,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "jacksonville-state": { feature: "jacksonville-state-marching-southerners", rivalry: "jaxstate-kennesaw", title: "Growing Together" },
+  "kennesaw-state": { feature: "kennesaw-state-owl-walk", rivalry: "jaxstate-kennesaw", title: "Growing Together" },
   delaware: { feature: "delaware-west-stands-march" },
   "missouri-state": { feature: "missouri-state-bear-walk", rivalry: "missouri-state-arkstate", title: "Missouri State–Arkansas State" },
   "middle-tennessee-state": { feature: "middle-tennessee-raider-walk", rivalry: "wku-mtsu", title: "Western Kentucky and Middle Tennessee" },
