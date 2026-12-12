@@ -1,0 +1,72 @@
+import assert from "node:assert/strict";
+import { chromium } from "playwright-core";
+
+const base = "http://127.0.0.1:3000";
+const executablePath = process.argv[2];
+assert.ok(executablePath, "Pass the path to Chrome or Chromium.");
+
+async function activateWithKeyboard(page, control, destination) {
+  await control.waitFor({ state: "visible" });
+  const focused = control.and(page.locator(":focus-visible"));
+
+  // Reach the control through the page's real tab order.
+  for (let tabs = 0; tabs < 150; tabs++) {
+    if (await focused.count()) {
+      await Promise.all([page.waitForURL(base + destination), page.keyboard.press("Enter")]);
+      return;
+    }
+    await page.keyboard.press("Tab");
+  }
+  assert.fail(`Could not reach ${destination} with Tab and visible focus`);
+}
+
+const browser = await chromium.launch({ executablePath });
+try {
+  for (const width of [1440, 390]) {
+    const page = await browser.newPage({ viewport: { width, height: 900 } });
+    const errors = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    page.setDefaultTimeout(15_000);
+
+    await page.goto(base);
+    const search = page.getByRole("combobox", { name: "Search for a school" });
+    const focusedSearch = search.and(page.locator(":focus-visible"));
+    for (let tabs = 0; tabs < 25 && !(await focusedSearch.count()); tabs++) {
+      await page.keyboard.press("Tab");
+    }
+    assert.equal(await focusedSearch.count(), 1, "The school search must be reachable by Tab");
+    await page.keyboard.type("BYU", { delay: 100 });
+    await page.getByRole("option", { name: /Brigham Young University/ }).waitFor();
+    await Promise.all([page.waitForURL(base + "/schools/brigham-young"), page.keyboard.press("Enter")]);
+    await page.getByRole("heading", { name: "Brigham Young University", level: 1 }).waitFor();
+
+    const cougarWalk = page.getByRole("link", { name: /Cougar Walk.*Explore the experience/i });
+    await activateWithKeyboard(page, cougarWalk, "/experiences/cougar-walk");
+    await page.getByRole("heading", { name: /Cougar Walk/, level: 1 }).waitFor();
+    const breadcrumb = page.getByRole("navigation", { name: "Breadcrumb" });
+    await breadcrumb.getByRole("link", { name: /Brigham Young University/ }).waitFor();
+    await breadcrumb.getByRole("link", { name: "On Campus" }).waitFor();
+
+    const holyWar = page.getByRole("link", { name: /Explore The Holy War/i });
+    await activateWithKeyboard(page, holyWar, "/rivalries/holy-war");
+    await page.getByRole("heading", { name: "The Holy War", level: 1 }).waitFor();
+    const utah = page.locator('a[href="/schools/utah"]').first();
+    await activateWithKeyboard(page, utah, "/schools/utah");
+    await page.getByRole("heading", { name: "University of Utah", level: 1 }).waitFor();
+
+    const sample = await page.goto(base + "/schools/sample-university");
+    assert.equal(sample?.status(), 200, "Expected a fixture school with no published rivalry");
+    await page.getByRole("heading", { name: "Sample University", level: 1 }).waitFor();
+    const sampleExperience = page.getByRole("link", { name: /Sample Game Day.*Explore the experience/i });
+    await activateWithKeyboard(page, sampleExperience, "/experiences/sample-game-day");
+    await page.getByRole("heading", { name: "Sample Game Day", level: 1 }).waitFor();
+    const main = page.getByRole("main");
+    assert.equal(await main.getByRole("region", { name: "Another story worth discovering" }).count(), 0);
+    assert.equal(await main.locator('a[href^="/rivalries/"]').count(), 0, "No rivalry article means no rivalry button");
+    assert.deepEqual(errors, []);
+    console.log(`Visitor journey passed at ${width}px, including the school without a published rivalry.`);
+    await page.close();
+  }
+} finally {
+  await browser.close();
+}

@@ -174,6 +174,10 @@ const schools = [
   { slug: "nevada---las-vegas", name: "University of Nevada, Las Vegas", nickname: "Rebels", city: "Las Vegas", state: "NV", year: 1957, conference: 10, colors: ["UNLV Scarlet", "Gray", "#B10202", "#666666"], alias: "nevada---las-vegas" },
   { slug: "middle-tennessee-state", name: "Middle Tennessee State University", nickname: "Blue Raiders", city: "Murfreesboro", state: "TN", year: 1911, conference: 9, colors: ["True Blue", "Midnight Murphy", "#007BC3", "#343636"], alias: "middle-tennessee-state" },
   { slug: "western-kentucky", name: "Western Kentucky University", nickname: "Hilltoppers", city: "Bowling Green", state: "KY", year: 1906, conference: 9, colors: ["WKU Red", "White", "#B01E24", "#FFFFFF"], alias: "western-kentucky" },
+  ...(process.env.CTG_VISITOR_JOURNEY_QA === "1" ? [{
+    slug: "sample-university", name: "Sample University", nickname: "Owls", city: "Sample City", state: "UT",
+    year: 0, conference: 0, colors: ["Teal", "White", "#234448", "#FFFFFF"], alias: "Sample University",
+  }] : []),
 ].map((school, index) => ({
   SchoolID: index + 1,
   ConferenceID: school.conference,
@@ -195,6 +199,9 @@ const schools = [
   school_aliases: [{ alias: school.alias, alias_type: "common" }],
 }));
 
+// The fictional school exercises the no-published-rivalry state without relying on editorial coverage gaps.
+const sampleUniversity = schools.find((school) => school.SchoolSlug === "sample-university") ?? schools[0];
+
 const experiences = ["sample-campus-walk", "sample-game-day"].map((slug, index) => ({
   experience_id: index + 1,
   experience_slug: slug,
@@ -202,8 +209,8 @@ const experiences = ["sample-campus-walk", "sample-game-day"].map((slug, index) 
   experience_type: "Campus",
   audience_type: "All fans",
   sport_scope: "All sports",
-  school_id: 1,
-  schools: schools[0],
+  school_id: index === 0 ? schools[0].SchoolID : sampleUniversity.SchoolID,
+  schools: index === 0 ? schools[0] : sampleUniversity,
   display_order: index,
   ctg_rating: 3,
   icon_emoji: "🎟️",
