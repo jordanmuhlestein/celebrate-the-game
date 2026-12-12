@@ -2420,8 +2420,7 @@
     "colors": [
       {
         "name": "Maroon (PMS 202)",
-        "hex": "#862633",
-        "approximate": true
+        "hex": "#822433"
       },
       {
         "name": "White",
@@ -2444,6 +2443,10 @@
       {
         "label": "Color specification",
         "url": "https://decade.promo/tools/pantone/202"
+      },
+      {
+        "label": "Lafayette style guide, coated PMS 202 HEX",
+        "url": "https://communications.lafayette.edu/style-guides/"
       }
     ]
   },
@@ -2571,13 +2574,11 @@
     "colors": [
       {
         "name": "Emerald Green",
-        "hex": "#00794C",
-        "approximate": true
+        "hex": "#009366"
       },
       {
         "name": "Cobalt Blue",
-        "hex": "#004785",
-        "approximate": true
+        "hex": "#004685"
       }
     ],
     "sources": [
@@ -2588,6 +2589,14 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/florida-gulf-coast-university-colors/"
+      },
+      {
+        "label": "FGCU brand guide, primary palette and published HEX",
+        "url": "https://www.fgcu.edu/advancement/universitymarketing/resources/files/brandingguidelines-4-29-2026-ada.pdf"
+      },
+      {
+        "label": "ASUN athletics identity and Pantone colors",
+        "url": "https://s3.amazonaws.com/asunsports.org/documents/2025/11/13/2025_ASUN_Brand_Standards_Guide.pdf#page=27"
       }
     ]
   },
@@ -2634,13 +2643,11 @@
     "colors": [
       {
         "name": "Purple (PMS 2695)",
-        "hex": "#331E54",
-        "approximate": true
+        "hex": "#331E54"
       },
       {
         "name": "Gold (PMS 130)",
-        "hex": "#F4AA00",
-        "approximate": true
+        "hex": "#F4AA00"
       }
     ],
     "sources": [
@@ -2651,6 +2658,14 @@
       {
         "label": "Third-party digital swatch reference",
         "url": "https://usteamcolors.com/lipscomb-university-colors/"
+      },
+      {
+        "label": "Lipscomb University Brand Standards, 2026 guide",
+        "url": "https://lipscomb.edu/about/offices-and-services/university-marketing/brand-standards"
+      },
+      {
+        "label": "ASUN athletics brand standards",
+        "url": "https://s3.amazonaws.com/asunsports.org/documents/2025/11/13/2025_ASUN_Brand_Standards_Guide.pdf#page=34"
       }
     ]
   },
@@ -2804,8 +2819,7 @@
     "colors": [
       {
         "name": "Orange",
-        "hex": "#F47920",
-        "approximate": true
+        "hex": "#F47920"
       },
       {
         "name": "Black",
@@ -6064,11 +6078,11 @@
     "colors": [
       {
         "name": "Green (PMS 349)",
-        "hex": "#046A38",
-        "approximate": true
+        "hex": "#006633"
       },
       {
-        "name": "Gold (PMS 872)"
+        "name": "Gold (PMS 872)",
+        "hex": "#B5985A"
       }
     ],
     "sources": [
@@ -6087,6 +6101,10 @@
       {
         "label": "Color specification",
         "url": "https://decade.promo/tools/pantone/349"
+      },
+      {
+        "label": "Le Moyne official colors and web palette",
+        "url": "https://echo.lemoyne.edu/Online-Tools/Marketing-Toolbox/Official-Colors"
       }
     ]
   },
