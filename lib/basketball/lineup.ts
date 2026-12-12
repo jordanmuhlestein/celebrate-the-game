@@ -91,6 +91,8 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "victory-cannon", name: "Central Michigan–Western Michigan rivalry", teams: ["women"] },
   ],
   "ball-state": { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], standalone: true },
+  "middle-tennessee-state": { id: "wku-mtsu", name: "Western Kentucky and Middle Tennessee", teams: ["men", "women"], schools: ["western-kentucky"] },
+  "western-kentucky": { id: "wku-mtsu", name: "Western Kentucky and Middle Tennessee", teams: ["men", "women"], schools: ["middle-tennessee-state"] },
   "miami-(ohio)": [
     { id: "battle-of-the-bricks", name: "Battle of the Bricks", teams: ["men", "women"], schools: ["miami-(ohio)", "ohio"] },
     { id: "ball-state-miami-womens-basketball", name: "Ball State–Miami rivalry", teams: ["women"], schools: ["ball-state"], standalone: true },
@@ -241,6 +243,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "middle-tennessee-state": { feature: "middle-tennessee-raider-walk", rivalry: "wku-mtsu", title: "Western Kentucky and Middle Tennessee" },
+  "western-kentucky": { feature: "western-kentucky-the-hill", rivalry: "wku-mtsu", title: "Western Kentucky and Middle Tennessee" },
   "miami-(ohio)": { feature: "miami-ohio-cradle-of-coaches", rivalry: "battle-of-the-bricks", title: "Battle of the Bricks" },
   ohio: { feature: "ohio-marching-110", rivalry: "battle-of-the-bricks", title: "Battle of the Bricks" },
   umass: { feature: "umass-minuteman-band" },
