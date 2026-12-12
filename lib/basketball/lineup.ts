@@ -249,6 +249,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
+  "new-mexico-pit": { school: "new-mexico", sports: ["men", "women"] },
   "fifth-third-arena": { school: "cincinnati", sports: ["men", "women"] },
   "hilton-coliseum": { school: "iowa-state", sports: ["men", "women"] },
   "oklahoma-state-gallagher-iba-arena": { school: "oklahoma-state", sports: ["men", "women"] },
@@ -279,6 +280,8 @@ export const returningBasketballExperiences: Record<string, { school: string; sp
 };
 
 export const returningFootball: Record<string, { feature: string; experience?: string; rivalry?: string; title?: string }> = {
+  "new-mexico": { feature: "new-mexico-stand-until-score", rivalry: "newmexico-nmsu", title: "Rio Grande Rivalry" },
+  utep: { feature: "utep-miner-walk", rivalry: "battle-i10", title: "Battle of I-10" },
   "nevada-reno": { feature: "nevada-wolf-pack-name", rivalry: "fremont-cannon", title: "The Fremont Cannon" },
   "nevada---las-vegas": { feature: "unlv-fremont-cannon", rivalry: "fremont-cannon", title: "The Fremont Cannon" },
   "air-force": { feature: "air-force-cadet-march-on" },

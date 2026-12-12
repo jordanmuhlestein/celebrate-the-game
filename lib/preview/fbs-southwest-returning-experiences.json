@@ -1,0 +1,29 @@
+[
+  {
+    "school": "new-mexico",
+    "slug": "new-mexico-stand-until-score",
+    "title": "Stand Until They Score: A Pit Tradition",
+    "intro": "A basketball game at The Pit begins with an unusual instruction that longtime New Mexico fans seem to understand instinctively: stay on your feet until the scoring starts.",
+    "body": "A basketball game at The Pit begins with an unusual instruction that longtime New Mexico fans seem to understand instinctively: stay on your feet until the scoring starts.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "utep",
+    "slug": "utep-miner-walk",
+    "title": "Miner Walk: Meet UTEP on the Way to the Sun Bowl",
+    "intro": "If you're attending a UTEP football game, one of the first memorable moments may happen before you ever find your seat.",
+    "body": "If you're attending a UTEP football game, one of the first memorable moments may happen before you ever find your seat.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "new-mexico",
+    "slug": "new-mexico-pit",
+    "title": "The Pit: A Basketball Arena With a Peculiar Entrance",
+    "intro": "The University of New Mexico plays basketball in a building with a name that sounds more like a hole in the ground than a sports arena.",
+    "body": "The University of New Mexico plays basketball in a building with a name that sounds more like a hole in the ground than a sports arena.",
+    "football": false,
+    "official": null
+  }
+]
