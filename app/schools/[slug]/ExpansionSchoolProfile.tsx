@@ -1,55 +1,114 @@
 import Link from "next/link";
+import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
+import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
+import type { PilotSwatch } from "@/lib/colorFeaturePilots";
 import type { getExpansionSchools } from "@/lib/division-i/catalog";
-import styles from "@/components/DirectoryPage.module.css";
+import { chooseOutlineColor, ColorRibbon } from "./SchoolColorsSection";
+import colorStyles from "./SchoolColorsSection.module.css";
+import styles from "./SchoolProfileOpening.module.css";
 
 export default function ExpansionSchoolProfile({ school }: { school: ReturnType<typeof getExpansionSchools>[number] }) {
   const { profile } = school;
   const footballConference = profile?.footballConference;
-  const facts = profile ? [
-    ["Location", [profile.city, profile.state].join(", ")],
-    ["Founded", profile.foundingYear],
-    ["University type", profile.universityType],
-    ["Enrollment", `${profile.enrollment.toLocaleString("en-US")} (${profile.enrollmentPeriod})`],
-    ["Motto", profile.motto],
-  ] : [];
-  const primary = profile?.colors[0]?.hex ?? "#234448";
+  const colors = profile?.colors ?? [];
+  const [primary, secondary] = colors.map((color) => color.hex);
+  const snapshot = profile ? [
+    { label: "Founded", value: profile.foundingYear },
+    { label: "Enrollment", value: profile.enrollment.toLocaleString("en-US"), note: profile.enrollmentPeriod },
+    { label: "University type", value: profile.universityType },
+    { label: "Motto", value: profile.motto },
+  ].filter((fact) => fact.value != null && String(fact.value).trim() !== "") : [];
+  const swatches = (group: typeof colors): PilotSwatch[] => group.flatMap(({ name, hex, approximate }) =>
+    hex ? [[approximate ? `${name} (approximate)` : name, hex] as const] : [],
+  );
+  const signature = swatches(colors.slice(0, 2));
+  const additional = swatches(colors.slice(2));
+  const outline = chooseOutlineColor([...signature, ...additional]);
 
   return (
     <main className={styles.page}>
-      <div className={styles.shell}>
-        <p><Link href="/schools">All Division I schools</Link></p>
-        <h1 className="mt-5 font-serif text-4xl font-bold">{school.name}</h1>
-        {profile && <p className="mt-2 text-xl">{profile.nickname}</p>}
-        <p className="mt-4"><strong>{footballConference ? "Primary conference" : "Conference"}</strong>{" "}
-          <Link href={`/conferences/${school.conference}`}>{school.conferenceName}</Link>
-        </p>
-        {footballConference && <p><strong>Football conference</strong>{" "}
-          <Link href={`/conferences/${footballConference.slug}`}>{footballConference.name}</Link>
-        </p>}
-        <p>{school.football === "fcs" ? "FCS football" : "No Division I football"}</p>
-        {profile ? (
-          <>
-            <p className="mt-6 max-w-prose">{profile.intro}</p>
-            <dl className="mt-6 grid gap-3 sm:grid-cols-2">
-              {facts.map(([label, value]) => value && <div key={label}><dt className="font-bold">{label}</dt><dd>{value}</dd></div>)}
-            </dl>
-            <h2 className="mt-8 font-serif text-2xl font-bold">Athletic colors</h2>
-            <ul className="mt-3 flex flex-wrap gap-4">
-              {profile.colors.map(({ name, hex, approximate }) => (
-                <li key={name} className="flex items-center gap-2">
-                  {hex && <span aria-hidden="true" className="inline-block h-5 w-5 rounded-sm border" style={{ backgroundColor: hex, borderColor: primary }} />}
-                  {name}{hex && ` · ${hex}`}{approximate && " (approximate)"}
-                </li>
+      <SchoolAccentSync slug={school.slug} primary={primary} secondary={secondary} />
+      <p className={styles.backLink}><Link href="/schools">← Back to Schools Directory</Link></p>
+      <header className={styles.identity}>
+        <div className={styles.identityAccent} aria-hidden="true">
+          <span style={{ backgroundColor: primary ?? "var(--ctg-heritage-teal)" }} />
+          <span style={{ backgroundColor: secondary ?? "var(--ctg-celebratory-brass)" }} />
+        </div>
+        <div className={styles.identityBody}>
+          <div>
+            <div className={styles.profileHeadingRow}>
+              <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.name} primary={primary} secondary={secondary} context="profile" variant="profile" />
+              <div className={styles.profileHeadingCopy}>
+                <p className={styles.eyebrow}>School profile</p>
+                <h1 className={styles.schoolName}>{school.name}</h1>
+                <div className={styles.schoolMeta}>
+                  {profile && <><strong>{profile.nickname}</strong><span>{profile.city}, {profile.state}</span></>}
+                  <Link className={styles.conferenceLink} href={`/conferences/${school.conference}`}>
+                    {footballConference && "Primary conference · "}{school.conferenceName}
+                  </Link>
+                  {footballConference && <Link className={styles.conferenceLink} href={`/conferences/${footballConference.slug}`}>Football conference · {footballConference.name}</Link>}
+                  <span>{school.football === "fcs" ? "FCS football" : "No Division I football"}</span>
+                </div>
+              </div>
+            </div>
+            <p className={styles.introduction}>{profile?.intro ?? "Profile research in progress."}</p>
+            {signature.length > 0 && <div className={styles.paletteChips} aria-label="Displayed school colors">
+              {signature.map(([name, hex]) => (
+                <span key={name} className={styles.paletteChip}>
+                  <span className={styles.paletteSwatch} style={{ backgroundColor: hex }} aria-hidden="true" />{name}
+                </span>
               ))}
-            </ul>
-          </>
-        ) : <p className="mt-6">Profile research in progress.</p>}
-        <h2 className="mt-8 font-serif text-2xl font-bold">Sources</h2>
-        <ul className="mt-3 list-disc pl-5">
-          <li><a href={school.source}>NCAA member profile</a></li>
-          {profile?.sources.map(({ label, url }) => <li key={url}><a href={url}>{label}</a></li>)}
-        </ul>
-      </div>
+            </div>}
+          </div>
+          {snapshot.length > 0 && (
+            <aside className={styles.snapshot} aria-label="School Snapshot">
+              <h2 className={styles.snapshotTitle}>School Snapshot</h2>
+              <dl className={styles.snapshotGrid}>
+                {snapshot.map(({ label, value, note }) => (
+                  <div className={styles.snapshotItem} key={label}>
+                    <dt>{label}</dt>
+                    <dd>{value}{note && <small className={styles.snapshotNote}>{note}</small>}</dd>
+                  </div>
+                ))}
+              </dl>
+            </aside>
+          )}
+        </div>
+      </header>
+      <section className={colorStyles.section} aria-labelledby="school-colors-title">
+        <p className={colorStyles.eyebrow}>A shared school identity</p>
+        <h2 className={colorStyles.title} id="school-colors-title">The Colors We Wear</h2>
+        <div className={colorStyles.standaloneGallery}>
+          {signature.length > 0 && <>
+            <p className={colorStyles.groupHeading}>The signature colors</p>
+            <ColorRibbon colors={signature} outlineColor={outline} />
+          </>}
+          {additional.length > 0 && <div className={colorStyles.additionalGroup}>
+            <p className={colorStyles.groupHeading}>Other colors seen in athletics</p>
+            <ColorRibbon colors={additional} compact outlineColor={outline} />
+          </div>}
+          {colors.some(({ hex }) => !hex) && (
+            <p className={colorStyles.unrenderedColors}>{colors.filter(({ hex }) => !hex).map(({ name }) => name).join(", ")}</p>
+          )}
+        </div>
+        <details className={colorStyles.aboutColors}>
+          <summary>About these colors and school sources</summary>
+          <div className={colorStyles.aboutContent}>
+            {colors.length > 0 && <ul className={colorStyles.colorData}>
+              {colors.map(({ name, hex, approximate }) => (
+                <li key={name}><span>{name}</span>{hex && <code>{hex}</code>}{approximate && <span>Approximate</span>}</li>
+              ))}
+            </ul>}
+            <div className={colorStyles.supportingSources}>
+              <p><strong>Sources</strong></p>
+              <ul>
+                <li><a href={school.source}>NCAA member profile</a></li>
+                {profile?.sources.map(({ label, url }) => <li key={url}><a href={url}>{label}</a></li>)}
+              </ul>
+            </div>
+          </div>
+        </details>
+      </section>
     </main>
   );
 }
