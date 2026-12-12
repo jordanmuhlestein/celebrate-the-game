@@ -1,0 +1,204 @@
+{
+  "sources": {
+    "fbs-air-force-wyoming-1": [
+      "Air Force Athletics · Cadet Field House history and layout",
+      "https://goairforcefalcons.com/documents/download/2015/8/26/_afa_genrel_2015_16_misc_non_event__fan-guide-15-16.pdf#page=8"
+    ],
+    "fbs-air-force-wyoming-2": [
+      "Air Force Athletics · Clune Arena naming",
+      "https://goairforcefalcons.com/documents/download/2026/1/29/WBB_Record_Book_Through_2024-25.pdf#page=43"
+    ],
+    "fbs-air-force-wyoming-3": [
+      "Air Force Athletics · Men’s basketball history against Navy",
+      "https://goairforcefalcons.com/sports/mens-basketball/opponent-history/united-states-naval-academy/85"
+    ],
+    "fbs-air-force-wyoming-4": [
+      "Air Force Athletics · Women’s basketball history and the 1976–77 start",
+      "https://goairforcefalcons.com/documents/download/2010/11/8/_afa_w_baskbl__1011-MG-HistoryRecords.pdf#page=16"
+    ],
+    "fbs-air-force-wyoming-5": [
+      "Air Force Athletics · First women’s postseason home game in 2025",
+      "https://goairforcefalcons.com/news/2025/4/23/womens-basketball-mcintyre-inked-to-two-year-contract-extension-through-2029"
+    ],
+    "fbs-air-force-wyoming-6": [
+      "Wyoming Athletics · Rewind Day and Arena-Auditorium history",
+      "https://gowyo.com/news/2016/6/29/577417dae4b0bdd131acadf9_131478129921617180.aspx"
+    ],
+    "fbs-air-force-wyoming-7": [
+      "Wyoming Athletics · The basketball Border War continues",
+      "https://gowyo.com/news/2026/9/2/mens-basketball-wyoming-and-colorado-state-announce-border-war-contests-in-four-sports.aspx"
+    ],
+    "fbs-air-force-wyoming-8": [
+      "Wyoming Athletics · The 2007 Cowgirls crowd and Joe Legerski’s memories",
+      "https://gowyo.com/news/2024/6/17/pokes-insider-joe-legerskis-legacy-lives-on"
+    ],
+    "fbs-air-force-wyoming-9": [
+      "Air Force Athletics · Field Trip With the Falcons at Clune Arena",
+      "https://goairforcefalcons.com/news/2019/8/21/field-trip-with-the-falcons-air-force-womens-basketball-vs-njit"
+    ],
+    "fbs-air-force-wyoming-10": [
+      "Wyoming Athletics · Cowgirls Education Day in 2025",
+      "https://gowyo.com/news/2025/11/26/pokes-insider-malene-pedersen-goes-old-school-on-education-day"
+    ]
+  },
+  "articles": {
+    "air-force-men": {
+      "school": "air-force",
+      "title": "A Basketball Court in a Three-Sport Field House",
+      "body": [
+        "The Cadet Field House was completed in the spring of 1968. Air Force’s fan guide describes a three-part building. Inside, the basketball court shares an address with the ice arena and an indoor track. The basketball room took the name Clune Arena in 1993. If you’ve heard about the academy’s football stadium and never had a reason to head inside for a winter game, the Field House gives you a different place to start.",
+        "People visit each part of the building with a different set of instructions. A basketball fan is looking for a view of the whole floor. Someone coming for hockey may have another spot in mind. A person who knows where they like to sit for one sport can walk through the same part of campus with a friend and discover how to spend an evening watching a different Falcon team.",
+        "Air Force’s men’s basketball archive includes a meeting with Navy in January 1968, before the Field House was complete. It is a reminder of how much basketball history there was to carry into the building. The men played Navy again in December 2026. A person who heard about that game from a Navy friend could be getting their first look at the basketball home Air Force fans have known for years. The academies give visitors a good reason to compare the walk in Colorado with the one in Annapolis.",
+        "For your first visit, take a little time to read the names on the building and work out which part of it you’re going to see. If you have a youngster along, give them a chance to figure out why people use both Field House and Clune when they give directions. The next time they come to campus with someone who is new, they will already have a building and a room to point out. They might even know which way to turn for a different game."
+      ],
+      "refs": [
+        "fbs-air-force-wyoming-1",
+        "fbs-air-force-wyoming-2",
+        "fbs-air-force-wyoming-3"
+      ],
+      "sports": [
+        "men"
+      ],
+      "deck": "The Cadet Field House gives basketball a winter home beside the academy’s ice arena and track."
+    },
+    "air-force-women": {
+      "school": "air-force",
+      "title": "From the First Falcons to a Postseason at Clune",
+      "body": [
+        "Air Force’s women’s basketball history starts in 1976–77. The school’s media guide traces the team across more than one level of college competition before it reached Division I. That makes the first line of its history especially worth looking up. The people who took the floor for Air Force at first were part of the same story that would give generations of visitors a women’s basketball game to see at Clune Arena.",
+        "An academy team brings people together who have parts of their days that a fan might never see. The game gives family and friends a little time to look for somebody they know on the floor and to watch the way she has learned to work with a group. That happens in a program’s first season as surely as it does in one where the players know they have a whole history behind them. Every player has the chance to give a newcomer a picture of what the team looks like when it is their turn to help.",
+        "In 2025, Air Force hosted a women’s postseason game at Clune for the first time. There’s a difference for a fan between seeing a listing from somewhere else and having a chance to go back to their own court during the postseason. They can bring another person along, and the walk from the door to a seat is one they may already know. Somebody who was coming for the first time could hear about earlier Falcon teams while they waited for the game to start.",
+        "When you get to a women’s home game, ask somebody who has been coming for a while which player or team they remember first. A young person can choose one player to watch that day and see how she helps the group while the ball is somewhere else. The two visitors can share stories from different seasons before they head back outside. They have the Falcons in common from the time they both learned where to find the team."
+      ],
+      "refs": [
+        "fbs-air-force-wyoming-4",
+        "fbs-air-force-wyoming-5"
+      ],
+      "sports": [
+        "women"
+      ],
+      "deck": "The Falcons’ first season and first postseason home game are nearly fifty years apart."
+    },
+    "wyoming-men": {
+      "school": "wyoming",
+      "title": "Rewind Day at the Double A",
+      "body": [
+        "Wyoming opened the Arena-Auditorium in 1982. The building has another name that is easier to fit into a conversation. Fans call it the Double A. Long before the renovations that brought changes to the building, a Cowboys crowd came back to see Colorado State on a date Wyoming dubbed Rewind Day. The school asked fans to think back to 1982 while they watched a rivalry a lot of them already knew well.",
+        "You can see why a basketball team would use the opponent to help tell that story. A fan who has been going since the building opened can probably remember a game with Colorado State from a different time. The person in the next seat can hear how the same visit worked back when everyone had a different view and tell them what they noticed from today’s part of the stands. A rivalry can be a way of getting those two sets of memories in the same place.",
+        "The first full season at the Double A was 1982–83. If you want somebody to tell you how the Cowboys found their footing there, ask them to remember the route they took before they knew the building. A room becomes familiar in little pieces. First you find a door, then you find a favorite place to wait for a friend. Before long there’s a section you can describe to somebody by giving them a single landmark. Give a person who remembers before the renovations a minute to tell you what it used to look like.",
+        "A family can take that same slow walk today. Give a kid time to see the floor from wherever they first come into the seats. Ask them what they think somebody in that same spot saw in 1982. Then listen to the part of today’s game they want to remember. Someday they may be the person describing the Double A to a visitor, the way Wyoming asked a whole room to do for Rewind Day."
+      ],
+      "refs": [
+        "fbs-air-force-wyoming-6",
+        "fbs-air-force-wyoming-7"
+      ],
+      "sports": [
+        "men"
+      ],
+      "deck": "A throwback Border War date gave fans a chance to remember the opening of the Double A."
+    },
+    "wyoming-women": {
+      "school": "wyoming",
+      "title": "When Laramie Filled the Double A",
+      "body": [
+        "The last night of March in 2007 gave the Wyoming women’s team a full room. Wyoming Athletics remembers a crowd of 15,462 for the Cowgirls’ WNIT title game against Wisconsin. For a player stepping onto the floor, that put as many faces as the Arena-Auditorium could hold into the view from the court. A family arriving on the other side of the doors could see what happened when enough people decided to spend the same evening with the Cowgirls.",
+        "The university’s account quotes coach Joe Legerski remembering home crowds of a hundred or so from the beginning of his time with the team. Imagine being a fan who had come in those early years. You might have been able to see one person you knew on the other side of the court before the game. At the Wisconsin game you’d have had a lot more work to do locating the same person. You both had another game to come back and tell people about.",
+        "The score matters to the history of the tournament. The number of people in the building tells you something else about Laramie. Fans turned up because they had somebody to follow, or someone in their lives asked them to come along. A person who remembered going for years may have held onto the same idea about the team as a new kid looking down at the court and wanting to be able to play there. They could both make room for a little more of that in their lives.",
+        "You can see the Cowgirls at the Double A on a different date and hear someone’s memory of the night the arena filled. Ask which part they would show a first-time visitor. Give a child time to take in how the room looks just before the game, then let them see whether there is something worth watching on the floor that happens far from the ball. Each new game gives the building a few more people who have a Cowgirls story they can start from the seats."
+      ],
+      "refs": [
+        "fbs-air-force-wyoming-8"
+      ],
+      "sports": [
+        "women"
+      ],
+      "deck": "A 2007 crowd of 15,462 gave the Cowgirls a night Laramie could remember."
+    }
+  },
+  "experiences": [
+    {
+      "school": "air-force",
+      "title": "Find the Falcons at Clune",
+      "body": [
+        "Basketball at the Air Force Academy takes you inside the Cadet Field House, where Clune Arena is home to the Falcons. There are other sports in the Field House, including hockey in the ice arena. Give your group both names when you make arrangements, so a visitor who finds the building can still work out where to go for the team they came to see.",
+        "Before you leave, look at the schedule for your team and check the academy’s current visitor and game-day guidance. Confirm what you need for admission, how to get to the correct entrance and where to find seats. If you’ve brought a child who plays, see if you can get there early enough for them to watch the team warm up. A drill may look a little like one they already do at practice. See if they can pick up something new when an older player tries it.",
+        "Take a minute to see what else you can learn about the building when you’re on the way to your seats. Looking at the route together gives one person a chance to talk about the first time they came. Someone who knows the academy from a Falcon football game has a different part of campus to add to the places they recognize. A visitor who has been to the ice arena can describe how they know it’s the same building once they’re sitting beside a basketball court.",
+        "At the end of the game, let the newest person ask about something they saw. They might want to know when else the team is at home or whether the other Falcons basketball team plays on the same floor. If the group goes back for a second visit, let that person help decide where to meet and what to find before the game. The next set of seats gives you a different way to look at a room whose name they are already beginning to remember."
+      ],
+      "refs": [
+        "fbs-air-force-wyoming-1",
+        "fbs-air-force-wyoming-2"
+      ],
+      "id": "air-force-basketball-at-clune",
+      "venue": "Clune Arena, U.S. Air Force Academy",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Find the Falcons’ shared court inside the Cadet Field House.",
+      "visit": "Confirm the game, tickets, parking and current academy access."
+    },
+    {
+      "school": "air-force",
+      "title": "A Field Trip with the Falcons",
+      "body": [
+        "Air Force has invited schoolchildren to Clune Arena for a Field Trip With the Falcons. Its announcement for the 2019 women’s game against NJIT welcomed Colorado kids in fifth grade and younger. The outing gave them an afternoon around people who were learning to play at a college level, in a room that might have been new even to some of the people who had seen a game at the academy on television.",
+        "Use the current schedule and Air Force Athletics announcements if you’re looking for a school event like this. Check whether there is an upcoming trip, which students can attend and what the academy asks school groups to arrange. Follow the current visitor and game-day instructions before you make the drive. A chaperone will want to know where the group should go together and where everyone can reunite after the game.",
+        "If you have time before the trip, ask the kids to think of a question about how a team works. They might want to see who helps a player get ready before a free throw or what a coach does just after calling a timeout. You can let the group see what they find once they’ve had a chance to look at the court. A kid who knows less about the game can still watch somebody moving alongside a teammate and be the person who notices which way the next play goes.",
+        "On the way back, let the class choose something they’d like to describe to a person who wasn’t there. If the visit comes up at dinner, a child can get to tell a family member how they found Clune and what they did once the buses stopped. The academy becomes a place they can describe from memory. If they come back for another game, they can show someone where they first saw the Falcons and tell them how it felt to come with a room full of friends from school."
+      ],
+      "refs": [
+        "fbs-air-force-wyoming-9"
+      ],
+      "id": "air-force-basketball-field-trip",
+      "venue": "Clune Arena, U.S. Air Force Academy",
+      "sports": [
+        "women"
+      ],
+      "deck": "Look for a field trip to see the Falcons women.",
+      "visit": "Confirm the current event, group arrangements and visitor instructions."
+    },
+    {
+      "school": "wyoming",
+      "title": "Take a Seat at the Double A",
+      "body": [
+        "The Arena-Auditorium opened in 1982, and Wyoming fans have come to know it as the Double A. There is an easy way to get familiar with the name. Look for a Cowboys or Cowgirls game and get your group to the same set of doors in Laramie. Someone coming for the first time has a chance to see why a building with a longer name can have a short one people use nearly everywhere.",
+        "Check the team’s schedule and the date’s ticket and parking guidance. Leave time to look around when you get inside. You can take a seat by the time warmups get going and see what the court looks like from there. Somebody who follows the school may already know which players they want to see. A visitor can spend a few minutes looking for a teammate on the floor who is helping somebody else get through a drill.",
+        "When there’s a pause in the game, ask an older Wyoming fan whether the Double A looks like it did when they first came. They may have walked in before the building’s renovations. If you’ve got a kid in your group, let them choose one part of the room they want to show that fan or remember for themselves. Compare each person’s point of view and see if there is something all of you had noticed.",
+        "After the final buzzer, take the time to work out how you want to come back. If you bring a person who missed the first trip, show them how to find the building and let them decide who they want to watch. The two Wyoming teams give you different games and a common set of directions. If the newest fan knows the way before anybody else has a chance to say it, give them a turn pointing out what you remember from the ride into Laramie or from the first time they saw the floor."
+      ],
+      "refs": [
+        "fbs-air-force-wyoming-6",
+        "fbs-air-force-wyoming-8"
+      ],
+      "id": "wyoming-basketball-double-a",
+      "venue": "Arena-Auditorium, Laramie",
+      "sports": [
+        "men",
+        "women"
+      ],
+      "deck": "Learn the way to the basketball home known as the Double A.",
+      "visit": "Check tickets, parking and entry for your game."
+    },
+    {
+      "school": "wyoming",
+      "title": "A Cowgirls Game on a School Day",
+      "body": [
+        "The Wyoming women’s team welcomed an Education Day crowd in November 2025. If you’re in school, these games can give you a chance to sit in the Double A with classmates and see the Cowgirls play. The building might be one you know from outside. This time your group can watch people use the whole floor in a way you can see much more clearly when you’ve traded a seat in class for one in the arena.",
+        "If you want to take a group to a future Education Day, check the current Cowgirls schedule and promotions and contact athletics to find out who can take part. Ask about tickets, group registration and how to get students inside. If you’re visiting as a family, check the current ticket listing and parking instructions. Details for a school group can be different from the arrangements somebody knows from another game during the winter.",
+        "Pick something for the students to look for as they settle in. A kid who is getting to know basketball can choose a Cowgirl to watch for a few trips up the court. See where she looks when she is waiting for a pass. A friend could find somebody on the other bench to pay attention to at the same time. The two of them can tell you about a stretch of the game from opposite ends of the floor. A child who came to see the team for the first time can have something to show somebody who already knows the rules.",
+        "Give the class a minute to talk about how they found their seats and who they watched. If one student comes back for a Cowgirls game with a parent, let them be the person who tells the group where to meet. On their first trip they came to get a look at the team, and now somebody else in their family gets to see the floor through their eyes."
+      ],
+      "refs": [
+        "fbs-air-force-wyoming-10"
+      ],
+      "id": "wyoming-cowgirls-education-day",
+      "venue": "Arena-Auditorium, Laramie",
+      "sports": [
+        "women"
+      ],
+      "deck": "Find a school-day trip to follow the Cowgirls.",
+      "visit": "Confirm the current date and school group instructions."
+    }
+  ]
+}

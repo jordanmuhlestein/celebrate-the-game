@@ -1,0 +1,20 @@
+[
+  {
+    "school": "air-force",
+    "slug": "air-force-cadet-march-on",
+    "title": "Marching On: The Air Force Cadet Wing Before Kickoff",
+    "intro": "The Air Force Cadet Wing brings a formal march-on to the Falcons' football experience.",
+    "body": "The Air Force Cadet Wing brings a formal march-on to the Falcons' football experience.",
+    "football": true,
+    "official": null
+  },
+  {
+    "school": "wyoming",
+    "slug": "wyoming-cowboy-walk",
+    "title": "Cowboy Walk: Laramie's Pregame Welcome",
+    "intro": "A game at War Memorial Stadium begins long before the opening kickoff.",
+    "body": "A game at War Memorial Stadium begins long before the opening kickoff.",
+    "football": true,
+    "official": null
+  }
+]

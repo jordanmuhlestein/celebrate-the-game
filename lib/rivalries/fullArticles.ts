@@ -1,3 +1,4 @@
+import { airForceArmyBasketball, airForceArmyBasketballArticle, airForceNavyBasketball, airForceNavyBasketballArticle, wyomingColoradoStateBasketball, wyomingColoradoStateBasketballArticle } from "./fbs-air-force-wyoming-basketball";
 import { samHoustonSfaBasketball, samHoustonSfaBasketballArticle } from "./sam-houston-sfa-basketball";
 import { libertyRadfordBasketball, libertyRadfordBasketballArticle } from "./liberty-radford-basketball";
 import { delawareRouteOne, delawareRouteOneArticle, missouriWomensBasketball, missouriWomensBasketballArticle, missouriStateSouthernIllinois, missouriStateSouthernIllinoisArticle } from "./cusa-newcomers-basketball";
@@ -35,6 +36,9 @@ export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = 
   ...featuresFinal36B,
   ...featuresShortOnly12,
   ...featuresCurated,
+  [airForceArmyBasketball.id]: airForceArmyBasketballArticle,
+  [airForceNavyBasketball.id]: airForceNavyBasketballArticle,
+  [wyomingColoradoStateBasketball.id]: wyomingColoradoStateBasketballArticle,
   [samHoustonSfaBasketball.id]: samHoustonSfaBasketballArticle,
   [libertyRadfordBasketball.id]: libertyRadfordBasketballArticle,
   [delawareRouteOne.id]: delawareRouteOneArticle,
