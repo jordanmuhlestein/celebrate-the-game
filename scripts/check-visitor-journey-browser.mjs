@@ -29,6 +29,10 @@ try {
     page.setDefaultTimeout(15_000);
 
     await page.goto(base);
+    await page.keyboard.press("Tab");
+    assert.equal(await page.getByRole("link", { name: "Skip to main content" }).and(page.locator(":focus")).count(), 1);
+    await page.keyboard.press("Enter");
+    assert.equal(await page.locator("#main-content:focus").count(), 1);
     const search = page.getByRole("combobox", { name: "Search for a school" });
     const focusedSearch = search.and(page.locator(":focus-visible"));
     for (let tabs = 0; tabs < 25 && !(await focusedSearch.count()); tabs++) {
@@ -37,6 +41,9 @@ try {
     assert.equal(await focusedSearch.count(), 1, "The school search must be reachable by Tab");
     await page.keyboard.type("BYU", { delay: 100 });
     await page.getByRole("option", { name: /Brigham Young University/ }).waitFor();
+    await page.keyboard.press("ArrowDown");
+    assert.equal(await search.getAttribute("aria-activedescendant"), "home-school-match-0");
+    assert.equal(await page.getByRole("option", { selected: true }).count(), 1);
     await Promise.all([page.waitForURL(base + "/schools/brigham-young"), page.keyboard.press("Enter")]);
     await page.getByRole("heading", { name: "Brigham Young University", level: 1 }).waitFor();
 

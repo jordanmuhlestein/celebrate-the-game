@@ -32,8 +32,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <SchoolBrandAccentProvider>
           <BucketListAccountSession />
+          <a className="skip-link" href="#main-content">Skip to main content</a>
           <Navbar />
-          {children}
+          <div id="main-content" tabIndex={-1} className="flex flex-1 flex-col">
+            {children}
+          </div>
         </SchoolBrandAccentProvider>
         {process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE === "1" && (
           <p style={{ margin: 0, padding: "12px 20px", textAlign: "center", background: "var(--ctg-warm-ivory)", color: "var(--ctg-heritage-teal)" }}>

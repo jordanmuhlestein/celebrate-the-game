@@ -3,7 +3,7 @@ import styles from "./SocialLinks.module.css";
 /** Official platform silhouettes, with CTG's brand palette and accessible labels. */
 export default function SocialLinks({ placement = "footer" }: { placement?: "footer" | "about" }) {
   return (
-    <nav className={`${styles.links} ${placement === "footer" ? styles.footer : styles.about}`} aria-label="Follow Celebrate The Game">
+    <nav className={`${styles.links} ${placement === "footer" ? styles.footer : styles.about}`} aria-label={placement === "footer" ? "Celebrate The Game social links in the footer" : "Follow Celebrate The Game"}>
       <a href="https://www.instagram.com/celebrategame/" target="_blank" rel="noopener noreferrer" className={styles.link} aria-label="Instagram (opens in a new tab)">
         <span className={styles.icon} aria-hidden="true">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" focusable="false">

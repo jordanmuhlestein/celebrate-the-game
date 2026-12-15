@@ -92,7 +92,7 @@ export default function ContributePage() {
                 <ContributionPreviewForm intakeEnabled={intakeEnabled} />
               </Suspense>
             </div>
-            <aside className={styles.sidebar}>
+            <section aria-label="Contribution guidance" className={styles.sidebar}>
               <div className={styles.asideCard}>
                 <p className={styles.eyebrow}>What helps us most</p>
                 <h2>It&apos;s the details.</h2>
@@ -111,7 +111,7 @@ export default function ContributePage() {
                 <p>From a packed rivalry stadium to a small family tradition, what matters is the joy and connection behind it.</p>
                 <Link href="/schools">Explore the schools <span aria-hidden="true">↗</span></Link>
               </div>
-            </aside>
+            </section>
           </div>
         </div>
       </section>

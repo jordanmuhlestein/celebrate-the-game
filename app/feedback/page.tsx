@@ -15,6 +15,7 @@ function FeedbackForm({
   const [feedbackText, setFeedbackText] =
     useState("");
 
+  const [submitError, setSubmitError] = useState("");
   const [submitted, setSubmitted] =
     useState(false);
 
@@ -30,6 +31,8 @@ function FeedbackForm({
       return;
     }
 
+    setSubmitError("");
+    setSubmitted(false);
     setLoading(true);
 
     const { error } = await getSupabase()
@@ -45,7 +48,7 @@ function FeedbackForm({
     setLoading(false);
 
     if (error) {
-      alert(error.message);
+      setSubmitError("Your feedback could not be submitted. Please try again.");
       return;
     }
 
@@ -71,6 +74,8 @@ function FeedbackForm({
       <p
         style={{
           backgroundColor: "#f5f5f5",
+          color: "#234448",
+          overflowWrap: "anywhere",
           padding: "10px",
           borderRadius: "6px",
           border: "1px solid #ddd",
@@ -80,6 +85,7 @@ function FeedbackForm({
         {sourcePage}
       </p>
 
+      <div role="status">
       {submitted && (
         <div
           style={{
@@ -96,12 +102,16 @@ function FeedbackForm({
         </div>
       )}
 
+      </div>
+      <p role="alert">{submitError}</p>
+
       <form onSubmit={handleSubmit}>
-        <label>
+        <label htmlFor="feedback-type">
           <strong>Feedback Type</strong>
         </label>
 
         <select
+          id="feedback-type"
           value={feedbackType}
           onChange={(e) =>
             setFeedbackType(e.target.value)
@@ -111,7 +121,9 @@ function FeedbackForm({
             padding: "10px",
             marginTop: "6px",
             marginBottom: "20px",
-            border: "1px solid #ccc",
+            border: "1px solid #667976",
+            backgroundColor: "#fff",
+            color: "#234448",
             borderRadius: "6px",
           }}
         >
@@ -132,11 +144,12 @@ function FeedbackForm({
           </option>
         </select>
 
-        <label>
+        <label htmlFor="feedback-message">
           <strong>Your Feedback</strong>
         </label>
 
         <textarea
+          id="feedback-message"
           value={feedbackText}
           onChange={(e) =>
             setFeedbackText(
@@ -150,7 +163,8 @@ function FeedbackForm({
             width: "100%",
             padding: "12px",
             marginTop: "6px",
-            border: "2px solid #cfcfcf",
+            border: "2px solid #667976",
+            color: "#234448",
             borderRadius: "8px",
             backgroundColor: "#ffffff",
             fontSize: "1rem",
