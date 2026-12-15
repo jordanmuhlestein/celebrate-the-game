@@ -8,6 +8,7 @@ export default function SchoolFinder({schools, basketballSchools = []}:{schools:
  const router=useRouter();
  const [query,setQuery]=useState("");
  const [focus,setFocus]=useState(false);
+ const [activeIndex,setActiveIndex]=useState(-1);
  const normalized = query.trim().toLocaleLowerCase().replace(/[’']/g, "");
  const teamMatch = normalized.match(/\b(womens?|mens?) basketball\b|\b(wbb|mbb)\b/);
  const team = teamMatch ? (teamMatch[0].startsWith("w") ? "women" : "men") : undefined;
@@ -19,9 +20,91 @@ export default function SchoolFinder({schools, basketballSchools = []}:{schools:
        .some((value) => value.toLocaleLowerCase().includes(term))).slice(0, 7);
  }, [schools, basketballSchools, team, term]);
  const schoolHref = (slug: string) => `/schools/${slug}${team ? `#basketball-${team}` : ""}`;
- return <div className={styles.wrap}>
-  <label className={styles.label} htmlFor="home-school-search">Search for a school</label>
-  <div className={styles.inputRow}><span aria-hidden="true">⌕</span><input id="home-school-search" type="search" placeholder="Try BYU, Duke, Pirates, ULM…" autoComplete="off" value={query} onFocus={()=>setFocus(true)} onChange={e=>{setQuery(e.target.value);setFocus(true)}} onKeyDown={e=>{if(e.key==="Escape")setFocus(false);if(e.key==="Enter"&&matches[0])router.push(schoolHref(matches[0].slug))}} aria-controls="home-school-matches" aria-expanded={focus&&query.trim().length>0} aria-autocomplete="list" role="combobox"/></div>
-  {focus&&query.trim()&&<ul id="home-school-matches" className={styles.matches} role="listbox">{matches.map(s=><li role="option" aria-selected="false" key={s.slug}><Link href={schoolHref(s.slug)} onClick={()=>setFocus(false)}><strong>{s.name}</strong>{team ? <small>{team === "women" ? "Women’s Basketball" : "Men’s Basketball"}</small> : s.nickname && <small>{s.nickname}</small>}</Link></li>)}{!matches.length&&<li className={styles.noResults}>No matching school yet. <Link href="/schools">Browse the directory</Link></li>}</ul>}
- </div>
+ const expanded = focus && Boolean(query.trim()) && matches.length > 0;
+ const activeId = expanded && activeIndex >= 0 ? `home-school-match-${activeIndex}` : undefined;
+
+ return (
+   <div className={styles.wrap} onBlur={(event) => {
+     if (!event.currentTarget.contains(event.relatedTarget)) {
+       setFocus(false);
+       setActiveIndex(-1);
+     }
+   }}>
+     <label className={styles.label} htmlFor="home-school-search">Search for a school</label>
+     <div className={styles.inputRow}>
+       <span aria-hidden="true">⌕</span>
+       <input
+         id="home-school-search"
+         type="search"
+         placeholder="Try BYU, Duke, Pirates, ULM…"
+         autoComplete="off"
+         value={query}
+         onFocus={() => setFocus(true)}
+         onChange={(event) => {
+           setQuery(event.target.value);
+           setFocus(true);
+           setActiveIndex(-1);
+         }}
+         onKeyDown={(event) => {
+           if (event.key === "Escape" && focus && query.trim()) {
+             event.preventDefault();
+             setFocus(false);
+             setActiveIndex(-1);
+           } else if ((event.key === "ArrowDown" || event.key === "ArrowUp") && matches.length) {
+             event.preventDefault();
+             const nextIndex = event.key === "ArrowDown"
+               ? Math.min(activeIndex + 1, matches.length - 1)
+               : activeIndex < 0 ? matches.length - 1 : Math.max(activeIndex - 1, 0);
+             setFocus(true);
+             setActiveIndex(nextIndex);
+             requestAnimationFrame(() => {
+               document.getElementById(`home-school-match-${nextIndex}`)?.scrollIntoView({block:"nearest"});
+             });
+           } else if (event.key === "Enter" && expanded) {
+             event.preventDefault();
+             router.push(schoolHref(matches[Math.max(activeIndex, 0)].slug));
+             setFocus(false);
+             setActiveIndex(-1);
+           }
+         }}
+         role="combobox"
+         aria-expanded={expanded}
+         aria-controls={expanded ? "home-school-matches" : undefined}
+         aria-autocomplete="list"
+         aria-activedescendant={activeId}
+       />
+     </div>
+     {expanded && (
+       <ul id="home-school-matches" className={styles.matches} role="listbox" aria-label="Matching schools">
+         {matches.map((school, index) => (
+           <li
+             key={school.slug}
+             id={`home-school-match-${index}`}
+             role="option"
+             aria-selected={index === activeIndex}
+             onPointerDown={(event) => event.preventDefault()}
+             onClick={() => {
+               router.push(schoolHref(school.slug));
+               setFocus(false);
+               setActiveIndex(-1);
+             }}
+           >
+             <strong>{school.name}</strong>
+             {team ? <small>{team === "women" ? "Women’s Basketball" : "Men’s Basketball"}</small>
+               : school.nickname && <small>{school.nickname}</small>}
+           </li>
+         ))}
+       </ul>
+     )}
+     <p className="sr-only" role="status">
+       {expanded ? `${matches.length} school suggestions. Use the arrow keys to choose a school.` : ""}
+     </p>
+     {focus && query.trim() && !matches.length && (
+       <div className={styles.matches}>
+         <p className={styles.noResults} role="status">No matching school yet.</p>
+         <Link href="/schools" className={styles.noResults}>Browse the directory</Link>
+       </div>
+     )}
+   </div>
+ );
 }

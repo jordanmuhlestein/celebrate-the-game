@@ -21,9 +21,9 @@ function InstitutionCard({ institution, compact }: { institution: ConferenceInst
       <div>
         <h3 className={compact ? styles.cardLink : undefined}>{isExternal ? <a href={href} target="_blank" rel="noopener noreferrer">{institution.name}{compact && <> ↗<span className="sr-only"> (official athletics site, opens in a new tab)</span></>}</a> : <Link href={href}>{institution.name}</Link>}</h3>
         <p>{institution.scope}</p>
-        {!compact && !isExternal && hasBasketballCoverage(schoolId ?? "") && <p className="flex flex-wrap gap-x-3 text-sm">
-          <Link href={`${href}#basketball-men`}>Men’s Basketball</Link>
-          <Link href={`${href}#basketball-women`}>Women’s Basketball</Link>
+        {!compact && !isExternal && hasBasketballCoverage(schoolId ?? "") && <p className={styles.basketballLinks}>
+          <Link href={`${href}#basketball-men`}>Men’s Basketball<span className="sr-only"> at {institution.name}</span></Link>
+          <Link href={`${href}#basketball-women`}>Women’s Basketball<span className="sr-only"> at {institution.name}</span></Link>
         </p>}
       </div>
           <span className={styles.memberType}>{institution.kind === "independent" ? "Independent FBS program" : institution.kind === "football-only" ? "Football-only" : institution.kind === "affiliate" ? "Sport affiliate" : institution.kind === "reclassifying" ? "Reclassifying" : "Full member"}</span>
@@ -130,7 +130,7 @@ export default function ConferencePilotPage({ conference, compact = false }: { c
                     className={styles.storyLink}
                     href={`/conferences/${conference.slug}/stories/${conferenceArticleDirectory[conference.slug].find((article) => article.title === story.title)?.slug}`}
                   >
-                    Read the story <span aria-hidden="true">→</span>
+                    Read the story<span className="sr-only">: {story.title}</span> <span aria-hidden="true">→</span>
                   </Link>
                 )}
               </article>

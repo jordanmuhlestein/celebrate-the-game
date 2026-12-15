@@ -35,7 +35,9 @@
 .member h3 { margin: 0; color: #234448; font: 700 1.05rem/1.25 Georgia, "Times New Roman", serif; }
 .member h3 a { color: inherit; text-decoration-color: transparent; text-underline-offset: 3px; }
 .member h3 a:hover { text-decoration-color: #c69647; }
-.member p { margin: 5px 0 0; color: #62716e; font-size: .82rem; line-height: 1.4; }
+.member p { margin: 5px 0 0; color: #425854; font-size: .82rem; line-height: 1.4; }
+.basketballLinks { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.basketballLinks a { display: inline-flex; align-items: center; min-height: 32px; text-decoration: underline; text-underline-offset: 3px; }
 .memberType { flex: 0 0 auto; padding: 5px 8px; border-radius: 999px; background: #f2f1e9; color: #485b57; font-size: .68rem; font-weight: 800; }
 .affiliateSection { margin-top: 34px; padding-top: 26px; border-top: 1px solid #dfe4dc; }
 .affiliateSection h3 { margin: 0; color: #234448; font: 700 1.5rem Georgia, "Times New Roman", serif; }
@@ -50,7 +52,9 @@
 .storyCard p { margin: 0; color: #536365; font-size: .92rem; line-height: 1.6; }
 .storyLink { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 17px; color: #235458; font-size: .84rem; font-weight: 800; text-decoration: underline; text-decoration-color: #b99a62; text-underline-offset: 4px; }
 .storyLink:focus-visible { outline: 3px solid #d5a14a; outline-offset: 4px; }
-@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .member { align-items: flex-start; flex-direction: column; } .memberType { align-self: flex-start; } }
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .member { align-items: flex-start; flex-direction: column; } .basketballLinks { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.basketballLinks a { display: inline-flex; align-items: center; min-height: 32px; text-decoration: underline; text-underline-offset: 3px; }
+.memberType { align-self: flex-start; } }
 @media (max-width: 850px) { .storyGrid { grid-template-columns: 1fr; } .storyCard { min-height: 0; } }
 @media (max-width: 480px) { .shell { width: min(100% - 24px, 1180px); } .hero { border-radius: 15px; } .swatches div { flex: 1 1 140px; min-height: 82px; } }
 

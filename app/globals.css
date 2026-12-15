@@ -6,6 +6,7 @@
   --ctg-heritage-teal: #234448;
   --ctg-warm-ivory: #f4f0e6;
   --ctg-celebratory-brass: #d5a14a;
+  --ctg-brass-ink: #825716;
 }
 
 @theme inline {
@@ -279,4 +280,30 @@ body {
 .experience-page__details-grid > *,
 .experience-page__related-grid > * {
   min-width: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--ctg-warm-ivory);
+  color: var(--ctg-heritage-teal);
+  font-weight: 800;
+  text-decoration: underline;
+}
+
+.skip-link:not(:focus) {
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  padding: 0;
+}
+
+.skip-link:focus-visible,
+#main-content :is(button, input, select, textarea):focus-visible {
+  outline: 2px solid #234448;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 5px #fff;
 }
