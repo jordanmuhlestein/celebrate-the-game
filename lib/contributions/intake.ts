@@ -153,7 +153,8 @@ export function validateTextContribution(raw: Record<string, unknown>) {
   if (school_name.length < 2) throw new IntakeError(400, "Please tell us which school.");
   const description = field(raw.description, "story", 6000, true)!;
   if (description.length < 5) throw new IntakeError(400, "Please add a little more detail.");
-  const evidenceNotes = field(raw.evidence_notes, "sources", 4000);
+  const photoFollowUp = raw.kind === "story" && raw.photo_follow_up === true;
+  const evidenceNotes = field(raw.evidence_notes, "sources", photoFollowUp ? 3880 : 4000);
   const linkCount = ((description + " " + (evidenceNotes || "")).match(/https?:\/\//gi) || []).length;
   if (linkCount > 5) throw new IntakeError(400, "Please include no more than five links per contribution.");
   const email = field(raw.contributor_email, "email", 254);
@@ -161,6 +162,7 @@ export function validateTextContribution(raw: Record<string, unknown>) {
     throw new IntakeError(400, "Please enter a valid email.");
   }
   const updates = raw.email_updates_opt_in === true;
+  if (photoFollowUp && !email) throw new IntakeError(400, "Please add an email for photo follow-up.");
   if (updates && !email) throw new IntakeError(400, "Please add an email if we may contact you.");
   const role = field(raw.contributor_role, "school connection", 30);
   if (role && !["fan", "alumnus", "student", "university_representative", "photographer", "other"].includes(role)) {
@@ -172,7 +174,10 @@ export function validateTextContribution(raw: Record<string, unknown>) {
     school_name,
     title: field(raw.title, "title", 180),
     description,
-    evidence_notes: evidenceNotes,
+    evidence_notes: photoFollowUp
+      ? ["Photo follow-up requested. Contributor agreed to email contact about photos.", evidenceNotes]
+          .filter(Boolean).join("\n\n")
+      : evidenceNotes,
     proposed_correction_url: kind === "correction" ? articleUrl(raw.proposed_correction_url) : null,
     contributor_role: role,
     contributor_name: field(raw.contributor_name, "name", 160),

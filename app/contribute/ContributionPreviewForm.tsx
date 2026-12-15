@@ -31,6 +31,8 @@ function ctgArticle(value: string | null) {
 export default function ContributionPreviewForm({ intakeEnabled = false }: { intakeEnabled?: boolean }) {
   const params = useSearchParams();
   const [kind, setKind] = useState<Kind>(() => startKind(params.get("type")));
+  const [photoInterest, setPhotoInterest] = useState(false);
+  const wantsPhotoContact = kind === "story" && photoInterest;
   const [updates, setUpdates] = useState(false);
   const [agrees, setAgrees] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -49,6 +51,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
       const data = new FormData(element);
       const payload = {
         kind,
+        photo_follow_up: wantsPhotoContact,
         school_name: String(data.get("school_name") || ""),
         title: String(data.get("title") || ""),
         description: String(data.get("description") || ""),
@@ -73,6 +76,7 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
         throw new Error("The private tracking link could not be created.");
       }
       setReceipt(result.statusUrl);
+      setPhotoInterest(false);
       element.reset();
     } catch (problem) {
       setError(problem instanceof Error ? problem.message : "Please try again.");
@@ -111,9 +115,8 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
         <section className={styles.photoNotice} role="status" aria-labelledby="photo-availability-title">
           <h3 id="photo-availability-title">Photograph submissions are not open yet.</h3>
           <p>
-            We&apos;re finishing private image uploads, contributor permissions, and safety review
-            before accepting photographs. There is no photo upload on this page today,
-            and we&apos;re not accepting image attachments by email while those protections are being tested.
+            There is no photo upload on this page. If you have a photo that goes with a tradition,
+            tell us about the tradition and check the photo follow-up box.
           </p>
           <p>
             <strong>{intakeEnabled ? "Stories and corrections are open now." : "Stories and corrections are temporarily paused."}</strong>{" "}
@@ -157,14 +160,14 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
               </label>
               <label className={styles.field}>
                 <span>Sources, dates, or firsthand memories <span className={styles.optional}>(optional)</span></span>
-                <textarea name="evidence_notes" rows={3} maxLength={4000} placeholder="A link, old program, family story, or a memory from someone who was there…" />
+                <textarea name="evidence_notes" rows={3} maxLength={wantsPhotoContact ? 3880 : 4000} placeholder="A link, old program, family story, or a memory from someone who was there…" />
               </label>
           </>
         </div>
         <div className={styles.sectionDivider} />
         <div className={styles.formHeading}>
           <span className={styles.stepMarker} aria-hidden="true">02</span>
-          <div><h3>A little about you</h3><p>Entirely optional. You don&apos;t need an account to share.</p></div>
+          <div><h3>A little about you</h3><p>You don&apos;t need an account to share.</p></div>
         </div>
         <div className={styles.fields}>
           <label className={styles.field}>
@@ -181,8 +184,12 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
           </label>
           <div className={styles.twoFields}>
             <label className={styles.field}><span>Your name</span><input type="text" name="contributor_name" maxLength={160} placeholder="Optional" autoComplete="name" /></label>
-            <label className={styles.field}><span>Email address</span><input type="email" name="contributor_email" maxLength={254} placeholder="Optional" autoComplete="email" /></label>
+            <label className={styles.field}><span>Email address</span><input type="email" name="contributor_email" maxLength={254} required={wantsPhotoContact || updates} placeholder={wantsPhotoContact ? "Required for photo follow-up" : "Optional"} autoComplete="email" /></label>
           </div>
+          {kind === "story" && <label className={styles.checkLabel}>
+            <input type="checkbox" checked={photoInterest} onChange={event => setPhotoInterest(event.target.checked)} />
+            <span>I have photos I’d be willing to share. CTG may email me about them. Please wait for an invitation before sending any photos.</span>
+          </label>}
           <label className={styles.checkLabel}>
             <input type="checkbox" checked={updates} onChange={(event) => setUpdates(event.target.checked)} />
             <span>CTG may contact me at the email provided if additional details are needed. (Automated emails are not yet enabled.)</span>
