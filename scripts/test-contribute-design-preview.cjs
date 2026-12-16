@@ -32,7 +32,7 @@ test("form offers stories, corrections, and gated photographs with optional acco
   assert.match(form, /key=\{"school-" \+ school\}/);
   assert.match(form, /name="article_url"/);
   assert.match(form, /need an account to share/);
-  assert.match(form, /Photograph submissions are not open yet/);
+  assert.match(form, /Share the story behind your photo/);
   assert.doesNotMatch(form, /type="file"/);
   assert.match(form, /mission_attested: agrees/);
 });

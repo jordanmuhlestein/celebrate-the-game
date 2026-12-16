@@ -9,7 +9,7 @@ type Kind = "story" | "correction" | "photo";
 const kinds: { value: Kind; title: string; summary: string; symbol: string }[] = [
   { value: "story", title: "A tradition or story", summary: "An Experience, a memory, a song, or a moment worth remembering.", symbol: "✦" },
   { value: "correction", title: "A helpful correction", summary: "A detail we should verify, clarify, or get right.", symbol: "✓" },
-  { value: "photo", title: "A photograph", summary: "Not accepting photo files yet. Learn what’s coming.", symbol: "▧" },
+  { value: "photo", title: "Have a photo to share?", summary: "Tell us the story behind it. We request photos by email.", symbol: "▧" },
 ];
 function startKind(value: string | null): Kind {
   return value === "correction" || value === "photo" ? value : "story";
@@ -113,23 +113,16 @@ export default function ContributionPreviewForm({ intakeEnabled = false }: { int
 
       {kind === "photo" ? (
         <section className={styles.photoNotice} role="status" aria-labelledby="photo-availability-title">
-          <h3 id="photo-availability-title">Photograph submissions are not open yet.</h3>
+          <h3 id="photo-availability-title">Share the story behind your photo</h3>
           <p>
-            There is no photo upload on this page. If you have a photo that goes with a tradition,
-            tell us about the tradition and check the photo follow-up box.
+            Tell us about the tradition, experience, or moment your photo captures.
+            Check “I have photos I’d be willing to share” and leave your email address.
+            If we’d like to see a photo, we’ll email you an invitation with instructions.
           </p>
-          <p>
-            <strong>{intakeEnabled ? "Stories and corrections are open now." : "Stories and corrections are temporarily paused."}</strong>{" "}
-            {intakeEnabled
-              ? "You can tell us about a favorite photograph, tradition, or memory without sending the image itself."
-              : "You can explore the story and correction forms, but submissions are not being accepted at the moment."}
-          </p>
+          {!intakeEnabled && <p>Story submissions are temporarily paused.</p>}
           <div className={styles.photoActions}>
             <button type="button" onClick={() => { setKind("story"); setError(""); }}>
               Share a tradition or story
-            </button>
-            <button type="button" onClick={() => { setKind("correction"); setError(""); }}>
-              Suggest a correction
             </button>
           </div>
         </section>
