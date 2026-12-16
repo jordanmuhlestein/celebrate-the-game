@@ -35,6 +35,6 @@ test("Contribute includes shared-mission copy without soliciting donations or en
   assert.match(page, /help build a movement/);
   assert.match(page, /Celebrate generously\. Tell the truth\. Respect everyone\./);
   assert.doesNotMatch(page, /Make a Donation|Donate Now|tax.deductible/i);
-  assert.match(form, /Photograph submissions are not open yet/);
+  assert.match(form, /Share the story behind your photo/);
   assert.doesNotMatch(form, /type="file"/);
 });
