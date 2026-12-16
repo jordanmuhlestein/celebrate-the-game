@@ -143,3 +143,16 @@ test("private receipt status stays available when intake is paused (but previews
   assert.throws(() => f.requireIntakeConfiguration({ ...paused, VERCEL_ENV: "preview" }, { allowPaused: true }));
   assert.match(read("app/api/contribute/status/route.ts"), /allowPaused: true/);
 });
+
+test("photo interest requires contact information and reaches the private story queue", () => {
+  const { validateTextContribution } = loadIntake();
+  const story = {kind: "story", mission_attested: true, school_name: "BYU",
+    description: "A game day tradition", photo_follow_up: true};
+  assert.throws(() => validateTextContribution(story), /email for photo follow-up/);
+  const accepted = validateTextContribution({...story, contributor_email: "fan@example.com",
+    evidence_notes: "I took the photo last fall."});
+  assert.match(accepted.evidence_notes, /^Photo follow-up requested/);
+  assert.match(accepted.evidence_notes, /I took the photo last fall[.]$/);
+  assert.equal(accepted.email_updates_opt_in, false);
+  assert.throws(() => validateTextContribution({...story, photo: "image"}), /aren't being accepted/);
+});
