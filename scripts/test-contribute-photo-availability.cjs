@@ -12,17 +12,16 @@ const css = fs.readFileSync(path.resolve(__dirname,"../app/contribute/Contribute
 
 test("the live Contribute banner describes exactly what is open",()=>{
   assert.match(page,/Stories and corrections are open/);
-  assert.match(page,/Photograph uploads are not open yet/);
+  assert.match(page,/Share a tradition, memory, or correction for private editorial review/);
   assert.match(page,/private editorial review/);
 });
-test("selecting photographs explains the staged status instead of presenting an inert text form",()=>{
-  assert.match(form,/title: "A photograph", summary: "Not accepting photo files yet/);
+test("the photo option explains how to request an email invitation",()=>{
+  assert.match(form,/title: "Have a photo to share\?", summary: "Tell us the story behind it/);
   assert.match(form,/kind === "photo" \? \(\s*<section className=\{styles\.photoNotice\}/);
-  assert.match(form,/Photograph submissions are not open yet/);
-  assert.match(form,/there is no photo upload/i);
-  assert.match(form,/Stories and corrections are open now/);
+  assert.match(form,/Share the story behind your photo/);
+  assert.match(form,/I have photos I’d be willing to share/);
+  assert.match(form,/we’ll email you an invitation with instructions/);
   assert.match(form,/setKind\("story"\)/);
-  assert.match(form,/setKind\("correction"\)/);
   const photoSection = form.indexOf('kind === "photo" ? (');
   const textFields = form.indexOf('<div className={styles.formBody}>',photoSection);
   assert.ok(photoSection>=0 && textFields>photoSection,"photo info must precede the open text form");
