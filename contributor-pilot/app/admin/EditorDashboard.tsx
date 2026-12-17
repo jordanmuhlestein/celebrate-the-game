@@ -1,4 +1,5 @@
 "use client";
+import MediaManager from "./MediaManager";
 import {useCallback,useEffect,useMemo,useState} from "react";
 import {createClient} from "@supabase/supabase-js";
 import styles from "../theme.module.css";
@@ -159,6 +160,7 @@ export default function EditorDashboard(){
        <button type="button" className={styles.secondaryButton} onClick={signOut}>Sign out</button>
        <button type="button" className={styles.secondaryButton} onClick={()=>void fetchQueue(token).catch(x=>setMessage(String(x)))}>Refresh queue</button>
      </div>
+     <MediaManager token={token}/>
      <div className={styles.stats}>
        <div><strong>{pendingCount}</strong><span>Awaiting your review</span></div>
        <div><strong>{items.filter(i=>i.status==="research"||i.status==="needs_information").length}</strong><span>Needs follow-up</span></div>
