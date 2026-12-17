@@ -177,7 +177,7 @@ export default async function SchoolPage({
             <div className={styles.profileHeadingRow}>
               {logo ? (
                 <figure style={{margin:0,maxWidth:128,textAlign:"center"}}>
-                  <img src={"/api/school-media/"+logo.id} alt={logo.alt} style={{width:"100%",height:88,objectFit:"contain"}}/>
+                  <img src={"/api/school-media/"+logo.id} alt={logo.alt} style={{background:"#F4F0E6",padding:8,width:"100%",height:88,objectFit:"contain"}}/>
                   <figcaption><small>{logo.credit}</small></figcaption>
                 </figure>
               ) : <SchoolIdentityMark schoolSlug={slug} schoolName={school.SchoolName} primary={firstColor} secondary={secondColor} context="profile" variant="profile" />}
