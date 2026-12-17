@@ -125,6 +125,8 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   "new-mexico": { id: "newmexico-nmsu", name: "New Mexico–New Mexico State rivalry", teams: ["men", "women"], schools: ["new-mexico-state"] },
   utep: { id: "battle-i10", name: "Battle of I-10", teams: ["men", "women"], schools: ["new-mexico-state"] },
   "sam-houston-state": { id: "sam-houston-sfa-basketball", name: "Sam Houston–Stephen F. Austin rivalry", teams: ["men", "women"], standalone: true },
+  "stephen-f-austin-state-university": { id: "sam-houston-sfa-basketball", name: "Sam Houston–Stephen F. Austin rivalry", teams: ["men", "women"], standalone: true },
+  "university-of-central-arkansas": { id: "arkansas-state-central-arkansas-basketball", name: "Arkansas State–Central Arkansas rivalry", teams: ["women"], standalone: true },
   "florida-international": { id: "shula-bowl", name: "FIU–Florida Atlantic rivalry", teams: ["men", "women"], schools: ["florida-atlantic"] },
   "florida-atlantic": { id: "shula-bowl", name: "FIU–Florida Atlantic rivalry", teams: ["men", "women"], schools: ["florida-international"] },
   liberty: { id: "liberty-radford-basketball", name: "Liberty–Radford rivalry", teams: ["men", "women"], standalone: true },
