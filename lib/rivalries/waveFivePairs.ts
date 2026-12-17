@@ -323,10 +323,6 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
       {
         "title": "Arkansas Athletics — official original series chronology",
         "href": "https://arkansasrazorbacks.com/channel-finder-lsu-at-arkansas/"
-      },
-      {
-        "title": "Arkansas Athletics — 2026 game notes and series results, p. 14",
-        "href": "https://arkansasrazorbacks.com/pdf/football/2026/LSUGameNotes.pdf#page=14"
       }
     ]
   }
