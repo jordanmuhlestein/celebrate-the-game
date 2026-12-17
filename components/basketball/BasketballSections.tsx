@@ -4,6 +4,7 @@ import { footballPilots } from "@/lib/basketball/football";
 import { returningBasketballExperiences, returningFootball, teamRivalries } from "@/lib/basketball/lineup";
 import { basketballRivalryId, teamLabels } from "@/lib/basketball/sports";
 import type { SchoolExperienceItem } from "@/components/experiences/SchoolExperienceDiscovery";
+import { teamNames } from "@/lib/basketball/team-names";
 import styles from "./BasketballSections.module.css";
 
 export default function BasketballSections({ slug, experiences }: { slug: string; experiences: SchoolExperienceItem[] }) {
@@ -14,7 +15,7 @@ export default function BasketballSections({ slug, experiences }: { slug: string
   const matchup = `/rivalries/${basketballRivalryId}`;
   const sections = [
     ...(football ? [{
-      id: "football", label: "Football", title: football.feature.title, deck: football.feature.deck,
+      id: "football", teamName: undefined, label: "Football", title: football.feature.title, deck: football.feature.deck,
       href: `/experiences/${football.feature.slug}`,
       links: [
         { href: `#${football.experience.id}`, label: `${football.experience.title} ↓` },
@@ -25,7 +26,7 @@ export default function BasketballSections({ slug, experiences }: { slug: string
         { href: `${matchup}#victory-bell`, label: "The Victory Bell →" },
       ],
     }] : story && existingFootball ? [{
-      id: "football", label: "Football", title: story.experience_name, deck: story.short_description,
+      id: "football", teamName: undefined, label: "Football", title: story.experience_name, deck: story.short_description,
       href: `/experiences/${story.experience_slug}`,
       links: [
         { href: `#${tradition?.experience_slug ?? "school-experiences-heading"}`, label: `${tradition?.experience_name ?? "Game-day traditions"} ↓` },
@@ -35,10 +36,12 @@ export default function BasketballSections({ slug, experiences }: { slug: string
     ...basketballTeams.flatMap((team) => {
       const article = pilotArticles.find((entry) => entry.school === slug && entry.team === team);
       if (!article) return [];
+      const identity = teamNames[slug]?.[team];
       const rivalry = teamRivalries[slug];
       const rivalries = Array.isArray(rivalry) ? rivalry : rivalry ? [rivalry] : [];
       return [{
-        id: `basketball-${team}`, label: teamLabels[team], title: article.title, deck: article.deck,
+        id: `basketball-${team}`, label: teamLabels[team], teamName: identity?.name,
+        title: article.title, deck: identity?.deck ?? article.deck,
         href: `/schools/${slug}/basketball/${article.slug}`,
         links: [
           ...experiences.filter((entry) => returningBasketballExperiences[entry.experience_slug]?.sports.includes(team))
@@ -52,9 +55,10 @@ export default function BasketballSections({ slug, experiences }: { slug: string
     }),
   ];
   return <div className={styles.sections}>
-    {sections.map(({ id, label, title, deck, href, links }) => (
+    {sections.map(({ id, label, teamName, title, deck, href, links }) => (
       <section key={id} id={id} className={styles.section} aria-labelledby={`${id}-heading`}>
         <h2 id={`${id}-heading`}>{label}</h2>
+        {teamName && <p className={styles.teamName}>{teamName}</p>}
         <h3><Link href={href}>{title}</Link></h3>
         <p>{deck}</p>
         <ul className={styles.links}>{links.map((link) =>
