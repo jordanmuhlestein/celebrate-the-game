@@ -73,6 +73,8 @@ const michiganMacTrophy: TeamRivalry = {
 };
 
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  "university-of-arkansas-at-little-rock": { id: "arkansas-state-little-rock-basketball", name: "Arkansas State–Little Rock rivalry", teams: ["men", "women"], standalone: true },
+  "canisius-university": { id: "buffalo-canisius-basketball", name: "Buffalo–Canisius rivalry", teams: ["men", "women"], standalone: true },
   "university-of-north-carolina-wilmington": { id: "east-carolina-uncw-basketball", name: "East Carolina–UNCW rivalry", teams: ["men"], standalone: true },
   "charleston-southern-university": { id: "coastal-carolina-charleston-southern-basketball", name: "Coastal Carolina–Charleston Southern rivalry", teams: ["women"], standalone: true },
   "radford-university": { id: "liberty-radford-basketball", name: "Liberty–Radford rivalry", teams: ["men", "women"], standalone: true },
