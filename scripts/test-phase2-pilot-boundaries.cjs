@@ -31,7 +31,15 @@ test("editorial review API verifies a Google identity and private allowlist",()=
  assert.match(source,/CTG_CONTRIBUTOR_EDITOR_IDS/);
  const route=read("contributor-pilot/app/api/editor/route.ts");
  assert.match(route,/await requireFounder\(req\)/);
- assert.doesNotMatch(route,/published/);
+ // Recording an existing story URL is allowed. Publishing content directly is not.
+ assert.match(route,/assertSameOrigin\(req\);[\s\S]*await requireFounder\(req\);[\s\S]*if\(body\.action==="mark_published"\)/);
+ assert.match(route,/url\.origin!=="https:\/\/celebratethegame\.org"/);
+ assert.match(route,/\.rpc\("ctg_pilot_editor_mark_published",/);
+ assert.doesNotMatch(route.replace(/\b(?:ctg_pilot_editor_mark_published|mark_published|publishedUrl|p_published_url)\b/g,""),/published|\.from\(|\.insert\(|\.update\(|\.upsert\(/);
+ const media=read("contributor-pilot/app/api/media/route.ts");
+ assert.equal(media.match(/await requireFounder\(req\)/g)?.length,2);
+ assert.match(media,/assertSameOrigin\(req\);[\s\S]*await requireFounder\(req\);[\s\S]*await req\.formData\(\)/);
+ assert.doesNotMatch(media,/getPublicUrl|createSignedUrl|ctg-contributions-quarantine/);
 });
 test("uploads remain gated, private, and unscanned",()=>{
  const route=read("contributor-pilot/app/api/submit/route.ts");
