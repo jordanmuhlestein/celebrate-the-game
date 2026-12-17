@@ -73,6 +73,11 @@ const michiganMacTrophy: TeamRivalry = {
 };
 
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  "george-mason-university": { id: "james-madison-george-mason-basketball", name: "James Madison–George Mason rivalry", teams: ["men"], standalone: true },
+  "university-of-rhode-island": { id: "umass-rhode-island-basketball", name: "UMass–Rhode Island rivalry", teams: ["men", "women"], standalone: true },
+  "southern-illinois-university-at-carbondale": { id: "missouri-state-southern-illinois-basketball", name: "Missouri State–Southern Illinois rivalry", teams: ["men"], standalone: true },
+  "university-of-illinois-chicago": { id: "niu-uic-mens-basketball", name: "Northern Illinois–UIC rivalry", teams: ["men"], standalone: true },
+  "saint-mary-s-college-of-california": { id: "gonzaga-saint-marys-men", name: "Gonzaga–Saint Mary’s rivalry", teams: ["men"], standalone: true },
   "western-illinois-university": { id: "niu-western-illinois-womens-basketball", name: "Northern Illinois–Western Illinois rivalry", teams: ["women"], standalone: true },
   "appalachian-state": { id: "appstate-georgia-southern", name: "App State–Georgia Southern rivalry", teams: ["men"] },
   "georgia-southern": [
