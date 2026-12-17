@@ -125,7 +125,7 @@
       "explanation": "The cited athletics style guide specifies KSU Gold and Black; its published athletic black is near-black. Institutional brand standards also identify black and gold but may use other production formulas.",
       "source": {
         "title": "Kennesaw State Athletics — Athletics Style Guide",
-        "href": "https://www.kennesaw.edu/stratcomm/branding/docs/athletics-style-guide.pdf",
+        "href": "https://campus.kennesaw.edu/offices-services/stratcomm/branding/docs/athletics-style-guide.pdf",
         "checkedOn": "2026-11-28"
       }
     }
@@ -255,8 +255,8 @@
       },
       "explanation": "Michigan Maize is yellow; Michigan Blue is dark blue. The legacy database values were in reverse order.",
       "source": {
-        "title": "University of Michigan — Brand Identity Style Guide",
-        "href": "https://brand.umich.edu/wp-content/uploads/2020/03/190149-U-MStyleGuide-022820.pdf",
+        "title": "Michigan Athletics — Athletic Department Colors",
+        "href": "https://mgoblue.com/sports/2017/6/16/michigan-athletics",
         "checkedOn": "2026-11-28"
       }
     }
@@ -2438,7 +2438,7 @@
       "explanation": "Current central university web identity; Athletics licensing separately provides a Cardinal fabrication color, not substituted for web.",
       "source": {
         "title": "University of Arkansas — Approved Web Colors",
-        "href": "https://includes.uark.edu/examples/approved-colors.html",
+        "href": "https://brand.uark.edu/graphic-identity/colors/web-colors.php",
         "checkedOn": "2026-12-01"
       }
     }
@@ -2494,8 +2494,8 @@
       },
       "explanation": "A-State Standards Manual explicitly gives the web HEX value for Scarlet and identifies Black as its companion school color. The HEX column is used because its separate print RGB value differs.",
       "source": {
-        "title": "Arkansas State University Standards Manual, p. 20",
-        "href": "https://www.astate.edu/a/global-initiatives/international/_agent-resources/Documents/STATE%20Standards%20Manual.pdf#page=20",
+        "title": "A-State — Applying color to the university logo",
+        "href": "https://kb.astate.edu/books/logos-colors-fonts/page/using-the-logo",
         "checkedOn": "2026-12-02"
       }
     }
@@ -2608,8 +2608,8 @@
       },
       "explanation": "Jacksonville State identifies red and white as its school colors. The university style guide specifies these digital values and includes gray as an additional brand color.",
       "source": {
-        "title": "Jacksonville State University Style Guide, p. 17",
-        "href": "https://www.jsu.edu/marketingservices/styleguide/style_guide.pdf#page=17",
+        "title": "Jax State — Brand Guidelines",
+        "href": "https://www.jsu.edu/designlicensing/brandguide/index.html",
         "checkedOn": "2026-12-02"
       }
     }
@@ -2863,10 +2863,6 @@
         {
           "title": "Army West Point Athletics, 2015 brand identity announcement",
           "href": "https://goarmywestpoint.com/news/2015/4/13/Army_West_Point_Athletics_Unveils_Brand_Identity"
-        },
-        {
-          "title": "Army West Point Athletics, 2015 color one-sheet",
-          "href": "https://goarmywestpoint.com/documents/download/2015/4/13/rebrandonesheet.pdf"
         }
       ],
       "additionalColors": [

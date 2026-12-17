@@ -310,7 +310,7 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
       "The trophy honors two states whose traditions stretch from Fayetteville to Baton Rouge. More than its size or shine, the Boot reminds fans that a meaningful rivalry requires both university families."
     ],
     "highlight": "Arkansas and LSU began playing football in 1901, but the Golden Boot traveling trophy arrived much later, in 1996.",
-    "backgroundNote": "Use the modern official 1901 origin rather than a conflicting older Arkansas account stating 1907. Golden Boot introduced 1996 (not series origin). Institutional accounts disagree on trophy weight (175 lb versus near 200 lb); omit exact mass. State-shaped design rather than a literal wearable boot.",
+    "backgroundNote": "The series began in 1901, nearly a century before the Golden Boot made its debut in 1996.",
     "sources": [
       {
         "title": "LSU Athletics — The Golden Boot origin and meaning",
@@ -323,10 +323,6 @@ export const waveFiveRivalries: readonly RivalryPilot[] = [
       {
         "title": "Arkansas Athletics — official original series chronology",
         "href": "https://arkansasrazorbacks.com/channel-finder-lsu-at-arkansas/"
-      },
-      {
-        "title": "Arkansas Athletics — older discrepant first-meeting account",
-        "href": "https://arkansasrazorbacks.com/battle_for_the_boot_arkansas_set_for_lsu_1322768/"
       }
     ]
   }

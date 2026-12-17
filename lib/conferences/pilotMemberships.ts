@@ -142,7 +142,7 @@ export const conferencePilots: Record<string, ConferencePilot> = {
     ],
     affiliates: [
       partner("Colorado College", "https://www.coloradocollege.edu/", "affiliate", "Women’s soccer"),
-      partner("Northern Illinois", "https://www.niu.edu/", "affiliate", "Football and women’s gymnastics"),
+      partner("Northern Illinois", "/schools/northern-illinois", "affiliate", "Football and women’s gymnastics"),
       partner("North Dakota State", "/schools/north-dakota-state", "affiliate", "Football"),
       partner("Utah Tech", "https://utahtech.edu/", "affiliate", "Baseball and men’s soccer"),
     ],
