@@ -1,0 +1,2001 @@
+{
+  "schools": {
+    "oral-roberts-university": {
+      "label": "Oral Roberts",
+      "name": "Oral Roberts University",
+      "color": "#011E41"
+    },
+    "south-dakota-state-university": {
+      "label": "South Dakota State",
+      "name": "South Dakota State University",
+      "color": "#FFD100"
+    },
+    "university-of-missouri-kansas-city": {
+      "label": "Kansas City",
+      "name": "University of Missouri-Kansas City",
+      "color": "#004B87"
+    },
+    "university-of-nebraska-at-omaha": {
+      "label": "Omaha",
+      "name": "University of Nebraska at Omaha",
+      "color": "#0A0A0A"
+    },
+    "university-of-north-dakota": {
+      "label": "North Dakota",
+      "name": "University of North Dakota",
+      "color": "#009A44"
+    },
+    "university-of-south-dakota": {
+      "label": "South Dakota",
+      "name": "University of South Dakota",
+      "color": "#D21533"
+    },
+    "university-of-st-thomas-minnesota": {
+      "label": "St. Thomas",
+      "name": "University of St. Thomas (Minnesota)",
+      "color": "#512773"
+    },
+    "cleveland-state-university": {
+      "label": "Cleveland State",
+      "name": "Cleveland State University",
+      "color": "#006A4D"
+    },
+    "indiana-university-indianapolis": {
+      "label": "IU Indy",
+      "name": "Indiana University Indianapolis",
+      "color": "#990000"
+    },
+    "northern-kentucky-university": {
+      "label": "Northern Kentucky",
+      "name": "Northern Kentucky University",
+      "color": "#000000"
+    },
+    "oakland-university": {
+      "label": "Oakland",
+      "name": "Oakland University",
+      "color": "#000000"
+    },
+    "purdue-university-fort-wayne": {
+      "label": "Purdue Fort Wayne",
+      "name": "Purdue University Fort Wayne",
+      "color": "#CFB991"
+    },
+    "robert-morris-university": {
+      "label": "Robert Morris",
+      "name": "Robert Morris University",
+      "color": "#14234B"
+    },
+    "university-of-detroit-mercy": {
+      "label": "Detroit Mercy",
+      "name": "University of Detroit Mercy",
+      "color": "#A70A43"
+    },
+    "university-of-wisconsin-green-bay": {
+      "label": "Green Bay",
+      "name": "University of Wisconsin-Green Bay",
+      "color": "#115740"
+    },
+    "university-of-wisconsin-milwaukee": {
+      "label": "Milwaukee",
+      "name": "University of Wisconsin-Milwaukee",
+      "color": "#000000"
+    },
+    "wright-state-university": {
+      "label": "Wright State",
+      "name": "Wright State University",
+      "color": "#046A38"
+    },
+    "youngstown-state-university": {
+      "label": "Youngstown State",
+      "name": "Youngstown State University",
+      "color": "#C8333B"
+    },
+    "california-baptist-university": {
+      "label": "California Baptist",
+      "name": "California Baptist University",
+      "color": "#002554"
+    },
+    "california-polytechnic-state-university": {
+      "label": "Cal Poly",
+      "name": "California Polytechnic State University",
+      "color": "#154734"
+    },
+    "california-state-university-bakersfield": {
+      "label": "Cal State Bakersfield",
+      "name": "California State University, Bakersfield",
+      "color": "#003594"
+    },
+    "california-state-university-fullerton": {
+      "label": "Cal State Fullerton",
+      "name": "California State University, Fullerton",
+      "color": "#00263A"
+    },
+    "california-state-university-northridge": {
+      "label": "CSUN",
+      "name": "California State University, Northridge",
+      "color": "#CE1126"
+    },
+    "long-beach-state-university": {
+      "label": "Long Beach State",
+      "name": "Long Beach State University",
+      "color": "#000000"
+    },
+    "university-of-california-irvine": {
+      "label": "UC Irvine",
+      "name": "University of California, Irvine",
+      "color": "#0B2240"
+    },
+    "university-of-california-riverside": {
+      "label": "UC Riverside",
+      "name": "University of California, Riverside",
+      "color": "#003DA5"
+    },
+    "university-of-california-san-diego": {
+      "label": "UC San Diego",
+      "name": "University of California, San Diego",
+      "color": "#13294B"
+    },
+    "university-of-california-santa-barbara": {
+      "label": "UC Santa Barbara",
+      "name": "University of California, Santa Barbara",
+      "color": "#003660"
+    },
+    "utah-valley": {
+      "label": "Utah Valley",
+      "name": "Utah Valley University",
+      "color": "#185C33"
+    }
+  },
+  "articles": {
+    "oral-roberts-university-men": {
+      "school": "oral-roberts-university",
+      "title": "The second pencil mark",
+      "deck": "Oral Roberts gave bracket keepers two chances to advance a No. 15 seed in 2021.",
+      "refs": [
+        "courts9-200"
+      ],
+      "body": [
+        "Find a blank copy of the 2021 NCAA bracket. Write Oral Roberts into the second round in the space most people had saved for Ohio State. Now follow that line to Florida.",
+        "The Golden Eagles beat the Gators 81–78. Suddenly you needed to write the name of a No. 15 seed in the Sweet Sixteen.",
+        "Ask a Tulsa fan which result brought the most phone calls. By the second game, some of the people calling probably knew exactly where to find Oral Roberts on the page."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "oral-roberts-university-women": {
+      "school": "oral-roberts-university",
+      "title": "Five times past thirty",
+      "deck": "Kevi Luper climbed two scoring lists on the same afternoon in Tulsa.",
+      "refs": [
+        "courts9-201"
+      ],
+      "body": [
+        "When Kevi Luper scored 31 against Kansas City at the Mabee Center, it was already her fifth game above 30 that season. Oral Roberts won 83–70, and Luper had a new neighbor in the record book.",
+        "With 2,058 points, the guard from Adair, Oklahoma, moved past Elisha Turek into third place on both the school and Summit League career lists. The detail that might have given the rest of the league pause was right there in the roster. Luper was a junior."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "south-dakota-state-university-men": {
+      "school": "south-dakota-state-university",
+      "title": "Thirty-eight after the break",
+      "deck": "Nate Wolters outscored the entire Fort Wayne team in the second half.",
+      "refs": [
+        "courts9-103"
+      ],
+      "body": [
+        "Nate Wolters had 15 points at halftime. On plenty of nights a guard could do that twice and have the game of his life. On Feb. 7, 2013, Wolters was just getting started.",
+        "He scored 38 after the break. Fort Wayne scored 37. South Dakota State came back to win 80–74, and Wolters had two school records to carry home to Brookings, 53 points and nine threes.",
+        "Try fitting that second half into the little square on a paper scorecard."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "south-dakota-state-university-women": {
+      "school": "south-dakota-state-university",
+      "title": "The last game was at home",
+      "deck": "South Dakota State finished the 2022 WNIT in front of the people who had been there all winter.",
+      "refs": [
+        "courts9-4"
+      ],
+      "body": [
+        "There’s a particular pleasure in winning a postseason championship in your own gym. The people who always sit behind the bench know exactly where to go. So do the kids who have a favorite spot to watch warmups.",
+        "At Frost Arena in April 2022, five Jackrabbits scored in double figures against Seton Hall. Kallie Theisen and tournament MVP Myah Selland both had double-doubles. South Dakota State won 82–50 for its first WNIT championship. Everybody got to stay for the finish."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-missouri-kansas-city-men": {
+      "school": "university-of-missouri-kansas-city",
+      "title": "Fifty-four against a familiar name",
+      "deck": "Michael Watson gave Kansas City a night to remember against Oral Roberts.",
+      "refs": [
+        "courts9-306",
+        "courts9-106"
+      ],
+      "body": [
+        "The date beside Michael Watson’s 54 points in the Kansas City record book is Feb. 22, 2003. The opponent is one Roos fans still know well, Oral Roberts.",
+        "Now turn to the career pages. Watson scored 2,488 points in all. Take that extraordinary night out of his total and you still have 2,434 to account for.",
+        "Imagine asking a teammate for a favorite Watson basket with one condition. It has to come from a different game."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-missouri-kansas-city-women": {
+      "school": "university-of-missouri-kansas-city",
+      "title": "Look for No. 22",
+      "deck": "Two seasons gave Stephanie Worthy time to fill a Kansas City top ten.",
+      "refs": [
+        "courts9-7"
+      ],
+      "body": [
+        "When Kansas City profiled Stephanie Worthy in 2019, six of the ten highest scoring games in school history belonged to her. She had played just two seasons for the Roos.",
+        "The point guard wore No. 22. She earned second-team NAIA All-America honors in 1984–85, then made the first team in 1985–86. A fan who took a couple of winters away from the gym could have missed an entire chapter of the record book."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-nebraska-at-omaha-men": {
+      "school": "university-of-nebraska-at-omaha",
+      "title": "Two trophies in the third year",
+      "deck": "Chris Crutchfield’s third Omaha team put a new destination on the calendar.",
+      "refs": [
+        "courts9-9"
+      ],
+      "body": [
+        "There are two ways to follow a conference race. Keep an eye on the standings through the winter, or clear a few days in March and follow the tournament bracket.",
+        "In 2025 Omaha gave both groups of fans a championship. In Chris Crutchfield’s third season, the Mavericks won the Summit League regular season and tournament together for the first time. Next came a sight the men’s program had been waiting for, Omaha in the Division I NCAA field."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-nebraska-at-omaha-women": {
+      "school": "university-of-nebraska-at-omaha",
+      "title": "Two Mavericks around the rim",
+      "deck": "Mikaela Shaw and Taijhe Kelly gave Omaha fans two reasons to watch the paint.",
+      "refs": [
+        "courts9-110"
+      ],
+      "body": [
+        "On a night North Dakota State won 77–60 at Sapp Fieldhouse, two Mavericks left some remarkable numbers in the home scorebook.",
+        "Mikaela Shaw scored 19 points and gathered ten rebounds for her fifth double-double of the season. Taijhe Kelly had eight rebounds and blocked seven shots.",
+        "If you’re learning to watch a post player, try following those two jobs separately. One takes a feel for where the ball will land. The other takes a sense of exactly when it will leave a shooter’s hand."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-north-dakota-men": {
+      "school": "university-of-north-dakota",
+      "title": "A fourth overtime for a title",
+      "deck": "North Dakota made a habit of coming through in the extra five minutes.",
+      "refs": [
+        "courts9-112"
+      ],
+      "body": [
+        "The year before North Dakota met Weber State in the 2017 Big Sky championship game, the teams had gone to overtime in the semifinals. Weber State won that one.",
+        "When the final went past regulation a year later, North Dakota had already won three overtime games that season. The Fighting Hawks made it four out of four, taking the title by four points.",
+        "Think how differently the same five minutes can feel a year apart."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-north-dakota-women": {
+      "school": "university-of-north-dakota",
+      "title": "The champions threw a party for the fans",
+      "deck": "North Dakota’s 1997 team had an unusual invitation for the people who followed along.",
+      "refs": [
+        "courts9-13"
+      ],
+      "body": [
+        "When North Dakota’s 1997 women’s team got together for a party, the invitation made clear who was being thanked. The champions wanted to celebrate their fans.",
+        "They’d given those fans the school’s first NCAA Division II championship in any sport. Along the way they beat top-ranked North Dakota State on the Bison’s own floor.",
+        "The team finished 28–4. For anyone who accepted the invitation, there was a lot to talk about, including the two more national titles that followed in the next two seasons."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-south-dakota-men": {
+      "school": "university-of-south-dakota",
+      "title": "The other columns beside 1,523",
+      "deck": "Nathan Blessen gave South Dakota more than a scorer at the turn of the century.",
+      "refs": [
+        "courts9-15"
+      ],
+      "body": [
+        "When South Dakota welcomed Nathan Blessen into its Hall of Fame in 2011, his 1,523 points still placed him ninth on the school’s scoring list. He’d graduated eleven years earlier.",
+        "A different kind of highlight reel could begin with his 419 rebounds and end with his 192 assists. In between you’d get to see the part of a possession that often gets cut away, the trip from collecting a miss to spotting an open teammate."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-south-dakota-women": {
+      "school": "university-of-south-dakota",
+      "title": "The first ten minutes in Waco",
+      "deck": "South Dakota’s path to the Sweet Sixteen began with a remarkable defensive quarter.",
+      "refs": [
+        "courts9-16"
+      ],
+      "body": [
+        "Cover the first quarter of the 2022 NCAA game between South Dakota and Baylor. Across the last three quarters, the Coyotes scored 45 and Baylor scored 43. That sounds like a game coming down to the final possession.",
+        "Now uncover the start. South Dakota held Baylor to four points while scoring 16. By the end the Coyotes had a 61–47 win and a place in the Sweet Sixteen. Those first ten minutes had traveled with them the whole way."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-st-thomas-minnesota-men": {
+      "school": "university-of-st-thomas-minnesota",
+      "title": "One, four and two",
+      "deck": "St. Thomas took an extraordinary route through the 2016 Division III tournament.",
+      "refs": [
+        "courts9-118"
+      ],
+      "body": [
+        "The order matters. First the Tommies went on the road to face top-ranked Augustana in the Elite Eight. Next came No. 4 Christopher Newport in the national semifinals.",
+        "That left No. 2 Benedictine, a team that hadn’t lost all season. St. Thomas gave Benedictine its first defeat and brought a second national title in six years back to St. Paul.",
+        "It’s a pretty good answer when someone asks why the last three lines of a bracket deserve saving."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-st-thomas-minnesota-women": {
+      "school": "university-of-st-thomas-minnesota",
+      "title": "Choose a win, any win",
+      "deck": "Missy Pederson’s St. Thomas teams gave their fans 96 wins to choose from.",
+      "refs": [
+        "courts9-19"
+      ],
+      "body": [
+        "A Tommie fan trying to pick a favorite win from Missy Pederson’s time at St. Thomas has 96 choices. Her teams lost just 11 times, went 79–8 in conference play and reached a Final Four.",
+        "Twice Pederson made the Kodak All-America team. In 2002, Women’s Division III News named her its national player of the year. Imagine how many of those 96 evenings her teammates could bring back with a single name."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "cleveland-state-university-men": {
+      "school": "cleveland-state-university",
+      "title": "Two nights in Syracuse",
+      "deck": "Cleveland State’s Run ’N Stun team made a second trip onto the Carrier Dome floor count.",
+      "refs": [
+        "courts9-321",
+        "courts9-21"
+      ],
+      "body": [
+        "If you’d gone to Syracuse in March 1986 and seen fourteenth-seeded Cleveland State beat Indiana 83–79, you’d already have had a story to tell for 40 years. Then you’d have had to decide whether to stay for the next game.",
+        "Two days later Kevin Mackey’s Vikings beat Saint Joseph’s 75–69 in the same building. The team Cleveland remembers as Run ’N Stun was in the Sweet Sixteen.",
+        "When the school planned its 40th anniversary dinner, the invitation went out to the public. Imagine the table talk among the people who stayed."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "cleveland-state-university-women": {
+      "school": "cleveland-state-university",
+      "title": "The second and third quarters in Indianapolis",
+      "deck": "Cleveland State earned its cushion against Green Bay a little at a time.",
+      "refs": [
+        "courts9-222",
+        "courts9-322"
+      ],
+      "body": [
+        "At the end of the first quarter of the 2023 Horizon League final, Green Bay led Cleveland State by one. By the time the fourth quarter started, the Vikings led by ten.",
+        "The middle of the box score explains it. Cleveland State gave up just 12 points in the second quarter and 11 in the third. When Green Bay found its scoring touch again, the Vikings could answer. They won 73–61, their 30th victory of the season."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "indiana-university-indianapolis-men": {
+      "school": "indiana-university-indianapolis",
+      "title": "The coach got to celebrate, too",
+      "deck": "A two-point win gave Ron Hunter a chance to leave the serious part of his job behind.",
+      "refs": [
+        "courts9-24"
+      ],
+      "body": [
+        "For most of a close game the head coach is the person expected to think about what could go wrong. How many timeouts are left? Who takes the ball out? What if the first pass is covered?",
+        "In 2003 the Jaguars, then playing as IUPUI, beat Valparaiso 66–64 in the Mid-Continent Conference final. In its account of Ron Hunter’s coaching career the school still makes room for his emotional celebration. At last there was no next possession to plan."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "indiana-university-indianapolis-women": {
+      "school": "indiana-university-indianapolis",
+      "title": "One rebound short of her scoring line",
+      "deck": "Macee Williams had almost as many rebounds as points in the Jaguars’ 2022 final.",
+      "refs": [
+        "courts9-325",
+        "courts9-25"
+      ],
+      "body": [
+        "The Horizon League had already named Macee Williams its player of the year four times. In the tournament final at Indiana Farmers Coliseum she gave the people picking the next award plenty to consider.",
+        "Williams scored 19 points against Cleveland State. Then look one column over. She got to 18 rebounds, too. The Jaguars won 61–54 under the IUPUI name and Williams took home tournament MVP honors.",
+        "For a young player trying to copy her game, that second number is a good place to start."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "northern-kentucky-university-men": {
+      "school": "northern-kentucky-university",
+      "title": "A little Kentucky in Detroit",
+      "deck": "Northern Kentucky took the Horizon League trophy home from Joe Louis Arena.",
+      "refs": [
+        "courts9-127"
+      ],
+      "body": [
+        "If a friend tells you they watched Northern Kentucky win a title at Joe Louis Arena, let them finish before you start talking hockey.",
+        "On March 7, 2017, the Norse met Milwaukee in Detroit for the Horizon League men’s basketball championship. Milwaukee had come all the way from the tenth seed to play for the trophy. Northern Kentucky held on 59–53.",
+        "Two sets of traveling fans got to see a place famous for ice put down a floor for their teams."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "northern-kentucky-university-women": {
+      "school": "northern-kentucky-university",
+      "title": "Twelve down with a title to win",
+      "deck": "Northern Kentucky’s 2008 champions saved a comeback for South Dakota.",
+      "refs": [
+        "courts9-28"
+      ],
+      "body": [
+        "The Norse won ten of their last 11 games in 2008. Read that line alone and it’s easy to picture a team cruising through March.",
+        "In the national championship game against South Dakota, Northern Kentucky had to come back from 12 points down. The Norse did it, finishing 28–8 with the program’s second national title. Angela Healy was the tournament’s Most Outstanding Player.",
+        "There’s a game worth saving for the next time someone wants to head home early."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "oakland-university-men": {
+      "school": "oakland-university",
+      "title": "Ten chances to raise three fingers",
+      "deck": "Jack Gohlke kept Oakland fans on their feet against Kentucky.",
+      "refs": [
+        "courts9-130"
+      ],
+      "body": [
+        "Try keeping track of a shooter’s makes on your fingers. In the 2024 NCAA tournament, an Oakland fan could get through both hands counting just Jack Gohlke’s three-pointers against Kentucky.",
+        "Gohlke made ten and scored 32 points. Fourteenth-seeded Oakland beat third-seeded Kentucky 80–76 for the program’s first NCAA win since 2005.",
+        "The next time you see a shooter get hot, see how long you can keep count before you need that second hand."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "oakland-university-women": {
+      "school": "oakland-university",
+      "title": "Thirty-eight for a first trip",
+      "deck": "Sarah Judd helped open the NCAA tournament to Oakland’s women.",
+      "refs": [
+        "courts9-131"
+      ],
+      "body": [
+        "Sarah Judd finished her Oakland career with 1,975 points. Ask a Golden Grizzlies fan to choose a handful to keep and there’s a good case for saving 38 from one game.",
+        "That was Judd’s scoring line in the 2002 conference title game. She earned tournament MVP honors and Oakland earned its first Division I women’s NCAA berth. Later she helped organize travel for Oakland’s men, a job that came with firsthand knowledge of what an extra trip in March could mean."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "purdue-university-fort-wayne-men": {
+      "school": "purdue-university-fort-wayne",
+      "title": "Six in overtime",
+      "deck": "Fort Wayne needed just six more points to beat third-ranked Indiana.",
+      "refs": [
+        "courts9-333"
+      ],
+      "body": [
+        "On Nov. 22, 2016, Fort Wayne put up 38 points before halftime against Indiana and 27 after it. With the teams level at 65, the crowd at Allen County War Memorial Coliseum got another five minutes.",
+        "All that scoring gave way to a tiny game inside the bigger one. Fort Wayne won the overtime 6–3. The final read 71–68 against the No. 3 team in the country.",
+        "Try telling that ending to someone who thinks six points can’t make much of a highlight reel."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "purdue-university-fort-wayne-women": {
+      "school": "purdue-university-fort-wayne",
+      "title": "A captain who averaged 26",
+      "deck": "Lindy Jones gave Fort Wayne a national scoring leader.",
+      "refs": [
+        "courts9-34"
+      ],
+      "body": [
+        "A player who scores 26 points gets a nice line in the next morning’s paper. In 1995–96, Lindy Jones made that her average.",
+        "The senior captain led the nation in scoring for the Mastodons and earned honorable mention on the Kodak All-America team. Her Hall of Fame entry under Lindy Jones Fuelling also records a later job coaching high school freshmen. Imagine being 14 and learning how to find your shot from someone who’d found hers that often."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "robert-morris-university-men": {
+      "school": "robert-morris-university",
+      "title": "Eight seconds in Moon Township",
+      "deck": "Mike McFadden had two free throws against the defending national champions.",
+      "refs": [
+        "courts9-336"
+      ],
+      "body": [
+        "With 8.7 seconds left in the first round of the 2013 NIT, Mike McFadden stood at the free-throw line for Robert Morris. Kentucky, the team that had won the NCAA championship the spring before, was on the other side.",
+        "McFadden made both. The Colonials won 59–57.",
+        "An empty gym gives you a chance to try the same two shots. Bring along a friend to supply the score and the time before you take the first one. See what changes."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "robert-morris-university-women": {
+      "school": "robert-morris-university",
+      "title": "A constant in the starting five",
+      "deck": "Anna Niki Stamolamprou gave Robert Morris a familiar face in March.",
+      "refs": [
+        "courts9-37"
+      ],
+      "body": [
+        "A fan who came early for introductions between 2013 and 2017 had 122 chances to hear Anna Niki Stamolamprou announced as a starter for Robert Morris.",
+        "The guard from Greece finished with 1,815 points and 373 assists. Twice she was the Northeast Conference tournament’s most valuable player. That’s a lovely pair of details to hold together, the player the home crowd could count on seeing all winter and the one they especially wanted on the floor in March."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-detroit-mercy-men": {
+      "school": "university-of-detroit-mercy",
+      "title": "The last 930",
+      "deck": "Antoine Davis scored more in his final Detroit Mercy season than in any of the four before it.",
+      "refs": [
+        "courts9-139",
+        "courts9-39"
+      ],
+      "body": [
+        "Start with the last line of Antoine Davis’ college career. In 33 games in 2022–23 he scored 930 points, an average of 28.2 a night.",
+        "Now work backward. He’d already put up 694, 527, 729 and 784 in the seasons before it. The total reached 3,664 in 144 games.",
+        "A Titan fan could have missed the whole final season and still have seen more than 2,700 points from one player. Think what it meant to have one more winter together."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-detroit-mercy-women": {
+      "school": "university-of-detroit-mercy",
+      "title": "The first Titan through two thousand",
+      "deck": "Cassandra Pack brought a new number into Detroit women’s basketball.",
+      "refs": [
+        "courts9-40"
+      ],
+      "body": [
+        "Cassandra Pack scored 39 against Xavier, a school record at the time. That game was one of six in which she got past 30 points.",
+        "Put all her games together and Pack became the first woman in Titans history to pass 2,000. She finished at 2,037. Take out the biggest night against Xavier and she’d have landed two points short. One game really can change how a whole career looks on paper."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-wisconsin-green-bay-men": {
+      "school": "university-of-wisconsin-green-bay",
+      "title": "A coin toss from long range",
+      "deck": "Tony Bennett finished his Green Bay career almost exactly halfway between a make and a miss.",
+      "refs": [
+        "courts9-342"
+      ],
+      "body": [
+        "Flip a coin a hundred times and you might come close to Tony Bennett’s career three-point percentage. The difference is Bennett had to get a shot past a defender every time.",
+        "In 1991–92 the six-foot Green Bay senior made 51.1 percent of his threes and helped the Phoenix go 25–5. He finished his career at 49.7 percent from outside. Picture the conversation on the opposing bench about how far from the basket to start guarding him."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-wisconsin-green-bay-women": {
+      "school": "university-of-wisconsin-green-bay",
+      "title": "Two wins in Wichita",
+      "deck": "Green Bay had two very different finishes on the way to the 2011 Sweet Sixteen.",
+      "refs": [
+        "courts9-243"
+      ],
+      "body": [
+        "The first game in Wichita left Green Bay four points clear of Arkansas–Little Rock, 59–55. Two days later the Phoenix had to find a way past fourth-seeded Michigan State.",
+        "This time Green Bay scored six more and gave up only one more. The 65–56 victory sent the Phoenix to the Sweet Sixteen to meet Baylor.",
+        "A fan who stayed in Wichita between games could tell you how quickly a place far from Wisconsin can start to feel like a home court."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-wisconsin-milwaukee-men": {
+      "school": "university-of-wisconsin-milwaukee",
+      "title": "Eighty-three, twice",
+      "deck": "Milwaukee found a favorite number in Cleveland in 2005.",
+      "refs": [
+        "courts9-45"
+      ],
+      "body": [
+        "Ask a Milwaukee fan how many points the Panthers scored against Alabama in the first round of the 2005 NCAA tournament. Now ask how many they scored against Boston College in the second round. If they give you the same answer twice, give them full credit.",
+        "Twelfth-seeded Milwaukee beat Alabama 83–73 and Boston College 83–75, both in Cleveland. The next stop was Rosemont, Illinois, for a Sweet Sixteen meeting with top-seeded Illinois."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-wisconsin-milwaukee-women": {
+      "school": "university-of-wisconsin-milwaukee",
+      "title": "A thousand rebounds behind the scoring record",
+      "deck": "Traci Edwards reached two Milwaukee milestones in the same career.",
+      "refs": [
+        "courts9-146"
+      ],
+      "body": [
+        "Traci Edwards made 57.2 percent of her shots from the floor in 125 games for Milwaukee. By the time she finished she had 2,340 points.",
+        "The misses mattered, too, particularly the ones that came off the other team’s rim. Edwards was the first woman in Horizon League history to finish with more than 2,000 points and 1,000 rebounds. That second total meant a lot of new chances for the Panthers to get the ball back into her hands."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "wright-state-university-men": {
+      "school": "wright-state-university",
+      "title": "Twelve miles to a first",
+      "deck": "Wright State’s first men’s NCAA win came just down the road from campus.",
+      "refs": [
+        "courts9-48"
+      ],
+      "body": [
+        "It’s only 12 miles from Wright State’s campus to the University of Dayton Arena. When the Raiders got there for the 2022 First Four, they hadn’t played in the building since 1997.",
+        "Tanner Holden scored 37 against Bryant, one shy of his career high. With plenty of Wright State fans in the crowd, the Raiders won 93–82 for the program’s first Division I men’s NCAA tournament victory.",
+        "Some of the best road trips barely give you time to finish a playlist."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "wright-state-university-women": {
+      "school": "wright-state-university",
+      "title": "Four points left in the bank",
+      "deck": "Wright State built a lead in the first half and spent most of it holding off Arkansas.",
+      "refs": [
+        "courts9-149"
+      ],
+      "body": [
+        "At halftime on March 22, 2021, Wright State led Arkansas 38–26. Then the Razorbacks took four points off that lead in the third quarter. In the fourth, they took four more.",
+        "By the last whistle the Raiders had just four of their original 12 left. Those four were enough. Wright State’s 66–62 win was the first for the women in the Division I NCAA tournament. Imagine the relief of looking up and seeing there were no more quarters on the board."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "youngstown-state-university-men": {
+      "school": "youngstown-state-university",
+      "title": "Two thousand in a different scoring era",
+      "deck": "Tony Knott was Youngstown State’s first player across a line few could see coming.",
+      "refs": [
+        "courts9-51"
+      ],
+      "body": [
+        "Youngstown State’s account of Tony Knott’s career asks you to picture a time when low scores were more common. Then it gives you a number that looks big in any era, 2,218.",
+        "Knott was the first basketball player at the school to score 2,000 points. Think of the person keeping the career ledger. For years the first digit on even the longest entries had been a one. Knott made them reach for a two."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "youngstown-state-university-women": {
+      "school": "youngstown-state-university",
+      "title": "Three ways to find Jen Perugini",
+      "deck": "Youngstown State’s record books reward a search across several columns.",
+      "refs": [
+        "courts9-52"
+      ],
+      "body": [
+        "Start with Penguins who scored a thousand points. Keep only the ones who collected more than 900 rebounds. Now look for a player who blocked at least a hundred shots, too.",
+        "Youngstown State’s Hall of Fame gives one answer to that particular puzzle in women’s basketball, Jen Perugini. The 2005 graduate scored 1,202 points. To get the rest of her story, stay with her when the other team has the ball."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "california-baptist-university-men": {
+      "school": "california-baptist-university",
+      "title": "A leap day to keep",
+      "deck": "Milan Acquaah found an extra day for a game-winner in Riverside’s record book.",
+      "refs": [
+        "courts9-54"
+      ],
+      "body": [
+        "When a player says he’ll celebrate the anniversary of a winning shot every year, Milan Acquaah has a small calendar problem to point out.",
+        "On Feb. 29, 2020, the California Baptist guard scored 27 against Seattle U and hit the winner in overtime. Just three weeks earlier he’d scored his thousandth point against Grand Canyon. The Western Athletic Conference named him its player of the year.",
+        "The next time Feb. 29 came around, a whole new class of Lancers could hear the story."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "california-baptist-university-women": {
+      "school": "california-baptist-university",
+      "title": "Seventeen in five minutes",
+      "deck": "California Baptist carried an outright title home from Phoenix in overtime.",
+      "refs": [
+        "courts9-55"
+      ],
+      "body": [
+        "The Lancers scored 12 points in the fourth quarter at Grand Canyon. When regulation ended in a tie, they got half as much time to try again.",
+        "In five minutes California Baptist put up 17. Grand Canyon scored 13 of its own, and the Lancers left Phoenix with an 85–81 win and the outright Western Athletic Conference regular-season championship.",
+        "Seven straight wins closed the schedule. The last one came with a whole extra period for the people who made the trip."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "california-polytechnic-state-university-men": {
+      "school": "california-polytechnic-state-university",
+      "title": "One for one in Dayton",
+      "deck": "Cal Poly’s first Division I tournament game came with a second game attached.",
+      "refs": [
+        "courts9-157"
+      ],
+      "body": [
+        "For one evening in March 2014, Cal Poly had a perfect record in Division I NCAA tournament play. The Mustangs went into Dayton with no games in that column and came out with a win.",
+        "Senior forward Chris Eversley scored 19 to lead Cal Poly past Texas Southern 81–69 in the First Four. Imagine the satisfaction of being a senior on a first trip and getting to tell your family to hold off on the flight home."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "california-polytechnic-state-university-women": {
+      "school": "california-polytechnic-state-university",
+      "title": "Eleven makes against Penn State",
+      "deck": "Molly Schlemer gave Cal Poly a reliable place to send the ball.",
+      "refs": [
+        "courts9-258"
+      ],
+      "body": [
+        "At 6 feet 5, Molly Schlemer gave her teammates a target they could find in traffic. In Cal Poly’s NCAA tournament game against Penn State, she turned 19 shots into 11 makes and finished with 24 points.",
+        "It was the season the Big West named her its player of the year. For a young post player watching the film, start a few seconds before each catch. How often has Schlemer already done the hardest part of getting open?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "california-state-university-bakersfield-men": {
+      "school": "california-state-university-bakersfield",
+      "title": "An eight all the way to New York",
+      "deck": "Bakersfield found a new route through the NIT in 2017.",
+      "refs": [
+        "courts9-360",
+        "courts9-260"
+      ],
+      "body": [
+        "In March 2017, the Roadrunners went to Arlington, Texas, and beat UT Arlington 80–76. The next line on their itinerary was New York City.",
+        "Look beside Bakersfield’s name in the NIT bracket and you’ll find the number that made the trip remarkable. No eighth seed had ever reached the tournament semifinals before.",
+        "Imagine trying to book that trip back in California. Every time the Roadrunners won, their fans got to pull the map a little farther east."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "california-state-university-bakersfield-women": {
+      "school": "california-state-university-bakersfield",
+      "title": "The thousandth point came in a rush",
+      "deck": "Amber Williams reached a career milestone in the middle of two extraordinary scoring runs.",
+      "refs": [
+        "courts9-161"
+      ],
+      "body": [
+        "Bakersfield led Sacramento State 70–56. A little over two minutes later, all 14 points of the lead were gone. Then the Roadrunners scored the next 11.",
+        "Amber Williams had seven of those 11, including career points 1,000 and 1,001. She was just the seventh woman in program history to reach a thousand.",
+        "Sacramento State came back once more and won 87–84. The next time a scoreboard seems stuck, remember how quickly it moved that night."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "california-state-university-fullerton-men": {
+      "school": "california-state-university-fullerton",
+      "title": "The spring Fullerton kept playing",
+      "deck": "Two upsets put the 1978 Titans among the last eight teams in the country.",
+      "refs": [
+        "courts9-63"
+      ],
+      "body": [
+        "First came Long Beach State in the conference championship game. Beating a neighbor gave Fullerton fans a good story before the NCAA tournament even began.",
+        "Then the Titans beat New Mexico. Then they beat San Francisco. A season that ended at 23–9 had carried Fullerton all the way to the Elite Eight.",
+        "A fan trying to tell the story with three souvenirs could start with a simple list of those opponents. Each name takes the team one step farther from home."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "california-state-university-fullerton-women": {
+      "school": "california-state-university-fullerton",
+      "title": "Two trips, then a way back into the game",
+      "deck": "Eugenia Miller-Rycraw took a basketball career from Fullerton to Japan and back to Southern California.",
+      "refs": [
+        "courts9-64"
+      ],
+      "body": [
+        "At Fullerton, Eugenia Miller-Rycraw averaged 20.5 points and 9.8 rebounds and helped the Titans reach the NCAA tournament in 1989 and 1991. Two seasons of professional basketball in Japan followed.",
+        "Back in the United States, she was a mother of three when she played for the Los Angeles Sparks. She stayed with the organization to help develop a youth outreach program.",
+        "Think how many different answers she could give a child who asked where basketball had taken her."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "california-state-university-northridge-men": {
+      "school": "california-state-university-northridge",
+      "title": "An extra five against Pacific",
+      "deck": "The 2009 Big West final gave Northridge and Pacific one last chance to separate.",
+      "refs": [
+        "courts9-166"
+      ],
+      "body": [
+        "Find March 14 in the Matadors’ 2009 tournament results. The score against Pacific reads 71–66. Two small letters beside it tell you that every bit of that five-point margin came after the clock first reached zero.",
+        "Northridge won the Big West final in overtime. For a fan who saved a ticket, that little OT is a reminder of the stretch when both groups of supporters had exactly the same distance left to travel to a championship."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "california-state-university-northridge-women": {
+      "school": "california-state-university-northridge",
+      "title": "Four years on the first team",
+      "deck": "Channon Fluker’s name became a familiar sight each spring in the Big West.",
+      "refs": [
+        "courts9-167"
+      ],
+      "body": [
+        "A teammate who arrived at Northridge with Channon Fluker could look at the All-Big West first team every year of college and find Fluker there.",
+        "In 2017 and 2018 the league named her its player of the year. In the second of those seasons, the Matadors won the conference tournament and went to the NCAA tournament together.",
+        "When the CSUN Hall of Fame inducted Fluker in 2025, four different freshman classes could remember sharing a gym with her."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "long-beach-state-university-men": {
+      "school": "long-beach-state-university",
+      "title": "Eight behind in Henderson",
+      "deck": "Long Beach State found its way back into the 2024 Big West final through the post.",
+      "refs": [
+        "courts9-69"
+      ],
+      "body": [
+        "Put yourself in the seat behind the Long Beach State basket in Henderson, Nevada. UC Davis is eight ahead in the second half. Instead of watching the ball, keep your eye on Lassina Traore.",
+        "Long Beach State credited Traore’s work in the post with helping turn the game. By the final whistle the Beach had a 74–70 win and a place in the NCAA tournament. A lot of the comeback happened in the few feet right in front of you."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "long-beach-state-university-women": {
+      "school": "long-beach-state-university",
+      "title": "Twenty, twenty and sixty",
+      "deck": "Cindy Brown’s record night offers a little basketball arithmetic.",
+      "refs": [
+        "courts9-170"
+      ],
+      "body": [
+        "In 1987 Cindy Brown made 20 baskets against San Jose State. She also made 20 free throws. Give her two points for each basket and one for each free throw. You’ve just counted to 60.",
+        "That total set an NCAA record. A year later Brown won Olympic gold with the United States. In 2007 Long Beach State retired her No. 53 alongside teammate Penny Toler’s number."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-california-irvine-men": {
+      "school": "university-of-california-irvine",
+      "title": "Nineteen each in San Jose",
+      "deck": "Two Anteaters shared the scoring lead on a day Irvine’s winning streak reached 17.",
+      "refs": [
+        "courts9-172"
+      ],
+      "body": [
+        "Max Hazzard and Evan Leonard each scored 19 against Kansas State. Between them, that was more than half of UC Irvine’s scoring on the afternoon the thirteenth-seeded Anteaters beat a No. 4 seed.",
+        "The 70–64 win in San Jose sent Irvine into the NCAA tournament’s second round. It was also the team’s 17th consecutive win, stretching a school record.",
+        "For the people who had followed along since the first one, what a place to find No. 17."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-california-irvine-women": {
+      "school": "university-of-california-irvine",
+      "title": "The second title took 29 years",
+      "deck": "UC Irvine’s 2024 team gave a generation of graduates their first Big West tournament celebration.",
+      "refs": [
+        "courts9-173"
+      ],
+      "body": [
+        "A student who enrolled at Irvine in the fall of 1995 had just missed the Anteaters’ first Big West women’s tournament title. That student could have finished college, started a family and sent a child to Irvine before the next one.",
+        "In March 2024 the wait ended in Henderson. Second-seeded UC Irvine held UC Davis to 39 points and scored 53. Two championship years could finally go side by side in the record book."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-california-riverside-men": {
+      "school": "university-of-california-riverside",
+      "title": "Fifteen straight for a missing teammate",
+      "deck": "Larry Cunningham stepped in when Riverside needed help against Irvine.",
+      "refs": [
+        "courts9-75"
+      ],
+      "body": [
+        "In 2005, with senior Vili Morton out injured, UC Riverside needed somebody to take on a little more scoring against UC Irvine. Larry Cunningham gave the Highlanders 15 straight points in the first half.",
+        "He finished with 29 as Riverside picked up its first Big West win of the season. By the end of his career he had 1,502 points. His Hall of Fame biography still makes room for that stretch when the team needed him most."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-california-riverside-women": {
+      "school": "university-of-california-riverside",
+      "title": "Two stops on the way to two thousand",
+      "deck": "Kemie Nkele’s season took a memorable turn at Northridge before a milestone against Santa Barbara.",
+      "refs": [
+        "courts9-176"
+      ],
+      "body": [
+        "On Jan. 14 at Northridge, Kemie Nkele scored a career-high 32 points for UC Riverside. On March 5 against UC Santa Barbara, her career total went past 2,000.",
+        "There’s another measure of what it was like to follow Nkele through a season. Four times that year the Big West chose her as its player of the week. That brought her career count to ten, enough good weeks to fill a pretty substantial piece of a college calendar."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-california-san-diego-men": {
+      "school": "university-of-california-san-diego",
+      "title": "The second 75 of the day",
+      "deck": "Hayden Gray’s six threes helped San Diego match a score the campus had already celebrated.",
+      "refs": [
+        "courts9-78",
+        "courts9-79"
+      ],
+      "body": [
+        "By the time the UC San Diego men took the floor for the Big West final on March 15, 2025, the Triton women had already won their championship with 75 points.",
+        "Senior point guard Hayden Gray hit six of seven threes and finished with a career-high 22 against UC Irvine. The final in Henderson was 75–61.",
+        "Imagine a friend back in La Jolla asking how many the Tritons scored. On this particular Saturday, you didn’t have to ask which team."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-california-san-diego-women": {
+      "school": "university-of-california-san-diego",
+      "title": "The first 75 of the day",
+      "deck": "Gracie Gallegos helped UC San Diego open a two-title Saturday in Henderson.",
+      "refs": [
+        "courts9-79",
+        "courts9-78"
+      ],
+      "body": [
+        "Start the clock on March 15, 2025, in the afternoon at Lee’s Family Forum. UC San Diego and UC Davis had each gone 13–7 in Big West play. Now the women had a trophy to settle between them.",
+        "Redshirt sophomore Gracie Gallegos scored a career-high 24 and grabbed seven rebounds. The Tritons won 75–66 for their first Big West tournament crown.",
+        "That evening the men scored 75 in the same room. A fan who stayed for both saw 150 points and two titles head home to La Jolla."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-california-santa-barbara-men": {
+      "school": "university-of-california-santa-barbara",
+      "title": "Three different ways to count Orlando Johnson",
+      "deck": "One night, one season and one career once had the same name at the top in Santa Barbara.",
+      "refs": [
+        "courts9-181"
+      ],
+      "body": [
+        "How long do you get to watch Orlando Johnson? Give him a single game and there’s a 39-point night against UC Davis. Give him the 2010–11 season and there are 674 points to choose from.",
+        "By the time Johnson finished at Santa Barbara he had scored 1,825. The Gauchos listed him as the school record holder at all three distances. For fans comparing favorite performances, the first thing to agree on is the size of the calendar."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-california-santa-barbara-women": {
+      "school": "university-of-california-santa-barbara",
+      "title": "The tenth block",
+      "deck": "Mekia Valentine gave Santa Barbara its first women’s triple-double.",
+      "refs": [
+        "courts9-282"
+      ],
+      "body": [
+        "A scorer needs a teammate to make a basket to get an assist. To get the last part of her triple-double, Mekia Valentine needed an opponent willing to try one more shot.",
+        "Against Northern Colorado in November 2010, Valentine scored 15 points, collected 12 rebounds and blocked ten shots. Santa Barbara won 63–54 for its first victory of the season. The Gauchos had been waiting even longer for the other first. No woman in program history had recorded a triple-double."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "utah-valley-men": {
+      "school": "utah-valley",
+      "title": "The six points Orem held onto",
+      "deck": "Cincinnati and Utah Valley each scored 35 after halftime.",
+      "refs": [
+        "courts9-484-2",
+        "courts9-384"
+      ],
+      "body": [
+        "At halftime in Orem, Utah Valley led Cincinnati 39–33. After the break each team scored exactly 35. Those six points the Wolverines carried into the locker room were still there at the end.",
+        "The UCCU Center box score lists 5,289 people in the building on March 22, 2023. Utah Valley led for all but 30 seconds and won 74–68 to earn a trip to the NIT semifinals in Las Vegas.",
+        "A home crowd had just helped extend the season by one more road trip."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "utah-valley-women": {
+      "school": "utah-valley",
+      "title": "Twelve of the last thirteen",
+      "deck": "Josie Williams gave Utah Valley fans a good reason to keep two columns on the scorecard.",
+      "refs": [
+        "courts9-185"
+      ],
+      "body": [
+        "Head to a Utah Valley game late in the 2021–22 season and you could almost count on seeing Josie Williams get into double figures twice. She recorded a double-double in 12 of the final 13 games.",
+        "In the WAC tournament win over UTRGV she had 22 points and 15 rebounds. Against Stephen F. Austin, she had 15 rebounds again.",
+        "Williams finished with 24 double-doubles, a school season record. Think how often a Wolverine guard could turn upcourt knowing who had the ball."
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "oral-roberts-university",
+      "title": "The names Tulsa knows",
+      "deck": "John and Lottie Mabee’s story in Tulsa began well before the first basket here.",
+      "refs": [
+        "courts9-2"
+      ],
+      "body": [
+        "The Golden Eagles have called the Mabee Center home since 1972. Go back another 24 years and you’ll find John and Lottie Mabee establishing their foundation in Tulsa.",
+        "If you’re visiting with someone who knows the region, ask where else they’ve seen the name. The foundation helped put up buildings across the Southwest. A basketball ticket can give you the beginnings of a surprisingly long road trip."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Mabee Center",
+      "id": "oral-roberts-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Oral Roberts Athletics before traveling."
+    },
+    {
+      "school": "south-dakota-state-university",
+      "title": "Where Frost stories live",
+      "deck": "The name on the arena changed, and the directions still lead to the same piece of campus.",
+      "refs": [
+        "courts9-105",
+        "courts9-5"
+      ],
+      "body": [
+        "A graduate telling you about a night at Frost Arena and a student inviting you to First Bank & Trust Arena are talking about two chapters in the life of the same building.",
+        "The transformation gave Brookings a 5,000-seat basketball home. Ask a returning fan to pick out the place where they used to sit. What do they recognize first when they look across the floor?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "First Bank & Trust Arena",
+      "id": "south-dakota-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with South Dakota State Athletics before traveling."
+    },
+    {
+      "school": "university-of-missouri-kansas-city",
+      "title": "Five courts at Swinney",
+      "deck": "The Roos share a basketball address with the rest of campus.",
+      "refs": [
+        "courts9-208"
+      ],
+      "body": [
+        "Kansas City built out from the old Swinney Gymnasium to create a recreation center with five basketball courts, four racquetball courts and a 25-meter pool.",
+        "Ask someone on campus about the last shot they made at Swinney. You might hear about a game with a crowd in the stands or a lunch-hour contest among friends. Either answer can help a visitor get to know the place."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Swinney Center",
+      "id": "university-of-missouri-kansas-city-basketball-visit",
+      "visit": "Check the venue and current ticket information with Kansas City Athletics before traveling."
+    },
+    {
+      "school": "university-of-nebraska-at-omaha",
+      "title": "A sheet of ice and a stretch of hardwood",
+      "deck": "Two Omaha box scores give the same address for very different games.",
+      "refs": [
+        "courts9-211",
+        "courts9-311"
+      ],
+      "body": [
+        "On Feb. 27, 2016, Omaha met North Dakota on the ice at Baxter Arena. Nearly a decade later, 3,324 people came through the doors for a January 2026 basketball game against Kansas City.",
+        "From behind a basket, try to place the hockey goal in your mind. Which seats would you pick if you wanted the best view of a breakaway in either sport?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Baxter Arena",
+      "id": "university-of-nebraska-at-omaha-basketball-visit",
+      "visit": "Check the venue and current ticket information with Omaha Athletics before traveling."
+    },
+    {
+      "school": "university-of-north-dakota",
+      "title": "Meet at The Betty",
+      "deck": "A nickname makes a long set of directions in Grand Forks much shorter.",
+      "refs": [
+        "courts9-114"
+      ],
+      "body": [
+        "The Betty Engelstad Sioux Center opened ahead of the 2004–05 season, taking over from Hyslop Sports Center as the home of North Dakota basketball. The 3,140-seat building also hosts volleyball.",
+        "Listen for The Betty when someone suggests a meeting place. Ask a fan who remembers both buildings which sound they’d recognize with their eyes closed."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Betty Engelstad Sioux Center",
+      "id": "university-of-north-dakota-basketball-visit",
+      "visit": "Check the venue and current ticket information with North Dakota Athletics before traveling."
+    },
+    {
+      "school": "university-of-south-dakota",
+      "title": "Three floors for one team",
+      "deck": "A visit to Vermillion gives a glimpse of how much space basketball takes between games.",
+      "refs": [
+        "courts9-17"
+      ],
+      "body": [
+        "Six thousand spectators can gather around the main competition court. Behind the scenes the Coyotes also have two full-size practice courts and a room for watching film.",
+        "Try a little film study from your seat. Follow one player through a whole possession, then ask a friend who watched the ball what they saw. Which parts would you want to rewind together?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Sanford Coyote Sports Center",
+      "id": "university-of-south-dakota-basketball-visit",
+      "visit": "Check the venue and current ticket information with South Dakota Athletics before traveling."
+    },
+    {
+      "school": "university-of-st-thomas-minnesota",
+      "title": "A second sheet of ice on Summit Avenue",
+      "deck": "Basketball and hockey moved into a shared home in St. Paul.",
+      "refs": [
+        "courts9-20"
+      ],
+      "body": [
+        "Completed in 2025, Lee & Penny Anderson Arena includes two basketball practice facilities and a second sheet of ice that serves both Tommie hockey and the community.",
+        "Picture two families arriving at the same building, one carrying skates and the other looking for the basketball entrance. Compare the first sound each would expect to hear when the teams start warming up."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Lee & Penny Anderson Arena",
+      "id": "university-of-st-thomas-minnesota-basketball-visit",
+      "visit": "Check the venue and current ticket information with St. Thomas Athletics before traveling."
+    },
+    {
+      "school": "cleveland-state-university",
+      "title": "A law graduate’s name above the court",
+      "deck": "Cleveland State’s arena remembers Bert and Iris Wolstein.",
+      "refs": [
+        "courts9-23"
+      ],
+      "body": [
+        "Bert Wolstein graduated from Cleveland-Marshall College of Law in 1953. Fifty years later Cleveland State honored him with a distinguished alumni award. In 2005 the CSU Convocation Center took the Wolstein name.",
+        "If you’re walking over from downtown with a graduate, ask which name they used when arranging to meet friends for a game. Their answer might tell you when they went to school here."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Wolstein Center",
+      "id": "cleveland-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Cleveland State Athletics before traveling."
+    },
+    {
+      "school": "indiana-university-indianapolis",
+      "title": "The Jungle by the pool",
+      "deck": "In Indianapolis, a basketball address can sound like directions to a swim meet.",
+      "refs": [
+        "courts9-126"
+      ],
+      "body": [
+        "Head to 901 W. New York St. and look for the main concourse of the IU Natatorium. That’s where you’ll find the gym the Jaguars call The Jungle.",
+        "The room opened in 1982 and seats 1,215. It’s worth arriving in time for introductions. A crowd that fits into a small fraction of a big arena gets to fill this room right up to the edges."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "The Jungle",
+      "id": "indiana-university-indianapolis-basketball-visit",
+      "visit": "Check the venue and current ticket information with IU Indy Athletics before traveling."
+    },
+    {
+      "school": "northern-kentucky-university",
+      "title": "Where the extra seats go",
+      "deck": "Truist Arena has two answers to a simple question about capacity.",
+      "refs": [
+        "courts9-129"
+      ],
+      "body": [
+        "Northern Kentucky lists 8,427 seats for basketball at Truist Arena and 9,400 for concerts. That leaves a puzzle for the time between warmups and introductions. Where would you put 973 more people?",
+        "Start by deciding where the stage goes. How many of the seats you can see now would suddenly be behind the performers?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Truist Arena",
+      "id": "northern-kentucky-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Northern Kentucky Athletics before traveling."
+    },
+    {
+      "school": "oakland-university",
+      "title": "Look down at Oakland",
+      "deck": "The most distinctive part of the O’rena is under the players’ shoes.",
+      "refs": [
+        "courts9-32"
+      ],
+      "body": [
+        "The O’rena opened in 1998 and took the OU Credit Union name in 2023. Inside the 4,000-seat room, the first thing to catch your eye might be the black basketball floor.",
+        "Watch a player in a light uniform cut across the lane without the ball. Does the contrast make it easier to spot the cut before the pass comes?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "OU Credit Union O’rena",
+      "id": "oakland-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Oakland Athletics before traveling."
+    },
+    {
+      "school": "purdue-university-fort-wayne",
+      "title": "The voice behind the name",
+      "deck": "Fort Wayne named a campus gathering place for a local sportscaster.",
+      "refs": [
+        "courts9-35"
+      ],
+      "body": [
+        "Hilliard Gates spent years telling people in the Fort Wayne area what was happening in sports. On the northeast side of campus, the center carrying his name includes an arena for 1,800 spectators.",
+        "Try calling one possession quietly for the person beside you. Can you get the names, the pass and the shot into the time it takes the Mastodons to go from end to end?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Gates Sports Center",
+      "id": "purdue-university-fort-wayne-basketball-visit",
+      "visit": "Check the venue and current ticket information with Purdue Fort Wayne Athletics before traveling."
+    },
+    {
+      "school": "robert-morris-university",
+      "title": "Three home teams in Moon Township",
+      "deck": "The UPMC Events Center gives Robert Morris fans a way to follow the seasons indoors.",
+      "refs": [
+        "courts9-138"
+      ],
+      "body": [
+        "The center opened in May 2019. Volleyball and both basketball teams call it home, so a student can get to know the room in the fall and come back to it through the winter.",
+        "On your way to a seat, look for the place you’d want to watch a volleyball serve. Would you pick that same angle to see a point guard bring the ball up against pressure?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "UPMC Events Center",
+      "id": "robert-morris-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Robert Morris Athletics before traveling."
+    },
+    {
+      "school": "university-of-detroit-mercy",
+      "title": "Coming back to campus",
+      "deck": "A stretch of downtown basketball ended with a homecoming at Calihan Hall.",
+      "refs": [
+        "courts9-41"
+      ],
+      "body": [
+        "For five years the Titans played downtown at Cobo Arena. In September 1993 the school rededicated Calihan Hall after major work on the exterior, and the 1993–94 season brought games back to campus.",
+        "Ask a Detroit fan who made both trips which route they remember better. Sometimes the story of a favorite gym begins several blocks from the door."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Calihan Hall",
+      "id": "university-of-detroit-mercy-basketball-visit",
+      "visit": "Check the venue and current ticket information with Detroit Mercy Athletics before traveling."
+    },
+    {
+      "school": "university-of-wisconsin-green-bay",
+      "title": "From orientation to the final whistle",
+      "deck": "Green Bay students can meet the Kress Center before their first game.",
+      "refs": [
+        "courts9-44"
+      ],
+      "body": [
+        "Completed in November 2007, the Kress Events Center has room for more than 4,000 fans for women’s basketball and volleyball. It’s also a place where the university can welcome students at orientation and send them off at commencement.",
+        "Imagine finding the seat you sat in as a new student. How many basketball nights would fit between those two gatherings?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Kress Center",
+      "id": "university-of-wisconsin-green-bay-basketball-visit",
+      "visit": "Check the venue and current ticket information with Green Bay Athletics before traveling."
+    },
+    {
+      "school": "university-of-wisconsin-milwaukee",
+      "title": "A new seat in an old gym",
+      "deck": "The Klotsche Center’s 2025 summer project reached every row.",
+      "refs": [
+        "courts9-47"
+      ],
+      "body": [
+        "The building opened in 1977. In summer 2025 Milwaukee installed new chairback and bleacher seating throughout the Klotsche Center.",
+        "If you’re coming back after a few years away, see if you can recognize your old spot without the old seat. The angle to the near basket and the view across to the benches might be better clues than the row number."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Klotsche Center",
+      "id": "university-of-wisconsin-milwaukee-basketball-visit",
+      "visit": "Check the venue and current ticket information with Milwaukee Athletics before traveling."
+    },
+    {
+      "school": "wright-state-university",
+      "title": "The Raiders’ side of Dayton",
+      "deck": "Two basketball addresses help explain a short trip in tournament history.",
+      "refs": [
+        "courts9-50",
+        "courts9-48"
+      ],
+      "body": [
+        "Wright State’s men and women play at the Nutter Center, which opened in 1990 and seats 8,000 for basketball. The University of Dayton Arena, where the men won their 2022 First Four game, is a different building 12 miles away.",
+        "Check which name is on the ticket. A fan who saw the Raiders in both places can tell you how well the home crowd traveled."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Nutter Center",
+      "id": "wright-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Wright State Athletics before traveling."
+    },
+    {
+      "school": "youngstown-state-university",
+      "title": "Two names for the same night",
+      "deck": "The Penguins gave their basketball room a family name in 2024.",
+      "refs": [
+        "courts9-53"
+      ],
+      "body": [
+        "Beeghly Center is the building. Zidian Family Arena is the name the basketball and volleyball space took in 2024, thanks to the family of Tom Zidian.",
+        "Swimming and diving also have a home in Beeghly. If you’re meeting friends who follow several Youngstown State teams, naming the arena gets everybody a little closer to the right seats."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Zidian Family Arena at Beeghly Center",
+      "id": "youngstown-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Youngstown State Athletics before traveling."
+    },
+    {
+      "school": "california-baptist-university",
+      "title": "A ribbon in May",
+      "deck": "Riverside had its first celebration at the Fowler Events Center months before basketball season.",
+      "refs": [
+        "courts9-56"
+      ],
+      "body": [
+        "California Baptist dedicated its 5,050-seat events center on May 4, 2017. University president Ronald Ellis recalled that people had been dreaming about a building like it since before he came to campus in 1994.",
+        "From the doorway, try to take in all 5,050 places at once. Then pick the one you’d choose if you’d been waiting more than 20 years to see a game here."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Dale E. and Sarah Ann Fowler Events Center",
+      "id": "california-baptist-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with California Baptist Athletics before traveling."
+    },
+    {
+      "school": "california-polytechnic-state-university",
+      "title": "A different kind of championship floor",
+      "deck": "The Mustangs once won a national wrestling title in their basketball gym.",
+      "refs": [
+        "courts9-159"
+      ],
+      "body": [
+        "Mott Athletics Center opened in 1960. Nine years later Cal Poly hosted the NCAA Division II wrestling championships here and won the second of seven straight team titles.",
+        "From a basketball seat, imagine the room with mats spread out across the floor. The Mustangs still share Mott among wrestling, volleyball and both basketball teams. A little campus history can change what you see in a familiar room."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Mott Athletics Center",
+      "id": "california-polytechnic-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Cal Poly Athletics before traveling."
+    },
+    {
+      "school": "california-state-university-bakersfield",
+      "title": "Thirty-five hundred minus three",
+      "deck": "Bakersfield’s arena guide offers an unusually precise head count.",
+      "refs": [
+        "courts9-262"
+      ],
+      "body": [
+        "Ask someone to guess how many people can sit inside the Icardo Center. If they say 3,500, give them credit for getting within three. Bakersfield lists 3,497.",
+        "The Roadrunners use the room for basketball, volleyball and wrestling. Look at the corners of the floor and try to decide which sport gets the most help from a crowd sitting so close."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Icardo Center",
+      "id": "california-state-university-bakersfield-basketball-visit",
+      "visit": "Check the venue and current ticket information with Cal State Bakersfield Athletics before traveling."
+    },
+    {
+      "school": "california-state-university-fullerton",
+      "title": "Where the baskets used to come from",
+      "deck": "The ceiling once had a bigger part to play in getting Titan Gym ready.",
+      "refs": [
+        "courts9-165"
+      ],
+      "body": [
+        "Fullerton’s teams have played at Titan Gym since the 1964–65 season. The seats have changed over the years, and so has the way the baskets get into place.",
+        "Look behind the baseline for the portable supports. The old backboards folded down from above. Imagine the view for a child arriving early enough to see a basketball court being lowered into the room."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Titan Gym",
+      "id": "california-state-university-fullerton-basketball-visit",
+      "visit": "Check the venue and current ticket information with Cal State Fullerton Athletics before traveling."
+    },
+    {
+      "school": "california-state-university-northridge",
+      "title": "The 800 seats that came back",
+      "deck": "Part of the history of Northridge sits high above one sideline.",
+      "refs": [
+        "courts9-68"
+      ],
+      "body": [
+        "Look toward the south side of the upper concourse. The 1994 Northridge earthquake cost the arena 800 seats there. At the start of the 2015–16 season those seats were back.",
+        "In a room with an official capacity of 2,300, that’s a sizable part of the crowd. A fan returning after two decades could finally sit in a familiar place again."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Premier America Credit Union Arena",
+      "id": "california-state-university-northridge-basketball-visit",
+      "visit": "Check the venue and current ticket information with CSUN Athletics before traveling."
+    },
+    {
+      "school": "long-beach-state-university",
+      "title": "A four-sided landmark",
+      "deck": "Long Beach has a particularly easy answer when a visitor asks which building to look for.",
+      "refs": [
+        "courts9-71"
+      ],
+      "body": [
+        "Even if you’ve never seen the Long Beach State campus, you have a pretty good chance of picking out its basketball home from the shape alone. A naming agreement approved in November 2025 gave the Pyramid its LBS Financial Credit Union name.",
+        "The men’s and women’s volleyball teams play here, too. Try choosing the seat that gives you the best sense of the slope overhead."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "LBS Financial Credit Union Pyramid",
+      "id": "long-beach-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Long Beach State Athletics before traveling."
+    },
+    {
+      "school": "university-of-california-irvine",
+      "title": "The people who put the score up",
+      "deck": "A crew at the Bren gave Irvine fans a new way to follow the action.",
+      "refs": [
+        "courts9-374"
+      ],
+      "body": [
+        "When the Bren Events Center marked 38 years since its 1987 opening, Irvine credited a crew led by Danny Spitzer and Melissa Ramos with a set of improvements that included the LED scoreboard, video wall and ribbon boards.",
+        "On your next visit, see how long it takes a basket on the floor to register around the room. There’s a whole team behind that little change of numbers."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Bren Events Center",
+      "id": "university-of-california-irvine-basketball-visit",
+      "visit": "Check the venue and current ticket information with UC Irvine Athletics before traveling."
+    },
+    {
+      "school": "university-of-california-riverside",
+      "title": "The first gathering on campus",
+      "deck": "A Highlander might meet the SRC Arena long before the first home game.",
+      "refs": [
+        "courts9-77"
+      ],
+      "body": [
+        "The SRC Arena opened in January 1994 as part of Riverside’s Student Recreation Center. The building has welcomed new students at the chancellor’s convocation and basketball fans at Midnight Madness.",
+        "Ask a student which event brought them inside first. Then try to picture the same room at graduation, with the people who once sat together as strangers looking for one another across the floor."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "SRC Arena",
+      "id": "university-of-california-riverside-basketball-visit",
+      "visit": "Check the venue and current ticket information with UC Riverside Athletics before traveling."
+    },
+    {
+      "school": "university-of-california-san-diego",
+      "title": "A view through the railings",
+      "deck": "A 2018 renovation changed the sightlines at UC San Diego.",
+      "refs": [
+        "courts9-80"
+      ],
+      "body": [
+        "On the way to your seat, look for the glass railings. They were part of the arena’s first major renovation, completed in September 2018, alongside new retractable seating and a skybox with room for about 125.",
+        "Try a view from a row just behind the glass. It’s a small design choice that makes a difference when a child is trying to see a play in the corner."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "LionTree Arena",
+      "id": "university-of-california-san-diego-basketball-visit",
+      "visit": "Check the venue and current ticket information with UC San Diego Athletics before traveling."
+    },
+    {
+      "school": "university-of-california-santa-barbara",
+      "title": "How the Thunderdome got its name",
+      "deck": "The noise inside Santa Barbara’s Events Center earned it a movie reference.",
+      "refs": [
+        "courts9-83"
+      ],
+      "body": [
+        "The Gauchos trace their gym’s nickname to the movie Mad Max Beyond Thunderdome and the volume of the crowd inside the Campus Events Center.",
+        "Pause outside before heading in. The university’s own account delights in the difference between the building’s modest exterior and the noise waiting on the other side of the doors. Pick out the first sound you can hear from the walkway."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "The Thunderdome",
+      "id": "university-of-california-santa-barbara-basketball-visit",
+      "visit": "Check the venue and current ticket information with UC Santa Barbara Athletics before traveling."
+    },
+    {
+      "school": "utah-valley",
+      "title": "The first crowd in Orem",
+      "deck": "Utah Valley opened its arena with a six-point win against a neighbor up the road.",
+      "refs": [
+        "courts9-286"
+      ],
+      "body": [
+        "On Feb. 3, 1996, a crowd of 6,213 watched Utah Valley beat Salt Lake Community College 87–81 in the first game in the building now known as the UCCU Center.",
+        "The Wolverines’ practice home, the NUVI Basketball Center, opened next door in spring 2017. On a walk between the two, ask a longtime Orem fan which team they first saw come through those doors."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "UCCU Center",
+      "id": "utah-valley-basketball-visit",
+      "visit": "Check the venue and current ticket information with Utah Valley Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "courts9-200": [
+      "Oral Roberts Athletics · Oral Roberts looks back at its Sweet Sixteen run",
+      "https://oruathletics.com/news/2023/3/12/mens-basketball-orumbb-earns-12-seed-draws-duke-in-first-round-of-ncaa-tournament.aspx"
+    ],
+    "courts9-201": [
+      "Oral Roberts Athletics · Oral Roberts hosts Kansas City in January 2012",
+      "https://oruathletics.com/news/2012/1/28/1_28_2012_6807.aspx"
+    ],
+    "courts9-2": [
+      "Oral Roberts Athletics · Mabee Center history",
+      "https://oruathletics.com/facilities/mabee-center/2"
+    ],
+    "courts9-103": [
+      "South Dakota State Athletics · South Dakota State’s 2013 visit to Fort Wayne",
+      "https://gojacks.com/news/2013/2/7/206322860"
+    ],
+    "courts9-4": [
+      "South Dakota State Athletics · The WNIT final in Brookings",
+      "https://gojacks.com/news/2022/4/2/womens-basketball-south-dakota-state-wins-wnit-championship"
+    ],
+    "courts9-105": [
+      "South Dakota State Athletics · Frost Arena transformation",
+      "https://gojacks.com/news/2022/5/26/general-arena-groundbreaking-set-for-june-2"
+    ],
+    "courts9-5": [
+      "South Dakota State Athletics · First Bank & Trust Arena facts",
+      "https://gojacks.com/sports/2022/7/14/quick-facts"
+    ],
+    "courts9-306": [
+      "Kansas City Athletics · Kansas City single-game scoring records",
+      "https://kcroos.com/documents/download/2020/4/7/MBB_Record_Book_NEW.pdf#page=5"
+    ],
+    "courts9-106": [
+      "Kansas City Athletics · Michael Watson’s career totals",
+      "https://kcroos.com/documents/download/2023/9/21/MBB_Record_Book_2023.pdf#page=28"
+    ],
+    "courts9-7": [
+      "Kansas City Athletics · Kansas City remembers Stephanie Worthy",
+      "https://kcroos.com/news/2019/2/12/211790440"
+    ],
+    "courts9-208": [
+      "Kansas City Athletics · Kansas City’s Swinney Recreation Center guide",
+      "https://kcroos.com/sports/2008/11/16/1626244"
+    ],
+    "courts9-9": [
+      "Omaha Athletics · Omaha’s account of the 2024–25 season",
+      "https://omavs.com/sports/mens-basketball/roster/coaches/chris-crutchfield/4418"
+    ],
+    "courts9-110": [
+      "Omaha Athletics · Omaha hosts North Dakota State at Sapp Fieldhouse",
+      "https://omavs.com/news/2015/1/23/209860717.aspx"
+    ],
+    "courts9-211": [
+      "Omaha Athletics · Basketball against Kansas City",
+      "https://omavs.com/sports/mens-basketball/stats/2025-26/kansas-city/boxscore/19438"
+    ],
+    "courts9-311": [
+      "Omaha Athletics · Hockey against North Dakota",
+      "https://static.omavs.com/custompages/stats/hockey/2015-16/15hkno32.htm"
+    ],
+    "courts9-112": [
+      "North Dakota Athletics · North Dakota’s 2016–17 season review",
+      "https://fightinghawks.com/news/2017/4/19/211564406.aspx"
+    ],
+    "courts9-13": [
+      "North Dakota Athletics · The 1997 champions’ fan appreciation invitation",
+      "https://fightinghawks.com/news/2010/10/27/205019383.aspx"
+    ],
+    "courts9-114": [
+      "North Dakota Athletics · Betty Engelstad Sioux Center guide",
+      "https://fightinghawks.com/sports/2026/2/17/betty-engelstad-sioux-center.aspx"
+    ],
+    "courts9-15": [
+      "South Dakota Athletics · Nathan Blessen in the Coyote Sports Hall of Fame",
+      "https://goyotes.com/honors/coyote-sports-hall-of-fame/nathan-blessen/22"
+    ],
+    "courts9-16": [
+      "South Dakota Athletics · South Dakota’s 2022 win over Baylor",
+      "https://goyotes.com/news/2022/3/20/womens-basketball-how-sweet-it-is-coyotes-punch-ticket-to-sweet-16-with-61-47-win-over-baylor.aspx"
+    ],
+    "courts9-17": [
+      "South Dakota Athletics · Sanford Coyote Sports Center guide",
+      "https://goyotes.com/facilities/sanford-coyote-sports-center/16"
+    ],
+    "courts9-118": [
+      "St. Thomas Athletics · John Tauer’s championship season at St. Thomas",
+      "https://tommiesports.com/staff-directory/johnny-tauer/24"
+    ],
+    "courts9-19": [
+      "St. Thomas Athletics · Missy Pederson in the Tommie Hall of Fame",
+      "https://tommiesports.com/honors/hall-of-fame/missy-pederson/117"
+    ],
+    "courts9-20": [
+      "St. Thomas Athletics · Lee & Penny Anderson Arena guide",
+      "https://tommiesports.com/sports/2025/7/7/facilities-LPAA-Page"
+    ],
+    "courts9-321": [
+      "Cleveland State Athletics · Cleveland State revisits Syracuse",
+      "https://csuvikings.com/news/2008/12/14/12_14_2008_3527"
+    ],
+    "courts9-21": [
+      "Cleveland State Athletics · The team’s 40th anniversary reunion",
+      "https://csuvikings.com/news/2026/1/22/mens-basketball-run-n-stun-reunion-dinner-and-program-open-to-the-public.aspx"
+    ],
+    "courts9-222": [
+      "Cleveland State Athletics · Cleveland State’s championship season",
+      "https://csuvikings.com/sports/womens-basketball/roster/coaches/bob-dunn/589"
+    ],
+    "courts9-322": [
+      "Cleveland State Athletics · Horizon League title game box score",
+      "https://csuvikings.com/sports/womens-basketball/stats/2022-23/green-bay/boxscore/12402"
+    ],
+    "courts9-23": [
+      "Cleveland State Athletics · Wolstein Center history",
+      "https://csuvikings.com/facilities/wolstein-center/1"
+    ],
+    "courts9-24": [
+      "IU Indy Athletics · Ron Hunter’s years with the Jaguars",
+      "https://iuindyjags.com/sports/mens-basketball/roster/coaches/ron-hunter/121"
+    ],
+    "courts9-325": [
+      "IU Indy Athletics · The Jaguars’ win over Cleveland State",
+      "https://iuindyjags.com/news/2022/3/8/womens-basketball-jaguars-punch-ncaa-ticket-with-championship-game-win-over-cleveland-state.aspx"
+    ],
+    "courts9-25": [
+      "IU Indy Athletics · A look back at 2021–22",
+      "https://iuindyjags.com/news/2022/4/5/womens-basketball-secure-your-season-tickets-now-for-the-2022-23-womens-basketball-season"
+    ],
+    "courts9-126": [
+      "IU Indy Athletics · IU Indy Gymnasium guide",
+      "https://iuindyjags.com/facilities/the-jungle/1"
+    ],
+    "courts9-127": [
+      "Northern Kentucky Athletics · Northern Kentucky’s 2017 tournament final",
+      "https://nkunorse.com/news/2017/3/7/mens-basketball-nkunorsembb-wins-horizon-league-tournament-championship-59-53.aspx"
+    ],
+    "courts9-28": [
+      "Northern Kentucky Athletics · The 2008 team in the Northern Kentucky Hall of Fame",
+      "https://nkunorse.com/honors/david-lee-holt-nku-hall-of-fame/2008-womens-basketball-national-championship-team/71"
+    ],
+    "courts9-129": [
+      "Northern Kentucky Athletics · Truist Arena guide",
+      "https://nkunorse.com/sports/2015/3/24/Facilities_BOKC.aspx?path=mvb"
+    ],
+    "courts9-130": [
+      "Oakland Athletics · Oakland’s 2023–24 highlights",
+      "https://goldengrizzlies.com/sports/2018/5/21/history-timeline-html.aspx"
+    ],
+    "courts9-131": [
+      "Oakland Athletics · Oakland’s profile of Sarah Judd",
+      "https://goldengrizzlies.com/sports/womens-basketball/roster/sarah-judd/3282"
+    ],
+    "courts9-32": [
+      "Oakland Athletics · OU Credit Union O’rena guide",
+      "https://goldengrizzlies.com/sports/2018/5/21/facilities-orena-mbb-html.aspx"
+    ],
+    "courts9-333": [
+      "Purdue Fort Wayne Athletics · Fort Wayne’s 2016 win at the Coliseum",
+      "https://gomastodons.com/news/2016/11/23/mens-basketball-history-at-the-coliseum-fort-wayne-defeats-no-3-indiana-71-68-in-ot"
+    ],
+    "courts9-34": [
+      "Purdue Fort Wayne Athletics · Lindy Jones Fuelling in the Mastodon Hall of Fame",
+      "https://gomastodons.com/honors/hall-of-fame/lindy-jones-fuelling/23/kiosk"
+    ],
+    "courts9-35": [
+      "Purdue Fort Wayne Athletics · Gates Sports Center guide",
+      "https://gomastodons.com/facilities/gates-sports-center/2"
+    ],
+    "courts9-336": [
+      "Robert Morris Athletics · Robert Morris hosts Kentucky in the 2013 NIT",
+      "https://rmucolonials.com/news/2013/3/20/70289.aspx"
+    ],
+    "courts9-37": [
+      "Robert Morris Athletics · Anna Niki Stamolamprou in the RMU Hall of Fame",
+      "https://rmucolonials.com/honors/rmu-athletic-hall-of-fame/anna-niki-stamolamprou/150"
+    ],
+    "courts9-138": [
+      "Robert Morris Athletics · UPMC Events Center history",
+      "https://rmucolonials.com/facilities/upmc-events-center/30"
+    ],
+    "courts9-139": [
+      "Detroit Mercy Athletics · Detroit Mercy career records",
+      "https://static.detroittitans.com/custompages/MBB/History/Career%20Records.pdf#page=1"
+    ],
+    "courts9-39": [
+      "Detroit Mercy Athletics · Davis’ year-by-year scoring",
+      "https://static.detroittitans.com/custompages/MBB/History/1000%20Point%20Scorers.pdf#page=1"
+    ],
+    "courts9-40": [
+      "Detroit Mercy Athletics · Cassandra Pack in the Titans Hall of Fame",
+      "https://detroittitans.com/honors/detroit-mercy-titans-hall-of-fame/cassandra-pack/108"
+    ],
+    "courts9-41": [
+      "Detroit Mercy Athletics · Calihan Hall history",
+      "https://detroittitans.com/sports/2008/11/11/GEN_1111084603.aspx?id=21"
+    ],
+    "courts9-342": [
+      "Green Bay Athletics · Green Bay’s account of Bennett’s senior season",
+      "https://greenbayphoenix.com/news/2015/9/28/210377528.aspx"
+    ],
+    "courts9-243": [
+      "Green Bay Athletics · Green Bay’s 2010–11 schedule",
+      "https://greenbayphoenix.com/sports/womens-basketball/schedule/2010-11"
+    ],
+    "courts9-44": [
+      "Green Bay Athletics · Kress Center guide",
+      "https://greenbayphoenix.com/facilities/kress-center/1"
+    ],
+    "courts9-45": [
+      "Milwaukee Athletics · Milwaukee’s postseason history",
+      "https://mkepanthers.com/sports/2015/6/12/MBB_0612152429.aspx"
+    ],
+    "courts9-146": [
+      "Milwaukee Athletics · Traci Edwards in the Milwaukee Hall of Fame",
+      "https://mkepanthers.com/honors/bud-k-haidet-athletics-hall-of-fame/traci-edwards/195/kiosk"
+    ],
+    "courts9-47": [
+      "Milwaukee Athletics · Klotsche Center history",
+      "https://mkepanthers.com/facilities/klotsche-center/1"
+    ],
+    "courts9-48": [
+      "Wright State Athletics · Wright State’s First Four victory",
+      "https://wsuraiders.com/news/2022/3/16/mens-basketball-wright-state-beats-bryant-93-82-for-first-ncaa-tournament-win"
+    ],
+    "courts9-149": [
+      "Wright State Athletics · Wright State’s first-round game with Arkansas",
+      "https://wsuraiders.com/game-center/7903"
+    ],
+    "courts9-50": [
+      "Wright State Athletics · Nutter Center guide",
+      "https://wsuraiders.com/facilities/wright-state-university-nutter-center/1"
+    ],
+    "courts9-51": [
+      "Youngstown State Athletics · Tony Knott in the Youngstown State Hall of Fame",
+      "https://ysusports.com/honors/hall-of-fame/tony-knott/151"
+    ],
+    "courts9-52": [
+      "Youngstown State Athletics · Jen Perugini in the Youngstown State Hall of Fame",
+      "https://ysusports.com/honors/hall-of-fame/jen-perugini/217"
+    ],
+    "courts9-53": [
+      "Youngstown State Athletics · Zidian Family Arena guide",
+      "https://ysusports.com/sports/2022/3/10/information-facilities-beeghly-center"
+    ],
+    "courts9-54": [
+      "California Baptist Athletics · Milan Acquaah’s 2019–20 season",
+      "https://cbulancers.com/sports/mens-basketball/roster/acquaah-milan/6527"
+    ],
+    "courts9-55": [
+      "California Baptist Athletics · CBU’s 2024 regular-season finale",
+      "https://cbulancers.com/news/2024/3/10/womens-basketball-lancers-claim-outright-wac-title-with-overtime-win-at-grand-canyon"
+    ],
+    "courts9-56": [
+      "California Baptist Athletics · CBU’s ribbon-cutting ceremony",
+      "https://cbulancers.com/facilities/dale-e-and-sarah-ann-fowler-events-center/41"
+    ],
+    "courts9-157": [
+      "Cal Poly Athletics · Cal Poly meets Texas Southern in the First Four",
+      "https://gopoly.com/news/2014/3/19/3_19_2014_2784"
+    ],
+    "courts9-258": [
+      "Cal Poly Athletics · Molly Schlemer’s junior season",
+      "https://gopoly.com/sports/womens-basketball/roster/molly-schlemer/4204"
+    ],
+    "courts9-159": [
+      "Cal Poly Athletics · Mott Athletics Center history",
+      "https://gopoly.com/documents/download/2021/12/18/2021_22_Guide_Lo_Res.pdf#page=2"
+    ],
+    "courts9-360": [
+      "Cal State Bakersfield Athletics · Bakersfield’s season of firsts",
+      "https://gorunners.com/news/2017/3/31/211540221.aspx"
+    ],
+    "courts9-260": [
+      "Cal State Bakersfield Athletics · The Roadrunners’ postseason results",
+      "https://gorunners.com/sports/2019/3/2/650968.aspx"
+    ],
+    "courts9-161": [
+      "Cal State Bakersfield Athletics · Bakersfield visits Sacramento State",
+      "https://gorunners.com/news/2011/12/21/205349786.aspx"
+    ],
+    "courts9-262": [
+      "Cal State Bakersfield Athletics · CSUB’s indoor venue guide",
+      "https://gorunners.com/sports/2026/7/1/gameday-central.aspx"
+    ],
+    "courts9-63": [
+      "Cal State Fullerton Athletics · Fullerton honors its 1977–78 team",
+      "https://fullertontitans.com/news/2025/9/30/general-1977-78-mens-basketball-team-to-be-inducted-into-athletics-hall-of-fame.aspx"
+    ],
+    "courts9-64": [
+      "Cal State Fullerton Athletics · Eugenia Miller-Rycraw in the Titan Hall of Fame",
+      "https://fullertontitans.com/honors/hall-of-fame/eugenia-miller-rycraw/33"
+    ],
+    "courts9-165": [
+      "Cal State Fullerton Athletics · Titan Gym history",
+      "https://fullertontitans.com/sports/2023/8/3/athletics-titan-gym.aspx"
+    ],
+    "courts9-166": [
+      "CSUN Athletics · CSUN’s postseason ledger",
+      "https://gomatadors.com/documents/download/2017/10/13/MBB_Record_Book.pdf#page=33"
+    ],
+    "courts9-167": [
+      "CSUN Athletics · Channon Fluker in the CSUN Hall of Fame",
+      "https://gomatadors.com/honors/csun-athletics-hall-of-fame/channon-fluker/45"
+    ],
+    "courts9-68": [
+      "CSUN Athletics · CSUN’s arena history",
+      "https://gomatadors.com/sports/2025/10/2/general-untitled-sportfile"
+    ],
+    "courts9-69": [
+      "Long Beach State Athletics · Long Beach State’s championship win over UC Davis",
+      "https://longbeachstate.com/news/2024/3/17/mens-basketball-champs-long-beach-state-going-dancing-after-74-70-win-in-big-west-championship"
+    ],
+    "courts9-170": [
+      "Long Beach State Athletics · Cindy Brown in the Long Beach State Hall of Fame",
+      "https://longbeachstate.com/honors/hall-of-fame/cindy-brown/74"
+    ],
+    "courts9-71": [
+      "Long Beach State Athletics · Long Beach State’s Pyramid guide",
+      "https://longbeachstate.com/facilities/lbs-financial-credit-union-pyramid/2"
+    ],
+    "courts9-172": [
+      "UC Irvine Athletics · UC Irvine’s 2019 win over Kansas State",
+      "https://ucirvinesports.com/news/2019/3/22/mens-basketball-anteaters-take-down-k-state-70-64-advance-to-ncaa-round-of-32"
+    ],
+    "courts9-173": [
+      "UC Irvine Athletics · UC Irvine’s title game against UC Davis",
+      "https://ucirvinesports.com/news/2024/3/16/womens-basketball-big-west-champs-anteaters-topple-uc-davis-in-title-game"
+    ],
+    "courts9-374": [
+      "UC Irvine Athletics · The Bren’s 2025 upgrades",
+      "https://ucirvinesports.com/news/2025/1/8/general-bren-events-center-begins-2025-with-fan-facing-upgrades"
+    ],
+    "courts9-75": [
+      "UC Riverside Athletics · Larry Cunningham in the Highlander Hall of Fame",
+      "https://gohighlanders.com/honors/uc-riverside-athletics-hall-of-fame/larry-cunningham/80"
+    ],
+    "courts9-176": [
+      "UC Riverside Athletics · Kemie Nkele’s Riverside biography",
+      "https://gohighlanders.com/sports/womens-basketball/roster/kemie-nkele/12"
+    ],
+    "courts9-77": [
+      "UC Riverside Athletics · SRC Arena history",
+      "https://gohighlanders.com/facilities/src-arena/22"
+    ],
+    "courts9-78": [
+      "UC San Diego Athletics · UC San Diego’s men’s final",
+      "https://ucsdtritons.com/news/2025/3/15/mens-basketball-tritons-down-irvine-to-win-first-big-west-championship.aspx"
+    ],
+    "courts9-79": [
+      "UC San Diego Athletics · The women’s final earlier that day",
+      "https://ucsdtritons.com/news/2025/3/15/womens-basketball-champions-tritons-earn-first-big-west-tournament-crown.aspx"
+    ],
+    "courts9-80": [
+      "UC San Diego Athletics · LionTree Arena history",
+      "https://ucsdtritons.com/facilities/liontree-arena/2"
+    ],
+    "courts9-181": [
+      "UC Santa Barbara Athletics · Orlando Johnson’s Gaucho biography",
+      "https://ucsbgauchos.com/sports/mens-basketball/roster/orlando-johnson/433"
+    ],
+    "courts9-282": [
+      "UC Santa Barbara Athletics · Santa Barbara’s 2010 win over Northern Colorado",
+      "https://ucsbgauchos.com/news/2010/11/28/11_28_2010_12786.aspx"
+    ],
+    "courts9-83": [
+      "UC Santa Barbara Athletics · Santa Barbara remembers the Thunderdome",
+      "https://ourstories.ucsbgauchos.com/2025/10/07/our-stories-the-thunderdome/"
+    ],
+    "courts9-484-2": [
+      "Utah Valley Athletics · Utah Valley’s 2023 NIT quarterfinal",
+      "https://gouvu.com/news/2023/3/22/mens-basketball-utah-valley-punches-ticket-to-nit-final-four-with-74-68-win-over-cincinnati.aspx"
+    ],
+    "courts9-384": [
+      "Utah Valley Athletics · The Cincinnati box score",
+      "https://gouvu.com/sports/mens-basketball/stats/2022-23/cincinnati/boxscore/8860"
+    ],
+    "courts9-185": [
+      "Utah Valley Athletics · Josie Williams’ 2021–22 season",
+      "https://gouvu.com/sports/womens-basketball/roster/josie-williams/8712"
+    ],
+    "courts9-286": [
+      "Utah Valley Athletics · UCCU Center history",
+      "https://gouvu.com/sports/2014/10/22/UCCUCenter.aspx?id=21"
+    ]
+  }
+}
