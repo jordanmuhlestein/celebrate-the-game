@@ -1,0 +1,2106 @@
+{
+  "schools": {
+    "east-tennessee-state-university": {
+      "label": "ETSU",
+      "name": "East Tennessee State University",
+      "color": "#041E42"
+    },
+    "furman-university": {
+      "label": "Furman",
+      "name": "Furman University",
+      "color": "#582C83"
+    },
+    "mercer-university": {
+      "label": "Mercer",
+      "name": "Mercer University",
+      "color": "#F76800"
+    },
+    "samford-university": {
+      "label": "Samford",
+      "name": "Samford University",
+      "color": "#0C2340"
+    },
+    "tennessee-technological-university": {
+      "label": "Tennessee Tech",
+      "name": "Tennessee Technological University",
+      "color": "#753BBD"
+    },
+    "the-citadel": {
+      "label": "The Citadel",
+      "name": "The Citadel",
+      "color": "#7BADD3"
+    },
+    "the-university-of-north-carolina-at-greensboro": {
+      "label": "UNCG",
+      "name": "The University of North Carolina at Greensboro",
+      "color": "#0F2044"
+    },
+    "university-of-tennessee-at-chattanooga": {
+      "label": "Chattanooga",
+      "name": "University of Tennessee at Chattanooga",
+      "color": "#112E51"
+    },
+    "virginia-military-institute": {
+      "label": "VMI",
+      "name": "Virginia Military Institute",
+      "color": "#AE122A"
+    },
+    "western-carolina-university": {
+      "label": "Western Carolina",
+      "name": "Western Carolina University",
+      "color": "#592C88"
+    },
+    "wofford-college": {
+      "label": "Wofford",
+      "name": "Wofford College",
+      "color": "#886E4C"
+    },
+    "campbell-university": {
+      "label": "Campbell",
+      "name": "Campbell University",
+      "color": "#FB471F"
+    },
+    "college-of-charleston-south-carolina": {
+      "label": "Charleston",
+      "name": "College of Charleston (South Carolina)",
+      "color": "#660000"
+    },
+    "drexel-university": {
+      "label": "Drexel",
+      "name": "Drexel University",
+      "color": "#07294D"
+    },
+    "elon-university": {
+      "label": "Elon",
+      "name": "Elon University",
+      "color": "#73000A"
+    },
+    "hampton-university": {
+      "label": "Hampton",
+      "name": "Hampton University",
+      "color": "#004AAD"
+    },
+    "hofstra-university": {
+      "label": "Hofstra",
+      "name": "Hofstra University",
+      "color": "#003594"
+    },
+    "monmouth-university": {
+      "label": "Monmouth",
+      "name": "Monmouth University",
+      "color": "#041E42"
+    },
+    "northeastern-university": {
+      "label": "Northeastern",
+      "name": "Northeastern University",
+      "color": "#C8102E"
+    },
+    "stony-brook-university": {
+      "label": "Stony Brook",
+      "name": "Stony Brook University",
+      "color": "#990000"
+    },
+    "towson-university": {
+      "label": "Towson",
+      "name": "Towson University",
+      "color": "#000000"
+    },
+    "university-of-north-carolina-wilmington": {
+      "label": "UNCW",
+      "name": "University of North Carolina Wilmington",
+      "color": "#007680"
+    },
+    "william-mary": {
+      "label": "William & Mary",
+      "name": "William & Mary",
+      "color": "#004E38"
+    },
+    "charleston-southern-university": {
+      "label": "Charleston Southern",
+      "name": "Charleston Southern University",
+      "color": "#002855"
+    },
+    "gardner-webb-university": {
+      "label": "Gardner-Webb",
+      "name": "Gardner-Webb University",
+      "color": "#BB0000"
+    },
+    "high-point-university": {
+      "label": "High Point",
+      "name": "High Point University",
+      "color": "#330072"
+    },
+    "longwood-university": {
+      "label": "Longwood",
+      "name": "Longwood University",
+      "color": "#041E42"
+    },
+    "presbyterian-college": {
+      "label": "Presbyterian",
+      "name": "Presbyterian College",
+      "color": "#0033A0"
+    },
+    "radford-university": {
+      "label": "Radford",
+      "name": "Radford University",
+      "color": "#C2011B"
+    },
+    "university-of-north-carolina-asheville": {
+      "label": "UNC Asheville",
+      "name": "University of North Carolina Asheville",
+      "color": "#003DA5"
+    },
+    "university-of-south-carolina-upstate": {
+      "label": "USC Upstate",
+      "name": "University of South Carolina Upstate",
+      "color": "#00833E"
+    },
+    "winthrop-university": {
+      "label": "Winthrop",
+      "name": "Winthrop University",
+      "color": "#6B0D0E"
+    }
+  },
+  "articles": {
+    "east-tennessee-state-university-men": {
+      "school": "east-tennessee-state-university",
+      "title": "The baskets Mister gave away",
+      "deck": "Keith Jennings left two tallies for East Tennessee State fans to put side by side.",
+      "refs": [
+        "coast8-0"
+      ],
+      "body": [
+        "Keith Jennings finished just 12 points shy of 2,000 at ETSU. There’s a lovely exercise for anyone who wishes he’d taken a few more shots. Find the 983 assists beside his name and try choosing which teammates’ baskets to give back.",
+        "With Jennings at the controls, the Bucs went to three straight NCAA tournaments from 1989 to 1991. Think of all the people who got to finish a play that began in Mister’s hands."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "east-tennessee-state-university-women": {
+      "school": "east-tennessee-state-university",
+      "title": "Three years with a captain",
+      "deck": "Nicole Hopson-Riddle spent most of her time in Johnson City helping lead the Bucs.",
+      "refs": [
+        "coast8-1"
+      ],
+      "body": [
+        "A freshman arriving at East Tennessee State in the late 1980s stood a pretty good chance of meeting Nicole Hopson-Riddle as one of her captains. Hopson-Riddle shared the job for three of her four seasons.",
+        "She scored 1,805 points from 1987 to 1991 and made the All-Southern Conference team three times. When ETSU welcomed her into its Hall of Fame in 2004, three different freshman classes could remember a captain who knew her way around."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "furman-university-men": {
+      "school": "furman-university",
+      "title": "Two seconds and a little change",
+      "deck": "JP Pegues gave Furman the lead in Orlando with just enough time for everyone to look at the clock.",
+      "refs": [
+        "coast8-103"
+      ],
+      "body": [
+        "The part that’s hard to remember about JP Pegues’ three against Virginia is that the game kept going. After the Furman sophomore made it, there were still 2.4 seconds on the clock.",
+        "Try counting that out with the person next to you. Now imagine doing it in Orlando with a one-point lead over the fourth seed in the NCAA tournament. The Paladins made it through those last few heartbeats, 68–67."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "furman-university-women": {
+      "school": "furman-university",
+      "title": "What became of No. 53",
+      "deck": "Natalie Cleckley’s first and last seasons at Furman came with two different conference honors.",
+      "refs": [
+        "coast8-4"
+      ],
+      "body": [
+        "The Southern Conference got acquainted with Natalie Cleckley quickly. In 1988 the center from Mount Airy, Maryland, was its freshman of the year. In 1991 the league named her player of the year.",
+        "Furman retired Cleckley’s No. 53. A young center looking through the old rosters can follow her from the first season in the starting lineup to the day that number became hers to keep."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "mercer-university-men": {
+      "school": "mercer-university",
+      "title": "The seven shots Daniel Coursey made",
+      "deck": "Mercer trailed Duke by a point at halftime. A senior in the middle helped turn the game around.",
+      "refs": [
+        "coast8-6"
+      ],
+      "body": [
+        "At halftime Duke had 35 and Mercer had 34. The next 20 minutes belonged to the Bears, who scored 44 more to win 78–71.",
+        "For one way into that afternoon, find Daniel Coursey in the box score. He played 31 minutes and missed only once in eight shots from the floor. Add three free throws and you have 17 points.",
+        "A good seat for a replay is wherever you can see how Coursey got open for those eight chances."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "mercer-university-women": {
+      "school": "mercer-university",
+      "title": "One game off the bench",
+      "deck": "Kahlia Lawrence started 132 times in 133 games for Mercer.",
+      "refs": [
+        "coast8-7"
+      ],
+      "body": [
+        "Somewhere in four winters of Mercer basketball there’s a starting lineup without Kahlia Lawrence in it. Among the 133 games she played, you’d have to find exactly the right one.",
+        "From 2014 to 2018, the guard from Columbus, Georgia, scored 2,275 points in orange and black. In November 2026 the Southern Conference announced her selection for its 2027 Hall of Fame class. Imagine how many Macon fans could still introduce her from memory."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "samford-university-men": {
+      "school": "samford-university",
+      "title": "The ride back from Asheville",
+      "deck": "Samford brought a new piece of hardware home to Birmingham in 2024.",
+      "refs": [
+        "coast8-109"
+      ],
+      "body": [
+        "The first half of the Southern Conference final ended with Samford already at 40 points. The Bulldogs would need almost all of the 36 they scored after the break.",
+        "On March 11 in Asheville, Samford held off East Tennessee State 76–69. For the first time the Bulldogs had won the league’s men’s tournament. Imagine getting on the bus afterward and working out who got to sit beside the trophy all the way to Birmingham."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "samford-university-women": {
+      "school": "samford-university",
+      "title": "Four framed jerseys",
+      "deck": "Samford’s spring banquet gave four seniors the floor one last time.",
+      "refs": [
+        "coast8-10"
+      ],
+      "body": [
+        "In April 2012, Samford handed framed jerseys to Paige Anderson, Jazmine Powers, Ruth Ketcham and J’Quita Babineaux. Then the four seniors got to speak.",
+        "Where would you begin? The Bulldogs had played in the WNIT in 2010 and the NCAA tournament in each of the next two springs. That’s three years of trips to draw from. A highlight video could show the baskets. The seniors could tell everybody what happened on the way there."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "tennessee-technological-university-men": {
+      "school": "tennessee-technological-university",
+      "title": "Fifty in front of the home crowd",
+      "deck": "Kevin Murphy reached a Tennessee Tech scoring mark in the gym where fans had watched him grow up as a player.",
+      "refs": [
+        "coast8-12"
+      ],
+      "body": [
+        "Give everyone in your row a different ten points to remember. If there are five of you, that’s enough to cover what Kevin Murphy scored all by himself against SIUE.",
+        "Murphy’s 50 came at home in his senior season, the last of four years at Tennessee Tech from 2008 to 2012. The people who had seen his first few baskets in Cookeville got the chance to see the biggest scoring night in program history."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "tennessee-technological-university-women": {
+      "school": "tennessee-technological-university",
+      "title": "A newcomer with a captain’s job",
+      "deck": "Dana Bilyeu McWilliams earned her teammates’ trust in a hurry at Tennessee Tech.",
+      "refs": [
+        "coast8-13"
+      ],
+      "body": [
+        "A transfer student usually has plenty of questions about how things work at a new school. Dana Bilyeu McWilliams had to be ready to answer a few, too. After coming from Motlow State, she became a captain in her first season at Tennessee Tech.",
+        "She had only two years in Cookeville. From 1991 to 1993 she averaged more than 31 minutes a game, giving the Golden Eaglettes a familiar voice on the court almost from the day she arrived."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "the-citadel-men": {
+      "school": "the-citadel",
+      "title": "A freshman among the Blitz Kids",
+      "deck": "Ray Graves put up 402 points in his first season at The Citadel.",
+      "refs": [
+        "coast8-15"
+      ],
+      "body": [
+        "There’s a team nickname tucked into Ray Graves’ Hall of Fame entry that sounds as if it belongs on the cover of a comic book. Coach Norm Sloan’s Bulldogs were the Blitz Kids.",
+        "In 1956–57 Graves opened his career with 402 points. By the end of 95 games he had 1,160. More than a third of his scoring came in that first year, quite an introduction for a young player in Charleston."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "the-university-of-north-carolina-at-greensboro-men": {
+      "school": "the-university-of-north-carolina-at-greensboro",
+      "title": "One point at the break",
+      "deck": "Greensboro gave itself a little breathing room in the second half of the 2021 conference final.",
+      "refs": [
+        "coast8-18"
+      ],
+      "body": [
+        "At halftime in the Southern Conference championship game, UNC Greensboro had 33 points and Mercer had 32. A single free throw was all that separated the two benches.",
+        "The Spartans came back out and scored three more than they had in the first half. At the other end they held Mercer to three fewer. Add those small improvements together and you can see how a tense afternoon on March 8 ended with a 69–61 win and an NCAA invitation."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "the-university-of-north-carolina-at-greensboro-women": {
+      "school": "the-university-of-north-carolina-at-greensboro",
+      "title": "Five minutes for a championship",
+      "deck": "Greensboro and Chattanooga reached 52 together in Asheville.",
+      "refs": [
+        "coast8-19"
+      ],
+      "body": [
+        "At the end of the third quarter, Chattanooga had edged ahead of Greensboro 36–34. The Spartans took those two points back in the fourth. Four quarters into the Southern Conference final, the teams had settled absolutely nothing.",
+        "Then Greensboro scored 12 in five minutes of overtime, four more than the Spartans had managed in the entire third quarter. A 64–57 win sent the title home to Greensboro on March 9, 2025."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-tennessee-at-chattanooga-men": {
+      "school": "university-of-tennessee-at-chattanooga",
+      "title": "Illinois, twenty-five years later",
+      "deck": "A familiar opponent gave Chattanooga fans a reason to get out the 1997 bracket.",
+      "refs": [
+        "coast8-21"
+      ],
+      "body": [
+        "When Chattanooga drew Illinois in the 2022 NCAA tournament, a generation of Mocs fans knew exactly which story to tell the younger people in the room.",
+        "In 1997 the two teams had met one round later. Chattanooga beat Illinois 75–63 to earn a spot in the Sweet Sixteen. A quarter century later, just seeing those two names together again on selection day brought a whole tournament run within reach."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-tennessee-at-chattanooga-women": {
+      "school": "university-of-tennessee-at-chattanooga",
+      "title": "Thanksgiving week in Chattanooga",
+      "deck": "Four points separated two Tennessee programs in November 2014.",
+      "refs": [
+        "coast8-122"
+      ],
+      "body": [
+        "On Nov. 26, 2014, Chattanooga beat Tennessee 67–63. Put that date on a calendar and you’ll see the Mocs gave families a basketball story to carry straight to Thanksgiving dinner.",
+        "Picture a table with a little orange at one end and Chattanooga blue and gold at the other. Before the plates came around, which relative would have been the first to bring up the final score?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "virginia-military-institute-men": {
+      "school": "virginia-military-institute",
+      "title": "The first jersey VMI set aside",
+      "deck": "Ron Carter played deep into March two years in a row.",
+      "refs": [
+        "coast8-24"
+      ],
+      "body": [
+        "In 1976 the Keydets went all the way to the Elite Eight. The following spring they were back in the Sweet Sixteen. Ron Carter was there for both trips.",
+        "Carter scored 2,228 points at VMI and averaged 26.3 a game as a senior. Then the Institute did something it had never done for a cadet-athlete. It retired his jersey. For the first time, a number belonged to one Keydet for good."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "western-carolina-university-men": {
+      "school": "western-carolina-university",
+      "title": "The assistant who took the Catamounts dancing",
+      "deck": "Phil Hopkins knew the Western Carolina bench before it was his to lead.",
+      "refs": [
+        "coast8-27"
+      ],
+      "body": [
+        "Before Phil Hopkins had the last word in a Western Carolina timeout, he was the assistant alongside head coach Benny Dees. He knew what the view looked like from the next chair over.",
+        "As head coach, Hopkins took the Catamounts somewhere the men’s program had never been. In 1996 Western Carolina won its first Southern Conference tournament and earned a place in the NCAA field. Imagine the conversations between old colleagues that spring."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "western-carolina-university-women": {
+      "school": "western-carolina-university",
+      "title": "Both halves of the club",
+      "deck": "Jennifer Gardner gave Western Carolina a scorer who could finish a defensive stand, too.",
+      "refs": [
+        "coast8-128"
+      ],
+      "body": [
+        "Western Carolina keeps a club for players who reach a thousand points and 500 rebounds. Jennifer Gardner cleared the scoring requirement by 362 points. She came even closer to doubling the rebounding requirement with 890.",
+        "Try following just one player from the moment a shot leaves an opponent’s hand until the Catamounts take a shot of their own. Gardner’s two totals make a good case for keeping your eyes on her the whole trip."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "wofford-college-men": {
+      "school": "wofford-college",
+      "title": "Seven threes and a first for Wofford",
+      "deck": "Fletcher Magee’s shooting put a national record and a team milestone in the same game.",
+      "refs": [
+        "coast8-130"
+      ],
+      "body": [
+        "There were two reasons to keep count when Fletcher Magee started making threes against Seton Hall in the 2019 NCAA tournament. He was chasing the Division I men’s career record, and Wofford was chasing its first tournament win.",
+        "Magee made seven from outside and moved to the top of the list. The Terriers got their win. Imagine how many times in a Spartanburg driveway somebody has tried to make those last seven again."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "wofford-college-women": {
+      "school": "wofford-college",
+      "title": "Forty on opening night",
+      "deck": "Chloe Wanink started Southern Conference play with a Wofford record.",
+      "refs": [
+        "coast8-31"
+      ],
+      "body": [
+        "Wofford scored 16 points in the first quarter against Western Carolina, then 30 in the second and 30 more in the third. By the end of the night, one Terrier had topped every one of those quarter totals herself.",
+        "Chloe Wanink scored 40 on Jan. 10, 2019, setting a school single-game mark. The Terriers opened league play with a 91–65 win in Spartanburg."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "campbell-university-men": {
+      "school": "campbell-university",
+      "title": "The last hundred games",
+      "deck": "Chris Clemons gave Campbell fans unusually good odds of seeing a big night.",
+      "refs": [
+        "coast8-133"
+      ],
+      "body": [
+        "Imagine getting to choose a ticket to any of Chris Clemons’ last 100 games at Campbell. The catch is you have to draw it from a hat.",
+        "You’d have 82 chances to see him score at least 20 points. By the time Clemons finished, he had 3,225, third on the Division I men’s career list at the time. No wonder somebody who went to see him once might want another dip into that hat."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "campbell-university-women": {
+      "school": "campbell-university",
+      "title": "Two sports and one campus honor",
+      "deck": "Campbell’s Ronda Mueller excelled on the diamond and the hardwood.",
+      "refs": [
+        "coast8-34"
+      ],
+      "body": [
+        "Ronda Mueller scored 1,276 points for Campbell. When basketball season ended, you could follow the athlete from Sneads Ferry, North Carolina, outside to the softball field.",
+        "Mueller earned all-state recognition in both sports. In each of her last three years Campbell picked her as its outstanding female athlete. Think of the two sets of teammates who could stand and applaud when they called her name."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "college-of-charleston-south-carolina-men": {
+      "school": "college-of-charleston-south-carolina",
+      "title": "The Memphis line in the record book",
+      "deck": "Charleston gave a No. 5 seed a short stay in Tennessee in 1997.",
+      "refs": [
+        "coast8-136"
+      ],
+      "body": [
+        "Scan the Cougars’ tournament history for March 13, 1997. You’ll find a trip to Memphis, a first-round meeting with fifth-seeded Maryland and a 75–66 win for Charleston.",
+        "For the people who followed the Cougars to Tennessee, there was a practical reward for those nine points. They could spend the next day in Memphis looking forward to another game. Ask an old fan what they did with that day in between."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "college-of-charleston-south-carolina-women": {
+      "school": "college-of-charleston-south-carolina",
+      "title": "Teresa Tincher’s two seasons a year",
+      "deck": "A Charleston athlete carried a winning habit from volleyball into basketball.",
+      "refs": [
+        "coast8-37"
+      ],
+      "body": [
+        "From 1983 to 1987, Teresa Tincher helped Charleston reach three national volleyball tournaments in the NAIA. A teammate who only knew her from the fall could have missed 1,016 points.",
+        "That’s how many Tincher scored for the basketball team. The Cougars went 94–27 during her four years. Imagine the first winter practice, when a player who’d spent the fall trying to hit the floor with the ball went back to aiming ten feet above it."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "drexel-university-men": {
+      "school": "drexel-university",
+      "title": "The third ticket was different",
+      "deck": "Drexel’s 1995–96 team got past the opening round against Memphis.",
+      "refs": [
+        "coast8-39"
+      ],
+      "body": [
+        "Three years running, Drexel won its conference championship. Three years running, the Dragons went to the NCAA tournament. A fan saving programs from those trips would have a special reason to keep the third.",
+        "In 1996 Drexel beat Memphis for the first NCAA tournament win in the men’s program. The Dragons won 27 games that season, a school record. Ask someone from that team which of the 27 they get asked about most often."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "drexel-university-women": {
+      "school": "drexel-university",
+      "title": "Taylor Wootton’s last game",
+      "deck": "A Drexel senior got to finish her college career at home with a championship.",
+      "refs": [
+        "coast8-140"
+      ],
+      "body": [
+        "By the time Utah came to Philadelphia for the 2013 WNIT final, Taylor Wootton had played more games in a Drexel uniform than anyone before her. The senior forward had room on the calendar for exactly one more.",
+        "In the Daskalakis Athletic Center, Wootton scored a game-high 16 points and pulled down six rebounds. Drexel won 46–43. Imagine getting to play that last one in your own gym and walking off with the trophy."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "elon-university-men": {
+      "school": "elon-university",
+      "title": "Four times on the conference list",
+      "deck": "Jesse Branson made a habit of representing Elon.",
+      "refs": [
+        "coast8-42"
+      ],
+      "body": [
+        "When the Carolinas Conference picked its basketball standouts, Jesse Branson’s name appeared four times. Imagine being the coach who drew the assignment of figuring out how to guard him again the following winter.",
+        "Branson scored 2,241 points for Elon. In 1975 the school put him in its Sports Hall of Fame, giving a new generation of players a name to look up when they wanted to know whose scoring total they were chasing."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "elon-university-women": {
+      "school": "elon-university",
+      "title": "A ticket earned in somebody else’s gym",
+      "deck": "Elon won its first NCAA invitation on James Madison’s court.",
+      "refs": [
+        "coast8-43"
+      ],
+      "body": [
+        "Start with the fourth quarter in Harrisonburg. James Madison scored 22, its best stretch of the game. Elon scored 26.",
+        "Go back through the other three quarters and you’ll find the Phoenix just ahead in every one of those, too. By the time the teams finished at the JMU Convocation Center on March 11, 2017, Elon had a 78–60 win and its first trip to the women’s NCAA tournament."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "hampton-university-men": {
+      "school": "hampton-university",
+      "title": "Six seconds in Boise",
+      "deck": "Tarvis Williams gave Hampton a one-point lead. The Pirates still had a stop to make.",
+      "refs": [
+        "coast8-245",
+        "coast8-45",
+        "coast8-345"
+      ],
+      "body": [
+        "With 6.9 seconds left against Iowa State, Tarvis Williams put Hampton ahead 58–57. The Pirates were a No. 15 seed. The Cyclones were a No. 2, and they had the ball.",
+        "Jamaal Tinsley got all the way to a layup. With 1.2 seconds left it missed. The band, cheerleaders and Hampton fans poured into the celebration in Boise.",
+        "When somebody shows you the winning shot from 2001, ask them to leave the replay running."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "hampton-university-women": {
+      "school": "hampton-university",
+      "title": "Five places for Jacqueline Dolberry",
+      "deck": "A Hampton scorer gave her coach an unusual choice when filling out a lineup.",
+      "refs": [
+        "coast8-46"
+      ],
+      "body": [
+        "Give a coach a player who stands 6 feet 1 and ask where she should play. At Hampton, the answer for Jacqueline Dolberry could be any of the five positions.",
+        "From 1985 to 1989 Dolberry scored 2,727 points. When Hampton welcomed her into its Hall of Fame, the school remembered both that total and her versatility. Imagine preparing for a scorer like that without knowing where on the floor you’d meet her first."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "hofstra-university-men": {
+      "school": "hofstra-university",
+      "title": "Speedy at both ends",
+      "deck": "Craig Claxton had a knack for starting a possession and finding the teammate who could finish it.",
+      "refs": [
+        "coast8-48"
+      ],
+      "body": [
+        "Give Craig Claxton the ball and Hofstra had a point guard who would finish with 2,015 points and 660 assists. Give it to the other team and there was still a good chance Speedy would end up with it. He collected 288 steals.",
+        "The Pride went to the NIT in 1999 and the NCAA tournament in 2000. In June of his senior year the Philadelphia 76ers picked Claxton in the first round."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "hofstra-university-women": {
+      "school": "hofstra-university",
+      "title": "A second thousand for Shante Evans",
+      "deck": "Hofstra’s leading scorer made room for a different kind of milestone.",
+      "refs": [
+        "coast8-49"
+      ],
+      "body": [
+        "Shante Evans reached a thousand points, then went back and scored another thousand. She finished with 2,116. To find another thousand in her Hofstra career, move over to the rebounds column.",
+        "Evans gathered 1,348 of those. Hofstra’s Hall of Fame lists Kate Gordon as the other woman to reach four figures on the glass. There’s a good pair of names to remember the next time the ball takes a funny bounce off the rim."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "monmouth-university-men": {
+      "school": "monmouth-university",
+      "title": "The length of one last shot",
+      "deck": "Monmouth’s first win over a ranked opponent came down to a pair of free throws and a long look.",
+      "refs": [
+        "coast8-51"
+      ],
+      "body": [
+        "Justin Robinson had 3.6 seconds left on the clock when he made two free throws against Notre Dame. That was still enough time for Demetrius Jackson to launch one from half court.",
+        "The shot hit the backboard and came away. In Lake Buena Vista, Florida, Monmouth had beaten No. 17 Notre Dame 70–68. It was the Hawks’ first win over a Top 25 team, a pretty memorable way to spend Thanksgiving in 2015."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "monmouth-university-women": {
+      "school": "monmouth-university",
+      "title": "Four days with a seven beside their name",
+      "deck": "Monmouth’s route to the 2023 CAA championship went right through the top of the bracket.",
+      "refs": [
+        "coast8-52"
+      ],
+      "body": [
+        "The next time you fill out a tournament bracket, try drawing a path for the seventh seed that runs through the first, second and third seeds. Now give that team four days to play four games.",
+        "In March 2023 the Monmouth women took that path and won the CAA tournament. No seventh seed had ever won it before. Think of the fans who packed enough Hawks shirts for the entire trip and got to wear every one."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "northeastern-university-men": {
+      "school": "northeastern-university",
+      "title": "A sophomore year to remember",
+      "deck": "Reggie Lewis gave Northeastern fans a reason to keep an eye on the national scoring lists.",
+      "refs": [
+        "coast8-54"
+      ],
+      "body": [
+        "Line up every sophomore playing college basketball across the country and ask which one had the highest scoring average in Reggie Lewis’ second year. Northeastern’s Hall of Fame puts the answer in Boston.",
+        "Lewis averaged 24.1 points that season. He finished his Huskies career averaging 23.3. Imagine being a freshman in the stands that winter and realizing how much more time you’d have to watch him."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "northeastern-university-women": {
+      "school": "northeastern-university",
+      "title": "The first thousand at Northeastern",
+      "deck": "Kym Cameron could score from either side of a defender’s toughest decision.",
+      "refs": [
+        "coast8-55"
+      ],
+      "body": [
+        "Step out to meet Kym Cameron on the perimeter and you risked giving her room inside. Stay close to the basket and the Northeastern scorer could hurt you from outside.",
+        "In the early 1980s Cameron became the first woman in the program to score a thousand points. The Hall of Fame remembers her rebounding, too. Even when a defender guessed right the first time, there was still the matter of keeping her away from the miss."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "stony-brook-university-men": {
+      "school": "stony-brook-university",
+      "title": "Forty-three against Vermont",
+      "deck": "Jameel Warney’s record night came with a championship attached.",
+      "refs": [
+        "coast8-57"
+      ],
+      "body": [
+        "A player can have the best game of his life on a quiet night in November. Jameel Warney saved 43 points for the day Vermont came to play for the 2016 America East championship.",
+        "Stony Brook won, and Warney had set the program’s Division I single-game scoring record. Later he became the first Stony Brook graduate to play in the NBA. Long Island fans already had a pretty good answer when someone asked when they’d first seen him play."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "stony-brook-university-women": {
+      "school": "stony-brook-university",
+      "title": "The four points that sent Stony Brook dancing",
+      "deck": "The Seawolves went through the top seed for a first NCAA invitation.",
+      "refs": [
+        "coast8-158"
+      ],
+      "body": [
+        "In March 2021, Maine and Stony Brook brought the top two seeds in America East to the women’s championship game. The distance between them at the end was just four points.",
+        "Second-seeded Stony Brook won 64–60. For the first time the Seawolves would see their name in the NCAA women’s tournament field. Imagine watching the selection show with a roomful of teammates knowing everyone was about to share the same first."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "towson-university-men": {
+      "school": "towson-university",
+      "title": "Bucky’s mark lasted 23 years",
+      "deck": "Towson’s first thousand-point scorer played three sports for the Tigers.",
+      "refs": [
+        "coast8-60"
+      ],
+      "body": [
+        "A Towson fan could see George Kimmett Jr. play soccer, baseball and basketball. In the gym the player known as Bucky became the first Tiger to score a thousand career points.",
+        "He eventually reached 1,418 in 97 games. The record stood for 23 years. That’s long enough for a student who watched Kimmett play to send a child off to college with the very same name still at the top of the list."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "towson-university-women": {
+      "school": "towson-university",
+      "title": "From Towson to Thessaloniki",
+      "deck": "Nukiya Mayo took a championship memory with her to Greece.",
+      "refs": [
+        "coast8-61"
+      ],
+      "body": [
+        "When Nukiya Mayo signed to play for PAOK in Thessaloniki, her new fans in Greece could have started their introductions with a look at the 2019 CAA tournament.",
+        "Mayo led Towson to its first title in the event and earned the tournament’s Most Outstanding Player award. She scored 1,372 points as a Tiger. Imagine trying to choose one game to show a new teammate what playing for Towson had meant to you."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-north-carolina-wilmington-men": {
+      "school": "university-of-north-carolina-wilmington",
+      "title": "Four trips in eight seasons",
+      "deck": "Jerry Wainwright took Wilmington fans through two different March brackets.",
+      "refs": [
+        "coast8-63"
+      ],
+      "body": [
+        "A fan keeping a scrapbook of Jerry Wainwright’s eight seasons at UNCW could give four different springs a postseason chapter. Start with the NIT in 1998. Turn to the NCAA tournament in 2000, back to the NIT in 2001 and on to the NCAA field again in 2002.",
+        "Wainwright had arrived on the coast from an assistant’s job at Wake Forest. By the time he left, the Seahawks had won 136 games together."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-north-carolina-wilmington-women": {
+      "school": "university-of-north-carolina-wilmington",
+      "title": "A thousand at each end",
+      "deck": "Gwen Austin helped write the early record book for UNCW women.",
+      "refs": [
+        "coast8-164"
+      ],
+      "body": [
+        "Pick a thousand of Gwen Austin’s points and set them aside. There are still 1,056 left. Try the same thing with her rebounds and you have 290 to spare.",
+        "Austin put together those totals in four years in the early days of Wilmington women’s basketball. A player coming along years later could open the school record book looking for a scorer or a rebounder to study and find the same Seahawk waiting for her."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "william-mary-men": {
+      "school": "william-mary",
+      "title": "The date beside No. 3",
+      "deck": "A photograph in William & Mary’s record book gives Marcus Thornton’s milestone a face.",
+      "refs": [
+        "coast8-66"
+      ],
+      "body": [
+        "Find the photograph of No. 3 dribbling in a white Tribe uniform at the top of the scoring records. The caption gives you an opponent and a date, Towson on Feb. 25, 2015.",
+        "That was the night Marcus Thornton broke William & Mary’s career scoring record. According to the Tribe, no Division I school at the time had been waiting longer for a new name at the top. Imagine the generations of alumni who could finally update the answer."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "william-mary-women": {
+      "school": "william-mary",
+      "title": "Two banners for one March",
+      "deck": "William & Mary’s first NCAA appearance came with a win to hang beside it.",
+      "refs": [
+        "coast8-67",
+        "coast8-167"
+      ],
+      "body": [
+        "When William & Mary invited fans back to celebrate the women’s 2025 season, the invitation mentioned two banners. One spring had given the Tribe plenty to put on the wall.",
+        "First came the CAA championship. Then came the program’s first NCAA appearance and a First Four win against High Point. Think of the people who’d spent years waiting to see William & Mary in a bracket and suddenly had to find out when the next game was."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "charleston-southern-university-men": {
+      "school": "charleston-southern-university",
+      "title": "From the Buc Dome to northern Italy",
+      "deck": "Charleston Southern kept following Kelvin Martin long after graduation.",
+      "refs": [
+        "coast8-69"
+      ],
+      "body": [
+        "There’s a good reason for a Charleston Southern fan to know where to find Trento on a map of Italy. Kelvin Martin, class of 2012, took his basketball career there.",
+        "In 2019 the Buccaneers welcomed Martin into their Hall of Fame. Two years later the school was still sending word home about how many rebounds he’d grabbed and how many minutes he’d played for Dolomiti Energia Trentino. You can be a long way from campus and still have somebody keeping your box score."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "charleston-southern-university-women": {
+      "school": "charleston-southern-university",
+      "title": "January’s thousandth point",
+      "deck": "Catherine Alben gave Charleston Southern a milestone to mark in the middle of conference play.",
+      "refs": [
+        "coast8-70"
+      ],
+      "body": [
+        "On Jan. 29, 2025, Catherine Alben scored her thousandth career point. By the time Charleston Southern announced her place on the Big South’s first team in March, she’d already added another 159.",
+        "Alben finished the regular season with 465 points. Imagine keeping the sign you made for that January game and trying to keep the number up to date through February. You’d need a good supply of paint."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "gardner-webb-university-men": {
+      "school": "gardner-webb-university",
+      "title": "A first ticket out of Radford",
+      "deck": "Gardner-Webb’s journey to the Division I tournament began years before the 2019 final.",
+      "refs": [
+        "coast8-172"
+      ],
+      "body": [
+        "A child born the year Gardner-Webb moved to Division I could have been a college freshman by the time the men earned their first NCAA invitation at that level.",
+        "The move came in 2000. On March 10, 2019, Gardner-Webb went to Radford and won the Big South championship game 76–65. For the students who made the trip, there was a first to look forward to back in Boiling Springs. Their school was going to be in the bracket."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "gardner-webb-university-women": {
+      "school": "gardner-webb-university",
+      "title": "The ten minutes after halftime",
+      "deck": "Gardner-Webb turned a three-point edge into a share of a title in Buies Creek.",
+      "refs": [
+        "coast8-173"
+      ],
+      "body": [
+        "Campbell and Gardner-Webb had played two quarters in Buies Creek. Each time Gardner-Webb scored 15. At halftime the visitors led by just three.",
+        "Then the Runnin’ Bulldogs came back out and won the third quarter 21–9. That stretch gave them room to withstand Campbell’s last push. The 63–50 win secured a share of the Big South regular-season championship and the first seed in the tournament.",
+        "There’s a good ten minutes of film to watch if you want to see where a season turned."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "high-point-university-men": {
+      "school": "high-point-university",
+      "title": "Forty-nine before the break",
+      "deck": "High Point’s second straight regular-season crown came with a fast start at home.",
+      "refs": [
+        "coast8-75"
+      ],
+      "body": [
+        "A late arrival at the Qubein Center on Feb. 27, 2025, might have looked up at 49–30 and wondered how much of the game they’d missed. There was still an entire half to play.",
+        "High Point beat USC Upstate 88–66 to finish 14–2 in the Big South. The Panthers were regular-season champions for a second straight year. The home crowd had a whole second half to make plans for the celebration."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "high-point-university-women": {
+      "school": "high-point-university",
+      "title": "A first spring on the national bracket",
+      "deck": "Chelsea Banbury gave High Point fans a new reason to watch in March.",
+      "refs": [
+        "coast8-76"
+      ],
+      "body": [
+        "Somewhere among the keepsakes of a High Point women’s basketball fan there’s a 2021 NCAA bracket with the Panthers’ name on it for the first time.",
+        "When the school announced a new contract for coach Chelsea Banbury in 2025, it counted three regular-season titles and a Big South tournament championship among her accomplishments. For the players who got to make that first NCAA trip, a simple sheet of paper from 2021 might mean as much as any of the trophies."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "longwood-university-men": {
+      "school": "longwood-university",
+      "title": "The season that kept going",
+      "deck": "Longwood’s first men’s NCAA invitation came at the end of a 15–1 conference run.",
+      "refs": [
+        "coast8-178"
+      ],
+      "body": [
+        "In 16 Big South regular-season games, Longwood left the floor with 15 wins. Winthrop had won 14. For anyone wondering how much separated the two teams, the championship game gave them one more afternoon to find out.",
+        "Longwood won 79–58 and earned the program’s first trip to the Division I men’s NCAA tournament. Picture the pleasure of looking at the school calendar back in Farmville and getting to add another date in March."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "longwood-university-women": {
+      "school": "longwood-university",
+      "title": "Five points in the first, 27 in the fourth",
+      "deck": "Longwood’s first NCAA win meant weathering a remarkable finish from Mount St. Mary’s.",
+      "refs": [
+        "coast8-79"
+      ],
+      "body": [
+        "If you want to understand Longwood’s first NCAA tournament win, watch the scoring line for the team trying to take it away. Mount St. Mary’s scored five in the first quarter, 13 in the second, 25 in the third and 27 in the fourth.",
+        "The Lancers held on 74–70. In their first game on that stage, they’d had to solve a different problem in every quarter. By the last whistle both teams had given a national audience a reason to remember them."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "presbyterian-college-men": {
+      "school": "presbyterian-college",
+      "title": "Three winters for Jordan Downing",
+      "deck": "A February game against Coastal Carolina put a Presbyterian guard in rare company.",
+      "refs": [
+        "coast8-281"
+      ],
+      "body": [
+        "With 18 points against Coastal Carolina on Feb. 26, Jordan Downing became just the second Presbyterian player in the Division I era to pass 1,500 career points.",
+        "Downing finished at 1,532 in three seasons with the Blue Hose. Split that total evenly and you’d have more than 500 points for each winter in Clinton. Imagine walking into the gym for the first game of a new season knowing how much scoring you’d get to watch before spring."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "presbyterian-college-women": {
+      "school": "presbyterian-college",
+      "title": "Seven points in Columbia",
+      "deck": "Presbyterian’s first Big South tournament title led to another celebration close to home.",
+      "refs": [
+        "coast8-282"
+      ],
+      "body": [
+        "The Blue Hose started the 2024 Big South tournament as the fifth seed. Four days and three victories later, Presbyterian’s women had won the event for the first time.",
+        "The next stop was Columbia, South Carolina. Against Sacred Heart in the NCAA First Four, the Blue Hose won 49–42. When the school brought the team back for championship rings, the players had a March story that went a whole game beyond the title engraved on them."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "radford-university-men": {
+      "school": "radford-university",
+      "title": "One player’s first, another’s 27th",
+      "deck": "Two Radford teammates reached the same milestone by very different routes in Dayton.",
+      "refs": [
+        "coast8-184"
+      ],
+      "body": [
+        "Junior forward Ed Polite Jr. knew what a double-double felt like. Against LIU Brooklyn in Dayton on March 13, 2018, he collected the 27th of his college career. For redshirt freshman guard Carlik Jones, it was the first.",
+        "The two Highlanders had something else in common when they walked off the floor. Radford had won 71–61, the first NCAA tournament win in the program’s history. On that count, even the veterans were starting at one."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "radford-university-women": {
+      "school": "radford-university",
+      "title": "Twenty-three springs later",
+      "deck": "Radford’s women put together a 17–1 conference season and kept going.",
+      "refs": [
+        "coast8-85"
+      ],
+      "body": [
+        "The Highlanders dropped just one of 18 Big South games in the 2018–19 regular season. That earned Radford the top seed. They still had a tournament to win.",
+        "Mike McGuire’s team did that, too, earning the program’s first NCAA invitation in 23 years. A Radford fan who had watched the previous trip as a student could finally tell a child of their own what to look for on selection day."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-north-carolina-asheville-men": {
+      "school": "university-of-north-carolina-asheville",
+      "title": "A history major in the starting five",
+      "deck": "Joe Barber helped take Asheville into its first NCAA tournament.",
+      "refs": [
+        "coast8-87"
+      ],
+      "body": [
+        "Ask a history major which year matters most and you might get a long answer. For Joe Barber, one good place to begin is the winter of 2002–03.",
+        "Barber started for the UNC Asheville team that won the Big South tournament and gave the Bulldogs their first trip to the men’s NCAA field. He graduated with a degree in history. Imagine getting to point to a page in your own school’s history book and name the four people standing beside you."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-north-carolina-asheville-women": {
+      "school": "university-of-north-carolina-asheville",
+      "title": "A second overtime in Asheville",
+      "deck": "The Bulldogs had to play ten extra minutes for their first women’s NCAA berth.",
+      "refs": [
+        "coast8-288",
+        "coast8-88"
+      ],
+      "body": [
+        "On Jan. 4, 2016, UNC Asheville went to Liberty and lost 71–53. In March the Bulldogs saw Liberty again, this time in Asheville with the Big South title at stake.",
+        "Forty minutes couldn’t separate them. Neither could the next five. After a second overtime Asheville won 64–62, earning its first trip to the women’s NCAA tournament. Think of the distance between those two results in just over two months."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-south-carolina-upstate-men": {
+      "school": "university-of-south-carolina-upstate",
+      "title": "The long reach of Torrey Craig",
+      "deck": "USC Upstate’s career rebound leader could make a defender chase him all the way to the arc.",
+      "refs": [
+        "coast8-190"
+      ],
+      "body": [
+        "Stand under the basket waiting for Torrey Craig and you might miss one of the 297 threes he made for USC Upstate. Follow him outside and you’d better have someone ready to find him when the ball came off the rim.",
+        "Craig finished in 2014 with 944 rebounds and 2,128 points. When he played for Denver in 2017–18 he became the second Spartan to reach the NBA. Upstate fans had already seen how much ground he could cover."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-south-carolina-upstate-women": {
+      "school": "university-of-south-carolina-upstate",
+      "title": "All 111 games",
+      "deck": "Jametria Hannah gave Spartanburg fans a good reason to keep coming back.",
+      "refs": [
+        "coast8-91"
+      ],
+      "body": [
+        "If you bought a ticket to see Jametria Hannah during her four college seasons, you picked the right night. She played in every game, 111 in all, and led the team in scoring each year.",
+        "Look closely at the school’s Hall of Fame entry and you’ll find an older team name. Hannah played for the Rifles. Her place in the record book carries that part of the school’s history forward for today’s Spartans."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "winthrop-university-men": {
+      "school": "winthrop-university",
+      "title": "The ten-year reunion of a first",
+      "deck": "Winthrop brought back the team that beat Notre Dame for a whole conference.",
+      "refs": [
+        "coast8-93"
+      ],
+      "body": [
+        "When Winthrop planned a tenth anniversary celebration for its 2006–07 team, the Eagles had a result to share with every school in the Big South.",
+        "The 74–64 win over Notre Dame in the NCAA tournament was the first time a men’s team from the conference had won in the round of 64. Imagine the pleasure of being a fan of a rival school that afternoon and getting to claim a little piece of the celebration."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "winthrop-university-women": {
+      "school": "winthrop-university",
+      "title": "A double-double before the break",
+      "deck": "Dequesha McClanahan got halfway through a title game with a full night’s work already on the board.",
+      "refs": [
+        "coast8-94"
+      ],
+      "body": [
+        "At halftime against High Point, Dequesha McClanahan already had 15 points and ten rebounds. Winthrop led by just three. There was still quite a bit for the senior guard to do.",
+        "McClanahan finished with 24 points, 13 rebounds, six assists and four steals. The Eagles won 87–74 in Conway in March 2014, bringing their first Big South women’s tournament title home to Rock Hill. The three-time conference player of the year added tournament MVP to the collection."
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "east-tennessee-state-university",
+      "title": "The first of nineteen",
+      "deck": "A charity game put a circle around October on the Johnson City calendar.",
+      "refs": [
+        "coast8-102"
+      ],
+      "body": [
+        "ETSU scheduled 19 preseason and regular-season men’s games at Freedom Hall for 2026–27. The first date on the home calendar was an Oct. 25 charity exhibition.",
+        "If you’re picking a date with a longtime Bucs fan, ask which game they’d choose to introduce a child to the building. There’s a good case for going early enough to learn the players’ names together."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Freedom Hall",
+      "id": "east-tennessee-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with ETSU Athletics before traveling."
+    },
+    {
+      "school": "furman-university",
+      "title": "The first game back",
+      "deck": "The Paladins returned to a renovated Timmons Arena for 2025–26.",
+      "refs": [
+        "coast8-5"
+      ],
+      "body": [
+        "For two people walking into Timmons together, the best tour guide might be the one who remembers the building before the 2025 renovation.",
+        "Give the returning fan first pick of the route to your seats. Then let the newcomer pick a landmark for meeting up at halftime. Compare the two things you each noticed before you had a chance to influence the other."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Timmons Arena",
+      "id": "furman-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Furman Athletics before traveling."
+    },
+    {
+      "school": "mercer-university",
+      "title": "Two names on the same ticket stub collection",
+      "deck": "Older Mercer schedules can send you looking for the University Center.",
+      "refs": [
+        "coast8-8"
+      ],
+      "body": [
+        "The University Center opened in 2005. In spring 2012 the 3,200-seat arena inside took the name Hawkins Arena. If a Mercer graduate uses the older name, you’re both headed the right way.",
+        "Basketball and volleyball share the space. Look for the spots where the volleyball net would meet the sidelines and see how much of the basketball floor the teams have left over."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hawkins Arena",
+      "id": "mercer-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Mercer Athletics before traveling."
+    },
+    {
+      "school": "samford-university",
+      "title": "From introductions to graduation",
+      "deck": "The Pete Hanna Center makes room for a few more families come commencement.",
+      "refs": [
+        "coast8-11"
+      ],
+      "body": [
+        "Completed in fall 2007, Samford’s arena can expand to seat as many as 6,000 for commencement and other large events.",
+        "At the starting introductions, listen for the way a family cheers when one familiar name comes over the speakers. Now picture a whole building full of people waiting for their own graduate to make the walk across the floor."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Pete Hanna Center",
+      "id": "samford-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Samford Athletics before traveling."
+    },
+    {
+      "school": "tennessee-technological-university",
+      "title": "The man who helped plan the room",
+      "deck": "Hooper Eblen knew Tennessee Tech athletics from three different jobs.",
+      "refs": [
+        "coast8-114"
+      ],
+      "body": [
+        "Hooper Eblen was an athlete, a head coach and an administrator at Tech. Over 33 years at the university, he helped plan both the football stadium and the basketball arena that opened in 1977.",
+        "From your seat, pick a detail each of those three people would care about. Would a player, a coach and the person in charge of the building agree on where the bench should go?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hooper Eblen Center",
+      "id": "tennessee-technological-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Tennessee Tech Athletics before traveling."
+    },
+    {
+      "school": "the-citadel",
+      "title": "Fifty years between opening and overhaul",
+      "deck": "McAlister Field House carries two dates in its history.",
+      "refs": [
+        "coast8-117"
+      ],
+      "body": [
+        "The Citadel built McAlister Field House in 1939 and gave it a complete renovation in 1989. A cadet who came to the first games could have brought grandchildren back to see the changes.",
+        "With room for 6,000, the field house offers plenty of angles on the action. Ask a graduate which corner they’d choose to hear the crowd at full voice."
+      ],
+      "sports": [
+        "men"
+      ],
+      "venue": "McAlister Field House",
+      "id": "the-citadel-basketball-visit",
+      "visit": "Check the venue and current ticket information with The Citadel Athletics before traveling."
+    },
+    {
+      "school": "the-university-of-north-carolina-at-greensboro",
+      "title": "The name over the gym changed",
+      "deck": "Greensboro fans who remember Fleming Gymnasium can point you toward Bodford Arena.",
+      "refs": [
+        "coast8-20"
+      ],
+      "body": [
+        "For a campus basketball date at Bodford Arena, it helps to know one other name. This is the gym longtime Spartans remember as Fleming Gymnasium. Volleyball shares it with basketball.",
+        "Check the venue for your particular game before traveling. If you find someone who calls it Fleming, ask what match or game first brought them through the doors."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Bodford Arena",
+      "id": "the-university-of-north-carolina-at-greensboro-basketball-visit",
+      "visit": "Check the venue and current ticket information with UNCG Athletics before traveling."
+    },
+    {
+      "school": "university-of-tennessee-at-chattanooga",
+      "title": "What’s behind the seats at McKenzie?",
+      "deck": "The Mocs’ arena has a working life between home games.",
+      "refs": [
+        "coast8-23"
+      ],
+      "body": [
+        "Dedicated in December 1982 as UTC Arena, the building also houses sports medicine facilities and coaches’ offices. In 2024 the Wolford Family Athletic Center joined the complex.",
+        "When a player heads down the tunnel, imagine the paths through the building that never show up on the broadcast. A lot of the work that makes a home game possible happens on the other side of those walls."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "McKenzie Arena",
+      "id": "university-of-tennessee-at-chattanooga-basketball-visit",
+      "visit": "Check the venue and current ticket information with Chattanooga Athletics before traveling."
+    },
+    {
+      "school": "virginia-military-institute",
+      "title": "The first win took overtime",
+      "deck": "Cameron Hall’s opening season gave Lexington fans a little extra basketball.",
+      "refs": [
+        "coast8-126"
+      ],
+      "body": [
+        "On Dec. 5, 1981, a crowd of 4,460 came to see VMI open Cameron Hall against Virginia. The first home win in the new building would have to wait until the next calendar year.",
+        "On Jan. 30 the Keydets beat Appalachian State 67–62 in overtime. Anyone who left after 40 minutes missed the moment the place finally had a winning score to remember."
+      ],
+      "sports": [
+        "men"
+      ],
+      "venue": "Cameron Hall",
+      "id": "virginia-military-institute-basketball-visit",
+      "visit": "Check the venue and current ticket information with VMI Athletics before traveling."
+    },
+    {
+      "school": "western-carolina-university",
+      "title": "The other court in Cullowhee",
+      "deck": "The Ramsey Center has room for a second full game out of sight of the crowd.",
+      "refs": [
+        "coast8-29"
+      ],
+      "body": [
+        "The main arena at the Ramsey Center can hold upwards of 9,000 for events. Tucked into the same building are handball and racquetball courts and an entire auxiliary basketball gym.",
+        "Think about a quiet practice on that other full court. How different would the very same jump shot feel with a few thousand neighbors watching from the stands?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Ramsey Center",
+      "id": "western-carolina-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Western Carolina Athletics before traveling."
+    },
+    {
+      "school": "wofford-college",
+      "title": "Two crowds under one roof",
+      "deck": "Wofford built a separate home for basketball and volleyball.",
+      "refs": [
+        "coast8-132"
+      ],
+      "body": [
+        "Inside Jerry Richardson Indoor Stadium, the basketball arena seats 3,400 and the volleyball venue seats 500. The two sports each get a room of their own in the same building.",
+        "If you get to both, look for the seat you’d choose for a close finish in each room. How many rows back can you sit and still hear teammates calling for the ball?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Jerry Richardson Indoor Stadium",
+      "id": "wofford-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Wofford Athletics before traveling."
+    },
+    {
+      "school": "campbell-university",
+      "title": "Four ways to see the score",
+      "deck": "A conference tournament changed where Campbell fans look during a timeout.",
+      "refs": [
+        "coast8-35"
+      ],
+      "body": [
+        "Getting ready to host the 2016 Big South championship, Campbell put a four-sided video board above center court at Gore Arena. Eight new LED tables went in along the floor, four on either sideline.",
+        "Try the view from a corner. How many versions of the same play can you catch without turning your head?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Gore Arena",
+      "id": "campbell-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Campbell Athletics before traveling."
+    },
+    {
+      "school": "college-of-charleston-south-carolina",
+      "title": "Charleston by the brick",
+      "deck": "A little detail in the building guide makes a good counting game on the way inside.",
+      "refs": [
+        "coast8-238"
+      ],
+      "body": [
+        "Before you go through the doors at TD Arena, choose a small patch of brickwork and count one row. How many more rows would you need to get past 200,000 bricks? Charleston says the project used more than that.",
+        "Once inside, the people sharing the building include the men’s and women’s basketball teams and the volleyball team."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "TD Arena",
+      "id": "college-of-charleston-south-carolina-basketball-visit",
+      "visit": "Check the venue and current ticket information with Charleston Athletics before traveling."
+    },
+    {
+      "school": "drexel-university",
+      "title": "What’s downstairs at the DAC?",
+      "deck": "Two very different kinds of whistle sound inside Drexel’s athletic center.",
+      "refs": [
+        "coast8-41"
+      ],
+      "body": [
+        "The initials DAC will get you to basketball at Drexel. Down on the lower level of the same building there’s a six-lane swimming pool and a separate diving well with three boards.",
+        "A swimmer and a basketball player could spend the afternoon training under one roof and come home with very different ideas about how many lengths make a good workout."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Daskalakis Athletic Center",
+      "id": "drexel-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Drexel Athletics before traveling."
+    },
+    {
+      "school": "elon-university",
+      "title": "A second pair of courts",
+      "deck": "There’s more basketball space at Schar Center than you can see from your seat.",
+      "refs": [
+        "coast8-44"
+      ],
+      "body": [
+        "Walk through the entry atrium at Elon’s largest campus building and you’re on your way to the main arena. Elsewhere in Schar Center there’s a practice gym with room for two courts for basketball or volleyball.",
+        "Imagine an entire team working on shooting at one end while another group runs a full practice next door. Which sounds would carry farthest?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Schar Center",
+      "id": "elon-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Elon Athletics before traveling."
+    },
+    {
+      "school": "hampton-university",
+      "title": "The floor that can leave the room",
+      "deck": "Hampton’s basketball home comes apart in an unexpected place.",
+      "refs": [
+        "coast8-47"
+      ],
+      "body": [
+        "The Convocation Center opened in 1993. It houses basketball and volleyball, and Hampton’s list of equipment includes a removable Final Four basketball floor.",
+        "Look down at a corner of the hardwood and imagine being in charge of putting it back together. Where would you start to make sure both halves of the center circle met exactly?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hampton Convocation Center",
+      "id": "hampton-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Hampton Athletics before traveling."
+    },
+    {
+      "school": "hofstra-university",
+      "title": "A back for every seat",
+      "deck": "Hofstra’s arena offers a small comfort you might appreciate late in a close game.",
+      "refs": [
+        "coast8-50"
+      ],
+      "body": [
+        "The arena inside the Mack Sports Complex seats nearly 3,800. Hofstra’s guide makes a point of mentioning that every spectator gets a chair with a back.",
+        "Here’s a little test for the final minute of a one-possession game. Look down your row and see how many people are still leaning back against theirs."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Mack Sports Complex",
+      "id": "hofstra-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Hofstra Athletics before traveling."
+    },
+    {
+      "school": "monmouth-university",
+      "title": "A lap around OceanFirst",
+      "deck": "Monmouth found room for a track and a bookstore in its basketball building.",
+      "refs": [
+        "coast8-53"
+      ],
+      "body": [
+        "The 4,100-seat arena at OceanFirst Bank Center shares a building with a six-lane, 200-meter indoor track. There’s even a bookstore on the ground floor.",
+        "A Monmouth student could pick up a book, run five laps for a kilometer and still make it to the basketball game without needing a second campus address."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "OceanFirst Bank Center",
+      "id": "monmouth-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Monmouth Athletics before traveling."
+    },
+    {
+      "school": "northeastern-university",
+      "title": "A court inside Cabot",
+      "deck": "Two names help visitors find their way to Northeastern basketball.",
+      "refs": [
+        "coast8-256"
+      ],
+      "body": [
+        "When you’re looking at the campus map, start with Cabot Physical Education Center. Inside it, the playing floor bears the names Bernard and Jolane Solomon.",
+        "The Huskies share Solomon Court with volleyball. Look for the markings that belong to each sport and see which lines a player standing in the corner has to keep straight in the middle of a fast break."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Solomon Court at Cabot Center",
+      "id": "northeastern-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Northeastern Athletics before traveling."
+    },
+    {
+      "school": "stony-brook-university",
+      "title": "A replay at each end",
+      "deck": "Stony Brook’s arena gives both baselines a view of the last possession.",
+      "refs": [
+        "coast8-59"
+      ],
+      "body": [
+        "The renovation of Stony Brook Arena put video boards at both ends of the court and expanded the concourse. The building became a gathering place for Long Island beyond basketball, too.",
+        "On a close call under the basket, notice how many heads turn toward the far end. Sometimes the best angle on a play a few feet away is all the way across the gym."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Island Federal Arena",
+      "id": "stony-brook-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Stony Brook Athletics before traveling."
+    },
+    {
+      "school": "towson-university",
+      "title": "A second team behind the scoreboard",
+      "deck": "Towson put a studio and a basketball floor in the same building.",
+      "refs": [
+        "coast8-62"
+      ],
+      "body": [
+        "Look up at the video board over center court. Towson’s arena also houses a multimedia studio, along with practice and strength facilities for the athletes.",
+        "During a timeout, see how quickly the picture changes from a player to a fan to a replay. How many people would you need to put together a whole evening of those little moments?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "SECU Arena",
+      "id": "towson-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Towson Athletics before traveling."
+    },
+    {
+      "school": "university-of-north-carolina-wilmington",
+      "title": "A full house from the start",
+      "deck": "Wilmington invited Wake Forest to help dedicate Trask Coliseum.",
+      "refs": [
+        "coast8-65"
+      ],
+      "body": [
+        "On Nov. 26, 1977, a sellout crowd watched the Seahawks take nationally ranked Wake Forest down to an 83–79 finish at the dedication of Trask Coliseum. The visitors went home with the win.",
+        "Today UNCW lists 5,200 seats for basketball. If you find someone who was there in 1977, ask which level they watched from and whether they still choose the same view."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Trask Coliseum",
+      "id": "university-of-north-carolina-wilmington-basketball-visit",
+      "visit": "Check the venue and current ticket information with UNCW Athletics before traveling."
+    },
+    {
+      "school": "william-mary",
+      "title": "A familiar hall in Williamsburg",
+      "deck": "Two generations of Tribe fans might use two different names for the same building.",
+      "refs": [
+        "coast8-68"
+      ],
+      "body": [
+        "William & Mary Hall opened in 1971. The arena now honors Jim and Jane Kaplan. If a longtime fan offers directions to the Hall, you can follow along to the same building at 751 Ukrop Way.",
+        "Once you’re inside, look up at the scoreboard over center court. Ask the oldest fan in your group how they used to keep track of individual scoring before the big screens."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Kaplan Arena",
+      "id": "william-mary-basketball-visit",
+      "visit": "Check the venue and current ticket information with William & Mary Athletics before traveling."
+    },
+    {
+      "school": "charleston-southern-university",
+      "title": "Where 1,157 made a record",
+      "deck": "Charleston Southern’s basketball home goes by a shorter name among friends.",
+      "refs": [
+        "coast8-271"
+      ],
+      "body": [
+        "The school calls it Buccaneer Fieldhouse. Listen for the Buc Dome when people give directions. On Feb. 28, 2015, a visit from High Point brought a record 1,157 fans into the building.",
+        "In a room that size, a handful of friends can start something the whole crowd hears. See how far you can trace a cheer back to the people who started it."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Buccaneer Fieldhouse",
+      "id": "charleston-southern-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Charleston Southern Athletics before traveling."
+    },
+    {
+      "school": "gardner-webb-university",
+      "title": "Two names for the walk to the game",
+      "deck": "In Boiling Springs, one name gets you to the building and the other to the court.",
+      "refs": [
+        "coast8-174"
+      ],
+      "body": [
+        "Find the Lutz-Yelton Convocation Center on the Gardner-Webb campus map. Paul Porter Arena is inside. Built in 1983, it got a renovation a quarter century later in 2008.",
+        "The athletics department also works out of this building. A student coming to the gym for an afternoon meeting can return a few hours later and find about 3,000 neighbors there for basketball."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Paul Porter Arena",
+      "id": "gardner-webb-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Gardner-Webb Athletics before traveling."
+    },
+    {
+      "school": "high-point-university",
+      "title": "Look up before the tip",
+      "deck": "High Point’s basketball home gives a crowd plenty to watch above the court.",
+      "refs": [
+        "coast8-77"
+      ],
+      "body": [
+        "Both High Point basketball teams moved into the Qubein Center for the 2021–22 season. The building honors university president Nido Qubein and first lady Mariana Qubein.",
+        "The video board is hard to miss. Try following one trip down the floor on the screen and the next with your eyes on the whole court. Which view lets you spot a teammate slipping behind the defense first?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Nido and Mariana Qubein Arena and Conference Center",
+      "id": "high-point-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with High Point Athletics before traveling."
+    },
+    {
+      "school": "longwood-university",
+      "title": "The seats the mayor wanted",
+      "deck": "Farmville had a new place to gather before the first basketball game even began.",
+      "refs": [
+        "coast8-180"
+      ],
+      "body": [
+        "When Longwood opened the doors on Aug. 25, 2023, hundreds came to see the new arena. Farmville Mayor Brian Vincent, a longtime season-ticket holder, was already looking at seats behind the benches for his family.",
+        "The building had a nickname by then, too. Listen for the JPB. Once you’re inside, see whether your group would make the same choice as the mayor."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Joan Perry Brock Center",
+      "id": "longwood-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Longwood Athletics before traveling."
+    },
+    {
+      "school": "presbyterian-college",
+      "title": "What fits in Templeton?",
+      "deck": "Presbyterian’s basketball home makes room for a surprising collection of sports.",
+      "refs": [
+        "coast8-183"
+      ],
+      "body": [
+        "The Templeton Center seats more than 2,000 and hosts basketball, volleyball, wrestling and acrobatics and tumbling. Each team has a different idea about what belongs in the middle of the floor.",
+        "Pick a place in the stands and imagine the crew changing the room from a wrestling meet to a basketball game. Which pieces of equipment would have to go through the widest door?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Templeton Center",
+      "id": "presbyterian-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Presbyterian Athletics before traveling."
+    },
+    {
+      "school": "radford-university",
+      "title": "The view up at Dedmon",
+      "deck": "Radford’s roof is worth a look before the ball goes in the air.",
+      "refs": [
+        "coast8-286"
+      ],
+      "body": [
+        "Start at center court with your eyes and work your way up. Above the Highlanders’ floor a white fabric roof stretches over a network of supports.",
+        "Radford can set up the room for 3,200 basketball or volleyball spectators. Try finding the place in the stands where you can see the pattern overhead and both baskets without turning your head."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Dedmon Center",
+      "id": "radford-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Radford Athletics before traveling."
+    },
+    {
+      "school": "university-of-north-carolina-asheville",
+      "title": "How to bring the court home",
+      "deck": "Asheville found a place for its old hardwood in the hands of fans.",
+      "refs": [
+        "coast8-189",
+        "coast8-88"
+      ],
+      "body": [
+        "Kimmel Arena has room for about 3,200 on game day. In 2026 Asheville offered season-ticket holders a way to take a bit of the original floor home, signed by both basketball head coaches.",
+        "If you could choose a piece, would you want the part under a favorite player’s feet at the foul line or the spot by the bench where the whole team jumped up?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Kimmel Arena",
+      "id": "university-of-north-carolina-asheville-basketball-visit",
+      "visit": "Check the venue and current ticket information with UNC Asheville Athletics before traveling."
+    },
+    {
+      "school": "university-of-south-carolina-upstate",
+      "title": "A familiar room with a refreshed floor underfoot",
+      "deck": "The Hodge Center has changed from the roof down to the playing surface.",
+      "refs": [
+        "coast8-92"
+      ],
+      "body": [
+        "Upstate’s list of improvements includes new seating, lighting and video boards, a new roof and renovated floors. Fans returning after a long absence have plenty to compare.",
+        "Start with the seats nearest the baseline. When the building fills up, see how easily you can pick out one voice encouraging a player at the line."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "G.B. Hodge Center",
+      "id": "university-of-south-carolina-upstate-basketball-visit",
+      "visit": "Check the venue and current ticket information with USC Upstate Athletics before traveling."
+    },
+    {
+      "school": "winthrop-university",
+      "title": "Almost as far down as up",
+      "deck": "A number you can’t see helps explain how Winthrop Coliseum stands.",
+      "refs": [
+        "coast8-95"
+      ],
+      "body": [
+        "Look up from the arena floor and you’re looking across 34 feet of air to the ceiling. Now picture almost that distance in the opposite direction. Winthrop says the pilings extend 27½ feet below ground.",
+        "The building seats 6,100 for basketball. When a full house gets to its feet, there’s quite a bit of engineering under all that cheering."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Winthrop Coliseum",
+      "id": "winthrop-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Winthrop Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "coast8-0": [
+      "ETSU Athletics · Keith Jennings in the ETSU Hall of Fame",
+      "https://etsubucs.com/honors/hall-of-fame/keith-jennings/28"
+    ],
+    "coast8-1": [
+      "ETSU Athletics · Nicole Hopson-Riddle in the ETSU Hall of Fame",
+      "https://etsubucs.com/honors/hall-of-fame/nicole-hopson-riddle/44"
+    ],
+    "coast8-102": [
+      "ETSU Athletics · ETSU’s 2026–27 men’s home schedule",
+      "https://etsubucs.com/news/2026/9/10/mens-basketball-releases-complete-2026-27-schedule.aspx"
+    ],
+    "coast8-103": [
+      "Furman Athletics · Furman’s 2023 NCAA opener against Virginia",
+      "https://furmanpaladins.com/news/2023/3/16/mens-basketball-furman-works-magic-in-orlando-paladins-shock-virginia-in-ncaa-first-round-68-67.aspx"
+    ],
+    "coast8-4": [
+      "Furman Athletics · Natalie Cleckley in the Furman Hall of Fame",
+      "https://furmanpaladins.com/honors/furman-athletics-hall-of-fame/natalie-cleckley/110"
+    ],
+    "coast8-5": [
+      "Furman Athletics · Furman’s Timmons Arena guide",
+      "https://furmanpaladins.com/facilities/timmons-arena/8"
+    ],
+    "coast8-6": [
+      "Mercer Athletics · Mercer’s 2014 NCAA box score against Duke",
+      "https://mercerbears.com/sports/mens-basketball/stats/2013/duke/boxscore/789"
+    ],
+    "coast8-7": [
+      "Mercer Athletics · Lawrence’s Southern Conference Hall of Fame selection",
+      "https://mercerbears.com/news/2026/11/13/womens-basketball-lawrence-to-be-inducted-into-socon-hall-of-fame"
+    ],
+    "coast8-8": [
+      "Mercer Athletics · Hawkins Arena history",
+      "https://mercerbears.com/facilities/detail/4"
+    ],
+    "coast8-109": [
+      "Samford Athletics · Samford’s first Southern Conference tournament championship",
+      "https://samfordsports.com/news/2024/3/11/mens-basketball-socon-champs-bulldogs-win-first-socon-tournament-title-with-76-69-win-over-etsu"
+    ],
+    "coast8-10": [
+      "Samford Athletics · The 2012 women’s basketball banquet",
+      "https://samfordsports.com/news/2012/4/19/041912aaa_181"
+    ],
+    "coast8-11": [
+      "Samford Athletics · Pete Hanna Center guide",
+      "https://samfordsports.com/sports/2012/6/28/GEN_0628121228"
+    ],
+    "coast8-12": [
+      "Tennessee Tech Athletics · Kevin Murphy in the Tech Hall of Fame",
+      "https://ttusports.com/honors/hall-of-fame/kevin-murphy/209"
+    ],
+    "coast8-13": [
+      "Tennessee Tech Athletics · Tech’s Hall of Fame tribute to Dana Bilyeu McWilliams",
+      "https://ttusports.com/news/2018/10/29/womens-basketball-bilyeu-multiple-ovc-champion-to-be-inducted-into-ttu-sports-hall-of-fame"
+    ],
+    "coast8-114": [
+      "Tennessee Tech Athletics · Hooper Eblen Center history",
+      "https://ttusports.com/news/2018/1/10/1_10_2018_5115"
+    ],
+    "coast8-15": [
+      "The Citadel Athletics · Ray Graves in The Citadel Athletic Hall of Fame",
+      "https://citadelsports.com/honors/the-citadel-athletic-hall-of-fame/ray-a--graves/69/kiosk"
+    ],
+    "coast8-117": [
+      "The Citadel Athletics · McAlister Field House guide",
+      "https://citadelsports.com/sports/2014/7/31/GEN_0731143235"
+    ],
+    "coast8-18": [
+      "UNCG Athletics · UNCG’s Southern Conference final against Mercer",
+      "https://uncgspartans.com/news/2021/3/8/mens-basketball-mbb-post.aspx"
+    ],
+    "coast8-19": [
+      "UNCG Athletics · UNCG’s 2025 Southern Conference championship",
+      "https://uncgspartans.com/news/2025/3/9/womens-basketball-womens-basketball-defeats-chattanooga-to-earn-socon-championship-title.aspx"
+    ],
+    "coast8-20": [
+      "UNCG Athletics · Bodford Arena guide",
+      "https://uncgspartans.com/sports/2025/11/8/facilities-bodford-arena.aspx"
+    ],
+    "coast8-21": [
+      "Chattanooga Athletics · Chattanooga’s 2022 selection announcement",
+      "https://gomocs.com/news/2022/3/13/mens-basketball-mens-basketball-selected-as-no-13-seed-in-south-region-plays-no-4-illinois-in-pittsburgh-on-friday"
+    ],
+    "coast8-122": [
+      "Chattanooga Athletics · Chattanooga’s series with Tennessee",
+      "https://gomocs.com/sports/wbb/opponent-history/university-of-tennessee/301"
+    ],
+    "coast8-23": [
+      "Chattanooga Athletics · McKenzie Arena history",
+      "https://gomocs.com/facilities/mckenzie-arena/11"
+    ],
+    "coast8-24": [
+      "VMI Athletics · VMI remembers Ron Carter’s Southern Conference selection",
+      "https://vmikeydets.com/news/2018/3/28/211708215.aspx"
+    ],
+    "coast8-126": [
+      "VMI Athletics · Cameron Hall facts in VMI’s basketball guide",
+      "https://static.vmikeydets.com/custompages/interactiveguides/basketball/2013-14bkbfactbook.pdf#page=44"
+    ],
+    "coast8-27": [
+      "Western Carolina Athletics · Western Carolina remembers Phil Hopkins",
+      "https://catamountsports.com/news/2023/3/3/mens-basketball-catamount-athletics-mourns-the-loss-of-phil-hopkins.aspx?path=baseball"
+    ],
+    "coast8-128": [
+      "Western Carolina Athletics · Jennifer Gardner in the Catamount Hall of Fame",
+      "https://catamountsports.com/honors/western-carolina-athletics-hall-of-fame/jennifer-gardner/150?path=baseball"
+    ],
+    "coast8-29": [
+      "Western Carolina Athletics · Ramsey Center guide",
+      "https://catamountsports.com/sports/2018/6/19/211718866.aspx"
+    ],
+    "coast8-130": [
+      "Wofford Athletics · Fletcher Magee’s senior season",
+      "https://woffordterriers.com/honors/hall-of-fame/fletcher-magee/164"
+    ],
+    "coast8-31": [
+      "Wofford Athletics · Wofford’s 2019 conference opener",
+      "https://woffordterriers.com/news/2019/1/10/womens-basketball-wanink-breaks-single-game-scoring-record-in-91-65-win-against-western-carolina.aspx"
+    ],
+    "coast8-132": [
+      "Wofford Athletics · Jerry Richardson Indoor Stadium guide",
+      "https://woffordterriers.com/sports/2021/6/9/job-openings"
+    ],
+    "coast8-133": [
+      "Campbell Athletics · Chris Clemons’ career at Campbell",
+      "https://gocamels.com/sports/mens-basketball/roster/chris-clemons/6818"
+    ],
+    "coast8-34": [
+      "Campbell Athletics · Ronda Mueller Langdon Johnson in the Hall of Fame",
+      "https://gocamels.com/honors/hall-of-fame/ronda-mueller-langdon-johnson/64"
+    ],
+    "coast8-35": [
+      "Campbell Athletics · Gore Arena history",
+      "https://gocamels.com/facilities/gore-arena-pope-convocation-center/6"
+    ],
+    "coast8-136": [
+      "Charleston Athletics · Charleston’s Division I tournament history",
+      "https://cofcsports.com/documents/download/2018/3/13/2018_College_of_Charleston_Men_s_Basketball_NCAA_Tournament_Guide.pdf#page=10"
+    ],
+    "coast8-37": [
+      "Charleston Athletics · Teresa Tincher in the Charleston Hall of Fame",
+      "https://cofcsports.com/sports/2020/1/25/cofc-athletics-hall-of-fame-teresa-g-tincher"
+    ],
+    "coast8-238": [
+      "Charleston Athletics · TD Arena construction facts",
+      "https://cofcsports.com/sports/2006/12/8/717604"
+    ],
+    "coast8-39": [
+      "Drexel Athletics · Drexel’s 1995–96 team in the Hall of Fame",
+      "https://drexeldragons.com/honors/janet-e-and-barry-c-burkholder-athletics-hall-of-fame/-mens-basketball-team/637"
+    ],
+    "coast8-140": [
+      "Drexel Athletics · The 2013 WNIT final against Utah",
+      "https://drexeldragons.com/news/2013/4/6/WBB_0406133908"
+    ],
+    "coast8-41": [
+      "Drexel Athletics · Daskalakis Athletic Center guide",
+      "https://drexeldragons.com/sports/2016/8/4/facilities-daskalakis-athletic-center-dac-aug-2016?id=940"
+    ],
+    "coast8-42": [
+      "Elon Athletics · Elon remembers Jesse Branson",
+      "https://elonphoenix.com/news/2014/11/3/ATH_1103145240"
+    ],
+    "coast8-43": [
+      "Elon Athletics · Elon’s 2017 CAA championship",
+      "https://elonphoenix.com/news/2017/3/11/womens-basketball-elon-wins-caa-title-and-earns-first-ever-ncaa-tournament-bid.aspx?path=wbball"
+    ],
+    "coast8-44": [
+      "Elon Athletics · Schar Center guide",
+      "https://elonphoenix.com/sports/2018/11/13/schar-center"
+    ],
+    "coast8-245": [
+      "Hampton Athletics · Hampton’s 20th anniversary account",
+      "https://hamptonpirates.com/news/2021/3/18/mens-basketball-reflections-on-hamptons-upset-of-iowa-state-20-years-later"
+    ],
+    "coast8-45": [
+      "Hampton Athletics · Hampton’s tournament finish in Boise",
+      "https://static.hamptonpirates.com/custompages/mbball/2018/Record%20Book.pdf#page=82"
+    ],
+    "coast8-345": [
+      "Hampton Athletics · Tarvis Williams in the Hall of Fame",
+      "https://hamptonpirates.com/honors/hampton-athletics-hall-of-fame/tarvis-williams/21"
+    ],
+    "coast8-46": [
+      "Hampton Athletics · Jacqueline Dolberry in Hampton’s Hall of Fame",
+      "https://hamptonpirates.com/honors/hampton-athletics-hall-of-fame/jacqueline--dolberry/8?path=cheer"
+    ],
+    "coast8-47": [
+      "Hampton Athletics · Hampton Convocation Center guide",
+      "https://hamptonpirates.com/sports/2006/8/8/convocationcenter"
+    ],
+    "coast8-48": [
+      "Hofstra Athletics · Speedy Claxton in Hofstra’s Hall of Fame",
+      "https://gohofstra.com/honors/hofstra-athletics-hall-of-fame/craig-speedy-claxton/34"
+    ],
+    "coast8-49": [
+      "Hofstra Athletics · Shante Evans in Hofstra’s Hall of Fame",
+      "https://gohofstra.com/honors/hofstra-athletics-hall-of-fame/shante-evans/131"
+    ],
+    "coast8-50": [
+      "Hofstra Athletics · Hofstra’s Mack Sports Complex guide",
+      "https://gohofstra.com/facilities/davids-mack-sports-and-exhibition-complex/1"
+    ],
+    "coast8-51": [
+      "Monmouth Athletics · Monmouth’s 2015 win over Notre Dame",
+      "https://monmouthhawks.com/news/2015/11/26/210535496.aspx"
+    ],
+    "coast8-52": [
+      "Monmouth Athletics · Monmouth’s championship run",
+      "https://monmouthhawks.com/news/2023/3/12/womens-basketball-womens-basketball-wins-caa-championship.aspx"
+    ],
+    "coast8-53": [
+      "Monmouth Athletics · OceanFirst Bank Center guide",
+      "https://monmouthhawks.com/facilities/oceanfirst-bank-center/2"
+    ],
+    "coast8-54": [
+      "Northeastern Athletics · Reggie Lewis in Northeastern’s Hall of Fame",
+      "https://nuhuskies.com/honors/varsity-club-hall-of-fame/reggie-lewis/132/kiosk"
+    ],
+    "coast8-55": [
+      "Northeastern Athletics · Kym Cameron in the Varsity Club Hall of Fame",
+      "https://nuhuskies.com/honors/varsity-club-hall-of-fame/kym-cameron/105/kiosk"
+    ],
+    "coast8-256": [
+      "Northeastern Athletics · Solomon Court directions",
+      "https://nuhuskies.com/sports/2010/4/2/GEN_0402101714.aspx"
+    ],
+    "coast8-57": [
+      "Stony Brook Athletics · Jameel Warney in Stony Brook’s Hall of Fame",
+      "https://stonybrookathletics.com/honors/hall-of-fame/jameel-warney/89"
+    ],
+    "coast8-158": [
+      "Stony Brook Athletics · Stony Brook’s 2021 America East championship",
+      "https://stonybrookathletics.com/news/2021/3/12/womens-basketball-party-on-womens-hoops-headed-to-first-ncaa-tourney-after-topping-maine.aspx"
+    ],
+    "coast8-59": [
+      "Stony Brook Athletics · Island Federal Arena guide",
+      "https://stonybrookathletics.com/sports/2016/8/25/facilities-ston-10-arena-html"
+    ],
+    "coast8-60": [
+      "Towson Athletics · George Kimmett Jr. in the Towson Hall of Fame",
+      "https://towsontigers.com/honors/hall-of-fame/george-bucky-kimmett/85"
+    ],
+    "coast8-61": [
+      "Towson Athletics · Towson announces Mayo’s first steps in Greece",
+      "https://towsontigers.com/news/2020/7/15/womens-basketball-mayo-signs-with-paok-thessaloniki-to-play-in-greece.aspx"
+    ],
+    "coast8-62": [
+      "Towson Athletics · Towson’s SECU Arena guide",
+      "https://towsontigers.com/sports/2018/10/10/facilities"
+    ],
+    "coast8-63": [
+      "UNCW Athletics · Jerry Wainwright in the UNCW Hall of Fame",
+      "https://uncwsports.com/honors/uncw-athletic-hall-of-fame/jerry-wainwright/63"
+    ],
+    "coast8-164": [
+      "UNCW Athletics · Gwen Austin in the UNCW Hall of Fame",
+      "https://uncwsports.com/honors/uncw-athletic-hall-of-fame/gwen-austin/33"
+    ],
+    "coast8-65": [
+      "UNCW Athletics · Trask Coliseum history",
+      "https://uncwsports.com/facilities/trask-coliseum/1"
+    ],
+    "coast8-66": [
+      "William & Mary Athletics · William & Mary scoring records",
+      "https://static.tribeathletics.com/custompages/files/mbb/history/mbb%20scoring%20records.pdf#page=2"
+    ],
+    "coast8-67": [
+      "William & Mary Athletics · The Tribe’s banner celebration",
+      "https://tribeathletics.com/news/2025/10/7/athletics-foundation-tribe-mannuscript.aspx"
+    ],
+    "coast8-167": [
+      "William & Mary Athletics · William & Mary’s First Four victory",
+      "https://tribeathletics.com/news/2025/3/21/womens-basketball-william-mary-adds-to-historic-season-with-ncaa-first-four-win-over-high-point.aspx"
+    ],
+    "coast8-68": [
+      "William & Mary Athletics · Kaplan Arena guide",
+      "https://tribeathletics.com/facilities/kaplan-arena/3"
+    ],
+    "coast8-69": [
+      "Charleston Southern Athletics · Charleston Southern’s 2021 update on Kelvin Martin",
+      "https://csusports.com/news/2021/4/28/mens-basketball-former-bucs-in-the-pros-update"
+    ],
+    "coast8-70": [
+      "Charleston Southern Athletics · Alben’s first-team Big South selection",
+      "https://csusports.com/news/2025/3/4/womens-basketball-catherine-alben-lands-on-first-team-all-big-south-list"
+    ],
+    "coast8-271": [
+      "Charleston Southern Athletics · Buccaneer Fieldhouse guide",
+      "https://www.csusports.com/facilities/buccaneer-fieldhouse/4"
+    ],
+    "coast8-172": [
+      "Gardner-Webb Athletics · Gardner-Webb’s championship win at Radford",
+      "https://gwusports.com/news/2019/3/10/mens-basketball-lets-dance-gardner-webb-punches-ncaa-ticket-sunday-with-76-65-win-at-radford"
+    ],
+    "coast8-173": [
+      "Gardner-Webb Athletics · Gardner-Webb’s February 2023 visit to Campbell",
+      "https://gwusports.com/news/2023/2/11/womens-basketball-gardner-webb-women-clinch-share-of-big-south-crown-with-63-50-win-at-campbell"
+    ],
+    "coast8-174": [
+      "Gardner-Webb Athletics · Paul Porter Arena guide",
+      "https://gwusports.com/facilities/paul-porter-arena/2"
+    ],
+    "coast8-75": [
+      "High Point Athletics · High Point’s February 2025 win over USC Upstate",
+      "https://highpointpanthers.com/news/2025/2/27/mens-basketball-panthers-crowned-back-to-back-big-south-regular-season-champions.aspx"
+    ],
+    "coast8-76": [
+      "High Point Athletics · High Point looks back on Banbury’s first six years",
+      "https://highpointpanthers.com/news/2025/3/6/womens-basketball-high-points-chelsea-banbury-receives-contract-extension.aspx"
+    ],
+    "coast8-77": [
+      "High Point Athletics · Qubein Center overview",
+      "https://highpointpanthers.com/sports/2026/7/29/qubein-center.aspx"
+    ],
+    "coast8-178": [
+      "Longwood Athletics · Longwood’s 2022 Big South championship",
+      "https://longwoodlancers.com/news/2022/3/6/mens-basketball-we-re-dancing-lancers-claim-big-south-title.aspx"
+    ],
+    "coast8-79": [
+      "Longwood Athletics · Longwood’s 2022 First Four victory",
+      "https://longwoodlancers.com/news/2022/3/17/womens-basketball-still-dancing-lancers-conquer-the-mount-for-first-march-madness-win.aspx"
+    ],
+    "coast8-180": [
+      "Longwood Athletics · Longwood’s opening-day account",
+      "https://longwoodlancers.com/facilities/joan-perry-brock-center/1"
+    ],
+    "coast8-281": [
+      "Presbyterian Athletics · Jordan Downing’s senior biography",
+      "https://gobluehose.com/sports/mens-basketball/roster/jordan-downing/4343"
+    ],
+    "coast8-282": [
+      "Presbyterian Athletics · Presbyterian’s championship ring ceremony preview",
+      "https://gobluehose.com/news/2024/9/20/blue-hose-football-rekindles-old-big-south-feud-with-gardner-webb.aspx"
+    ],
+    "coast8-183": [
+      "Presbyterian Athletics · Templeton Center guide",
+      "https://gobluehose.com/facilities/templeton-center/3"
+    ],
+    "coast8-184": [
+      "Radford Athletics · Radford’s first NCAA tournament victory",
+      "https://radfordathletics.com/news/2018/3/13/mens-basketball-radford-earns-first-ever-ncaa-tournament-win"
+    ],
+    "coast8-85": [
+      "Radford Athletics · Radford’s 2018–19 season in the coaching archives",
+      "https://radfordathletics.com/sports/womens-basketball/roster/coaches/christie-rogers/722"
+    ],
+    "coast8-286": [
+      "Radford Athletics · Dedmon Center guide",
+      "https://radfordathletics.com/documents/download/2023/10/12/2023-24_Radford_MBB_Media_Guide.pdf#page=4"
+    ],
+    "coast8-87": [
+      "UNC Asheville Athletics · Asheville catches up with Joe Barber",
+      "https://uncabulldogs.com/news/2023/2/23/mens-basketball-joe-barber-one-missed-shot-leads-to-future-goals-on-and-off-the-court"
+    ],
+    "coast8-288": [
+      "UNC Asheville Athletics · Asheville’s 2015–16 results",
+      "https://uncabulldogs.com/documents/download/2021/10/19/2021_22_WBB_Media_Guide_Record_Book.pdf#page=50"
+    ],
+    "coast8-88": [
+      "UNC Asheville Athletics · Memories of the original Kimmel floor",
+      "https://uncabulldogs.com/news/2026/7/8/general-own-a-piece-of-bulldog-basketball-history-unc-asheville-athletics-announces-exclusive-season-ticket-holder-initiative"
+    ],
+    "coast8-189": [
+      "UNC Asheville Athletics · Kimmel Arena guide",
+      "https://uncabulldogs.com/facilities/detail/6"
+    ],
+    "coast8-190": [
+      "USC Upstate Athletics · Craig’s ASUN All-Decade selection",
+      "https://upstatespartans.com/news/2020/7/15/craig-and-greene-named-to-asun-mens-basketball-all-decade-team"
+    ],
+    "coast8-91": [
+      "USC Upstate Athletics · Jametria Hannah in the Hall of Fame",
+      "https://upstatespartans.com/honors/hall-of-fame/jametria-hannah/102"
+    ],
+    "coast8-92": [
+      "USC Upstate Athletics · G.B. Hodge Center guide",
+      "https://upstatespartans.com/sports/2026/4/20/facilities-Hodge"
+    ],
+    "coast8-93": [
+      "Winthrop Athletics · Winthrop’s anniversary celebration",
+      "https://winthropeagles.com/news/2016/12/20/mens-basketball-winthrop-will-celebrate-10th-anniversary-of-the-2007-ncaa-tournament-win-over-notre-dame-on-jan-27-28"
+    ],
+    "coast8-94": [
+      "Winthrop Athletics · Winthrop’s first Big South women’s championship",
+      "https://winthropeagles.com/news/2014/3/9/WBB_0309145449.aspx"
+    ],
+    "coast8-95": [
+      "Winthrop Athletics · Winthrop Coliseum specifications",
+      "https://winthropeagles.com/facilities/winthrop-coliseum/22"
+    ]
+  }
+}

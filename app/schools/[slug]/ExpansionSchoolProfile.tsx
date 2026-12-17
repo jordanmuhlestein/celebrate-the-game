@@ -1,3 +1,4 @@
+import { teamLabels } from "@/lib/basketball/sports";
 import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { schoolMedia } from "@/lib/schoolMedia";
@@ -5,7 +6,7 @@ import SchoolGallery from "@/components/schools/SchoolGallery";
 import Link from "next/link";
 import BasketballSections from "@/components/basketball/BasketballSections";
 import SchoolExperienceDiscovery from "@/components/experiences/SchoolExperienceDiscovery";
-import { basketballLabels, hasBasketballCoverage, pilotExperiences } from "@/lib/basketball/pilot";
+import { basketballLabels, basketballTeams, hasBasketballCoverage, pilotArticles, pilotExperiences } from "@/lib/basketball/pilot";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 import type { PilotSwatch } from "@/lib/colorFeaturePilots";
@@ -100,8 +101,9 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
       </header>
       {basketball && <>
         <nav className={styles.visitLinks} aria-label="Sports at this school">
-          <a href="#basketball-men">Men’s Basketball ↓</a>
-          <a href="#basketball-women">Women’s Basketball ↓</a>
+          {basketballTeams.filter((team) => pilotArticles.some((article) => article.school === slug && article.team === team)).map((team) => (
+            <a key={team} href={`#basketball-${team}`}>{teamLabels[team]} ↓</a>
+          ))}
         </nav>
         <BasketballSections slug={slug} experiences={[]} />
       </>}
@@ -162,4 +164,3 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
     </main>
   );
 }
-

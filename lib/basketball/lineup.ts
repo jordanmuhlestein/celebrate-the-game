@@ -73,6 +73,10 @@ const michiganMacTrophy: TeamRivalry = {
 };
 
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  "university-of-north-carolina-wilmington": { id: "east-carolina-uncw-basketball", name: "East Carolina–UNCW rivalry", teams: ["men"], standalone: true },
+  "charleston-southern-university": { id: "coastal-carolina-charleston-southern-basketball", name: "Coastal Carolina–Charleston Southern rivalry", teams: ["women"], standalone: true },
+  "radford-university": { id: "liberty-radford-basketball", name: "Liberty–Radford rivalry", teams: ["men", "women"], standalone: true },
+  "winthrop-university": { id: "coastal-carolina-winthrop-basketball", name: "Coastal Carolina–Winthrop rivalry", teams: ["men"], standalone: true },
   "xavier-university": { id: "cincinnati-xavier-basketball", name: "Crosstown Shootout", teams: ["men", "women"], standalone: true },
   "uc-davis": { id: "sacstate-ucdavis", name: "Causeway rivalry", teams: ["men", "women"] },
   "davidson-college": { id: "battle-for-the-hornets-nest", name: "Battle for the Hornets’ Nest", teams: ["men"], standalone: true },
