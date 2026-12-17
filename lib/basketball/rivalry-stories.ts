@@ -134,7 +134,7 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
   },
   "ndsu-sdsu": {
     men: {
-      schoolSlugs: ["north-dakota-state"],
+      schoolSlugs: ["north-dakota-state", "south-dakota-state-university"],
       body: [
         "North Dakota State called South Dakota State a league rival ahead of a December 2012 men’s game in Fargo. The two schools have a basketball history that gives Bison and Jackrabbits fans a winter trip.",
         "Give each fan a chance to tell you which home court they know and what they would show a visitor sitting with them for the first time.",
@@ -142,7 +142,7 @@ export const basketballRivalryStories: Record<string, Partial<Record<BasketballT
       sources: [{ label: "North Dakota State Athletics · Men’s Summit League rivalry", href: "https://gobison.com/news/2012/10/16/51161" }],
     },
     women: {
-      schoolSlugs: ["north-dakota-state"],
+      schoolSlugs: ["north-dakota-state", "south-dakota-state-university"],
       body: [
         "North Dakota State also called South Dakota State a women’s league rival when the Bison traveled to see the Jackrabbits in February 2016. NDSU put a Stripe Out on its schedule for the January 2027 home game with South Dakota State.",
         "Ask the person who made the trip what they saw from their seats, then give a visitor from the other school a turn describing the game.",

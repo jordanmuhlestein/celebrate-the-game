@@ -114,6 +114,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
     { id: "niu-western-illinois-womens-basketball", name: "Northern Illinois–Western Illinois rivalry", teams: ["women"], standalone: true },
   ],
   "north-dakota-state": { id: "ndsu-sdsu", name: "North Dakota State–South Dakota State rivalry", teams: ["men", "women"] },
+  "south-dakota-state-university": { id: "ndsu-sdsu", name: "North Dakota State–South Dakota State rivalry", teams: ["men", "women"] },
   "sacramento-state": { id: "sacstate-ucdavis", name: "Causeway rivalry", teams: ["men", "women"] },
   "nevada-reno": { id: "fremont-cannon", name: "Nevada–UNLV Silver State Series", teams: ["men", "women"], schools: ["nevada---las-vegas"] },
   "nevada---las-vegas": { id: "fremont-cannon", name: "Nevada–UNLV Silver State Series", teams: ["men", "women"], schools: ["nevada-reno"] },
