@@ -4,6 +4,124 @@ import type { BasketballTeam } from "./sports";
 type Source = { label: string; href: string };
 type Section = { schoolSlugs: string[]; body: string[]; sources: Source[] };
 export const basketballRivalryStories: Record<string, Partial<Record<BasketballTeam, Section>>> = {
+  "i35-rivalry": {
+    "men": {
+      "schoolSlugs": [
+        "texas-state",
+        "utsa"
+      ],
+      "body": [
+        "On the road from San Marcos to San Antonio, a Texas State fan can spend the whole drive telling a UTSA friend what happened the last time the Roadrunners came to town. The Bobcats won home meetings in 2023 and 2025. In November 2026, it was their turn to head down I-35 to the Convocation Center.",
+        "That change of address is half the fun. Let the Roadrunner in the car pick the seats in San Antonio. On the return trip to San Marcos, give the Bobcat the same privilege. Which end of the court makes it easiest to hear the bench?"
+      ],
+      "sources": [
+        {
+          "label": "Texas State · The trip to San Antonio",
+          "href": "https://txst.com/news/2026/11/14/mens-basketball-texas-state-travels-to-utsa-in-i-35-rivalry-clash.aspx"
+        },
+        {
+          "label": "UTSA · Renewing the series",
+          "href": "https://goutsa.com/news/2014/11/21/utsa-texas-state-to-rekindle-i-35-rivalry-on-saturday"
+        }
+      ]
+    },
+    "women": {
+      "schoolSlugs": [
+        "texas-state",
+        "utsa"
+      ],
+      "body": [
+        "The women travel the same highway with their own history. Texas State was already billing this as an I-35 rivalry in 2011. In December 2026, UTSA’s preview put a pin at the other end of the trip for Roadrunner fans heading to Strahan Arena in San Marcos.",
+        "Try watching the introductions through a visitor’s eyes. Listen for the first pocket of cheers when the visiting lineup is read. On a road this short, a player can have quite a gathering waiting for her away from home."
+      ],
+      "sources": [
+        {
+          "label": "UTSA · The trip to Strahan Arena",
+          "href": "https://goutsa.com/news/2026/12/15/utsa-to-visit-texas-state-for-battle-of-i-35"
+        },
+        {
+          "label": "Texas State · The 2011 meeting",
+          "href": "https://txst.com/news/2011/2/25/WBB_0225115030.aspx?path=wbball"
+        }
+      ]
+    }
+  },
+  "palmetto-bowl": {
+    "men": {
+      "schoolSlugs": [
+        "clemson",
+        "south-carolina"
+      ],
+      "body": [
+        "In Columbia, a Gamecock fan can bring a Clemson friend to Colonial Life Arena and spend the evening wishing the guest would sit down. In December 2026, Clemson’s Ace Buckner scored 14 points in the second half alone as the Tigers held on for a road win.",
+        "Here’s a way to share a close game with someone in the other colors. Have each person pick the possession that made the crowd sound loudest. The home fan may remember the start of a rally. The visitor may remember exactly how long it took for the noise to subside."
+      ],
+      "sources": [
+        {
+          "label": "Clemson · A road win in Columbia",
+          "href": "https://clemsontigers.com/news/2026/12/16/tigers-outlast-south-carolina-in-wire-to-wire-victory"
+        }
+      ]
+    },
+    "women": {
+      "schoolSlugs": [
+        "clemson",
+        "south-carolina"
+      ],
+      "body": [
+        "Clemson welcomed top-ranked South Carolina to Littlejohn Coliseum in 2024 for the women’s game in the Palmetto Series. For a young Tigers fan, it was a chance to see how the home team would handle a national power from just across the state.",
+        "For a glimpse of what Gamecock fans watch for, go back to the 2015 meeting. South Carolina changed its lineup after halftime and scored five points in the first 38 seconds. Try counting out those seconds while you watch the next game. How many players have a hand in changing its direction?"
+      ],
+      "sources": [
+        {
+          "label": "Clemson · 2024–25 schedule",
+          "href": "https://clemsontigers.com/sports/w-basketball/schedule/season/2024"
+        },
+        {
+          "label": "South Carolina · The second-half adjustment",
+          "href": "https://gamecocksonline.com/news/2015/11/18/no-2-2-gamecocks-push-past-tigers-67-41/"
+        }
+      ]
+    }
+  },
+  "fsu-miami": {
+    "men": {
+      "schoolSlugs": [
+        "florida-state",
+        "miami"
+      ],
+      "body": [
+        "When Miami came back to the Tucker Center in February 2026, Florida State offered fans a particularly good seat for the rematch, even from home. Former Seminole Adrian Crawford joined Jeff Culhane on the call.",
+        "Listen for a play a former player spots before the crowd reacts. Then follow the Hurricane on the other end of it. A screen that frees a Miami shooter and the scramble by a Seminole to get around it are two stories unfolding in the same second."
+      ],
+      "sources": [
+        {
+          "label": "Florida State · The Tucker Center rematch",
+          "href": "https://seminoles.com/news/2026/2/23/mens-basketball-florida-state-returns-home-tuesday-for-high-energy-rematch-with-miami"
+        }
+      ]
+    },
+    "women": {
+      "schoolSlugs": [
+        "florida-state",
+        "miami"
+      ],
+      "body": [
+        "How long does a 14-point lead last? In February 2019, Florida State built one against Miami. By halftime the Hurricanes had moved in front. It was the second Sunday in a row that Miami had come back from 14 down against a ranked opponent.",
+        "For a family watching a replay, stop it at the biggest lead. Let one person explain what the Seminoles are doing so well and another choose the first thing they would change for Miami. Watch the next three trips together before you look at the score again."
+      ],
+      "sources": [
+        {
+          "label": "Miami · A second Sunday comeback",
+          "href": "https://miamihurricanes.com/news/2019/02/24/womens-basketball-wbb-takes-down-no-20-22-florida-state-64-54"
+        },
+        {
+          "label": "Florida State · Series history",
+          "href": "https://seminoles.com/sports/wbball/opponent-history/university-of-miami/20"
+        }
+      ]
+    }
+  },
   "valley-trophy-fresno-san-jose": {
     men: {
       schoolSlugs: ["san-jose-state-", "fresno-state"],
