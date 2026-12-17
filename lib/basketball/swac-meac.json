@@ -1,0 +1,785 @@
+{
+  "schools": {
+    "bethune-cookman-university": {
+      "label": "Bethune-Cookman",
+      "name": "Bethune-Cookman University",
+      "color": "#6F263D"
+    },
+    "florida-a-m-university": {
+      "label": "Florida A&M",
+      "name": "Florida A&M University",
+      "color": "#F4811F"
+    },
+    "jackson-state-university": {
+      "label": "Jackson State",
+      "name": "Jackson State University",
+      "color": "#002147"
+    },
+    "mississippi-valley-state-university": {
+      "label": "Mississippi Valley State",
+      "name": "Mississippi Valley State University",
+      "color": "#00703C"
+    },
+    "southern-university-baton-rouge": {
+      "label": "Southern",
+      "name": "Southern University, Baton Rouge",
+      "color": "#69B3E7"
+    },
+    "coppin-state-university": {
+      "label": "Coppin State",
+      "name": "Coppin State University",
+      "color": "#003056"
+    },
+    "delaware-state-university": {
+      "label": "Delaware State",
+      "name": "Delaware State University",
+      "color": "#009CDB"
+    },
+    "howard-university": {
+      "label": "Howard",
+      "name": "Howard University",
+      "color": "#003A63"
+    },
+    "norfolk-state-university": {
+      "label": "Norfolk State",
+      "name": "Norfolk State University",
+      "color": "#007A53"
+    },
+    "north-carolina-central-university": {
+      "label": "North Carolina Central",
+      "name": "North Carolina Central University",
+      "color": "#862633"
+    },
+    "university-of-maryland-eastern-shore": {
+      "label": "Maryland Eastern Shore",
+      "name": "University of Maryland Eastern Shore",
+      "color": "#651D32"
+    }
+  },
+  "articles": {
+    "bethune-cookman-university-men": {
+      "school": "bethune-cookman-university",
+      "title": "Before the three-point line",
+      "deck": "Jerome Hamler put up 1,332 points before a long jumper could be worth three.",
+      "refs": [
+        "hb-33-2"
+      ],
+      "body": [
+        "Find the arc on the floor at a Bethune-Cookman game. Follow it from one corner to the other. Now picture a game in which nobody had any reason to paint that line.",
+        "That was the basketball world Jerome Hamler knew. In the 1960s, the player known as Red made two trips to the NCAA Division II tournament with the Wildcats. His 1,332 career points came in ones and twos. A shot from well beyond today’s arc earned exactly what a layup did.",
+        "Try watching a possession through Hamler’s eyes. If you could get two points from anywhere, how close would you try to get? Where would you wait for Hamler if you had to guard him?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "bethune-cookman-university-women": {
+      "school": "bethune-cookman-university",
+      "title": "Four seasons above twenty",
+      "deck": "Erma Jones kept scoring while the basketball world around her changed.",
+      "refs": [
+        "hb-1"
+      ],
+      "body": [
+        "The most revealing number in Erma Jones’ Hall of Fame entry at Bethune-Cookman might be four. That’s how many seasons she averaged better than 20 points a game. It’s also how many seasons she played.",
+        "Jones was already doing it when she was new to college basketball. She was still doing it when opponents had years of experience trying to stop her. Meanwhile, Bethune-Cookman was making the transition to NCAA membership. Jones helped the Wildcats win a Mid-Eastern Athletic Conference championship along the way.",
+        "Her career total came to 2,095 points. Somewhere in a first-year player’s opening weeks on campus, there’s a good reason to tell the beginning of that story."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "florida-a-m-university-men": {
+      "school": "florida-a-m-university",
+      "title": "A little room for Terrence Woods",
+      "deck": "A shooter from Tennessee stretched the floor for Florida A&M all the way into March.",
+      "refs": [
+        "hb-3-2"
+      ],
+      "body": [
+        "Imagine being asked to guard Terrence Woods. You know what happens if you give him room to shoot. Come out too far to meet him, though, and look at all the court you’re leaving behind you.",
+        "Twice, Woods led the nation in three-point shooting, according to Florida A&M’s Hall of Fame. His scoring averages in his two seasons with the Rattlers were almost identical, 20.5 points a game in 2003 and 20.3 the next year.",
+        "In 2004, Woods helped Florida A&M win the MEAC tournament and beat Lehigh in the NCAA opening round. Watch what happens the next time a good shooter heads to the corner without the ball. Sometimes the most useful thing he can do is take a defender with him."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "florida-a-m-university-women": {
+      "school": "florida-a-m-university",
+      "title": "The pass Jasmine Grice could see coming",
+      "deck": "A guard from Quincy, Florida, gave Rattler fans a reason to watch both ends of the floor.",
+      "refs": [
+        "hb-4"
+      ],
+      "body": [
+        "A little game for two people watching basketball together. Pick a guard. One of you follows her whenever her team has the ball. The other watches only when the opponent has it. Compare notes at halftime.",
+        "With Jasmine Grice, both of you would have had plenty to report. At Florida A&M she made 150 three-pointers on her way to 1,796 career points. Turn the court around and there’s another number worth knowing. She came away with 296 steals.",
+        "That’s nearly two steals for every three she made. A fan who looked away while the other team brought the ball up might have missed the beginning of a perfectly good Florida A&M highlight."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "jackson-state-university-men": {
+      "school": "jackson-state-university",
+      "title": "The Johnson family’s two seasons",
+      "deck": "Baseball and basketball share a family album at Jackson State.",
+      "refs": [
+        "hb-43"
+      ],
+      "body": [
+        "If you’re searching Jackson State’s sports history for the Johnson family, start in the spring. Clint Johnson Jr. pitched for the Tigers in the 1970s and won a SWAC championship. His son Clinton, better known as Trey, would make his mark indoors.",
+        "Trey grew up in Jackson. His mother, Dr. Phyllis Johnson, graduated from Jackson State in 1989. When Trey came to campus in 2004, he had just two college seasons left to play. He averaged 23.5 points in the first and 27.1 in the second.",
+        "The university’s Hall of Fame account of Trey’s career pauses to tell you which sport his father played and when his mother graduated. For a family that knew the campus that well, it’s a lovely way to introduce him."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "jackson-state-university-women": {
+      "school": "jackson-state-university",
+      "title": "When Indiana called No. 25",
+      "deck": "Ameshya Williams-Holliday’s name ended a twenty-year wait on WNBA draft night.",
+      "refs": [
+        "hb-7"
+      ],
+      "body": [
+        "The Indiana Fever reached the third round of the 2022 WNBA draft and chose a center from Gulfport, Mississippi. Ameshya Williams-Holliday was the 25th selection that night. She was also the first player from a historically Black college or university to be drafted by the league since 2002.",
+        "Jackson State fans had spent three seasons watching her collect the SWAC’s defensive player of the year award. In 2022, she won the conference’s overall player of the year award, too.",
+        "Imagine a young center watching the draft who loves blocking shots as much as scoring. Here was someone who had averaged nearly three blocks a game at Jackson State. And now that young fan knew where to look for her college highlights."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "mississippi-valley-state-university-men": {
+      "school": "mississippi-valley-state-university",
+      "title": "Three up on Duke",
+      "deck": "For one halftime in 1986, the Delta Devils had the lead over the Blue Devils.",
+      "refs": [
+        "hb-9"
+      ],
+      "body": [
+        "Cover the bottom half of the box score. It’s March 1986, Lafayette Stribling has Mississippi Valley State in the NCAA tournament, and the Delta Devils are heading into the locker room three points ahead of Duke.",
+        "What would you tell the team? How much would you change about a plan that had worked for the first twenty minutes? Give everyone watching with you a turn as the coach before you uncover the final score.",
+        "Duke won 85–78. More than thirty years later, when Mississippi Valley State celebrated Stribling’s induction into the Mississippi Sports Hall of Fame, the school went right back to that halftime lead. A team from Itta Bena had given its fans a wonderful twenty minutes to remember."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "mississippi-valley-state-university-women": {
+      "school": "mississippi-valley-state-university",
+      "title": "The tenth rebound in Houston",
+      "deck": "Nairobi Lewis found two different ways to get into double figures at Texas Southern.",
+      "refs": [
+        "hb-39-2"
+      ],
+      "body": [
+        "You can usually tell when a player is closing in on ten points. The crowd reacts to each basket, and the scoreboard changes in front of you. Try keeping track of ten rebounds sometime. It takes a much more watchful eye.",
+        "In Houston in January 2026, Nairobi Lewis scored 11 points for Mississippi Valley State on four baskets and three free throws. She also gathered exactly ten rebounds. That last one made it a double-double. She even found time for two steals.",
+        "Valley’s account of the game paired her name with Ariel Jefferson’s. They were the first two players on the team to reach a double-double that season. See who in your group can spot the next one before the announcer does."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "southern-university-baton-rouge-men": {
+      "school": "southern-university-baton-rouge",
+      "title": "Nine rebounds after thirteen years",
+      "deck": "Peter Cipriano helped end Southern’s long wait for another SWAC tournament championship.",
+      "refs": [
+        "hb-12"
+      ],
+      "body": [
+        "One rebound short of ten. That’s where Peter Cipriano finished on March 11, 2006, in Birmingham. If you were looking down a list of double-doubles the next morning, you might have missed one of the biggest games of Southern’s season.",
+        "Cipriano scored 21 points and came down with nine rebounds as the Jaguars beat Arkansas–Pine Bluff 57–44. Southern had won the SWAC men’s tournament for the first time in 13 years.",
+        "Think about what 13 years means in a family. A child born around the previous tournament title could have been in middle school by the time the Jaguars lifted this one. That’s a long time to hear someone else tell you what a championship feels like."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "southern-university-baton-rouge-women": {
+      "school": "southern-university-baton-rouge",
+      "title": "A lead worth keeping",
+      "deck": "Southern had ten minutes left to earn a first for SWAC women’s basketball.",
+      "refs": [
+        "hb-40"
+      ],
+      "body": [
+        "At halftime in Los Angeles, Southern led UC San Diego 40–20. By the end of the third quarter, the lead was down to nine. If you’d only just tuned in, you might have thought you’d missed the best part.",
+        "The Jaguars scored 19 points in the fourth quarter, exactly as many as they’d scored in the first. They held UC San Diego to 16. The result was a 68–56 victory in the 2025 First Four.",
+        "It was Southern’s first win in the NCAA women’s tournament and the first for any women’s team from the Southwestern Athletic Conference. The next time a SWAC team arrives in that bracket, there’s a fourth quarter in Los Angeles worth studying."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "coppin-state-university-men": {
+      "school": "coppin-state-university",
+      "title": "The comeback before the upset",
+      "deck": "Coppin State had to survive overtime against Maryland Eastern Shore before it could surprise South Carolina.",
+      "refs": [
+        "hb-15-2",
+        "hb-15-1"
+      ],
+      "body": [
+        "The easiest place to start the story of Coppin State’s 1997 NCAA tournament is Pittsburgh. That’s where the Eagles, a No. 15 seed, beat South Carolina 78–65. To find the part where it nearly slipped away, go back to the opening round of the conference tournament.",
+        "Maryland Eastern Shore had Coppin down by 19. The Eagles worked all the way back, forced overtime and squeezed through 90–88. By the end of that season Coppin had played six overtime games and won four of them.",
+        "There’s a reason to keep the older bracket next to the famous one. In Pittsburgh, Coppin won by 13. Against a team that knew the Eagles well, two points were all they could spare."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "coppin-state-university-women": {
+      "school": "coppin-state-university",
+      "title": "Four different Marches",
+      "deck": "Rashida Suber and the Eagles found their way into a postseason tournament every year.",
+      "refs": [
+        "hb-16"
+      ],
+      "body": [
+        "Lay out the four seasons Rashida Suber played at Coppin State. In her first year, she made the MEAC’s all-rookie team. The next spring, she was the conference tournament’s most valuable player. Both years ended with a trip to the NCAA tournament.",
+        "In year three, Suber earned the conference’s player of the year award. That spring Coppin headed to the Women’s National Invitation Tournament and beat Saint Joseph’s in the opening round. In her final year, it was back to the NCAA tournament.",
+        "Coppin remembers Suber as its career scoring leader. A teammate from those years might start somewhere else. Every March they spent together, there was another bracket to look for."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "delaware-state-university-men": {
+      "school": "delaware-state-university",
+      "title": "Five guards against Duke",
+      "deck": "Delaware State made its NCAA tournament debut at its own pace.",
+      "refs": [
+        "hb-36"
+      ],
+      "body": [
+        "Picture the five players you’d send out for your first NCAA tournament game against Duke. How many guards did you pick? In 2005, Delaware State went with five.",
+        "The Hornets spread out and let the shot clock tick away before driving toward the basket. Midway through the first half they were ahead 14–12. With five minutes left before halftime, Tracey Worley put back a miss and tied the game at 23.",
+        "Duke pulled away. But the next time you watch a smaller player come up with a rebound under the basket, remember Worley. On a floor full of guards, somebody still has to go get the ball."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "delaware-state-university-women": {
+      "school": "delaware-state-university",
+      "title": "The pass before the record",
+      "deck": "NaJai Pollard took over Delaware State’s scoring list on a fast break that began with Shonnyvelle Regalado.",
+      "refs": [
+        "hb-19-2"
+      ],
+      "body": [
+        "There’s room for one name at the top of a scoring list. It takes two to tell the story of how NaJai Pollard got there.",
+        "In February 2019, Pollard came into a game against North Carolina Central needing 13 points to pass Shervon Hunter. Hunter had finished her Delaware State career in 1992 with 1,846. Pollard drew even in the opening quarter.",
+        "With 7:41 left in the second, Shonnyvelle Regalado sent the ball up the floor. Pollard took the outlet pass and scored over three defenders. She finished with 27 points that night. If you ever get to draw that basket on a whiteboard, leave room at the other end for the teammate who saw her going."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "howard-university-men": {
+      "school": "howard-university",
+      "title": "A defender’s biggest scoring night",
+      "deck": "Ose Okojie picked a fine evening to set a career high for Howard.",
+      "refs": [
+        "hb-21-1"
+      ],
+      "body": [
+        "The player Howard trusted to make life difficult for opposing scorers became the one UMBC had to figure out in Dayton. Ose Okojie, a senior guard from Brampton, Canada, scored a career-high 23 points in the 2026 First Four.",
+        "Three other Bison reached double figures. Howard needed the help. The final margin was just three points, 86–83, and for the first time the Howard men had won an NCAA tournament game.",
+        "There was another surprise waiting in the travel plans. The next game would be in Buffalo, New York, against Michigan. For a player from southern Ontario, advancing in the tournament meant heading a little closer to home."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "howard-university-women": {
+      "school": "howard-university",
+      "title": "What Saadia Doyle did between baskets",
+      "deck": "Howard’s anniversary celebration offers two ways to get to know a remarkable scorer.",
+      "refs": [
+        "hb-22-2",
+        "hb-48"
+      ],
+      "body": [
+        "When Howard celebrated 50 years of women’s basketball, the school put a big number beside Saadia Doyle’s name. She scored 2,310 points for the Bison from 2009 to 2013.",
+        "Take a closer look at just one of those seasons. In 2011–12, Doyle played in all 33 games and averaged nearly 36 minutes on the floor. She gathered 283 rebounds. On a night when the shots weren’t falling, there was still a good chance you’d hear her name called after somebody else missed.",
+        "Try following a favorite scorer for one trip down the floor after she gives up the ball. Does she drift outside, cut toward the basket or start looking for a spot to rebound?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "norfolk-state-university-men": {
+      "school": "norfolk-state-university",
+      "title": "Two points apart in March",
+      "deck": "Kyle O’Quinn and Norfolk State turned a first conference tournament title into a national surprise.",
+      "refs": [
+        "hb-41-1",
+        "hb-41"
+      ],
+      "body": [
+        "Start with the last two numbers, 86 and 84. That’s all the space between Norfolk State and Missouri at the end of their NCAA tournament game on March 16, 2012.",
+        "Then look at the first two numbers on the bracket. Norfolk State was a 15 seed. Missouri was a 2. At the time, only four other teams seeded 15th had ever won that matchup in the men’s tournament.",
+        "Kyle O’Quinn scored 26 points and pulled down 14 rebounds. The Spartans had just won their first MEAC tournament title. Now they had beaten a nationally ranked opponent for the first time, too. All those firsts fit inside a two-point margin."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "norfolk-state-university-women": {
+      "school": "norfolk-state-university",
+      "title": "One minute and thirteen seconds",
+      "deck": "A milestone for Diamond Johnson arrived late in the third quarter in Orangeburg.",
+      "refs": [
+        "hb-25-2",
+        "hb-46"
+      ],
+      "body": [
+        "Norfolk State’s account of its March 2025 trip to South Carolina State reads a little like a set of directions. Look for Diamond Johnson coming into the game and making two straight layups. Stay with her through another pair in the second quarter. Then watch the clock late in the third.",
+        "With 1:13 left in that quarter, Johnson reached 2,000 career points. The Spartans went on to win 88–57.",
+        "The graduate guard would help Norfolk State finish a second straight run to the MEAC tournament title that spring. If you’re following a player through a season, write down the small details of a big day. Years later, a time on a clock can take you right back to your seat."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "north-carolina-central-university-men": {
+      "school": "north-carolina-central-university",
+      "title": "One free throw with no time left",
+      "deck": "A free throw with zeros on the clock kept North Carolina Central’s championship season alive.",
+      "refs": [
+        "hb-27-1"
+      ],
+      "body": [
+        "The championship game looks comfortable on paper. On March 25, 1989, North Carolina Central beat Southeast Missouri State 73–46 in Springfield, Massachusetts. It was the school’s first NCAA team title in any sport.",
+        "Two rounds earlier, there was no such cushion. In the Division II quarterfinal against Sacred Heart, Dominique Stephens stood at the free-throw line with the clock out of time. The score was tied. He made the first of two shots. The Eagles advanced 58–57.",
+        "Here’s a way to end a driveway game. Put the ball in one player’s hands, call out the score and let the whole neighborhood go quiet. One shot can make a 27-point championship victory possible."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "north-carolina-central-university-women": {
+      "school": "north-carolina-central-university",
+      "title": "Count the blocks",
+      "deck": "Cassie King reached a triple-double the hard way at Fayetteville State.",
+      "refs": [
+        "hb-28"
+      ],
+      "body": [
+        "Pick three columns in a box score and try to picture a player getting to ten in each one. North Carolina Central’s Cassie King got there on January 6, 2007, with a combination that might make you look twice.",
+        "She scored 26 points and grabbed 14 rebounds against Fayetteville State. The third column was blocked shots. King turned away ten of them, giving the women’s program only its second triple-double.",
+        "That season the Eagles won 19 games in a row and earned their first conference championship in 23 years. King was the CIAA tournament’s most valuable player. For a young defender, that line from January might be the best souvenir of all."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-maryland-eastern-shore-men": {
+      "school": "university-of-maryland-eastern-shore",
+      "title": "Manhattan in Manhattan",
+      "deck": "The Hawks took their extraordinary 1973–74 season to Madison Square Garden.",
+      "refs": [
+        "hb-42"
+      ],
+      "body": [
+        "Maryland Eastern Shore had won the MEAC regular season and the conference tournament. Then the invitation came to play in the National Invitation Tournament. Waiting in New York was an opponent with a name that belonged on the street map, too.",
+        "The Hawks met Manhattan at Madison Square Garden and won 84–81. Jacksonville ended their run in the next round. When coach John Bates and his team finished, the whole season contained just two losses against 27 wins.",
+        "For a family tracing that trip from Princess Anne, start with a map of Maryland’s Eastern Shore. Then find the Garden in the middle of Manhattan. Imagine arriving there with a team from home and seeing its name up on the board."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-maryland-eastern-shore-women": {
+      "school": "university-of-maryland-eastern-shore",
+      "title": "160 baskets for her teammates",
+      "deck": "A scorer from South Carolina set a passing record on Maryland’s Eastern Shore.",
+      "refs": [
+        "hb-31"
+      ],
+      "body": [
+        "Maryland Eastern Shore remembers Sondra Cockfield as a shooter you wanted with the ball when a game was close. Her teammates had another good reason to put it in her hands.",
+        "In 1990–91, Cockfield handed out 160 assists, a school record. Those passes accounted for more than half of the 282 assists she recorded in her college career. She also scored more than 1,000 points of her own and earned MEAC player of the year honors in 1992.",
+        "Try watching a pass all the way to the catch. Does the receiver have to reach for it, or is the ball already where the shooter wants it? That’s a small kindness one player can do for another 160 times."
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "bethune-cookman-university",
+      "title": "Moore Gym’s oldest date",
+      "deck": "A building in Daytona Beach takes the Wildcats’ story back to 1937.",
+      "refs": [
+        "hb-2"
+      ],
+      "body": [
+        "Before heading into Moore Gymnasium, give everyone in your group a guess at the year the building first went up. Bethune-Cookman dates its construction to 1937. Find someone in your family tree who would have been college age about then.",
+        "The name on the gym belongs to Dr. Richard V. Moore, a former president of the school. If you’re visiting with a graduate, ask where they entered the gym as a student. A familiar doorway can be a better starting point for a story than a championship banner."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Moore Gymnasium",
+      "id": "bethune-cookman-university-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Bethune-Cookman Athletics before traveling."
+    },
+    {
+      "school": "florida-a-m-university",
+      "title": "The teaching gym",
+      "deck": "The full name of the Al Lawson Center gives away what happens here between games.",
+      "refs": [
+        "hb-5"
+      ],
+      "body": [
+        "Florida A&M gives its basketball home a wonderfully specific description. The Alfred Lawson Jr. Multipurpose Center is also a teaching gymnasium. Students studying health, physical education and recreation share a building with the Rattlers’ basketball and volleyball teams.",
+        "The center was completed in 2009 and bears the name of a Florida A&M graduate who became a legislator. On your way to a seat, pick one thing on the floor you’d want a teacher to show you. See if you can spot a player demonstrating it at full speed during warmups."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Al Lawson Center",
+      "id": "florida-a-m-university-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Florida A&M Athletics before traveling."
+    },
+    {
+      "school": "jackson-state-university",
+      "title": "A working day at the Williams Center",
+      "deck": "The Tigers’ home holds a good deal of campus life behind the seats.",
+      "refs": [
+        "hb-8"
+      ],
+      "body": [
+        "Jackson State’s basketball teams have a home big enough for 8,000 spectators. The Lee E. Williams Athletics and Assembly Center dates to 1981. Tucked into the same building are the offices, meeting spaces and training rooms where people prepare for those crowds.",
+        "Try a little exercise while you wait for tipoff. Start with the five players about to take the floor. How many other jobs can you spot from your seat? Now imagine how many people finished their part of the day’s work before the doors ever opened."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Lee E. Williams Athletics and Assembly Center",
+      "id": "jackson-state-university-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Jackson State Athletics before traveling."
+    },
+    {
+      "school": "mississippi-valley-state-university",
+      "title": "Back in Harrison",
+      "deck": "A four-year gap separates two chapters of basketball in Itta Bena.",
+      "refs": [
+        "hb-11"
+      ],
+      "body": [
+        "If you’re comparing memories with a Mississippi Valley State graduate, ask what year they arrived. The answer could change the whole conversation about where they watched basketball.",
+        "The R.W. Harrison HPER Complex opened in 1977 and hosted both teams through 2012. Play resumed there in 2016 after a renovation that included new technology classrooms. A student could have spent much of a college career in Itta Bena during that interval.",
+        "Ask a fan who saw both versions what they noticed first when they walked back inside. Was their old seat still there?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "R.W. Harrison HPER Complex",
+      "id": "mississippi-valley-state-university-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Mississippi Valley State Athletics before traveling."
+    },
+    {
+      "school": "southern-university-baton-rouge",
+      "title": "Meet at the Mini-Dome",
+      "deck": "In Baton Rouge, the same building can hold a family’s high school and college celebrations.",
+      "refs": [
+        "hb-14"
+      ],
+      "body": [
+        "Southern’s F.G. Clark Activity Center opened in 1975. Ask for the Mini-Dome and you’re talking about the same place. Along with basketball, it hosts area high school graduations and Southern’s own commencement ceremonies.",
+        "Imagine the collection of photographs one Baton Rouge family could take here. A high school senior in a cap and gown. A first-year student in a crowd at a Jaguars game. A Southern graduate looking back up into the seats. If you come for a game, pick a spot outside where you’d like to take a picture again in four years."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "F.G. Clark Activity Center",
+      "id": "southern-university-baton-rouge-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Southern Athletics before traveling."
+    },
+    {
+      "school": "coppin-state-university",
+      "title": "A Baltimore sellout",
+      "deck": "A photograph from December 2023 shows what 4,100 basketball seats can look like on a big night.",
+      "refs": [
+        "hb-17"
+      ],
+      "body": [
+        "On Coppin State’s facilities page, there’s a picture worth finding before a visit. It shows the crowd when the Eagles hosted LSU for a sold-out women’s game on December 20, 2023. See if you can pick out where you’d like to sit.",
+        "The Physical Education Complex opened in 2009. Along with the basketball seats, the complex includes a swimming pool, dance space and an outdoor track. If you’re traveling with children who like different sports, let each one plan a different afternoon on the same piece of campus."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Physical Education Complex",
+      "id": "coppin-state-university-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Coppin State Athletics before traveling."
+    },
+    {
+      "school": "delaware-state-university",
+      "title": "Seven forty-one in Dover",
+      "deck": "A number on the game clock can be a little piece of Delaware State history.",
+      "refs": [
+        "hb-37",
+        "hb-19-2"
+      ],
+      "body": [
+        "Memorial Hall dates to 1982. Both Delaware State basketball teams and the volleyball team have called it home. Here’s a small game to play from the stands during a women’s game in Dover.",
+        "Watch the second-quarter clock for 7:41. That’s the time Delaware State recorded for the fast-break basket that put NaJai Pollard ahead of Shervon Hunter on the school scoring list in 2019. Pick the end where you think you’d have had the best view of an outlet pass. Can you see the passer and the runner at the same time?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Memorial Hall",
+      "id": "delaware-state-university-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Delaware State Athletics before traveling."
+    },
+    {
+      "school": "howard-university",
+      "title": "A Hall of Fame inside the Burr",
+      "deck": "A first visit to Howard basketball can double as a trip through school history.",
+      "refs": [
+        "hb-23"
+      ],
+      "body": [
+        "A Howard fan who tells you to meet at the Burr is sending you to a room with 2,700 seats and a building with a lot more going on inside. Burr Gymnasium houses the school’s Athletics Hall of Fame as well as a separate practice space.",
+        "If the displays are accessible during your visit, choose a name you haven’t heard before. Let someone else choose a different sport. By the time you settle in for basketball, you’ll each have a Howard athlete to introduce to the other person."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Burr Gymnasium",
+      "id": "howard-university-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Howard Athletics before traveling."
+    },
+    {
+      "school": "norfolk-state-university",
+      "title": "Four sides to the same play",
+      "deck": "A trip around Echols Hall offers four views of the action overhead.",
+      "refs": [
+        "hb-26"
+      ],
+      "body": [
+        "Joseph Echols spent more than two decades working on athletics, health and physical education at Norfolk State. The building named for him opened in November 1982. Fans who saw those first games would have to look up to see one of the biggest changes since then.",
+        "In 2016, Norfolk State installed a four-sided video board as part of a new picture and sound system. Before tipoff, compare the view from your section with the one across the floor. You can be looking at opposite sides of the same screen arrangement and still disagree about who touched the ball last."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Joseph G. Echols Memorial Hall",
+      "id": "norfolk-state-university-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Norfolk State Athletics before traveling."
+    },
+    {
+      "school": "north-carolina-central-university",
+      "title": "Two names over one floor",
+      "deck": "The names at North Carolina Central’s arena connect Durham civic life with a basketball classroom.",
+      "refs": [
+        "hb-29"
+      ],
+      "body": [
+        "The arena opened in 1950. Its two names give visitors a useful introduction to people who helped shape North Carolina Central. Richard L. McDougald was an alumnus and civic leader. John B. McLendon was a professor, department chair and basketball coach.",
+        "McLendon had already led the school to a CIAA championship in 1941, when it was called North Carolina College. Years later he won three straight NAIA titles at Tennessee State. If you’ve visited the basketball court in Nashville that also carries his name, you’ve followed a little of the coach’s route."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "McDougald-McLendon Arena",
+      "id": "north-carolina-central-university-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with North Carolina Central Athletics before traveling."
+    },
+    {
+      "school": "university-of-maryland-eastern-shore",
+      "title": "Homecoming at Hytche",
+      "deck": "The name on the building recalls 36 years of work in Princess Anne.",
+      "refs": [
+        "hb-38",
+        "hb-49"
+      ],
+      "body": [
+        "In November 2026, Maryland Eastern Shore welcomed the University of the District of Columbia for a women’s homecoming game at the Hytche Center. For returning graduates, the name on the building might have been as familiar as the school colors.",
+        "William P. Hytche spent 36 years at the university, 21 as its top administrator. He oversaw the move into NCAA Division I. The school named the athletic center for him in 1996. If you’re visiting with an alum, ask what the campus looked like the first time they walked across it."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "William P. Hytche Athletic Center",
+      "id": "university-of-maryland-eastern-shore-basketball-visit",
+      "visit": "Confirm the game location, tipoff and ticket information with Maryland Eastern Shore Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "hb-33-2": [
+      "Bethune-Cookman Athletics · Kyle O’Quinn’s senior year",
+      "https://bcuathletics.com/honors/hall-of-fame/jerome-hamler/6"
+    ],
+    "hb-1": [
+      "Bethune-Cookman Athletics · Jerome Hamler in the Hall of Fame",
+      "https://bcuathletics.com/honors/hall-of-fame/erma-jones/31"
+    ],
+    "hb-2": [
+      "Bethune-Cookman Athletics · Erma Jones in the Hall of Fame",
+      "https://bcuathletics.com/facilities/moore-gymnasium/6"
+    ],
+    "hb-3-2": [
+      "Florida A&M Athletics · Diamond Johnson reaches 2,000",
+      "https://famuathletics.com/honors/hall-of-fame/terrence-woods/213"
+    ],
+    "hb-4": [
+      "Florida A&M Athletics · Moore Gymnasium history",
+      "https://famuathletics.com/hof.aspx?hof=300"
+    ],
+    "hb-5": [
+      "Florida A&M Athletics · Terrence Woods in the Hall of Fame",
+      "https://famuathletics.com/facilities/al-lawson-center/2"
+    ],
+    "hb-43": [
+      "Jackson State Athletics · Fifty years of women’s basketball",
+      "https://gojsutigers.com/story.aspx?file_date=9-21-2022&filename=general-stellar-legends-to-be-inducted-into-jackson-state-sports-hall-of-fame"
+    ],
+    "hb-7": [
+      "Jackson State Athletics · Jasmine Grice in the Hall of Fame",
+      "https://gojsutigers.com/news/2022/4/11/womens-basketball-williams-holliday-selected-in-wnba-draft-1st-hbcu-player-drafted-since-2002.aspx"
+    ],
+    "hb-8": [
+      "Jackson State Athletics · Al Lawson Center",
+      "https://gojsutigers.com/facilities/lee-e-williams-athletic-and-assembly-center/9?path=general"
+    ],
+    "hb-9": [
+      "Mississippi Valley State Athletics · The Johnson family at Jackson State",
+      "https://mvsusports.com/news/2018/7/27/mens-basketball-lafeyette-stribling-highlights-weekend-of-champions.aspx"
+    ],
+    "hb-39-2": [
+      "Mississippi Valley State Athletics · Two conference titles for Johnson",
+      "https://mvsusports.com/news/2026/1/8/womens-basketball-lewis-logs-double-double-at-texas-southern.aspx"
+    ],
+    "hb-11": [
+      "Mississippi Valley State Athletics · Williams-Holliday’s draft selection",
+      "https://mvsusports.com/facilities/r-w-harrison-hper-complex/11"
+    ],
+    "hb-12": [
+      "Southern Athletics · Lee E. Williams Athletics and Assembly Center",
+      "https://gojagsports.com/news/2006/3/12/205306287.aspx"
+    ],
+    "hb-40": [
+      "Southern Athletics · NaJai Pollard’s record basket",
+      "https://gojagsports.com/news/2025/3/20/southern-makes-history-by-knocking-off-uc-san-diego-in-the-ncaa-womens-basketball-tournament-first-four.aspx?path=wbball"
+    ],
+    "hb-14": [
+      "Southern Athletics · Lafayette Stribling’s career",
+      "https://gojagsports.com/facilities/f-g-clark-activity-center/3"
+    ],
+    "hb-15-2": [
+      "Coppin State Athletics · Echols Hall history",
+      "https://coppinstatesports.com/news/2015/2/12/MBB_0212154300"
+    ],
+    "hb-15-1": [
+      "Coppin State Athletics · The 1989 national championship",
+      "https://coppinstatesports.com/news/2020/9/18/mens-basketball-pair-of-coppin-moments-featured-as-part-of-meacs-50th-anniversary-celebration.aspx"
+    ],
+    "hb-16": [
+      "Coppin State Athletics · Nairobi Lewis at Texas Southern",
+      "https://coppinstatesports.com/honors/hall-of-fame/rashida-suber/35"
+    ],
+    "hb-17": [
+      "Coppin State Athletics · Harrison Complex renovation",
+      "https://coppinstatesports.com/sports/2015/6/2/GEN_0602153018.aspx"
+    ],
+    "hb-36": [
+      "Delaware State Athletics · Rashida Suber in the Hall of Fame",
+      "https://dsuhornets.com/news/2020/3/18/mens-basketball-a-look-back-scrappy-hornets-fall-to-duke-in-ncaa-tourney.aspx"
+    ],
+    "hb-19-2": [
+      "Delaware State Athletics · Cassie King’s career highlights",
+      "https://dsuhornets.com/news/2019/2/11/211790371.aspx"
+    ],
+    "hb-37": [
+      "Delaware State Athletics · Physical Education Complex",
+      "https://static.dsuhornets.com/custompages/pdf/2011-12_media_center/football/2011footballmediaguide/section8.pdf#page=9"
+    ],
+    "hb-21-1": [
+      "Howard Athletics · McDougald-McLendon Arena history",
+      "https://hubison.com/news/2026/3/17/mens-basketball-mens-hoops-makes-history-in-win-over-umbc.aspx"
+    ],
+    "hb-22-2": [
+      "Howard Athletics · The 1974 NIT team",
+      "https://hubison.com/news/2024/1/31/womens-basketball-howard-womens-basketball-50th-anniversary-celebration-to-be-held-feb-3"
+    ],
+    "hb-48": [
+      "Howard Athletics · Burr Gymnasium",
+      "https://hubison.com/sports/womens-basketball/roster/saadia-doyle/1782"
+    ],
+    "hb-23": [
+      "Howard Athletics · 2006 SWAC championship",
+      "https://hubison.com/facilities/burr-gymnasium/1"
+    ],
+    "hb-41-1": [
+      "Norfolk State Athletics · Sondra Cockfield’s passing record",
+      "https://nsuspartans.com/news/2012/12/12/MBB_1212123535"
+    ],
+    "hb-41": [
+      "Norfolk State Athletics · Memorial Hall facilities guide (PDF)",
+      "https://nsuspartans.com/news/2012/8/10/MBB_0810123810"
+    ],
+    "hb-25-2": [
+      "Norfolk State Athletics · William P. Hytche’s legacy",
+      "https://nsuspartans.com/news/2025/3/1/womens-basketball-johnson-surpasses-2-000-career-points-in-88-57-win-at-south-carolina-state.aspx?path=wgolf"
+    ],
+    "hb-46": [
+      "Norfolk State Athletics · Saadia Doyle’s junior season",
+      "https://nsuspartans.com/news/2025/4/24/womens-basketball-johnson-inks-training-camp-contract-with-wnbas-minnesota-lynx.aspx"
+    ],
+    "hb-26": [
+      "Norfolk State Athletics · 2025 First Four against UC San Diego",
+      "https://nsuspartans.com/sports/2021/7/7/joseph-g-echols-memorial-hall.aspx"
+    ],
+    "hb-27-1": [
+      "North Carolina Central Athletics · Homecoming game in Princess Anne",
+      "https://nccueaglepride.com/news/2020/3/25/on-this-date-nccu-mens-basketball-wins-national-championship.aspx"
+    ],
+    "hb-28": [
+      "North Carolina Central Athletics · F.G. Clark Activity Center",
+      "https://nccueaglepride.com/news/2021/1/12/womens-basketball-nccus-cassie-king-to-be-inducted-into-ciaa-john-b-mclendon-hall-of-fame"
+    ],
+    "hb-29": [
+      "North Carolina Central Athletics · The 1996–97 Eagles",
+      "https://nccueaglepride.com/sports/2010/6/11/MBB_0611103023.aspx?id=2"
+    ],
+    "hb-42": [
+      "Maryland Eastern Shore Athletics · The Bison’s first NCAA win",
+      "https://umeshawksports.com/honors/hawks-hall-of-fame/ernie-neal/84?path=mvb"
+    ],
+    "hb-31": [
+      "Maryland Eastern Shore Athletics · The upset in Pittsburgh",
+      "https://umeshawksports.com/news/2013/11/26/FIFTY_SHADES_OF_MAROON_AND_GRAY_SONDRA_COCKFIELD"
+    ],
+    "hb-38": [
+      "Maryland Eastern Shore Athletics · A look back at Duke in 2005",
+      "https://umeshawksports.com/news/2012/1/26/UMES_ANNOUNCES_2012_ATHLETIC_HALL_OF_FAME_CLASS"
+    ],
+    "hb-49": [
+      "Maryland Eastern Shore Athletics · The Missouri upset",
+      "https://umeshawksports.com/sports/womens-basketball/stats/2026-2027/university-of-the-district-of-columbia-homecoming/boxscore/16109"
+    ]
+  }
+}
