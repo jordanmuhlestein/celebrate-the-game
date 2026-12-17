@@ -1,0 +1,2431 @@
+{
+  "schools": {
+    "davidson-college": {
+      "label": "Davidson",
+      "name": "Davidson College",
+      "color": "#D42121"
+    },
+    "duquesne-university": {
+      "label": "Duquesne",
+      "name": "Duquesne University",
+      "color": "#BA0C2F"
+    },
+    "fordham-university": {
+      "label": "Fordham",
+      "name": "Fordham University",
+      "color": "#72253D"
+    },
+    "george-mason-university": {
+      "label": "George Mason",
+      "name": "George Mason University",
+      "color": "#005239"
+    },
+    "george-washington-university": {
+      "label": "George Washington",
+      "name": "George Washington University",
+      "color": "#002D62"
+    },
+    "la-salle-university": {
+      "label": "La Salle",
+      "name": "La Salle University",
+      "color": "#003356"
+    },
+    "loyola-university-chicago": {
+      "label": "Loyola Chicago",
+      "name": "Loyola University Chicago",
+      "color": "#5A0722"
+    },
+    "saint-joseph-s-university": {
+      "label": "Saint Joseph’s",
+      "name": "Saint Joseph's University",
+      "color": "#9E1B32"
+    },
+    "saint-louis-university": {
+      "label": "Saint Louis",
+      "name": "Saint Louis University",
+      "color": "#003DA5"
+    },
+    "st-bonaventure-university": {
+      "label": "St. Bonaventure",
+      "name": "St. Bonaventure University",
+      "color": "#4E3227"
+    },
+    "university-of-dayton": {
+      "label": "Dayton",
+      "name": "University of Dayton",
+      "color": "#D50032"
+    },
+    "university-of-rhode-island": {
+      "label": "Rhode Island",
+      "name": "University of Rhode Island",
+      "color": "#68ABE8"
+    },
+    "university-of-richmond": {
+      "label": "Richmond",
+      "name": "University of Richmond",
+      "color": "#990000"
+    },
+    "virginia-commonwealth-university": {
+      "label": "VCU",
+      "name": "Virginia Commonwealth University",
+      "color": "#000000"
+    },
+    "belmont-university": {
+      "label": "Belmont",
+      "name": "Belmont University",
+      "color": "#001D54"
+    },
+    "bradley-university": {
+      "label": "Bradley",
+      "name": "Bradley University",
+      "color": "#E11837"
+    },
+    "drake-university": {
+      "label": "Drake",
+      "name": "Drake University",
+      "color": "#0E3F75"
+    },
+    "illinois-state-university": {
+      "label": "Illinois State",
+      "name": "Illinois State University",
+      "color": "#CE1126"
+    },
+    "indiana-state-university": {
+      "label": "Indiana State",
+      "name": "Indiana State University",
+      "color": "#224E92"
+    },
+    "murray-state-university": {
+      "label": "Murray State",
+      "name": "Murray State University",
+      "color": "#002144"
+    },
+    "southern-illinois-university-at-carbondale": {
+      "label": "Southern Illinois",
+      "name": "Southern Illinois University at Carbondale",
+      "color": "#6C0633"
+    },
+    "university-of-evansville": {
+      "label": "Evansville",
+      "name": "University of Evansville",
+      "color": "#470A68"
+    },
+    "university-of-illinois-chicago": {
+      "label": "UIC",
+      "name": "University of Illinois Chicago",
+      "color": "#001E62"
+    },
+    "university-of-northern-iowa": {
+      "label": "Northern Iowa",
+      "name": "University of Northern Iowa",
+      "color": "#500778"
+    },
+    "valparaiso-university": {
+      "label": "Valparaiso",
+      "name": "Valparaiso University",
+      "color": "#5C3000"
+    },
+    "loyola-marymount-university": {
+      "label": "Loyola Marymount",
+      "name": "Loyola Marymount University",
+      "color": "#AB0C2F"
+    },
+    "pepperdine-university": {
+      "label": "Pepperdine",
+      "name": "Pepperdine University",
+      "color": "#0A2240"
+    },
+    "saint-mary-s-college-of-california": {
+      "label": "Saint Mary’s",
+      "name": "Saint Mary's College of California",
+      "color": "#D82732"
+    },
+    "santa-clara-university": {
+      "label": "Santa Clara",
+      "name": "Santa Clara University",
+      "color": "#862633"
+    },
+    "seattle-university": {
+      "label": "Seattle U",
+      "name": "Seattle University",
+      "color": "#AA0000"
+    },
+    "university-of-denver": {
+      "label": "Denver",
+      "name": "University of Denver",
+      "color": "#BA0C2F"
+    },
+    "university-of-portland": {
+      "label": "Portland",
+      "name": "University of Portland",
+      "color": "#1E1656"
+    },
+    "university-of-san-diego": {
+      "label": "San Diego",
+      "name": "University of San Diego",
+      "color": "#75BEE9"
+    },
+    "university-of-san-francisco": {
+      "label": "San Francisco",
+      "name": "University of San Francisco",
+      "color": "#00543C"
+    },
+    "university-of-the-pacific": {
+      "label": "Pacific",
+      "name": "University of the Pacific",
+      "color": "#E65300"
+    }
+  },
+  "articles": {
+    "davidson-college-men": {
+      "school": "davidson-college",
+      "title": "Five points at halftime",
+      "deck": "Stephen Curry’s second half against Georgetown is worth watching from the other bench.",
+      "refs": [
+        "league-420"
+      ],
+      "body": [
+        "Imagine looking down the Georgetown bench at halftime in Raleigh. The Hoyas have held Davidson’s Stephen Curry to five points. How much of your plan do you change?",
+        "That’s the question to keep in mind when you watch the second half of this 2008 NCAA tournament game. Curry, then a sophomore, scored 25 more. Davidson came back to win 74–70 and earned a trip to the Sweet Sixteen.",
+        "For an unusual souvenir of that afternoon, read the account preserved by Georgetown. There’s a generosity in keeping the story of another school’s great day on your own shelf."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "davidson-college-women": {
+      "school": "davidson-college",
+      "title": "The three jobs of Sophia Aleksandravicius",
+      "deck": "Davidson’s senior led her conference in three different parts of the game.",
+      "refs": [
+        "league-421"
+      ],
+      "body": [
+        "Start a possession with Sophia Aleksandravicius protecting the basket. She might get a hand on the shot. If the ball comes off the rim, she might be the one to grab it. Then follow her downcourt and see who gets the ball inside.",
+        "As a Davidson senior, Aleksandravicius led the Southern Conference in blocked shots, rebounds and scoring. When she graduated, the Wildcats had new career marks in all three categories, including 339 blocks.",
+        "Try following one player for that whole journey. It changes how much of a basketball game you can see in the few seconds before the scoreboard changes."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "duquesne-university-men": {
+      "school": "duquesne-university",
+      "title": "The first three in Omaha",
+      "deck": "One opening possession connected three generations of Duquesne tournament fans.",
+      "refs": [
+        "league-422"
+      ],
+      "body": [
+        "The first time Duquesne had the ball against BYU in Omaha, Dae Dae Grant made a three. The Dukes scored the first nine points of the game. For someone seeing Duquesne in the NCAA men’s tournament for the first time, it looked like the most natural place in the world for them to be.",
+        "Ask a longtime fan how long they’d waited. Duquesne had last appeared in the field in 1977. Its last win had come in 1969.",
+        "BYU closed the distance, but the Dukes held on 71–67. On March 21, 2024, a whole new group of Duquesne families finally had a tournament victory they could describe from memory."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "duquesne-university-women": {
+      "school": "duquesne-university",
+      "title": "Three views of ninety-seven",
+      "deck": "Duquesne’s 2016 tournament win looks different depending on which player you follow.",
+      "refs": [
+        "league-481"
+      ],
+      "body": [
+        "Start with Deva’Nyar Workman. Against Seton Hall in Storrs, Connecticut, she scored 25 points and collected 12 rebounds. Seven of those rebounds came at Duquesne’s offensive end, giving the Dukes another chance to score.",
+        "Now follow April Robinson. Alongside her 15 points, she handed out seven assists and made all five of her free throws. Then find Kadri-Ann Lass in the box score. She got to 20 points without taking a free throw.",
+        "The Dukes won 97–76. Give three people those three assignments on a replay and compare notes. How many times did the play one person remembers begin with something another noticed?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "fordham-university-men": {
+      "school": "fordham-university",
+      "title": "A winter the Bronx remembers",
+      "deck": "Digger Phelps and the Rams put together a 26-win season in 1970–71.",
+      "refs": [
+        "league-472"
+      ],
+      "body": [
+        "If someone tells you they saw Fordham lose three times in the winter of 1970–71, they saw every loss the Rams had all season.",
+        "Digger Phelps’ team went 26–3 and earned a place in the national top ten. In the opening round of the NCAA tournament, Fordham beat Furman. For a student who had spent the winter watching the Rams, a team familiar enough to recognize during warmups was now one of the country’s best.",
+        "The next question for a fan who was there is an easy one. At what point that winter did you start checking the national rankings for Fordham?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "fordham-university-women": {
+      "school": "fordham-university",
+      "title": "Four years in the starting five",
+      "deck": "Samantha Clark made a habit of being there when the ball came down.",
+      "refs": [
+        "league-307"
+      ],
+      "body": [
+        "A student who arrived at Fordham the same autumn as Samantha Clark could watch her start for the Rams through four years of college. In that time Clark scored 1,263 points, blocked 149 shots and gathered 946 rebounds.",
+        "It’s the last number that offers a good seatmate’s game at Rose Hill. When a shot leaves a player’s hand, both of you pick the person you think will come down with the ball. Make your choices before it reaches the rim.",
+        "Watch for the player who’s already moving into place. A rebound can look like a lucky bounce until the same person gets there all afternoon."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "george-mason-university-men": {
+      "school": "george-mason-university",
+      "title": "Twenty miles from Fairfax",
+      "deck": "George Mason found a little bit of home on the way to the 2006 Final Four.",
+      "refs": [
+        "league-473"
+      ],
+      "body": [
+        "Twenty miles is a distance a lot of families around Washington might travel for an ordinary weekend game. In March 2006, roughly that distance separated George Mason’s campus from a chance to play for a place in the Final Four.",
+        "The Patriots were an 11 seed. Connecticut was a No. 1. A crowd close to Fairfax got behind Mason, and when regulation ended, the teams still needed five more minutes.",
+        "Mason won 86–84. Find the two schools on the bracket, then find Fairfax and Washington on a map. One picture tells you how unlikely the matchup looked. The other helps explain the sound in the building."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "george-mason-university-women": {
+      "school": "george-mason-university",
+      "title": "The first trophy and three names",
+      "deck": "George Mason’s first Atlantic 10 women’s title left room on the honors list for three Patriots.",
+      "refs": [
+        "league-476"
+      ],
+      "body": [
+        "When the Atlantic 10 picked its all-championship team in 2025, George Mason fans had three chances to cheer. Zahirah Walton, Paula Suárez and Nalani Kaysia all made the list.",
+        "Walton averaged 16 points across the tournament and earned its most outstanding player award. Kaysia came close to a double-double in each of the Patriots’ three games. Together they helped Mason finish the job in Henrico, Virginia, with a 73–58 win against Saint Joseph’s.",
+        "It was the first Atlantic 10 championship for the women from Fairfax. For the first team picture with that trophy, three teammates had a particularly good reason to squeeze into the same frame."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "george-washington-university-men": {
+      "school": "george-washington-university",
+      "title": "The photograph at the Garden",
+      "deck": "Two George Washington seniors found each other at the end of a championship run.",
+      "refs": [
+        "league-425"
+      ],
+      "body": [
+        "In George Washington’s photograph from the end of the 2016 NIT, Joe McDonald and Kevin Larsen have their arms around each other. It’s a good place to start the story of a team’s last game together.",
+        "Larsen scored 18 points at Madison Square Garden. McDonald added 13. The two seniors helped GW beat Valparaiso 76–60 and finish the winningest season the program had known with its first postseason title.",
+        "Most of the photographs we keep from basketball games show somebody trying to get away from a defender. This one catches the instant when two teammates finally get to stand still."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "george-washington-university-women": {
+      "school": "george-washington-university",
+      "title": "Seventy-six games in the Buff and Blue",
+      "deck": "Jonquel Jones made a short stretch of college basketball count in Washington.",
+      "refs": [
+        "league-313"
+      ],
+      "body": [
+        "Start with the number of games Jonquel Jones played for George Washington. There were 76. Now consider what fit inside them. More than a thousand points, eight hundred rebounds and a hundred blocked shots.",
+        "GW counts Jones among just three players to reach all three marks in a career. In 2016 she became the program’s first WNBA first-round selection, taken sixth overall.",
+        "Watch a young center go from contesting a shot to chasing the rebound. In the time it takes a fan to clap once, she may already have started a second job. That’s a useful way to picture those 76 games."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "la-salle-university-men": {
+      "school": "la-salle-university",
+      "title": "A trophy two years apart",
+      "deck": "Tom Gola came back to La Salle in a different seat after helping the Explorers win two national tournaments.",
+      "refs": [
+        "league-315"
+      ],
+      "body": [
+        "The first time through Tom Gola’s La Salle story, start in 1952. Gola was a college player helping the Explorers win the National Invitation Tournament. Two years later he helped bring home the NCAA championship.",
+        "Now skip ahead to 1968. Gola was back at La Salle, this time as the head coach. Imagine being a young player at his first practice. How long would you wait before asking him about those two Marches?",
+        "When La Salle unveiled a statue of Gola, the people invited included men who had played alongside him and men who had played for him. Few team reunions can cover that much ground."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "la-salle-university-women": {
+      "school": "la-salle-university",
+      "title": "Captain of both columns",
+      "deck": "Maureen Kramer led La Salle in scoring and rebounding in her final season.",
+      "refs": [
+        "league-316"
+      ],
+      "body": [
+        "In 105 games for La Salle, Maureen Kramer scored 1,502 points. At the time, no woman had scored more for the Explorers. Nearly a third of those points came in a single season, her last.",
+        "As a senior captain, Kramer scored 496 points and gathered 268 rebounds. Both totals led the team. The Big 5 eventually made room for her in its Hall of Fame, too.",
+        "When you watch a captain lead a huddle, follow her through the next possession. Sometimes the clearest instruction a teammate can give is to be the first one after a missed shot."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "loyola-university-chicago-men": {
+      "school": "loyola-university-chicago",
+      "title": "The photograph before tipoff",
+      "deck": "In March 1963, two captains shook hands in East Lansing.",
+      "refs": [
+        "league-483",
+        "league-534",
+        "league-478"
+      ],
+      "body": [
+        "The photograph shows Joe Dan Gold of Mississippi State and Jerry Harkness of Loyola Chicago shaking hands. It’s the kind of moment that happens before countless basketball games. On March 15, 1963, it took extraordinary effort just to get both teams onto the same floor.",
+        "An unwritten rule in Mississippi had kept the all-white team from competing against integrated opponents in the postseason. Loyola coach George Ireland started four Black players. That night in East Lansing, the two schools met in the NCAA regional semifinal.",
+        "Loyola went on to win the national championship. Mississippi State keeps a copy of the handshake photograph in its own archives. Take a moment with it before looking at the bracket. Both schools have a place in this story."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "loyola-university-chicago-women": {
+      "school": "loyola-university-chicago",
+      "title": "Five hundred thirty-four quiet points",
+      "deck": "More than a third of Sherry Metz’s Loyola points came with the clock stopped.",
+      "refs": [
+        "league-319-1"
+      ],
+      "body": [
+        "Count a point every time Sherry Metz stepped to the line for Loyola and made a free throw. By the end of her college career, you’d have counted 534.",
+        "Metz scored 1,482 points in all. That puts more than a third of her scoring in a place where the crowd has time to settle, the other players have time to line up and the shooter has time to think.",
+        "Try borrowing a free-throw routine from a Rambler on your next visit. Pay attention to the feet, the dribbles and the last look at the rim. Which part stays the same after a miss?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "saint-joseph-s-university-men": {
+      "school": "saint-joseph-s-university",
+      "title": "The last home game of a perfect regular season",
+      "deck": "Four Saint Joseph’s seniors had a farewell and a celebration on the same night.",
+      "refs": [
+        "league-484"
+      ],
+      "body": [
+        "Before the game, the people on Hawk Hill had four names to celebrate. Jameer Nelson, Tyrone Barley, Brian Jesiolowski and Rob Hartshorn were playing their last home game for Saint Joseph’s.",
+        "After the game, the whole team came back into the spotlight. The Hawks had beaten St. Bonaventure 82–50 and closed the regular season 27–0. The date was March 2, 2004.",
+        "It’s easy to remember the zero. Give the four names a turn, too. For those seniors, the same room where they had learned to play together was the place where an entire regular season ended without a loss."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "saint-joseph-s-university-women": {
+      "school": "saint-joseph-s-university",
+      "title": "Eighteen boards from a thousand",
+      "deck": "Teresa Carmichael filled two columns of the Saint Joseph’s record book.",
+      "refs": [
+        "league-322-2"
+      ],
+      "body": [
+        "Teresa Carmichael finished with 982 rebounds for Saint Joseph’s. If you find yourself doing the subtraction to see how far that was from a thousand, pause for a moment. She had already set the school record.",
+        "Carmichael also set the Hawks’ career scoring mark with 1,671 points. In her final season alone she scored 587, another school best at the time.",
+        "Try keeping an eye on the player who goes after a teammate’s miss. A rebound that gets passed straight back out to a shooter can be easy to overlook. The person keeping the book has to see every one."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "saint-louis-university-men": {
+      "school": "saint-louis-university",
+      "title": "Easy Ed stayed in St. Louis",
+      "deck": "Ed Macauley gave his hometown a tournament champion in 1948.",
+      "refs": [
+        "league-474"
+      ],
+      "body": [
+        "For a child growing up in St. Louis, following Ed Macauley’s basketball career didn’t require learning a new college town. The player people called Easy Ed grew up in the city and played for Saint Louis University.",
+        "In 1948, Macauley led the Billikens to the National Invitation Tournament title. He was named the tournament’s most valuable player. A career that would eventually take him into the Basketball Hall of Fame had started close enough for his neighbors to follow.",
+        "Ask a Billikens fan which player from the area they first saw in a high school gym. There’s a special pleasure in getting to keep cheering when the jersey changes."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "saint-louis-university-women": {
+      "school": "saint-louis-university",
+      "title": "A short ride to a national title",
+      "deck": "The Billikens won the 2024 WNIT with two teammates separated by a single point.",
+      "refs": [
+        "league-428"
+      ],
+      "body": [
+        "The final stop on Saint Louis’ 2024 Women’s National Invitation Tournament run was just across the Mississippi River in Edwardsville, Illinois. A national championship game had landed within driving distance of home.",
+        "Kyla McMakin scored 20 against Minnesota. Peyton Kennedy, the tournament’s most valuable player, scored 19. The Billikens won 69–50 inside SIUE’s First Community Arena.",
+        "Look up the two campuses on a map. For a Saint Louis family that had followed the team all winter, the trip to see the Billikens lift a national trophy could fit comfortably into a Saturday afternoon."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "st-bonaventure-university-men": {
+      "school": "st-bonaventure-university",
+      "title": "The shoes are only the beginning",
+      "deck": "Bob Lanier’s size 22 shoes are a memorable way into three seasons of St. Bonaventure basketball.",
+      "refs": [
+        "league-327-1"
+      ],
+      "body": [
+        "The first detail a child might remember about Bob Lanier is the size of his shoes. The Bonnies’ 6-foot-11 center wore a 22. The next detail worth knowing is what happened in his first varsity season.",
+        "St. Bonaventure went through the 1967–68 regular season without a loss. Lanier averaged more than 26 points and 15 rebounds. Two winters later, he was averaging 29 and 16 as the Bonnies earned a place in the Final Four.",
+        "If you’re making a little timeline of those teams, leave room around the edges for the fans who watched all three seasons. They saw a remarkable player get better."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "st-bonaventure-university-women": {
+      "school": "st-bonaventure-university",
+      "title": "Four winters on the glass",
+      "deck": "Sue Shay led St. Bonaventure in rebounds every year she played.",
+      "refs": [
+        "league-328"
+      ],
+      "body": [
+        "You’ll find her in the Bonnies’ Hall of Fame under Sue Shay-Danielewicz. Start with the two seasons she served as a co-captain. Then add the two seasons she led the team in scoring. Now ask which job she did for all four years.",
+        "Every winter, Shay finished at the top of the team’s rebounding list. She averaged 8.4 rebounds and 16.6 points over her career.",
+        "Give a young fan the job of tracking just one player on missed shots. After a quarter, compare how often she got the ball with how often she cleared a path for somebody else."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-dayton-men": {
+      "school": "university-of-dayton",
+      "title": "Three seconds in Buffalo",
+      "deck": "Vee Sanford gave Dayton the lead with just enough time left for one more scare.",
+      "refs": [
+        "league-477"
+      ],
+      "body": [
+        "Draw a line from Dayton to Columbus on a map of Ohio. Now follow the two men’s basketball teams all the way to Buffalo, New York. That’s where the NCAA tournament brought them together in March 2014.",
+        "With the Flyers down a point, Vee Sanford got to the basket. His layup put Dayton ahead 60–59. The clock still showed 3.8 seconds.",
+        "Count that out loud once. It sounds short until you’re waiting for the other team’s last chance to run out. Dayton held on, and Flyers fans had a new answer when someone asked about their favorite game against an Ohio neighbor."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-dayton-women": {
+      "school": "university-of-dayton",
+      "title": "Eight misses in an entire season",
+      "deck": "Andrea Hoover gave Dayton fans good reason to relax at the free-throw line.",
+      "refs": [
+        "league-331"
+      ],
+      "body": [
+        "In one season at Dayton, Andrea Hoover took 125 free throws. She missed eight. Write the other number down, 117, and you have the makings of a pretty demanding driveway challenge.",
+        "Hoover was also a guard who averaged 5.6 rebounds a game over her career. Her senior year took the Flyers past Iowa State, Kentucky and Louisville and into an NCAA regional final against Connecticut.",
+        "There’s a useful lesson in watching those two parts of her game together. A missed free throw was rare for Hoover. Being ready when somebody else missed was part of her everyday work."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-rhode-island-men": {
+      "school": "university-of-rhode-island",
+      "title": "Three opponents on the road to eight",
+      "deck": "Rhode Island’s 1998 tournament run makes a fine three-stop basketball quiz.",
+      "refs": [
+        "league-333"
+      ],
+      "body": [
+        "Give somebody the names Murray State, Kansas and Valparaiso. Ask what connects the three. One answer belongs to a group of Rhode Island Rams who spent March 1998 extending their season one game at a time.",
+        "The Rams beat all three, in that order, to reach the last eight teams in the NCAA men’s tournament. It was the deepest run the program had made.",
+        "In 2023 Rhode Island put the team into its Hall of Fame. Twenty-five years had passed. That’s long enough for someone who watched those games as a child to bring a child of their own to the celebration."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-rhode-island-women": {
+      "school": "university-of-rhode-island",
+      "title": "The point guard’s second total",
+      "deck": "Dayna Smith scored more than a thousand points and helped teammates score hundreds of baskets.",
+      "refs": [
+        "league-334"
+      ],
+      "body": [
+        "Dayna Smith made 184 three-pointers and scored 1,174 points for Rhode Island. Now set aside the baskets with her name beside them. Smith also handed out more than 750 assists.",
+        "Each of those assists needed a teammate to finish the job. Somewhere in the record of Smith’s four seasons, from 1992 to 1996, is a second story about all the players who caught her passes.",
+        "The Rams reached the NCAA tournament in 1996. To watch a point guard’s role in a run like that, follow her eyes a moment before the ball leaves her hands."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-richmond-men": {
+      "school": "university-of-richmond",
+      "title": "The first fifteen to beat a two",
+      "deck": "Richmond gave the bottom of the NCAA bracket a new possibility in 1991.",
+      "refs": [
+        "league-514"
+      ],
+      "body": [
+        "On March 14, 1991, Richmond went to College Park, Maryland, with a 15 beside its name. Syracuse had a 2. No team on the lower line of that matchup had ever won a first-round game in the NCAA men’s tournament.",
+        "The Spiders won 73–69. From then on, anyone picking a 15 seed to win could point to a real example.",
+        "If your family fills out brackets, save one question for the person willing to pick the longest shot. Who made you think it could happen? For a generation of fans in Richmond, there’s a very good chance the answer is a team from home."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-richmond-women": {
+      "school": "university-of-richmond",
+      "title": "The first five points in Henrico",
+      "deck": "Siobhan Ryan and Addie Budnik got Richmond started on a championship afternoon.",
+      "refs": [
+        "league-475"
+      ],
+      "body": [
+        "Siobhan Ryan got to the rim for a layup. Addie Budnik followed with a three. When Rhode Island answered, Ryan went back for another layup. Four minutes into the Atlantic 10 final in Henrico, the Spiders had seven points and a lead.",
+        "By the end, Richmond had won 65–51 and claimed its first Atlantic 10 women’s tournament title. The school’s previous conference tournament championship dated to 1991, in the Colonial Athletic Association.",
+        "Imagine sitting beside someone who had seen both teams. The first two baskets took only moments. For that fan, the wait between trophies had lasted 33 years."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "virginia-commonwealth-university-men": {
+      "school": "virginia-commonwealth-university",
+      "title": "Six down, then six threes",
+      "deck": "VCU’s route past Kansas changed direction just minutes into the game.",
+      "refs": [
+        "league-339-2"
+      ],
+      "body": [
+        "Kansas scored the first six points in the 2011 regional final. The Jayhawks were the last No. 1 seed still playing. In the stands, anyone who had picked them to advance might have felt pretty comfortable.",
+        "Then VCU went on a 31–11 run. The Rams hit six threes during that stretch, three of them by Brandon Rozzell. By halftime VCU had made nine shots from beyond the arc.",
+        "The Rams won 71–61 and headed to the Final Four. If you’re watching a replay with a young shooter, try picking out the passes that reached Rozzell just as he got his feet set."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "virginia-commonwealth-university-women": {
+      "school": "virginia-commonwealth-university",
+      "title": "A champion comes back to the bench",
+      "deck": "Taya Robinson returned to Richmond with a defender’s eye for the game.",
+      "refs": [
+        "league-432"
+      ],
+      "body": [
+        "Four times the Atlantic 10 put Taya Robinson on its all-defensive team. In 2021 she helped VCU win the conference tournament and take a place in the NCAA field. After college she went on to play professionally in Europe.",
+        "Then came a chance to see the Rams from another angle. VCU named Robinson an assistant coach in July 2025.",
+        "Imagine having a question about getting around a screen and being able to take it to someone who had done the job in your uniform. That’s a good reason to look down the sideline when you come back to see a new generation play."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "belmont-university-men": {
+      "school": "belmont-university",
+      "title": "The long way to Dayton",
+      "deck": "Kevin McClain gave generations of Belmont players a first to share.",
+      "refs": [
+        "league-342-1"
+      ],
+      "body": [
+        "A first-year student watching Belmont play Temple in Dayton in 2019 had been waiting a few months for March. For coach Rick Byrd and the players who had come through his program, the wait for this particular night stretched back years.",
+        "Kevin McClain, a senior from Jennings, Florida, scored 29 points. Belmont won 81–70 in the First Four. The Bruins had finally won a game in the NCAA Division I men’s tournament.",
+        "The school’s account makes a point of including the former players in that celebration. Imagine getting a message from an old teammate that night. How many years would you go back before you got around to talking about the score?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "belmont-university-women": {
+      "school": "belmont-university",
+      "title": "A different kind of thousand",
+      "deck": "Brandi Miller joined a club that had room for just two Bruins.",
+      "refs": [
+        "league-343"
+      ],
+      "body": [
+        "When Brandi Miller passed a thousand points and a thousand rebounds at Belmont, there was just one other Bruin who knew exactly what that took. Chrissie Herring had done it before her.",
+        "Those totals follow two very different rhythms. A good jump shot can add two or three points at once. Rebounds come one at a time. Every one requires another shot, another trip toward the ball and another chance for somebody else to get there first.",
+        "Look for Miller under Brandi Miller Renfroe in Belmont’s Hall of Fame. Her story gives you a second player to look up, too."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "bradley-university-men": {
+      "school": "bradley-university",
+      "title": "Two chants for one upset",
+      "deck": "The fans in red found a way to bring the rest of the Missouri Valley into Bradley’s celebration.",
+      "refs": [
+        "league-345-2"
+      ],
+      "body": [
+        "Listen past the final horn of Bradley’s 2006 NCAA tournament game against Kansas. The people who had come from Peoria in red were chanting two sets of initials. First came B-U. The other cheer was for the M-V-C.",
+        "The Missouri Valley Conference had received four tournament bids that spring, a decision that drew plenty of debate. Bradley, a 13 seed, had just beaten fourth-seeded Kansas 77–73. Marcellus Sommerville hit five threes and scored 21 points.",
+        "It was the Braves’ first win in the tournament in twenty years. In the middle of a celebration two decades in the making, their fans saved a little breath for the other schools in the Valley."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "bradley-university-women": {
+      "school": "bradley-university",
+      "title": "The fifth seed gets the first ticket",
+      "deck": "Bradley’s first trip to the women’s NCAA tournament went through Drake.",
+      "refs": [
+        "league-494"
+      ],
+      "body": [
+        "The number beside Bradley’s name at Hoops in the Heartland in 2021 was five. The number beside Drake’s was two. Both had made it to the championship game of the Missouri Valley women’s tournament.",
+        "The Braves scored 78 and held Drake to 70. When the game ended, the team from Peoria had earned something every previous generation of Bradley women had played without, a place in the NCAA tournament.",
+        "Go looking for Bradley in that year’s bracket with a young fan. Let them find the school before you explain why there’s no point looking for the same name in the women’s bracket from the year before."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "drake-university-men": {
+      "school": "drake-university",
+      "title": "Three jerseys and two banners",
+      "deck": "Drake found a way to bring its 1969 Final Four team back into the room forty years later.",
+      "refs": [
+        "league-503",
+        "league-522"
+      ],
+      "body": [
+        "Drake had a full evening planned for the fortieth anniversary of its trip to the Final Four. Before a game at the Knapp Center, the school would unveil two banners, one for the 1968–69 Bulldogs and another for their coach, Maury John.",
+        "At halftime came three more names. Drake chose to retire the numbers of Dolph Pulliam, Willie McCarter and Willie Wise. They had helped take the Bulldogs within three points of UCLA in the national semifinal, an 85–82 game.",
+        "Try telling that story in the order a child in the building would have learned it. First the team, then the coach, then three people who made the whole thing possible."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "drake-university-women": {
+      "school": "drake-university",
+      "title": "The week between 34 and 50",
+      "deck": "Two dates in Drake’s tournament record book are exactly seven days apart.",
+      "refs": [
+        "league-441"
+      ],
+      "body": [
+        "On March 14, 1982, Lorri Bauman scored 34 points in an NCAA tournament game for Drake. A week later, on March 21, she scored 50.",
+        "Put the two dates side by side. A child who came home from the first game and tried to match Bauman’s total in the driveway would have had just seven days before the target moved another 16 points.",
+        "Drake’s tournament records preserve both performances. The fifty is the one that catches your eye. The thirty-four tells you what an extraordinary week it was to follow the Bulldogs."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "illinois-state-university-men": {
+      "school": "illinois-state-university",
+      "title": "Thirty points, thirty-four times",
+      "deck": "Doug Collins made a remarkable scoring night a familiar sight at Illinois State.",
+      "refs": [
+        "league-351"
+      ],
+      "body": [
+        "Give an Illinois State player 30 points in a game and a young fan might save the ticket. A fan who saved one from every such night Doug Collins had for the Redbirds would need room for 34 tickets.",
+        "Collins averaged 29.1 points over three seasons and scored 2,240 in all. The year he became a consensus All-American, 1973, was his last as a college player.",
+        "For a sense of the distance between one great game and a career like that, try writing down one thing you remember about each game you see in a season. How many pages would it take to fit 34 favorite nights?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "illinois-state-university-women": {
+      "school": "illinois-state-university",
+      "title": "Three springs with Char Govan",
+      "deck": "Illinois State played in a national postseason tournament three years running with Govan on the floor.",
+      "refs": [
+        "league-352-2"
+      ],
+      "body": [
+        "The first and last brackets in this little stretch of Redbird history carry the same initials. Illinois State played in the WNIT in 1988 and again in 1990. In between came a trip to the NCAA tournament.",
+        "Char Govan played on all three teams. In 1990 she made the Gateway Conference first team and finished second in the voting for its player of the year.",
+        "If you’re searching the school’s Hall of Fame, look for Char Govan Bond. It’s a good starting place for a conversation with a graduate who remembers when the Redbirds played in the Gateway."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "indiana-state-university-men": {
+      "school": "indiana-state-university",
+      "title": "One ball for Bird and Magic",
+      "deck": "Thirty years after a championship game put them on opposite sides, two rivals shared an assignment.",
+      "refs": [
+        "league-354"
+      ],
+      "body": [
+        "Larry Bird led Indiana State into the 1979 national championship game against Magic Johnson and Michigan State. Thirty years later the people organizing the Final Four had a job in mind for both of them.",
+        "They invited Bird and Johnson to present the game ball together at the 2009 national final in Detroit. It was a wonderful assignment for two players who had spent so much time trying to take the ball away from each other.",
+        "Here’s a question for the ride home from Terre Haute. If your school could choose a pair of former opponents to carry a ball onto the court together, who would you call?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "indiana-state-university-women": {
+      "school": "indiana-state-university",
+      "title": "Three seasons on two teams",
+      "deck": "Amy Amstutz kept turning up on both of the Missouri Valley’s honors lists.",
+      "refs": [
+        "league-355"
+      ],
+      "body": [
+        "In 1997, the Missouri Valley picked Amy Amstutz for its first team and its all-defensive team. In 1998, it did the same. And in 1999, there was her name on both lists again.",
+        "At Indiana State, Amstutz led the Sycamores in scoring and rebounding for three straight years. Her college totals included 1,274 points and 660 rebounds.",
+        "Watch a player after she makes a basket. While the people around you are still applauding, she’s already got to find the person she’s guarding. For three years the coaches and voters in the Valley kept noticing that part, too."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "murray-state-university-men": {
+      "school": "murray-state-university",
+      "title": "The pass was worth watching",
+      "deck": "Ja Morant’s teammates finished 16 of his passes for baskets in Hartford.",
+      "refs": [
+        "league-541-2"
+      ],
+      "body": [
+        "If you watched only Ja Morant’s baskets against Marquette in the 2019 NCAA tournament, you’d see 17 points for Murray State. Now run the game back and follow the ball each time it leaves his hands on the way to a teammate.",
+        "Morant handed out 16 assists. Even if every one of those baskets had been worth only two points, his passes would have helped put another 32 on the board. He also collected 11 rebounds.",
+        "The Racers won 83–64 in Hartford. That triple-double belongs to one player in the record book. Sixteen times, somebody else had to finish the play."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "murray-state-university-women": {
+      "school": "murray-state-university",
+      "title": "The first thousand came at home",
+      "deck": "Ashley Hayes gave Murray State fans a milestone in January and a pair of spring celebrations.",
+      "refs": [
+        "league-358"
+      ],
+      "body": [
+        "On January 24, 2008, Ashley Hayes reached a thousand career points in a home game against Tennessee Tech. By the end of the season, the Ohio Valley Conference had named her its player of the year.",
+        "The following season, she won it again. No Racer had earned the award in consecutive seasons before Hayes. When she finished at Murray State in 2009, she had collected 935 rebounds alongside all those baskets.",
+        "Think of the kids who watched her reach a thousand that January. They got to come back the next winter and see what a conference player of the year did for an encore."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "southern-illinois-university-at-carbondale-men": {
+      "school": "southern-illinois-university-at-carbondale",
+      "title": "Four wins in New York",
+      "deck": "Southern Illinois brought a College Division team to the 1967 NIT and left with the title.",
+      "refs": [
+        "league-444"
+      ],
+      "body": [
+        "Try writing a four-game schedule for a team heading to New York. Start with Saint Peter’s. Add Duke, then Rutgers. Finish with Marquette. In 1967, Southern Illinois played that entire list and beat every team on it.",
+        "Walt Frazier and Dick Garrett helped the Salukis win the National Invitation Tournament while Southern Illinois was still competing in the College Division. Four games in New York gave a much bigger audience a chance to get acquainted with Carbondale.",
+        "The school later made those Salukis the first team in its Hall of Fame. Read the names of the opponents again and you can see why a whole team went in together."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "southern-illinois-university-at-carbondale-women": {
+      "school": "southern-illinois-university-at-carbondale",
+      "title": "Forty-three points apart",
+      "deck": "Sue Faber’s two career totals tell a remarkably balanced story.",
+      "refs": [
+        "league-361-2"
+      ],
+      "body": [
+        "Put 1,057 and 1,014 beside each other. One is how many points Sue Faber scored for Southern Illinois. The other counts the rebounds she pulled down. Just 43 separate the two totals.",
+        "The Saluki Hall of Fame adds a detail you can’t find in either column. Faber played her junior and senior seasons on a reconstructed knee.",
+        "When you look up Sue Faber Grimm, take a moment over those last two years. Every one of those games came after the quiet work it took to get back on the court."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-evansville-men": {
+      "school": "university-of-evansville",
+      "title": "Twenty-nine games without a loss",
+      "deck": "Jerry Sloan helped Evansville finish a perfect season with a second national title in his college career.",
+      "refs": [
+        "league-445"
+      ],
+      "body": [
+        "There were 29 chances for the 1964–65 Purple Aces to lose a game. The season ended with Evansville holding the College Division national championship and a zero still sitting in the loss column.",
+        "Jerry Sloan helped Evansville win two national championships in the three seasons he played for the Aces. That perfect winter was one of them.",
+        "Try imagining the last few games from an opponent’s seat. Everywhere the Aces went, somebody had a chance to become the first team to beat them. Getting through a whole season meant meeting that challenge 29 times."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-evansville-women": {
+      "school": "university-of-evansville",
+      "title": "From Evansville to Portugal",
+      "deck": "Sara Dickey’s last college basket came before a very different first day of work.",
+      "refs": [
+        "league-446"
+      ],
+      "body": [
+        "At the end of Sara Dickey’s college career, the University of Evansville could put a very precise figure on what she had done for the Purple Aces. She scored 2,099 points, more than any woman in program history at the time.",
+        "The next announcement sent fans looking for a map. Dickey had signed to play professionally in Portugal.",
+        "Find Evansville on the Ohio River and follow the route east across the Atlantic. Imagine carrying one thing from your college gym into the first practice in a new country. Would you choose a favorite drill, a teammate’s advice or the way you start every warmup?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-illinois-chicago-men": {
+      "school": "university-of-illinois-chicago",
+      "title": "Thirteen good nights at the Pavilion",
+      "deck": "Jimmy Collins’ second UIC team made Chicago a tough place to visit.",
+      "refs": [
+        "league-447"
+      ],
+      "body": [
+        "Thirteen wins and one loss. That was UIC’s home record at the Pavilion in 1997–98. A student picking a single night to bring a friend to a game had pretty good odds of seeing the Flames win.",
+        "Jimmy Collins was in his second season as head coach. His team beat Butler and Michigan State, went 12–2 in the Midwestern Collegiate Conference and finished 22–6 overall.",
+        "For the first time, UIC earned a place in the NCAA men’s tournament. The bracket announcement took a moment. The students who had spent all winter at the Pavilion had seen it coming together one home game at a time."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-illinois-chicago-women": {
+      "school": "university-of-illinois-chicago",
+      "title": "The last rebound of the season",
+      "deck": "Ruvanna Campbell had one minute left when she caught a record that had stood for 23 years.",
+      "refs": [
+        "league-448"
+      ],
+      "body": [
+        "The Flames were playing Wright State in Green Bay in March 2016. Ruvanna Campbell already had 12 rebounds. With a minute to play she pulled down one more.",
+        "It was her last rebound of the game, her last in a UIC uniform and number 1,287 of her college career. That one catch moved her past a Horizon League record Christy Greis had held for 23 years.",
+        "UIC lost the game. Campbell finished with 15 points and 13 rebounds. If you’re reading the score in an old tournament bracket, keep a little room in the margin for what happened with a minute left."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-northern-iowa-men": {
+      "school": "university-of-northern-iowa",
+      "title": "The three before the three",
+      "deck": "Ali Farokhmanesh had already rescued Northern Iowa once in Oklahoma City.",
+      "refs": [
+        "league-492",
+        "league-449"
+      ],
+      "body": [
+        "Two days before Ali Farokhmanesh stood alone behind the three-point line against Kansas, Northern Iowa needed a shot against UNLV. With the clock winding down and no timeout left, Farokhmanesh hit the three that gave the Panthers a 69–66 win.",
+        "Then came Kansas, the top seed in the entire 2010 NCAA tournament. This time UNI was ahead by one. Farokhmanesh could have held the ball and let the clock run. Instead, he took the open three. The Panthers won 69–67.",
+        "Put the two plays side by side. On Thursday he had to shoot. On Saturday the whole country got to debate whether he should."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-northern-iowa-women": {
+      "school": "university-of-northern-iowa",
+      "title": "Thirty-six against the Braves",
+      "deck": "Amy Swisher left a number for the next generation of Panthers to chase.",
+      "refs": [
+        "league-370-1"
+      ],
+      "body": [
+        "There’s a big number at the top of Amy Swisher’s Northern Iowa story. She finished with 1,851 points, the most any woman had scored for the Panthers at the time.",
+        "For a better feel for one afternoon of that career, start with 36. That’s how many Swisher scored against Bradley in one game. Try keeping a running total for a player you like, starting with her first free throw. At what point do you notice the other team changing how it guards her?",
+        "The career record came a basket at a time. A game like the one against the Braves gives you some idea how quickly those baskets could come."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "valparaiso-university-men": {
+      "school": "valparaiso-university",
+      "title": "Three players, two and a half seconds",
+      "deck": "Before Bryce Drew could shoot, Jamie Sykes and Bill Jenkins had to get him the ball.",
+      "refs": [
+        "league-452"
+      ],
+      "body": [
+        "Try naming all three Valparaiso players in one breath. Jamie Sykes. Bill Jenkins. Bryce Drew. That’s about how much time Valpo had to get the ball from one baseline through a basket at the other end.",
+        "With 2.5 seconds remaining against Mississippi in the 1998 NCAA tournament, Sykes threw long. Jenkins met the ball beyond midcourt and redirected it to Drew. Drew leaned into a three as time ran out. Valparaiso won 70–69.",
+        "For a different view of a familiar finish, watch Jenkins. The middle player in the most famous sequence of Valpo basketball barely had time to touch the ball."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "valparaiso-university-women": {
+      "school": "valparaiso-university",
+      "title": "Two firsts for Jeanette Gray",
+      "deck": "Valparaiso’s women made a deep postseason run and returned the next spring for a new challenge.",
+      "refs": [
+        "league-501"
+      ],
+      "body": [
+        "In 2002, Jeanette Gray helped the Valparaiso women reach the last eight of the Women’s National Invitation Tournament for the first time. The following spring the team found a new place to look for its name. Valpo was in the NCAA tournament for the first time.",
+        "Gray graduated in 2003 with a mechanical engineering degree. She went on to earn an MBA while working as an assistant basketball coach at Ball State.",
+        "Ask a student trying to choose between a favorite subject and a favorite sport what they’d want to know about Gray’s college days. A good starting point might be how she packed for a March road trip."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "loyola-marymount-university-men": {
+      "school": "loyola-marymount-university",
+      "title": "The hand Bo Kimble chose",
+      "deck": "In a tournament full of motion, a friend’s tribute came when everyone stopped.",
+      "refs": [
+        "league-532"
+      ],
+      "body": [
+        "When the referee hands you the ball for a free throw, you can go through a routine you’ve practiced since you were a kid. In the 1990 NCAA tournament, Bo Kimble changed his.",
+        "Hank Gathers, his longtime friend and Loyola Marymount teammate, had died during a game at Gersten Pavilion. At the line for his first foul shot of the tournament, Kimble moved the ball to his left hand in Hank’s honor.",
+        "The Lions went all the way to the Elite Eight. You can tell someone what that team meant to each other in the time it takes to shoot a single free throw."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "loyola-marymount-university-women": {
+      "school": "loyola-marymount-university",
+      "title": "Where Alex Cowling went after the shot",
+      "deck": "The Lions’ record book offers two very different ways to remember the same player.",
+      "refs": [
+        "league-536-1"
+      ],
+      "body": [
+        "The easiest way to make an Alex Cowling highlight reel would be to start with her 2,219 points. When she finished at Loyola Marymount in 2013, nobody in the women’s program had scored more.",
+        "For a second reel, keep the camera rolling whenever a shot misses. Cowling left with the school record for rebounds, too. She came down with the ball 939 times in a career that stretched across 127 games.",
+        "One reel gives you the finish. The other shows you how often the Lions got a chance to start again."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "pepperdine-university-men": {
+      "school": "pepperdine-university",
+      "title": "Two extra chances in Corvallis",
+      "deck": "Pepperdine took NC State deep into the night in the first round of the 1983 NCAA tournament.",
+      "refs": [
+        "league-453"
+      ],
+      "body": [
+        "Start a 1983 tournament bracket in Corvallis, Oregon. Find Pepperdine and North Carolina State, then cover up everything to the right of those two names.",
+        "At Gill Coliseum, the Waves and the Wolfpack got to the end of regulation together. Five more minutes still couldn’t separate them. Only after a second overtime could anyone write NC State into the next round, 69–67.",
+        "A printed bracket gives each game the same little stretch of ink. Give the Waves an extra ten minutes when you tell this one."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "pepperdine-university-women": {
+      "school": "pepperdine-university",
+      "title": "Miranda Ayim’s long reach",
+      "deck": "From London, Ontario, to Malibu, a Pepperdine defender built a record one fingertip at a time.",
+      "refs": [
+        "league-379"
+      ],
+      "body": [
+        "A blocked shot can travel clear into the stands. A touch just strong enough to send the ball short of the rim counts every bit as much.",
+        "Miranda Ayim came to Pepperdine from London, Ontario, and set the Waves’ career mark with 182 blocks. She also collected 735 rebounds and scored 1,377 points, earning first-team West Coast Conference honors three times.",
+        "Watch the next defender who meets a shooter in the air. How late can she wait to leave the floor and still get there in time?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "saint-mary-s-college-of-california-men": {
+      "school": "saint-mary-s-college-of-california",
+      "title": "The big man on the way to Houston",
+      "deck": "Omar Samhan gave Saint Mary’s a place to turn against Villanova.",
+      "refs": [
+        "league-455"
+      ],
+      "body": [
+        "Watch what happens before a center catches the ball. There’s a small contest for a piece of floor, a hand held up as a target and a teammate looking for a clear path to deliver the pass.",
+        "Against Villanova in March 2010, those little contests added up to a very big afternoon for Omar Samhan. He scored 32 points and gathered seven rebounds as the tenth-seeded Gaels won 75–68.",
+        "The next stop for Saint Mary’s was Houston and the Sweet Sixteen."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "saint-mary-s-college-of-california-women": {
+      "school": "saint-mary-s-college-of-california",
+      "title": "Look up for No. 2",
+      "deck": "Louella Tomlinson gave generations of Gaels a reason to keep an eye on the space above the basket.",
+      "refs": [
+        "league-506",
+        "league-525"
+      ],
+      "body": [
+        "There’s a number at UCU Pavilion that tells you where to begin with Louella Tomlinson. Her No. 2 became the second women’s basketball jersey Saint Mary’s retired.",
+        "Now try 663. That’s how many shots Tomlinson blocked from 2007 to 2011, an average of more than five a game. Twice the West Coast Conference named her its top defender.",
+        "For the next five possessions, try keeping an eye on the player guarding the rim. Count how many times a guard gets close, looks up and decides to pass instead. Even 663 leaves something out."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "santa-clara-university-men": {
+      "school": "santa-clara-university",
+      "title": "Find No. 3 in the team picture",
+      "deck": "Santa Clara’s 1993 upset comes with a class photo worth a closer look.",
+      "refs": [
+        "league-384"
+      ],
+      "body": [
+        "Open the Broncos’ Hall of Fame entry for the 1992–93 team and see how quickly you can find Steve Nash. He wore No. 11. Now look for No. 3, Claude Jones, and see how many more names you can put to faces before you leave the picture.",
+        "In Salt Lake City, those Broncos took on second-seeded Arizona as a No. 15 seed in the NCAA tournament. Santa Clara won 64–61.",
+        "A famous face can get you to open an old team album. Stay for the teammates who share the frame."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "santa-clara-university-women": {
+      "school": "santa-clara-university",
+      "title": "A short trip to the other chair",
+      "deck": "Caren Choppelas Horstmeyer went from playing for the Broncos to leading them at 25.",
+      "refs": [
+        "league-385"
+      ],
+      "body": [
+        "Think of the person who sits down beside a player during a timeout to explain what she’s seeing from the bench. How recently did that coach have to make the very same decision on the floor?",
+        "Caren Choppelas Horstmeyer began playing basketball at Santa Clara in 1980. By the time she was 25, she had the head coaching job at her own school.",
+        "Imagine the first practice when the players turned to her to find out what came next in a gym she already knew by heart."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "seattle-university-men": {
+      "school": "seattle-university",
+      "title": "Sixty in Seattle U’s storybook",
+      "deck": "A January game against Portland offers a glimpse of the season Elgin Baylor took Seattle to the national final.",
+      "refs": [
+        "league-387-1"
+      ],
+      "body": [
+        "On Jan. 30, 1958, Elgin Baylor scored 60 points against Portland. For most people, that’s enough of a story to carry home from a basketball game.",
+        "But ask what Baylor did on an ordinary night in his two seasons at Seattle U. Even his averages sound like someone picked a favorite game to remember, 31.2 points and 19.8 rebounds.",
+        "That spring Seattle reached the NCAA championship game. If you’re looking for a way to picture Baylor in motion, imagine chasing down nearly 20 misses in between all those baskets."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "seattle-university-women": {
+      "school": "seattle-university",
+      "title": "A first ticket out of Las Vegas",
+      "deck": "Three points separated Seattle U from its first trip to the women’s NCAA tournament.",
+      "refs": [
+        "league-457"
+      ],
+      "body": [
+        "When a team wins a conference tournament, the next question usually comes quickly. Where will they send us?",
+        "On March 10, 2018, Seattle U’s women got to ask it for the first time as an NCAA tournament team. They had held off CSU Bakersfield 57–54 in Las Vegas to earn their first Western Athletic Conference tournament championship.",
+        "Imagine looking down the row at your teammates on selection day. Wherever the next game was going to be, every player there would get to say she was on the first Seattle U team to go."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-denver-men": {
+      "school": "university-of-denver",
+      "title": "Five shots, five makes",
+      "deck": "Cam Griffin’s first double-double came on a night when Denver needed every basket.",
+      "refs": [
+        "league-390"
+      ],
+      "body": [
+        "At halftime in Magness Arena, Ohio led Denver 32–30. By the end of the night, the Pioneers had a 61–57 NIT win and a sophomore from San Antonio had a box score worth saving.",
+        "Cam Griffin took five shots from the floor. Every one went in. He finished with 14 points, and on a night when he never had to chase down a miss of his own from the field, he still gathered ten rebounds.",
+        "It was the first double-double of his Denver career."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-denver-women": {
+      "school": "university-of-denver",
+      "title": "Six weeks with Madison Nelson",
+      "deck": "Denver’s senior kept giving the Summit League a familiar name to announce.",
+      "refs": [
+        "league-391-1"
+      ],
+      "body": [
+        "A player of the week award is a small time capsule. A couple of games, a particular set of opponents and a handful of days when everything came together.",
+        "In her senior season at Denver, Madison Nelson collected six of those honors from the Summit League. She started 30 games that year and finished her college career with 1,408 points and 856 rebounds.",
+        "Imagine keeping a scrapbook and leaving one space for the announcement. By spring you’d need a whole page just for the headings."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-portland-men": {
+      "school": "university-of-portland",
+      "title": "The night that needed three more clocks",
+      "deck": "Bobby Sharp and Thomas van der Mars kept Portland going against BYU.",
+      "refs": [
+        "league-523"
+      ],
+      "body": [
+        "A college basketball overtime lasts five minutes. In January 2014 the Pilots and BYU played enough of them to add most of another half to their night together.",
+        "Two Portland juniors found very different ways to fill the time. Bobby Sharp hit eight three-pointers over the course of the game. Thomas van der Mars finished with 27 points and 18 rebounds. After three overtimes, Portland had a 114–110 win.",
+        "Pick a spot beyond the arc and another right under the basket. Imagine trying to keep an eye on both for 55 minutes."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-portland-women": {
+      "school": "university-of-portland",
+      "title": "One last look from deep",
+      "deck": "Portland won a second straight conference tournament on a night when both teams had reason to trust a three.",
+      "refs": [
+        "league-508"
+      ],
+      "body": [
+        "With 5:32 left in Las Vegas, Kennedy Dickie hit a three that put Portland ahead of Gonzaga 61–56. The Pilots would make seven of their 14 attempts from outside that day.",
+        "By the final seconds the lead was down to one. This time it was Gonzaga looking for a three, and the Pilots had to get out to challenge it. The shot missed.",
+        "Portland won 67–66 for a second straight West Coast Conference tournament title. Dickie, who scored 16, took home the tournament MVP award."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-san-diego-men": {
+      "school": "university-of-san-diego",
+      "title": "The ninth shot",
+      "deck": "De’Jon Jackson had one more decision to make with San Diego’s season in his hands.",
+      "refs": [
+        "league-460-2"
+      ],
+      "body": [
+        "For 44 minutes and 58 seconds against Connecticut, San Diego sophomore De’Jon Jackson had made one of eight shots from the field.",
+        "Now put yourself on the right wing in overtime. You’re just inside the three-point line. There’s time for a jumper, and all eight of those earlier attempts belong to you.",
+        "Jackson took the shot. With 1.2 seconds left, he had the basket that gave the Toreros a 70–69 win over fourth-seeded Connecticut in the 2008 NCAA tournament. Imagine being the teammate who got to him first."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-san-diego-women": {
+      "school": "university-of-san-diego",
+      "title": "Twelve ways to share a championship",
+      "deck": "Amanda Rego helped San Diego end an eight-year wait on its home floor.",
+      "refs": [
+        "league-533"
+      ],
+      "body": [
+        "Try picking a favorite basket from San Diego’s 2008 conference final against top-seeded Gonzaga. Kiva Herman scored 16 points, Amber Sprague had 14 and Sam Child added ten.",
+        "Now go back a second or two before each make and look for Amanda Rego. She handed out 12 assists to go with ten points and seven rebounds.",
+        "The Toreros won 70–66 in San Diego on March 9. For the first time in eight years, the women were headed to the NCAA tournament, and their home crowd was right there to see them off."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-san-francisco-men": {
+      "school": "university-of-san-francisco",
+      "title": "Before the championship photographs",
+      "deck": "Bill Russell’s first San Francisco numbers belong to a freshman team.",
+      "refs": [
+        "league-399"
+      ],
+      "body": [
+        "Before you get to the pictures of Bill Russell with his San Francisco championship teams, stop at a line in the university’s account of his freshman year.",
+        "Playing on the freshman team, Russell scored 461 points in 23 games. Imagine being one of the people who got to watch him then, with no idea yet which photographs would end up on the walls.",
+        "Russell became a two-time All-American. In 1955 and again in 1956, the Dons won the NCAA championship. Somewhere along the way a freshman game became a pretty good answer to the question of when you first saw him."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-san-francisco-women": {
+      "school": "university-of-san-francisco",
+      "title": "From Sunnyvale to a lifetime with the Dons",
+      "deck": "Mary Hile-Nepfel gave San Francisco 23 years as a player and coach.",
+      "refs": [
+        "league-400-1"
+      ],
+      "body": [
+        "At Peterson High School in Sunnyvale, Mary Hile-Nepfel played four sports. When she came to San Francisco in 1977, basketball gave her a place to stay for a good part of her life.",
+        "She set school records with 2,324 points and 1,602 rebounds. Then there were the years when somebody else was doing the scoring and rebounding and Hile-Nepfel was on the sideline helping them learn how.",
+        "Add her time playing and coaching for the Dons and you get 23 years. That’s long enough for a young fan in the bleachers to grow up and bring a family back."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-the-pacific-men": {
+      "school": "university-of-the-pacific",
+      "title": "The spring Stockton took a twelve to the next round",
+      "deck": "Pacific’s 2003–04 team got a reunion worthy of its March twenty years later.",
+      "refs": [
+        "league-402-2"
+      ],
+      "body": [
+        "The next time you hear someone picking a No. 12 seed to win a game in March, there’s a team in Stockton you can tell them about.",
+        "In 2004 the Pacific Tigers beat Providence 66–58 to advance in the NCAA tournament. Kansas ended the run in the next round. The bracket moved on, but Pacific kept a place for that team.",
+        "Twenty years later, the 2003–04 Tigers entered the school’s Hall of Fame together. Think of the pleasure of seeing your name listed alongside the same teammates all over again."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-the-pacific-women": {
+      "school": "university-of-the-pacific",
+      "title": "One point shy, with a whole career to spare",
+      "deck": "Julie Szukalski’s biggest scoring night tells only part of her Pacific story.",
+      "refs": [
+        "league-403"
+      ],
+      "body": [
+        "In the 1990 Big West tournament, Julie Szukalski scored 40 points against Long Beach State. She’d come within a single point of the tournament record.",
+        "It’s tempting to wonder where she might have found one more basket. Instead, turn a few pages in the Pacific record book and look at how often she took one away.",
+        "Szukalski set school marks with 108 blocked shots and 958 rebounds. She also came away with 180 steals. Imagine trying to get a pass past her before you even got to take a shot."
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "davidson-college",
+      "title": "More than one kind of lap",
+      "deck": "The building around Belk Arena brings Davidson’s swimmers and basketball players under one roof.",
+      "refs": [
+        "league-302"
+      ],
+      "body": [
+        "The Baker Sports Complex opened in 1989. Inside it, the Wildcats have places to swim, dive, wrestle and play basketball. If you’re arriving for the first time, Belk Arena is the name to follow once you’ve found the complex.",
+        "Ask a swimmer and a basketball player what a lap means to them. Then try counting how many lengths of the court a guard covers between whistles. A single long stretch of play can make the building’s two kinds of endurance feel surprisingly close."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Belk Arena",
+      "id": "davidson-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Davidson Athletics before traveling."
+    },
+    {
+      "school": "duquesne-university",
+      "title": "Before the draft, a captain",
+      "deck": "The name on Duquesne’s fieldhouse belongs to a Pittsburgh basketball pioneer.",
+      "refs": [
+        "league-424"
+      ],
+      "body": [
+        "Chuck Cooper captained Duquesne before he became the first Black player selected in the NBA draft in 1950. Today his name welcomes visitors to the home of both Dukes basketball teams.",
+        "On the way in, take a moment to consider the order of those two honors. Before a professional team called his name, the people who practiced with him knew him as their captain. Ask a young player what they’d want in the person leading their own team."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "UPMC Cooper Fieldhouse",
+      "id": "duquesne-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Duquesne Athletics before traveling."
+    },
+    {
+      "school": "fordham-university",
+      "title": "The Fordham Flash had the whistle",
+      "deck": "On opening day in the Bronx, one of the best-known Rams on the floor was the referee.",
+      "refs": [
+        "league-308-2"
+      ],
+      "body": [
+        "On January 16, 1925, Fordham opened Rose Hill Gym against Boston College. The Rams won 46–16. The name to remember from that afternoon belongs to the man who had to keep order, Fordham alumnus Frankie Frisch, the Fordham Flash.",
+        "During World War II the gym served as barracks. Today a family can come here for basketball or volleyball. Look across the floor and see how many kinds of campus history you can fit into one photograph of the room."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Rose Hill Gym",
+      "id": "fordham-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Fordham Athletics before traveling."
+    },
+    {
+      "school": "george-mason-university",
+      "title": "A crowd from across the Beltway",
+      "deck": "Mason’s basketball home opened in Fairfax on October 4, 1985.",
+      "refs": [
+        "league-311"
+      ],
+      "body": [
+        "George Mason describes its basketball crowd as one drawn from across metropolitan Washington. On the way to a game, give everyone in your group a turn at naming the places they passed through to get to Fairfax.",
+        "Once you’re inside, compare your route with a neighbor’s. For a student, the trip to EagleBank Arena might have been a walk across campus. A graduate might have crossed the Potomac. It’s a small way to get to know the people who spend their winters in the same seats."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "EagleBank Arena",
+      "id": "george-mason-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with George Mason Athletics before traveling."
+    },
+    {
+      "school": "george-washington-university",
+      "title": "Before the Smith Center",
+      "deck": "A former GW gym had a nickname that still makes a good question on the walk to a game.",
+      "refs": [
+        "league-314-1"
+      ],
+      "body": [
+        "What did George Washington fans call the gym before the Smith Center? Give everyone a guess before you tell them. It was the Tin Tabernacle.",
+        "The school dedicated the Charles E. Smith Center on December 6, 1975. Basketball shares the complex with sports including gymnastics, swimming and water polo. If you meet someone who remembers both buildings, ask which sound they’d recognize with their eyes closed. A good gym nickname can make you very curious about the acoustics."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Charles E. Smith Center",
+      "id": "george-washington-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with George Washington Athletics before traveling."
+    },
+    {
+      "school": "la-salle-university",
+      "title": "All the way around at Glaser",
+      "deck": "A new view of La Salle basketball opened in November 2024.",
+      "refs": [
+        "league-426"
+      ],
+      "body": [
+        "The seating bowl at La Salle’s John E. Glaser Arena wraps around the court. On your first visit, trace it with your eyes from the seats behind one basket to the opposite end. Pick a place where you’d want to be for the last free throw of a close game.",
+        "The arena opened on November 4, 2024, with new lighting, sound and video boards. Ask someone who knew the room before the renovation what changed most from their usual spot."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "John E. Glaser Arena",
+      "id": "la-salle-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with La Salle Athletics before traveling."
+    },
+    {
+      "school": "loyola-university-chicago",
+      "title": "A season shared with volleyball",
+      "deck": "Gentile Arena has been a gathering place for two sports since 1996–97.",
+      "refs": [
+        "league-320"
+      ],
+      "body": [
+        "If you come to Loyola for basketball in winter and volleyball in fall, you can choose the same corner of Gentile Arena for two very different views. Look at the space a volleyball player has to cover, then imagine a guard racing the full length of the basketball floor.",
+        "The teams have shared the building since the 1996–97 season. For a family getting acquainted with the Ramblers, a second visit can feel familiar long before anyone explains the rules of the next sport."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Gentile Arena",
+      "id": "loyola-university-chicago-basketball-visit",
+      "visit": "Check the venue and current ticket information with Loyola Chicago Athletics before traveling."
+    },
+    {
+      "school": "saint-joseph-s-university",
+      "title": "Listen for the old Fieldhouse",
+      "deck": "On Hawk Hill the stories about two basketball homes lead to the same place.",
+      "refs": [
+        "league-323"
+      ],
+      "body": [
+        "A graduate who watched the 2004 Hawks will talk about Alumni Memorial Fieldhouse. A student today will send you to Hagan Arena. The arena opened in 2009 after a renovation of the Fieldhouse.",
+        "Try finding a fan who watched games on both sides of that renovation. Ask which part of the room they’d point to in a photograph from the old days. A surprising amount of a family’s basketball history can fit into a single section of seats."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Michael J. Hagan Arena",
+      "id": "saint-joseph-s-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Saint Joseph’s Athletics before traveling."
+    },
+    {
+      "school": "saint-louis-university",
+      "title": "Two rooms at Chaifetz",
+      "deck": "The arena and the pavilion give Saint Louis fans two scales for a home game.",
+      "refs": [
+        "league-326"
+      ],
+      "body": [
+        "The Billikens’ basketball arena opened in 2008 with room for 10,600 people. The same complex includes Chaifetz Pavilion, where the school lists seating for 800 at volleyball matches.",
+        "Here’s a puzzle for the walk in. How many full pavilion crowds could you seat inside the arena? Thirteen, with two hundred seats left. Now look for a section that feels about the size of the smaller room and imagine what happens when every section starts the same cheer."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Chaifetz Arena",
+      "id": "saint-louis-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Saint Louis Athletics before traveling."
+    },
+    {
+      "school": "st-bonaventure-university",
+      "title": "A first visit to the RC",
+      "deck": "Two letters are enough to give directions to a Bonnies fan.",
+      "refs": [
+        "league-329"
+      ],
+      "body": [
+        "The Reilly Center opened in 1966. If someone suggests meeting at the RC, you’re already learning your way around St. Bonaventure.",
+        "For its fiftieth anniversary, the school collected some of the moments that have made the building memorable. The facilities page points you toward that collection. Choose one before a visit and see whether a fan in your row remembers it. You may hear a completely different story about the same night."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Reilly Center",
+      "id": "st-bonaventure-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with St. Bonaventure Athletics before traveling."
+    },
+    {
+      "school": "university-of-dayton",
+      "title": "When other schools move into Dayton",
+      "deck": "UD Arena gives local families a front-row introduction to unfamiliar teams every March.",
+      "refs": [
+        "league-332",
+        "league-509"
+      ],
+      "body": [
+        "Dayton’s arena opened in December 1969. In 2001 it began welcoming teams for the NCAA men’s opening round. In 2011 the opening assignment grew into the First Four.",
+        "If your family goes, try choosing a visiting team before tipoff. Find its campus on a map and learn what people back home call the team. Then listen for the first cheer from the traveling fans. For one evening you can help a visitor feel a little closer to home."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "UD Arena",
+      "id": "university-of-dayton-basketball-visit",
+      "visit": "Check the venue and current ticket information with Dayton Athletics before traveling."
+    },
+    {
+      "school": "university-of-rhode-island",
+      "title": "How far is the farthest seat?",
+      "deck": "Three tiers keep the crowd close at the Ryan Center.",
+      "refs": [
+        "league-429"
+      ],
+      "body": [
+        "The Ryan Center opened in June 2002. The designers stacked the seating in three tiers, and the building’s own guide says that puts every seat within 74 feet of the court.",
+        "For a sense of that distance, look down the length of the playing floor. A college court is 94 feet long. Even a fan seated well back from the action is closer to the court than the two baselines are to each other. Which tier would you pick to watch a fast break develop?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Thomas M. Ryan Center",
+      "id": "university-of-rhode-island-basketball-visit",
+      "visit": "Check the venue and current ticket information with Rhode Island Athletics before traveling."
+    },
+    {
+      "school": "university-of-richmond",
+      "title": "Look up for midnight blue",
+      "deck": "Richmond’s school colors extend all the way to the ceiling.",
+      "refs": [
+        "league-338-1"
+      ],
+      "body": [
+        "Try spotting the Spiders’ blue without looking at a uniform or the floor. During the Robins Center renovation, Richmond painted the ceiling midnight blue. The project also added four video boards measuring 15 by 32 feet each.",
+        "Choose one play to watch twice, first at court level and then on a replay overhead if it’s shown. Which view helped you see the screen that freed the shooter?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Robins Center",
+      "id": "university-of-richmond-basketball-visit",
+      "visit": "Check the venue and current ticket information with Richmond Athletics before traveling."
+    },
+    {
+      "school": "virginia-commonwealth-university",
+      "title": "A basketball room with a concert history",
+      "deck": "Sheryl Crow and the Harlem Globetrotters share a Richmond address.",
+      "refs": [
+        "league-341"
+      ],
+      "body": [
+        "When VCU’s Siegel Center opened in May 1999, it gave the Rams a home with room for 7,500 spectators. Its visitors have included the Harlem Globetrotters, James Taylor and Sheryl Crow.",
+        "Try putting together a family playlist for the trip to Broad Street. Give somebody a song choice, somebody a basketball highlight and somebody the job of listening for the first bit of music inside the building. What sound would bring you back to Richmond a year later?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Stuart C. Siegel Center",
+      "id": "virginia-commonwealth-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with VCU Athletics before traveling."
+    },
+    {
+      "school": "belmont-university",
+      "title": "Music money and a basketball floor",
+      "deck": "A Nashville music executive helped give the Bruins a place to play.",
+      "refs": [
+        "league-344"
+      ],
+      "body": [
+        "At Belmont, the name on the basketball building gives you a way into Nashville’s music business. The Curb Family Foundation and music executive Mike Curb helped fund the center with a $10 million gift. It opened in the fall of 2003.",
+        "Basketball and volleyball share the room. Give someone in the family the job of choosing a song to get a crowd ready for tipoff. Then listen to the music the Bruins actually use. How many seconds does it take for the first person in your row to recognize it?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Curb Event Center",
+      "id": "belmont-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Belmont Athletics before traveling."
+    },
+    {
+      "school": "bradley-university",
+      "title": "Two basketball addresses in Peoria",
+      "deck": "A Bradley visit begins with a useful distinction between Carver and Renaissance.",
+      "refs": [
+        "league-440",
+        "league-512"
+      ],
+      "body": [
+        "When you make plans to see Bradley, ask which building is on the ticket. The men’s home history at Carver Arena goes back to 1982. For a women’s game, look for Renaissance Coliseum on campus.",
+        "If you can make both visits, give the same job to the youngest person in the group each night. Find the students, find the bench and decide where you’d want to sit if the Braves had the last shot. The answers can change quite a bit across town."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Carver Arena and Renaissance Coliseum",
+      "id": "bradley-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Bradley Athletics before traveling."
+    },
+    {
+      "school": "drake-university",
+      "title": "The track above the game",
+      "deck": "A mile at the Knapp Center takes seven and a half laps.",
+      "refs": [
+        "league-442"
+      ],
+      "body": [
+        "Look above the playing floor at Drake and see if you can pick out the elevated track. The university measures a mile there at seven and a half laps. Start and finish at the same spot after fifteen laps and you’ve covered two miles.",
+        "That’s a puzzle for your seat on game day. Drake closes the track during athletic and special events. On an ordinary day, the same building that welcomes basketball and volleyball crowds helps people on campus get their own miles in."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Knapp Center",
+      "id": "drake-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Drake Athletics before traveling."
+    },
+    {
+      "school": "illinois-state-university",
+      "title": "Whose court is it?",
+      "deck": "A February dedication put Doug Collins’ name on the Redbirds’ floor.",
+      "refs": [
+        "league-353"
+      ],
+      "body": [
+        "CEFCU Arena began welcoming Illinois State fans in 1989. On February 3, 2007, the school named the basketball court for Doug Collins, a Redbird who went on to play in the Olympics, coach and broadcast games.",
+        "Try a little broadcasting from your seats during warmups. One person describes the action for someone looking away. Switch after a minute. How easy is it to explain where the ball is without pointing? That’s one of the jobs the man whose name is on the court learned to do."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "CEFCU Arena",
+      "id": "illinois-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Illinois State Athletics before traveling."
+    },
+    {
+      "school": "indiana-state-university",
+      "title": "The second game of the season",
+      "deck": "Indiana State’s basketball home has an unusually specific starting point.",
+      "refs": [
+        "league-356"
+      ],
+      "body": [
+        "The Sycamores date the men’s move into Hulman Center to the second game of the 1973–74 season. The women began calling it home in the early 1990s.",
+        "It makes a useful question for families with more than one generation of Indiana State graduates. Where did you go to see the women play? Where did you see the men? A student today can give the same answer twice. A graduate who remembers the earlier years may have a longer campus tour in mind."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hulman Center",
+      "id": "indiana-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Indiana State Athletics before traveling."
+    },
+    {
+      "school": "murray-state-university",
+      "title": "The ribbon outside Gate B",
+      "deck": "Murray State put an extra stop on the way to its 2026 home opener.",
+      "refs": [
+        "league-505"
+      ],
+      "body": [
+        "For the first home game of the 2026–27 men’s season, Murray State asked fans to come early. A ribbon cutting outside Gate B was set for five. The doors would open at five-thirty, a full hour and a half before the game against Northwestern State.",
+        "The early start gave people time to explore a renovated CFSB Center. On your own visit, ask someone who knew the building before the work what they went looking for first. Check your game’s gate times separately. Opening night had a schedule of its own."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "CFSB Center",
+      "id": "murray-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Murray State Athletics before traveling."
+    },
+    {
+      "school": "southern-illinois-university-at-carbondale",
+      "title": "Two tickets, one Carbondale landmark",
+      "deck": "The name on a Saluki ticket changed in 2019.",
+      "refs": [
+        "league-362-2"
+      ],
+      "body": [
+        "A basketball ticket from Carbondale in the 1960s and one from the 2010s might both direct you to SIU Arena. A ticket today says Banterra Center. The building went up between 1962 and 1964, and the new name arrived in 2019.",
+        "Bring along a picture of an old ticket if somebody in your family saved one. Try finding the section it lists. Half the pleasure of hunting for an old seat is hearing why somebody kept that particular stub."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Banterra Center",
+      "id": "southern-illinois-university-at-carbondale-basketball-visit",
+      "visit": "Check the venue and current ticket information with Southern Illinois Athletics before traveling."
+    },
+    {
+      "school": "university-of-evansville",
+      "title": "Home games and championship weekends",
+      "deck": "Downtown Evansville welcomes fans from several different basketball worlds.",
+      "refs": [
+        "league-365"
+      ],
+      "body": [
+        "The Purple Aces men moved into the Ford Center in the fall of 2011. At other times, the same building has welcomed the Division II Elite Eight, national title games and the Ohio Valley men’s tournament.",
+        "If you visit on a tournament weekend, ask a visiting family how far they came. If it’s an Aces game, try the opposite question. How close to the building does somebody in your row live? Both answers belong to the basketball map of Evansville."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Ford Center",
+      "id": "university-of-evansville-basketball-visit",
+      "visit": "Check the venue and current ticket information with Evansville Athletics before traveling."
+    },
+    {
+      "school": "university-of-illinois-chicago",
+      "title": "What Chicago fans mean by the Pavilion",
+      "deck": "Two generations of Flames fans might give you different directions to the same door.",
+      "refs": [
+        "league-368-2",
+        "league-447"
+      ],
+      "body": [
+        "The school’s account of its first NCAA men’s tournament team calls the building the UIC Pavilion. In November 2018 the arena took the name Credit Union 1 Arena. The Flames play basketball and volleyball here.",
+        "A longtime fan might still use the shorter name. If you hear it, ask whether they were around for the winter the men went 13–1 at home. There’s a good chance you’ll get a little Chicago basketball history along with the directions."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Credit Union 1 Arena",
+      "id": "university-of-illinois-chicago-basketball-visit",
+      "visit": "Check the venue and current ticket information with UIC Athletics before traveling."
+    },
+    {
+      "school": "university-of-northern-iowa",
+      "title": "Volleyball got the first night",
+      "deck": "The first scheduled competition at UNI’s basketball home ended with a conference championship.",
+      "refs": [
+        "league-450"
+      ],
+      "body": [
+        "On November 18, 2006, Northern Iowa held a grand opening at the McLeod Center before a football game in the neighboring Dome. That evening the volleyball team took the floor for the new building’s first scheduled athletic event.",
+        "UNI beat Bradley in three games and won the Missouri Valley volleyball title. If you visit for basketball, take a look toward the Dome and imagine doing all three things in one Saturday. A ribbon of campus between two buildings can hold a very full day."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "McLeod Center",
+      "id": "university-of-northern-iowa-basketball-visit",
+      "visit": "Check the venue and current ticket information with Northern Iowa Athletics before traveling."
+    },
+    {
+      "school": "valparaiso-university",
+      "title": "What fits inside the ARC",
+      "deck": "Valparaiso’s three-letter meeting place opened in the fall of 1984.",
+      "refs": [
+        "league-374"
+      ],
+      "body": [
+        "Say the full name once and it’s easy to understand why Valparaiso fans say the ARC. The Athletics-Recreation Center houses an arena with space for 5,000 spectators. Both basketball teams and the volleyball team play here.",
+        "Try choosing a seat for the kind of long pass that made Valpo famous in 1998. Would you sit near the inbounder, near the basket or halfway between the two? It’s a way to imagine a play that happened in Oklahoma City from a seat back home in Indiana."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Athletics-Recreation Center",
+      "id": "valparaiso-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Valparaiso Athletics before traveling."
+    },
+    {
+      "school": "loyola-marymount-university",
+      "title": "A platform on the basketball floor",
+      "deck": "An Olympic crowd once gathered at Gersten Pavilion for a very different kind of lift.",
+      "refs": [
+        "league-531"
+      ],
+      "body": [
+        "In 1981, the Lions opened Gersten Pavilion. Three years later, the Los Angeles Olympics brought weightlifters to the building.",
+        "Picture the difference in what the crowd is waiting for. In basketball, the whole gym might rise as a shot goes up. In weightlifting, the moment everyone wants to see is the one when the weight finally comes to a complete stop overhead."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Gersten Pavilion",
+      "id": "loyola-marymount-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Loyola Marymount Athletics before traveling."
+    },
+    {
+      "school": "pepperdine-university",
+      "title": "Two addresses for the Waves",
+      "deck": "Pepperdine’s 2026–27 schedule gives Malibu fans a way to mark a change of generations.",
+      "refs": [
+        "league-454"
+      ],
+      "body": [
+        "If someone offers to meet you at the usual spot for a Waves game, ask which building they mean. Pepperdine scheduled its men and women to begin the season at Firestone Fieldhouse, with a December move to the 3,600-seat Mountain at Mullin Park.",
+        "Check the building printed on your ticket. Then ask a longtime fan which seat in the Fieldhouse they’d pick if they could bring it along."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "The Mountain at Mullin Park and Firestone Fieldhouse",
+      "id": "pepperdine-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Pepperdine Athletics before traveling."
+    },
+    {
+      "school": "saint-mary-s-college-of-california",
+      "title": "The name a neighbor might use",
+      "deck": "A little Moraga vocabulary helps connect two eras of Gaels basketball.",
+      "refs": [
+        "league-507"
+      ],
+      "body": [
+        "Hear someone mention McKeon on the way to a Saint Mary’s game? You’re headed to the same place. The building that opened in 1978 took the name UCU Pavilion in December 2019.",
+        "The Gaels’ 3,500-seat home has six movable baskets. Imagine a practice with players spread out among all six, then the crowd packed in for a game with everybody looking at just two."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "UCU Pavilion",
+      "id": "saint-mary-s-college-of-california-basketball-visit",
+      "visit": "Check the venue and current ticket information with Saint Mary’s Athletics before traveling."
+    },
+    {
+      "school": "santa-clara-university",
+      "title": "A church in the grain of the wood",
+      "deck": "A Santa Clara court designer found inspiration just a short walk away.",
+      "refs": [
+        "league-386",
+        "league-543"
+      ],
+      "body": [
+        "Start with a look at the Mission Church on campus. Then pull up Santa Clara’s pictures of the floor installed at Leavey Center in 2016. Designer Tinker Hatfield worked an image of the church right into the wood stain.",
+        "Try spotting it first from close up and then in a wide view of the court. Sometimes the best seat for seeing a whole campus is high in the stands."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Leavey Center",
+      "id": "santa-clara-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Santa Clara Athletics before traveling."
+    },
+    {
+      "school": "seattle-university",
+      "title": "Which Seattle crowd are you joining?",
+      "deck": "A Redhawks home date can mean a campus visit or a night at Climate Pledge Arena.",
+      "refs": [
+        "league-458"
+      ],
+      "body": [
+        "Seattle U’s men put eight games at Redhawk Center on their 2026–27 nonconference schedule. They also circled a meeting with an in-state opponent at Climate Pledge Arena.",
+        "Check the venue before you plan your route. If you get to both buildings, listen for the same cheer in each. How far does it travel before the fans on the other side pick it up?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Redhawk Center and Climate Pledge Arena",
+      "id": "seattle-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Seattle U Athletics before traveling."
+    },
+    {
+      "school": "university-of-denver",
+      "title": "How big is Magness Arena?",
+      "deck": "In Denver, the answer depends on what’s happening on the floor.",
+      "refs": [
+        "league-392-1"
+      ],
+      "body": [
+        "Ask three people how many fans fit inside Magness Arena and you might get three good answers. Denver’s guide lists 6,026 for hockey, 7,200 for basketball and 8,000 for a concert.",
+        "From your basketball seat, try to draw the outline of a hockey rink with your eyes. Where would the seats closest to the baseline have to go to make room for the goal?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Magness Arena",
+      "id": "university-of-denver-basketball-visit",
+      "visit": "Check the venue and current ticket information with Denver Athletics before traveling."
+    },
+    {
+      "school": "university-of-portland",
+      "title": "The first voice under the dome",
+      "deck": "The Chiles Center opened its doors to a presidential audience.",
+      "refs": [
+        "league-395"
+      ],
+      "body": [
+        "On Oct. 23, 1984, three days after the Chiles Center dedication, President Ronald Reagan gave a speech at the first event under the dome.",
+        "Look around the edges of the basketball crowd and try to imagine setting up for a speaker instead. Portland designed the building with some 2,000 seats that could roll away. Which ones would you move first?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Chiles Center",
+      "id": "university-of-portland-basketball-visit",
+      "visit": "Check the venue and current ticket information with Portland Athletics before traveling."
+    },
+    {
+      "school": "university-of-san-diego",
+      "title": "Why someone might say Slim Gym",
+      "deck": "San Diego’s basketball home has a formal name and a decidedly informal one.",
+      "refs": [
+        "league-398"
+      ],
+      "body": [
+        "The Spanish Renaissance architecture of Jenny Craig Pavilion fits right in on the University of San Diego campus. The nickname takes a little more explaining. Fans have called it the Slim Gym, a play on the name over the door.",
+        "The pavilion opened Oct. 5, 2000. Basketball and volleyball share the building, so either crowd can point you in the right direction."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Jenny Craig Pavilion",
+      "id": "university-of-san-diego-basketball-visit",
+      "visit": "Check the venue and current ticket information with San Diego Athletics before traveling."
+    },
+    {
+      "school": "university-of-san-francisco",
+      "title": "When the Warriors came to campus",
+      "deck": "San Francisco’s college gym has a little NBA history tucked inside.",
+      "refs": [
+        "league-462"
+      ],
+      "body": [
+        "During the 1966–67 season, the San Francisco Warriors briefly made a home at War Memorial Gym. Try picturing a professional basketball night here from the seat you’ve picked for a Dons game.",
+        "Ask the person next to you which San Francisco player they’d most like to have seen in this room. You might have to agree on a league first."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "War Memorial Gym",
+      "id": "university-of-san-francisco-basketball-visit",
+      "visit": "Check the venue and current ticket information with San Francisco Athletics before traveling."
+    },
+    {
+      "school": "university-of-the-pacific",
+      "title": "The view from the end line",
+      "deck": "At Pacific, two sports share the same stretch of hardwood in Stockton.",
+      "refs": [
+        "league-404"
+      ],
+      "body": [
+        "Pacific opened the Alex G. Spanos Center on Sept. 9, 1981. The Tigers’ 5,634-seat building welcomes volleyball as well as basketball.",
+        "Take a look down the length of the floor from behind a basket. Imagine the view for a server looking across a net at six waiting players. Then picture a guard looking for one open teammate against a full-court press. Which pass would you want to try?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Alex G. Spanos Center",
+      "id": "university-of-the-pacific-basketball-visit",
+      "visit": "Check the venue and current ticket information with Pacific Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "league-420": [
+      "Georgetown Athletics · Georgetown’s account of the 2008 second round",
+      "https://guhoyas.com/news/2008/3/23/No_8_Georgetown_Upset_By_No_23_Davidson"
+    ],
+    "league-421": [
+      "Davidson Athletics · Sophia Aleksandravicius in Davidson’s Hall of Fame",
+      "https://davidsonwildcats.com/honors/hall-of-fame/sophia-aleksandravicius-/144"
+    ],
+    "league-302": [
+      "Davidson Athletics · Baker Sports Complex guide",
+      "https://davidsonwildcats.com/facilities/baker-sports-complex/12"
+    ],
+    "league-422": [
+      "Duquesne Athletics · Duquesne’s Three Days in March (PDF)",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goduquesne.com/documents/2024/12/16/2025_Record_Book.pdf#page=86"
+    ],
+    "league-481": [
+      "Seton Hall Athletics · Seton Hall’s NCAA tournament record book (PDF)",
+      "https://shupirates.com/documents/download/2026/5/18/2026-27_Seton_Hall_WBB_Record_Book.pdf#page=58"
+    ],
+    "league-424": [
+      "Duquesne Athletics · Duquesne’s dedication announcement",
+      "https://goduquesne.com/news/2018/10/22/general-duquesne-announces-upmc-cooper-fieldhouse-and-major-renovation.aspx"
+    ],
+    "league-472": [
+      "Fordham Athletics · Fordham’s look back at the 1971 team",
+      "https://fordhamsports.com/news/2012/9/21/092112aaa_342.aspx?path=mbball"
+    ],
+    "league-307": [
+      "Fordham Athletics · Fordham’s Hall of Fame profile of Samantha Clark",
+      "https://fordhamsports.com/honors/hall-of-fame/samantha-clark/423"
+    ],
+    "league-308-2": [
+      "Fordham Athletics · Rose Hill Gym history",
+      "https://fordhamsports.com/sports/2013/7/17/GEN_0717130925?path=tickets"
+    ],
+    "league-473": [
+      "George Mason Athletics · Mason’s overtime win over Connecticut",
+      "https://gomason.com/news/2006/3/26/205047164.aspx"
+    ],
+    "league-476": [
+      "George Mason Athletics · The Patriots’ 2025 title game",
+      "https://gomason.com/news/2025/3/9/womens-basketball-herstory-patriots-win-a-10-championship-punch-ticket-to-ncaa-championship.aspx"
+    ],
+    "league-311": [
+      "George Mason Athletics · EagleBank Arena guide",
+      "https://gomason.com/facilities/eaglebank-arena/5"
+    ],
+    "league-425": [
+      "GW Today · GW Today’s account of the NIT final",
+      "https://gwtoday.gwu.edu/colonials-win-nit-championship"
+    ],
+    "league-313": [
+      "George Washington Athletics · Jonquel Jones in the GW Hall of Fame",
+      "https://gwsports.com/honors/hall-of-fame/jonquel-jones/190"
+    ],
+    "league-314-1": [
+      "George Washington Athletics · Charles E. Smith Center history",
+      "https://gwsports.com/sports/2018/7/23/facilities-gewa-baskbl-facility-html"
+    ],
+    "league-315": [
+      "La Salle Athletics · La Salle’s Tom Gola statue unveiling",
+      "https://goexplorers.com/news/2022/12/10/mens-basketball-la-salle-unveils-tom-gola-statue-outside-trumark-financial-center"
+    ],
+    "league-316": [
+      "La Salle Athletics · Maureen Kramer in La Salle’s Hall of Athletes",
+      "https://goexplorers.com/honors/hall-of-athletes/maureen-kramer/73/kiosk"
+    ],
+    "league-426": [
+      "La Salle Magazine · La Salle Magazine’s arena tour",
+      "https://www.lasalle.edu/news/john-e-glaser-arena/"
+    ],
+    "league-483": [
+      "Loyola Chicago Athletics · Loyola’s Game of Change history",
+      "https://loyolaramblers.com/sports/2026/7/6/history-traditions.aspx"
+    ],
+    "league-534": [
+      "Mississippi State University · Mississippi State’s photograph",
+      "https://www.newsarchive.msstate.edu/newsroom/article/2012/12/bulldogs-faced-loyola-63-rematch"
+    ],
+    "league-478": [
+      "Loyola Chicago Athletics · Jerry Harkness in Loyola’s Hall of Fame",
+      "https://loyolaramblers.com/honors/hall-of-fame/jerry-harkness/56"
+    ],
+    "league-319-1": [
+      "Loyola Chicago Athletics · Sherry Metz in Loyola’s Hall of Fame",
+      "https://loyolaramblers.com/honors/hall-of-fame/sherry-metz/100"
+    ],
+    "league-320": [
+      "Loyola Chicago Athletics · Loyola’s Gentile Arena guide",
+      "https://loyolaramblers.com/sports/2017/5/25/facilities-loyc-gentile-html.aspx"
+    ],
+    "league-484": [
+      "Saint Joseph’s Athletics · Saint Joseph’s remembers March 2, 2004",
+      "https://sjuhawks.com/news/2014/3/2/209424188.aspx"
+    ],
+    "league-322-2": [
+      "Saint Joseph’s Athletics · Teresa Carmichael in the Hawks’ Hall of Fame",
+      "https://sjuhawks.com/honors/hall-of-fame/teresa-carmichael/19"
+    ],
+    "league-323": [
+      "Saint Joseph’s Athletics · The Hawks’ Hagan Arena guide",
+      "https://sjuhawks.com/facilities/michael-j-hagan-85-arena/1"
+    ],
+    "league-474": [
+      "Saint Louis Athletics · Saint Louis remembers Ed Macauley",
+      "https://slubillikens.com/news/2011/11/9/205330149.aspx"
+    ],
+    "league-428": [
+      "Saint Louis Athletics · The Billikens’ WNIT title game",
+      "https://slubillikens.com/news/2024/4/6/womens-basketball-billikens-rout-minnesota-to-claim-wnit-title.aspx"
+    ],
+    "league-326": [
+      "Saint Louis Athletics · Chaifetz Arena and Pavilion guide",
+      "https://slubillikens.com/facilities/chaifetz-arena-basketball-/6"
+    ],
+    "league-327-1": [
+      "St. Bonaventure Athletics · Bob Lanier in the Bonnies’ Hall of Fame",
+      "https://gobonnies.com/honors/hall-of-fame/bob-lanier/59"
+    ],
+    "league-328": [
+      "St. Bonaventure Athletics · Sue Shay-Danielewicz in the Bonnies’ Hall of Fame",
+      "https://gobonnies.com/honors/hall-of-fame/sue-shay-danielewicz/99"
+    ],
+    "league-329": [
+      "St. Bonaventure Athletics · Reilly Center history",
+      "https://gobonnies.com/sports/2021/8/12/inside-athletics-facilities-Reilly-Center.aspx"
+    ],
+    "league-477": [
+      "Dayton Athletics · Dayton’s 2014 win over Ohio State",
+      "https://daytonflyers.com/news/2014/3/20/MBB_0320145415.aspx"
+    ],
+    "league-331": [
+      "Dayton Athletics · Andrea Hoover in Dayton’s Hall of Fame",
+      "https://daytonflyers.com/honors/hall-of-fame/andrea-hoover/5"
+    ],
+    "league-332": [
+      "Dayton Athletics · UD Arena history",
+      "https://daytonflyers.com/facilities/?SPID=91947&id=1"
+    ],
+    "league-509": [
+      "Dayton Athletics · The First Four in Dayton",
+      "https://daytonflyers.com/news/2020/10/14/mens-basketball-dayton-remains-an-ncaa-tournament-site-through-2026.aspx"
+    ],
+    "league-333": [
+      "Rhode Island Athletics · Rhode Island’s 1997–98 Hall of Fame team",
+      "https://gorhody.com/honors/hall-of-fame/-blank-1997-98-mens-basketball-team/429"
+    ],
+    "league-334": [
+      "Rhode Island Athletics · Dayna Smith in Rhode Island’s Hall of Fame",
+      "https://gorhody.com/honors/hall-of-fame/dayna-smith/366/kiosk"
+    ],
+    "league-429": [
+      "Ryan Center · The Ryan Center’s building guide",
+      "https://theryancenter.com/sports/2023/1/2/about-us.aspx"
+    ],
+    "league-514": [
+      "Richmond Athletics · Richmond’s account of the Syracuse game",
+      "https://richmondspiders.com/news/2005/10/20/205201756"
+    ],
+    "league-475": [
+      "Richmond Athletics · Richmond’s 2024 Atlantic 10 championship",
+      "https://richmondspiders.com/news/2024/3/10/womens-basketball-spiders-clinch-programs-first-atlantic-10-conference-championship-title"
+    ],
+    "league-338-1": [
+      "Richmond Athletics · Robins Center renovation history",
+      "https://richmondspiders.com/news/2011/7/20/205184153"
+    ],
+    "league-339-2": [
+      "VCU Athletics · VCU’s 2011 regional final",
+      "https://vcuathletics.com/news/2011/3/27/3_27_2011_2437.aspx"
+    ],
+    "league-432": [
+      "VCU Athletics · Taya Robinson’s VCU coaching biography",
+      "https://vcuathletics.com/sports/womens-basketball/roster/coaches/taya-robinson/1267"
+    ],
+    "league-341": [
+      "VCU Athletics · VCU’s Siegel Center history",
+      "https://vcuathletics.com/sports/2020/6/24/about-the-stuart-c-siegel-center"
+    ],
+    "league-342-1": [
+      "Belmont Athletics · Belmont’s 2019 First Four victory",
+      "https://belmontbruins.com/news/2019/3/19/3_19_2019_3474.aspx"
+    ],
+    "league-343": [
+      "Belmont Athletics · Brandi Miller Renfroe in Belmont’s Hall of Fame",
+      "https://belmontbruins.com/honors/hall-of-fame/brandi-miller-renfroe/91"
+    ],
+    "league-344": [
+      "Belmont Athletics · Curb Event Center history",
+      "https://belmontbruins.com/sports/2022/5/26/curb-event-center.aspx"
+    ],
+    "league-345-2": [
+      "Bradley Athletics · Bradley’s account of the 2006 Kansas game",
+      "https://bradleybraves.com/news/2006/3/18/249172.aspx"
+    ],
+    "league-494": [
+      "Bradley Athletics · The 2021 Hoops in the Heartland final",
+      "https://bradleybraves.com/news/2021/3/14/womens-basketball-valley-champs-set-to-dance.aspx?path=bravesclub"
+    ],
+    "league-440": [
+      "Bradley Athletics · Carver Arena in Bradley’s media guide (PDF)",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bradley.sidearmsports.com/documents/2022/10/7/Bradley_Basketball_Records.pdf#page=95"
+    ],
+    "league-512": [
+      "Bradley Athletics · Bradley’s women’s basketball ticket guide",
+      "https://bradleybraves.com/sports/2015/6/4/131065.aspx?path=general"
+    ],
+    "league-503": [
+      "Drake University · Drake’s anniversary celebration",
+      "https://news.drake.edu/2009/02/20/drake-celebrates-40th-anniversary-of-its-final-four-basketball-team/"
+    ],
+    "league-522": [
+      "Drake Athletics · The Bulldogs’ tournament history",
+      "https://godrakebulldogs.com/news/2024/3/20/mens-basketball-preview-ncaa-tournament-first-second-rounds.aspx?path=relays"
+    ],
+    "league-441": [
+      "Drake Athletics · Drake’s NCAA tournament records (PDF)",
+      "https://static.godrakebulldogs.com/custompages/GameNotes/WBB/NCAA1stRoundGameNotes.pdf#page=26"
+    ],
+    "league-442": [
+      "Drake University · Drake’s Knapp Center facilities guide",
+      "https://www.drake.edu/life/rec-services/facilities/knapp-center"
+    ],
+    "league-351": [
+      "Illinois State Athletics · Doug Collins in the Illinois State Hall of Fame",
+      "https://goredbirds.com/honors/illinois-state-athletics-percy-family-hall-of-fame/doug-collins/45"
+    ],
+    "league-352-2": [
+      "Illinois State Athletics · Char Govan Bond in the Illinois State Hall of Fame",
+      "https://goredbirds.com/honors/illinois-state-athletics-percy-family-hall-of-fame/char-govan-bond/338"
+    ],
+    "league-353": [
+      "Illinois State Athletics · Illinois State’s CEFCU Arena guide",
+      "https://goredbirds.com/sports/2014/5/12/Facilty_redbird_arena.aspx"
+    ],
+    "league-354": [
+      "Indiana State Athletics · Indiana State’s 2009 championship announcement",
+      "https://gosycamores.com/news/2009/4/1/3705132.aspx"
+    ],
+    "league-355": [
+      "Indiana State Athletics · Amy Amstutz in the Indiana State Hall of Fame",
+      "https://gosycamores.com/honors/hall-of-fame/amy-amstutz/127"
+    ],
+    "league-356": [
+      "Indiana State Athletics · Hulman Center history",
+      "https://gosycamores.com/sports/2016/11/29/hulman-center-home-of-sycamore-basketball.aspx"
+    ],
+    "league-541-2": [
+      "Murray State Athletics · Murray State’s 2019 win over Marquette",
+      "https://goracers.com/news/2019/3/21/mens-basketball-morant-thrives-racers-advance-with-ncaa-win-over-marquette"
+    ],
+    "league-358": [
+      "Murray State Athletics · Ashley Hayes in Murray State’s Hall of Fame",
+      "https://goracers.com/honors/hall-of-fame/ashley-hayes/141"
+    ],
+    "league-505": [
+      "Murray State Athletics · The Racers’ reopening plans",
+      "https://goracers.com/news/2026/11/6/mens-basketball-racers-set-to-open-reimagined-cfsb-center-saturday-night"
+    ],
+    "league-444": [
+      "Southern Illinois Athletics · The 1967 Salukis in the Hall of Fame",
+      "https://siusalukis.com/honors/saluki-hall-of-fame/1967-mens-basketball-team/248"
+    ],
+    "league-361-2": [
+      "Southern Illinois Athletics · Sue Faber Grimm in the Saluki Hall of Fame",
+      "https://siusalukis.com/honors/saluki-hall-of-fame/sue-faber-grimm/65"
+    ],
+    "league-362-2": [
+      "Southern Illinois Athletics · Banterra Center history",
+      "https://siusalukis.com/sports/2020/6/22/banterra-center"
+    ],
+    "league-445": [
+      "Evansville Athletics · Evansville remembers Jerry Sloan",
+      "https://gopurpleaces.com/news/2020/5/22/mens-basketball-university-of-evansville-mourns-the-loss-of-jerry-sloan.aspx"
+    ],
+    "league-446": [
+      "Evansville Athletics · Evansville announces Dickey’s professional contract",
+      "https://gopurpleaces.com/news/2017/6/12/womens-basketball-sara-dickey-signs-professional-contract"
+    ],
+    "league-365": [
+      "Evansville Athletics · Evansville’s Ford Center history",
+      "https://gopurpleaces.com/sports/2011/11/8/GEN_1108110519.aspx"
+    ],
+    "league-447": [
+      "UIC Athletics · UIC’s 1997–98 Hall of Fame team",
+      "https://uicflames.com/sports/2016/6/14/hof-mbb-html.aspx?id=116"
+    ],
+    "league-448": [
+      "UIC Athletics · UIC’s account of Campbell’s final game",
+      "https://uicflames.com/news/2016/3/11/flames_end_season_with_hl_opening_round_loss.aspx"
+    ],
+    "league-368-2": [
+      "UIC Athletics · UIC arena history",
+      "https://uicflames.com/facilities/credit-union-1-arena/3"
+    ],
+    "league-492": [
+      "Northern Iowa Athletics · UNI’s opening win over UNLV",
+      "https://unipanthers.com/news/2010/3/18/205191941"
+    ],
+    "league-449": [
+      "The Washington Post · The Washington Post on the Kansas game",
+      "https://www.washingtonpost.com/archive/sports/2010/03/21/northern-exposure/ca73649b-d9d5-4ed6-ac85-cc96daa3691b/"
+    ],
+    "league-370-1": [
+      "Northern Iowa Athletics · Amy Swisher in UNI’s Hall of Fame",
+      "https://unipanthers.com/honors/hall-of-fame/amy-swisher/147"
+    ],
+    "league-450": [
+      "University of Northern Iowa · The McLeod Center’s opening weekend",
+      "https://eventcomplex.uni.edu/mcleod-center/mcleod-center-facts"
+    ],
+    "league-452": [
+      "Ole Miss Athletics · Ole Miss preserves the 1998 game account",
+      "https://olemisssports.com/news/1999/6/21/Rebels_fall_to_Valparaiso_in_first_round_of_NCAA_Tourney"
+    ],
+    "league-501": [
+      "Valparaiso Alumni · Valparaiso’s alumni profile of Jeanette Gray",
+      "https://alumni.valpo.edu/?calcid=4410&calpgid=61&cc=1&cid=6116&crid=0&ecid=6116&gid=1&pgid=2723&sid=1347"
+    ],
+    "league-374": [
+      "Valparaiso Athletics · Valpo’s Athletics-Recreation Center guide",
+      "https://valpoathletics.com/facilities/athletics-recreation-center-arc-/2"
+    ],
+    "league-532": [
+      "LMU Magazine · The Left-Handed Tribute",
+      "https://magazine.lmu.edu/articles/the-left-handed-tribute/"
+    ],
+    "league-536-1": [
+      "Loyola Marymount Athletics · 2022 Hall of Fame class",
+      "https://lmulions.com/news/2021/11/22/general-lmu-athletics-announces-2022-hall-of-fame-class-and-induction-weekend.aspx"
+    ],
+    "league-531": [
+      "Loyola Marymount Athletics · Gersten Pavilion history",
+      "https://lmulions.com/sports/2018/5/29/school-bio-gersten-html.aspx"
+    ],
+    "league-453": [
+      "Pepperdine Athletics · Pepperdine men’s basketball history",
+      "https://pepperdinewaves.com/news/2008/6/18/Men_s_Basketball_History"
+    ],
+    "league-379": [
+      "Pepperdine Athletics · Miranda Ayim in the Hall of Fame",
+      "https://pepperdinewaves.com/honors/hall-of-fame/miranda-ayim/154"
+    ],
+    "league-454": [
+      "Pepperdine Athletics · Home game times and arena transition",
+      "https://pepperdinewaves.com/news/2026/10/23/general-pepperdine-basketball-announces-home-game-times-for-2026-27-season"
+    ],
+    "league-455": [
+      "Villanova Athletics · Villanova’s account of the 2010 second round",
+      "https://villanova.com/news/2010/3/20/St_Mary_s_Ends_Villanova_s_NCAA_Run_75_68.aspx"
+    ],
+    "league-506": [
+      "Saint Mary’s Athletics · Jersey retirement in the 2026 tournament notes",
+      "https://smcgaels.com/documents/download/2026/3/4/SMC_WBB_Game_Notes_vs._San_Diego_March_5th_2026_WCC_Tournament.pdf#page=2"
+    ],
+    "league-525": [
+      "Saint Mary’s Athletics · Women’s basketball record book",
+      "https://smcgaels.com/documents/download/2024/10/15/SMC_WBB_Record_Book_August_2024.pdf#page=7"
+    ],
+    "league-507": [
+      "Saint Mary’s Athletics · UCU Pavilion guide",
+      "https://smcgaels.com/sports/2018/5/29/ot-index-facilities-html"
+    ],
+    "league-384": [
+      "Santa Clara Athletics · 1992–93 team in the Santa Clara Hall of Fame",
+      "https://santaclarabroncos.com/honors/santa-clara-athletics-hall-of-fame/mens-basketball-1992-93-team/290/kiosk"
+    ],
+    "league-385": [
+      "Santa Clara Athletics · Caren Choppelas Horstmeyer in the Hall of Fame",
+      "https://santaclarabroncos.com/honors/santa-clara-athletics-hall-of-fame/caren-choppelas-horstmeyer-/198"
+    ],
+    "league-386": [
+      "Santa Clara Athletics · Leavey Center history",
+      "https://santaclarabroncos.com/facilities/leavey-center/3"
+    ],
+    "league-543": [
+      "Santa Clara Athletics · The 2016 floor design",
+      "https://santaclarabroncos.com/sports/2023/6/21/leavey-center-floor-replacement-mbb.aspx"
+    ],
+    "league-387-1": [
+      "Seattle U Athletics · Seattle U remembers Elgin Baylor",
+      "https://goseattleu.com/news/2021/03/22/seattle-u-legend-elgin-baylor-passes-away"
+    ],
+    "league-457": [
+      "Seattle U Athletics · 2018 WAC championship recap",
+      "https://goseattleu.com/news/2018/03/10/wac-champs-3"
+    ],
+    "league-458": [
+      "Seattle U Athletics · 2026–27 men’s nonconference schedule",
+      "https://goseattleu.com/news/2026/08/27/mens-basketball-announces-2026-27-non-conference-schedule"
+    ],
+    "league-390": [
+      "Denver Athletics · Denver’s 2013 NIT opener against Ohio",
+      "https://denverpioneers.com/news/2013/3/20/Denver_Holds_Off_Ohio_61_57_to_Advance_in_NIT"
+    ],
+    "league-391-1": [
+      "Denver Athletics · Madison Nelson’s Denver biography",
+      "https://denverpioneers.com/sports/womens-basketball/roster/madison-nelson/2866"
+    ],
+    "league-392-1": [
+      "Denver Athletics · Magness Arena seating guide",
+      "https://denverpioneers.com/news/2009/11/13/Magness_Arena"
+    ],
+    "league-523": [
+      "Portland Athletics · Portland’s 2014 triple-overtime win",
+      "https://portlandpilots.com/news/2014/1/24/MBB_0124143455.aspx?path=mbball"
+    ],
+    "league-508": [
+      "Portland Athletics · 2024 West Coast Conference championship recap",
+      "https://portlandpilots.com/news/2024/3/12/womens-basketball-portland-shoots-50-percent-from-deep-knocks-off-gonzaga-67-66.aspx"
+    ],
+    "league-395": [
+      "Portland Athletics · Chiles Center history",
+      "https://portlandpilots.com/sports/2008/8/11/MBB_0811084643.aspx"
+    ],
+    "league-460-2": [
+      "San Diego Athletics · San Diego looks back at the Connecticut finish",
+      "https://usdtoreros.com/news/2008/3/21/Toreros_face_Western_Kentucky_on_Sunday.aspx"
+    ],
+    "league-533": [
+      "San Diego Athletics · 2008 WCC women’s championship recap",
+      "https://usdtoreros.com/news/2008/3/9/We_re_Going_Dancing_USD_Claims_WCC_Championship_70_66_Over_Top_Seeded_Gonzaga.aspx"
+    ],
+    "league-398": [
+      "San Diego Athletics · Jenny Craig Pavilion guide",
+      "https://usdtoreros.com/news/2025/8/22/all-sports-the-jenny-craig-pavilion"
+    ],
+    "league-399": [
+      "San Francisco Athletics · San Francisco remembers Bill Russell",
+      "https://usfdons.com/news/2018/2/5/USF-mens-basketball-black-history-month-bill-russell"
+    ],
+    "league-400-1": [
+      "San Francisco Athletics · Mary Hile-Nepfel in the Hall of Fame",
+      "https://usfdons.com/honors/hall-of-fame/mary-hile-nepfel/72"
+    ],
+    "league-462": [
+      "San Francisco Athletics · War Memorial Gym history",
+      "https://usfdons.com/sports/2012/8/3/warmemorialgym"
+    ],
+    "league-402-2": [
+      "Pacific Athletics · 2003–04 team in the Pacific Hall of Fame",
+      "https://pacifictigers.com/honors/hall-of-fame/2003-04-mens-basketball-team/292"
+    ],
+    "league-403": [
+      "Pacific Athletics · Julie Szukalski in the Hall of Fame",
+      "https://pacifictigers.com/honors/hall-of-fame/julie-szukalski/133"
+    ],
+    "league-404": [
+      "Pacific Athletics · Alex G. Spanos Center guide",
+      "https://pacifictigers.com/facilities/alex-g-spanos-center/82"
+    ]
+  }
+}
