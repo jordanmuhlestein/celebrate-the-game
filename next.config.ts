@@ -46,6 +46,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/schools/san-jose-state/:path*",
+        destination: "/schools/san-jose-state-/:path*",
+        permanent: true,
+      },
+      {
         source: "/conferences/american",
         destination: "/conferences/aac",
         permanent: true,

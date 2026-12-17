@@ -1,3 +1,4 @@
+import { splitMemberships } from "@/lib/conferences/sportMemberships";
 import { schoolMedia } from "@/lib/schoolMedia";
 import SchoolGallery from "@/components/schools/SchoolGallery";
 import ExpansionSchoolProfile from "./ExpansionSchoolProfile";
@@ -15,7 +16,7 @@ import { notFound } from "next/navigation";
 import { getSupabase } from "@/lib/supabase";
 import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import { getSchoolColorPresentation, isReviewedColorSelection } from "@/lib/schoolColorPresentation";
-import { getPilotRivalriesForSchool, externalRivalrySchools, pilotSchools } from "@/lib/rivalries/verifiedPilots";
+import { getPilotRivalriesForSchool, externalRivalrySchools, rivalrySchoolName } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import SchoolColorsSection from "./SchoolColorsSection";
 import SchoolRivalriesSection, { type RivalryCard } from "./SchoolRivalriesSection";
@@ -32,6 +33,7 @@ export default async function SchoolPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const split = splitMemberships[slug];
   const expansionSchool = getExpansionSchools().find((school) => school.slug === slug);
   if (expansionSchool) return <ExpansionSchoolProfile school={expansionSchool} />;
   const basketball = hasBasketballCoverage(slug);
@@ -105,7 +107,7 @@ export default async function SchoolPage({
         const palette = getSchoolColorPresentation(slug, {}).profile;
         return {
           slug,
-          name: pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? slug,
+          name: rivalrySchoolName(slug) ?? slug,
           externalUrl: externalRivalrySchools[slug]?.url,
           color: isReviewedColorSelection(palette) ? palette.first.hex : null,
           secondaryColor: isReviewedColorSelection(palette) ? palette.second.hex : null,
@@ -187,7 +189,10 @@ export default async function SchoolPage({
             <div className={styles.schoolMeta}>
               {school.Nickname && <strong>{school.Nickname}</strong>}
               {location && <span>{location}</span>}
-              {school.conferences?.ConferenceSlug && (
+              {split ? <>
+                <Link className={styles.conferenceLink} href={`/conferences/${split.football.slug}`}>Football · {split.football.abbreviation}</Link>
+                <Link className={styles.conferenceLink} href={`/conferences/${split.basketball.slug}`}>Basketball · {split.basketball.abbreviation}</Link>
+              </> : school.conferences?.ConferenceSlug && (
                 <Link
                   className={styles.conferenceLink}
                   href={`/conferences/${school.conferences.ConferenceSlug}`}
@@ -306,3 +311,4 @@ export default async function SchoolPage({
     </main>
   );
 }
+

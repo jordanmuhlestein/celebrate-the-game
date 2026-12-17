@@ -98,7 +98,7 @@ export default function SchoolsDirectory({ schools }: { schools: DirectorySchool
             const primary = palette.first.hex ?? "#234448";
             const secondary = palette.second.hex ?? "#D5A14A";
             const cityState = [school.City, school.State].filter(Boolean).join(", ");
-            const conference = getSchoolConferences(school)[0]?.ConferenceAbbreviation;
+            const conference = getSchoolConferences(school).map(item => item.ConferenceAbbreviation).join(" · ");
             return (
               <Link key={school.SchoolID} href={`/schools/${school.SchoolSlug}`} className={styles.card}>
                 <div className={styles.cardRail} aria-hidden="true">

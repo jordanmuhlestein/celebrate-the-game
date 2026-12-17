@@ -25,6 +25,13 @@ if (pilot) {
   const bySlug = new Map(getExpansionSchools().map((school) => [school.slug, school]));
   const previewLinks: Record<string, string> = {
     "https://www.wichita.edu/": "wichita-state",
+    "https://calbaptist.edu/": "california-baptist-university",
+    "https://www.calpoly.edu/": "california-polytechnic-state-university",
+    "https://www.ucr.edu/": "university-of-california-riverside",
+    "https://ucsd.edu/": "university-of-california-san-diego",
+    "https://www.suu.edu/": "southern-utah-university",
+    "https://www.unco.edu/": "university-of-northern-colorado",
+    "https://www.sdstate.edu/": "south-dakota-state-university",
     "https://www.gcu.edu/": "grand-canyon",
     "https://www.ucdavis.edu/": "uc-davis",
     "https://utahtech.edu/": "utah-tech-university",

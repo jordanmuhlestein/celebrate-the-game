@@ -21,7 +21,7 @@ function InstitutionCard({ institution, compact }: { institution: ConferenceInst
       <div>
         <h3 className={compact ? styles.cardLink : undefined}>{isExternal ? <a href={href} target="_blank" rel="noopener noreferrer">{institution.name}{compact && <> ↗<span className="sr-only"> (official athletics site, opens in a new tab)</span></>}</a> : <Link href={href}>{institution.name}</Link>}</h3>
         <p>{institution.scope}</p>
-        {!compact && !isExternal && hasBasketballCoverage(schoolId ?? "") && <p className={styles.basketballLinks}>
+        {institution.kind === "full" && !isExternal && hasBasketballCoverage(schoolId ?? "") && <p className={styles.basketballLinks}>
           <Link href={`${href}#basketball-men`}>Men’s Basketball<span className="sr-only"> at {institution.name}</span></Link>
           <Link href={`${href}#basketball-women`}>Women’s Basketball<span className="sr-only"> at {institution.name}</span></Link>
         </p>}

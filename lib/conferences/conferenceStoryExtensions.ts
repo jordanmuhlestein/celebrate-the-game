@@ -55,8 +55,8 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
     colorsVerified: false,
     colorNote: "The MAC's current exact digital palette was not found in a current public brand guide. Green and navy are provisional visual references from the stored site values; do not treat these hex codes as certified official specifications.",
     colorSource: "https://getsomemaction.com/news/2006/6/29/GEN_120548.aspx?path=general",
-    membershipNote: "The 12 full members are listed here. Sport-specific affiliates—including football-only and men's tennis affiliations—are separate from full membership and are detailed in the linked MAC directory.",
-    membershipSource: "https://getsomemaction.com/news/2026/6/23/drake-nebraska-omaha-to-join-mac-as-affiliate-members-in-mens-tennis.aspx",
+    membershipNote: "Sacramento State joined the 12 full members on the football field in 2026. The Hornets are a football affiliate.",
+    membershipSource: "https://getsomemaction.com/news/2026/6/29/sacramento-state-officially-joins-mac-as-football-affiliate-member.aspx",
     historySource: "https://getsomemaction.com/sports/2014/5/29/MACHistory.aspx?path=general",
     introduction: "Five schools formed the MAC in Columbus in 1946. The conference's Great Lakes map and long schedule now include twelve full members, while selected-sport affiliates add separate relationships beyond that roster.",
     directorySummary: "A Great Lakes conference with twelve full members and sport-specific affiliates listed separately.",
@@ -79,7 +79,10 @@ export const conferenceStoryExtensions: Record<string, ConferencePilot> = {
       school("UMass", "umass"),
       school("Western Michigan", "western-michigan"),
     ],
-    affiliates: [],
+    affiliates: [{
+      name: "Sacramento State", href: "/schools/sacramento-state", kind: "football-only",
+      scope: "Football since July 2026. The Hornets play basketball in the Big West.",
+    }],
   },
   "sun-belt": {
     slug: "sun-belt",

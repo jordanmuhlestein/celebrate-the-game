@@ -1,3 +1,5 @@
+import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
+import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { schoolMedia } from "@/lib/schoolMedia";
 import SchoolGallery from "@/components/schools/SchoolGallery";
 import Link from "next/link";
@@ -14,6 +16,7 @@ import styles from "./SchoolProfileOpening.module.css";
 
 export default async function ExpansionSchoolProfile({ school }: { school: ReturnType<typeof getExpansionSchools>[number] }) {
   const { profile, slug } = school;
+  const rivalries = getPilotRivalriesForSchool(slug).filter(({ rivalry }) => getFullRivalryArticle(rivalry.id));
   const basketball = hasBasketballCoverage(slug);
   const experiences = basketball ? pilotExperiences.filter((entry) => entry.school === slug).map((entry) => ({
     experience_id: entry.id,
@@ -143,6 +146,20 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
           <SchoolExperienceDiscovery schoolName={school.name} experiences={experiences} />
         </section>
       )}
+      {rivalries.length > 0 && (
+        <section className={styles.visit} aria-labelledby="school-rivalry-heading">
+          <p className={styles.visitLabel}>Shared histories</p>
+          <h2 className={styles.visitHeading} id="school-rivalry-heading">Rivalry stories</h2>
+          {rivalries.map(({ rivalry, opponentName, opponentSlug }) => (
+            <div key={rivalry.id}>
+              <p>{rivalry.sport}</p>
+              <h3><Link className="underline" href={`/rivalries/${rivalry.id}`}>{rivalry.title} →</Link></h3>
+              <Link className="underline" href={`/schools/${opponentSlug}`}>Explore {opponentName} →</Link>
+            </div>
+          ))}
+        </section>
+      )}
     </main>
   );
 }
+

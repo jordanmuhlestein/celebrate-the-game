@@ -235,6 +235,17 @@ export const pilotSchools: Readonly<Record<string, string>> = {
   "old-dominion": "Old Dominion University",
 };
 
+// Resolve legacy story IDs once, before building cards, directories and both sides of a story.
+const profileSlugs: Readonly<Record<string, string>> = {
+  "south-dakota-state": "south-dakota-state-university",
+  radford: "radford-university",
+  "southern-illinois": "southern-illinois-university-at-carbondale",
+  "delaware-state": "delaware-state-university",
+  davidson: "davidson-college",
+  "unc-wilmington": "university-of-north-carolina-wilmington",
+  xavier: "xavier-university",
+};
+
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
   ...(hasBasketballCoverage("hawaii") ? [hawaiiHiloBasketball] : []),
@@ -262,19 +273,11 @@ export const allVerifiedRivalries: readonly RivalryPilot[] = [
   ...(hasBasketballCoverage("east-carolina") ? [ecuUncwBasketball] : []),
   ...(hasBasketballCoverage("cincinnati") ? [cincinnatiXavierBasketball] : []),
   ...(baylorTcuBasketball.schools.every(hasBasketballCoverage) ? [baylorTcuBasketball] : []),
-];
+].map(story => ({...story, schools: story.schools.map(slug => profileSlugs[slug] ?? slug)}));
 
-/** These universities are intentionally outside the 138-school directory. */
+/** Only opponents without a CTG profile go to an external site. */
 export const externalRivalrySchools: Readonly<Record<string, {name: string; url: string}>> = {
   "hawaii-hilo": { name: "University of Hawai‘i at Hilo", url: "https://hiloathletics.com/" },
-  radford: { name: "Radford University", url: "https://radfordathletics.com/" },
-  "southern-illinois": { name: "Southern Illinois University Carbondale", url: "https://siusalukis.com/" },
-  "delaware-state": { name: "Delaware State University", url: "https://dsuhornets.com/" },
-  davidson: { name: "Davidson College", url: "https://davidsonwildcats.com/" },
-  "unc-wilmington": { name: "University of North Carolina Wilmington", url: "https://uncwsports.com/" },
-  xavier: { name: "Xavier University", url: "https://goxavier.com/" },
-  "uc-davis": { name: "University of California, Davis", url: "https://ucdavisaggies.com/" },
-  "south-dakota-state": { name: "South Dakota State University", url: "https://gojacks.com/" },
 };
 
 const expansionRivalrySchoolNames = new Map(getExpansionSchools().map(({ slug, name }) => [slug, name]));
