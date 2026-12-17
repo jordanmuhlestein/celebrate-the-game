@@ -3,7 +3,7 @@ import {useEffect,useState} from "react";
 
 const labels = {
   title:"Title",caption:"Caption",alt:"Describe the image for screen readers",credit:"Exact public credit",
-  rights_owner:"Copyright or trademark owner (private)",evidence:"Written permission reference or email date and sender (private)",
+  rights_owner:"Copyright or trademark owner (private)",evidence:"Asset source and written permission reference (private)",
   restrictions:"Permitted uses and restrictions (private)"
 };
 type Item = Record<keyof typeof labels,string> & {
@@ -35,8 +35,9 @@ export default function MediaManager({token}:{token:string}) {
   const [busy,setBusy]=useState(false);
   useEffect(()=>{
     const src=image?URL.createObjectURL(image):"";
-    setUrl(src);
-    return ()=>URL.revokeObjectURL(src);
+    let active=true;
+    queueMicrotask(()=>{if(active) setUrl(src);});
+    return ()=>{active=false;URL.revokeObjectURL(src);};
   },[image]);
   async function run(fn:()=>Promise<void>) {
     setBusy(true); setMessage("");
@@ -65,7 +66,7 @@ export default function MediaManager({token}:{token:string}) {
         if(!/^[a-z0-9-]{1,100}$/.test(slug)) return setMessage("Paste a school profile link.");
         void run(()=>open(slug));
       }}>
-        <label>School profile link or slug <input name="school" placeholder="byu" required/></label>
+        <label>School profile link or slug <input name="school" placeholder="brigham-young" required/></label>
         <button>Open school</button>
       </form>
       {school && <>
@@ -115,7 +116,7 @@ export default function MediaManager({token}:{token:string}) {
           </select></label>}
           <label>Priority (higher first) <input type="number" name="priority" min="-999" max="999" defaultValue={item?.priority??0}/></label>
           <label>First day unavailable (UTC, blank for no expiry) <input type="date" name="expires" defaultValue={item?.expires||""}/></label>
-          <label key={kind}><input type="checkbox" name="confirmed" value={kind}/> I verified written permission for this {kind} on this school profile, including credit, resizing, WebP conversion{kind==="photo"?" and responsive cropping":""}. All restrictions are satisfied.</label>
+          <label key={kind}><input type="checkbox" name="confirmed" value={kind}/> I verified written permission for this {kind} on this school profile, including credit, resizing, WebP conversion{kind==="photo"?" and responsive cropping":" and primary logo on ivory (#F4F0E6)"}. All restrictions are satisfied.</label>
           <button disabled={!image} value="draft">{item?.published?"Move to private draft":"Save private draft"}</button>
           <button disabled={!image} value="publish">Publish {kind}</button>
         </form>
