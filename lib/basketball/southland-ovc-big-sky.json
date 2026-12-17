@@ -1,0 +1,1820 @@
+{
+  "schools": {
+    "east-texas-a-m-university": {
+      "label": "East Texas A&M",
+      "name": "East Texas A&M University",
+      "color": "#00386C"
+    },
+    "houston-christian-university": {
+      "label": "Houston Christian",
+      "name": "Houston Christian University",
+      "color": "#273A80"
+    },
+    "lamar-university": {
+      "label": "Lamar",
+      "name": "Lamar University",
+      "color": "#ED174C"
+    },
+    "lsu-new-orleans": {
+      "label": "LSU New Orleans",
+      "name": "LSU New Orleans",
+      "color": "#005DA6"
+    },
+    "nicholls-state-university": {
+      "label": "Nicholls",
+      "name": "Nicholls State University",
+      "color": "#C41230"
+    },
+    "texas-a-m-university-corpus-christi": {
+      "label": "Texas A&M–Corpus Christi",
+      "name": "Texas A&M University-Corpus Christi",
+      "color": "#0067C5"
+    },
+    "the-university-of-texas-rio-grande-valley": {
+      "label": "UTRGV",
+      "name": "The University of Texas Rio Grande Valley",
+      "color": "#FF5E17"
+    },
+    "university-of-the-incarnate-word": {
+      "label": "Incarnate Word",
+      "name": "University of the Incarnate Word",
+      "color": "#CB333B"
+    },
+    "eastern-illinois-university": {
+      "label": "Eastern Illinois",
+      "name": "Eastern Illinois University",
+      "color": "#003594"
+    },
+    "lindenwood-university": {
+      "label": "Lindenwood",
+      "name": "Lindenwood University",
+      "color": "#000000"
+    },
+    "morehead-state-university": {
+      "label": "Morehead State",
+      "name": "Morehead State University",
+      "color": "#0038A8"
+    },
+    "southeast-missouri-state-university": {
+      "label": "Southeast Missouri",
+      "name": "Southeast Missouri State University",
+      "color": "#C8102E"
+    },
+    "southern-illinois-university-edwardsville": {
+      "label": "SIUE",
+      "name": "Southern Illinois University Edwardsville",
+      "color": "#E5182D"
+    },
+    "university-of-southern-indiana": {
+      "label": "Southern Indiana",
+      "name": "University of Southern Indiana",
+      "color": "#CF102D"
+    },
+    "university-of-tennessee-at-martin": {
+      "label": "UT Martin",
+      "name": "University of Tennessee at Martin",
+      "color": "#0B2341"
+    },
+    "western-illinois-university": {
+      "label": "Western Illinois",
+      "name": "Western Illinois University",
+      "color": "#663399"
+    },
+    "eastern-washington-university": {
+      "label": "Eastern Washington",
+      "name": "Eastern Washington University",
+      "color": "#B7142E"
+    },
+    "idaho-state-university": {
+      "label": "Idaho State",
+      "name": "Idaho State University",
+      "color": "#F47920"
+    },
+    "montana-state-university-bozeman": {
+      "label": "Montana State",
+      "name": "Montana State University-Bozeman",
+      "color": "#00205B"
+    },
+    "northern-arizona-university": {
+      "label": "Northern Arizona",
+      "name": "Northern Arizona University",
+      "color": "#003466"
+    },
+    "portland-state-university": {
+      "label": "Portland State",
+      "name": "Portland State University",
+      "color": "#154734"
+    },
+    "southern-utah-university": {
+      "label": "Southern Utah",
+      "name": "Southern Utah University",
+      "color": "#DB0000"
+    },
+    "university-of-idaho": {
+      "label": "Idaho",
+      "name": "University of Idaho",
+      "color": "#F1B300"
+    },
+    "university-of-northern-colorado": {
+      "label": "Northern Colorado",
+      "name": "University of Northern Colorado",
+      "color": "#013C65"
+    },
+    "utah-tech-university": {
+      "label": "Utah Tech",
+      "name": "Utah Tech University",
+      "color": "#BA1C21"
+    },
+    "weber-state-university": {
+      "label": "Weber State",
+      "name": "Weber State University",
+      "color": "#70569E"
+    }
+  },
+  "articles": {
+    "east-texas-a-m-university-men": {
+      "school": "east-texas-a-m-university",
+      "title": "Six wins beyond the schedule",
+      "deck": "The Lions ended the regular season with 23 wins. Their Hall of Fame lists 29.",
+      "refs": [
+        "campus-200"
+      ],
+      "body": [
+        "Find the 1954–55 Lions in the East Texas A&M Hall of Fame and try a little subtraction. At the end of the regular season, Bob Rogers’ team was 23–5. In the team portrait’s accompanying history, the record reads 29–5. Six more wins. No more losses.",
+        "The last two came against Arkansas Tech in the semifinal and Southeastern Oklahoma in the final. By the time the Lions walked off with a 71–54 victory, they’d done something no team in the history of the school had done. They’d brought a national championship home to Commerce.",
+        "Jim Miller, Clarence Lynch and Shelby Metcalf all earned NAIA All-America recognition. There’s a good reason the school also saved a spot in its Hall of Fame for the whole team."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "east-texas-a-m-university-women": {
+      "school": "east-texas-a-m-university",
+      "title": "The other side of Kanani Marshal’s shot",
+      "deck": "A shooter who made 242 threes also had a knack for seeing a pass coming.",
+      "refs": [
+        "campus-101-2"
+      ],
+      "body": [
+        "There’s a moment in a basketball game when a shooter is wide open and everybody in the building knows where the pass is going. Kanani Marshal knew that moment from both ends of the pass.",
+        "At Texas A&M-Commerce, as the school was then known, Marshal made 242 three-pointers. She connected on better than four of every ten attempts. Giving her space was a gamble.",
+        "Now switch jerseys in your imagination. You’re bringing the ball up against Marshal and you see a teammate waiting in the corner. Before you throw that pass, it’s worth knowing one more number from her college career. She stole the ball 214 times."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "houston-christian-university-men": {
+      "school": "houston-christian-university",
+      "title": "Two titles for Gene Iba’s Huskies",
+      "deck": "Gene Iba’s Huskies made their first NCAA tournament by playing both ends unusually well.",
+      "refs": [
+        "campus-103"
+      ],
+      "body": [
+        "Give two people at a Houston Christian game different assignments. One counts how many shots the Huskies make in ten tries. The other watches what the team does to keep an opponent from getting a good look in the first place.",
+        "In 1983–84, when the school was Houston Baptist, Gene Iba’s team led the nation in field-goal percentage. It also finished seventh in scoring defense. Imagine trying to catch a team that made such good use of its chances and left you so few easy ones.",
+        "The Huskies finished 24–7. They were the first team in their conference to win both the regular-season and tournament titles in the same season. Their reward was the school’s first trip to the NCAA tournament."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "houston-christian-university-women": {
+      "school": "houston-christian-university",
+      "title": "One rebound for every two points",
+      "deck": "Tiffany Andrews left Houston with a pair of numbers that almost fit together perfectly.",
+      "refs": [
+        "campus-104"
+      ],
+      "body": [
+        "Double 1,131 and you get 2,262. That’s one more than the number of points Tiffany Andrews scored for the Huskies. The first number is how many rebounds she collected.",
+        "It’s a curious bit of arithmetic for a player who set school records in both categories. It can also help you watch a game. Follow a player after she shoots, when most of the room is looking up at the ball. Has she moved into the path of a possible miss? Has she found someone to box out?",
+        "Andrews finished with 2,261 points. To see how she did the other half of her job, you have to know when to look away from the basket."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "lamar-university-men": {
+      "school": "lamar-university",
+      "title": "Nineteen rebounds in Lamar’s first dance",
+      "deck": "Clarence Kea gave Beaumont a first NCAA tournament game worth getting the team back together for.",
+      "refs": [
+        "campus-106",
+        "campus-235"
+      ],
+      "body": [
+        "When Lamar planned a basketball reunion in 2011, the school set aside halftime for the 1978–79 Cardinals. They were Lamar’s first men’s team to reach the Division I tournament. One afternoon against Detroit helps explain why a halftime reunion still mattered 32 years later.",
+        "Detroit was ranked 17th. Clarence Kea scored 33 points and pulled down 19 rebounds. Lamar won 95–87, and NBC chose Kea as its player of the game.",
+        "If someone who saw that broadcast were sitting next to you, which play would you ask about? With 19 rebounds, there’s a fair chance the story of a favorite basket starts with Kea getting the ball back."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "lamar-university-women": {
+      "school": "lamar-university",
+      "title": "Five ways to find Travesa Gant",
+      "deck": "Lamar’s record book gives a family five different jobs for watching one player.",
+      "refs": [
+        "campus-107-2"
+      ],
+      "body": [
+        "Start with the two numbers that made Travesa Gant a handful for opponents. She averaged 18.3 points and 11.4 rebounds at Lamar. Even a quiet night by those standards could leave her with a double-double.",
+        "Then look across the rest of her career line. There are 128 assists, 143 steals and 68 blocked shots. Each number describes a different decision. Give the ball up. Step into a passing lane. Wait just long enough to meet a shot on its way up.",
+        "Pick a Cardinal to follow for a quarter. See how many of those five columns you can fill before you look at the scoreboard."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "lsu-new-orleans-men": {
+      "school": "lsu-new-orleans",
+      "title": "The first tape off the shelf",
+      "deck": "When New Orleans went looking for a game to replay, it started with BYU in Birmingham.",
+      "refs": [
+        "campus-201"
+      ],
+      "body": [
+        "Imagine getting the keys to a school’s basketball film collection and permission to pick the first game everyone gets to see. In the spring of 2020, New Orleans launched a series called Privateer Rewind. The first selection took fans back to March 12, 1987.",
+        "The Privateers had never played a game in the NCAA Division I men’s tournament. Their first opponent was BYU. In Birmingham, Alabama, New Orleans won 83–79.",
+        "Thirty-three years separated the game from the replay. A child old enough to remember watching it the first time could sit down with a child of their own and, for once, know exactly when to say, “Watch this.”"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "lsu-new-orleans-women": {
+      "school": "lsu-new-orleans",
+      "title": "A scorer and a name from the archives",
+      "deck": "Sandra Hodge’s college career opens a window into women’s basketball in early-1980s New Orleans.",
+      "refs": [
+        "campus-202"
+      ],
+      "body": [
+        "Look up Sandra Hodge in the New Orleans Hall of Fame and you’ll find a team name you may never have heard in the stands. The school calls the women she played with the Buc-kettes.",
+        "Hodge came from Clinton, Mississippi, and played in New Orleans from 1980 to 1984. Over those four years she averaged 26.7 points a game. Try following just one scorer until she gets to 27. On some nights you’ll wait all evening. For Hodge that was about an average game.",
+        "Keep that old nickname handy if you go looking for her in a yearbook. Sometimes knowing what to search for is how you find a player worth remembering."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "nicholls-state-university-men": {
+      "school": "nicholls-state-university",
+      "title": "The youngest coach in the room",
+      "deck": "Austin Claunch was 28 when Nicholls handed him the men’s program.",
+      "refs": [
+        "campus-112"
+      ],
+      "body": [
+        "A fan looking down the Nicholls bench in 2018–19 might have needed a second look to pick out the head coach. Austin Claunch was 28 when he took the job in Thibodaux. For three seasons he was the youngest head coach in Division I men’s basketball.",
+        "By the end of the third, he had a Southland championship and the conference’s coach of the year award. A year later the Colonels won 21 games and accepted the first National Invitation Tournament bid in program history.",
+        "There’s a good question for a young fan in that stretch of four seasons. If somebody handed you the clipboard tomorrow, who would you want sitting beside you?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "nicholls-state-university-women": {
+      "school": "nicholls-state-university",
+      "title": "Five, one, two",
+      "deck": "Three numbers trace the Colonels’ path to their first Southland tournament title.",
+      "refs": [
+        "campus-204"
+      ],
+      "body": [
+        "Write a 4 on a piece of paper. That’s where Nicholls started in the 2018 Southland women’s tournament. Now draw three steps. Put a 5 on the first, a 1 on the second and a 2 on the last.",
+        "Those were the seeds of the teams the Colonels beat. Getting past the team closest to them in the standings earned them a meeting with the top seed. Even after that win, the second seed was waiting.",
+        "DoBee Plaisance’s team climbed all three steps. When the Colonels came home to Thibodaux, they brought the first Southland tournament championship in the history of Nicholls women’s basketball."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "texas-a-m-university-corpus-christi-men": {
+      "school": "texas-a-m-university-corpus-christi",
+      "title": "Both ways to win the Southland",
+      "deck": "Ronnie Arrow’s Islanders won a season-long race and a short tournament in the same year.",
+      "refs": [
+        "campus-115",
+        "campus-265"
+      ],
+      "body": [
+        "Ask a coach which is harder, finishing first over a long conference season or winning a tournament where a single bad afternoon can send you home. In 2006–07, Texas A&M–Corpus Christi gave its fans a chance to see both jobs done well.",
+        "Ronnie Arrow’s Islanders won the Southland regular-season championship. Then they went back to work against teams that had already had a chance to study them and won the conference tournament, too.",
+        "The Islanders finished 26–7. The two championships earned a place in the trophy case, but there was one more place the school wanted to see its name. That March it appeared in the NCAA men’s bracket for the first time. In Chicago, the Islanders led second-seeded Wisconsin with just over nine minutes left. Wisconsin came back to win, but for most of that afternoon the rest of the country got to see what the Southland already knew."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "texas-a-m-university-corpus-christi-women": {
+      "school": "texas-a-m-university-corpus-christi",
+      "title": "Twenty points, twenty-five times",
+      "deck": "Terra Andrews helped the Islanders earn a postseason invitation while playing as an independent.",
+      "refs": [
+        "campus-116"
+      ],
+      "body": [
+        "Terra Andrews arrived in Corpus Christi in the fall of 2002. By the spring of 2005, she and her teammates had won an Independent Championship and earned an invitation to the Women’s National Invitation Tournament.",
+        "That word independent tells you something about this chapter of Islanders basketball. Before there was a Southland schedule to follow, the team had already found its way into a national postseason field.",
+        "Andrews scored at least 20 points on 25 occasions and finished with 815 rebounds. The number to keep in mind when you’re looking through those old schedules is 2005. It’s a good place to find the Islanders making a name for themselves."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "the-university-of-texas-rio-grande-valley-men": {
+      "school": "the-university-of-texas-rio-grande-valley",
+      "title": "Twenty-five each way",
+      "deck": "Luke Jackson matched his points with rebounds in a national final.",
+      "refs": [
+        "campus-206",
+        "campus-119"
+      ],
+      "body": [
+        "Try drawing a line down the middle of a sheet of paper. On one side, make a mark whenever a player scores a point. On the other, mark every rebound. Now picture both columns reaching 25 in a national championship game.",
+        "That’s the line Luke Jackson put together for Pan American College against Western Carolina in 1963. The junior from San Marcos helped Pan American win 73–62 and claim the NAIA title.",
+        "UTRGV preserves that game as part of its basketball history. There’s another reason to keep your sheet of paper. If you turn to the women’s record book and look up Charlotte O’Keefe, you’ll find someone who came within a rebound of matching Jackson’s afternoon."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "the-university-of-texas-rio-grande-valley-women": {
+      "school": "the-university-of-texas-rio-grande-valley",
+      "title": "Where the ball came down",
+      "deck": "Charlotte O’Keefe collected 1,207 rebounds for UTRGV, including 24 in one game.",
+      "refs": [
+        "campus-119",
+        "campus-206"
+      ],
+      "body": [
+        "Try tracking a rebounder from the instant a shot goes up. Watch her feet. Has she put herself between another player and the basket? When the ball hits the rim, who has room to move?",
+        "Charlotte O’Keefe came down with 24 rebounds in a single game at UTRGV. She had 400 in one season and 1,207 across her career. She also scored 1,110 points, becoming the first player in the women’s program to reach a thousand in both categories.",
+        "Those 24 rebounds put her one shy of a famous number in the Valley. Luke Jackson grabbed 25 in Pan American’s 1963 men’s national championship game. Different generations, same useful habit of getting there first."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-the-incarnate-word-men": {
+      "school": "university-of-the-incarnate-word",
+      "title": "The view from the baseline",
+      "deck": "Kyle Hittle found a narrow strip of open floor in front of 10,586 people in Lincoln.",
+      "refs": [
+        "campus-208-2"
+      ],
+      "body": [
+        "Stand just inside the baseline on a basketball court and look up. The backboard is nearly edge-on. Step back for a better angle and you’re out of bounds. It’s a tricky spot from which to decide a game.",
+        "In December 2014, Incarnate Word’s Kyle Hittle took a jumper from the baseline at Nebraska. There were 3.2 seconds left when it went in. The Cardinals came away with a 74–73 victory in front of 10,586 people at Pinnacle Bank Arena.",
+        "Hittle came from New Braunfels, Texas. Back on a court near home, there’s a very simple way for a young fan to replay his shot. Start the countdown at four."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-the-incarnate-word-women": {
+      "school": "university-of-the-incarnate-word",
+      "title": "A place in the starting five",
+      "deck": "Nia Torru’s Hall of Fame entry tells a story about showing up.",
+      "refs": [
+        "campus-122"
+      ],
+      "body": [
+        "At Incarnate Word, Nia Torru played her way to the top of the women’s record book in points, field goals and three-pointers. Look a little farther down the list of records in her Hall of Fame entry and you’ll find two quieter ones. Games played. Games started.",
+        "From 2006 to 2010, Torru gave the Cardinals a familiar face in the lineup. The same player who could stretch a defense from outside also finished among the school’s leaders in steals and rebounds.",
+        "Listen to the introductions the next time you’re at a game. For someone who came to watch Torru as a first-year student and stayed through graduation, that was a lot of chances to cheer the same name."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "eastern-illinois-university-men": {
+      "school": "eastern-illinois-university",
+      "title": "The picture on the way home",
+      "deck": "A photograph of the Panthers returning from Dayton tells you what three wins can mean.",
+      "refs": [
+        "campus-124"
+      ],
+      "body": [
+        "When Eastern Illinois opened its photo archive for a look back at March 1992, the school picked a picture of the team coming home. It’s a lovely choice. The people waiting for the Panthers in Charleston had just learned that their team was going to the Division I men’s tournament for the first time.",
+        "To get there, Eastern had won three straight games in Dayton, Ohio. First came Wright State, then Green Bay, then an 83–68 win over Illinois Chicago in the Mid-Continent final. Steve Rowe earned tournament MVP honors.",
+        "Look at the photograph with a frequent traveler. What would it take to make you want to unpack a suitcase and immediately pack it again?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "eastern-illinois-university-women": {
+      "school": "eastern-illinois-university",
+      "title": "Three defenders and one last possession",
+      "deck": "Rachel Galligan gave Eastern Illinois five more minutes on a record-setting day.",
+      "refs": [
+        "campus-211"
+      ],
+      "body": [
+        "Rachel Galligan had already passed the career scoring mark at Eastern Illinois in the last game of the regular season. When the Panthers reached the OVC championship game, another record was within reach. This one was for points in a single season.",
+        "In the final possession of regulation, three defenders crowded Galligan. She scored over them to force overtime. By the end of the title game she had the season record, too.",
+        "Try standing with three friends around a basket. Ask one person to find a clear view of the rim while the other three raise their hands. Now imagine the clock running down. You’ll get some idea of the shot Galligan found when Eastern needed it."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "lindenwood-university-men": {
+      "school": "lindenwood-university",
+      "title": "Two first wins, one extra period",
+      "deck": "Lindenwood’s first Division I season gave the Lions two very different November celebrations.",
+      "refs": [
+        "campus-212"
+      ],
+      "body": [
+        "On November 19, 2022, Lindenwood shot better than 50 percent from the floor and beat McNeese 78–60. The Lions had their first Division I victory. A few days later, the people who watched them at Hyland Arena were still waiting for their first home win of the season.",
+        "They had to keep waiting past the end of regulation. In overtime, Chris Childs made the shot that gave Lindenwood a 77–76 win.",
+        "One game gave the Lions enough breathing room to enjoy the last few possessions. The other gave the home crowd a chance to find out just how loud the building could get."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "lindenwood-university-women": {
+      "school": "lindenwood-university",
+      "title": "A familiar face for 128 games",
+      "deck": "Lindenwood’s record book and its Hall of Fame use two names for the same player.",
+      "refs": [
+        "campus-128"
+      ],
+      "body": [
+        "If a longtime Lindenwood fan tells you about watching Shannon Malek play, look for Shannon Tierney in the school’s Hall of Fame. The entry brings her playing name and her later name together, a useful kindness for anyone following the Lions through old clippings.",
+        "From 1992 to 1996, she appeared in 128 games. She made better than half her shots, scored 1,808 points and gathered 855 rebounds.",
+        "Think of a student arriving at Lindenwood in 1992. A player they saw that first winter could still be out there as graduation approached. Four years is long enough for a familiar name to sound like part of the place."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "morehead-state-university-men": {
+      "school": "morehead-state-university",
+      "title": "The four seconds after Harper’s three",
+      "deck": "Demonte Harper put Morehead State ahead. Kenneth Faried still had a job to do.",
+      "refs": [
+        "campus-213"
+      ],
+      "body": [
+        "Start the replay with 1:20 left. Louisville has just dunked to go up 61–57. Kenneth Faried draws a foul and makes both free throws. At the other end Louisville misses the front end of a one-and-one. Morehead State has the ball, down two.",
+        "Demonte Harper waits. When he shoots over Peyton Siva from the top of the key, it’s the only three he’ll make all afternoon. It drops with 4.3 seconds left. The Eagles lead 62–61.",
+        "Keep watching. Louisville gets the ball to Mike Marra in the corner. Faried, the player whose free throws made Harper’s shot enough, gets there to deny the last attempt. Only now is it safe to celebrate in Denver."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "morehead-state-university-women": {
+      "school": "morehead-state-university",
+      "title": "The shot that came back",
+      "deck": "Tasha Gales gave Morehead State a second line of defense near the basket.",
+      "refs": [
+        "campus-131"
+      ],
+      "body": [
+        "A guard slips past a defender and heads straight for the hoop. It looks like the hard part is over. Against Morehead State between 1999 and 2003, that was often the moment to start looking for Tasha Gales.",
+        "The Columbus, Ohio, native blocked 205 shots during her college career. That was a school record when she finished. She also collected 822 rebounds, a reminder of the other half of protecting the basket. Once a shot misses, somebody has to bring the ball down.",
+        "Follow the next blocked shot all the way to the next possession. Who gets there first? It’s a good way to see the difference between ending a shot and ending a scoring chance."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "southeast-missouri-state-university-men": {
+      "school": "southeast-missouri-state-university",
+      "title": "Two minutes and thirty-nine seconds",
+      "deck": "Southeast Missouri’s first trip to the Division I men’s bracket came down to two LSU shots.",
+      "refs": [
+        "campus-262"
+      ],
+      "body": [
+        "For a moment, stop the clock at 2:39. Southeast Missouri leads LSU 61–58. The team from Cape Girardeau has already shared the Ohio Valley regular-season title and won the conference tournament. Now it’s three points ahead of a team that shared the Southeastern Conference championship.",
+        "This was Southeast Missouri’s first appearance in the NCAA Division I men’s tournament. LSU hit two straight three-pointers, the last one inside the final 18 seconds, and won 64–61.",
+        "On the school’s page for the 1999–2000 team, you can find the players identified by row in their photograph. Give them a look before you restart that clock. Those are the people who put Southeast Missouri in the bracket."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "southeast-missouri-state-university-women": {
+      "school": "southeast-missouri-state-university",
+      "title": "The last game they got to play",
+      "deck": "The 2020 Redhawks earned an NCAA invitation and came home as champions.",
+      "refs": [
+        "campus-215"
+      ],
+      "body": [
+        "When the Redhawks held UT Martin to 47 points in the Ohio Valley tournament final, it looked as though they’d earned themselves another game. Southeast Missouri, the third seed, had won 67–47. The conference’s automatic NCAA berth belonged to them.",
+        "Then the pandemic ended the postseason. There was no chance to gather around a screen and see where the Redhawks would play next.",
+        "For a young fan looking through the 2020 season, start in the Ohio Valley bracket. Follow the team from Cape Girardeau all the way to the last line. The players had done everything required to go dancing. The championship they won together is right there."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "southern-illinois-university-edwardsville-men": {
+      "school": "southern-illinois-university-edwardsville",
+      "title": "Twenty-four and twenty-four",
+      "deck": "SIUE gave the top seed exactly the same allowance in each half of its first OVC final victory.",
+      "refs": [
+        "campus-136-2"
+      ],
+      "body": [
+        "Fold the box score from March 8, 2025, down the middle. On one side, SIUE scored 35 and Southeast Missouri scored 24. On the other, SIUE scored 34 and Southeast Missouri scored 24.",
+        "The Cougars had done almost exactly the same thing twice. In a conference championship game against the top seed, that kind of steadiness delivered something entirely new.",
+        "The 69–48 win at the Ford Center in Evansville gave the SIUE men their first Ohio Valley tournament title and a place in the NCAA Division I tournament. For fans in Edwardsville, selection day suddenly came with a different question. Where are we going?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "southern-illinois-university-edwardsville-women": {
+      "school": "southern-illinois-university-edwardsville",
+      "title": "Two milestones in the paint",
+      "deck": "Kim Lowe made two milestones part of the same SIUE career.",
+      "refs": [
+        "campus-137"
+      ],
+      "body": [
+        "Put a thousand points at one end of the gym and nine hundred rebounds at the other. Before Kim Lowe came along, no player on an SIUE women’s team had reached both in a college career.",
+        "Between 1995 and 1999, Lowe played 111 games. She finished with 1,475 points and 917 rebounds. The school remembers her today in its Hall of Fame as Kimberly Lowe Thompson.",
+        "Those last 17 rebounds above the milestone are a good reason to keep watching after a record falls. In a close game, a teammate waiting for an outlet pass cares most about the one you can get right now."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-southern-indiana-men": {
+      "school": "university-of-southern-indiana",
+      "title": "Thirty points of daylight",
+      "deck": "Southern Indiana found its way from 22 behind to eight ahead in a national final.",
+      "refs": [
+        "campus-225"
+      ],
+      "body": [
+        "Set up a scoreboard with Southern Indiana behind by 22. Now try to imagine what the team would have to do to finish eight points ahead. For every basket the other team makes, you have to find an answer before you can even begin to close the gap.",
+        "In the 1995 Division II men’s championship game, the Screaming Eagles made that entire 30-point swing against UC Riverside. They won 71–63 and finished the season 29–4.",
+        "Southern Indiana’s Hall of Fame remembers more than three million people watching on television. Imagine being the person in the room who insisted on leaving the game on."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-southern-indiana-women": {
+      "school": "university-of-southern-indiana",
+      "title": "A championship close to home",
+      "deck": "The Screaming Eagles made a short trip downtown for a first in school history.",
+      "refs": [
+        "campus-226"
+      ],
+      "body": [
+        "Southern Indiana fans didn’t have to leave Evansville to see the women’s basketball team win the school’s first Ohio Valley team tournament championship. They just had to make their way downtown to the Ford Center.",
+        "The Screaming Eagles had already earned the top seed with a regular-season title. On Friday they beat Eastern Illinois in the semifinal. On Saturday they beat UT Martin 81–53. The championship was their tenth straight win.",
+        "It’s easy to picture the trip home after a win in a distant city. There’s something sweet about taking the familiar way back, past all the places you go every week, with a brand-new trophy in town."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-tennessee-at-martin-men": {
+      "school": "university-of-tennessee-at-martin",
+      "title": "Four columns in 31 minutes",
+      "deck": "Lester Hudson gave the people keeping score in Martin a very busy Tuesday.",
+      "refs": [
+        "campus-229"
+      ],
+      "body": [
+        "Give four people a pencil each. One counts Lester Hudson’s points, one takes rebounds, one watches for assists and the last person counts steals. The challenge is to get everybody to ten before Hudson leaves the floor.",
+        "On November 13, 2007, against Central Baptist, the UT Martin guard did it in 31 minutes. He scored 25 points, collected 12 rebounds, handed out ten assists and stole the ball ten times.",
+        "That’s a quadruple-double. The two columns that just made it are the fun ones to follow. In one, Hudson had to take the ball away from somebody. In the other, he had to give it to a teammate at just the right time."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-tennessee-at-martin-women": {
+      "school": "university-of-tennessee-at-martin",
+      "title": "The teammate at the top of the list",
+      "deck": "Jasmine Newsome and Heather Butler shared a backcourt and the top of a scoring list.",
+      "refs": [
+        "campus-143-2"
+      ],
+      "body": [
+        "When Jasmine Newsome finished her UT Martin career with 2,566 points, the only player above her on the Ohio Valley scoring list was somebody she knew from practice. Heather Butler was her teammate.",
+        "Now look at the school’s assist record. Newsome set it at 681. The guard from Millington also earned the conference’s defensive player of the year award three times.",
+        "Imagine preparing to play the Skyhawks between 2010 and 2014. You have to decide how to guard two of the most prolific scorers the conference has ever seen. Before you get to try out your plan, you have to get the ball past Newsome."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "western-illinois-university-men": {
+      "school": "western-illinois-university",
+      "title": "The second half in Madison",
+      "deck": "Western Illinois went into the locker room seven points behind No. 17 Wisconsin.",
+      "refs": [
+        "campus-222"
+      ],
+      "body": [
+        "The first half of Western Illinois’ 2015 opener in Madison ended with Wisconsin ahead 44–37. Ask someone to guess how many points the Leathernecks needed in the second half to win. The answer is fewer than they’d already scored in the first.",
+        "Western Illinois put up 32 after halftime. Wisconsin managed 23. A seven-point deficit became a two-point victory, 69–67, on the home floor of the country’s No. 17 team.",
+        "It was the first time the Western Illinois men had beaten a ranked opponent. If you’re hunting for the secret in the box score, start with the number next to Wisconsin in the second half."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "western-illinois-university-women": {
+      "school": "western-illinois-university",
+      "title": "Three wins after a long wait",
+      "deck": "Western Illinois’ path back to the NCAA tournament began with one win the team had been chasing for years.",
+      "refs": [
+        "campus-223",
+        "campus-260"
+      ],
+      "body": [
+        "When the Western Illinois women arrived at the 2017 Summit League tournament, the program hadn’t won a game in that event since 2012. That spring the Leathernecks won three in a row.",
+        "They had already won the regular-season title. Now they had a tournament championship, too, and a trip to the NCAA tournament for the first time since 1995. JD Gravina’s team finished 26–7.",
+        "Think of a child who watched that earlier team and grew up in Macomb. Twenty-two years later, there was time for a whole new generation in the family to sit beside them and wait for Western Illinois to appear on the bracket."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "eastern-washington-university-men": {
+      "school": "eastern-washington-university",
+      "title": "Two before halftime, twenty-three after",
+      "deck": "Bogdan Bliznyuk’s night against Pepperdine is a good reason to stay in your seat.",
+      "refs": [
+        "campus-248"
+      ],
+      "body": [
+        "At halftime against Pepperdine on March 16, 2016, Bogdan Bliznyuk had two points. By the end of the game, he’d have more than any other player on the floor.",
+        "Bliznyuk scored 23 in the second half. The Eagles put up 50 in those twenty minutes, enough to beat Pepperdine 79–72 in the College Basketball Invitational. Bliznyuk finished with 25 points, 11 rebounds and four assists.",
+        "It was Eastern Washington’s first victory in a national postseason tournament as a Division I team. The next stop was Reno. For the people who stayed at Reese Court, the transformation took about as long as a school lunch break."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "eastern-washington-university-women": {
+      "school": "eastern-washington-university",
+      "title": "More rebounds than points",
+      "deck": "Maria Loos left Eastern Washington with an unusual balance in the record book.",
+      "refs": [
+        "campus-149"
+      ],
+      "body": [
+        "Open the Hall of Fame entry for Maria Loos-Lefler and you’ll see two big numbers from her years playing as Maria Loos. The smaller one, 1,346, is how many points she scored. The larger one, 1,407, is how many rebounds she collected.",
+        "Over 112 games from 1979 to 1982, that worked out to nearly 13 rebounds a game. Once, she grabbed 27.",
+        "Try counting just the rebounds one player gets in a quarter. Then think about what 27 in a game requires. Every one begins with a missed shot, a guess about where it’s headed and a race to get there first."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "idaho-state-university-men": {
+      "school": "idaho-state-university",
+      "title": "The team Steve Hayes grew up watching",
+      "deck": "A boy from Aberdeen, Idaho, grew up seeing UCLA win championships. Then he got to play the Bruins.",
+      "refs": [
+        "campus-151"
+      ],
+      "body": [
+        "Steve Hayes remembered how hard it was even to dream about beating UCLA. Growing up in Aberdeen, he’d seen the Bruins win national titles year after year. An Idaho State team that won its conference and got into the NCAA tournament would have plenty to celebrate.",
+        "Then the Bengals got there in 1977. They beat UCLA and advanced to the final eight. Idaho State finished 25–5.",
+        "Forty years later, the school invited that team back for a halftime celebration. Imagine sitting in the crowd beside a child from Aberdeen. How often do you get to point to someone from your own town who beat the team you grew up thinking always won?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "idaho-state-university-women": {
+      "school": "idaho-state-university",
+      "title": "The invitation that came decades later",
+      "deck": "Alison Verona-Castles found a way back onto the court long after her Idaho State playing days.",
+      "refs": [
+        "campus-152"
+      ],
+      "body": [
+        "Swimming came first for Alison Verona. Her brother and sister played basketball, and eventually she followed them. When she arrived at Idaho State in 1984, she was adjusting to a different size basketball and learning a new position at the same time.",
+        "She found her footing. Idaho State credits her with 756 rebounds. She finished a degree in physical education and health education.",
+        "Then, in 2019, an old friend asked Alison Verona-Castles to play in the National Senior Games in Albuquerque. Thirty-five years after she’d arrived in Pocatello, someone was still asking her the same wonderful question. Do you want to play?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "montana-state-university-bozeman-men": {
+      "school": "montana-state-university-bozeman",
+      "title": "The week the season started over",
+      "deck": "A home win against Montana gave the 1985–86 Bobcats a memorable sendoff into the Big Sky tournament.",
+      "refs": [
+        "campus-154"
+      ],
+      "body": [
+        "The last seven games of Montana State’s regular season produced four wins. The last of those came at home against Montana. For a lot of people in Bozeman, a convincing win over the Grizzlies would have made a fine ending to the winter.",
+        "The Bobcats had another run in them. They won three straight in the Big Sky tournament. The championship took Montana State into the NCAA tournament for the first time in more than three decades.",
+        "Imagine being the person who had to explain that trip to a first-year student. To find somebody who’d seen the previous one as a student, you might have had to ask a grandparent."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "montana-state-university-bozeman-women": {
+      "school": "montana-state-university-bozeman",
+      "title": "Eight days in Bozeman",
+      "deck": "Cass Bauer’s Bobcats had to solve the same familiar opponent twice.",
+      "refs": [
+        "campus-155-1"
+      ],
+      "body": [
+        "Try beating a rival in front of your home crowd. Now imagine the same players coming back with fresh memories of every screen, every pass and every place you like to shoot.",
+        "In 1993, Montana State beat Montana twice in eight days at Worthington Arena. The Bobcats won their first Big Sky women’s basketball title and earned a trip to the NCAA tournament. Decades later, the school still tells the story of those two crowds in its Hall of Fame entry for Cass Bauer.",
+        "Ask someone who saw both games what changed the second time. If you only get one question, ask which of the two felt louder."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "northern-arizona-university-men": {
+      "school": "northern-arizona-university",
+      "title": "Third in the standings, first in March",
+      "deck": "Northern Arizona’s 2000 team gave Flagstaff two ways to remember a season.",
+      "refs": [
+        "campus-157"
+      ],
+      "body": [
+        "Read the final regular-season standings and you’ll find Northern Arizona in third place in the Big Sky. Read the championship line on the conference tournament bracket and there’s only one team left. Same season, same Lumberjacks.",
+        "The team went 11–5 in conference play, won the Big Sky tournament and earned a trip to the NCAA tournament. Along the way the Lumberjacks made 263 three-pointers. They finished with 20 wins.",
+        "A good question for the ride home from a game in Flagstaff is how you’d choose a champion. Would you reward a team for the whole winter or give everybody another chance in March? The Lumberjacks of 2000 had a pretty good argument for keeping the tournament."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "northern-arizona-university-women": {
+      "school": "northern-arizona-university",
+      "title": "Three ways to lead a team",
+      "deck": "Regan Schenck’s career highs tell three very different basketball stories.",
+      "refs": [
+        "campus-238"
+      ],
+      "body": [
+        "Start in Las Vegas. On November 25, 2020, Northern Arizona guard Regan Schenck pulled down 18 rebounds at UNLV. The Lumberjacks listed her at 5-foot-7.",
+        "Move ahead to February 2021. Against Weber State, Schenck scored 31 points. Then in December she handed out 14 assists against Grand Canyon. Three big games, and you’d need a different page of the scorebook to tell each story.",
+        "Which of those jobs would you want a point guard to do first? Consider the rebound. When the person who usually gets the first pass collects the ball herself, a fast break can begin a step earlier."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "portland-state-university-men": {
+      "school": "portland-state-university",
+      "title": "Three and a half seconds above the rim",
+      "deck": "Julius Thomas helped Portland State earn a second straight trip to March Madness.",
+      "refs": [
+        "campus-160"
+      ],
+      "body": [
+        "Before football took Julius Thomas down another path, he had a job to finish above a basketball rim. Montana State and Portland State were playing for the 2009 Big Sky tournament title. With 3.5 seconds left, Thomas put down the dunk that won it for the Vikings.",
+        "Portland State had made its first appearance in the NCAA Division I men’s tournament a year earlier. Thomas was on both teams. He played in 121 games for the Vikings and finished with a field-goal percentage of .663.",
+        "Think of the first tournament trip as a school first. The second made it possible for a Portland State fan to say something new. We’re going back."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "portland-state-university-women": {
+      "school": "portland-state-university",
+      "title": "A name you could count on hearing",
+      "deck": "Kelsey Kahle started all 122 games of her Portland State career.",
+      "refs": [
+        "campus-161"
+      ],
+      "body": [
+        "Pick any game from Kelsey Kahle’s four seasons at Portland State. You can fill in one spot in the starting five before you even open the program.",
+        "Kahle started 122 times in 122 games. She led the Vikings in scoring and rebounding each of those four seasons. When she finished, she had scored 2,049 points and brought down 879 rebounds. Both were school records at the time.",
+        "One evening in 2007, she scored 41 against Sacramento State at the Stott Center. If you wanted to see her get introduced as a starter, though, you didn’t have to pick a special night. Any one of them would do."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "southern-utah-university-men": {
+      "school": "southern-utah-university",
+      "title": "Three points on either side",
+      "deck": "Southern Utah’s first NCAA trip came between two remarkably similar final scores.",
+      "refs": [
+        "campus-240"
+      ],
+      "body": [
+        "Put the last two scores of Southern Utah’s 2001 season side by side. The Thunderbirds beat Valparaiso 62–59 to win the Mid-Continent tournament. In the first round of the NCAA tournament, Boston College beat the Thunderbirds 68–65.",
+        "Three points one way, three the other. Between those two games, a team from Cedar City got to prepare for the NCAA Division I men’s tournament for the first time.",
+        "Bill Evans’ team had beaten Western Illinois and Oral Roberts to earn its shot at Valparaiso, a six-time conference champion. The next time you see a three-point lead in the final minute, think how much of that Southern Utah season could fit into one possession."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "southern-utah-university-women": {
+      "school": "southern-utah-university",
+      "title": "The 329 rebounds behind a first",
+      "deck": "Lizzy Williamson gave Southern Utah a sure pair of hands in its first season in the WAC.",
+      "refs": [
+        "campus-164-2"
+      ],
+      "body": [
+        "When Southern Utah joined the Western Athletic Conference, there was a whole set of new league opponents to learn. The Thunderbirds went 16–2 against them in the regular season.",
+        "One player worth finding early on the scouting report was Lizzy Williamson. She collected 329 rebounds, a Southern Utah season record, and averaged 2.3 blocks. The conference named her its defensive player of the year.",
+        "Tracy Sanders’ team won 23 games and took the women’s program to its first NCAA tournament. To see a little of what made that trip possible, follow the ball after an opponent misses. Williamson made a season out of making sure the next possession belonged to Southern Utah."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-idaho-men": {
+      "school": "university-of-idaho",
+      "title": "One more shot in overtime",
+      "deck": "Idaho took a 27-win season all the way to the Sweet Sixteen.",
+      "refs": [
+        "campus-241"
+      ],
+      "body": [
+        "The Vandals had already won a second straight Big Sky championship when they met Iowa in the 1982 NCAA tournament. At the end of regulation, there was still nothing to separate the two teams.",
+        "Overtime came down to the buzzer. Idaho made the shot that sent the Vandals into the Sweet Sixteen. A team from Moscow that would finish 27–3 had added one more stop to its trip.",
+        "Here’s a piece of basketball history you can try in a driveway. Start with a tie at the end of regulation. Give the game five extra minutes. This time let somebody else keep the clock, so the shooter has to listen for the countdown."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-idaho-women": {
+      "school": "university-of-idaho",
+      "title": "Thirty-nine, twice",
+      "deck": "A record Emily Faurholt reached twice took another Vandal until 2017 to break.",
+      "refs": [
+        "campus-167-2"
+      ],
+      "body": [
+        "If an Idaho fan tells you they saw Emily Faurholt set the school’s scoring mark with 39 points, there’s a good follow-up question. Which game did you see?",
+        "Faurholt reached 39 twice. For the next group of players coming through Moscow, a 40-point game would mean a new school record. In 2017 Mikayla Ferenz went one better, scoring 41.",
+        "There’s something generous about the way Idaho tells that story. Faurholt’s own Hall of Fame entry makes room for the player who eventually passed her. Look up one celebrated Vandal and you come away knowing two."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-northern-colorado-men": {
+      "school": "university-of-northern-colorado",
+      "title": "Two passes and a championship",
+      "deck": "Jordan Davis turned a difficult catch into a basket, then sent a freshman racing the other way.",
+      "refs": [
+        "campus-243"
+      ],
+      "body": [
+        "Late in the 2018 CollegeInsider.com Tournament final, Northern Colorado tried to put the ball above the rim for Jordan Davis. Andre Spight’s pass was a little off. Davis caught it anyway and found a way to turn the intended dunk into a layup. The Bears led UIC 73–70.",
+        "The next time the Bears had the ball, Davis got to be the passer. He saw freshman Jalen Sanders all alone downcourt and threw long. This time the play ended with a dunk. There were 46 seconds left.",
+        "Davis finished with 29 points. For a child learning when to pass, the play worth saving from Northern Colorado’s championship night is the one that put two points beside Sanders’ name."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-northern-colorado-women": {
+      "school": "university-of-northern-colorado",
+      "title": "Two lists in Greeley",
+      "deck": "Trish Williamson finished her Northern Colorado career at the top of two different lists.",
+      "refs": [
+        "campus-170"
+      ],
+      "body": [
+        "The next time you see a player score and grab a rebound on consecutive trips down the floor, notice where she starts each play. Getting open for a shot often means getting away from someone. Getting a rebound can mean stepping right into that person’s path.",
+        "Trish Williamson learned both jobs at Northern Colorado. When she finished playing, she was the Bears’ career leader in both points and rebounds. In 1991 she earned first-team All-America honors.",
+        "For a young player working on scoring, try adding one more job to the end of every shooting drill. Go and find the ball."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "utah-tech-university-men": {
+      "school": "utah-tech-university",
+      "title": "Eighteen points in five minutes",
+      "deck": "Utah Tech needed overtime to earn its first Division I postseason victory.",
+      "refs": [
+        "campus-247"
+      ],
+      "body": [
+        "After twenty minutes in Las Vegas, Utah Tech had scored 31. In the next twenty, the Trailblazers scored another 31. Stephen F. Austin had caught them at 62, and the clock went back up to five minutes.",
+        "In those five minutes Utah Tech scored 18. That burst gave the 11th-seeded Trailblazers an 80–76 win over the sixth seed in the 2023 WAC tournament. Cameron Gooden led four Utah Tech players in double figures with 22.",
+        "The men had their first postseason victory in Division I. The prize was a quarterfinal against Southern Utah. After all that work in Nevada, the next opponent was the school just up the interstate."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "utah-tech-university-women": {
+      "school": "utah-tech-university",
+      "title": "From the backcourt to the bench",
+      "deck": "Breaunna Gillen returned to St. George to teach a skill she’d spent five seasons practicing.",
+      "refs": [
+        "campus-244"
+      ],
+      "body": [
+        "In 2022–23, Breaunna Gillen finished second in the WAC in scoring and first in assists. A year later, she was third in scoring and first in assists again. Imagine trying to decide whether to send a second defender her way.",
+        "After five seasons playing for Utah Tech, Gillen returned to the women’s program as an assistant coach ahead of the 2025–26 season.",
+        "Here’s a question worth saving for a guard who’s done both jobs. When you drove toward a basket and a defender stepped in front of you, did you already know which teammate would be open? Now Gillen gets to help other players see what she saw."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "weber-state-university-men": {
+      "school": "weber-state-university",
+      "title": "The Show on the biggest stage",
+      "deck": "Harold Arceneaux gave Weber State fans 36 reasons to remember a Thursday in March.",
+      "refs": [
+        "campus-175"
+      ],
+      "body": [
+        "It’s a lot to live up to, a nickname like The Show. On March 11, 1999, Harold Arceneaux took it into a first-round NCAA tournament game against North Carolina and scored 36 points. Weber State sent the Tar Heels home.",
+        "There’s a second connection to make in the Wildcats’ Hall of Fame. Arceneaux set a school single-season scoring record with 713 points. The player who eventually broke it was Damian Lillard.",
+        "For a young fan who knows Lillard first, try following the record backward. It takes you from a familiar name to an unforgettable game and a nickname that made perfect sense that night."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "weber-state-university-women": {
+      "school": "weber-state-university",
+      "title": "The view from six feet three and a half",
+      "deck": "Cindy Stumph brought a Colorado center’s game to Ogden in the early 1980s.",
+      "refs": [
+        "campus-176"
+      ],
+      "body": [
+        "Weber State’s account of Cindy Stumph’s career is careful to include the half inch. The center from Cañon City, Colorado, stood 6 feet 3½ inches tall. For years she was the tallest player the women’s program had ever had.",
+        "Between 1980 and 1983, Stumph collected 1,311 rebounds and scored 2,690 points. Try watching a center for one possession before the pass comes inside. How much of the work happens below the shoulders? Look for the feet holding a spot and the turn that puts a defender behind her.",
+        "The half inch is easy to measure. Finding the right spot under a basket thousands of times takes some practice."
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "east-texas-a-m-university",
+      "title": "A winter birthday for the Field House",
+      "deck": "The Lions’ old basketball home has two perfectly good birthdays.",
+      "refs": [
+        "campus-233",
+        "campus-256"
+      ],
+      "body": [
+        "Ask when the Field House went up and the answer is 1950. Ask when the school formally dedicated it and you’ll get a date in the following year, January 4, 1951.",
+        "A December 2026 women’s game announcement still gave fans those three familiar words for directions in Commerce. The Field House. If you’re there with a graduate, ask them to point out where the students sat in their day. Check the venue on your own ticket before heading out."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "The Field House",
+      "id": "east-texas-a-m-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with East Texas A&M Athletics before traveling."
+    },
+    {
+      "school": "houston-christian-university",
+      "title": "The seats where the stage used to be",
+      "deck": "One end of Sharp Gym had a very different view before the 2011–12 season.",
+      "refs": [
+        "campus-105"
+      ],
+      "body": [
+        "Imagine sitting on a stage while a basketball game unfolds in front of you. At Houston Christian, that’s a useful way to picture the seats added at one end of Sharp Gym before the 2011–12 season. The school removed the stage and put cushioned seats in its place.",
+        "The original Frank and Lucille Sharp Physical Education Building dates to 1963. With room for about a thousand spectators, it’s a good place to listen for the smaller sounds of a game. How far away can you hear a player calling for the ball?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Sharp Gymnasium",
+      "id": "houston-christian-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Houston Christian Athletics before traveling."
+    },
+    {
+      "school": "lamar-university",
+      "title": "Two names on the way to the game",
+      "deck": "Neches Arena and the Montagne Center share a front door in Beaumont.",
+      "refs": [
+        "campus-108"
+      ],
+      "body": [
+        "A longtime Lamar fan might tell you to meet at the Montagne Center. Your ticket might say Neches Arena. The full name puts the two together, Neches Federal Credit Union Arena at the Montagne Center.",
+        "Construction began in June 1983 and the building opened in November 1984. It has room for more than ten thousand people. Before the lower seats fill, look across the court and try to pick out the farthest seat you can see. Which end would you choose for a close finish?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Neches Arena at the Montagne Center",
+      "id": "lamar-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Lamar Athletics before traveling."
+    },
+    {
+      "school": "lsu-new-orleans",
+      "title": "When the doors reopened",
+      "deck": "A return to Lakefront Arena gave New Orleans basketball a second opening day.",
+      "refs": [
+        "campus-203"
+      ],
+      "body": [
+        "The first date in Lakefront Arena’s story is November 26, 1983. The other one to remember is 2008. After Hurricane Katrina badly damaged the building in 2005, the arena underwent more than $20 million in renovations before reopening.",
+        "Both New Orleans basketball teams have played on Corchiani Court. If you’re with someone who came back after the repairs, give them the first few minutes to show you around. What did they recognize right away? What told them they were home?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Lakefront Arena",
+      "id": "lsu-new-orleans-basketball-visit",
+      "visit": "Check the venue and current ticket information with LSU New Orleans Athletics before traveling."
+    },
+    {
+      "school": "nicholls-state-university",
+      "title": "The name beneath the Colonels’ shoes",
+      "deck": "A January game in 2018 gave Stopher Gym a new piece of basketball history.",
+      "refs": [
+        "campus-114"
+      ],
+      "body": [
+        "At Nicholls, David R. Stopher’s name gets you to the gym. Rickey Broussard’s takes you onto the hardwood. The Colonels played their first game on the new Broussard Court on January 27, 2018.",
+        "The school named the floor for its Hall of Fame men’s coach. Both teams get to play on it. Before warmups, try finding a spot where you can photograph the court name and a basket together. It’s a small souvenir that says exactly where you spent the afternoon."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "David R. Stopher Gymnasium",
+      "id": "nicholls-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Nicholls Athletics before traveling."
+    },
+    {
+      "school": "texas-a-m-university-corpus-christi",
+      "title": "A home game across town",
+      "deck": "An Islanders homestand can involve a change of address.",
+      "refs": [
+        "campus-234",
+        "campus-205"
+      ],
+      "body": [
+        "Check the building on your ticket before setting out in Corpus Christi. The Islanders moved from Memorial Coliseum into the building now called the Hilliard Center in 2004–05. Older schedules call it the American Bank Center.",
+        "Then there’s the Dugan Wellness Center. On one three-game homestand, the women followed a win over Texas State at the larger arena with a game against Rice at Dugan. Same team, same city, different view. If you catch a game in each place, compare how clearly you can hear the bench."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hilliard Center and Dugan Wellness Center",
+      "id": "texas-a-m-university-corpus-christi-basketball-visit",
+      "visit": "Check the venue and current ticket information with Texas A&M–Corpus Christi Athletics before traveling."
+    },
+    {
+      "school": "the-university-of-texas-rio-grande-valley",
+      "title": "Find the Fieldhouse",
+      "deck": "A northeast corner of the Edinburg campus has welcomed basketball fans since 1969.",
+      "refs": [
+        "campus-207-1"
+      ],
+      "body": [
+        "UTRGV’s athletics department has a short video on its Fieldhouse page that lets you look around before you travel. Pick out a detail you want to find in person. Start with the shape of the stands or the path from a corner seat to midcourt.",
+        "The building opened in 1969 and seats about 2,700. You’ll find it on the northeast side of campus. Basketball and volleyball share the room, so a family that comes back in a different season can play the same game of spot the difference."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "UTRGV Fieldhouse",
+      "id": "the-university-of-texas-rio-grande-valley-basketball-visit",
+      "visit": "Check the venue and current ticket information with UTRGV Athletics before traveling."
+    },
+    {
+      "school": "university-of-the-incarnate-word",
+      "title": "An eleven o’clock tip",
+      "deck": "A San Antonio school outing traded the classroom for a seat at the McDermott Center.",
+      "refs": [
+        "campus-232"
+      ],
+      "body": [
+        "In November 2019, Incarnate Word invited schoolchildren to a Tuesday women’s game against Texas A&M International. Tipoff was at 11 in the morning. For that crowd, getting to the game meant organizing a field trip.",
+        "Look for a current School Day announcement before making plans. If you’re following along from a classroom, try assigning a different basketball job to each row. One row counts passes, one counts rebounds and another watches substitutions. Compare notes at the first timeout."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "McDermott Convocation Center",
+      "id": "university-of-the-incarnate-word-basketball-visit",
+      "visit": "Check the venue and current ticket information with Incarnate Word Athletics before traveling."
+    },
+    {
+      "school": "eastern-illinois-university",
+      "title": "Two names for a trip to Charleston",
+      "deck": "The Panthers play in an arena inside a complex named for a longtime teacher and coach.",
+      "refs": [
+        "campus-126-2"
+      ],
+      "body": [
+        "Look for the Lantz Complex when you arrive at Eastern Illinois. Once there, follow the signs for Groniger Arena. Both Panther basketball teams play inside.",
+        "The complex dates to 1967 and bears the name of Charles Lantz, an educator and coach at the school. Here’s a question for the walk in. Which teacher from your school would you name a building after? Give everybody a chance to make a case before you take your seats."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Groniger Arena",
+      "id": "eastern-illinois-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Eastern Illinois Athletics before traveling."
+    },
+    {
+      "school": "lindenwood-university",
+      "title": "The robots have played here, too",
+      "deck": "Basketball is only one way for a young competitor to get to Hyland Arena.",
+      "refs": [
+        "campus-129"
+      ],
+      "body": [
+        "Lindenwood’s list of events at Hyland Arena includes high school basketball, a Division II wrestling regional and a state robotics championship. It’s an unusually good room in which to ask a child what kind of team they’d like to join.",
+        "The arena opened in 1997. While the Lions warm up, try designing a robot that could collect missed shots and deliver them to the next player in line. Where would you put it so it could reach the ball without getting under anybody’s feet?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hyland Arena",
+      "id": "lindenwood-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Lindenwood Athletics before traveling."
+    },
+    {
+      "school": "morehead-state-university",
+      "title": "Basketball, a band and a late-night host",
+      "deck": "The visitors to Johnson Arena have included Alabama and David Letterman.",
+      "refs": [
+        "campus-132"
+      ],
+      "body": [
+        "At Morehead State, a story about Alabama coming to Johnson Arena may be about a country band. The school lists the group among its visiting acts, along with David Letterman.",
+        "The Eagles have played here since 1981. The arena seats 6,500 for basketball and carries the name of a former coach and athletic director. Before the game, look for the spot you’d put a stage. Which basketball seats would suddenly have the best view of a concert?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Ellis T. Johnson Arena",
+      "id": "morehead-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Morehead State Athletics before traveling."
+    },
+    {
+      "school": "southeast-missouri-state-university",
+      "title": "A country opening in Cape Girardeau",
+      "deck": "The Show Me Center’s first concert came in the summer of 1987.",
+      "refs": [
+        "campus-231",
+        "campus-216"
+      ],
+      "body": [
+        "For a little soundtrack on the way to a Southeast Missouri game, let someone in the car choose a George Jones song and someone else choose one by Tanya Tucker. Those were the two performers on the bill for the Show Me Center’s first concert.",
+        "The building opened in the summer of 1987. Today the Redhawks’ game guides list room for 7,000. When you reach your seats, take a look at the floor and work out where a stage and a few thousand country music fans might fit."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Show Me Center",
+      "id": "southeast-missouri-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Southeast Missouri Athletics before traveling."
+    },
+    {
+      "school": "southern-illinois-university-edwardsville",
+      "title": "Take a spin around the Vadalabene Center",
+      "deck": "A panoramic view lets a first-time visitor choose a favorite angle before leaving home.",
+      "refs": [
+        "campus-138"
+      ],
+      "body": [
+        "SIUE’s facilities page offers a 360-degree view inside First Community Arena at the Vadalabene Center. Give two people a turn at the controls. One gets to choose the best angle on a free throw. The other gets to pick a spot for watching a full-court pass.",
+        "The center opened on December 5, 1984. Basketball, volleyball and wrestling share the building. Bring your choices to Edwardsville and see how well a view on a screen predicts the one you like from the stands."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "First Community Arena",
+      "id": "southern-illinois-university-edwardsville-basketball-visit",
+      "visit": "Check the venue and current ticket information with SIUE Athletics before traveling."
+    },
+    {
+      "school": "university-of-southern-indiana",
+      "title": "An old opponent for a new room",
+      "deck": "Southern Indiana knew just whom to invite to its new arena.",
+      "refs": [
+        "campus-227"
+      ],
+      "body": [
+        "If your school built a new basketball arena and let you choose the first opponent, who would you invite? In November 2019, Southern Indiana announced that its men would open Screaming Eagles Arena against Kentucky Wesleyan, a longtime rival.",
+        "Give the question to somebody who remembers the Eagles before the move. Ask what they were most curious to see when they walked into the new place. The sight lines? The student seats? How loud it would be when a familiar opponent came out for warmups?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Screaming Eagles Arena",
+      "id": "university-of-southern-indiana-basketball-visit",
+      "visit": "Check the venue and current ticket information with Southern Indiana Athletics before traveling."
+    },
+    {
+      "school": "university-of-tennessee-at-martin",
+      "title": "The road to Pat Head Summitt Court",
+      "deck": "In Martin, a street and a basketball floor remember a player who went on to coach.",
+      "refs": [
+        "campus-228",
+        "campus-263"
+      ],
+      "body": [
+        "Look for Pat Head Summitt Avenue on the UT Martin campus. Then look for the same name on the basketball floor inside the Elam Center. In 1997, the school chose to honor a former player in both places.",
+        "From 1970 to 1974, the future Tennessee coach played college basketball here in Martin. On the walk to a game, try a question that turns the familiar story around. If you could watch one practice from those years, what would you look for in the young player who would someday teach the game?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Kathleen and Tom Elam Center",
+      "id": "university-of-tennessee-at-martin-basketball-visit",
+      "visit": "Check the venue and current ticket information with UT Martin Athletics before traveling."
+    },
+    {
+      "school": "western-illinois-university",
+      "title": "Find the pattern at Western Hall",
+      "deck": "A little woodworking lesson is hiding under the Leathernecks’ feet.",
+      "refs": [
+        "campus-224"
+      ],
+      "body": [
+        "Look down at the floor before the teams start warming up. Western Illinois plays on parquet, a surface made of pieces of wood laid out in a pattern. See how far you can follow one direction of the grain before it changes.",
+        "Now look up at the seats. Western Hall combines wooden bleachers with stadium-style seating. A visitor can spend a few minutes spotting all that wood before the room fills with the very familiar sound of a basketball bouncing on it."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Western Hall",
+      "id": "western-illinois-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Western Illinois Athletics before traveling."
+    },
+    {
+      "school": "eastern-washington-university",
+      "title": "An Idaho crowd in Cheney",
+      "deck": "A date on Eastern Washington’s facilities page is worth asking an Eagles fan about.",
+      "refs": [
+        "campus-236"
+      ],
+      "body": [
+        "The university lists 5,000 as the usual capacity at Reese Court. Right beside it is a much more intriguing number. On March 1, 1990, a crowd of 5,621 came to see Eastern play Idaho.",
+        "The room opened in 1975 and got a new playing floor in 2024. If you run into someone who remembers that Idaho game, ask where they found a seat. One of the best ways to picture an old crowd is to hear how early somebody had to arrive."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Reese Court",
+      "id": "eastern-washington-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Eastern Washington Athletics before traveling."
+    },
+    {
+      "school": "idaho-state-university",
+      "title": "A December return to Reed Gym",
+      "deck": "Basketball and tennis turn up on the same list of tenants in Pocatello.",
+      "refs": [
+        "campus-153-2"
+      ],
+      "body": [
+        "Idaho State lists five teams at Reed Gym. Start with men’s and women’s basketball. Add volleyball. The last two are the men’s and women’s tennis teams.",
+        "The remodeled building reopened on December 17, 2002. Its basketball seating gives about three thousand people a chance to watch the Bengals. Take a moment during warmups to listen to the rhythm of a dribble. Then imagine the sound of a tennis rally elsewhere in the building. How quickly could you tell which game was underway with your eyes closed?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Reed Gym",
+      "id": "idaho-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Idaho State Athletics before traveling."
+    },
+    {
+      "school": "montana-state-university-bozeman",
+      "title": "The court under the dome",
+      "deck": "Worthington Arena and Brick Breeden Fieldhouse are two parts of one stop in Bozeman.",
+      "refs": [
+        "campus-237"
+      ],
+      "body": [
+        "Find a seat at Worthington Arena and look straight up. The dome over Brick Breeden Fieldhouse stretches across the room without a supporting column in the middle. It’s especially easy to appreciate that arrangement from a seat far from center court.",
+        "The fieldhouse opened in 1956 and took the name of coach John “Brick” Breeden in 1981. The building has also hosted indoor track and rodeo. Try deciding where you’d put the starting line if you could clear the floor for a race."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Brick Breeden Fieldhouse",
+      "id": "montana-state-university-bozeman-basketball-visit",
+      "visit": "Check the venue and current ticket information with Montana State Athletics before traveling."
+    },
+    {
+      "school": "northern-arizona-university",
+      "title": "A full winter at Rolle",
+      "deck": "Both Lumberjack teams put the same Flagstaff address on their 2026–27 home schedules.",
+      "refs": [
+        "campus-246"
+      ],
+      "body": [
+        "For the 2026–27 season, Northern Arizona announced that the men and women would both play their entire home schedules at Rolle Activity Center. Apart from the pandemic season, the school said that hadn’t happened since 2010–11.",
+        "If you have the chance to see both teams, try sitting in the same section twice. You’ll recognize the angle on the basket and the view of the bench. What changes when a different group comes through the doors? Check the current listings before planning a return trip."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Rolle Activity Center",
+      "id": "northern-arizona-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Northern Arizona Athletics before traveling."
+    },
+    {
+      "school": "portland-state-university",
+      "title": "A student opening act",
+      "deck": "Students were among the first performers to welcome Portland into Viking Pavilion.",
+      "refs": [
+        "campus-249"
+      ],
+      "body": [
+        "The April 2018 opening of Viking Pavilion at the Peter W. Stott Center included a ribbon cutting, a few speeches and performances by student groups. It’s a nice detail to remember when you’re deciding where to sit for a game.",
+        "Find the students first. Would you rather sit close enough to pick up a cheer after hearing it once or across the floor where you can see a whole section get to its feet? A first visit is a good chance to discover which kind of fan you are."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Viking Pavilion",
+      "id": "portland-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Portland State Athletics before traveling."
+    },
+    {
+      "school": "southern-utah-university",
+      "title": "When a Cedar City fan says Centrum",
+      "deck": "Two names can help you find your way through decades of Thunderbird basketball.",
+      "refs": [
+        "campus-165",
+        "campus-250"
+      ],
+      "body": [
+        "The Centrum opened in November 1985. Look through Southern Utah’s basketball schedules today and you’ll see America First Event Center. Knowing both names makes it much easier to follow a conversation with someone who has watched the Thunderbirds for years.",
+        "The room has hosted gymnastics and volleyball as well as basketball. Try looking at the open space above the court and imagining the apparatus a gymnastics meet would bring in. Ask a local fan which event first brought them through the doors."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "America First Event Center",
+      "id": "southern-utah-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Southern Utah Athletics before traveling."
+    },
+    {
+      "school": "university-of-idaho",
+      "title": "A forest in the rafters",
+      "deck": "Part of Idaho’s basketball home grew in the university’s own experimental forest.",
+      "refs": [
+        "campus-242"
+      ],
+      "body": [
+        "Save a minute before warmups to look up. Some of the wood in Idaho Central Credit Union Arena came from forests in and around Moscow, including the University of Idaho Experimental Forest. The building was completed in October 2021.",
+        "A family driving through the area can play a very local guessing game on the way in. Which trees might grow tall enough to become part of a room this big? Once you’re inside, follow the curve of the wood from one end toward the other. Idaho’s facilities page also offers a video tour for fans watching from home."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "ICCU Arena",
+      "id": "university-of-idaho-basketball-visit",
+      "visit": "Check the venue and current ticket information with Idaho Athletics before traveling."
+    },
+    {
+      "school": "university-of-northern-colorado",
+      "title": "A February opening in Greeley",
+      "deck": "Northern Colorado’s basketball home welcomed its first crowd in the middle of winter.",
+      "refs": [
+        "campus-171"
+      ],
+      "body": [
+        "Northern Colorado dates construction of its arena to 1974 and the opening of its doors to February 4, 1975. Ask someone who went to a game in those first years and you may hear the name Butler-Hancock. The school announced the Bank of Colorado Arena name in 2014.",
+        "Both basketball teams, volleyball and wrestling have shared the room. If you visit on a snowy day, try picturing that first February crowd arriving with winter coats, finding its seats and discovering how the place sounded when the Bears scored."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Bank of Colorado Arena",
+      "id": "university-of-northern-colorado-basketball-visit",
+      "visit": "Check the venue and current ticket information with Northern Colorado Athletics before traveling."
+    },
+    {
+      "school": "utah-tech-university",
+      "title": "Fourteen ways to see a basket",
+      "deck": "A lap of Burns Arena gives a young fan a lesson in angles.",
+      "refs": [
+        "campus-174"
+      ],
+      "body": [
+        "Utah Tech counts 14 seating sections at Burns Arena. Before the crowd arrives, try looking toward the same basket from a corner, a sideline and a spot behind the backboard. Which angle makes the lane look widest? Which lets you see a pass coming?",
+        "The arena was built in 1985 and hosted its first games in 1986. The hardwood installed in the summer of 2025 is considerably younger. It’s possible to bring a parent back to a favorite old seat and show them a floor they’ve never seen."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "M. Anthony Burns Arena",
+      "id": "utah-tech-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Utah Tech Athletics before traveling."
+    },
+    {
+      "school": "weber-state-university",
+      "title": "Overtime on opening night",
+      "deck": "The first basketball crowd at the Dee Events Center got an extra five minutes.",
+      "refs": [
+        "campus-245"
+      ],
+      "body": [
+        "Weber State dedicated the Dee Events Center on November 1, 1977. Fans had to wait another four weeks for the first game. On November 29, Long Beach State came to Ogden and the two teams took the new scoreboard for a long test drive.",
+        "The Wildcats won 99–96 in overtime. Next time you’re in the building, try asking a longtime fan where they sat for their first game at the Dee. Anyone who remembers that opening night has a particularly good answer to the question of whether they got their money’s worth."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Dee Events Center",
+      "id": "weber-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Weber State Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "campus-200": [
+      "East Texas A&M Athletics · First national champions",
+      "https://lionathletics.com/honors/east-texas-am-athletic-hall-of-fame/basketball-team-1954-55/152"
+    ],
+    "campus-101-2": [
+      "East Texas A&M Athletics · Kanani Marshal’s Hall of Fame profile",
+      "https://lionathletics.com/honors/a-m-commerce-athletic-hall-of-fame/kanani-marshal/187"
+    ],
+    "campus-233": [
+      "East Texas A&M Athletics · Field House history",
+      "https://lionathletics.com/facilities/the-field-house/2"
+    ],
+    "campus-256": [
+      "East Texas A&M Athletics · December 2026 game guide",
+      "https://lionathletics.com/news/2026/12/13/lion-womens-basketball-game-preview-vs-unt-dallas.aspx"
+    ],
+    "campus-103": [
+      "Houston Christian Athletics · The 1983–84 Huskies",
+      "https://hcuhuskies.com/honors/hall-of-honor/1983-84-mens-basketball-team/244"
+    ],
+    "campus-104": [
+      "Houston Christian Athletics · Tiffany Andrews in the Hall of Honor",
+      "https://hcuhuskies.com/honors/hall-of-honor/tiffany-andrews/154/kiosk"
+    ],
+    "campus-105": [
+      "Houston Christian Athletics · Sharp Gym history",
+      "https://hcuhuskies.com/sports/2011/9/21/Facilities.aspx"
+    ],
+    "campus-106": [
+      "Lamar Athletics · The 1978–79 reunion",
+      "https://lamarcardinals.com/news/2011/2/18/Lamar_to_honor_1978_79_Cardinals_at_halftime"
+    ],
+    "campus-235": [
+      "Lamar Athletics · Clarence Kea’s Hall of Honor profile",
+      "https://lamarcardinals.com/honors/cardinal-hall-of-honor/clarence-kea/79"
+    ],
+    "campus-107-2": [
+      "Lamar Athletics · Travesa Gant’s Hall of Honor profile",
+      "https://lamarcardinals.com/honors/cardinal-hall-of-honor/travesa-gant/204"
+    ],
+    "campus-108": [
+      "Lamar Athletics · Neches Arena visitor history",
+      "https://lamarcardinals.com/facilities/neches-arena/43"
+    ],
+    "campus-201": [
+      "LSU New Orleans Athletics · Privateer Rewind’s first selection",
+      "https://privateersports.com/news/2020/4/15/mens-basketball-introducing-privateer-rewind-a-look-back-at-new-orleans-classics.aspx"
+    ],
+    "campus-202": [
+      "LSU New Orleans Athletics · Sandra Hodge’s Hall of Fame profile",
+      "https://privateersports.com/hof.aspx?hof=7&kiosk=&path="
+    ],
+    "campus-203": [
+      "LSU New Orleans Athletics · Lakefront Arena history",
+      "https://privateersports.com/sports/2011/2/13/lakefrontarena.aspx"
+    ],
+    "campus-112": [
+      "Nicholls Athletics · Austin Claunch’s years at Nicholls",
+      "https://geauxcolonels.com/news/2023/5/31/mens-basketball-claunch-resigns-to-take-position-at-alabama"
+    ],
+    "campus-204": [
+      "Nicholls Athletics · DoBee Plaisance and the 2018 champions",
+      "https://geauxcolonels.com/sports/womens-basketball/roster/coaches/dobee-plaisance/69"
+    ],
+    "campus-114": [
+      "Nicholls Athletics · Stopher Gymnasium and Broussard Court",
+      "https://geauxcolonels.com/facilities/david-r-stopher-gymnasium/6"
+    ],
+    "campus-115": [
+      "Texas A&M–Corpus Christi Athletics · The Islanders’ first NCAA berth",
+      "https://goislanders.com/news/2026/12/15/mens-basketball-islanders-celebrate-first-ncaa-tournament-teams-20th-anniversary.aspx"
+    ],
+    "campus-265": [
+      "Texas A&M–Corpus Christi Athletics · The game against Wisconsin",
+      "https://goislanders.com/news/2007/3/16/3_16_2007_2536"
+    ],
+    "campus-116": [
+      "Texas A&M–Corpus Christi Athletics · Terra Andrews in the Hall of Honor",
+      "https://goislanders.com/honors/hall-of-honor/terra-andrews/9"
+    ],
+    "campus-234": [
+      "Texas A&M–Corpus Christi Athletics · Hilliard Center history",
+      "https://goislanders.com/sports/2016/8/24/information-facilities-American-Bank-Center1.aspx"
+    ],
+    "campus-205": [
+      "Texas A&M–Corpus Christi Athletics · A switch to Dugan for Rice",
+      "https://goislanders.com/news/2023/12/1/womens-basketball-womens-basketball-welcomes-rice-to-the-dugan-wellness-center.aspx"
+    ],
+    "campus-206": [
+      "UTRGV Athletics · Luke Jackson’s national championship game",
+      "https://goutrgv.com/news/2016/6/30/mens-basketball-luke-jackson-part-of-inaugural-small-college-basketball-hall-of-fame-class.aspx"
+    ],
+    "campus-119": [
+      "UTRGV Athletics · Charlotte O’Keefe’s senior awards",
+      "https://goutrgv.com/story.aspx?file_date=4-20-2026&filename=general-utrgv-athletics-announces-student-athlete-awards"
+    ],
+    "campus-207-1": [
+      "UTRGV Athletics · UTRGV Fieldhouse history and video",
+      "https://goutrgv.com/sports/2010/10/25/UTRGVFieldhouse.aspx?id=5"
+    ],
+    "campus-208-2": [
+      "Incarnate Word Athletics · The Cardinals’ win at Nebraska",
+      "https://uiwcardinals.com/news/2014/12/10/MBB_1210145151.aspx"
+    ],
+    "campus-122": [
+      "Incarnate Word Athletics · Nia Torru in the Hall of Fame",
+      "https://uiwcardinals.com/honors/hall-of-fame/nia-torru/25/kiosk"
+    ],
+    "campus-232": [
+      "Incarnate Word Athletics · The Cardinals’ 2019 School Day invitation",
+      "https://uiwcardinals.com/news/2019/11/18/womens-basketball-uiw-hosts-texas-am-international.aspx"
+    ],
+    "campus-124": [
+      "Eastern Illinois Athletics · Eastern Illinois looks back at March 1992",
+      "https://eiupanthers.com/news/2010/8/24/GEN_0824103735"
+    ],
+    "campus-211": [
+      "Eastern Illinois Athletics · Rachel Galligan’s senior season",
+      "https://eiupanthers.com/sports/womens-basketball/roster/rachel-galligan/414"
+    ],
+    "campus-126-2": [
+      "Eastern Illinois Athletics · Groniger Arena and the Lantz Complex",
+      "https://eiupanthers.com/sports/2007/6/25/Lantz%20Arena%20Complex.aspx"
+    ],
+    "campus-212": [
+      "Lindenwood Athletics · Lindenwood’s first Division I season",
+      "https://lindenwoodlions.com/news/2023/7/11/mens-basketball-season-review.aspx"
+    ],
+    "campus-128": [
+      "Lindenwood Athletics · Shannon Tierney’s Hall of Fame profile",
+      "https://lindenwoodlions.com/honors/lindenwood-sports-hall-of-fame/shannon-tierney/29/kiosk"
+    ],
+    "campus-129": [
+      "Lindenwood Athletics · Hyland Arena events and history",
+      "https://lindenwoodlions.com/sports/2020/9/9/hyland-arena.aspx?id=397"
+    ],
+    "campus-213": [
+      "Morehead State Athletics · Morehead State’s account from Denver",
+      "https://msueagles.com/news/2011/3/17/MBB_0317114146.aspx"
+    ],
+    "campus-131": [
+      "Morehead State Athletics · Tasha Gales in the Hall of Fame",
+      "https://msueagles.com/honors/hall-of-fame/tasha-gales/181?path=dance"
+    ],
+    "campus-132": [
+      "Morehead State Athletics · Morehead State’s arena history",
+      "https://msueagles.com/sports/2012/7/18/GEN_0718120214.aspx?id=73"
+    ],
+    "campus-262": [
+      "Southeast Missouri Athletics · Southeast Missouri’s 1999–2000 team",
+      "https://semoredhawks.com/sports/2013/6/5/GEN_2000MBKTeam"
+    ],
+    "campus-215": [
+      "Southeast Missouri Athletics · Southeast Missouri remembers the 2020 final",
+      "https://semoredhawks.com/news/2020/12/29/womens-basketball-semo-concludes-2021-at-tennessee-tech-wednesday"
+    ],
+    "campus-231": [
+      "Show Me Center · Show Me Center history",
+      "https://showmecenter.com/about/"
+    ],
+    "campus-216": [
+      "Southeast Missouri Athletics · A Redhawks game guide",
+      "https://semoredhawks.com/news/2026/12/2/mens-basketball-redhawks-host-mission-university-thursday"
+    ],
+    "campus-136-2": [
+      "SIUE Athletics · The Cougars’ first OVC tournament championship",
+      "https://siuecougars.com/news/2025/3/8/mens-basketball-cougars-down-semo-for-first-ovc-title-and-ncaa-bid.aspx"
+    ],
+    "campus-137": [
+      "SIUE Athletics · Kim Lowe Thompson in the Hall of Fame",
+      "https://siuecougars.com/honors/hall-of-fame/kim-lowe/127"
+    ],
+    "campus-138": [
+      "SIUE Athletics · SIUE’s arena history and virtual view",
+      "https://siuecougars.com/sports/2021/5/19/facilities-vadalabene-center-basketball.aspx"
+    ],
+    "campus-225": [
+      "Southern Indiana Athletics · The 1994–95 national champions",
+      "https://usiscreamingeagles.com/honors/hall-of-fame/1994-1995-mens-basketball-team/15"
+    ],
+    "campus-226": [
+      "Ohio Valley Conference · The Ohio Valley Conference’s 2024 championship recap",
+      "https://ovcsports.com/news/2024/3/8/2024-ovc-womens-basketball-championship-title-game.aspx"
+    ],
+    "campus-227": [
+      "Southern Indiana Athletics · Opening night against Kentucky Wesleyan",
+      "https://usiscreamingeagles.com/news/2019/11/14/mens-basketball-usi-opens-screaming-eagles-arena-vs-kwc.aspx"
+    ],
+    "campus-229": [
+      "Ohio Valley Conference · The OVC’s account of Hudson’s quadruple-double",
+      "https://ovcsports.com/news/2007/11/14/16399.aspx?path=mbball"
+    ],
+    "campus-143-2": [
+      "UT Martin Athletics · Jasmine Newsome’s Hall of Fame profile",
+      "https://utmsports.com/honors/ut-martin-athletics-hall-of-fame/jasmine-newsome/194"
+    ],
+    "campus-228": [
+      "Tennessee Athletics · Tennessee’s account of the dedication",
+      "https://utsports.com/news/2021/11/4/mens-basketball-hoops-central-18-tennessee-vs-ut-martin"
+    ],
+    "campus-263": [
+      "UT Martin Athletics · UT Martin’s court history",
+      "https://utmsports.com/documents/download/2026/11/11/2026-27_WBB_Game_Notes_MIZ.pdf#page=6"
+    ],
+    "campus-222": [
+      "Western Illinois Athletics · The Leathernecks’ first ranked win",
+      "https://goleathernecks.com/news/2015/11/14/MBB_1114153503.aspx"
+    ],
+    "campus-223": [
+      "Western Illinois Athletics · The Leathernecks’ NCAA preview",
+      "https://goleathernecks.com/news/2017/3/16/womens-basketball-leathernecks-travel-to-florida-state-for-ncaa-tournament.aspx"
+    ],
+    "campus-260": [
+      "Western Illinois Athletics · JD Gravina’s season history",
+      "https://goleathernecks.com/sports/womens-basketball/roster/coaches/jd-gravina/2605"
+    ],
+    "campus-224": [
+      "Western Illinois Athletics · Western Hall visitor guide",
+      "https://goleathernecks.com/sports/2014/6/6/facilities_0606144658.aspx"
+    ],
+    "campus-248": [
+      "Eastern Washington Athletics · The Eagles’ 2016 CBI opener",
+      "https://goeags.com/news/2016/3/16/mens-basketball-eastern-advances-in-cbi-with-thrilling-79-72-win-over-pepperdine.aspx"
+    ],
+    "campus-149": [
+      "Eastern Washington Athletics · Maria Loos-Lefler in the Hall of Fame",
+      "https://goeags.com/honors/eastern-washington-university-athletics-hall-of-fame/maria-loos-lefler/39"
+    ],
+    "campus-236": [
+      "Eastern Washington Athletics · Reese Court history and attendance",
+      "https://goeags.com/sports/2025/5/15/ewu-athletic-facilities.aspx"
+    ],
+    "campus-151": [
+      "Idaho State Athletics · Idaho State’s 40th anniversary retrospective",
+      "https://isubengals.com/news/2017/1/5/mens-basketball-40-year-anniversary-of-1977-elite-8-team.aspx"
+    ],
+    "campus-152": [
+      "Idaho State Athletics · Alison Verona-Castles in the Hall of Fame",
+      "https://isubengals.com/honors/hall-of-fame/alison-verona-castles/272"
+    ],
+    "campus-153-2": [
+      "Idaho State Athletics · Reed Gym facilities guide",
+      "https://isubengals.com/facilities/reed-gym/15"
+    ],
+    "campus-154": [
+      "Montana State Athletics · Montana State’s Hall of Fame teams",
+      "https://msubobcats.com/honors/hall-of-fame/1985-86-1986-87-mens-basketball-teams-/194"
+    ],
+    "campus-155-1": [
+      "Montana State Athletics · Cass Bauer in the Hall of Fame",
+      "https://msubobcats.com/honors/hall-of-fame/cass-bauer/19"
+    ],
+    "campus-237": [
+      "Montana State Athletics · Montana State’s fieldhouse history (PDF)",
+      "https://msubobcats.com/documents/download/2025/11/4/2025-26_MBBMediaGuide.pdf#page=122"
+    ],
+    "campus-157": [
+      "Northern Arizona Athletics · The 1999–2000 Lumberjacks",
+      "https://nauathletics.com/sports/2017/6/6/1999-2000-mens-basketball-team"
+    ],
+    "campus-238": [
+      "Northern Arizona Athletics · Regan Schenck’s career game log",
+      "https://nauathletics.com/sports/womens-basketball/roster/regan-schenck/5636"
+    ],
+    "campus-246": [
+      "Northern Arizona Athletics · Northern Arizona’s home opener guide",
+      "https://nauathletics.com/news/2026/11/16/mens-basketball-opens-home-schedule-with-embry-riddle-on-tuesday-in-rolle.aspx"
+    ],
+    "campus-160": [
+      "Portland State Athletics · Julius Thomas in the Hall of Fame",
+      "https://goviks.com/honors/portland-state-athletics-hall-of-fame/julius-thomas/105/kiosk"
+    ],
+    "campus-161": [
+      "Portland State Athletics · Kelsey Kahle in the Hall of Fame",
+      "https://goviks.com/honors/portland-state-athletics-hall-of-fame/kelsey-kahle/96/kiosk"
+    ],
+    "campus-249": [
+      "Portland State Athletics · Portland State’s opening celebration",
+      "https://goviks.com/news/2018/4/9/athletics-its-official-the-viking-pavilion-celebrates-grand-opening.aspx"
+    ],
+    "campus-240": [
+      "Southern Utah Athletics · Southern Utah’s 2000–01 team",
+      "https://suutbirds.com/honors/southern-utah-athletics-hall-of-fame/2000-01-mens-basketball-team/59"
+    ],
+    "campus-164-2": [
+      "Southern Utah Athletics · Southern Utah’s 2022–23 season retrospective",
+      "https://suutbirds.com/news/2023/3/17/womens-basketball-southern-utahs-historic-season-comes-to-a-close-against-notre-dame.aspx"
+    ],
+    "campus-165": [
+      "Southern Utah Athletics · Centrum Arena history",
+      "https://suutbirds.com/sports/2007/11/1/1302653.aspx"
+    ],
+    "campus-250": [
+      "Southern Utah Athletics · Southern Utah’s 2026–27 schedule",
+      "https://suutbirds.com/news/2026/9/21/southern-utah-mens-basketball-announces-2026-27-schedule.aspx"
+    ],
+    "campus-241": [
+      "Idaho Athletics · Idaho’s 1981–82 Hall of Fame team",
+      "https://govandals.com/honors/hall-of-fame/1982-mens-basketball-team/119"
+    ],
+    "campus-167-2": [
+      "Idaho Athletics · Emily Faurholt in the Hall of Fame",
+      "https://govandals.com/honors/hall-of-fame/emily-faurholt/145?path=scholarshipfund"
+    ],
+    "campus-242": [
+      "Idaho Athletics · Idaho’s building history and video tour",
+      "https://govandals.com/facilities/iccu-arena/14?path=cross"
+    ],
+    "campus-243": [
+      "Northern Colorado Athletics · Northern Colorado’s CIT championship recap",
+      "https://uncbears.com/news/2018/3/30/mens-basketball-recap-unco-mbb-crowned-cit-champs"
+    ],
+    "campus-170": [
+      "Northern Colorado Athletics · Trish Williamson in the Hall of Fame",
+      "https://uncbears.com/honors/hall-of-fame/trish-williamson/186"
+    ],
+    "campus-171": [
+      "Northern Colorado Athletics · The Bears’ arena naming announcement",
+      "https://uncbears.com/news/2014/11/14/GEN_1114145219"
+    ],
+    "campus-247": [
+      "Utah Tech Athletics · Utah Tech’s 2023 WAC tournament opener",
+      "https://utahtechtrailblazers.com/news/2023/3/8/mens-basketball-history-made-trailblazers-upset-sfa-in-wac-tourney-overtime-thriller-on-tuesday-80-76.aspx"
+    ],
+    "campus-244": [
+      "Utah Tech Athletics · Breaunna Gillen’s coaching biography",
+      "https://utahtechtrailblazers.com/sports/womens-basketball/roster/coaches/breaunna-gillen/1258"
+    ],
+    "campus-174": [
+      "Utah Tech Athletics · Utah Tech’s arena guide",
+      "https://utahtechtrailblazers.com/sports/2012/7/31/BurnsArena.aspx"
+    ],
+    "campus-175": [
+      "Weber State Athletics · Harold Arceneaux in the Hall of Fame",
+      "https://weberstatesports.com/honors/hall-of-fame/harold-the-show-arceneaux/106"
+    ],
+    "campus-176": [
+      "Weber State Athletics · Weber State remembers Cindy Stumph",
+      "https://weberstatesports.com/news/2015/3/5/209928012"
+    ],
+    "campus-245": [
+      "Weber State Athletics · Weber State’s arena history (PDF)",
+      "https://static.weberstatesports.com/custompages/pdf4/396101.pdf#page=7"
+    ]
+  }
+}
