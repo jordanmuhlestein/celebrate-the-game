@@ -1,3 +1,5 @@
+import { schoolMedia } from "@/lib/schoolMedia";
+import SchoolGallery from "@/components/schools/SchoolGallery";
 import Link from "next/link";
 import BasketballSections from "@/components/basketball/BasketballSections";
 import SchoolExperienceDiscovery from "@/components/experiences/SchoolExperienceDiscovery";
@@ -10,7 +12,7 @@ import { chooseOutlineColor, ColorRibbon } from "./SchoolColorsSection";
 import colorStyles from "./SchoolColorsSection.module.css";
 import styles from "./SchoolProfileOpening.module.css";
 
-export default function ExpansionSchoolProfile({ school }: { school: ReturnType<typeof getExpansionSchools>[number] }) {
+export default async function ExpansionSchoolProfile({ school }: { school: ReturnType<typeof getExpansionSchools>[number] }) {
   const { profile, slug } = school;
   const basketball = hasBasketballCoverage(slug);
   const experiences = basketball ? pilotExperiences.filter((entry) => entry.school === slug).map((entry) => ({
@@ -36,8 +38,10 @@ export default function ExpansionSchoolProfile({ school }: { school: ReturnType<
   const additional = swatches(colors.slice(2));
   const outline = chooseOutlineColor([...signature, ...additional]);
 
+  const { photos, logo } = await schoolMedia(slug);
   return (
     <main className={styles.page}>
+      {photos.length > 0 && <SchoolGallery photos={photos} />}
       <SchoolAccentSync slug={school.slug} primary={primary} secondary={secondary} />
       <p className={styles.backLink}><Link href="/schools">← Back to Schools Directory</Link></p>
       <header className={styles.identity}>
@@ -48,7 +52,12 @@ export default function ExpansionSchoolProfile({ school }: { school: ReturnType<
         <div className={styles.identityBody}>
           <div>
             <div className={styles.profileHeadingRow}>
-              <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.name} primary={primary} secondary={secondary} context="profile" variant="profile" />
+              {logo ? (
+                <figure style={{margin:0,maxWidth:128,textAlign:"center"}}>
+                  <img src={"/api/school-media/"+logo.id} alt={logo.alt} style={{background:"#F4F0E6",padding:8,width:"100%",height:88,objectFit:"contain"}}/>
+                  <figcaption><small>{logo.credit}</small></figcaption>
+                </figure>
+              ) : <SchoolIdentityMark schoolSlug={school.slug} schoolName={school.name} primary={primary} secondary={secondary} context="profile" variant="profile" />}
               <div className={styles.profileHeadingCopy}>
                 <p className={styles.eyebrow}>School profile</p>
                 <h1 className={styles.schoolName}>{school.name}</h1>

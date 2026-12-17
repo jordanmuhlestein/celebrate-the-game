@@ -1,3 +1,5 @@
+import { schoolMedia } from "@/lib/schoolMedia";
+import SchoolGallery from "@/components/schools/SchoolGallery";
 import ExpansionSchoolProfile from "./ExpansionSchoolProfile";
 import { getExpansionSchools } from "@/lib/division-i/catalog";
 import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
@@ -156,8 +158,10 @@ export default async function SchoolPage({
 
   const nearbyPlaces = campusPlaces.filter((place) => place.schoolSlug === slug);
 
+  const { photos, logo } = await schoolMedia(slug);
   return (
     <main className={styles.page}>
+      {photos.length > 0 && <SchoolGallery photos={photos} />}
       <SchoolAccentSync slug={slug} primary={firstColor} secondary={secondColor} />
       <p className={styles.backLink}>
         <Link href="/schools">← Back to Schools Directory</Link>
@@ -171,7 +175,12 @@ export default async function SchoolPage({
         <div className={styles.identityBody}>
           <div>
             <div className={styles.profileHeadingRow}>
-              <SchoolIdentityMark schoolSlug={slug} schoolName={school.SchoolName} primary={firstColor} secondary={secondColor} context="profile" variant="profile" />
+              {logo ? (
+                <figure style={{margin:0,maxWidth:128,textAlign:"center"}}>
+                  <img src={"/api/school-media/"+logo.id} alt={logo.alt} style={{background:"#F4F0E6",padding:8,width:"100%",height:88,objectFit:"contain"}}/>
+                  <figcaption><small>{logo.credit}</small></figcaption>
+                </figure>
+              ) : <SchoolIdentityMark schoolSlug={slug} schoolName={school.SchoolName} primary={firstColor} secondary={secondColor} context="profile" variant="profile" />}
               <div className={styles.profileHeadingCopy}>
                 <p className={styles.eyebrow}>School profile</p>
             <h1 className={styles.schoolName}>{school.SchoolName}</h1>
