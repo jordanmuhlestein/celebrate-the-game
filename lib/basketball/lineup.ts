@@ -73,6 +73,7 @@ const michiganMacTrophy: TeamRivalry = {
 };
 
 export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>> = {
+  "western-illinois-university": { id: "niu-western-illinois-womens-basketball", name: "Northern Illinois–Western Illinois rivalry", teams: ["women"], standalone: true },
   "appalachian-state": { id: "appstate-georgia-southern", name: "App State–Georgia Southern rivalry", teams: ["men"] },
   "georgia-southern": [
     { id: "appstate-georgia-southern", name: "App State–Georgia Southern rivalry", teams: ["men"], schools: ["appalachian-state"] },
