@@ -36,6 +36,8 @@ export const accGroupTwoLineup = {
 };
 
 type TeamRivalry = { id: string; name: string; teams: readonly BasketballTeam[]; schools?: readonly string[]; standalone?: boolean };
+const byuUtahState = { id: "old-wagon-wheel", name: "BYU–Utah State basketball", teams: ["men", "women"], schools: ["brigham-young", "utah-state"], standalone: true } as const;
+const carolinaState = { id: "unc-nc-state", name: "North Carolina–NC State basketball", teams: ["men", "women"], schools: ["north-carolina", "north-carolina-state"], standalone: true } as const;
 const holyWar = { id: "holy-war", name: "BYU–Utah rivalry", teams: ["men", "women"] } as const;
 const sunflower = { id: "sunflower-showdown", name: "Sunflower Showdown", teams: ["men", "women"] } as const;
 const huskiesLadyVols = { id: "tennessee-uconn-womens-basketball", name: "Tennessee–UConn rivalry", teams: ["women"] } as const;
@@ -248,8 +250,10 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   virginia: commonwealth,
   "virginia-tech": commonwealth,
   duke: { id: "duke-unc", name: "Duke–Carolina rivalry", teams: ["men", "women"] },
-  "north-carolina": { id: "duke-unc", name: "Duke–Carolina rivalry", teams: ["men", "women"] },
-  "brigham-young": holyWar,
+  "north-carolina": [{ id: "duke-unc", name: "Duke–Carolina rivalry", teams: ["men", "women"] }, carolinaState],
+  "north-carolina-state": carolinaState,
+  "brigham-young": [holyWar, byuUtahState],
+  "utah-state": byuUtahState,
   utah: holyWar,
   kansas: [sunflower, borderShowdown],
   "kansas-state": sunflower,
