@@ -1,0 +1,1270 @@
+{
+  "schools": {
+    "alabama-a-m-university": {
+      "label": "Alabama A&M",
+      "name": "Alabama A&M University"
+    },
+    "alabama-state-university": {
+      "label": "Alabama State",
+      "name": "Alabama State University"
+    },
+    "alcorn-state-university": {
+      "label": "Alcorn State",
+      "name": "Alcorn State University"
+    },
+    "grambling-state-university": {
+      "label": "Grambling State",
+      "name": "Grambling State University"
+    },
+    "prairie-view-a-m-university": {
+      "label": "Prairie View A&M",
+      "name": "Prairie View A&M University"
+    },
+    "texas-southern-university": {
+      "label": "Texas Southern",
+      "name": "Texas Southern University"
+    },
+    "university-of-arkansas-pine-bluff": {
+      "label": "Arkansas–Pine Bluff",
+      "name": "University of Arkansas, Pine Bluff"
+    },
+    "morgan-state-university": {
+      "label": "Morgan State",
+      "name": "Morgan State University"
+    },
+    "north-carolina-a-t-state-university": {
+      "label": "North Carolina A&T",
+      "name": "North Carolina A&T State University"
+    },
+    "south-carolina-state-university": {
+      "label": "South Carolina State",
+      "name": "South Carolina State University"
+    },
+    "tennessee-state-university": {
+      "label": "Tennessee State",
+      "name": "Tennessee State University"
+    },
+    "university-of-central-arkansas": {
+      "label": "Central Arkansas",
+      "name": "University of Central Arkansas"
+    },
+    "university-of-montana": {
+      "label": "Montana",
+      "name": "University of Montana"
+    },
+    "mcneese-state-university": {
+      "label": "McNeese",
+      "name": "McNeese State University"
+    },
+    "northwestern-state-university": {
+      "label": "Northwestern State",
+      "name": "Northwestern State University"
+    },
+    "southeastern-louisiana-university": {
+      "label": "Southeastern Louisiana",
+      "name": "Southeastern Louisiana University"
+    },
+    "stephen-f-austin-state-university": {
+      "label": "Stephen F. Austin",
+      "name": "Stephen F. Austin State University"
+    },
+    "university-of-texas-at-arlington": {
+      "label": "UT Arlington",
+      "name": "University of Texas at Arlington"
+    }
+  },
+  "articles": {
+    "alabama-a-m-university-men": {
+      "school": "alabama-a-m-university",
+      "title": "The invitation back to the Dog House",
+      "deck": "At Elmore’s farewell, some of the guests had once been the main attraction.",
+      "body": [
+        "Imagine getting an invitation to a basketball game in a building where you used to play. Where do you sit? In the stands with your family, close to your old spot on the bench, or somewhere you can see the door you used to run through?",
+        "In November 2022, Alabama A&M invited players from every generation of Elmore Gym basketball back for a doubleheader against Samford. The women played first. After the men’s game, the school planned a ceremony for the very people who had made the place worth coming back to.",
+        "Elmore had been home since the 1973–74 season. Fans even had a name for the home advantage the Bulldogs enjoyed there under coach Pettaway. They called the gym the Dog House. For one evening, the best person to explain what that meant might have been sitting right beside you."
+      ],
+      "refs": [
+        "courts-0",
+        "courts-3"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "alabama-a-m-university-women": {
+      "school": "alabama-a-m-university",
+      "title": "Before there was a first five",
+      "deck": "Melody Dawson helped put an entire team on the floor.",
+      "body": [
+        "Before Alabama A&M could choose a starting lineup for women’s basketball, somebody had to get a team together. In 1976, one of the people who helped make that happen was a student who wanted to play.",
+        "Melody Dawson helped establish the program and then wore the uniform herself. Betty Kelly-Austin coached that first team. Both women would find a place in Alabama A&M’s athletics hall of fame.",
+        "Fifty years later, the school announced a women’s Legacy Game against Tuskegee at Elmore Gym. Think of the distance between those two moments. A student once had to help create a team to get a chance to play. Now a girl coming through the doors can pick a favorite player before warmups are over."
+      ],
+      "refs": [
+        "courts-2-2",
+        "courts-0-1"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "alabama-state-university-men": {
+      "school": "alabama-state-university",
+      "title": "Where the pass landed",
+      "deck": "With 3.4 seconds left, Alabama State had a whole court to cover.",
+      "body": [
+        "Pause the 2025 First Four game against Saint Francis just before Alabama State throws the ball in. The score is tied. Give yourself 3.4 seconds to decide where you’d want the pass to go.",
+        "The Hornets sent it long. A deflection changed its path, and suddenly the most important player on the floor was the one ready for the ball to land somewhere unexpected. Amarr Knox gathered it near the basket and put Alabama State ahead, 70–68.",
+        "It was the first NCAA tournament victory for the Hornets’ men. On a second viewing, follow Knox instead of the ball. You can spend an entire practice drawing up the perfect pass. Staying in the play when it takes a funny bounce is a skill all its own."
+      ],
+      "refs": [
+        "courts-72-1",
+        "courts-4"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "alabama-state-university-women": {
+      "school": "alabama-state-university",
+      "title": "The points beyond 2,000",
+      "deck": "Shameka Jackson set a scoring standard at Alabama State.",
+      "body": [
+        "Give someone a pencil and ask them to draw a little basket for every two points Shameka Jackson scored at Alabama State. They’ll need room for 1,047 baskets. That’s a way to picture the size of her achievement, even though the shots themselves came in different denominations.",
+        "By the time Jackson finished, her 2,094 points had made her the leading scorer in the history of Alabama State women’s basketball. The Southwestern Athletic Conference welcomed her into its Hall of Fame in 2017.",
+        "The next time a player steps to the line, watch how much care goes into one point. Jackson finished 94 points beyond a milestone most players never reach."
+      ],
+      "refs": [
+        "courts-5-2"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "alcorn-state-university-men": {
+      "school": "alcorn-state-university",
+      "title": "Twenty-six wins and a wait",
+      "deck": "Alcorn finished a perfect regular season and still had to wonder where it would play.",
+      "body": [
+        "In the spring of 1979, Alcorn had a peculiar problem. The Braves had played 26 games without losing one. They’d won their conference tournament, too. Yet the NCAA tournament didn’t have a place reserved for them.",
+        "The Southwestern Athletic Conference was in transition and had no automatic bid. Alcorn went to the NIT instead and won a game there. A year later, the Braves got their turn in the NCAA tournament and won there, too.",
+        "Alcorn’s own account puts the two seasons side by side. In 26 conference games, nobody beat the Braves. The team that finished one March waiting for a door to open spent the next March walking through it."
+      ],
+      "refs": [
+        "courts-7"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "alcorn-state-university-women": {
+      "school": "alcorn-state-university",
+      "title": "Almost ten more chances",
+      "deck": "Teresa Hooker’s senior season looks different when you follow the misses.",
+      "body": [
+        "It’s easy to follow a scorer. Wait for the ball to find her and watch what happens next. To see why Teresa Hooker meant so much to Alcorn, start watching a little earlier, just as a shot leaves somebody else’s hands.",
+        "As a senior in 1986–87, Hooker averaged 19.4 points and 9.7 rebounds. Nearly ten times a game, on average, she came away with a ball that both teams wanted. Sometimes that meant another try for Alcorn. Other times it meant the other team was out of tries.",
+        "In 2019 the SWAC named Hooker to its Hall of Fame. Try following one rebounder for a few trips down the floor. How often has she already found her spot before the ball hits the rim?"
+      ],
+      "refs": [
+        "courts-64"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "grambling-state-university-men": {
+      "school": "grambling-state-university",
+      "title": "Five more minutes in Dayton",
+      "deck": "Grambling’s first trip to the Division I men’s tournament ran long.",
+      "body": [
+        "Grambling fans had waited to see their men’s team play in the NCAA Division I tournament. When the first 40 minutes were finally up, they got five more.",
+        "Montana State and Grambling were even at the end of regulation in Dayton. The Tigers had fought their way back into the game. Now they had a short stretch in which every timeout, foul and trip to the line could change how that first appearance ended.",
+        "Grambling won 88–81 in overtime. Jimel Cofer scored a career-best 19 points. There’s a lovely detail buried in that final score. The first time the Tigers walked off the floor after a Division I tournament game, they had another one to get ready for."
+      ],
+      "refs": [
+        "courts-70"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "grambling-state-university-women": {
+      "school": "grambling-state-university",
+      "title": "When Mary Currie came home",
+      "deck": "A doubleheader gave a new generation a reason to learn an extraordinary number.",
+      "body": [
+        "Fifty-two points. That was Mary Currie’s work in a single game for Grambling. Try keeping a running total for one player sometime and see how long it takes just to get to ten.",
+        "Currie played from 1983 to 1987 and left a scoring record that Grambling was still celebrating decades later. When the school announced plans to honor her, it picked Alumni Weekend and a home doubleheader against Texas Southern.",
+        "That choice gave two groups of people a chance to meet. Some had seen Currie play. Others were young enough to be hearing about those 52 points for the first time. What a good day to have a storyteller in the seat next to you."
+      ],
+      "refs": [
+        "courts-11",
+        "courts-11-1"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "prairie-view-a-m-university-men": {
+      "school": "prairie-view-a-m-university",
+      "title": "The win inside the season",
+      "deck": "Prairie View’s March took the Panthers from a conference trophy to a first in Dayton.",
+      "body": [
+        "A season recap usually ends with the last game. For Prairie View in 2026, it’s worth turning back one page.",
+        "The Panthers won the SWAC tournament, then drew Lehigh in the First Four. A win would give Prairie View something no previous men’s team at the school had earned, a victory in the NCAA tournament. The Panthers got it. Next came top-seeded Florida.",
+        "In its account of the Florida game, Prairie View made room for the whole trip. That’s a generous way to remember a team. Ask a Panther fan which part of that March they’d like to see again. There are two different celebrations to choose from."
+      ],
+      "refs": [
+        "courts-63",
+        "courts-13"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "prairie-view-a-m-university-women": {
+      "school": "prairie-view-a-m-university",
+      "title": "Call her Coach JJ",
+      "deck": "A familiar name moved from the scoring column to the coaching staff.",
+      "body": [
+        "A young player looking for advice at Prairie View could take a pretty good shortcut through the record book. Find Jeanette Jackson’s name, then look for Coach JJ.",
+        "They’re the same person. Jackson went to three NCAA tournaments in four years as a player. Prairie View’s coaching biography credits her with the program’s scoring record and introduces her all over again as a coach.",
+        "Imagine the questions a guard could bring to that conversation. What did you do when the first three shots missed? How did you settle down before a tournament game? A record tells you how many shots went in. A coach can talk you through the next one."
+      ],
+      "refs": [
+        "courts-65"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "texas-southern-university-men": {
+      "school": "texas-southern-university",
+      "title": "A new line on the bracket",
+      "deck": "A March night in Dayton gave Texas Southern fans a new answer to an old question.",
+      "body": [
+        "The next time two teams meet in the First Four, listen to how often the conversation turns to who the winner will play next. For Texas Southern on March 14, 2018, there was plenty to celebrate right there in Dayton.",
+        "The Tigers beat North Carolina Central at the University of Dayton Arena. It was the first NCAA tournament win for the Texas Southern men. Every future Tigers team that made the field would have an example to follow.",
+        "Try finding the Houston school on a copy of that year’s bracket. Follow its name from the opening game to the next line. For the first time, a Texas Southern fan got to write it there."
+      ],
+      "refs": [
+        "courts-16-2"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "texas-southern-university-women": {
+      "school": "texas-southern-university",
+      "title": "The tournament came to Houston",
+      "deck": "A year after a first trip to the NCAA tournament, Texas Southern got to play host.",
+      "body": [
+        "In 2017, Texas Southern’s women won their first SWAC tournament championship and went to the NCAA tournament for the first time. A year later, the postseason brought a different kind of invitation. This time, the Tigers could invite people over.",
+        "Weber State came to Houston for the opening round of the Women’s Basketball Invitational. According to Texas Southern, it was the first time a SWAC women’s team had hosted a postseason game beyond the conference tournament.",
+        "Think of the people who can make a home game on short notice. A classmate. A little sister. The neighbor who asks how the season is going. In 2018, those people could be part of the postseason, too."
+      ],
+      "refs": [
+        "courts-60"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-arkansas-pine-bluff-men": {
+      "school": "university-of-arkansas-pine-bluff",
+      "title": "From Shreveport to Dayton",
+      "deck": "Allen Smith helped Pine Bluff earn a place in the bracket, then helped the Golden Lions stay there.",
+      "body": [
+        "In Shreveport, Allen Smith scored 11 points and earned tournament MVP honors as Arkansas–Pine Bluff beat Texas Southern. Tavaris Washington led the way with 14. That win meant the Golden Lions were going to the NCAA tournament for the first time.",
+        "Then came Dayton. In the 2010 opening round against Winthrop, it was Smith’s turn to score 14. Tyree Glass added ten, and Pine Bluff won 61–44.",
+        "Two cities, two celebrations, and hardly time to unpack in between. If you’re tracing the route on a map, leave a little room beside each stop for the names of the players who helped get the team to the next one."
+      ],
+      "refs": [
+        "courts-19-2",
+        "courts-19-3"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-arkansas-pine-bluff-women": {
+      "school": "university-of-arkansas-pine-bluff",
+      "title": "The long wait for Jackson State",
+      "deck": "A home game in Pine Bluff connected two very different years.",
+      "body": [
+        "How old were you in 2018? For a child who was just starting school then, most of elementary school could pass before Arkansas–Pine Bluff’s women would beat Jackson State again.",
+        "In February 2026, the wait ended at home. Pine Bluff won 74–68. The school’s account of the game put two very different measures of time right in the headline. The win ended a drought stretching back to 2018. It also gave the team a two-game winning streak.",
+        "That’s the fun of sharing a game with somebody who has followed a team longer than you have. You can both be celebrating the same basket and remembering entirely different things."
+      ],
+      "refs": [
+        "courts-67"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "morgan-state-university-men": {
+      "school": "morgan-state-university",
+      "title": "A Baltimore champion stays home",
+      "deck": "Marvin Webster’s path to a national title started at Edmondson High.",
+      "body": [
+        "Follow Marvin Webster from high school to college and you can stay in Baltimore the whole way. The Edmondson High graduate arrived at Morgan in 1971 to play for Nat Frazier. Three years later, the two of them had a team that went 28–5.",
+        "Those Bears won the NCAA College Division championship. Webster earned the tournament’s most outstanding player award, giving kids back in Baltimore an especially good reason to learn where Morgan was.",
+        "Think of the people who had seen him play in a high school gym. By the time he became a national champion, they could still go see his team play home games in their own city."
+      ],
+      "refs": [
+        "courts-74"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "morgan-state-university-women": {
+      "school": "morgan-state-university",
+      "title": "Three seasons at the top of two lists",
+      "deck": "June Walton made a home in Baltimore after growing up the youngest of five girls in Hartford.",
+      "body": [
+        "One way to get to know June Walton is to picture two lists on a locker room wall. One ranks the players who scored the most points. The other ranks the players who brought down the most rebounds.",
+        "At the end of Walton’s last season in 1981, her name was first on both lists. The same was true the year before. And the year before that. In that final season she averaged 19.3 points and 12.4 rebounds.",
+        "The Bears won 55 games over those three seasons. That’s a lot of nights when the youngest of five sisters from Connecticut was the person everybody else had to look up to."
+      ],
+      "refs": [
+        "courts-23"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "north-carolina-a-t-state-university-men": {
+      "school": "north-carolina-a-t-state-university",
+      "title": "One point in front of 12,027 people",
+      "deck": "North Carolina A&T’s tenth try came down to the smallest possible margin.",
+      "body": [
+        "Nine times the Aggies had played in the NCAA men’s tournament. Nine times they had gone home looking forward to another chance. In Dayton in 2013, a crowd of 12,027 watched North Carolina A&T and Liberty decide what would happen on the tenth try.",
+        "The final score was 73–72. It’s a score that invites you to rewind the whole game. Take away a single made free throw at any point and the arithmetic changes. Every player who contributed a point can find a little piece of the winning margin.",
+        "When A&T announced its first tournament victory, the school opened its account with an invitation to tear up the record book. The Aggies finally had a new ending to write."
+      ],
+      "refs": [
+        "courts-25"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "north-carolina-a-t-state-university-women": {
+      "school": "north-carolina-a-t-state-university",
+      "title": "A postseason trip across Greensboro",
+      "deck": "Two teams from the same city met at Corbett with another game on the line.",
+      "body": [
+        "Imagine getting a postseason assignment, opening the bracket and discovering that the other team already knows its way around your town. In March 2024, North Carolina A&T drew UNC Greensboro in the opening round of the Women’s National Invitation Tournament.",
+        "The game was at Corbett Sports Center. A&T won 56–51, giving the women their first postseason victory in 14 years.",
+        "For a family in Greensboro, it was the kind of night when you could cheer for different schools, drive home together and still agree on something. There was going to be a team from your city in the next round."
+      ],
+      "refs": [
+        "courts-75"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "south-carolina-state-university-men": {
+      "school": "south-carolina-state-university",
+      "title": "The last name on the list",
+      "deck": "South Carolina State found room in its Hall of Fame for an entire championship team.",
+      "body": [
+        "Start at the bottom of South Carolina State’s Hall of Fame entry for the 1988–89 MEAC men’s basketball champions. The last name you’ll find is Cecil Green. His job was volunteer assistant coach.",
+        "Work your way up and you’ll meet graduate assistant Jeff Williams and assistant coach Francis Simmons. Keep going and you’ll come to the players, from Ricky Byrd to Travis Williams. The school welcomed them into its Hall of Fame together in 2010.",
+        "A championship photograph can leave you wondering who all those people are standing at the edges. In Orangeburg, somebody took the trouble to write their names down."
+      ],
+      "refs": [
+        "courts-81"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "south-carolina-state-university-women": {
+      "school": "south-carolina-state-university",
+      "title": "One more game the next spring",
+      "deck": "Roberta Williams and her teammates returned to finish a journey they began in 1978.",
+      "body": [
+        "There’s a whole season hidden in the space between two lines in Roberta Williams’ basketball biography. In 1978, South Carolina State finished second in the country. In 1979, the Lady Bulldogs won it all.",
+        "The championship was in Division II of the Association for Intercollegiate Athletics for Women, which organized national championships for women’s teams in that era. Williams, from Charleston, was named the tournament’s most valuable player.",
+        "What would you ask a player who made that trip twice? Perhaps what it felt like to arrive the second time, already knowing how close you could get and exactly how much farther you wanted to go."
+      ],
+      "refs": [
+        "courts-29-1"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "tennessee-state-university-men": {
+      "school": "tennessee-state-university",
+      "title": "Fourteen second chances",
+      "deck": "A 32-year wait ended with a lot of help from the offensive glass.",
+      "body": [
+        "When a Tennessee State shot missed in the Ohio Valley Conference championship game against Morehead State, it was worth waiting an extra second before turning to follow the action the other way.",
+        "The Tigers collected 14 offensive rebounds and scored 14 second-chance points. Five players reached double figures, with Antoine Lorick III scoring 18. It took a crowd of Tigers to get Tennessee State back to the men’s NCAA tournament for the first time in 32 years.",
+        "Try keeping a second score the next time you watch a game. Give your team a mark each time it earns another shot. See how many of those little marks turn into points."
+      ],
+      "refs": [
+        "courts-31-1"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "tennessee-state-university-women": {
+      "school": "tennessee-state-university",
+      "title": "Sharon Jarrett’s other record",
+      "deck": "The player who started Tennessee State’s 1,000-point club also knew when to pass.",
+      "body": [
+        "Tennessee State remembers Sharon Jarrett as the founding member of its women’s basketball 1,000-point club. She finished with 1,594. That’s a pretty good reason for a defender to stay close to her.",
+        "Here’s the problem for that defender. Jarrett also handed out 376 assists, setting a school record in the process. Get too close and she might find a teammate with a much better look.",
+        "There’s a nice bit of symmetry in those two achievements. While Jarrett was working toward a scoring milestone nobody on her team had reached before, she was helping put hundreds of baskets beside other people’s names."
+      ],
+      "refs": [
+        "courts-32"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-central-arkansas-men": {
+      "school": "university-of-central-arkansas",
+      "title": "An autograph big enough to play on",
+      "deck": "Scottie Pippen came back to Conway to see his signature on the floor.",
+      "body": [
+        "Most basketball autographs fit on a card, a ball or the back of a ticket. Central Arkansas found a much bigger place for Scottie Pippen to leave his name.",
+        "The Farris Center was Pippen’s home floor from 1984 to 1987. When the university named the court for him, it unveiled his signature on the very surface where another generation of Bears would play. The governor of Arkansas joined university leaders for the occasion.",
+        "Try picturing what that would feel like at your own school. You walk into a gym you know well enough to find your way around in the dark, and there, in your own handwriting, is your name."
+      ],
+      "refs": [
+        "courts-36",
+        "courts-36-2"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-central-arkansas-women": {
+      "school": "university-of-central-arkansas",
+      "title": "The Sugar Bears packed well",
+      "deck": "Central Arkansas won 28 games away from Conway in just two seasons.",
+      "body": [
+        "Think of everything a team leaves behind when it takes a road trip. The familiar rim at the practice end. The place where the families sit. The short walk back to a locker that already holds your things.",
+        "Across two championship seasons ending in 2017, the Sugar Bears went 54–9. Central Arkansas counted 28 wins away from Conway in that stretch. In other words, more than half the victories came somewhere other than home.",
+        "If you have a favorite place to practice, try taking the same shot in a different gym. That little moment of getting your bearings is one the Sugar Bears knew well."
+      ],
+      "refs": [
+        "courts-78"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-montana-men": {
+      "school": "university-of-montana",
+      "title": "Back at the hotel",
+      "deck": "Montana’s coach remembered the people waiting at the hotel.",
+      "body": [
+        "Ask a coach about an NCAA tournament upset and you might expect a description of the shot that settled it. When Larry Krystkowiak looked back on Montana’s 2006 win over Nevada, his memory went straight to the hotel.",
+        "He’d just coached his old school to an 86–79 victory, Montana’s first in the tournament since 1975. Back at the hotel he saw people dressed in Montana gear. Some were crying. Seeing them helped him understand how far the result reached beyond the players and coaches.",
+        "There are two places to picture when you tell this story. One is a court with a scoreboard overhead. The other is a hotel full of people who already knew the score."
+      ],
+      "refs": [
+        "courts-37-1"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-montana-women": {
+      "school": "university-of-montana",
+      "title": "The next seat on the bench",
+      "deck": "Shannon Cate finished playing for Montana and joined the coaching staff in the same year.",
+      "body": [
+        "In 1992, Shannon Cate finished four years of basketball at Montana with 14 school records and nine Big Sky Conference records. A player from Billings had given future Lady Griz teams quite a list of things to chase.",
+        "Then she stuck around to help them do it. Montana’s Hall of Fame biography lists 1992 as the year Cate began working as an assistant coach.",
+        "Picture the first practice after that change. A young player with a question about how to do something she’d seen Cate do in a game could look down the bench and ask her."
+      ],
+      "refs": [
+        "courts-79"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "mcneese-state-university-men": {
+      "school": "mcneese-state-university",
+      "title": "Two firsts and a fiftieth",
+      "deck": "One afternoon in Providence gave McNeese three reasons to save the ticket.",
+      "body": [
+        "A McNeese fan making a scrapbook of the 2025 NCAA tournament might have trouble deciding what to write under the picture from the Clemson game. There are at least three good captions.",
+        "Start with the biggest news in Lake Charles. The Cowboys had won a game in the men’s NCAA tournament for the first time. The fifth-seeded Tigers were also the first ranked opponent McNeese had beaten. And for coach Will Wade, the afternoon brought win number 50 at the school.",
+        "The next assignment was Purdue, with a trip to the Sweet 16 at stake. For the first time, McNeese fans could spend the night planning for a second game in the same NCAA men’s tournament."
+      ],
+      "refs": [
+        "courts-82"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "mcneese-state-university-women": {
+      "school": "mcneese-state-university",
+      "title": "Who gets the next shot?",
+      "deck": "Vicky Chapman helped set the pace in the early days of women’s basketball at McNeese.",
+      "body": [
+        "When a team is young enough that there’s hardly a record book yet, the first players get to show everybody else what’s possible. At McNeese, one of those players was Vicky Chapman.",
+        "In both of her seasons, Chapman led the Cowgirls in scoring. She also led them in rebounds. Imagine being the teammate taking a shot with Chapman near the basket. One of your best chances to get the ball back was also one of your best choices to take the next shot.",
+        "McNeese inducted her into its Hall of Fame in 1985. The story the school tells there starts with the very beginnings of the team."
+      ],
+      "refs": [
+        "courts-41-2"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "northwestern-state-university-men": {
+      "school": "northwestern-state-university",
+      "title": "The first opening act in Dayton",
+      "deck": "Northwestern State and Winthrop got to try a brand-new part of the bracket.",
+      "body": [
+        "Somebody had to play the first NCAA men’s tournament Opening Round Game. In 2001, Northwestern State got the invitation. For the Demons it was also the first trip to the tournament in school history.",
+        "The opponent was Winthrop. The setting was Dayton, Ohio. Northwestern State won 71–67, which meant this team of tournament newcomers had also become the first team ever to advance from that particular game.",
+        "The school eventually welcomed the entire 2000–01 team into its N-Club Hall of Fame. It’s a good reminder to look at the little games tucked along the edge of a bracket. Sometimes a whole school’s history is right there."
+      ],
+      "refs": [
+        "courts-43-1"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "northwestern-state-university-women": {
+      "school": "northwestern-state-university",
+      "title": "Thirty-two, twice",
+      "deck": "Tracy Taylor Langston brought a little of Downsville to the Louisiana basketball record book.",
+      "body": [
+        "A fan who remembers seeing Tracy Taylor Langston score 32 points for Northwestern State in 1983–84 might have to answer a follow-up question. Which time?",
+        "Langston did it twice that season. The player from Downsville averaged 19.2 points and 10.6 rebounds, leading the team in both. When the Louisiana Sports Writers Association chose its All-Louisiana team, she became the first woman from Northwestern State to earn a spot.",
+        "There’s a special pleasure in seeing a hometown beside a player’s name on a statewide list. For kids growing up in Downsville, it put a place they knew on a much bigger map."
+      ],
+      "refs": [
+        "courts-44"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "southeastern-louisiana-university-men": {
+      "school": "southeastern-louisiana-university",
+      "title": "The graduate who came back to coach",
+      "deck": "A graduate returned as a coach and came back again with a story to tell.",
+      "body": [
+        "Billy Kennedy left Southeastern with a degree in 1986. In 1999, he came back to coach the men’s basketball team. Six seasons later, he took the Lions somewhere they’d never been.",
+        "The 2004–05 team won the Southland Conference championship and made Southeastern’s first trip to the NCAA Division I men’s tournament. It capped a two-season run in which the Lions won 44 games.",
+        "In 2016 the school invited Kennedy back to speak to a new team. Imagine getting to ask him about the first time he walked into the gym as a student, then as the head coach, then as the person who could tell you what it felt like to see Southeastern’s name on the bracket."
+      ],
+      "refs": [
+        "courts-86"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "southeastern-louisiana-university-women": {
+      "school": "southeastern-louisiana-university",
+      "title": "Thirty-one free throws in one game",
+      "deck": "Renee Daniels had an unusually busy evening at the free-throw stripe.",
+      "body": [
+        "Set a ball on the free-throw line and try taking 31 shots. Take a break every couple of tries to run to the other end of the gym, play defense and find a rebound. That gets a little closer to what Renee Daniels did in a single game for Southeastern.",
+        "Daniels attempted 31 free throws and made 19. Both figures earned a place in the school’s record book. Over her career she scored 1,862 points and collected 1,054 rebounds.",
+        "It’s the pause before each shot that makes the feat fun to imagine. How do you settle into the same routine that many times in the middle of a game?"
+      ],
+      "refs": [
+        "courts-47"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "stephen-f-austin-state-university-men": {
+      "school": "stephen-f-austin-state-university",
+      "title": "Four points in five seconds",
+      "deck": "Desmond Haymon found just enough room in front of his own bench.",
+      "body": [
+        "With 21 seconds left against VCU in the 2014 NCAA tournament, Stephen F. Austin trailed 67–63. Four points is an awkward distance. Even a perfect three leaves you one short.",
+        "Thomas Walkup drove inside, drawing attention away from Desmond Haymon near the Lumberjacks’ bench. The pass went out. Haymon hit the three with five seconds left and drew a foul. Now the same player could get that missing point without the clock moving.",
+        "Haymon tied it at the line. SFA won 77–75 in overtime for its first NCAA men’s tournament victory. On the replay, give the bench a look. The people who knew Haymon’s shot best had front-row seats."
+      ],
+      "refs": [
+        "courts-49-2"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "stephen-f-austin-state-university-women": {
+      "school": "stephen-f-austin-state-university",
+      "title": "Two ways to reach a thousand",
+      "deck": "Taylor Ross and the Ladyjacks crossed different milestones in the very same game.",
+      "body": [
+        "Somebody keeping the books for Stephen F. Austin on February 13, 2016, had two countdowns to watch. One belonged to Taylor Ross. The other went back through generations of Ladyjacks.",
+        "Ross scored 25 against Texas A&M–Corpus Christi, enough to take her past 1,000 career points. When the game ended, the Ladyjacks had won 72–59. That was victory number 1,000 for the program.",
+        "The two totals tell time in different ways. One follows a guard through her college years. The other includes players who finished school long before she arrived. For one afternoon, both stories fit on the same sign."
+      ],
+      "refs": [
+        "courts-83"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-texas-at-arlington-men": {
+      "school": "university-of-texas-at-arlington",
+      "title": "The first name across the bracket",
+      "deck": "UT Arlington’s first NCAA men’s tournament opponent was a No. 1 seed.",
+      "body": [
+        "There’s a moment on selection day when a team sees its own name and then looks across the line to see who’s waiting. For UT Arlington in 2008, the first half of that moment was a school first. The second half delivered Memphis.",
+        "The Mavericks had won the Southland tournament to earn their place. Now they were matched with a top seed in their NCAA tournament debut. Memphis advanced, but Arlington had finally put its name into the field.",
+        "Find an old bracket and cover up the scores. That’s how the players first saw it, with every possibility still open."
+      ],
+      "refs": [
+        "courts-84",
+        "courts-87"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-texas-at-arlington-women": {
+      "school": "university-of-texas-at-arlington",
+      "title": "A title in year two",
+      "deck": "Shereka Wright and the Lady Mavericks made a little conference history in 2022.",
+      "body": [
+        "A coach’s second season is still early enough that people remember the introductions. By the end of Shereka Wright’s second season at UT Arlington, the school had a new way to introduce her team. Sun Belt champions.",
+        "The Lady Mavericks went 20–8 and won the Sun Belt tournament in 2022. It was the program’s first championship in that conference. In April, the school announced a two-year extension for Wright.",
+        "Think about the players who were there for those first practices. In the space of two school years, they had gone from learning how a new coach wanted to play to showing future teams what they could win together."
+      ],
+      "refs": [
+        "courts-88"
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "alabama-a-m-university",
+      "title": "The gym that got an encore",
+      "deck": "Two buildings tell the story of basketball on the Hill.",
+      "body": [
+        "A farewell game usually sounds pretty final. Alabama A&M even invited its former players back for one in 2022, as the Bulldogs prepared to move into a new 6,000-seat building. Then Elmore turned up on the schedule again.",
+        "Look for the words Legacy Game. In 2026 the school chose the old gym for a women’s matchup with Tuskegee. It’s a chance to ask somebody who knows both rooms where they used to sit and what they could hear from there. A seat near the bench in a familiar gym can be a powerful memory."
+      ],
+      "refs": [
+        "courts-0",
+        "courts-0-1",
+        "courts-3-1"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Elmore Gymnasium and AAMU Event Center",
+      "id": "alabama-a-m-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Alabama A&M Athletics before traveling."
+    },
+    {
+      "school": "alabama-state-university",
+      "title": "Two coaches on the same ticket",
+      "deck": "A little hyphen in the name of Alabama State’s arena does a lot of work.",
+      "body": [
+        "Read the name of the Acadome out loud. There’s a natural pause between Dunn and Oliver. Each half of that name belongs to a basketball coach Alabama State chose to remember.",
+        "Here’s a question for the trip to the game. If you could name a gym after a coach you know, what would you want a visitor to know about that person? Maybe it’s who taught you to use your other hand, or who made sure you got a turn. In Montgomery, there’s room for two answers on the building."
+      ],
+      "refs": [
+        "courts-6-2"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Dunn-Oliver Acadome",
+      "id": "alabama-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Alabama State Athletics before traveling."
+    },
+    {
+      "school": "alcorn-state-university",
+      "title": "Look up at the Whitney Complex",
+      "deck": "Start at the purple and gold on the floor and work your way to the rafters.",
+      "body": [
+        "At Alcorn, the school colors travel from the markings on the court into the seats. Let your eyes keep going up and you’ll find the championship banners overhead.",
+        "Pick a year on a banner. If someone in your group remembers that season, ask where they were living then. The building opened in 1975, just a few years before the Braves went two full conference seasons without a loss. For someone who watched those teams, a year hanging over the court might bring back a roommate, a favorite seat or the trip home after a game."
+      ],
+      "refs": [
+        "courts-9-1",
+        "courts-7"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Davey L. Whitney Complex",
+      "id": "alcorn-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Alcorn State Athletics before traveling."
+    },
+    {
+      "school": "grambling-state-university",
+      "title": "Whose court, whose building?",
+      "deck": "Two names will get you to the same game at Grambling.",
+      "body": [
+        "A friend says to meet at the Hobdy Assembly Center. Somebody else says the Tigers play on Willis Reed Court. Both have given you good directions.",
+        "Fredrick C. Hobdy’s name belongs to the building. Willis Reed’s belongs to the playing floor inside it. Both basketball teams share that floor, and the volleyball team plays here, too. Try turning the names into a little scavenger hunt on the way to your seats. Which one did you see first?"
+      ],
+      "refs": [
+        "courts-69"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Fredrick C. Hobdy Assembly Center",
+      "id": "grambling-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Grambling State Athletics before traveling."
+    },
+    {
+      "school": "prairie-view-a-m-university",
+      "title": "Meet me at the Baby Dome",
+      "deck": "Prairie View has a wonderfully short way to say William J. Nicks Building.",
+      "body": [
+        "If you hear somebody at Prairie View give directions to the Baby Dome, you’ve just learned the local name for a building with room for 4,000 people.",
+        "The William J. Nicks Building is home to basketball and volleyball. Try giving directions to someone in your family using only the nickname. Then switch to the name on the campus map. Knowing both is a small pleasure of a first visit. By the time you’re arranging where to meet after the game, you can sound like someone who’s been coming for years."
+      ],
+      "refs": [
+        "courts-15"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "William J. Nicks Building",
+      "id": "prairie-view-a-m-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Prairie View A&M Athletics before traveling."
+    },
+    {
+      "school": "texas-southern-university",
+      "title": "One room, a lot of big days",
+      "deck": "A basketball ticket gets you into a room that Houston families return to for all kinds of reasons.",
+      "body": [
+        "Ask two people at Texas Southern about their biggest day in the H&PE Arena. One might tell you about a game. The other might tell you about walking across a stage.",
+        "Since opening in 1989, the arena has hosted graduations, concerts and battles of the bands as well as basketball and volleyball. Try picturing the changeover from one event to another. Where would you put a band? Which seat would you choose if you were trying to spot one particular graduate in a crowd?"
+      ],
+      "refs": [
+        "courts-18"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "H&PE Arena",
+      "id": "texas-southern-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Texas Southern Athletics before traveling."
+    },
+    {
+      "school": "university-of-arkansas-pine-bluff",
+      "title": "Find the Golden Lion three times",
+      "deck": "A game of I spy starts before tipoff in Pine Bluff.",
+      "body": [
+        "Start with the easiest place to spot the school’s mark at H.O. Clemmons Arena. Look right in the middle of the floor. Now turn toward the baskets. Can you find the logo on the supports? For the third stop, look back toward the black and gold bleachers.",
+        "All three were part of a 2019 renovation to a building that first opened in 1982. Once the seats fill up, that last clue gets a lot harder to find. Give the youngest person in your group a head start."
+      ],
+      "refs": [
+        "courts-21"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "H.O. Clemmons Arena",
+      "id": "university-of-arkansas-pine-bluff-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Arkansas–Pine Bluff Athletics before traveling."
+    },
+    {
+      "school": "morgan-state-university",
+      "title": "A different kind of opening act",
+      "deck": "Earth, Wind & Fire and the Bears have shared a Baltimore address.",
+      "body": [
+        "One way to get ready for a trip to Hill Field House is to put on an Earth, Wind & Fire song. The group is among the acts Morgan State lists in the building’s performance history.",
+        "Once you get inside, try to work out how you’d turn this basketball room into a concert hall. Which end gets the stage? Where do the people who want to dance go? Now look at the seats you chose for the game. Would you want the same ones for a concert?"
+      ],
+      "refs": [
+        "courts-24-1"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Talmadge Hill Field House",
+      "id": "morgan-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Morgan State Athletics before traveling."
+    },
+    {
+      "school": "north-carolina-a-t-state-university",
+      "title": "From Corbett to Club Corbett",
+      "deck": "The Aggies have two ways of telling you where the game is.",
+      "body": [
+        "On a campus map, look for Corbett Sports Center. In the school’s account of a big women’s postseason win, the same room goes by #ClubCorbett. Try saying each name over a public address system and you can hear the difference.",
+        "The building opened in 1978. UNC Asheville was the opponent for A&T’s first victory there. Nearly half a century later, another visiting team from North Carolina, UNC Greensboro, was there for a night that helped explain the nickname."
+      ],
+      "refs": [
+        "courts-76",
+        "courts-75"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Corbett Sports Center",
+      "id": "north-carolina-a-t-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with North Carolina A&T Athletics before traveling."
+    },
+    {
+      "school": "south-carolina-state-university",
+      "title": "Three names to know in Orangeburg",
+      "deck": "The initials S-H-M carry a campus memory into every basketball season.",
+      "body": [
+        "Before a game at South Carolina State, take a moment to learn the full names behind the initials on the schedule. Henry Smith, Samuel Hammond and Delano Middleton were three young people who lost their lives on February 8, 1968, during the civil rights movement in Orangeburg.",
+        "The university remembers them in the name of the building where both basketball teams play. Students also attend classes beneath the upper concourse. On an ordinary day, someone might come here with a backpack in the morning and return in school colors at night. The three names are part of both trips."
+      ],
+      "refs": [
+        "courts-30"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Smith-Hammond-Middleton Memorial Center",
+      "id": "south-carolina-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with South Carolina State Athletics before traveling."
+    },
+    {
+      "school": "tennessee-state-university",
+      "title": "The names under your feet",
+      "deck": "Howard Gentry and John McLendon share a place on Tennessee State’s campus.",
+      "body": [
+        "The name that gets you to the game is Gentry. The name that takes you the last few steps onto the playing floor is McLendon.",
+        "Tennessee State named the building for Howard C. Gentry Sr., whose work on campus included teaching and coaching. The arena opened in 1980. The court honors Hall of Fame basketball coach John McLendon. If you’re going with a young player, ask which honor they’d choose. Would you want people saying your name as they walked in or seeing it as they played?"
+      ],
+      "refs": [
+        "courts-33"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Gentry Center",
+      "id": "tennessee-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Tennessee State Athletics before traveling."
+    },
+    {
+      "school": "university-of-central-arkansas",
+      "title": "A high school player’s turn at Farris",
+      "deck": "In Conway, a high school all-star can get a taste of the college game on familiar hardwood.",
+      "body": [
+        "The Farris Center opened on December 7, 1972. It’s home to both Central Arkansas basketball teams and has also hosted the Arkansas High School Coaches Association’s all-star games.",
+        "That gives a family two ways to get to know the same room. You might come to watch a college team one winter and return to pick out someone from your own high school among the all-stars. Imagine looking down from your usual seat and seeing a kid you know warming up on the Bears’ floor."
+      ],
+      "refs": [
+        "courts-36"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Farris Center",
+      "id": "university-of-central-arkansas-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Central Arkansas Athletics before traveling."
+    },
+    {
+      "school": "university-of-montana",
+      "title": "Look for Robin Selvig’s name",
+      "deck": "Both Montana basketball teams take the floor on a court named for the Lady Griz coach.",
+      "body": [
+        "In February 2023, Montana gave the playing floor inside Dahlberg Arena a name of its own. Robin Selvig Court honors the coach who led the Lady Griz to 865 victories and 21 NCAA tournaments.",
+        "That name is there for a men’s game, too. It gives a visitor a reason to ask about the women’s team even on a night when the Lady Griz are out of town. Ask a longtime fan which of those 21 tournament trips they’d most like to take again."
+      ],
+      "refs": [
+        "courts-39"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Dahlberg Arena",
+      "id": "university-of-montana-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Montana Athletics before traveling."
+    },
+    {
+      "school": "mcneese-state-university",
+      "title": "Two opening nights in Lake Charles",
+      "deck": "A month separated the first men’s and women’s games in the new building.",
+      "body": [
+        "If you were at the first basketball game in the building now called the Legacy Center, which Louisiana team did you see visit McNeese? For the men, the answer is Loyola New Orleans on November 16, 2018. For the women it’s Louisiana College on December 19.",
+        "There’s another room worth asking longtime fans about. Ahead of the Legacy Center’s reopening, the men scheduled a game at the Ralph Ward Recreation Complex. Ask someone who’s been to both how close they felt to the action in each one."
+      ],
+      "refs": [
+        "courts-91",
+        "courts-42"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Legacy Center",
+      "id": "mcneese-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with McNeese Athletics before traveling."
+    },
+    {
+      "school": "northwestern-state-university",
+      "title": "A lake beside the court",
+      "deck": "Take the long way to Prather Coliseum in Natchitoches.",
+      "body": [
+        "Give yourself time to find Chaplain’s Lake on the way to the game. Prather Coliseum sits on its bank, just south of Turpin Stadium. The water is a useful landmark for someone making a first visit to campus.",
+        "The building dates to 1963 and takes its name from basketball coach H. Lee Prather. Both teams play here. Try taking a picture of the lake before tipoff and another when you leave. The changing light can give you a pair of souvenirs from the same spot."
+      ],
+      "refs": [
+        "courts-45"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Prather Coliseum",
+      "id": "northwestern-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Northwestern State Athletics before traveling."
+    },
+    {
+      "school": "southeastern-louisiana-university",
+      "title": "The view from the west",
+      "deck": "Southeastern’s basketball home makes an early impression on the way into Hammond’s campus.",
+      "body": [
+        "Approach Southeastern’s campus from the west and see who spots the University Center first. The school points out just how much of the skyline the building occupies from that direction.",
+        "Built in 1982, the center has room for 7,500 people. It hosts both basketball teams, volleyball, concerts and commencement. A student who spends winters cheering from the stands might finish college looking back up at those same seats, trying to find family on graduation day."
+      ],
+      "refs": [
+        "courts-90",
+        "courts-48-2"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "University Center",
+      "id": "southeastern-louisiana-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Southeastern Louisiana Athletics before traveling."
+    },
+    {
+      "school": "stephen-f-austin-state-university",
+      "title": "A school day at the Sawmill",
+      "deck": "For a class trip in Nacogdoches, the first bell might be a referee’s whistle.",
+      "body": [
+        "Stephen F. Austin has invited school groups to a women’s basketball game at 11 in the morning. Its ISD Day invitation even made room for students to take part in contests during the game.",
+        "If you’ve only seen Johnson Coliseum at night, imagine how the room sounds when whole classrooms arrive together. The building has a nickname that suits a loud morning in Lumberjack country. It’s the Sawmill. Look for a current school-day announcement before organizing a class visit."
+      ],
+      "refs": [
+        "courts-89",
+        "courts-51"
+      ],
+      "sports": [
+        "women"
+      ],
+      "venue": "William R. Johnson Coliseum",
+      "id": "stephen-f-austin-state-university-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with Stephen F. Austin Athletics before traveling."
+    },
+    {
+      "school": "university-of-texas-at-arlington",
+      "title": "Before College Park Center",
+      "deck": "Ask a longtime Arlington fan about a place called Texas Hall.",
+      "body": [
+        "The name to look for on a basketball trip to UT Arlington is College Park Center. The name to remember for a conversation with someone who’s followed the Mavericks for years is Texas Hall.",
+        "Both basketball teams and the volleyball team played at Texas Hall before moving into College Park Center. Fans who made that move had a small decision to make all over again. Where do you sit? Ask someone whether they tried to find the closest match to their old seat or went looking for a whole new view."
+      ],
+      "refs": [
+        "courts-54"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "College Park Center",
+      "id": "university-of-texas-at-arlington-basketball-visit",
+      "visit": "Confirm the venue, ticket information and current schedule with UT Arlington Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "courts-0": [
+      "aamusports.com · Alabama A&M Announces Farewell To Elmore With Doubleheader Against Samford on November 17",
+      "https://aamusports.com/story.aspx?file_date=11%2F1%2F2022&filename=mens-basketball-alabama-am-announces-farewell-to-elmore-with-doubleheader-against-samford-on-november-17"
+    ],
+    "courts-3": [
+      "waff.com · ‘Elmore Magic’ remembered at Alabama A&M",
+      "https://www.waff.com/2025/02/21/elmore-magic-remembered-alabama-am/"
+    ],
+    "courts-2-2": [
+      "aamusports.com · Melody Dawson (2019)",
+      "https://aamusports.com/honors/alabama-am-athletic-hall-of-fame/melody-dawson/236"
+    ],
+    "courts-0-1": [
+      "aamusports.com · Alabama A&M Set to Host Tuskegee for Annual Legacy Game",
+      "https://aamusports.com/news/2026/12/2/womens-basketball-alabama-am-set-to-host-tuskegee-for-annual-legacy-game.aspx"
+    ],
+    "courts-3-1": [
+      "aamusports.com · AAMU Event Center",
+      "https://aamusports.com/facilities/aamu-event-center/287"
+    ],
+    "courts-72-1": [
+      "cbssports.com · Alabama State’s final possession against Saint Francis",
+      "https://www.cbssports.com/college-basketball/news/watch-first-game-of-march-madness-ends-in-mayhem-as-alabama-state-downs-saint-francis-with-last-second-shot/"
+    ],
+    "courts-4": [
+      "bamastatesports.com · Madlock Steps Down As Bama State's Head Men's Basketball Coach",
+      "https://bamastatesports.com/news/2026/3/28/madlock-steps-down-as-bama-state-head-mens-basketball-coach.aspx"
+    ],
+    "courts-5-2": [
+      "swac.org · Shameka Jackson (2017)",
+      "https://swac.org/hof.aspx?hof=9"
+    ],
+    "courts-6-2": [
+      "bamastatesports.com · Dunn-Oliver Acadome",
+      "https://bamastatesports.com/facilities/dunn-oliver-acadome/222"
+    ],
+    "courts-7": [
+      "alcornsports.com · A Look Back at 1978-80 Men’s Basketball",
+      "https://alcornsports.com/news/2020/5/21/a-look-back-at-1978-80-mens-basketball"
+    ],
+    "courts-64": [
+      "alcornsports.com · Hooker to be Inducted into SWAC Hall of Fame",
+      "https://alcornsports.com/news/2019/10/16/womens-basketball-hooker-to-be-inducted-into-swac-hall-of-fame"
+    ],
+    "courts-9-1": [
+      "Alcorn Athletics · Davey L. Whitney Complex, Alcorn game notes",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/alcorn.sidearmsports.com/documents/2025/12/15/WBB_Game_Notes10.pdf#page=6"
+    ],
+    "courts-70": [
+      "gsutigers.com · Grambling’s overtime win over Montana State",
+      "https://gsutigers.com/news/2024/3/20/mens-basketball-cofer-scores-career-high-19-as-gsu-roars-back-for-ot-win-over-montana-state-in-first-four.aspx"
+    ],
+    "courts-11": [
+      "swac.org · Mary Currie (2023)",
+      "https://swac.org/hof.aspx?hof=271"
+    ],
+    "courts-11-1": [
+      "gsutigers.com · Grambling State Athletics to Honor Former Standout Mary Currie on Saturday",
+      "https://gsutigers.com/news/2023/2/7/womens-basketball-grambling-state-athletics-to-honor-former-standout-mary-currie-on-saturday"
+    ],
+    "courts-69": [
+      "gsutigers.com · Willis Reed Court at the Fredrick C. Hobdy Assembly Center",
+      "https://gsutigers.com/facilities/willis-reed-court-at-the-fredrick-c-hobdy-assembly-center/1"
+    ],
+    "courts-63": [
+      "pvpanthers.com · Historic Season Comes to a Close for Panthers in NCAA First Round",
+      "https://pvpanthers.com/news/2026/3/21/mens-basketball-prairie-view-am-falls-114-55-to-florida.aspx?path=simt"
+    ],
+    "courts-13": [
+      "pvpanthers.com · Men's Basketball 2025-26 Season Recap",
+      "https://pvpanthers.com/news/2026/7/2/mens-basketball2025-26-season-recap.aspx"
+    ],
+    "courts-65": [
+      "pvpanthers.com · Jeanette Jackson",
+      "https://pvpanthers.com/sports/womens-basketball/roster/coaches/jeanette-jackson/1139"
+    ],
+    "courts-15": [
+      "pvpanthers.com · William J. Nicks Building",
+      "https://pvpanthers.com/facilities/william-j-nicks-building/88"
+    ],
+    "courts-16-2": [
+      "nbcsports.com · Texas Southern runs past North Carolina Central for first ever NCAA tournament win",
+      "https://www.nbcsports.com/college-basketball/news/texas-southern-north-carolina-central-2018-north-carolina-central"
+    ],
+    "courts-60": [
+      "tsusports.com · Hayes-Perry resigns as head women's basketball coach",
+      "https://tsusports.com/news/2019/4/26/WBB_2019042601.aspx"
+    ],
+    "courts-18": [
+      "tsusports.com · H&PE Arena",
+      "https://tsusports.com/facilities/h-pe-arena/4"
+    ],
+    "courts-19-2": [
+      "uapblionsroar.com · Golden Lions Basketball Makes History Capturing First NCAA Tournament Bid",
+      "https://uapblionsroar.com/news/2010/3/14/MBB_0314104104.aspx"
+    ],
+    "courts-19-3": [
+      "uapblionsroar.com · A Look Back At History: Golden Lions Capture NCAA Opening Round Game 61-44 Over Winthrop",
+      "https://uapblionsroar.com/news/2010/3/16/MBB_0316105743.aspx"
+    ],
+    "courts-67": [
+      "uapblionsroar.com · Pine Bluff ends the drought against Jackson State",
+      "https://uapblionsroar.com/news/2026/2/5/womens-basketball-uapbwomenshoops-lady-lions-end-the-drought-top-jackson-state-74-68-for-first-win-since-2018-two-game-win-streak.aspx"
+    ],
+    "courts-21": [
+      "uapblionsroar.com · H.O. Clemmons Arena",
+      "https://uapblionsroar.com/facilities/h-o-clemmons-arena/16?path=saas"
+    ],
+    "courts-74": [
+      "morganstatebears.com · Marvin Webster (1995)",
+      "https://morganstatebears.com/honors/hall-of-fame/marvin-webster/1"
+    ],
+    "courts-23": [
+      "morganstatebears.com · June Walton (2016)",
+      "https://morganstatebears.com/honors/hall-of-fame/june-walton/258"
+    ],
+    "courts-24-1": [
+      "morganstatebears.com · Talmadge Hill Field House",
+      "https://morganstatebears.com/sports/2003/7/13/HillFieldHouse.aspx"
+    ],
+    "courts-25": [
+      "ncataggies.com · A&T Earns First-Ever NCAA Tourney Win",
+      "https://ncataggies.com/news/2013/3/20/206833360.aspx"
+    ],
+    "courts-75": [
+      "ncataggies.com · Historic Night at #ClubCorbett Results in WNIT Win for A&T",
+      "https://ncataggies.com/news/2024/3/22/womens-basketball-historic-night-at-clubcorbett-results-in-wnit-win-for-a-t.aspx"
+    ],
+    "courts-76": [
+      "static.ncataggies.com · Corbett Sports Center, 2010–11 media guide",
+      "https://static.ncataggies.com/custompages/mens_basketball/2010-11_mbb_mediaguide.pdf#page=27"
+    ],
+    "courts-81": [
+      "scsuathletics.com · MEAC Men's Basketball Champions 1988-1989 (2010)",
+      "https://www.scsuathletics.com/honors/south-carolina-state-athletics-university-hall-of-fame/meac-mens-basketball-champions-1988-1989/159"
+    ],
+    "courts-29-1": [
+      "scsuathletics.com · Lady Bulldog Great Recognized by WBB Hall of Fame",
+      "https://www.scsuathletics.com/news/2018/6/12/scsu-womens-basketball-great-recognized-by-womens-basketball-hall-of-fame.aspx"
+    ],
+    "courts-30": [
+      "scsuathletics.com · Smith-Hammond-Middleton Memorial Center",
+      "https://www.scsuathletics.com/sports/2008/2/22/SHM_Floor.aspx?id=38"
+    ],
+    "courts-31-1": [
+      "tnstatenewsroom.com · Tigers End 32-Year Drought with OVC Championship, Head to March Madness – Tennessee State University Newsroom",
+      "https://tnstatenewsroom.com/mens-basketball-ends-32-year-drought-wins-2026-ovc-title/"
+    ],
+    "courts-32": [
+      "tsutigers.com · Moments in TSU History: Jarrett Creates 1,000 Point Club",
+      "https://tsutigers.com/news/2020/4/3/IMPORTED_STORY_9949.aspx"
+    ],
+    "courts-33": [
+      "tsutigers.com · Gentry Center",
+      "https://tsutigers.com/facilities/gentry-center/1"
+    ],
+    "courts-36": [
+      "ucasports.com · Farris Center (Men's Basketball)",
+      "https://ucasports.com/sports/2010/8/9/MBB_0809101251.aspx"
+    ],
+    "courts-36-2": [
+      "ucasports.com · FARRIS CENTER COURT NAMED FOR SCOTTIE PIPPEN",
+      "https://ucasports.com/news/2021/6/14/mens-basketball-farris-center-court-named-for-scottie-pippen.aspx"
+    ],
+    "courts-78": [
+      "ucasports.com · CHAMPIONSHIP SEASON COMES TO CLOSE FOR SUGAR BEARS IN NCAA TOURNAMENT",
+      "https://ucasports.com/news/2017/3/17/womens-basketball-championship-season-comes-to-close-for-sugar-bears-in-ncaa-tournament.aspx"
+    ],
+    "courts-37-1": [
+      "gogriz.com · Griz have two games selected for Big Sky's 50 Greatest Men's Moments",
+      "https://gogriz.com/news/2013/11/7/Griz_have_two_games_selected_for_Big_Sky_s_50_Greatest_Men_s_Moments"
+    ],
+    "courts-79": [
+      "gogriz.com · Shannon Cate (1998)",
+      "https://gogriz.com/honors/grizzly-sports-hall-of-fame/shannon-cate/58"
+    ],
+    "courts-39": [
+      "gogriz.com · Dahlberg Arena/Robin Selvig Court",
+      "https://gogriz.com/facilities/dahlberg-arenarobin-selvig-court/2"
+    ],
+    "courts-82": [
+      "mcneesesports.com · McNeese squares off against Purdue with Sweet 16 on the line",
+      "https://mcneesesports.com/news/2025/3/21/mens-basketball-mcneese-squares-off-against-purdue-with-sweet-16-on-the-line.aspx"
+    ],
+    "courts-41-2": [
+      "mcneesesports.com · Vicky Chapman (1985)",
+      "https://mcneesesports.com/honors/hall-of-fame/vicky-chapman/20"
+    ],
+    "courts-91": [
+      "mcneesesports.com · Legacy Center",
+      "https://mcneesesports.com/facilities/legacy-center/245"
+    ],
+    "courts-42": [
+      "mcneesesports.com · Cowboys step back in time vs. Arlington Baptist at the Rec",
+      "https://mcneesesports.com/news/2022/1/11/mens-basketball-cowboys-step-back-in-time-vs-arlington-baptist-at-the-rec.aspx"
+    ],
+    "courts-43-1": [
+      "nsudemons.com · NSU Demon Basketball Team 2000-01 (2023)",
+      "https://nsudemons.com/honors/n-club-hall-of-fame/nsu-demon-basketball-team-2000-01/326/kiosk"
+    ],
+    "courts-44": [
+      "nsudemons.com · Tracy Taylor Langston (2004)",
+      "https://nsudemons.com/honors/n-club-hall-of-fame/tracy-taylor-langston/174/kiosk"
+    ],
+    "courts-45": [
+      "nsudemons.com · Prather Coliseum",
+      "https://nsudemons.com/facilities/prather-coliseum/8"
+    ],
+    "courts-86": [
+      "lionsports.net · Former Lion Head Coach Billy Kennedy To Address 2016-17 Squad",
+      "https://lionsports.net/news/2016/10/20/general-former-lion-head-coach-billy-kennedy-to-address-2016-17-squad"
+    ],
+    "courts-47": [
+      "lionsports.net · Renee Daniels (1992)",
+      "https://lionsports.net/hof.aspx?hof=88"
+    ],
+    "courts-90": [
+      "lionsports.net · University Center",
+      "https://lionsports.net/facilities/university-center/2"
+    ],
+    "courts-48-2": [
+      "lionsports.net · Southeastern, Pride Roofing Announce Partnership",
+      "https://lionsports.net/news/2023/5/2/general-southeastern-pride-roofing-announce-partnership"
+    ],
+    "courts-49-2": [
+      "sfajacks.com · Moment #1: SFA Upends VCU For First Tourney Win",
+      "https://sfajacks.com/news/2014/8/19/Moment_1_SFA_Upends_VCU_For_First_Tourney_Win"
+    ],
+    "courts-83": [
+      "sfajacks.com · Ross Eclipses 1,000 Career Points as SFA Picks Up 1,000th Program Win Over AMCC",
+      "https://sfajacks.com/news/2016/2/13/ross_eclipses_1_000_career_points_as_sfa_picks_up_1_000th_program_win_over_amcc"
+    ],
+    "courts-89": [
+      "sfajacks.com · SFA Women's Basketball ISD Day Interest Form",
+      "https://sfajacks.com/form/70"
+    ],
+    "courts-51": [
+      "sfasu.edu · William R. Johnson Coliseum, campus master plan",
+      "https://www.sfasu.edu/docs/masterplan/appendix-c.pdf#page=57"
+    ],
+    "courts-84": [
+      "utamavs.com · UTA Men’s Basketball Game Notes — G8",
+      "https://utamavs.com/documents/download/2025/11/28/112925_G8_Game_Notes_-_vs._SFA.pdf#page=4"
+    ],
+    "courts-87": [
+      "utamavs.com · UT ARLINGTON HANGS TOUGH BEFORE FALLING TO MEMPHIS IN FIRST NCAA TOURNAMENT",
+      "https://utamavs.com/news/2008/3/21/UT_ARLINGTON_HANGS_TOUGH_BEFORE_FALLING_TO_MEMPHIS_IN_FIRST_NCAA_TOURNAMENT.aspx"
+    ],
+    "courts-88": [
+      "utamavs.com · Wright Signs Two-Year Contract Extension with Lady Mavs",
+      "https://utamavs.com/news/2022/4/8/womens-basketball-wright-signs-two-year-contract-extension-with-lady-mavs"
+    ],
+    "courts-54": [
+      "utamavs.com · College Park Center- Basketball.Volleyball",
+      "https://utamavs.com/sports/2018/5/23/facilities-college-park-center-html.aspx"
+    ]
+  }
+}
