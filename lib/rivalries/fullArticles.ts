@@ -1,3 +1,4 @@
+import { winterArticles } from "./winter-basketball";
 import { hawaiiHiloBasketball, hawaiiHiloBasketballArticle, niuUicBasketball, niuUicBasketballArticle, niuWesternIllinoisBasketball, niuWesternIllinoisBasketballArticle } from "./fbs-completion-basketball";
 import { airForceArmyBasketball, airForceArmyBasketballArticle, airForceNavyBasketball, airForceNavyBasketballArticle, wyomingColoradoStateBasketball, wyomingColoradoStateBasketballArticle } from "./fbs-air-force-wyoming-basketball";
 import { samHoustonSfaBasketball, samHoustonSfaBasketballArticle } from "./sam-houston-sfa-basketball";
@@ -28,6 +29,7 @@ import featuresShortOnly12 from "./featuresShortOnly12.json";
 import featuresCurated from "./featuresCurated.json";
 
 export const fullRivalryArticles: Readonly<Record<string, readonly string[]>> = {
+  ...winterArticles,
   ...featuresWaveOne,
   ...featuresWaveTwo,
   ...featuresWaveThree,

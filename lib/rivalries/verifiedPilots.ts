@@ -1,3 +1,4 @@
+import { winterPairs } from "./winter-basketball";
 import { hawaiiHiloBasketball, niuUicBasketball, niuWesternIllinoisBasketball } from "./fbs-completion-basketball";
 import { airForceArmyBasketball, airForceNavyBasketball, wyomingColoradoStateBasketball } from "./fbs-air-force-wyoming-basketball";
 import { samHoustonSfaBasketball } from "./sam-houston-sfa-basketball";
@@ -247,6 +248,7 @@ const profileSlugs: Readonly<Record<string, string>> = {
 };
 
 export const allVerifiedRivalries: readonly RivalryPilot[] = [
+  ...winterPairs.filter(pair => hasBasketballCoverage(pair.schools[0])),
   ...pilotRivalries, ...expandedRivalries, ...waveOneRivalries, ...waveTwoRivalries, ...waveThreeRivalries, ...waveFourRivalries, ...waveFiveRivalries, ...final36RivalriesA, ...final36RivalriesB, ...curatedRivalries, battleOfTheBrothers,
   ...(hasBasketballCoverage("hawaii") ? [hawaiiHiloBasketball] : []),
   ...(hasBasketballCoverage("northern-illinois") ? [niuUicBasketball, niuWesternIllinoisBasketball] : []),
@@ -283,6 +285,7 @@ export const externalRivalrySchools: Readonly<Record<string, {name: string; url:
 const expansionRivalrySchoolNames = new Map(getExpansionSchools().map(({ slug, name }) => [slug, name]));
 
 export function rivalrySchoolName(slug: string) {
+  if (slug === "gonzaga") return "Gonzaga University";
   return pilotSchools[slug] ?? externalRivalrySchools[slug]?.name ?? expansionRivalrySchoolNames.get(slug);
 }
 

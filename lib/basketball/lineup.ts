@@ -258,7 +258,99 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   kansas: [sunflower, borderShowdown],
   "kansas-state": sunflower,
   tennessee: [huskiesLadyVols, vanderbiltTennessee],
-  uconn: huskiesLadyVols,
+  uconn: [huskiesLadyVols, {"id":"notre-dame-uconn-women","name":"Notre Dame–UConn rivalry","teams":["women"],"schools":["notre-dame","uconn"],"standalone":true}],
+  "texas-state": {
+    "id": "i35-rivalry",
+    "name": "I-35 basketball",
+    "teams": [
+      "men",
+      "women"
+    ],
+    "schools": [
+      "texas-state",
+      "utsa"
+    ]
+  },
+  "utsa": {
+    "id": "i35-rivalry",
+    "name": "I-35 basketball",
+    "teams": [
+      "men",
+      "women"
+    ],
+    "schools": [
+      "texas-state",
+      "utsa"
+    ]
+  },
+  "clemson": {
+    "id": "palmetto-bowl",
+    "name": "Clemson–South Carolina basketball",
+    "teams": [
+      "men",
+      "women"
+    ],
+    "schools": [
+      "clemson",
+      "south-carolina"
+    ]
+  },
+  "south-carolina": {
+    "id": "palmetto-bowl",
+    "name": "Clemson–South Carolina basketball",
+    "teams": [
+      "men",
+      "women"
+    ],
+    "schools": [
+      "clemson",
+      "south-carolina"
+    ]
+  },
+  "florida-state": {
+    "id": "fsu-miami",
+    "name": "Florida State–Miami basketball",
+    "teams": [
+      "men",
+      "women"
+    ],
+    "schools": [
+      "florida-state",
+      "miami"
+    ]
+  },
+  "miami": {
+    "id": "fsu-miami",
+    "name": "Florida State–Miami basketball",
+    "teams": [
+      "men",
+      "women"
+    ],
+    "schools": [
+      "florida-state",
+      "miami"
+    ]
+  },
+  "notre-dame": {
+    "id": "notre-dame-uconn-women",
+    "name": "Notre Dame–UConn rivalry",
+    "teams": [
+      "women"
+    ],
+    "schools": [
+      "notre-dame",
+      "uconn"
+    ],
+    "standalone": true
+  },
+  "gonzaga": {
+    "id": "gonzaga-saint-marys-men",
+    "name": "Gonzaga–Saint Mary’s rivalry",
+    "teams": [
+      "men"
+    ],
+    "standalone": true
+  },
 };
 
 export const returningBasketballExperiences: Record<string, { school: string; sports: readonly BasketballTeam[] }> = {
