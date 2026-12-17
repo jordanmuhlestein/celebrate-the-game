@@ -1,0 +1,151 @@
+{
+  "schools": {
+    "grand-canyon": {
+      "label": "Grand Canyon",
+      "name": "Grand Canyon University",
+      "color": "#522398"
+    },
+    "uc-davis": {
+      "label": "UC Davis",
+      "name": "University of California, Davis",
+      "color": "#002855"
+    }
+  },
+  "articles": {
+    "grand-canyon-men": {
+      "school": "grand-canyon",
+      "title": "Four ways to remember Spokane",
+      "deck": "Grand Canyon’s first Division I tournament win looks different depending on which Lope you follow.",
+      "refs": [
+        "mountain-600"
+      ],
+      "body": [
+        "Ask four friends to watch the same game in Spokane, each keeping an eye on a different Grand Canyon player. When you get back together, compare notes.",
+        "The friend who drew Tyon Grant-Foster got to see him score 22. Whoever followed Ray Harrison saw him pour in 15 in the second half alone. Gabe McGlothan put together a double-double. And the friend watching Lök Wur got to see four Saint Mary’s shots turned away.",
+        "On March 22, 2024, all four stories ended in the same place. The Lopes had their first NCAA Division I tournament victory, 75–66."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "grand-canyon-women": {
+      "school": "grand-canyon",
+      "title": "The distance from Riverside to the confetti",
+      "deck": "Seven more wins took the Lopes from a share of a title to their first Division I tournament invitation.",
+      "refs": [
+        "mountain-601",
+        "mountain-606"
+      ],
+      "body": [
+        "On Feb. 22, 2025, Grand Canyon’s women won their 23rd straight game. In Riverside, California, that was enough to secure at least a share of the program’s first WAC regular-season championship. There were still four games left on the conference schedule.",
+        "Three weeks later, the players stood together on a floor covered in confetti in Las Vegas. UT Arlington had taken them right down to the wire, 65–62. The streak had reached 30.",
+        "For the first time, the Lopes could gather around a television on Selection Sunday knowing their name would be in the NCAA Division I bracket."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "uc-davis-men": {
+      "school": "uc-davis",
+      "title": "A second destination on the first trip",
+      "deck": "UC Davis arrived in Dayton with a chance to make one more travel plan.",
+      "refs": [
+        "mountain-603"
+      ],
+      "body": [
+        "For a fan following the UC Davis men to their first Division I NCAA tournament in 2017, the tricky part of packing was knowing how many days of clothes to bring. The first stop was Dayton, Ohio. A win would mean a trip to Tulsa.",
+        "Against North Carolina Central, Chima Moneke scored 18 points and pulled down 12 rebounds. Brynton Lemar added 15 points and Lawrence White had 14. The Aggies won 67–63.",
+        "Imagine the pleasure of opening that suitcase in Dayton and wondering where you could do a load of laundry."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "uc-davis-women": {
+      "school": "uc-davis",
+      "title": "Four minutes and eighteen seconds",
+      "deck": "Sophia Song put UC Davis ahead for good after a 17-point climb in Anaheim.",
+      "refs": [
+        "mountain-604"
+      ],
+      "body": [
+        "Look at the final score from the 2019 Big West women’s championship game and you’d have a hard time guessing which team had been down 17 in the third quarter.",
+        "It was UC Davis. Hawai‘i had built that lead in Anaheim, and the Aggies spent much of the afternoon working their way back. With 4:18 to play, Sophia Song, a junior studying biological sciences, hit the three that put Davis in front for good.",
+        "The Aggies won 58–50. For a classmate who knew Song from a lecture hall, imagine how long those last four minutes and eighteen seconds must have felt."
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "grand-canyon",
+      "title": "Follow a purple flag",
+      "deck": "The Havocs give first-time visitors a way into the rhythm of a Grand Canyon game.",
+      "refs": [
+        "mountain-602"
+      ],
+      "body": [
+        "Pick out one of the big purple flags above the Havocs, Grand Canyon’s student section. See how many rows it reaches across when it sweeps from side to side.",
+        "Now try the same thing with a chant. Where does it start? When do the people around you join in? With a student section that can run 3,000 strong, you can spend a whole timeout watching a cheer make its way across the room."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Global Credit Union Arena",
+      "id": "grand-canyon-basketball-visit",
+      "visit": "Check the venue and current ticket information with Grand Canyon Athletics before traveling."
+    },
+    {
+      "school": "uc-davis",
+      "title": "Three generations, one meeting place",
+      "deck": "Rec Hall, The Pavilion and the University Credit Union Center all lead to the same court.",
+      "refs": [
+        "mountain-605"
+      ],
+      "body": [
+        "Ask an Aggie from the late 1970s where to meet for basketball and you might hear Rec Hall. Another graduate might call it The Pavilion. The University Credit Union Center name arrived in July 2021.",
+        "Both basketball teams got their first turn here in November 1977. The women welcomed Cal State Los Angeles and the men hosted Pacific. Look down at the court and you’ll find another piece of Davis history in its name, a tribute to former coach Bob Hamilton."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "University Credit Union Center",
+      "id": "uc-davis-basketball-visit",
+      "visit": "Check the venue and current ticket information with UC Davis Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "mountain-600": [
+      "Grand Canyon Athletics · The Lopes’ first-round win over Saint Mary’s",
+      "https://gculopes.com/news/2024/3/23/mens-basketball-ncaa-1st-round-recap-saint-marys-grand-canyon"
+    ],
+    "mountain-601": [
+      "Grand Canyon Athletics · A February milestone at California Baptist",
+      "https://gculopes.com/news/2025/2/22/womens-basketball-lopes-clinch-share-of-wac-regular-season-title"
+    ],
+    "mountain-606": [
+      "Grand Canyon Athletics · The 2025 WAC championship game",
+      "https://gculopes.com/news/2025/3/15/womens-basketball-wac-championship-recap-ut-arlington-gcu"
+    ],
+    "mountain-602": [
+      "Grand Canyon Athletics · Grand Canyon’s guide to the Havocs",
+      "https://gculopes.com/documents/download/2026/11/22/2627-GCU-MBB-Notes-05-SLU.pdf#page=18"
+    ],
+    "mountain-603": [
+      "UC Davis Athletics · The Aggies’ First Four win in Dayton",
+      "https://ucdavisaggies.com/news/2017/3/15/UC_Davis_Dances_Its_Way_to_Tulsa_with_67_63_Win.aspx"
+    ],
+    "mountain-604": [
+      "UC Davis Athletics · The 2019 Big West championship comeback",
+      "https://ucdavisaggies.com/news/2019/3/16/womens-basketball-uc-davis-punches-ncaa-tournament-ticket-thanks-to-epic-second-half-comeback.aspx"
+    ],
+    "mountain-605": [
+      "UC Davis Athletics · UC Davis arena history and first games",
+      "https://ucdavisaggies.com/sports/2025/6/17/university-credit-union-center.aspx"
+    ]
+  }
+}
