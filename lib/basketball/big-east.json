@@ -1,0 +1,705 @@
+{
+  "schools": {
+    "butler-university": {
+      "label": "Butler",
+      "name": "Butler University",
+      "color": "#13294B"
+    },
+    "creighton-university": {
+      "label": "Creighton",
+      "name": "Creighton University",
+      "color": "#0054A6"
+    },
+    "depaul-university": {
+      "label": "DePaul",
+      "name": "DePaul University",
+      "color": "#003DA5"
+    },
+    "georgetown-university": {
+      "label": "Georgetown",
+      "name": "Georgetown University",
+      "color": "#041E42"
+    },
+    "marquette-university": {
+      "label": "Marquette",
+      "name": "Marquette University",
+      "color": "#003366"
+    },
+    "providence-college": {
+      "label": "Providence",
+      "name": "Providence College",
+      "color": "#000000"
+    },
+    "seton-hall-university": {
+      "label": "Seton Hall",
+      "name": "Seton Hall University",
+      "color": "#0060A9"
+    },
+    "st-john-s-university-new-york": {
+      "label": "St. John’s",
+      "name": "St. John's University (New York)",
+      "color": "#CF102D"
+    },
+    "villanova-university": {
+      "label": "Villanova",
+      "name": "Villanova University",
+      "color": "#002664"
+    },
+    "xavier-university": {
+      "label": "Xavier",
+      "name": "Xavier University",
+      "color": "#0C2340"
+    }
+  },
+  "articles": {
+    "butler-university-men": {
+      "school": "butler-university",
+      "title": "One more game, again",
+      "deck": "Shelvin Mack and Matt Howard helped Butler earn a second turn on the last Monday of the season.",
+      "refs": [
+        "east-700"
+      ],
+      "body": [
+        "Imagine getting to play on the last night of the college basketball season. Now imagine coming back to practice in the fall with teammates who know exactly how long the road back is.",
+        "In Houston in 2011, Butler had one more team between it and a return to the national championship game. Junior Shelvin Mack scored 24 points against VCU. Senior Matt Howard added 17 and grabbed eight rebounds.",
+        "When the Bulldogs finished off a 70–62 win, Howard had the best gift a senior can get in April. He had another game with his friends."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "butler-university-women": {
+      "school": "butler-university",
+      "title": "Two names for the same Bulldog",
+      "deck": "A little detective work connects a scoring record with a familiar face on the Butler bench.",
+      "refs": [
+        "east-750",
+        "east-730"
+      ],
+      "body": [
+        "Open Butler’s Hall of Fame list and look for Julie VonDielingen Shelton, class of 1993. Now turn to the story of the women who scored a thousand points for the Bulldogs. There she is again, this time under Shelton.",
+        "Between 1989 and 1993 she made it all the way through that first thousand, then through a second with 18 points to spare. She also served as an assistant coach at Butler.",
+        "Imagine asking for a little help with your shot and discovering how often the person beside you had made hers in that very gym."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "creighton-university-men": {
+      "school": "creighton-university",
+      "title": "A score from the family archives",
+      "deck": "Creighton fans had to go back to 1941 to find company for the 2023 Bluejays.",
+      "refs": [
+        "east-703"
+      ],
+      "body": [
+        "Who in your family would have been old enough to follow Creighton basketball in 1941? That was the question Bluejays fans could take home from Louisville on March 24, 2023.",
+        "Ryan Kalkbrenner, Baylor Scheierman and Trey Alexander combined for 62 points against Princeton. The Bluejays won 86–75, sending Creighton to the last eight of the NCAA tournament for the first time in 82 years.",
+        "A grandparent could have spent a lifetime listening to Creighton games and still been hearing that news for the first time."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "creighton-university-women": {
+      "school": "creighton-university",
+      "title": "A familiar basket in Iowa City",
+      "deck": "Lauren Jensen sent Creighton to its first Sweet Sixteen in a gym she knew from the other side.",
+      "refs": [
+        "east-731"
+      ],
+      "body": [
+        "A player coming back to face her former team knows some things the rest of the visitors have to learn. How the rim looks against the seats behind it. Where the sound comes from when the home crowd gets going.",
+        "On March 20, 2022, Creighton sophomore Lauren Jensen came back to Iowa City. With 12.6 seconds left against her former Iowa teammates, she put up a three and made it.",
+        "Creighton won 64–62. In a place Jensen had already called home, she and the Bluejays earned a trip somewhere the program had never been, the Sweet Sixteen."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "depaul-university-men": {
+      "school": "depaul-university",
+      "title": "The freshman and the long wait",
+      "deck": "Mark Aguirre helped take Ray Meyer’s Blue Demons back to a stage they last reached in 1943.",
+      "refs": [
+        "east-754"
+      ],
+      "body": [
+        "For Mark Aguirre, the road to the Final Four took one season of college basketball. For DePaul fans who remembered the last trip, it took 36 years.",
+        "In 1979, coach Ray Meyer and his Blue Demons needed to get past UCLA. With Aguirre still a freshman, DePaul beat the Bruins 95–91 to reach its first Final Four since 1943.",
+        "Think of a family listening together in Chicago. Someone who had been a schoolkid the first time around could finally turn to a child of their own and say they’d seen it happen twice."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "depaul-university-women": {
+      "school": "depaul-university",
+      "title": "Four springs with Allie Quigley",
+      "deck": "For one DePaul graduating class, a trip to the NCAA tournament came around as reliably as final exams.",
+      "refs": [
+        "east-732"
+      ],
+      "body": [
+        "If you arrived at DePaul with Allie Quigley and finished alongside her in 2008, you could mark each of your four years with an NCAA tournament bracket that had the Blue Demons in it.",
+        "One of those brackets lasted deep into March. In 2006, DePaul reached the Sweet Sixteen. By the time Quigley left, she’d scored 2,078 points and the Blue Demons had won 92 games together.",
+        "In 2024 DePaul welcomed her into its Hall of Fame. Imagine how many former classmates could pick out a different game to tell her about."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "georgetown-university-men": {
+      "school": "georgetown-university",
+      "title": "The class of ’85 comes back",
+      "deck": "A Georgetown announcement in 2017 put a familiar graduation year beside a new job title.",
+      "refs": [
+        "east-709"
+      ],
+      "body": [
+        "Beside Patrick Ewing’s name in the announcement that he would coach Georgetown, the university tucked a small reminder of his first reason for coming to the Hilltop. He belonged to the class of 1985.",
+        "As a student, Ewing helped the Hoyas play in three national championship games. In 1984 they won it all. In April 2017, Georgetown handed him the men’s program.",
+        "A lot of graduates come back to show someone around their old school. Ewing came back to help a new group of students find their way through it."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "georgetown-university-women": {
+      "school": "georgetown-university",
+      "title": "Sugar in College Park",
+      "deck": "A short trip to Maryland took Georgetown’s women into the last sixteen.",
+      "refs": [
+        "east-751"
+      ],
+      "body": [
+        "Draw a line from Georgetown to the University of Maryland in College Park. It takes very little of a map to tell the story of how far the Hoyas had to travel for one of the biggest nights of Sugar Rodgers’ college career.",
+        "On March 22, 2011, the fifth-seeded Hoyas took on fourth-seeded Maryland. Rodgers scored 34 points, more than she’d ever scored in a college game to that point. Georgetown won 79–57.",
+        "The ride home was a short one. The Hoyas had earned another weekend in the NCAA tournament."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "marquette-university-men": {
+      "school": "marquette-university",
+      "title": "The car in the team photograph",
+      "deck": "Marquette’s 1977 national champions found an unusual place to gather for a portrait.",
+      "refs": [
+        "east-712"
+      ],
+      "body": [
+        "There’s a wonderful obstacle to getting everybody into the picture on the page Marquette devoted to its 1977 NCAA champions. Someone put a vintage car right in the middle of the proceedings.",
+        "Open the record book and try matching the faces around the car to the caption. Start with Jim Boylan and Bill Neary. Work your way over to Butch Lee and Jerome Whitehead.",
+        "The photograph gives you something even a full replay of a championship game can’t quite manage. You can stop and get acquainted with everybody at once."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "marquette-university-women": {
+      "school": "marquette-university",
+      "title": "Sixteen points to catch a Golden Eagle",
+      "deck": "Allazia Blockton’s Sunday in Evanston brought two generations of Marquette scorers together on the same page.",
+      "refs": [
+        "east-752"
+      ],
+      "body": [
+        "Anyone keeping a scorebook for Allazia Blockton on Dec. 9, 2018, had a second bit of arithmetic to do. Sixteen points at Northwestern would take her past the 1,940 that Krystal Ellis had scored for Marquette.",
+        "Blockton finished with 21 in a 76–57 victory. In her 106th game, she had moved the women’s career scoring mark to 1,946.",
+        "There’s a lovely side effect of chasing a record. For weeks every time someone tells the story of the player closing in, fans get to hear the name of the player who set it."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "providence-college-men": {
+      "school": "providence-college",
+      "title": "Ten days and two very different games",
+      "deck": "The schedule behind Providence’s 1987 Final Four trip rewards a second look at January.",
+      "refs": [
+        "east-715"
+      ],
+      "body": [
+        "Run a finger down the January scores for Rick Pitino’s 1986–87 Friars. On Jan. 14 Providence scored 103 points against Connecticut. Ten days later the teams played again, this time at Connecticut. The Friars scored 61.",
+        "Which game did Providence win? Both. The first ended 103–89, the second 61–53.",
+        "A Final Four team is often remembered for the way it liked to play. Those two lines in the Friars’ ledger show how much it helped to be comfortable playing somebody else’s kind of game, too."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "providence-college-women": {
+      "school": "providence-college",
+      "title": "Before Doris Burke had a microphone",
+      "deck": "Providence teammates knew the broadcaster’s gift for finding the open player firsthand.",
+      "refs": [
+        "east-760",
+        "east-736"
+      ],
+      "body": [
+        "Try turning down the sound on a basketball game and picking out the teammate who’s about to come open. Now imagine having to deliver the ball to that player while someone tries to take it away from you.",
+        "Doris Burke did that work for Providence long before basketball audiences came to know her voice. From 1984 to 1987 she made 87 straight starts. She finished her Friar career with 602 assists.",
+        "Providence retired her jersey. The next time you hear her spot an opening on a broadcast, picture the view she once had from the floor."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "seton-hall-university-men": {
+      "school": "seton-hall-university",
+      "title": "The trophy John Morton carried",
+      "deck": "Twenty years later, Seton Hall saved the captain for last.",
+      "refs": [
+        "east-718"
+      ],
+      "body": [
+        "One point separated Seton Hall from the 1989 national championship. Twenty years later, a sellout crowd got to see what the Pirates had brought home.",
+        "At halftime, Seton Hall introduced players and coaches from that team. The last name called was John Morton’s. The captain walked out carrying the national runner-up trophy.",
+        "Think about what it meant to put that trophy in the captain’s hands again. In the stands were people who remembered every second of the finish and children who were getting their first look at how proudly a team could carry second place."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "seton-hall-university-women": {
+      "school": "seton-hall-university",
+      "title": "Two pages of a February calendar",
+      "deck": "Nine days apart, Lauren Park-Lane gave Seton Hall fans two ways to keep score.",
+      "refs": [
+        "east-753-4"
+      ],
+      "body": [
+        "On Feb. 13, 2022, a young fan tracking Lauren Park-Lane against Villanova could have kept busy putting a mark beside the Seton Hall guard’s name for each of her 33 points.",
+        "On Feb. 22 against Butler, the same fan would have needed the whole roster. Park-Lane handed out 18 assists. To record what happened at the other end of each pass, you’d have to find the name of the teammate who scored.",
+        "Put the two sheets side by side. Which one would you rather have the whole team sign?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "st-john-s-university-new-york-men": {
+      "school": "st-john-s-university-new-york",
+      "title": "Three twenties in Salt Lake City",
+      "deck": "The first stop on St. John’s road to the 1985 Final Four belonged to three scorers.",
+      "refs": [
+        "east-721"
+      ],
+      "body": [
+        "Start with Walter Berry’s 24 points and 13 rebounds against Southern. Leave a little room in your notebook for Bill Wennington, who scored 23. Then leave another line for Chris Mullin, who had 21.",
+        "St. John’s opened its 1985 NCAA tournament in Salt Lake City with three teammates over 20 in an 83–59 win. The next game in town came down to three points, 68–65 over Arkansas.",
+        "By the time St. John’s reached the Final Four, fans had a couple of very different answers to the question of how the trip began."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "st-john-s-university-new-york-women": {
+      "school": "st-john-s-university-new-york",
+      "title": "Ten times the next possession was hers",
+      "deck": "Shenneika Smith gave St. John’s a fresh start again and again at Hartford.",
+      "refs": [
+        "east-739"
+      ],
+      "body": [
+        "There’s a moment after a missed shot when everybody in the gym has to wait to find out which direction the game will go. At Hartford in November 2012, Shenneika Smith settled that question ten times on the defensive glass alone.",
+        "The St. John’s guard had 11 rebounds in all, scored 21 points and blocked a career-best five shots. The Red Storm won 66–54 to end Hartford’s five-game winning streak.",
+        "Next time you watch a guard lead a break, see how often she gets to start it without waiting for a pass."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "villanova-university-men": {
+      "school": "villanova-university",
+      "title": "The first pass belonged to Jenkins",
+      "deck": "To see how Villanova won the 2016 national championship, rewind 4.7 seconds.",
+      "refs": [
+        "east-740",
+        "east-763"
+      ],
+      "body": [
+        "Everyone remembers where Kris Jenkins was when he let the ball go. Where was he the first time he let it go?",
+        "North Carolina’s Marcus Paige had just tied the national championship game at 74. With 4.7 seconds left, Jenkins stood out of bounds and passed to Ryan Arcidiacono. As Arcidiacono dribbled up the left side, Jenkins followed the play.",
+        "Arcidiacono gave him the ball back. Jenkins rose from behind the arc on the right and won it 77–74 at the buzzer. The next time you see the replay, stay with the passer."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "villanova-university-women": {
+      "school": "villanova-university",
+      "title": "How close is an average to an ordinary night?",
+      "deck": "Maddy Siegrist set a remarkable standard for a whole winter at Villanova.",
+      "refs": [
+        "east-725"
+      ],
+      "body": [
+        "Tell a friend you went to a Villanova game and saw a player score 29 points and pull down nine rebounds. You’d have good reason to hang on to the ticket.",
+        "In 2022–23, a night like that would have put Maddy Siegrist just a little below her season averages in both columns. She led the country with 29.2 points a game and gathered 9.2 rebounds a night.",
+        "The Wildcats went 30–7 and reached the Sweet Sixteen. Imagine how many different ticket stubs fans could pull out to make the case that they saw her at her best."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "xavier-university-men": {
+      "school": "xavier-university",
+      "title": "Two routes to the last eight",
+      "deck": "Six opponents trace Xavier’s paths through the 2004 and 2008 brackets.",
+      "refs": [
+        "east-741"
+      ],
+      "body": [
+        "Hand a Xavier fan six slips of paper bearing the names Louisville, Georgia, Texas, Purdue, Mississippi State and West Virginia. Ask them to sort the schools into two groups of three.",
+        "The answer comes from two March journeys four years apart. In 2004 the Musketeers beat Louisville, Mississippi State and Texas on the way to the Elite Eight. In 2008 they got there by way of Georgia, Purdue and West Virginia.",
+        "Now ask which game they remember watching most clearly. That’s where the answer key ends and the good stories begin."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "xavier-university-women": {
+      "school": "xavier-university",
+      "title": "The fourth name called",
+      "deck": "Amber Harris carried two seasons of national recognition from Xavier to draft day.",
+      "refs": [
+        "east-742"
+      ],
+      "body": [
+        "In 2009–10, Amber Harris became Xavier’s first player to earn a spot on the Women’s Basketball Coaches Association’s State Farm All-America team. A year later the coaches picked her again.",
+        "Then came a different kind of list. On the day of the 2011 WNBA draft, Xavier fans had time to hear only three other names before Harris went fourth, the highest pick in program history.",
+        "Imagine following her for two whole seasons and then finding out where she’d play next almost as soon as you settled into your chair."
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "butler-university",
+      "title": "A short walk back to 1928",
+      "deck": "Butler measures the distance to Hinkle Fieldhouse in a way a student can appreciate.",
+      "refs": [
+        "east-702"
+      ],
+      "body": [
+        "Pick a spot on the Butler campus. By the school’s reckoning, you’re less than a mile on foot from Hinkle Fieldhouse. Head toward the northeast side of campus and join a walk students have been making for generations.",
+        "The Fieldhouse dates to 1928. When you get inside, ask someone who came here before the 2014 renovation what they remember about their first walk through those doors."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hinkle Fieldhouse",
+      "id": "butler-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Butler Athletics before traveling."
+    },
+    {
+      "school": "creighton-university",
+      "title": "The tracks beneath a basketball night",
+      "deck": "A few blocks from campus, Omaha traded a railroad yard for a gathering place.",
+      "refs": [
+        "east-705"
+      ],
+      "body": [
+        "Ask three generations of Bluejays fans where they saw a game downtown and you might hear Qwest Center, CenturyLink Center and CHI Health Center Omaha. All three names belong to the same place.",
+        "On the walk over from campus, picture the former Union Pacific railroad yards that once occupied this site. There’s a nice bit of continuity in seeing so many people arrive in Omaha from different directions and meet here."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "CHI Health Center Omaha",
+      "id": "creighton-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Creighton Athletics before traveling."
+    },
+    {
+      "school": "depaul-university",
+      "title": "A South Loop rendezvous",
+      "deck": "DePaul basketball puts a stretch of Chicago between the classroom and the opening tip.",
+      "refs": [
+        "east-708"
+      ],
+      "body": [
+        "If a friend says to meet at the DePaul game, check the address before you head for campus. Wintrust Arena opened for the 2017–18 season near McCormick Place in Chicago’s South Loop.",
+        "The arena has room for 10,387. If you’re going with a group, pick a meeting place outside and compare the routes everyone took to get there. You can learn quite a bit of Chicago geography before anyone takes a shot."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Wintrust Arena",
+      "id": "depaul-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with DePaul Athletics before traveling."
+    },
+    {
+      "school": "georgetown-university",
+      "title": "Two thousand seats on the Hilltop",
+      "deck": "Georgetown’s campus gym puts the work of an entire athletics department under one roof.",
+      "refs": [
+        "east-711"
+      ],
+      "body": [
+        "The brick and concrete building that opened in 1952 has held coaches’ offices, locker rooms and space for sports medicine. Inside it you’ll also find the 2,000 seats of McDonough Arena, home to Georgetown women’s basketball and volleyball.",
+        "At the next timeout, watch the people gathering around the bench. How many different parts of the building do you suppose went to work getting those five players ready for tonight?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "McDonough Arena",
+      "id": "georgetown-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Georgetown Athletics before traveling."
+    },
+    {
+      "school": "marquette-university",
+      "title": "Meet me by Al",
+      "deck": "Marquette built a meeting place around a coach’s memory.",
+      "refs": [
+        "east-735"
+      ],
+      "body": [
+        "Before you head for a seat at a Marquette women’s game, pause in the lobby. The building’s designers put a tribute to Al McGuire right where paths toward the ticket area, coaches’ offices and seating bowl come together.",
+        "It’s a handy landmark if you’re meeting someone. Ask the first person in your party who remembers McGuire to tell a story about him while you wait for the others."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Al McGuire Center",
+      "id": "marquette-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Marquette Athletics before traveling."
+    },
+    {
+      "school": "providence-college",
+      "title": "A December birthday for a gym",
+      "deck": "Two names on the Providence campus lead you to the same basketball floor.",
+      "refs": [
+        "east-737"
+      ],
+      "body": [
+        "Alumni Hall is the building to look for on campus. Mullaney Gymnasium is the name to listen for once you’ve found it. The building opened in December 1955, right in the middle of basketball weather in Providence.",
+        "The gym underwent a renovation in 2012. If you’re coming with someone who knew it before then, let them choose the spot that brings the old room back most clearly."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Alumni Hall and Mullaney Gymnasium",
+      "id": "providence-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Providence Athletics before traveling."
+    },
+    {
+      "school": "seton-hall-university",
+      "title": "A different kind of South Orange concert",
+      "deck": "Walsh Gymnasium has welcomed graduates, basketball players and Bruce Springsteen.",
+      "refs": [
+        "east-720"
+      ],
+      "body": [
+        "Seton Hall opened its first permanent campus basketball facility in 1941. Over the years Walsh Gym has hosted graduations and concerts, including a visit from New Jersey’s own Bruce Springsteen.",
+        "Take a moment before tipoff to picture where you’d put the stage. Then listen for the first time the crowd gets loud enough to drown out the music. That’s a pretty good South Orange show in its own right."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Walsh Gymnasium",
+      "id": "seton-hall-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Seton Hall Athletics before traveling."
+    },
+    {
+      "school": "st-john-s-university-new-york",
+      "title": "Footwork in Queens",
+      "deck": "A basketball player and a fencer could both give you directions to Carnesecca Arena.",
+      "refs": [
+        "east-723"
+      ],
+      "body": [
+        "When it opened in December 1961, the building went by Alumni Hall. Today the campus home of St. John’s basketball also welcomes volleyball players and fencers.",
+        "Watch the feet of a defender trying to stay in front of a quick guard. A short advance, a retreat, a sudden change of distance. Ask a fencer in Queens how much of that work looks familiar."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Carnesecca Arena",
+      "id": "st-john-s-university-new-york-basketball-visit",
+      "visit": "Check the venue and current ticket information with St. John’s Athletics before traveling."
+    },
+    {
+      "school": "villanova-university",
+      "title": "The graduate on the building",
+      "deck": "The name on Villanova’s Pavilion takes you back to an economics classroom in the 1960s.",
+      "refs": [
+        "east-726"
+      ],
+      "body": [
+        "William Finneran graduated from Villanova’s business school in 1963 with a degree in economics. More than half a century later, his lead gift helped transform the Pavilion where the Wildcats play.",
+        "Donors covered the entire renovation. When the doors reopened on Oct. 5, 2018, the name outside offered a nice conversation starter for a campus walk. Which of the students heading to class today might leave a mark here in 55 years?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Finneran Pavilion",
+      "id": "villanova-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Villanova Athletics before traveling."
+    },
+    {
+      "school": "xavier-university",
+      "title": "A building big enough for a neighborhood",
+      "deck": "Xavier’s largest campus building began with gifts to the university’s Century Campaign.",
+      "refs": [
+        "east-764"
+      ],
+      "body": [
+        "Stand outside Cintas Center and try to guess how many people could come through the doors for a basketball game. Xavier’s campus guide puts the arena at 10,250 seats. There’s room for a conference center in the building, too.",
+        "Dedicated in 2000, the center grew out of private gifts to Xavier’s Century Campaign. On a crowded night, compare crowd estimates with the people you came with before anyone announces the attendance."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Cintas Center",
+      "id": "xavier-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Xavier Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "east-700": [
+      "Butler Athletics · Butler’s 2011 semifinal against VCU",
+      "https://butlersports.com/news/2011/4/2/4_2_2011_1756.aspx"
+    ],
+    "east-750": [
+      "Butler Athletics · Butler’s 1,000-point club",
+      "https://butlersports.com/news/2024/10/31/womens-basketball-butler-begins-2024-25-season-with-exhibition-action-vs-taylor.aspx"
+    ],
+    "east-730": [
+      "Butler Athletics · Butler Athletics Hall of Fame",
+      "https://butlersports.com/sports/2016/5/19/information-hall-of-fame-hof-name.aspx"
+    ],
+    "east-702": [
+      "Butler Athletics · Hinkle Fieldhouse history",
+      "https://butlersports.com/sports/2016/5/19/information-facilities-hinkle-fieldhouse.aspx"
+    ],
+    "east-703": [
+      "Creighton Athletics · Creighton’s regional semifinal in Louisville",
+      "https://gocreighton.com/news/2023/3/24/mens-basketball-mbb-vs-princeton"
+    ],
+    "east-731": [
+      "Creighton Athletics · Creighton’s second-round win at Iowa",
+      "https://gocreighton.com/news/2022/3/20/womens-basketball-at-iowa"
+    ],
+    "east-705": [
+      "Creighton Athletics · CHI Health Center Omaha history",
+      "https://gocreighton.com/facilities/chi-health-center-omaha/14"
+    ],
+    "east-754": [
+      "DePaul Athletics · DePaul’s 1979 team in the Hall of Fame",
+      "https://depaulbluedemons.com/honors/hall-of-fame-jersey-retirements/-mens-basketball-team--/201"
+    ],
+    "east-732": [
+      "DePaul Athletics · Allie Quigley in DePaul’s Hall of Fame",
+      "https://depaulbluedemons.com/honors/hall-of-fame-jersey-retirements/allie-quigley/265"
+    ],
+    "east-708": [
+      "DePaul Athletics · Wintrust Arena visitor guide",
+      "https://depaulbluedemons.com/facilities/wintrust-arena/3"
+    ],
+    "east-709": [
+      "Georgetown Athletics · Georgetown announces Patrick Ewing’s return",
+      "https://guhoyas.com/news/2017/4/3/Patrick_Ewing_Named_Head_Men_s_Basketball_Coach_at_Georgetown.aspx"
+    ],
+    "east-751": [
+      "Georgetown Athletics · Georgetown’s 2011 second-round game",
+      "https://guhoyas.com/news/2011/3/22/no_5_seed_hoyas_secure_spot_at_sweet_16.aspx"
+    ],
+    "east-711": [
+      "Georgetown Athletics · McDonough Arena guide",
+      "https://guhoyas.com/sports/2018/6/6/facilities-gu-mcdonough-arena-html.aspx"
+    ],
+    "east-712": [
+      "Marquette Athletics · The 1977 champions in Marquette’s record book",
+      "https://gomarquette.com/documents/download/2024/12/18/2024-25_Marquette_MBB_Record_Book.pdf#page=53"
+    ],
+    "east-752": [
+      "Marquette Athletics · Marquette’s record-setting win at Northwestern",
+      "https://gomarquette.com/news/2018/12/9/womens-basketball-blockton-is-all-time-leading-scorer-as-mu-defeats-northwestern-76-57"
+    ],
+    "east-735": [
+      "Marquette Athletics · Marquette’s guide to the Al McGuire Center",
+      "https://gomarquette.com/api/v2/Documents/download?fileLocation=https%3A%2F%2Fs3.us-east-2.amazonaws.com%2Fsidearm.nextgen.sites%2Fgomarquette.com%2Fdocuments%2F2018%2F5%2F25%2F1.pdf%3Ftimestamp%3D20180525102003#page=8"
+    ],
+    "east-715": [
+      "Providence Athletics · Providence’s 1986–87 season ledger",
+      "https://friars.com/documents/download/2009/11/3/_prov_m_baskbl__09-MBB_thru-years.pdf#page=10"
+    ],
+    "east-760": [
+      "Providence Athletics · Providence honors Doris Burke",
+      "https://friars.com/news/2025/9/25/general-doris-burke-inducted-into-rhode-island-radio-and-television-hall-of-fame"
+    ],
+    "east-736": [
+      "Providence Athletics · Friar legends and retired jerseys",
+      "https://friars.com/documents/download/2024/10/17/2024-25_WBB_Record_Book.pdf#page=29"
+    ],
+    "east-737": [
+      "Providence Athletics · Alumni Hall and Mullaney Gymnasium history",
+      "https://friars.com/documents/download/2025/8/5/2012-13_Swimming_and_Diving_Media_Guide.pdf#page=8"
+    ],
+    "east-718": [
+      "Seton Hall Athletics · Seton Hall’s reunion of the 1989 Final Four team",
+      "https://shupirates.com/news/2009/2/13/men_s_basketball_hosts_1_connecticut_saturday_at_prudential_center"
+    ],
+    "east-753-4": [
+      "Seton Hall Athletics · Lauren Park-Lane’s 2021–22 season highs",
+      "https://shupirates.com/documents/download/2022/11/4/1._SETON_HALL_Game_Notes_-_Saint_Peter_s_-_11.7.22.pdf#page=18"
+    ],
+    "east-720": [
+      "Seton Hall Athletics · Walsh Gymnasium history",
+      "https://shupirates.com/facilities/walsh-gymnasium/1"
+    ],
+    "east-721": [
+      "St. John’s Athletics · St. John’s remembers the 1985 semifinalists",
+      "https://redstormsports.com/documents/download/2018/6/14/7355_redstorm_cstv_com_stjo_m_baskbl__151-188HistoryandHonors.pdf#page=3"
+    ],
+    "east-739": [
+      "St. John’s Athletics · St. John’s visits Hartford in November 2012",
+      "https://redstormsports.com/news/2012/11/25/No_18_16_St_John_s_Snaps_Hartford_s_Five_Game_Win_Streak_66_54"
+    ],
+    "east-723": [
+      "St. John’s Athletics · Carnesecca Arena guide",
+      "https://redstormsports.com/sports/2018/6/12/facilities-carnesecca-arena-html"
+    ],
+    "east-740": [
+      "Villanova Athletics · Villanova’s national championship recap",
+      "https://villanova.com/news/2016/4/4/CHAMPS_Jenkins_buzzer_beater_delivers_championship_for_Nova"
+    ],
+    "east-763": [
+      "Villanova Athletics · The Wildcats retrace the last possession",
+      "https://villanova.com/news/2020/3/22/mens-basketball-cbs-to-rebroadcast-2016-and-1985-ncaa-title-games"
+    ],
+    "east-725": [
+      "Villanova Athletics · Villanova’s tribute to Maddy Siegrist in 2023",
+      "https://villanova.com/news/2023/3/30/womens-basketball-maddy-siegrist-earns-two-all-american-honors.aspx"
+    ],
+    "east-726": [
+      "Villanova Athletics · Finneran Pavilion history",
+      "https://villanova.com/sports/2024/8/5/finneran-pavilion.aspx"
+    ],
+    "east-741": [
+      "Xavier Athletics · Xavier’s Elite Eight runs",
+      "https://goxavier.com/documents/download/2015/7/9/MBB_MG_4_38_recruiting.pdf#page=12"
+    ],
+    "east-742": [
+      "Xavier Athletics · Amber Harris in Xavier’s Hall of Fame",
+      "https://goxavier.com/honors/hall-of-fame/amber-s-harris/130"
+    ],
+    "east-764": [
+      "Xavier University · Xavier University’s campus guide to Cintas Center",
+      "https://www.xavier.edu/mission-identity/xaviers-mission/archived/buildings-statues-and-beauty/cintas-center"
+    ]
+  }
+}
