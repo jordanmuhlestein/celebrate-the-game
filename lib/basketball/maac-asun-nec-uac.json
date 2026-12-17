@@ -1,0 +1,2193 @@
+{
+  "schools": {
+    "abilene-christian-university": {
+      "label": "Abilene Christian",
+      "name": "Abilene Christian University",
+      "color": "#4F2170"
+    },
+    "austin-peay-state-university": {
+      "label": "Austin Peay",
+      "name": "Austin Peay State University",
+      "color": "#C41E3A"
+    },
+    "eastern-kentucky-university": {
+      "label": "Eastern Kentucky",
+      "name": "Eastern Kentucky University",
+      "color": "#861F41"
+    },
+    "tarleton-state-university": {
+      "label": "Tarleton State",
+      "name": "Tarleton State University",
+      "color": "#4F2D7F"
+    },
+    "university-of-arkansas-at-little-rock": {
+      "label": "Little Rock",
+      "name": "University of Arkansas at Little Rock",
+      "color": "#6E2639"
+    },
+    "university-of-north-alabama": {
+      "label": "North Alabama",
+      "name": "University of North Alabama",
+      "color": "#592B8A"
+    },
+    "central-connecticut-state-university": {
+      "label": "Central Connecticut",
+      "name": "Central Connecticut State University",
+      "color": "#205999"
+    },
+    "chicago-state-university": {
+      "label": "Chicago State",
+      "name": "Chicago State University",
+      "color": "#0D5540"
+    },
+    "fairleigh-dickinson-university-metropolitan-campus": {
+      "label": "FDU",
+      "name": "Fairleigh Dickinson University, Metropolitan Campus",
+      "color": "#72293C"
+    },
+    "le-moyne-college": {
+      "label": "Le Moyne",
+      "name": "Le Moyne College",
+      "color": "#006633"
+    },
+    "long-island-university": {
+      "label": "LIU",
+      "name": "Long Island University",
+      "color": "#69B3E7"
+    },
+    "stonehill-college": {
+      "label": "Stonehill",
+      "name": "Stonehill College",
+      "color": "#342A7B"
+    },
+    "wagner-college": {
+      "label": "Wagner",
+      "name": "Wagner College",
+      "color": "#004331"
+    },
+    "canisius-university": {
+      "label": "Canisius",
+      "name": "Canisius University",
+      "color": "#00306B"
+    },
+    "fairfield-university": {
+      "label": "Fairfield",
+      "name": "Fairfield University",
+      "color": "#C8102E"
+    },
+    "iona-university": {
+      "label": "Iona",
+      "name": "Iona University",
+      "color": "#6F2C3E"
+    },
+    "manhattan-university": {
+      "label": "Manhattan",
+      "name": "Manhattan University",
+      "color": "#00703C"
+    },
+    "marist-university": {
+      "label": "Marist",
+      "name": "Marist University",
+      "color": "#E31837"
+    },
+    "merrimack-college": {
+      "label": "Merrimack",
+      "name": "Merrimack College",
+      "color": "#003767"
+    },
+    "mount-st-mary-s-university": {
+      "label": "Mount St. Mary’s",
+      "name": "Mount St. Mary's University",
+      "color": "#002F6C"
+    },
+    "niagara-university": {
+      "label": "Niagara",
+      "name": "Niagara University",
+      "color": "#582C83"
+    },
+    "quinnipiac-university": {
+      "label": "Quinnipiac",
+      "name": "Quinnipiac University",
+      "color": "#0A2240"
+    },
+    "rider-university": {
+      "label": "Rider",
+      "name": "Rider University",
+      "color": "#981E32"
+    },
+    "sacred-heart-university": {
+      "label": "Sacred Heart",
+      "name": "Sacred Heart University",
+      "color": "#CE1141"
+    },
+    "saint-peter-s-university": {
+      "label": "Saint Peter’s",
+      "name": "Saint Peter's University",
+      "color": "#003C71"
+    },
+    "siena-university": {
+      "label": "Siena",
+      "name": "Siena University",
+      "color": "#006B54"
+    },
+    "bellarmine-university": {
+      "label": "Bellarmine",
+      "name": "Bellarmine University",
+      "color": "#752936"
+    },
+    "florida-gulf-coast-university": {
+      "label": "Florida Gulf Coast",
+      "name": "Florida Gulf Coast University",
+      "color": "#009366"
+    },
+    "jacksonville-university": {
+      "label": "Jacksonville",
+      "name": "Jacksonville University",
+      "color": "#084E44"
+    },
+    "lipscomb-university": {
+      "label": "Lipscomb",
+      "name": "Lipscomb University",
+      "color": "#331E54"
+    },
+    "queens-university-of-charlotte": {
+      "label": "Queens",
+      "name": "Queens University of Charlotte",
+      "color": "#00205B"
+    },
+    "stetson-university": {
+      "label": "Stetson",
+      "name": "Stetson University",
+      "color": "#00563F"
+    },
+    "university-of-north-florida": {
+      "label": "North Florida",
+      "name": "University of North Florida",
+      "color": "#0A233F"
+    }
+  },
+  "articles": {
+    "abilene-christian-university-men": {
+      "school": "abilene-christian-university",
+      "title": "Two shots in Indianapolis",
+      "deck": "Joe Pleasant had time to think between the tie and the upset.",
+      "refs": [
+        "courts10-100"
+      ],
+      "body": [
+        "The hardest part of watching a free throw might be knowing exactly what’s at stake. In Indianapolis on March 20, 2021, Texas led Abilene Christian by one when Joe Pleasant went to the line.",
+        "One make and the Wildcats were even. Now Pleasant had to do it all over again. The second shot gave ACU a 53–52 win and gave kids across Abilene a very specific situation to practice in the driveway."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "abilene-christian-university-women": {
+      "school": "abilene-christian-university",
+      "title": "Six years to the bracket",
+      "deck": "Julie Goodenough’s Wildcats found their way onto the NCAA tournament screen.",
+      "refs": [
+        "courts10-101"
+      ],
+      "body": [
+        "Think of the students who arrived when Abilene Christian moved to Division I. A whole four-year class could come and go before the Wildcats got to experience this particular March.",
+        "In year six, Julie Goodenough’s 2018–19 team won ACU’s first Southland tournament title. For the first time, fans settling in to see the women’s NCAA tournament field had a question about their Wildcats. Who would they draw?"
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "austin-peay-state-university-men": {
+      "school": "austin-peay-state-university",
+      "title": "The point Illinois needed",
+      "deck": "A team remembered for its defense gave Austin Peay a March upset in 1987.",
+      "refs": [
+        "courts10-103"
+      ],
+      "body": [
+        "Thirty years later, the people who knew Lake Kelly’s Governors were still telling stories about how tough it was to score against them. There’s a lovely way to introduce a new fan to that team.",
+        "Give them Illinois’ total first. The No. 3 seed scored 67 points. How many did Austin Peay need to pull off one of the great surprises of the 1987 tournament? The Governors got exactly 68."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "austin-peay-state-university-women": {
+      "school": "austin-peay-state-university",
+      "title": "Twenty-two in a row",
+      "deck": "Brooke Armistead’s scoring record came with a long stretch of shared success.",
+      "refs": [
+        "courts10-403"
+      ],
+      "body": [
+        "Brooke Armistead finished her Austin Peay career atop the school scoring list. Try keeping track of another number from her time in Clarksville. The Lady Govs won 22 games in a row on the way to a 27–4 season.",
+        "Armistead earned Ohio Valley Conference player of the year and tournament MVP honors. Imagine how many different teammates had to come through on a tough night to keep that streak going."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "eastern-kentucky-university-men": {
+      "school": "eastern-kentucky-university",
+      "title": "Four trips to the first team",
+      "deck": "Nick Mayo gave the Ohio Valley a familiar name to write down every spring.",
+      "refs": [
+        "courts10-106"
+      ],
+      "body": [
+        "Start with a blank sheet for each of Nick Mayo’s four seasons at Eastern Kentucky. Under first-team All-Ohio Valley Conference, you can put his name on every one.",
+        "The 2019 graduate scored 2,316 points for the Colonels. When EKU honored Mayo with its Hall of Fame class of 2024, even fans who caught only his freshman season could say they saw an all-conference player."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "eastern-kentucky-university-women": {
+      "school": "eastern-kentucky-university",
+      "title": "The senior at the top of the sheet",
+      "deck": "Lisa Goodin led the Colonels in scoring in 1984.",
+      "refs": [
+        "courts10-7"
+      ],
+      "body": [
+        "Look down the scoring averages for Lisa Goodin’s senior year and you’ll find her out front at 15.5 points a game. Come tournament time, she earned a place on the all-tournament team, too.",
+        "Now pull back to take in her whole career. Goodin scored 1,920 points for Eastern Kentucky. Ask someone who followed those Colonels which basket they can still see."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "tarleton-state-university-men": {
+      "school": "tarleton-state-university",
+      "title": "The green light for Gabe",
+      "deck": "Gabe Johnson took twenty shots from deep in a single game.",
+      "refs": [
+        "courts10-9"
+      ],
+      "body": [
+        "How many times would you have to make a three before you felt comfortable trying twenty in a game? Gabe Johnson gave Lonn Reisman’s Texans a pretty good reason to keep finding him outside.",
+        "Johnson made ten of those attempts, good for 30 points from beyond the arc alone. That one night accounts for a memorable little slice of his 1,123 points at Tarleton."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "tarleton-state-university-women": {
+      "school": "tarleton-state-university",
+      "title": "A first win in the Lone Star bracket",
+      "deck": "JoAnne Jones helped Tarleton extend its season in 2010.",
+      "refs": [
+        "courts10-10"
+      ],
+      "body": [
+        "For years, getting to the Lone Star Conference tournament meant Tarleton had one more game to play. In 2010 the Texans finally earned another one there.",
+        "JoAnne Jones was part of that first tournament victory and a 23–7 season that reached the Division II national tournament. Her career numbers give a hint of what it took at both ends of the floor. Jones collected 636 rebounds to go with 1,148 points."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-arkansas-at-little-rock-men": {
+      "school": "university-of-arkansas-at-little-rock",
+      "title": "Still playing after forty",
+      "deck": "Little Rock took a fifth seed into extra time in 2016.",
+      "refs": [
+        "courts10-112"
+      ],
+      "body": [
+        "Put yourself in the shoes of someone who tuned in for the next game on the schedule. Forty minutes had come and gone and Little Rock was still out there with Purdue.",
+        "The fifth-seeded Boilermakers and the Trojans eventually put up 168 points between them. Just two separated the teams. Little Rock took an 85–83 win and another turn in the NCAA tournament."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-arkansas-at-little-rock-women": {
+      "school": "university-of-arkansas-at-little-rock",
+      "title": "The last two storytellers",
+      "deck": "Keanna Keys and Monique Townson carried a piece of March 2015 forward.",
+      "refs": [
+        "courts10-113"
+      ],
+      "body": [
+        "As teammates graduate, a story changes hands. Eventually Keanna Keys and Monique Townson were the last players left on the Little Rock roster who could tell a new teammate firsthand about beating Texas A&M in the NCAA tournament.",
+        "The Trojans had beaten the sixth seed 69–60 in the opening round. Imagine being a freshman and getting to ask one of those two what the moment felt like."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-north-alabama-men": {
+      "school": "university-of-north-alabama",
+      "title": "The first trophy came home from Missouri",
+      "deck": "Bill Jones and the Lions brought North Alabama its first national title.",
+      "refs": [
+        "courts10-15"
+      ],
+      "body": [
+        "For a Florence fan tracing the trip to North Alabama’s first national championship, the last stop is Springfield, Missouri. That’s where Bill Jones’ Lions met Wisconsin–Green Bay in 1979.",
+        "North Alabama won 64–50 to finish 22–9. There’s encouragement in that second number for a young player heading home after a tough game. Nine times that season, the eventual national champions had to figure out how to start again."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-north-alabama-women": {
+      "school": "university-of-north-alabama",
+      "title": "Thirty-nine games without a single digit",
+      "deck": "Tracy McCall gave Florence fans a remarkable run of scoring nights.",
+      "refs": [
+        "courts10-16"
+      ],
+      "body": [
+        "Draw a row of 39 boxes and put ten points in every one. That’s just the starting point for Tracy McCall’s longest stretch of double-figure scoring at North Alabama.",
+        "McCall reached double figures 75 times in 101 games for the Lions. By the time she finished, she had put up a school record of 1,420 points."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "central-connecticut-state-university-men": {
+      "school": "central-connecticut-state-university",
+      "title": "Two seniors under their own roof",
+      "deck": "Javier Mojica and Obie Nwadike finished an NEC title game at home.",
+      "refs": [
+        "courts10-304"
+      ],
+      "body": [
+        "Central opened its 2007 championship season with some rough going. By the end of the conference schedule the Blue Devils had won 16 of 18 league games.",
+        "That put two four-year seniors in an enviable spot. When Javier Mojica and Obie Nwadike got to lift the Northeast Conference trophy, they could look up into the familiar seats of Detrick Gym."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "central-connecticut-state-university-women": {
+      "school": "central-connecticut-state-university",
+      "title": "Four rebounds short of ten a night",
+      "deck": "Gabriella Guegbelet made a starting job her own as a freshman.",
+      "refs": [
+        "courts10-402"
+      ],
+      "body": [
+        "Gabriella Guegbelet started 27 games for Central in 2003–04. She scored 282 points and came down with 266 rebounds. Four more boards would have given her an even ten a game.",
+        "When the Northeast Conference looked ahead to the following season, its top returning rebounder still had three years of college basketball ahead of her."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "chicago-state-university-men": {
+      "school": "chicago-state-university",
+      "title": "Five points after a timeout",
+      "deck": "Wesley Cardet gave Chicago State two very different baskets at Northwestern.",
+      "refs": [
+        "courts10-121"
+      ],
+      "body": [
+        "Northwestern had scored six straight. When play resumed after a timeout, Wesley Cardet went to work on the gap. First came a dunk. Then he stepped outside and hit a three.",
+        "Those two trips are worth finding if you watch the replay from Dec. 13, 2023. In a game Chicago State won 75–73, Cardet had undone nearly an entire Northwestern run himself."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "chicago-state-university-women": {
+      "school": "chicago-state-university",
+      "title": "Five columns for Jasmin Dixon",
+      "deck": "The Cougars’ record book rewards anyone who reads across the page.",
+      "refs": [
+        "courts10-122"
+      ],
+      "body": [
+        "Start with the 1,000-point scorers. Keep only the players who made 500 baskets and handed out 300 assists. Now move over to defense and look for 200 steals and 50 blocked shots.",
+        "Chicago State found one player who checked every box. Jasmin Dixon spent four seasons with the Cougars from 2005 to 2009, giving fans a reason to watch her whichever team had the ball."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "fairleigh-dickinson-university-metropolitan-campus-men": {
+      "school": "fairleigh-dickinson-university-metropolitan-campus",
+      "title": "The second sixteen",
+      "deck": "FDU made room for another name in a very short chapter of tournament history.",
+      "refs": [
+        "courts10-124"
+      ],
+      "body": [
+        "For years a fan could answer a particular men’s tournament trivia question with one school. Who had ever won a game as a No. 16 seed against a No. 1?",
+        "On March 17, 2023, in Columbus, the Knights beat Purdue 63–58. Now the fun part of asking the question is waiting to see which of the two answers a youngster gives first."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "fairleigh-dickinson-university-metropolitan-campus-women": {
+      "school": "fairleigh-dickinson-university-metropolitan-campus",
+      "title": "A title in the senior day pictures",
+      "deck": "FDU wrapped up a regular-season championship in February 2025.",
+      "refs": [
+        "courts10-25"
+      ],
+      "body": [
+        "Senior day usually gives families a chance to look back over several seasons together. On Feb. 22, the Knights gave them quite a bit to look forward to as well.",
+        "FDU jumped out to a 16–2 lead against Saint Francis and won 60–33. By the time families gathered after the game, they could celebrate a Northeast Conference regular-season title together."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "le-moyne-college-men": {
+      "school": "le-moyne-college",
+      "title": "Two records change hands",
+      "deck": "Laurence Ekperigin followed Len Rauch up two Le Moyne lists.",
+      "refs": [
+        "courts10-27"
+      ],
+      "body": [
+        "A young Dolphin looking up the career marks for scoring and rebounding used to find the same name twice. Len Rauch, class of 1991, held both records.",
+        "It took another remarkably versatile player to move both lines. Over 117 games Laurence Ekperigin of the class of 2010 scored 1,966 points and hauled in 1,171 rebounds. Once again, one name would do for both answers."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "le-moyne-college-women": {
+      "school": "le-moyne-college",
+      "title": "The minutes Jennifer Feher filled",
+      "deck": "Le Moyne’s tenth women’s basketball Hall of Fame selection stayed busy.",
+      "refs": [
+        "courts10-28"
+      ],
+      "body": [
+        "A fan arriving a few minutes late had a good chance of seeing Jennifer Feher on the floor. She averaged 34 minutes a game over a career that included 78 starts in 106 appearances.",
+        "The Dolphins got 1,583 points and 691 rebounds in those minutes. Feher became the tenth player from the women’s program chosen for Le Moyne’s Hall of Fame."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "long-island-university-men": {
+      "school": "long-island-university",
+      "title": "Four winters in Brooklyn",
+      "deck": "Joe Griffin gave LIU a scoring standard in the early 1990s.",
+      "refs": [
+        "courts10-130"
+      ],
+      "body": [
+        "If you’re comparing generations of LIU scorers, make a stop in the years between 1991 and 1995. That’s when Joe Griffin put together the 1,830 points listed beside his name in the Brooklyn record book.",
+        "Ask an older fan to pick a season to revisit. Someone who followed Griffin from his first winter through his fourth might have trouble settling on just one."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "long-island-university-women": {
+      "school": "long-island-university",
+      "title": "Who hands you the ball",
+      "deck": "Ashley Austin’s milestone brought another LIU scorer into the picture.",
+      "refs": [
+        "courts10-131"
+      ],
+      "body": [
+        "One of the best parts of a thousand-point celebration is finding out who gets to present the basketball. For Ashley Austin, that person was Brandy Thomas.",
+        "Thomas was the twentieth LIU player to score a thousand points. After the senior night presentation, Austin went out against Central Connecticut and led the Sharks with 19 points, eight rebounds and four assists."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "stonehill-college-men": {
+      "school": "stonehill-college",
+      "title": "The number Stonehill put away",
+      "deck": "Bob Reitz gave No. 25 a permanent place at Stonehill.",
+      "refs": [
+        "courts10-33"
+      ],
+      "body": [
+        "There’s a little shooting challenge hidden in Bob Reitz’s career numbers. Take a hundred shots and see if you can make 52. Now imagine keeping that pace with defenders coming at you through a college career.",
+        "Reitz shot 52 percent and scored 2,218 points for Stonehill. The school retired his number, 25."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "stonehill-college-women": {
+      "school": "stonehill-college",
+      "title": "The winter Mary Naughton led the country",
+      "deck": "Stonehill had Division II’s top scorer in 1987–88.",
+      "refs": [
+        "courts10-134"
+      ],
+      "body": [
+        "The class of 1989 had a chance to watch a classmate lead the country a year before graduation. Mary Naughton averaged 25.8 points a game in 1987–88, the best scoring average in Division II.",
+        "Dig a little further into her career and you’ll find 682 rebounds and 144 assists. Plenty of Stonehill baskets began with Naughton getting the ball to somebody else."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "wagner-college-men": {
+      "school": "wagner-college",
+      "title": "Forty minutes for Melvin Council Jr.",
+      "deck": "Wagner’s first NCAA tournament victory came down to three points in Dayton.",
+      "refs": [
+        "courts10-36"
+      ],
+      "body": [
+        "Melvin Council Jr. played every minute of Wagner’s 2024 First Four game against Howard. He scored 21 points, and Julian Brown made three of his four attempts from deep on the way to 15.",
+        "The Seahawks had led by eleven at halftime. By the end, the margin was down to three. Wagner left Dayton with a 71–68 victory, the first NCAA tournament win in school history."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "wagner-college-women": {
+      "school": "wagner-college",
+      "title": "The scorer with a throwing arm",
+      "deck": "Alma Quigley found a second use for her arm away from the basket.",
+      "refs": [
+        "courts10-37"
+      ],
+      "body": [
+        "Ask what Alma Quigley did for coach Helen Toebke’s basketball teams and the answer comes quickly. She led the way in scoring. Ask about a record she set and you might need to head outdoors.",
+        "Quigley, class of 1957, set a meet record in the softball throw. It’s worth imagining the distance she could cover with an outlet pass."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "canisius-university-men": {
+      "school": "canisius-university",
+      "title": "The baskets Kevin Downey gave away",
+      "deck": "A scorer’s place on the Canisius assist list tells a second story.",
+      "refs": [
+        "courts10-39"
+      ],
+      "body": [
+        "When Kevin Downey graduated in 2005, his 1,583 points put him seventh on the Canisius scoring list. He ranked even higher for the baskets he helped someone else make.",
+        "Downey handed out 404 assists, good for fifth at the time. Try following the passer after a basket on your next trip to Buffalo. Sometimes the first thank-you is a finger pointed back upcourt."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "canisius-university-women": {
+      "school": "canisius-university",
+      "title": "Back to Buffalo with a clipboard",
+      "deck": "Kara Haun-Rehbaum came home to coach the Golden Griffins.",
+      "refs": [
+        "courts10-40"
+      ],
+      "body": [
+        "When Canisius inducted Kara Haun-Rehbaum in 1995, she led the program in both points and rebounds. By then the Griffs had a new way of addressing the player who had scored 1,661 points and pulled down 1,075 boards.",
+        "They called her Coach. She had guided Canisius to a 19–8 record in 1994 and earned MAAC coach of the year honors."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "fairfield-university-men": {
+      "school": "fairfield-university",
+      "title": "Eight times from outside",
+      "deck": "Greg Francis kept a No. 1 seed busy in the NCAA tournament.",
+      "refs": [
+        "courts10-42"
+      ],
+      "body": [
+        "Of the 26 points Greg Francis scored when sixteenth-seeded Fairfield took on North Carolina, twenty-four came from beyond the arc.",
+        "Francis hit eight threes, a Fairfield record at the time, as the Stags came close to toppling Dean Smith’s Tar Heels. He finished his Fairfield career with 1,570 points and a place in a lot of fans’ March memories."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "fairfield-university-women": {
+      "school": "fairfield-university",
+      "title": "Five more minutes with Niagara",
+      "deck": "Fairfield had to play an extra period for the 2024 MAAC crown.",
+      "refs": [
+        "courts10-43"
+      ],
+      "body": [
+        "For a few minutes on March 16, the two groups of fans watching Fairfield and Niagara could share the same thought. Their team was five minutes away from a trip to the NCAA tournament.",
+        "After a full game had left the teams even, the Stags found eight points of separation in overtime. Fairfield took the title 70–62."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "iona-university-men": {
+      "school": "iona-university",
+      "title": "Close enough to Harlem",
+      "deck": "Steve Burtt kept his college basketball within easy reach of home.",
+      "refs": [
+        "courts10-45"
+      ],
+      "body": [
+        "Steve Burtt learned the game in New York City, playing in Police Athletic League tournaments. When he picked Iona early in his senior year of high school, one thing New Rochelle had going for it was the short trip from home.",
+        "Burtt gave his hometown plenty of reasons to make that trip. The future New York City Basketball Hall of Famer scored 2,534 points for the Gaels."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "iona-university-women": {
+      "school": "iona-university",
+      "title": "The Gael at the center of the celebration",
+      "deck": "Marina Lizarazu earned the top individual honor of the 2016 MAAC tournament.",
+      "refs": [
+        "courts10-46"
+      ],
+      "body": [
+        "Start at the end of the tournament, with the announcement of the most outstanding player. Iona junior Marina Lizarazu heard her name after the Gaels beat Quinnipiac for the championship.",
+        "For a sense of what her teammates accomplished together that night, take a look at the other half of the scoreboard. Iona held the Bobcats to 41 points in a 57–41 victory."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "manhattan-university-men": {
+      "school": "manhattan-university",
+      "title": "The Jaspers stay in Raleigh",
+      "deck": "Luis Flores helped Manhattan earn another game in the 2004 NCAA tournament.",
+      "refs": [
+        "courts10-48"
+      ],
+      "body": [
+        "On March 18, fifth-seeded Florida and Manhattan arrived in Raleigh with the same chance to earn a second game. The Jaspers had the afternoon’s leading scorer in Luis Flores.",
+        "Flores poured in 26 points and Manhattan beat the Gators 75–60. For the fans who’d traveled down from Riverdale, the next order of business was learning a little more about Wake Forest."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "manhattan-university-women": {
+      "school": "manhattan-university",
+      "title": "Forty-five in a single game",
+      "deck": "Sheila Tighe set eight records for the Jaspers.",
+      "refs": [
+        "courts10-49"
+      ],
+      "body": [
+        "If you tried to pick out Sheila Tighe’s biggest scoring game from a stack of Manhattan box scores, you’d be looking for 45 beside her name.",
+        "Pull out that sheet and the rest of the stack still holds 2,367 points. Tighe finished with 2,412, setting a scoring standard that spanned both basketball programs at Manhattan."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "marist-university-men": {
+      "school": "marist-university",
+      "title": "The box score matched the jersey",
+      "deck": "Rik Smits gave Marist an easy way to remember his last college game.",
+      "refs": [
+        "courts10-51"
+      ],
+      "body": [
+        "Give a young fan a photo of Rik Smits playing for Marist and ask how many points he scored in his final college game. The answer is right on his shirt.",
+        "Against Saint Francis, No. 45 scored 45, a school record at the time. Marist later retired the number, preserving both halves of a delightful coincidence."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "marist-university-women": {
+      "school": "marist-university",
+      "title": "A new line on the conference bracket",
+      "deck": "Marist took the MAAC to the Sweet Sixteen in 2007.",
+      "refs": [
+        "courts10-152"
+      ],
+      "body": [
+        "On March 19, the Red Foxes beat fifth-seeded Middle Tennessee 73–59. Back in Poughkeepsie, fans could follow the Marist name into a part of the NCAA bracket no team from their league had reached before.",
+        "Check the men’s tournament history, too. The first MAAC team to make the Sweet Sixteen came from the women’s locker room at Marist."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "merrimack-college-men": {
+      "school": "merrimack-college",
+      "title": "Fifteen in groups of three",
+      "deck": "Devon Savage found his range on a championship night in North Andover.",
+      "refs": [
+        "courts10-54"
+      ],
+      "body": [
+        "Every one of Devon Savage’s 15 points against Central Connecticut came from beyond the arc. Five times the Warriors could count by threes on a night when the final margin came to 16.",
+        "The 70–54 win in February 2023 gave Merrimack a Northeast Conference regular-season championship. Fans who had followed the team for four years had already seen it happen twice."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "merrimack-college-women": {
+      "school": "merrimack-college",
+      "title": "Keep an eye on the fifth rebound",
+      "deck": "Denia Davis-Stewart joined a club of two in February 2020.",
+      "refs": [
+        "courts10-155"
+      ],
+      "body": [
+        "A rebound can disappear into the next play almost as soon as it happens. For anyone keeping track of Denia Davis-Stewart’s career, the fifth one she grabbed that night deserved a pause.",
+        "The senior forward had already scored a thousand points. Now she had a thousand rebounds to go with them, a combination only one other woman had put together at Merrimack."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "mount-st-mary-s-university-men": {
+      "school": "mount-st-mary-s-university",
+      "title": "A Wednesday worth circling",
+      "deck": "The Mount played its way forward in Dayton in 2025.",
+      "refs": [
+        "courts10-157"
+      ],
+      "body": [
+        "A fan waiting until Thursday to start watching the NCAA tournament would have missed a whole chapter of the Mount’s trip. On Wednesday, March 19, Mount St. Mary’s took the floor in Dayton against American.",
+        "The Mountaineers put up 83 points to American’s 72. By the time much of the field was ready to tip off, the Mount already had a win to celebrate."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "mount-st-mary-s-university-women": {
+      "school": "mount-st-mary-s-university",
+      "title": "Seven sets of fingerprints",
+      "deck": "Every available Mountaineer scored, rebounded and stole the ball in the 2022 NEC final.",
+      "refs": [
+        "courts10-58"
+      ],
+      "body": [
+        "Injuries left Mount St. Mary’s with seven players for the title game against Bryant. Start anywhere in the Mountaineers’ box score and move your finger across a row.",
+        "Every player had at least three points, a rebound and a steal. With all seven helping at both ends, the Mount won 60–42 and carried home a second straight conference tournament trophy."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "niagara-university-men": {
+      "school": "niagara-university",
+      "title": "Two homes for No. 23",
+      "deck": "Calvin Murphy took a Niagara number into the pros.",
+      "refs": [
+        "courts10-60"
+      ],
+      "body": [
+        "Calvin Murphy averaged 33.1 points a game in college and helped Niagara get past Penn in the NCAA tournament. The Rockets picked him in 1970 and kept him for all 13 of his NBA seasons.",
+        "Ask where a fan could find Murphy’s number retired and there are two right answers. Niagara and the Rockets both set aside No. 23."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "niagara-university-women": {
+      "school": "niagara-university",
+      "title": "Ten threes against Holy Cross",
+      "deck": "Kim Exler drew even with Pamela Lee in the Niagara record book.",
+      "refs": [
+        "courts10-61"
+      ],
+      "body": [
+        "On Feb. 24, 1990, Kim Exler tried 17 three-pointers against Holy Cross. Ten went in, enough to set a Niagara record with just the shots she made from deep.",
+        "She found another 13 points along the way. The total of 43 put Exler alongside fellow Niagara Hall of Honor member Pamela Lee for the single-game scoring mark."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "quinnipiac-university-men": {
+      "school": "quinnipiac-university",
+      "title": "A batting average beside a scoring record",
+      "deck": "Frank Vieira left Quinnipiac with two very different claims to fame.",
+      "refs": [
+        "courts10-63"
+      ],
+      "body": [
+        "Frank Vieira’s 2,649 points gave Quinnipiac basketball fans a career record to chase. To see his other one, move the decimal point into the conversation and head for the baseball diamond.",
+        "Vieira hit .424 over his college career. When the school welcomed the 1957 graduate into its Hall of Fame in 1976, two sets of teammates could count him as one of their own."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "quinnipiac-university-women": {
+      "school": "quinnipiac-university",
+      "title": "An extra stay in Miami",
+      "deck": "Tricia Fabbri’s Bobcats won twice in Miami on the way to the Sweet Sixteen.",
+      "refs": [
+        "courts10-64"
+      ],
+      "body": [
+        "The first win in Miami was close enough to make a Quinnipiac fan grateful for every free throw. The Bobcats edged Marquette 68–65 to earn another game, this time against Miami itself.",
+        "Tricia Fabbri’s team put up 85 points against the Hurricanes and won by seven. The next stop for Quinnipiac was the Sweet Sixteen."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "rider-university-men": {
+      "school": "rider-university",
+      "title": "A steady eighteen",
+      "deck": "Jack Cryan helped Rider put together 44 victories.",
+      "refs": [
+        "courts10-66"
+      ],
+      "body": [
+        "A youngster keeping a running total for Jack Cryan could pencil in eighteen as a pretty good guess before a game. His Rider scoring average worked out to 18.1.",
+        "Cryan finished with 1,387 points. Put the team ledger next to his and you’ll find the Broncs came out ahead 44 times in 74 games."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "rider-university-women": {
+      "school": "rider-university",
+      "title": "The nation’s scoring leader in Lawrenceville",
+      "deck": "Stella Johnson climbed from conference honors to a Division I scoring crown.",
+      "refs": [
+        "courts10-67"
+      ],
+      "body": [
+        "For four straight seasons, anyone looking for Stella Johnson at awards time could find her on an All-MAAC team. By her unanimous first-team selection, there was a much longer list worth checking.",
+        "Line up the scoring averages of every Division I women’s player in the country. At 24.8 points a game, the Bronc from Rider was out front."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "sacred-heart-university-men": {
+      "school": "sacred-heart-university",
+      "title": "Eighty miles to a national title",
+      "deck": "Sacred Heart brought a Division II championship home to New England in 1986.",
+      "refs": [
+        "courts10-69"
+      ],
+      "body": [
+        "Some national champions have to cross the country to collect their trophy. Sacred Heart’s trip to the deciding game took the Pioneers just 80 miles from campus.",
+        "On March 22, they beat Southeast Missouri State 93–87. The ride back carried a first for the region, the Division II men’s basketball championship coming home to New England."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "sacred-heart-university-women": {
+      "school": "sacred-heart-university",
+      "title": "Another game after Southern",
+      "deck": "The Pioneers broke through in the NCAA First Four in 2023.",
+      "refs": [
+        "courts10-70"
+      ],
+      "body": [
+        "Sacred Heart had already beaten the top seed, FDU, to win the Northeast Conference tournament. Then the Pioneers drew Southern with a place in the next round of the NCAA tournament at stake.",
+        "Sacred Heart won again. Six of the players who logged the most minutes that season would be back, ready to tell incoming teammates about both games."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "saint-peter-s-university-men": {
+      "school": "saint-peter-s-university",
+      "title": "The first fifteen to go this far",
+      "deck": "Saint Peter’s stretched a March run all the way to the Elite Eight.",
+      "refs": [
+        "courts10-72"
+      ],
+      "body": [
+        "Find a copy of the 2022 men’s NCAA bracket and start at the line marked Saint Peter’s. Keep tracing the Peacocks’ path until you reach the game with Purdue.",
+        "When Saint Peter’s won that one, the next line became a first. In all the years of seeding the tournament, nobody had ever written a No. 15 seed into the Elite Eight."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "saint-peter-s-university-women": {
+      "school": "saint-peter-s-university",
+      "title": "Down twenty on a Tuesday morning",
+      "deck": "A 39-point performance helped the Peacocks turn a trip to Fairfield around.",
+      "refs": [
+        "courts10-173-1"
+      ],
+      "body": [
+        "Late in the third quarter, Fairfield led Saint Peter’s by twenty. Anyone who had to step away from the Tuesday morning game in January 2019 might have needed to check the final score twice.",
+        "Briyanah Richardson poured in 39 points as the Peacocks came all the way back to win 68–65. Their first conference victory of the season had arrived before most evening games even tipped off."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "siena-university-men": {
+      "school": "siena-university",
+      "title": "Ronald Moore found the same spot twice",
+      "deck": "A patch of floor helped Siena past Ohio State in double overtime.",
+      "refs": [
+        "courts10-75"
+      ],
+      "body": [
+        "Watch where Ronald Moore’s feet are when he makes a three at the end of the first overtime against Ohio State. Keep your eye on that patch of floor in the second overtime.",
+        "Moore came back to the very same spot. With 3.9 seconds left he hit another three, giving the Saints a 74–72 win and a place in the second round."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "siena-university-women": {
+      "school": "siena-university",
+      "title": "The first Saint past two thousand",
+      "deck": "Mary Gaudreau reached a milestone shared across Siena basketball.",
+      "refs": [
+        "courts10-76"
+      ],
+      "body": [
+        "In the early years of Siena women’s basketball, a guard who arrived in 1979 led the Saints in scoring in each of her last two seasons. By 1983 Mary Gaudreau had 2,084 points.",
+        "The next Saint to reach two thousand could come from either locker room and still be following her. Gaudreau was the first player from either Siena team to get there."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "bellarmine-university-men": {
+      "school": "bellarmine-university",
+      "title": "A championship and a tip of the cap",
+      "deck": "Bellarmine found enough answers for a brilliant opponent in Springfield.",
+      "refs": [
+        "courts10-78"
+      ],
+      "body": [
+        "The most outstanding player in the 2011 Division II title game wore a BYU–Hawaii uniform. Jet Chang scored 35 points, more than half his team’s total.",
+        "Bellarmine answered with 16 apiece from Jeremy Kendle and Chris Dowe and a game-high 11 rebounds from Luke Sprague. The Knights took the national championship 71–68, with good reason to remember the player who made it so hard."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "bellarmine-university-women": {
+      "school": "bellarmine-university",
+      "title": "Four years at the front",
+      "deck": "Mary Jane Hoben gave Bellarmine a familiar scoring leader in the 1970s.",
+      "refs": [
+        "courts10-79"
+      ],
+      "body": [
+        "Find the 1975 game with Spalding and you’ll see 37 points next to Mary Jane Hoben’s name. To understand her place in Bellarmine basketball, turn from the single-game scores to the season leaders.",
+        "Four years running, Hoben led the team in scoring. She finished with 1,389 points and entered Bellarmine’s Hall of Fame in her graduation year of 1977."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "florida-gulf-coast-university-men": {
+      "school": "florida-gulf-coast-university",
+      "title": "Philadelphia learned the initials",
+      "deck": "FGCU took a No. 15 seed somewhere new in 2013.",
+      "refs": [
+        "courts10-181"
+      ],
+      "body": [
+        "By Sunday night in Philadelphia, fans who had just learned what FGCU stood for had already seen the Eagles pull off one NCAA tournament upset. Then Florida Gulf Coast beat San Diego State 81–71.",
+        "That second win gave every future No. 15 seed a team to point to. For the first time in the men’s tournament, a fifteen would play in the Sweet Sixteen."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "florida-gulf-coast-university-women": {
+      "school": "florida-gulf-coast-university",
+      "title": "Win number thirty-one",
+      "deck": "Florida Gulf Coast drew Missouri on a March afternoon in 2018.",
+      "refs": [
+        "courts10-82"
+      ],
+      "body": [
+        "Thirty wins is a season worth celebrating. For Florida Gulf Coast, the team waiting on the other side of thirty was Missouri in the opening round of the NCAA tournament.",
+        "On March 17 the Eagles put up 80 points and held the Tigers to 70. The little line under the FGCU name in the final box score now read 31–4, with another game still to play."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "jacksonville-university-men": {
+      "school": "jacksonville-university",
+      "title": "The Dolphins who played to the last day",
+      "deck": "Jacksonville reached the national championship game in 1970.",
+      "refs": [
+        "courts10-84"
+      ],
+      "body": [
+        "The 1969–70 Dolphins won 27 games and lost just twice. Five of those victories came against teams ranked in the top ten, a run that carried Jacksonville all the way to the national title game.",
+        "In 2019 Jacksonville welcomed the team into its Hall of Fame. Almost half a century later, the Dolphins could still share the honor the way they had shared that season."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "jacksonville-university-women": {
+      "school": "jacksonville-university",
+      "title": "Three seconds in Fort Myers",
+      "deck": "Brandi Buie sent Jacksonville to its first Atlantic Sun championship.",
+      "refs": [
+        "courts10-85"
+      ],
+      "body": [
+        "With the game even in Fort Myers, Jacksonville was one basket away from taking a title Florida Gulf Coast had won two years running. Sophomore Brandi Buie hit the jumper with three seconds left.",
+        "The Dolphins won 56–54 on March 13, 2016. Along with the program’s first Atlantic Sun championship came a new destination for Jacksonville, the NCAA tournament."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "lipscomb-university-men": {
+      "school": "lipscomb-university",
+      "title": "A freshman at the Garden",
+      "deck": "Ahsan Asadullah made the most of his turn in the NIT final.",
+      "refs": [
+        "courts10-87"
+      ],
+      "body": [
+        "Lipscomb’s 2019 tournament run lasted all the way into April. In the championship game at Madison Square Garden, a redshirt freshman came off the bench against Texas and made five of his seven shots.",
+        "Ahsan Asadullah finished with 11 points and three rebounds. Texas took the trophy, and Lipscomb fans got a glimpse of a young Bison with a lot of basketball still ahead."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "lipscomb-university-women": {
+      "school": "lipscomb-university",
+      "title": "Almost twice the first thousand",
+      "deck": "Rhonda Stewart set an early standard for Lipscomb.",
+      "refs": [
+        "courts10-88"
+      ],
+      "body": [
+        "When Rhonda Stewart passed a thousand points, she became the first woman to do it for Lipscomb. Had someone started a fresh count at that basket, they’d have nearly filled another page.",
+        "Stewart finished with 1,951 points. She also gathered 884 rebounds, leaving the Lady Bisons with the same player atop two career lists."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "queens-university-of-charlotte-men": {
+      "school": "queens-university-of-charlotte",
+      "title": "Where the next miss might land",
+      "deck": "Soce Faye made rebounding a specialty in Charlotte.",
+      "refs": [
+        "courts10-90"
+      ],
+      "body": [
+        "For a few possessions, try watching the players closest to the rim as soon as a shot goes up. A good rebounder can be halfway to the right spot before the ball starts down.",
+        "Soce Faye came away with 335 rebounds in a single season at Queens. The 1998 graduate averaged 9.9 a game over his career before taking his game to Europe."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "queens-university-of-charlotte-women": {
+      "school": "queens-university-of-charlotte",
+      "title": "Two Royals share a season",
+      "deck": "Marissa Hudley and Shonice Pettaway overlap on a list of Queens scorers.",
+      "refs": [
+        "courts10-191"
+      ],
+      "body": [
+        "Read the dates beside two of the biggest totals in Queens history. Marissa Hudley scored 1,825 points from 2007 to 2011. Shonice Pettaway scored 1,616 from 2010 to 2014.",
+        "For one season, 2010–11, a Charlotte fan could see the end of one remarkable scoring career and the beginning of another with a single ticket."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "stetson-university-men": {
+      "school": "stetson-university",
+      "title": "Forty-three for a first dance",
+      "deck": "Jalen Blackmon helped Stetson win its first ASUN tournament title.",
+      "refs": [
+        "courts10-193"
+      ],
+      "body": [
+        "Austin Peay scored 91 points in the conference final and the Hatters still found a way through. Jalen Blackmon supplied 43 of Stetson’s 94, more than anyone had ever scored in an ASUN championship game.",
+        "Blackmon took home the MVP award. The prize everyone in the Stetson locker room could share was the program’s first trip to the men’s NCAA tournament."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "stetson-university-women": {
+      "school": "stetson-university",
+      "title": "Three times three for Victoria McGowan",
+      "deck": "The Stetson guard led Division I in triple-doubles in 2011–12.",
+      "refs": [
+        "courts10-94"
+      ],
+      "body": [
+        "A triple-double asks a player to reach double figures in three different parts of the box score on the same day. Victoria McGowan did it three times as a junior, more than anyone else in Division I women’s basketball that season.",
+        "The ASUN player of the year finished her Stetson career with more than 1,500 points, 400 assists and 200 steals."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-north-florida-men": {
+      "school": "university-of-north-florida",
+      "title": "The crowd grew with the Ospreys",
+      "deck": "North Florida’s first NCAA bid came in a season of fuller stands.",
+      "refs": [
+        "courts10-196"
+      ],
+      "body": [
+        "A good place to start looking for the story of North Florida’s 2015 tournament team is in the seats. An average of 2,725 fans came out for home games as the Ospreys climbed the national rankings for attendance growth.",
+        "They saw a team on its way to 23 victories, Atlantic Sun regular-season and tournament titles and a first trip to the NCAA tournament."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-north-florida-women": {
+      "school": "university-of-north-florida",
+      "title": "Starting the list from scratch",
+      "deck": "Nancy Miller was there when North Florida women’s basketball began.",
+      "refs": [
+        "courts10-97"
+      ],
+      "body": [
+        "Nancy Miller made the roster of the very first North Florida women’s basketball team. A few years later she gave the school another list to start, becoming the first UNF basketball player to reach a thousand points.",
+        "Miller finished with 1,269 points and 619 rebounds. In 1995 she also earned first-team Academic All-America honors."
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "abilene-christian-university",
+      "title": "A little more elbow room",
+      "deck": "Moody Coliseum came back with fewer seats and more space.",
+      "refs": [
+        "courts10-401"
+      ],
+      "body": [
+        "When Moody reopened in 2022 after two years of work, the building had room for about 3,600 people. Before the renovation it held roughly 4,100.",
+        "Ask a returning fan what changed around their favorite spot. Some sections got bigger seats, and the work made the building more accessible."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Moody Coliseum",
+      "id": "abilene-christian-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Abilene Christian Athletics before traveling."
+    },
+    {
+      "school": "austin-peay-state-university",
+      "title": "Where the nets went",
+      "deck": "Clarksville kept a little of the old celebrations in its new arena.",
+      "refs": [
+        "courts10-5"
+      ],
+      "body": [
+        "There’s a part of the building you can picture even if your ticket only takes you as far as the stands. In the Governors’ locker room spaces, championship nets share the job of telling team history with the trophies.",
+        "Next time you see a team climbing a ladder with scissors, you’ll have one answer to where those pieces of string end up."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "F&M Bank Arena",
+      "id": "austin-peay-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Austin Peay Athletics before traveling."
+    },
+    {
+      "school": "eastern-kentucky-university",
+      "title": "A new seat above McBrayer",
+      "deck": "The view down to the floor connects generations in Richmond.",
+      "refs": [
+        "courts10-108"
+      ],
+      "body": [
+        "Every seat changed in the renovation at Alumni Coliseum. So did the court itself, with a removable floor going in below three new video boards.",
+        "See if a longtime Colonel can point out where they used to sit above McBrayer Court. Basketball here stretches back to the 1963–64 season."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Baptist Health Arena at Alumni Coliseum",
+      "id": "eastern-kentucky-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Eastern Kentucky Athletics before traveling."
+    },
+    {
+      "school": "tarleton-state-university",
+      "title": "Finding Summy Court",
+      "deck": "A new basketball address arrived in Stephenville in August 2025.",
+      "refs": [
+        "courts10-11"
+      ],
+      "body": [
+        "Look for the name Summy Court when the teams take the floor. The EECU Center opened Aug. 23, 2025, and some of its most curious details are tucked away behind the scenes.",
+        "Try guessing which two things the men can get in their locker room. There’s a place to charge a phone and even a barber chair."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "EECU Center",
+      "id": "tarleton-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Tarleton State Athletics before traveling."
+    },
+    {
+      "school": "university-of-arkansas-at-little-rock",
+      "title": "Navy on opening night",
+      "deck": "There was a reason the Midshipmen came to Little Rock in 2005.",
+      "refs": [
+        "courts10-114"
+      ],
+      "body": [
+        "A good trivia question for the walk to your seats is why Navy got the invitation to open the building on Nov. 22, 2005. Jack Stephens, whose gift helped build it, went to the Naval Academy.",
+        "Little Rock welcomed his alma mater with a game that stayed close. The Trojans won 61–57."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Jack Stephens Center",
+      "id": "university-of-arkansas-at-little-rock-basketball-visit",
+      "visit": "Check the venue and current ticket information with Little Rock Athletics before traveling."
+    },
+    {
+      "school": "university-of-north-alabama",
+      "title": "Two names for one stop in Florence",
+      "deck": "Flowers Hall has welcomed some well-traveled guests since 1972.",
+      "refs": [
+        "courts10-17"
+      ],
+      "body": [
+        "Fans who give you directions to Flowers Hall and those who send you to CB&S Bank Arena are pointing you to the same place. The arena took its new name in January 2023.",
+        "Look around the roughly 3,000 seats and picture an NBA crowd fitting here. The building hosted pro basketball in the 1970s."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "CB&S Bank Arena at Flowers Hall",
+      "id": "university-of-north-alabama-basketball-visit",
+      "visit": "Check the venue and current ticket information with North Alabama Athletics before traveling."
+    },
+    {
+      "school": "central-connecticut-state-university",
+      "title": "The first class they shared",
+      "deck": "The Detrick story begins in a classroom in 1946.",
+      "refs": [
+        "courts10-303"
+      ],
+      "body": [
+        "Before Bill Detrick coached Central to 465 victories, he was a student here. He met Barbara Ferguson in their very first class at what was then Teachers College of Connecticut.",
+        "Keep both of them in mind when you hear the gym’s name. For the Detricks, the trip back to campus was a homecoming twice over."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "William H. Detrick Gymnasium",
+      "id": "central-connecticut-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Central Connecticut Athletics before traveling."
+    },
+    {
+      "school": "chicago-state-university",
+      "title": "A graduate’s name on the building",
+      "deck": "Two people share the name above Chicago State’s home court.",
+      "refs": [
+        "courts10-23"
+      ],
+      "body": [
+        "The Jones in Jones Convocation Center belongs to Illinois Senate President Emil Jones Jr. and his late wife, Patricia. She was a Chicago State graduate.",
+        "When you come through the doors of the building that opened in fall 2007, see how many different graduating classes you can find represented in your row."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Jones Convocation Center",
+      "id": "chicago-state-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Chicago State Athletics before traveling."
+    },
+    {
+      "school": "fairleigh-dickinson-university-metropolitan-campus",
+      "title": "An indoor history walk",
+      "deck": "Look for the championship wall at the Knights’ home.",
+      "refs": [
+        "courts10-26"
+      ],
+      "body": [
+        "Inside the center you’ll hear another name for the place where the Knights play. Stratis Arena puts 1,852 spectators close to the action.",
+        "Allow a few minutes for the championship wall. Compare the years you find there with the building’s own milestone, its dedication in September 1987."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Bogota Savings Bank Center",
+      "id": "fairleigh-dickinson-university-metropolitan-campus-basketball-visit",
+      "visit": "Check the venue and current ticket information with FDU Athletics before traveling."
+    },
+    {
+      "school": "le-moyne-college",
+      "title": "Two names at center court",
+      "deck": "A court and an arena give visitors two Dolphins to ask about.",
+      "refs": [
+        "courts10-29"
+      ],
+      "body": [
+        "Start with the class year attached to Donald Savage’s name. Then see where you can spot Ted Grant’s name on the playing floor.",
+        "The arena got a renovation in 2016. With room for 1,460 spectators, it’s a place where you can pick out a friend across the gym and try a wave."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Ted Grant Court at Donald J. Savage ’51 Arena",
+      "id": "le-moyne-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Le Moyne Athletics before traveling."
+    },
+    {
+      "school": "long-island-university",
+      "title": "Another court upstairs",
+      "deck": "Brooklyn put more than basketball into the footprint of one building.",
+      "refs": [
+        "courts10-32"
+      ],
+      "body": [
+        "LIU opened the building as the Athletic Center on Feb. 27, 2006, with a 67–64 basketball win. Here’s a question to try while you wait for tipoff. What sports could you play on the roof?",
+        "There’s a track up there and enough space for two tennis courts. Brooklyn made good use of the sky above the gym."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Steinberg Wellness Center",
+      "id": "long-island-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with LIU Athletics before traveling."
+    },
+    {
+      "school": "stonehill-college",
+      "title": "March at the Merk",
+      "deck": "Stonehill’s familiar gym became a destination for an entire region.",
+      "refs": [
+        "courts10-35"
+      ],
+      "body": [
+        "Listen for the nickname the Merk around campus. In 2006 and again in 2010, visiting fans learned their way here for the men’s NCAA East Regional.",
+        "In 2018 the women’s regional came to the same gym. Ask a regular which visiting crowd they remember hearing from across the floor."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Merkert Gymnasium",
+      "id": "stonehill-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Stonehill Athletics before traveling."
+    },
+    {
+      "school": "wagner-college",
+      "title": "A Staten Island roll call",
+      "deck": "The Spiro Sports Center has brought Wagner fans together since 1999.",
+      "refs": [
+        "courts10-38"
+      ],
+      "body": [
+        "Here’s a game for a family arriving early on Staten Island. Pick a section and guess how many copies of it you’d need to make up the entire crowd.",
+        "The building holds about 2,100 spectators. Once the seats fill in, see how far around the room you can follow a cheer from the first voices to join in."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Spiro Sports Center",
+      "id": "wagner-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Wagner Athletics before traveling."
+    },
+    {
+      "school": "canisius-university",
+      "title": "A scorekeeper in the family",
+      "deck": "The boards at Koessler give a young fan a chance to keep a personal box score.",
+      "refs": [
+        "courts10-41"
+      ],
+      "body": [
+        "Pick a Griff during warmups and jot down the jersey number. The displays at Koessler let you follow individual points and fouls from your seat.",
+        "Give someone else in the family the job of counting that player’s assists. At halftime, compare how many baskets your Griff scored and how many they helped create."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Koessler Athletic Center",
+      "id": "canisius-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Canisius Athletics before traveling."
+    },
+    {
+      "school": "fairfield-university",
+      "title": "Who scored here first?",
+      "deck": "Two Stags have a special claim on the baskets at Mahoney.",
+      "refs": [
+        "courts10-44"
+      ],
+      "body": [
+        "With 3,500 seats to choose from, there’s plenty of room for debate over the best view in the building. The first points are easier to settle.",
+        "Callie Cavanaugh scored the first points in arena history. Allan Jeanne-Rose got the first for the Fairfield men. See who in your group can remember both names by halftime."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Leo D. Mahoney Arena",
+      "id": "fairfield-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Fairfield Athletics before traveling."
+    },
+    {
+      "school": "iona-university",
+      "title": "How many teams fit in one gym?",
+      "deck": "The Gaels share their home floor in New Rochelle.",
+      "refs": [
+        "courts10-47"
+      ],
+      "body": [
+        "Picture the basketball floor with a net stretched across the middle for volleyball. Now try setting up the space for acrobatics and tumbling.",
+        "All three sports use the main gym at Hynes, which got a major renovation in 2019. Ask a student which changeover they’d most like to watch."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hynes Athletics Center",
+      "id": "iona-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Iona Athletics before traveling."
+    },
+    {
+      "school": "manhattan-university",
+      "title": "A lap around Draddy",
+      "deck": "Track and basketball share a home in Riverdale.",
+      "refs": [
+        "courts10-150"
+      ],
+      "body": [
+        "When Manhattan planned its biggest update since the gym opened in 1978, one of the biggest items on the list was a new indoor track.",
+        "From your seat, trace the path a runner would take around the basketball floor. Which corner would give you the best look at a fast break?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Draddy Gymnasium",
+      "id": "manhattan-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Manhattan Athletics before traveling."
+    },
+    {
+      "school": "marist-university",
+      "title": "Three games of pickup",
+      "deck": "McCann Arena has room for a lot of practice baskets.",
+      "refs": [
+        "courts10-53"
+      ],
+      "body": [
+        "Imagine bringing thirty friends to play five-on-five and getting everybody into a game at once. The work that turned the McCann Center gym into McCann Arena included three wooden practice courts.",
+        "While the Red Foxes warm up, see if you can work out how those courts fit into the space around the game floor."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "McCann Arena",
+      "id": "marist-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Marist Athletics before traveling."
+    },
+    {
+      "school": "merrimack-college",
+      "title": "The coach underfoot",
+      "deck": "Bert Hammel’s name stayed with the Warriors on their home floor.",
+      "refs": [
+        "courts10-56"
+      ],
+      "body": [
+        "Merrimack gave its court coach Bert Hammel’s name ahead of the 2011–12 season. It’s a good starting point for a conversation with someone who has been coming here for years.",
+        "Ask about the time the Warriors won a regional title at home on their way to the Final Four."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hammel Court",
+      "id": "merrimack-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Merrimack Athletics before traveling."
+    },
+    {
+      "school": "mount-st-mary-s-university",
+      "title": "Looking straight down the lane",
+      "deck": "Knott Arena gives fans a different angle on a free throw.",
+      "refs": [
+        "courts10-159"
+      ],
+      "body": [
+        "When the Mount announced new seating choices in 2024, one put spectators on the floor along the baseline. Picture a free throw from there, with the shooter facing you through the glass.",
+        "Compare that with a view from the side. Which seat would you want for watching a shot, and which for watching the rebound?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Knott Arena",
+      "id": "mount-st-mary-s-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Mount St. Mary’s Athletics before traveling."
+    },
+    {
+      "school": "niagara-university",
+      "title": "A nickname on the building",
+      "deck": "Niagara gave the Student Center a basketball name in 1982.",
+      "refs": [
+        "courts10-162"
+      ],
+      "body": [
+        "Listen for Taps when fans talk about John J. Gallagher. The nickname came along when Niagara renamed the Student Center in his honor on May 23, 1982.",
+        "Try asking a longtime Purple Eagles fan what they called the gym growing up. The answer might tell you when they started coming."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Gallagher Center",
+      "id": "niagara-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Niagara Athletics before traveling."
+    },
+    {
+      "school": "quinnipiac-university",
+      "title": "Which way to the ice?",
+      "deck": "One lobby connects two winter sports at Quinnipiac.",
+      "refs": [
+        "courts10-65"
+      ],
+      "body": [
+        "A basketball fan and a hockey fan can make the trip to Quinnipiac together and postpone saying goodbye until they’re inside.",
+        "The two arenas share a lobby. Before you head toward the hardwood, see if a first-time visitor can figure out where the ice is from the clues in the crowd."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "M&T Bank Arena",
+      "id": "quinnipiac-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Quinnipiac Athletics before traveling."
+    },
+    {
+      "school": "rider-university",
+      "title": "The first walk across the floor",
+      "deck": "Graduates opened the doors to Rider’s basketball home in 1958.",
+      "refs": [
+        "courts10-68"
+      ],
+      "body": [
+        "When Rider moved from Trenton to Lawrenceville, the first building on campus was the gym. Its official opening belonged to the graduating class at commencement in 1958.",
+        "Fans who tell you to meet them at Alumni Gym still have the right place. The building took the name Canastra Hammer Arena in June 2026."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Canastra Hammer Arena",
+      "id": "rider-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Rider Athletics before traveling."
+    },
+    {
+      "school": "sacred-heart-university",
+      "title": "One room for swords and sneakers",
+      "deck": "The Pitt Center makes space for some very different contests.",
+      "refs": [
+        "courts10-71"
+      ],
+      "body": [
+        "The Pitt Center opened in August 1997. Today the arena inside seats about 2,000, with wrestling and fencing among the sports sharing the building with basketball.",
+        "Try picking a seat for all three. Would you move closer to see a fencer’s blade or higher up to follow a fast break?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "William H. Pitt Center",
+      "id": "sacred-heart-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Sacred Heart Athletics before traveling."
+    },
+    {
+      "school": "saint-peter-s-university",
+      "title": "A cheer in the directions",
+      "deck": "Saint Peter’s gives visitors three words to remember in Jersey City.",
+      "refs": [
+        "courts10-74"
+      ],
+      "body": [
+        "If the signs point you toward the Victor R. Yanitelli, S.J. Recreational Life Center, keep going. The Peacocks’ arena is inside.",
+        "Try letting the youngest fan in your party announce the last stop on the trip. Run Baby Run Arena sounds like a crowd getting behind a fast break."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Run Baby Run Arena",
+      "id": "saint-peter-s-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Saint Peter’s Athletics before traveling."
+    },
+    {
+      "school": "siena-university",
+      "title": "Two stops for a Siena weekend",
+      "deck": "The Saints give visitors a reason to explore campus and downtown Albany.",
+      "refs": [
+        "courts10-77",
+        "courts10-177"
+      ],
+      "body": [
+        "For a women’s home game, start on campus at the UHY Center. Fans who remember the building as the ARC might also remember watching the men play there full time from 1974 to 1997.",
+        "For a men’s game, check the schedule for MVP Arena in Albany. A weekend with both teams home can give you two very different views of Siena basketball."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "UHY Center and MVP Arena",
+      "id": "siena-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Siena Athletics before traveling."
+    },
+    {
+      "school": "bellarmine-university",
+      "title": "Back in the Highlands",
+      "deck": "Bellarmine basketball came home to Knights Hall in 2024.",
+      "refs": [
+        "courts10-80"
+      ],
+      "body": [
+        "The Knights returned to this corner of Louisville’s Highlands for the 2024–25 season. The building itself goes back to 1960.",
+        "Find the students behind one end of the court. Watch what happens when a visiting shooter steps to the line at that end, then compare the view after the teams switch baskets."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Knights Hall",
+      "id": "bellarmine-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Bellarmine Athletics before traveling."
+    },
+    {
+      "school": "florida-gulf-coast-university",
+      "title": "An oval around a rectangle",
+      "deck": "Alico Arena wraps the crowd around the Eagles.",
+      "refs": [
+        "courts10-83"
+      ],
+      "body": [
+        "Start at one basket and follow the rows around the corners. Alico fits a rectangular floor inside an oval of seats with room for 4,500 fans.",
+        "The building opened in fall 2002. If you’re scouting a return trip for volleyball, imagine how the view changes when the action shifts to a net across midcourt."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Alico Arena",
+      "id": "florida-gulf-coast-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Florida Gulf Coast Athletics before traveling."
+    },
+    {
+      "school": "jacksonville-university",
+      "title": "Twenty-two straight at Swisher",
+      "deck": "A Jacksonville gym from 1953 still gives visiting teams a test.",
+      "refs": [
+        "courts10-186"
+      ],
+      "body": [
+        "Picture getting a ticket to a home game, watching the Dolphins win and coming back to see it happen another 21 times.",
+        "The Jacksonville men put together that run across the 2021–22 and 2022–23 seasons. The building where they did it was approaching its seventieth birthday."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Swisher Gymnasium",
+      "id": "jacksonville-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Jacksonville Athletics before traveling."
+    },
+    {
+      "school": "lipscomb-university",
+      "title": "Sixty-five feet to open the house",
+      "deck": "Clayton Osborne gave Allen Arena a finish worth measuring.",
+      "refs": [
+        "courts10-89"
+      ],
+      "body": [
+        "Stand at the end of the court in your imagination and walk about a quarter of the way toward the far basket. Would you shoot from there?",
+        "Clayton Osborne did in the Bisons’ first home game here. His 65-footer dropped with no time left, giving Lipscomb a 75–74 win over North Texas."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Allen Arena",
+      "id": "lipscomb-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Lipscomb Athletics before traveling."
+    },
+    {
+      "school": "queens-university-of-charlotte",
+      "title": "Look for Curry inside Levine",
+      "deck": "The Royals share an address with a swimming program.",
+      "refs": [
+        "courts10-92"
+      ],
+      "body": [
+        "When the directions say Levine Center and the schedule says Curry Arena, you’re still on course. Curry is the basketball home inside the larger center.",
+        "There’s another kind of race going on in this building, too. The Queens swimmers compete here, so a family split between the pool and the hardwood can agree on the destination."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Curry Arena at the Levine Center",
+      "id": "queens-university-of-charlotte-basketball-visit",
+      "visit": "Check the venue and current ticket information with Queens Athletics before traveling."
+    },
+    {
+      "school": "stetson-university",
+      "title": "A whole season without a home loss",
+      "deck": "The Hatters took quickly to the Edmunds Center.",
+      "refs": [
+        "courts10-95"
+      ],
+      "body": [
+        "The Stetson men opened the building with a 73–58 win over Marshall. A fan who came to every home game that first season got to see the Hatters win sixteen times.",
+        "Even the change of seasons didn’t break the spell. The home streak reached twenty games before a visitor finally won here."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Insight Credit Union Arena at Edmunds Center",
+      "id": "stetson-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Stetson Athletics before traveling."
+    },
+    {
+      "school": "university-of-north-florida",
+      "title": "When the seats fold away",
+      "deck": "UNF Arena can make room for three courts in Jacksonville.",
+      "refs": [
+        "courts10-98"
+      ],
+      "body": [
+        "Look down toward the lowest rows and try to guess how much playing space they cover. Fold those seats away and there’s room for three regulation basketball courts.",
+        "The building dates to January 1993. Among the guests who’ve had a chance to stretch out here are the Orlando Magic, who used the arena for training camp."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "UNF Arena",
+      "id": "university-of-north-florida-basketball-visit",
+      "visit": "Check the venue and current ticket information with North Florida Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "courts10-100": [
+      "Abilene Christian Athletics · The Wildcats take down Texas",
+      "https://acusports.com/news/2021/3/21/mens-basketball-pleasants-fts-topple-texas-at-ncaas-53-52"
+    ],
+    "courts10-101": [
+      "Abilene Christian Athletics · The 2018–19 Southland champions",
+      "https://acusports.com/documents/download/2026/11/2/2026-27_ACU_WBB_Game_Notes_Howard_Payne.pdf#page=6"
+    ],
+    "courts10-401": [
+      "Abilene Christian University · Moody reopens for classes",
+      "https://acu.edu/2022/08/29/newly-renovated-moody-coliseum-debuts-in-first-week-of-classes/"
+    ],
+    "courts10-103": [
+      "Austin Peay Athletics · An oral history of the Illinois game",
+      "https://letsgopeay.com/news/2017/1/18/the-1986-87-austin-peay-mens-basketball-team-an-oral-history.aspx"
+    ],
+    "courts10-403": [
+      "Austin Peay Athletics · Brooke Armistead in the Hall of Fame",
+      "https://letsgopeay.com/honors/hall-of-fame/brooke-armistead/87/kiosk"
+    ],
+    "courts10-5": [
+      "Austin Peay Athletics · A tour of the Governors’ home",
+      "https://letsgopeay.com/facilities/f-m-bank-arena/1025"
+    ],
+    "courts10-106": [
+      "Eastern Kentucky Athletics · Nick Mayo’s Hall of Fame profile",
+      "https://ekusports.com/honors/hall-of-fame/nick-mayo/186/kiosk"
+    ],
+    "courts10-7": [
+      "Eastern Kentucky Athletics · Lisa Goodin’s career at EKU",
+      "https://ekusports.com/honors/hall-of-fame/lisa-goodin/15/kiosk"
+    ],
+    "courts10-108": [
+      "Eastern Kentucky Athletics · Inside the Alumni Coliseum renovation",
+      "https://ekusports.com/sports/2014/2/18/MBBALL_0218145418.aspx"
+    ],
+    "courts10-9": [
+      "Tarleton State Athletics · Gabe Johnson’s Tarleton career",
+      "https://tarletonsports.com/honors/tarleton-state-university-athletics-hall-of-fame/gabe-johnson/158/kiosk"
+    ],
+    "courts10-10": [
+      "Tarleton State Athletics · JoAnne Jones and the 2009–10 Texans",
+      "https://tarletonsports.com/honors/tarleton-state-university-athletics-hall-of-fame/joanne-jones/183/kiosk"
+    ],
+    "courts10-11": [
+      "Tarleton State Athletics · Inside the EECU Center",
+      "https://tarletonsports.com/sports/2024/1/5/GEN_0824093159.aspx"
+    ],
+    "courts10-112": [
+      "Little Rock Athletics · Little Rock remembers its Sun Belt years",
+      "https://lrtrojans.com/news/2022/6/30/little-rock-athletics-closes-a-chapter-as-sun-belt-membership-concludes-thursday.aspx"
+    ],
+    "courts10-113": [
+      "Little Rock Athletics · Remembering the Texas A&M win",
+      "https://lrtrojans.com/news/2018/3/15/womens-basketball-trojans-set-to-face-no-3-seed-florida-state-on-espn2.aspx"
+    ],
+    "courts10-114": [
+      "Little Rock Athletics · The first game at the Stephens Center",
+      "https://lrtrojans.com/news/2025/11/4/mens-basketball-rivalry-day-set-to-celebrate-legends-jack-stephens-center-milestone.aspx"
+    ],
+    "courts10-15": [
+      "North Alabama Athletics · The 1979 championship team",
+      "https://roarlions.com/news/2020/3/17/mens-basketball-on-this-date-in-una-athletics-history.aspx"
+    ],
+    "courts10-16": [
+      "North Alabama Athletics · Tracy McCall’s Hall of Fame profile",
+      "https://roarlions.com/honors/hall-of-fame/tracy-mccall/77"
+    ],
+    "courts10-17": [
+      "North Alabama Athletics · The arena at Flowers Hall",
+      "https://roarlions.com/sports/2022/7/20/GEN_FlowersHall.aspx"
+    ],
+    "courts10-304": [
+      "Northeast Conference · The NEC revisits Central’s 2007 championship",
+      "https://northeastconference.org/Pdfs/mbball/2007/8/20/mbbsummerpreview.pdf#page=18"
+    ],
+    "courts10-402": [
+      "Northeast Conference · The NEC previews Central in 2004–05",
+      "https://northeastconference.org/Pdfs/wbball/2004/9/30/0405NECwbbpreview_2.pdf#page=13"
+    ],
+    "courts10-303": [
+      "Central Connecticut State University · Central profiles Bill and Barbara Detrick",
+      "https://www.ccsu.edu/sites/default/files/document/FocusSpring2007.pdf#page=16"
+    ],
+    "courts10-121": [
+      "Chicago State Athletics · Chicago State visits Northwestern in 2023",
+      "https://www.gocsucougars.com/news/2023/12/13/general-chicago-state-mens-basketball-upsets-no-25-northwestern-75-73.aspx"
+    ],
+    "courts10-122": [
+      "Chicago State Athletics · Jasmin Dixon’s career accomplishments",
+      "https://www.gocsucougars.com/news/2013/12/10/WBB_1210130532.aspx"
+    ],
+    "courts10-23": [
+      "Chicago State Athletics · The Jones Convocation Center story",
+      "https://www.gocsucougars.com/sports/2013/6/18/GEN_0618130504?id=74"
+    ],
+    "courts10-124": [
+      "FDU Athletics · The Knights beat Purdue in Columbus",
+      "https://fduknights.com/news/2023/3/17/mens-basketball-16-fdu-slays-1-purdue-advance-to-march-madness-second-round-for-first-time.aspx"
+    ],
+    "courts10-25": [
+      "FDU Athletics · The Knights clinch against Saint Francis",
+      "https://fduknights.com/news/2025/2/22/womens-basketball-clinches-2024-25-nec-regular-season-title.aspx"
+    ],
+    "courts10-26": [
+      "FDU Athletics · Stratis Arena and its championship wall",
+      "https://fduknights.com/facilities/stratis-arena-inside-the-rothman-center/1"
+    ],
+    "courts10-27": [
+      "Le Moyne Athletics · Laurence Ekperigin’s career records",
+      "https://lemoynedolphins.com/story.aspx?file_date=6-6-2024&filename=HallofFameAnnouncement"
+    ],
+    "courts10-28": [
+      "Le Moyne Athletics · Jennifer Feher’s Hall of Fame announcement",
+      "https://lemoynedolphins.com/news/2026/7/7/HallofFameAnnouncement.aspx"
+    ],
+    "courts10-29": [
+      "Le Moyne Athletics · Le Moyne’s home floor",
+      "https://lemoynedolphins.com/facilities/ted-grant-court/1"
+    ],
+    "courts10-130": [
+      "LIU Athletics · LIU men’s basketball record book",
+      "https://static.brooklyn.liuathletics.com/custompages/mbball/LIU%20Men%27s%20Basketball%20Record%20Book.pdf#page=50"
+    ],
+    "courts10-131": [
+      "LIU Athletics · Ashley Austin joins the thousand-point club",
+      "https://www.liuathletics.com/news/2024/2/29/womens-basketball-takes-on-ccsu-on-senior-night.aspx"
+    ],
+    "courts10-32": [
+      "LIU Athletics · The Steinberg Wellness Center",
+      "https://www.liuathletics.com/facilities/steinberg-wellness-center/7"
+    ],
+    "courts10-33": [
+      "Stonehill Athletics · Bob Reitz’s Hall of Fame profile",
+      "https://stonehillskyhawks.com/honors/hall-of-fame/robert-reitz/126"
+    ],
+    "courts10-134": [
+      "Stonehill Athletics · Mary Naughton’s Stonehill career",
+      "https://stonehillskyhawks.com/honors/hall-of-fame/mary-naughton/110"
+    ],
+    "courts10-35": [
+      "Stonehill Athletics · Merkert Gymnasium history",
+      "https://stonehillskyhawks.com/facilities/merkert-gymnasium/3"
+    ],
+    "courts10-36": [
+      "Wagner Athletics · The Seahawks beat Howard in the First Four",
+      "https://wagnerathletics.com/news/2024/3/19/mens-basketball-mens-basketball-earns-first-ever-ncaa-tournament-victory-with-71-68-victory-over-howard-in-first-four.aspx"
+    ],
+    "courts10-37": [
+      "Wagner Athletics · Alma Quigley in the Wagner Hall of Fame",
+      "https://wagnerathletics.com/honors/hall-of-fame/alma-quigley/52"
+    ],
+    "courts10-38": [
+      "Wagner Athletics · Inside the Spiro Sports Center",
+      "https://wagnerathletics.com/sports/2008/7/28/_0728081831.aspx?id=21"
+    ],
+    "courts10-39": [
+      "Canisius Athletics · Kevin Downey in the Hall of Fame",
+      "https://gogriffs.com/honors/hall-of-fame/kevin-downey/17"
+    ],
+    "courts10-40": [
+      "Canisius Athletics · Kara Haun-Rehbaum’s Hall of Fame profile",
+      "https://gogriffs.com/honors/hall-of-fame/kara-haun-rehbaum/156"
+    ],
+    "courts10-41": [
+      "Canisius Athletics · Inside the Koessler Athletic Center",
+      "https://gogriffs.com/facilities/koessler-athletic-center/3"
+    ],
+    "courts10-42": [
+      "Fairfield Athletics · Fairfield remembers Greg Francis",
+      "https://fairfieldstags.com/news/2023/4/3/mens-basketball-fairfield-mourns-passing-of-mens-basketball-hall-of-famer-greg-francis"
+    ],
+    "courts10-43": [
+      "Fairfield Athletics · The overtime championship game",
+      "https://fairfieldstags.com/news/2024/3/16/womens-basketball-stags-win-maac-championship-with-thrilling-overtime-win-against-niagara.aspx"
+    ],
+    "courts10-44": [
+      "Fairfield Athletics · Mahoney Arena opening games",
+      "https://fairfieldstags.com/facilities/leo-d-mahoney-arena/26"
+    ],
+    "courts10-45": [
+      "Iona Athletics · Steve Burtt enters the New York City Basketball Hall of Fame",
+      "https://ionagaels.com/news/2016/9/15/211171989.aspx"
+    ],
+    "courts10-46": [
+      "Iona Athletics · Iona wins the MAAC title",
+      "https://ionagaels.com/news/2016/3/7/210781593.aspx"
+    ],
+    "courts10-47": [
+      "Iona Athletics · Hynes Athletics Center facilities",
+      "https://ionagaels.com/facilities/hynes-athletics-center/14"
+    ],
+    "courts10-48": [
+      "Manhattan Athletics · Manhattan beats Florida",
+      "https://gojaspers.com/news/2004/3/18/686421.aspx"
+    ],
+    "courts10-49": [
+      "Manhattan Athletics · Sheila Tighe’s Manhattan Hall of Fame profile",
+      "https://gojaspers.com/honors/manhattan-university-athletic-hall-of-fame/sheila-tighe/88"
+    ],
+    "courts10-150": [
+      "Manhattan Athletics · Manhattan’s 2011 plans for Draddy",
+      "https://gojaspers.com/news/2011/8/30/205255494.aspx"
+    ],
+    "courts10-51": [
+      "Marist Athletics · Marist remembers Rik Smits’ career",
+      "https://goredfoxes.com/news/2012/1/10/205359014.aspx"
+    ],
+    "courts10-152": [
+      "Marist Athletics · The anniversary of the Marist tournament run",
+      "https://goredfoxes.com/news/2020/7/9/maac-40th-anniversary-womens-basketball.aspx"
+    ],
+    "courts10-53": [
+      "Marist Athletics · The renovation of McCann Arena",
+      "https://goredfoxes.com/facilities/mccann-arena/6"
+    ],
+    "courts10-54": [
+      "Merrimack Athletics · Merrimack clinches against Central Connecticut",
+      "https://merrimackathletics.com/news/2023/2/24/mens-basketball-mens-basketball-captures-second-regular-season-northeast-conference-title-in-four-seasons-in-victory-over-central-connecticut.aspx?path=mbball"
+    ],
+    "courts10-155": [
+      "Merrimack Athletics · Davis-Stewart reaches a second thousand",
+      "https://merrimackathletics.com/news/2020/2/3/womens-basketball-beats-st-francis-brooklyn-after-career-nights-by-davis-stewart-and-mager.aspx"
+    ],
+    "courts10-56": [
+      "Merrimack Athletics · Hammel Court history",
+      "https://merrimackathletics.com/facilities/hammel-court/2"
+    ],
+    "courts10-157": [
+      "Mount St. Mary’s Athletics · The Mount beats American in the First Four",
+      "https://mountathletics.com/news/2025/3/19/mens-basketball-mountaineers-advance-in-march-madness-by-outpacing-american.aspx"
+    ],
+    "courts10-58": [
+      "Mount St. Mary’s Athletics · The Mount repeats as NEC champion",
+      "https://mountathletics.com/news/2022/3/13/womens-basketball-back-to-back-mount-womens-basketball-takes-2022-nec-tournament-crown.aspx"
+    ],
+    "courts10-159": [
+      "Mount St. Mary’s Athletics · The Mount adds baseline seating",
+      "https://mountathletics.com/news/2024/10/21/general-mount-athletics-announces-new-seating-options-for-basketball-games.aspx"
+    ],
+    "courts10-60": [
+      "Niagara Athletics · Calvin Murphy in Niagara’s Hall of Honor",
+      "https://purpleeagles.com/honors/hall-of-honor/calvin-murphy/34"
+    ],
+    "courts10-61": [
+      "Niagara Athletics · Kim Exler Kuhn’s Hall of Honor profile",
+      "https://purpleeagles.com/honors/hall-of-honor/kim-exler-kuhn-/85"
+    ],
+    "courts10-162": [
+      "Niagara Athletics · Gallagher Center history",
+      "https://purpleeagles.com/facilities/gallagher-center/1"
+    ],
+    "courts10-63": [
+      "Quinnipiac Athletics · Quinnipiac remembers Frank Vieira",
+      "https://gobobcats.com/news/2025/4/26/general-quinnipiac-hall-of-famer-frank-vieira-class-of-1957-passes-away-at-91"
+    ],
+    "courts10-64": [
+      "Quinnipiac Athletics · Tricia Fabbri’s tournament teams",
+      "https://gobobcats.com/sports/womens-basketball/roster/coaches/tricia-fabbri/9248"
+    ],
+    "courts10-65": [
+      "Quinnipiac Athletics · A tour of M&T Bank Arena",
+      "https://gobobcats.com/facilities/m%26t-bank-arena/6"
+    ],
+    "courts10-66": [
+      "Rider Athletics · Jack Cryan’s Hall of Fame profile",
+      "https://gobroncs.com/honors/rider-athletics-hall-of-fame/jack-cryan/27"
+    ],
+    "courts10-67": [
+      "Rider Athletics · Stella Johnson’s Rider career",
+      "https://gobroncs.com/sports/womens-basketball/roster/stella-johnson/5056"
+    ],
+    "courts10-68": [
+      "Rider Athletics · From Alumni Gym to Canastra Hammer Arena",
+      "https://gobroncs.com/facilities/alumni-gymnasium/3"
+    ],
+    "courts10-69": [
+      "Sacred Heart Athletics · The 1986 Pioneers in the Hall of Fame",
+      "https://sacredheartpioneers.com/honors/sacred-heart-athletics-hall-of-fame/-mens-basketball-team/10"
+    ],
+    "courts10-70": [
+      "Sacred Heart Athletics · Sacred Heart celebrates fifty seasons",
+      "https://sacredheartpioneers.com/news/2023/11/3/pioneers-set-for-50th-season-of-womens-basketball"
+    ],
+    "courts10-71": [
+      "Sacred Heart Athletics · William H. Pitt Center facilities",
+      "https://sacredheartpioneers.com/facilities/william-h-pitt-center/1"
+    ],
+    "courts10-72": [
+      "Saint Peter’s Athletics · The Peacocks make history against Purdue",
+      "https://saintpeterspeacocks.com/news/2022/3/25/mens-basketball-peacocks-are-elite-mens-basketball-stuns-purdue-to-become-first-15-seed-to-advance-to-the-elite-eight?path=peacocknation"
+    ],
+    "courts10-173-1": [
+      "Saint Peter’s Athletics · Richardson leads a comeback at Fairfield",
+      "https://saintpeterspeacocks.com/news/2019/1/15/womens-basketball-richardson-dominates-fairfield-scores-39-points-to-lead-peacocks-to-first-maac-win.aspx?path=peacocknation"
+    ],
+    "courts10-74": [
+      "Saint Peter’s Athletics · The Peacocks introduce their renovated arena",
+      "https://saintpeterspeacocks.com/news/2021/8/26/mens-basketball-mens-basketball-announces-non-conference-ledger.aspx"
+    ],
+    "courts10-75": [
+      "Siena Athletics · Siena’s 2009 NCAA tournament win",
+      "https://sienasaints.com/news/2009/3/21/Moore_Siena_March_Magic.aspx"
+    ],
+    "courts10-76": [
+      "Siena Athletics · Mary Gaudreau’s Hall of Fame profile",
+      "https://sienasaints.com/honors/siena-athletics-hall-of-fame/mary-gaudreau/55?path=acrotumb"
+    ],
+    "courts10-77": [
+      "Siena Athletics · UHY Center history",
+      "https://sienasaints.com/sports/2018/5/29/school-bio-sien-school-bio-facilities-arc-html.aspx"
+    ],
+    "courts10-177": [
+      "Siena Athletics · Siena’s home in Albany",
+      "https://sienasaints.com/news/2024/12/18/mens-basketball-siena-mvp-arena-announce-five-year-extension"
+    ],
+    "courts10-78": [
+      "Bellarmine Athletics · The Knights win the 2011 national title",
+      "https://athletics.bellarmine.edu/news/2011/3/26/MBB_0326110919.aspx"
+    ],
+    "courts10-79": [
+      "Bellarmine Athletics · Mary Jane Hoben in the Hall of Fame",
+      "https://athletics.bellarmine.edu/honors/hall-of-fame/mary-jane-hoben/33/kiosk"
+    ],
+    "courts10-80": [
+      "Bellarmine Athletics · A return to Knights Hall",
+      "https://athletics.bellarmine.edu/sports/2009/9/8/Knights%20Hall.aspx"
+    ],
+    "courts10-181": [
+      "Florida Gulf Coast Athletics · The Eagles beat San Diego State",
+      "https://fgcuathletics.com/news/2013/3/24/MBB_6112"
+    ],
+    "courts10-82": [
+      "Florida Gulf Coast Athletics · The Eagles advance against Missouri",
+      "https://fgcuathletics.com/news/2018/3/17/womens-basketball-statement-win-fgcu-wbb-takes-down-missouri-in-ncaa-tournament.aspx"
+    ],
+    "courts10-83": [
+      "Florida Gulf Coast Athletics · Inside Alico Arena",
+      "https://fgcuathletics.com/sports/2014/8/16/alicoarena.aspx"
+    ],
+    "courts10-84": [
+      "Jacksonville Athletics · The 1969–70 Dolphins in the Hall of Fame",
+      "https://judolphins.com/honors/hall-of-fame/1969-70-mens-basketball-team/88"
+    ],
+    "courts10-85": [
+      "Jacksonville Athletics · The Dolphins win at Florida Gulf Coast",
+      "https://judolphins.com/news/2016/3/13/3_13_2016_16946.aspx"
+    ],
+    "courts10-186": [
+      "Jacksonville Athletics · Swisher Gymnasium history",
+      "https://judolphins.com/facilities/swisher-gymnasium/3"
+    ],
+    "courts10-87": [
+      "Lipscomb Athletics · Lipscomb plays Texas in New York",
+      "https://lipscombsports.com/news/2019/4/4/IMPORTED_STORY_15944_15944"
+    ],
+    "courts10-88": [
+      "Lipscomb Athletics · Rhonda Stewart’s Hall of Fame profile",
+      "https://lipscombsports.com/honors/hall-of-fame/rhonda-stewart/53"
+    ],
+    "courts10-89": [
+      "Lipscomb Athletics · The first home game at Allen Arena",
+      "https://lipscombsports.com/sports/2020/4/14/_132313645198896949"
+    ],
+    "courts10-90": [
+      "Queens Athletics · Soce Faye in the Royals Hall of Fame",
+      "https://queensathletics.com/honors/royals-hall-of-fame/soce--faye/40"
+    ],
+    "courts10-191": [
+      "Queens Athletics · The Queens thousand-point club",
+      "https://queensathletics.com/sports/2017/1/5/womens-basketball-1-000-point-club"
+    ],
+    "courts10-92": [
+      "Queens Athletics · Inside the Levine Center",
+      "https://queensathletics.com/facilities/levine-center/47"
+    ],
+    "courts10-193": [
+      "Stetson Athletics · The Hatters beat Austin Peay",
+      "https://gohatters.com/news/2024/3/11/stetson-mens-basketball-is-going-dancing-after-winning-first-asun-championship.aspx"
+    ],
+    "courts10-94": [
+      "Stetson Athletics · Victoria McGowan joins the ASUN Hall of Fame",
+      "https://gohatters.com/news/2025/5/22/womens-basketball-victoria-mcgowen-named-to-2025-asun-hall-of-fame-class.aspx"
+    ],
+    "courts10-95": [
+      "Stetson Athletics · Opening the Edmunds Center",
+      "https://gohatters.com/facilities/insight-credit-union-arena-at-edmunds-center/1"
+    ],
+    "courts10-196": [
+      "North Florida Athletics · North Florida looks back at home attendance",
+      "https://unfospreys.com/news/2015/7/7/MBB_0707150401"
+    ],
+    "courts10-97": [
+      "North Florida Athletics · Nancy Miller in the UNF Hall of Fame",
+      "https://unfospreys.com/honors/hall-of-fame/nancy-miller/20/kiosk"
+    ],
+    "courts10-98": [
+      "North Florida Athletics · UNF Arena history",
+      "https://unfospreys.com/facilities/unf-arena/54"
+    ]
+  }
+}
