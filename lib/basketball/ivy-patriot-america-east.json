@@ -1,0 +1,1684 @@
+{
+  "schools": {
+    "american-university": {
+      "label": "American",
+      "name": "American University",
+      "color": "#E0263C"
+    },
+    "boston-university": {
+      "label": "Boston University",
+      "name": "Boston University",
+      "color": "#CC0000"
+    },
+    "bucknell-university": {
+      "label": "Bucknell",
+      "name": "Bucknell University",
+      "color": "#003865"
+    },
+    "colgate-university": {
+      "label": "Colgate",
+      "name": "Colgate University",
+      "color": "#821019"
+    },
+    "college-of-the-holy-cross": {
+      "label": "Holy Cross",
+      "name": "College of the Holy Cross",
+      "color": "#582C83"
+    },
+    "lafayette-college": {
+      "label": "Lafayette",
+      "name": "Lafayette College",
+      "color": "#822433"
+    },
+    "lehigh-university": {
+      "label": "Lehigh",
+      "name": "Lehigh University",
+      "color": "#653819"
+    },
+    "loyola-university-maryland": {
+      "label": "Loyola Maryland",
+      "name": "Loyola University Maryland",
+      "color": "#006848"
+    },
+    "brown-university": {
+      "label": "Brown",
+      "name": "Brown University",
+      "color": "#4E3629"
+    },
+    "columbia-university-barnard-college": {
+      "label": "Columbia",
+      "name": "Columbia University-Barnard College",
+      "color": "#7BA4DB"
+    },
+    "cornell-university": {
+      "label": "Cornell",
+      "name": "Cornell University",
+      "color": "#B31B1B"
+    },
+    "dartmouth-college": {
+      "label": "Dartmouth",
+      "name": "Dartmouth College",
+      "color": "#00693E"
+    },
+    "harvard-university": {
+      "label": "Harvard",
+      "name": "Harvard University",
+      "color": "#A51C30"
+    },
+    "princeton-university": {
+      "label": "Princeton",
+      "name": "Princeton University",
+      "color": "#EE7F2D"
+    },
+    "university-of-pennsylvania": {
+      "label": "Penn",
+      "name": "University of Pennsylvania",
+      "color": "#990000"
+    },
+    "yale-university": {
+      "label": "Yale",
+      "name": "Yale University",
+      "color": "#00356B"
+    },
+    "binghamton-university": {
+      "label": "Binghamton",
+      "name": "Binghamton University",
+      "color": "#005A43"
+    },
+    "bryant-university": {
+      "label": "Bryant",
+      "name": "Bryant University",
+      "color": "#000000"
+    },
+    "new-jersey-institute-of-technology": {
+      "label": "NJIT",
+      "name": "New Jersey Institute of Technology",
+      "color": "#CC0000"
+    },
+    "university-at-albany": {
+      "label": "UAlbany",
+      "name": "University at Albany",
+      "color": "#46166B"
+    },
+    "university-of-maine": {
+      "label": "Maine",
+      "name": "University of Maine",
+      "color": "#002A5B"
+    },
+    "university-of-maryland-baltimore-county": {
+      "label": "UMBC",
+      "name": "University of Maryland, Baltimore County",
+      "color": "#000000"
+    },
+    "university-of-massachusetts-lowell": {
+      "label": "UMass Lowell",
+      "name": "University of Massachusetts Lowell",
+      "color": "#1257D1"
+    },
+    "university-of-new-hampshire": {
+      "label": "New Hampshire",
+      "name": "University of New Hampshire",
+      "color": "#041E42"
+    },
+    "university-of-vermont": {
+      "label": "Vermont",
+      "name": "University of Vermont",
+      "color": "#154734"
+    }
+  },
+  "articles": {
+    "american-university-men": {
+      "school": "american-university",
+      "title": "Forty minutes without a seat",
+      "deck": "Garrison Carr played every second of American’s breakthrough against Colgate.",
+      "refs": [
+        "northeast-100"
+      ],
+      "body": [
+        "When a substitute checks in, one player usually heads over to the bench for a drink and a chance to watch the game unfold. Garrison Carr had to wait until the whole thing was over.",
+        "Carr played all 40 minutes of the 2008 Patriot League final, his tenth full game that season. He even led American with five rebounds. When the Eagles finished off Colgate 52–46, there was a new destination on the schedule for the first time in school history. American was going to the Division I NCAA tournament."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "american-university-women": {
+      "school": "american-university",
+      "title": "Five days in March",
+      "deck": "Emily Kinneston’s academic honor and a championship shared a week on American’s calendar.",
+      "refs": [
+        "northeast-101"
+      ],
+      "body": [
+        "On March 6, 2018, American fans had a reason to congratulate Emily Kinneston between classes. The Patriot League had named her its women’s basketball Scholar-Athlete of the Year. An Eagle had won the honor two years running.",
+        "Five days later the congratulations called for a much bigger room. In Bender Arena, American beat Navy 58–49 for the program’s second Patriot League title. Imagine getting to celebrate with the people who’d seen you do the work in both places."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "boston-university-men": {
+      "school": "boston-university",
+      "title": "A senior’s last trip to Hamilton",
+      "deck": "Max Mahoney brought Boston University its first Patriot League tournament title on the top seed’s floor.",
+      "refs": [
+        "northeast-103"
+      ],
+      "body": [
+        "A three-point lead in somebody else’s gym can feel awfully small. On March 11, 2020, that was the distance between Boston University and top-seeded Colgate when the Patriot League championship game ended in Hamilton.",
+        "Senior Max Mahoney had scored 18 points, collected ten rebounds and set up four more baskets. He went home with the tournament MVP award. The 64–61 win gave Boston University its first Patriot League tournament title."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "boston-university-women": {
+      "school": "boston-university",
+      "title": "The name on the Scarlet Key",
+      "deck": "Debbie Miller kept turning up at the top of the Terriers’ lists.",
+      "refs": [
+        "northeast-4"
+      ],
+      "body": [
+        "Start in the BU Hall of Fame with Debra Miller Palmore. A few lines into her biography you’ll meet the player her teammates knew as Debbie Miller, a forward who led the Terriers in scoring and rebounding every season she played.",
+        "Her teammates saw her collect the team MVP award year after year. In 1981 she also received the university’s Scarlet Key. Five years later, the Hall of Fame made a place for her in the class of 1986."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "bucknell-university-men": {
+      "school": "bucknell-university",
+      "title": "One senior in a Kansas-sized moment",
+      "deck": "Chris Niesz was the only senior on the Bucknell team that beat Kansas.",
+      "refs": [
+        "northeast-106"
+      ],
+      "body": [
+        "Pick a player from each class to tell you about March 18, 2005. Among the juniors you could choose either Bucknell captain, Kevin Bettencourt or Charles Lee. Among the sophomores you’d have plenty of company, too.",
+        "For a senior’s view you’d have to find Chris Niesz. He was the only one on the roster. When Bucknell beat Kansas 64–63, the one player whose college career was certain to end that spring got another game."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "bucknell-university-women": {
+      "school": "bucknell-university",
+      "title": "Three straight years on the first team",
+      "deck": "Jennifer Walz Lapioli left Bucknell with a scoring milestone and a remarkable academic streak.",
+      "refs": [
+        "northeast-7"
+      ],
+      "body": [
+        "Jennifer Walz was the first woman to score 2,000 points for Bucknell. Imagine how many afternoons in the gym it takes to be the first person at your school to reach that number.",
+        "Now try fitting in the afternoons in the library. For three consecutive years she made the Academic All-America first team. When the Bucknell Hall of Fame welcomed Jennifer Walz Lapioli in 1999, it had good reason to leave room for both achievements."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "colgate-university-men": {
+      "school": "colgate-university",
+      "title": "The other number beside 1,666",
+      "deck": "Jordan Burns shares a scoring total with a Colgate pioneer. His passes put him in a class of his own.",
+      "refs": [
+        "northeast-109",
+        "northeast-210"
+      ],
+      "body": [
+        "Jordan Burns finished at Colgate with 1,666 points. Across the aisle in the women’s record books, Sarah Cashman Gersky had arrived at precisely the same total.",
+        "For a fuller picture of Burns, find the column marked assists. When he graduated, his 503 led every player in Colgate men’s history. That’s more than 500 times a teammate had the pleasure of seeing the ball come through the net after a pass from Burns."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "colgate-university-women": {
+      "school": "colgate-university",
+      "title": "The first thousand in Hamilton",
+      "deck": "Sarah Cashman Gersky gave Colgate’s women a new milestone to celebrate.",
+      "refs": [
+        "northeast-210",
+        "northeast-109"
+      ],
+      "body": [
+        "Imagine keeping the books for Colgate’s women and waiting for someone to reach a thousand career points. Sarah Cashman Gersky gave the crowd its first chance.",
+        "A co-captain as a senior, she finished as the program’s leading scorer with 1,666 points. That number makes a good question for a longtime Colgate fan. Which men’s player finished with exactly as many? Look for Jordan Burns on the other side of the record book."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "college-of-the-holy-cross-men": {
+      "school": "college-of-the-holy-cross",
+      "title": "A freshman called Bob Cousy",
+      "deck": "Holy Cross won a national championship while a future Boston favorite was still finding his way around Worcester.",
+      "refs": [
+        "northeast-112"
+      ],
+      "body": [
+        "There’s a short stretch between the New York playgrounds and Boston Garden in the story of Bob Cousy. It runs right through Worcester.",
+        "In 1947, when Holy Cross won the NCAA championship, Cousy was a freshman contributing to a team of older classmates. He belonged to the class of 1950. Imagine arriving at college, learning your way to the gym and ending your first season with a national title to defend."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "college-of-the-holy-cross-women": {
+      "school": "college-of-the-holy-cross",
+      "title": "A bookend for Amy O’Brien",
+      "deck": "A Patriot League championship marked both ends of a Holy Cross career.",
+      "refs": [
+        "northeast-113"
+      ],
+      "body": [
+        "Amy O’Brien could tell a new Holy Cross teammate what winning a Patriot League title felt like almost as soon as she stopped being a newcomer herself. The Crusaders won in 1996, her first season.",
+        "They won again in 1998 and 1999. By that last spring O’Brien was a senior, and Holy Cross named her Crusader of the Year. Think how many teammates got to share their first championship with her along the way."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "lafayette-college-men": {
+      "school": "lafayette-college",
+      "title": "A sophomore in charge at Kirby",
+      "deck": "Nick Lindner made nine shots on a night when Lafayette needed every one.",
+      "refs": [
+        "northeast-115"
+      ],
+      "body": [
+        "Give a point guard 13 shots in an empty gym and ask him to make nine. Then fill the seats at Kirby Sports Center, put American across from him and offer a Patriot League championship to the winner.",
+        "In March 2015, Lafayette sophomore Nick Lindner went nine for 13 and finished with 25 points. In front of their own crowd in Easton, the Leopards held on 65–63."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "lafayette-college-women": {
+      "school": "lafayette-college",
+      "title": "Mo at the other end",
+      "deck": "A Lafayette scorer gave her teammates hundreds of extra chances to have the ball.",
+      "refs": [
+        "northeast-116"
+      ],
+      "body": [
+        "The number that jumps out of Maureen McManus’ Lafayette biography is 626. That’s how many points the player known as Mo squeezed into a single season.",
+        "Follow her away from the basket where she did all that scoring and another number comes into view. McManus hauled in 783 rebounds over her career. When the Hall of Fame welcomed her in 1997, ten years after graduation, there was a whole second story to tell about the shots that missed."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "lehigh-university-men": {
+      "school": "lehigh-university",
+      "title": "Thirty points for a first",
+      "deck": "C.J. McCollum helped Lehigh make a little school history in Greensboro.",
+      "refs": [
+        "northeast-118"
+      ],
+      "body": [
+        "For every Lehigh graduate who had waited to see the Mountain Hawks win an NCAA tournament game, the first one came against a team with a No. 2 next to its name.",
+        "In Greensboro in March 2012, junior C.J. McCollum scored 30 against Duke. Lehigh won 75–70. Picture the calls back to Bethlehem that night, each one giving somebody a chance to be the first to tell a fellow graduate the news."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "lehigh-university-women": {
+      "school": "lehigh-university",
+      "title": "A thousand and then some",
+      "deck": "Shawn Steward put the first four-digit scoring total in Lehigh women’s history.",
+      "refs": [
+        "northeast-319"
+      ],
+      "body": [
+        "When Shawn Steward reached a thousand points, the Lehigh women’s program had to make room for a new kind of list. At first there was just one name on it.",
+        "Steward kept going for another 638 points. Four times the East Coast Conference put her on its first team. You can find her today in the Lehigh Hall of Fame under Shawn Steward Butler, the first entry in a club every new scorer can aspire to join."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "loyola-university-maryland-men": {
+      "school": "loyola-university-maryland",
+      "title": "Seven in a row in Bridgeport",
+      "deck": "Robert Olson gave Loyola a way back against Fairfield.",
+      "refs": [
+        "northeast-121"
+      ],
+      "body": [
+        "Down 15 in the second half on the road, Loyola Maryland needed someone to string a few baskets together. In Bridgeport in January 2012, Robert Olson strung together seven points all by himself.",
+        "Thirteen of his 15 points came after halftime. The Greyhounds made it all the way back to beat Fairfield 66–63. Imagine being a Loyola fan watching on television and trying to persuade a friend who’d switched channels to come back."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "loyola-university-maryland-women": {
+      "school": "loyola-university-maryland",
+      "title": "Mary Rieman’s crowded calendar",
+      "deck": "Three sports and two milestones filled a Loyola career.",
+      "refs": [
+        "northeast-22"
+      ],
+      "body": [
+        "The sports line on Mary Rieman’s Loyola Hall of Fame entry takes a moment to read. Basketball, lacrosse and volleyball all found a place in her college years.",
+        "Even the basketball line needs extra room. Rieman became the first Loyola woman to pass a thousand points and a thousand rebounds. Ten years after the class of 1979 graduated, the Hall welcomed a player three sets of teammates could claim as their own."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "brown-university-men": {
+      "school": "brown-university",
+      "title": "A little help getting to ten",
+      "deck": "Jason Forte needed his Brown teammates for the last column of a rare triple-double.",
+      "refs": [
+        "northeast-224"
+      ],
+      "body": [
+        "Jason Forte scored 11 points and grabbed 12 rebounds against Dartmouth on Feb. 27, 2004. For the third part of a triple-double, there was only so much he could do on his own.",
+        "Ten times a Brown teammate finished the play after a pass from Forte. The ten assists made him just the second player credited with a triple-double in Ivy League history. The league named him its Player of the Year that spring."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "brown-university-women": {
+      "school": "brown-university",
+      "title": "Twenty twice in a row",
+      "deck": "Justine Gaziano took a scorer’s touch from Massachusetts to Providence and on to Virginia.",
+      "refs": [
+        "northeast-125"
+      ],
+      "body": [
+        "It’s a long way from Natick, Massachusetts, to Farmville, Virginia. In November 2019, somebody following Justine Gaziano from her hometown could open Brown’s account of a Saturday at Longwood and find her name right in the headline.",
+        "Brown lost 86–76. Gaziano, a senior guard, led everyone in the gym with 22 points, hitting three times from beyond the arc. For a second straight game she’d given the people following along back home more than 20 reasons to cheer."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "columbia-university-barnard-college-men": {
+      "school": "columbia-university-barnard-college",
+      "title": "Nine points between two eras",
+      "deck": "Columbia’s scoring list puts Jim McMillian and Buck Jenkins almost shoulder to shoulder.",
+      "refs": [
+        "northeast-227"
+      ],
+      "body": [
+        "A Columbia fan who watched Jim McMillian finish his college career in 1970 had a long wait to see Buck Jenkins take the floor. Jenkins’ first season was 1989–90.",
+        "The distance between them in the Columbia record book fits into a few trips down the court. McMillian scored 1,758 points. Jenkins finished in 1993 with 1,767.",
+        "Ask a fan from each era to pick the nine points they remember best. You might get an entire afternoon of basketball in Morningside Heights."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "columbia-university-barnard-college-women": {
+      "school": "columbia-university-barnard-college",
+      "title": "The first entry that starts with a two",
+      "deck": "Abbey Hsu carried Columbia’s scoring list into new territory.",
+      "refs": [
+        "northeast-28"
+      ],
+      "body": [
+        "Read up the Columbia women’s scoring table from Ula Lysniak’s 1,447 to Camille Zimmerman’s 1,973. Then move your finger one line higher and watch the first digit change.",
+        "Abbey Hsu finished her Columbia career in 2024 with 2,126 points. For the first time, someone keeping track of a Lion’s career total had to write a two in the thousands column.",
+        "There’s a little history lesson in those three lines. Each name gives a different generation of fans a reason to remember the walk to Levien."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "cornell-university-men": {
+      "school": "cornell-university",
+      "title": "A second half worth one more",
+      "deck": "Cornell’s ticket to the Sweet Sixteen came in two remarkably even installments.",
+      "refs": [
+        "northeast-30"
+      ],
+      "body": [
+        "Cover up the second half of Cornell’s score against Wisconsin on March 21, 2010. The Big Red had 43 at the break and a dozen points to spare. What would you tell the team in the locker room?",
+        "Whatever the conversation, Cornell came out and scored 44 more. Wisconsin picked up its pace, too, going from 31 to 38. At 87–69, the Big Red had a trip to the Sweet Sixteen and two halves of film worth keeping."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "cornell-university-women": {
+      "school": "cornell-university",
+      "title": "Two uniforms for Jeomi Maduka",
+      "deck": "Cornell’s basketball player of the year had a second place to compete.",
+      "refs": [
+        "northeast-131"
+      ],
+      "body": [
+        "If you only watched Jeomi Maduka in a Cornell basketball uniform, you saw the Ivy League Rookie of the Year in 2006 and its Player of the Year in 2008. You still missed a good part of her college career.",
+        "Maduka also competed for Cornell in track and field. Between the two sports she earned first-team All-Ivy recognition 16 times. Imagine the fun of introducing a friend from the basketball crowd to the athlete you’d been cheering for at track meets."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "dartmouth-college-men": {
+      "school": "dartmouth-college",
+      "title": "Eighty games under the basket",
+      "deck": "Rudy LaRusso’s Dartmouth rebounding numbers invite a little arithmetic.",
+      "refs": [
+        "northeast-133"
+      ],
+      "body": [
+        "Give Rudy LaRusso 15 rebounds in every one of the 80 games listed beside his name in Dartmouth’s record book. You’re still 39 short.",
+        "From 1956 to 1959, LaRusso collected 1,239 rebounds for Dartmouth. To get a sense of that average, try following the next 15 shots that miss. Count how many different people get to the ball first. Now imagine the same player coming up with that many in a single game, winter after winter."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "dartmouth-college-women": {
+      "school": "dartmouth-college",
+      "title": "All 45 minutes at Navy",
+      "deck": "Victoria Page’s busiest night of the week came with a career high.",
+      "refs": [
+        "northeast-34"
+      ],
+      "body": [
+        "When the game at Navy went past 40 minutes, Victoria Page had already played every one of them. She stayed on the floor for all five more and finished Dartmouth’s win with a career-high 26 points.",
+        "Two days later at Bucknell she scored 15, ten of them after halftime. By Monday the Ivy League had named the senior its Player of the Week. The part of the award worth remembering might be those five minutes when nobody could give her a breather."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "harvard-university-men": {
+      "school": "harvard-university",
+      "title": "A first against the top ten",
+      "deck": "Harvard brought a season of winning at home to a national audience against New Mexico.",
+      "refs": [
+        "northeast-136"
+      ],
+      "body": [
+        "At home in 2012–13, Tommy Amaker’s Harvard team went 13–1. The people who had been squeezing into the gym all winter already knew what that group could do together.",
+        "Then came a third-seeded New Mexico team ranked tenth in the country. Harvard won 68–62 in the NCAA tournament, the program’s first victory against a top-ten opponent. Imagine the delight of the regulars getting to tell their friends how long they’d been watching this team."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "harvard-university-women": {
+      "school": "harvard-university",
+      "title": "The first sixteen belonged to Harvard",
+      "deck": "Allison Feaster and the Crimson changed what a tournament bracket could mean in 1998.",
+      "refs": [
+        "northeast-137"
+      ],
+      "body": [
+        "A child filling out a bracket can put a No. 16 through to the next round with one stroke of a pencil. Until 1998, no team seeded there had beaten a No. 1 in either Division I NCAA basketball tournament.",
+        "Allison Feaster led Harvard past Stanford that spring. Years later, after a professional playing career, she joined the Boston Celtics to help develop players. Imagine having a teacher who could point to the very first time somebody made that unlikely pencil mark come true."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "princeton-university-men": {
+      "school": "princeton-university",
+      "title": "The game before UCLA",
+      "deck": "Princeton’s 1996 bracket has a Pennsylvania stop worth remembering.",
+      "refs": [
+        "northeast-39"
+      ],
+      "body": [
+        "Start one line before the famous score in Indianapolis. To get into the 1996 NCAA tournament, Princeton first had to meet Penn at Stabler Arena in Bethlehem. The Tigers won the Ivy playoff 63–56.",
+        "Then came the trip to the RCA Dome and a 43–41 win over fourth-seeded UCLA. It’s possible to tell the whole story of that upset and never mention the people in Pennsylvania who watched Princeton earn the right to try."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "princeton-university-women": {
+      "school": "princeton-university",
+      "title": "Two names in the headline",
+      "deck": "Meyers and Chen gave Princeton a March night to remember against Kentucky.",
+      "refs": [
+        "northeast-240"
+      ],
+      "body": [
+        "When Princeton wrote up its NCAA tournament win over Kentucky on March 19, 2022, the school made room in the headline for two names, Abby Meyers and Kaitlyn Chen.",
+        "There’s a good way to revisit that 69–62 win with a friend. Take one player apiece and follow her even when the other has the ball. Watch who draws a defender away and who steps into the space she leaves behind. Compare notes at the next whistle."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-pennsylvania-men": {
+      "school": "university-of-pennsylvania",
+      "title": "Four games in North Carolina",
+      "deck": "Penn took the long way to Salt Lake City in 1979.",
+      "refs": [
+        "northeast-42"
+      ],
+      "body": [
+        "In Raleigh, ninth-seeded Penn beat Iona by four and top-seeded North Carolina by one. The Quakers’ reward was another weekend in the same state.",
+        "In Greensboro, Penn beat Syracuse 84–76 and St. John’s 64–62. Four wins in ten calendar days, all in North Carolina, sent the Quakers to the Final Four.",
+        "Find Salt Lake City on a map. After all those short trips between gyms, a Penn fan following along had some serious traveling to do."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-pennsylvania-women": {
+      "school": "university-of-pennsylvania",
+      "title": "The extra 415",
+      "deck": "Diana Caramanico kept finding ways to score after crossing a line no Penn woman had reached.",
+      "refs": [
+        "northeast-43"
+      ],
+      "body": [
+        "When Diana Caramanico became the first woman in Penn basketball history to score 2,000 points, she still had enough baskets ahead of her to fill a pretty good season.",
+        "She finished with 2,415. When Penn profiled her for its Hall of Fame, that total stood at the top of both the Ivy League and Philadelphia Big 5 lists. It’s a rare player who can give fans across a whole league and across one city the same answer to a trivia question."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "yale-university-men": {
+      "school": "yale-university",
+      "title": "Eleven quiet moments against Baylor",
+      "deck": "Makai Mason gave Yale a perfect afternoon at the line in his biggest scoring game yet.",
+      "refs": [
+        "northeast-145"
+      ],
+      "body": [
+        "A free throw gives a shooter a little time to think. In an NCAA tournament game, that might be the last thing a sophomore wants.",
+        "Against Baylor in 2016, Yale’s Makai Mason went to the line for 11 shots. He made all 11. They were part of a 31-point performance in a Yale victory, the most a Bulldog had scored in an NCAA tournament game to that point.",
+        "Imagine how long the pause before that last shot must have felt."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "yale-university-women": {
+      "school": "yale-university",
+      "title": "The last game went Yale’s way",
+      "deck": "A championship in Arkansas gave the Ivy League a postseason first.",
+      "refs": [
+        "northeast-146"
+      ],
+      "body": [
+        "A team that keeps winning in March eventually runs out of opponents. On March 29, 2018, Allison Guth’s Yale women reached that happy ending on the road at Central Arkansas.",
+        "The Bulldogs won the Women’s Basketball Invitational 54–50. No Ivy League women’s basketball team had won a postseason tournament before. Think of the small pleasure of packing a uniform for the trip home knowing you’d played every game the tournament could offer."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "binghamton-university-men": {
+      "school": "binghamton-university",
+      "title": "Sixty-three seasons to get here",
+      "deck": "Binghamton’s first NCAA invitation came in front of the people who’d waited for it.",
+      "refs": [
+        "northeast-148"
+      ],
+      "body": [
+        "On March 14, 2009, Binghamton had the defending America East champions coming to Vestal. UMBC knew the way from a conference final to the NCAA tournament. The Bearcats had been playing basketball for 63 years without making that trip.",
+        "Junior guard Emanuel Mayben contributed 45 points across three tournament wins. When the last one ended 61–51, the Bearcats could finally take a question home to their fans. Where should we meet to watch the selection show?"
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "binghamton-university-women": {
+      "school": "binghamton-university",
+      "title": "Four years on the list",
+      "deck": "Andrea Holmes made a habit of giving America East coaches a reason to remember Memphis.",
+      "refs": [
+        "northeast-49"
+      ],
+      "body": [
+        "A freshman from Memphis arrived at Binghamton in 2008 and earned all-conference recognition. The following winter Andrea Holmes did it again. Then again. Then once more as a senior.",
+        "Holmes scored 1,557 points in those four years. Ten years after she graduated, Binghamton welcomed her into its Hall of Fame. Every class that shared the court with her could claim at least one season alongside an all-conference guard."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "bryant-university-men": {
+      "school": "bryant-university",
+      "title": "Eighteen after halftime",
+      "deck": "Charles Pride saved nearly all of his scoring for the finish of Bryant’s first NEC regular-season title.",
+      "refs": [
+        "northeast-151"
+      ],
+      "body": [
+        "Take a look at Charles Pride’s 20 points against Wagner and try guessing how many he had at halftime. Two.",
+        "In front of a sold-out Chace Athletic Center in February 2022, Pride scored 18 in the second half. Peter Kiss finished with 23 for the Bulldogs. Bryant beat Wagner 78–70 to secure its first Northeast Conference regular-season championship.",
+        "Imagine the second conversation in the stands between two friends who’d spent halftime wondering when Pride would get going."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "bryant-university-women": {
+      "school": "bryant-university",
+      "title": "Two firsts for Sue Crisafi",
+      "deck": "A guard from Bryant’s class of 1984 gave the school two new entries in its record books.",
+      "refs": [
+        "northeast-52"
+      ],
+      "body": [
+        "Susan Crisafi led Bryant in scoring in each of her last three seasons. Along the way she became the first woman in the basketball program to reach a thousand points. By graduation she’d pushed the total to 1,267.",
+        "The other first in her Hall of Fame biography belongs to the whole school. Crisafi was Bryant’s first Academic All-American. Every sport on campus has a reason to remember the guard who went first."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "new-jersey-institute-of-technology-men": {
+      "school": "new-jersey-institute-of-technology",
+      "title": "Twelve thousand witnesses in Ann Arbor",
+      "deck": "Three Highlanders accounted for 54 points on a day Michigan fans came to know NJIT.",
+      "refs": [
+        "northeast-154"
+      ],
+      "body": [
+        "There were 12,226 people in Michigan’s Crisler Center when NJIT came to visit in December 2014. How many of them could have named three Highlanders before the opening tip?",
+        "By the end of the afternoon they’d had plenty of chances to hear the names. Sophomore Damon Lynn scored 20. Juniors Ky Howard and Winfield Willis added 17 apiece. The Highlanders beat Michigan 72–70.",
+        "For a young fan learning where NJIT was, that was a pretty good introduction to Newark."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "new-jersey-institute-of-technology-women": {
+      "school": "new-jersey-institute-of-technology",
+      "title": "The ninth and the first",
+      "deck": "Kelly Guarino joined an exclusive club on the road and started another one for NJIT women.",
+      "refs": [
+        "northeast-155"
+      ],
+      "body": [
+        "On Feb. 2 at Liberty, Kelly Guarino became the ninth player in NJIT women’s basketball history to reach a thousand points. The guard from Thiells, New York, had eight predecessors to look up in the record book.",
+        "When she earned ASUN Scholar-Athlete of the Year honors, she could look across campus to baseball and track for company. She was the first woman from any NJIT sport to win that conference honor."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-at-albany-men": {
+      "school": "university-at-albany",
+      "title": "A first in Dayton",
+      "deck": "Will Brown wanted Albany to make its size count against Mount St. Mary’s.",
+      "refs": [
+        "northeast-157"
+      ],
+      "body": [
+        "When UAlbany coach Will Brown looked back on the Great Danes’ game against Mount St. Mary’s in March 2014, he singled out how important it had been for his team to play big.",
+        "To see what a coach means by that, watch the space under the rim before a shot comes down. Who already has a place to stand? Who has to go around somebody?",
+        "Albany won 71–64 in Dayton. For the first time, the Great Danes were moving on after an NCAA tournament win."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-at-albany-women": {
+      "school": "university-at-albany",
+      "title": "The last first for a senior class",
+      "deck": "Albany’s most successful class yet found one more thing to do together.",
+      "refs": [
+        "northeast-158"
+      ],
+      "body": [
+        "By the time the Great Danes met Florida, they’d already won 15 of 16 America East games. Shereesha Richards and Imani Tate helped lead a team whose seniors would leave with more wins than any class before them.",
+        "What could they still do that nobody else at Albany had done? Win a Division I women’s NCAA tournament game.",
+        "The twelfth-seeded Great Danes beat fifth-seeded Florida 61–59. The season ended at 28–5, tying a school record, with one result all their own."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-maine-men": {
+      "school": "university-of-maine",
+      "title": "When the freshmen drew the crowd",
+      "deck": "Maine fans got an early look at the team that would fill The Pit.",
+      "refs": [
+        "northeast-60"
+      ],
+      "body": [
+        "In the 1950s, Maine’s freshman basketball games sometimes drew more people to Memorial Gym than the varsity games did. By the end of the decade, good luck finding an empty seat for the varsity.",
+        "The 1959–60 Black Bears had Skip Chappelle and Don Sturgeon from Old Town, Wayne Champeon from Greenville and Jon Ingalls from Bangor alongside Larry Schiner from Massachusetts. Coach Brian McCall’s team went 19–4.",
+        "Imagine being a neighbor who could remember watching one of those players before even the freshman crowd found him."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-maine-women": {
+      "school": "university-of-maine",
+      "title": "The passer behind a two-point upset",
+      "deck": "Amy Vachon led Maine to four NCAA tournaments and kept finding a teammate to finish the play.",
+      "refs": [
+        "northeast-161"
+      ],
+      "body": [
+        "Pick any of Amy Vachon’s four seasons at Maine and you can count on two things. The Black Bears went to the NCAA tournament, and Vachon led them in assists.",
+        "For a night that brings those two parts of her career together, go back to 1999. Maine edged Stanford 60–58 in the NCAA tournament.",
+        "In a game decided by one basket, there’s a good reason to watch a replay all the way back to the hands that delivered the pass."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-maryland-baltimore-county-men": {
+      "school": "university-of-maryland-baltimore-county",
+      "title": "Twenty-one apiece",
+      "deck": "At halftime against Virginia, UMBC still had a whole half of history to write.",
+      "refs": [
+        "northeast-63",
+        "northeast-463",
+        "northeast-137"
+      ],
+      "body": [
+        "Stop the clock halfway through UMBC’s 2018 NCAA tournament game against Virginia. Both teams have 21. If you’d been watching then, would you have guessed that one team would score 53 in the second half?",
+        "It was UMBC. Jairus Lyles made nine of 11 shots from the field and finished with 28 points. The Retrievers won 74–54, becoming the first No. 16 seed to beat a No. 1 in the Division I men’s tournament.",
+        "Twenty years earlier, Harvard’s women had opened that door against Stanford."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-maryland-baltimore-county-women": {
+      "school": "university-of-maryland-baltimore-county",
+      "title": "The long way to a first championship",
+      "deck": "UMBC’s women had to go through the entire top of the America East standings in 2007.",
+      "refs": [
+        "northeast-164"
+      ],
+      "body": [
+        "Put the America East standings on the table and cover up the first three teams. Ask a young fan which one they’d like to avoid in a tournament.",
+        "In 2007 the Retrievers beat all three. They got past third-place Vermont in the semifinals and then faced Hartford, the top seed and defending champion, for the title.",
+        "UMBC came home with its first conference championship. Nobody in America East women’s basketball had taken quite that route before."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-massachusetts-lowell-men": {
+      "school": "university-of-massachusetts-lowell",
+      "title": "Lowell’s own at the center of it",
+      "deck": "Leo Parent helped bring a national championship back to his hometown.",
+      "refs": [
+        "northeast-66"
+      ],
+      "body": [
+        "One of the players who helped Lowell beat Alaska Anchorage for the 1988 Division II national championship had a particularly short answer when somebody asked where he was from. Leo Parent was from Lowell.",
+        "A quarter century later the team came back to Costello for a celebration. The players on the floor that day gave their guests an 88–76 win over Assumption.",
+        "For a hometown champion, a reunion like that can feel a little like inviting the old team over to the house."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-massachusetts-lowell-women": {
+      "school": "university-of-massachusetts-lowell",
+      "title": "A date to circle in January",
+      "deck": "Chris Azzarito made the first thousand possible for Lowell women’s basketball.",
+      "refs": [
+        "northeast-67"
+      ],
+      "body": [
+        "On Jan. 17, 1984, against Southern Connecticut State, Chris Azzarito became the first woman to score a thousand points for Lowell. She had another 228 in her before graduation.",
+        "When the athletics Hall of Fame inducted her, she was the first member of the women’s basketball program to go in. Imagine being a young player walking past that name on the way to practice and knowing exactly when the first thousand happened."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-new-hampshire-men": {
+      "school": "university-of-new-hampshire",
+      "title": "The last of a dozen",
+      "deck": "Tanner Leissner reached a New Hampshire milestone on the road in Lowell.",
+      "refs": [
+        "northeast-369"
+      ],
+      "body": [
+        "If you’d been keeping track of Tanner Leissner’s rebounds at UMass Lowell, the first 11 would have made a fine night by themselves. The twelfth gave you a reason to save the page.",
+        "With that rebound Leissner became just the fifth New Hampshire player to collect 800. Think of all the different gyms that went into that total, and how fitting it was to finish the count with a dozen in one place."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-new-hampshire-women": {
+      "school": "university-of-new-hampshire",
+      "title": "Coming back to the same bench",
+      "deck": "Peyton Booth traded a captain’s responsibilities for a coach’s at New Hampshire.",
+      "refs": [
+        "northeast-70"
+      ],
+      "body": [
+        "As a player, Peyton Booth helped New Hampshire win the 2017 America East regular-season championship. Twice her teammates knew her as a captain.",
+        "In August 2019, a year after graduation, Booth joined the coaching staff. Her duties came to include recruiting and scheduling. Imagine getting to show a prospective player the places where you’d been a student yourself just a few semesters earlier. Some of the people you’d introduce her to might still remember your first visit."
+      ],
+      "sports": [
+        "women"
+      ]
+    },
+    "university-of-vermont-men": {
+      "school": "university-of-vermont",
+      "title": "Five more minutes in Worcester",
+      "deck": "Vermont’s first round against Syracuse needed an overtime that fans would revisit for years.",
+      "refs": [
+        "northeast-372"
+      ],
+      "body": [
+        "On March 18, 2005, two groups of fans in Worcester got an extra five minutes together. Fourth-seeded Syracuse and thirteenth-seeded Vermont had finished regulation even in the NCAA tournament.",
+        "The Catamounts won 60–57. Ten years later, when Vermont gathered up memories of that afternoon, T.J. Sorrentine’s three was still part of the conversation.",
+        "Ask a Vermont fan where they watched it. Then ask where they thought he was standing when he let it go."
+      ],
+      "sports": [
+        "men"
+      ]
+    },
+    "university-of-vermont-women": {
+      "school": "university-of-vermont",
+      "title": "A Catamount with three ways to help",
+      "deck": "Courtnay Pilypaitis brought a remarkable range of skills to Vermont’s first NCAA win.",
+      "refs": [
+        "northeast-173"
+      ],
+      "body": [
+        "To picture Courtnay Pilypaitis at Vermont, start with a player who could score nearly 2,000 points. Now give her 905 rebounds and more than 600 assists. All three totals belong to the same Catamount.",
+        "In 2009 and 2010 she helped Vermont win consecutive America East championships. The second trip to the NCAA tournament brought a first-round win over Wisconsin, the program’s first NCAA victory.",
+        "If you could watch just one possession, which end of the floor would you choose?"
+      ],
+      "sports": [
+        "women"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "school": "american-university",
+      "title": "Where the Eagles gather",
+      "deck": "Ask an American graduate about Bender Arena and the answer might begin with a cap and gown.",
+      "refs": [
+        "northeast-2"
+      ],
+      "body": [
+        "Basketball games, concerts and academic ceremonies have all brought people to Bender Arena. Ask your companions where they’d sit for each one. How close do you need to be to recognize a friend in a procession of graduates?",
+        "American announced plans to begin renovations in spring 2027. Check the latest game location while planning your visit, especially if you’re coming back to show someone your old seat."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Bender Arena",
+      "id": "american-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with American Athletics before traveling."
+    },
+    {
+      "school": "boston-university",
+      "title": "Why they call it The Roof",
+      "deck": "At Boston University you can stack two winter sports on top of each other.",
+      "refs": [
+        "northeast-105"
+      ],
+      "body": [
+        "A Terrier who invites you up to The Roof has an indoor seat in mind. Case Gym sits directly above Walter Brown Arena, the hockey rink below.",
+        "Imagine cutting a little window in the floor. How much of a basketball fast break would fit between the blue lines downstairs? Check the venue on your ticket before you set out to find this particular Boston view."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Case Gym",
+      "id": "boston-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Boston University Athletics before traveling."
+    },
+    {
+      "school": "bucknell-university",
+      "title": "Opening day took two games",
+      "deck": "Bucknell invited Lehigh to help break in Sojka Pavilion.",
+      "refs": [
+        "northeast-208"
+      ],
+      "body": [
+        "On Jan. 15, 2003, Bucknell opened its 4,000-seat basketball home with a doubleheader against Lehigh. The building honors a former university president who also taught biology.",
+        "If you get a chance to stay for two games, watch the changeover. A seat near the tunnel gives you a fine view of one team carrying the day’s news out and another coming in to make its own."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Sojka Pavilion",
+      "id": "bucknell-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Bucknell Athletics before traveling."
+    },
+    {
+      "school": "colgate-university",
+      "title": "A piece of the floor to take home",
+      "deck": "Colgate found a way for fans to keep a little of Cotterell Court.",
+      "refs": [
+        "northeast-11"
+      ],
+      "body": [
+        "When Colgate replaced the wood in the summer of 2016, it was the first complete change of floor since the building opened. The next year the school offered blocks of the original court to fans for $50 apiece.",
+        "If you could choose the piece, where would you want it from? A shooter might pick the corner. A parent might ask for the spot where a child first checked in."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Cotterell Court",
+      "id": "colgate-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Colgate Athletics before traveling."
+    },
+    {
+      "school": "college-of-the-holy-cross",
+      "title": "The seats that disappear",
+      "deck": "A 2016 renovation gave the Hart Center a movable lower bowl.",
+      "refs": [
+        "northeast-14"
+      ],
+      "body": [
+        "Start down near the basketball floor and look back up at the seats. In 2016 Holy Cross put retractable bleachers throughout the lower bowl and installed a new playing surface.",
+        "Try to spot where each bank of seats would tuck away. The building also welcomes volleyball, and part of the fun of a shared gym is figuring out how the same room can change shape."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Hart Center Arena",
+      "id": "college-of-the-holy-cross-basketball-visit",
+      "visit": "Check the venue and current ticket information with Holy Cross Athletics before traveling."
+    },
+    {
+      "school": "lafayette-college",
+      "title": "Two dates on College Hill",
+      "deck": "The first game at Lafayette’s arena came long before its dedication under the Kirby name.",
+      "refs": [
+        "northeast-117"
+      ],
+      "body": [
+        "Lafayette lists 2000 as the dedication year for Kirby Sports Center and 1973 as the opening year of its arena. Both dates belong in the story of the room.",
+        "On Dec. 1, 1973, the Leopards beat Gettysburg 79–70 in the first game. Ask an Easton fan how many different names they’ve used when arranging to meet someone here."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Kirby Sports Center",
+      "id": "lafayette-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Lafayette Athletics before traveling."
+    },
+    {
+      "school": "lehigh-university",
+      "title": "Three crowds in Bethlehem",
+      "deck": "John Denver and two college basketball opponents share a page in Lehigh’s arena guide.",
+      "refs": [
+        "northeast-20"
+      ],
+      "body": [
+        "Ask a Lehigh fan what Lafayette, Delaware State and John Denver have in common. All three brought big crowds to Stabler Arena.",
+        "Lehigh’s guide lists 5,206 for a men’s game against Lafayette in 2004 and 4,410 for a women’s game against Delaware State in 2016. The singer drew 6,718 in 1984. From your seat, try to work out where they put the extra chairs."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Stabler Arena",
+      "id": "lehigh-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Lehigh Athletics before traveling."
+    },
+    {
+      "school": "loyola-university-maryland",
+      "title": "Three courts hiding in one",
+      "deck": "Reitz Arena has a little more room than the game floor suggests.",
+      "refs": [
+        "northeast-23"
+      ],
+      "body": [
+        "When the Greyhounds play, about 2,100 people can watch one game at Reitz Arena. At practice there’s enough floor space to lay out three regulation basketball courts.",
+        "Try turning the game sideways in your imagination. Where would you put the middle court? The volleyball team can spread out across three courts here, too."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Reitz Arena",
+      "id": "loyola-university-maryland-basketball-visit",
+      "visit": "Check the venue and current ticket information with Loyola Maryland Athletics before traveling."
+    },
+    {
+      "school": "brown-university",
+      "title": "A name from the class of ’81",
+      "deck": "The story of Brown’s gym begins with a student remembered on Hope Street.",
+      "refs": [
+        "northeast-26"
+      ],
+      "body": [
+        "At 233 Hope Street in Providence, the name over the door belongs to Paul Bailey Pizzitola, Brown class of 1981. The university dedicated the building in his memory in April 1989.",
+        "Inside, the main gym has both bleachers and a balcony. Take a look from above if you can. It’s a good spot to see a play start on the side of the floor farthest from the ball."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Pizzitola Memorial Sports Center",
+      "id": "brown-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Brown Athletics before traveling."
+    },
+    {
+      "school": "columbia-university-barnard-college",
+      "title": "Two names on one floor",
+      "deck": "A court and a gym tell two Columbia graduation stories.",
+      "refs": [
+        "northeast-229"
+      ],
+      "body": [
+        "Head into Dodge Fitness Center on Columbia’s Morningside Heights campus and you’re looking for a gym named for Francis Levien, Columbia College class of 1926. The court honors Jonathan Schiller, class of 1969.",
+        "Both went on to Columbia Law School. If you’re settling a friendly argument about whether the game is at Schiller or Levien, you can give both sides the verdict they want."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Schiller Court at Levien Gymnasium",
+      "id": "columbia-university-barnard-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Columbia Athletics before traveling."
+    },
+    {
+      "school": "cornell-university",
+      "title": "A little fencing on the way to basketball",
+      "deck": "Bartels Hall gives several Cornell teams a common address.",
+      "refs": [
+        "northeast-32"
+      ],
+      "body": [
+        "Look for Bartels Hall first, then Newman Arena inside it. Cornell’s basketball and volleyball teams share the arena, and the building also houses a fencing salle, the room where fencers train.",
+        "Try watching the next defender’s front foot when a guard changes direction. There’s a question worth taking down the hall to the fencers. How far can you commit to one direction and still get back?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Newman Arena",
+      "id": "cornell-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Cornell Athletics before traveling."
+    },
+    {
+      "school": "dartmouth-college",
+      "title": "Where do you look first at Leede?",
+      "deck": "Dartmouth gave basketball fans a new view above center court.",
+      "refs": [
+        "northeast-35"
+      ],
+      "body": [
+        "Before the opening tip, look up at the ring of video screens over the floor. Dartmouth’s 2024 improvements also included video boards on the end walls and space for live statistics beside the scoreboard.",
+        "Give everyone in your group a player to follow for a few minutes. Then compare what you noticed with what the boards picked up. Who set the screen that got your shooter free?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Leede Arena",
+      "id": "dartmouth-college-basketball-visit",
+      "visit": "Check the venue and current ticket information with Dartmouth Athletics before traveling."
+    },
+    {
+      "school": "harvard-university",
+      "title": "The view from 1,636 seats",
+      "deck": "Harvard’s basketball home keeps its audience close.",
+      "refs": [
+        "northeast-38"
+      ],
+      "body": [
+        "The Ray and Estelle Lavietes Pavilion once went by the name Briggs Athletic Center. Harvard lists room for 1,636 spectators, with courtside seating and a lounge overlooking the playing floor.",
+        "Watch a timeout from your own angle. How much of the coach’s drawing can you follow just by watching where the players point when they stand up?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Lavietes Pavilion",
+      "id": "harvard-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Harvard Athletics before traveling."
+    },
+    {
+      "school": "princeton-university",
+      "title": "Look for the other Princeton gym",
+      "deck": "A walk between two buildings connects the Tigers to Bill Bradley’s playing days.",
+      "refs": [
+        "northeast-41"
+      ],
+      "body": [
+        "If you’ve come to Princeton hoping to picture Bill Bradley playing a home game, leave time to find Dillon Gym. That’s where his teams played. Jadwin opened in 1969.",
+        "Princeton wrestlers have used both buildings, and Jadwin houses their Class of 1958 Wrestling Room. A visit for basketball can turn into a short walking tour of two sports."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Jadwin Gymnasium",
+      "id": "princeton-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Princeton Athletics before traveling."
+    },
+    {
+      "school": "university-of-pennsylvania",
+      "title": "New Year’s Day at the Palestra",
+      "deck": "Penn and Yale opened a Philadelphia landmark with 41 points between them.",
+      "refs": [
+        "northeast-244"
+      ],
+      "body": [
+        "On Jan. 1, 1927, Penn beat Yale 26–15 in the first official event at the Palestra. Picture a Philadelphia family heading out on New Year’s Day to see the inside of the new gym.",
+        "Keep an eye on the combined score tonight. When the teams get to 41, check how much time is left. You’ve just seen a whole opening day’s worth of scoring."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "The Palestra",
+      "id": "university-of-pennsylvania-basketball-visit",
+      "visit": "Check the venue and current ticket information with Penn Athletics before traveling."
+    },
+    {
+      "school": "yale-university",
+      "title": "What holds the floor together?",
+      "deck": "A closer look at the maple under Yale’s baskets.",
+      "refs": [
+        "northeast-47"
+      ],
+      "body": [
+        "Inside Payne Whitney Gym, the amphitheater’s maple floor fits together with tongue-and-groove joints. Look for the narrow seams between the boards when you’re close to the court.",
+        "Now turn around and see how the room fits together. Of the 2,800 seats Yale lists, 1,500 stay put and 1,300 pull out. Can you spot the dividing line from where you’re sitting?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "John J. Lee Amphitheater",
+      "id": "yale-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Yale Athletics before traveling."
+    },
+    {
+      "school": "binghamton-university",
+      "title": "A thousand seats for classmates",
+      "deck": "Binghamton built room for a small town’s worth of students at a Bearcats game.",
+      "refs": [
+        "northeast-50"
+      ],
+      "body": [
+        "The Events Center opened in 2004. For basketball at Dr. Bai Lee Court, Binghamton lists 5,142 seats and a student section with room for more than a thousand.",
+        "Before the introductions, see if you can spot where the student section ends. Try again after a close finish when the rest of the building is standing with them."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Events Center",
+      "id": "binghamton-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Binghamton Athletics before traveling."
+    },
+    {
+      "school": "bryant-university",
+      "title": "The heart of campus in Smithfield",
+      "deck": "A seat at Chace puts you close to two seasons of Bryant sports.",
+      "refs": [
+        "northeast-53"
+      ],
+      "body": [
+        "Bryant’s campus guide puts Chace Athletic Center right in the middle of campus, with room for 2,600 at full capacity. In fall the volleyball team makes its home here. Basketball carries the room into winter.",
+        "Watch a high pass over a defender and imagine where it would cross the volleyball net. Would the player waiting underneath make a good setter?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Chace Athletic Center",
+      "id": "bryant-university-basketball-visit",
+      "visit": "Check the venue and current ticket information with Bryant Athletics before traveling."
+    },
+    {
+      "school": "new-jersey-institute-of-technology",
+      "title": "The walk from Fleisher to the WEC",
+      "deck": "Two buildings frame a change of seasons in Newark.",
+      "refs": [
+        "northeast-256"
+      ],
+      "body": [
+        "NJIT’s men finished their 2016–17 season at Fleisher Athletic Center by coming back from 17 down to beat USC Upstate. The next fall they invited Wagner to open the new Wellness and Events Center on Nov. 11.",
+        "Listen for the initials WEC around campus. Ask someone who knew Fleisher what they remember about the sound of that last comeback in the old gym."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Wellness and Events Center",
+      "id": "new-jersey-institute-of-technology-basketball-visit",
+      "visit": "Check the venue and current ticket information with NJIT Athletics before traveling."
+    },
+    {
+      "school": "university-at-albany",
+      "title": "When the court turned sideways",
+      "deck": "Returning Albany fans have a good reason to check their bearings.",
+      "refs": [
+        "northeast-459"
+      ],
+      "body": [
+        "When the building reopened as Broadview Center in fall 2023, even a fan who knew the way to every seat had some exploring to do. The basketball court had turned a quarter turn.",
+        "The baskets used to face each other along a north–south line. Now the floor runs east–west. Find the spot where an old baseline seat would have given you a view of midcourt."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Broadview Center",
+      "id": "university-at-albany-basketball-visit",
+      "visit": "Check the venue and current ticket information with UAlbany Athletics before traveling."
+    },
+    {
+      "school": "university-of-maine",
+      "title": "Find Skip on the floor",
+      "deck": "A hometown guard’s name gives visitors a way into the history of Memorial Gym.",
+      "refs": [
+        "northeast-62",
+        "northeast-60"
+      ],
+      "body": [
+        "Maine’s game-day guide gives you two names to remember. Memorial Gymnasium is the building. Skip Chappelle Court is the floor inside it. Chappelle came from nearby Old Town and played on the 1959–60 team.",
+        "If you’re meeting someone for the game, check the entrance information together. Maine lists one entrance for ticketed fans, a useful detail on a cold night in Orono."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Memorial Gymnasium",
+      "id": "university-of-maine-basketball-visit",
+      "visit": "Check the venue and current ticket information with Maine Athletics before traveling."
+    },
+    {
+      "school": "university-of-maryland-baltimore-county",
+      "title": "A morning at The Peak",
+      "deck": "UMBC fans set an attendance mark before lunch.",
+      "refs": [
+        "northeast-65"
+      ],
+      "body": [
+        "A championship game against Vermont brought 4,753 fans to the arena UMBC calls The Peak. The detail worth remembering when you plan a visit is the time of day. That crowd got together on a Saturday morning.",
+        "Check the tip time before making breakfast plans. Imagine how early you’d need to get moving to be the first of those thousands through the door."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Chesapeake Employers Insurance Arena",
+      "id": "university-of-maryland-baltimore-county-basketball-visit",
+      "visit": "Check the venue and current ticket information with UMBC Athletics before traveling."
+    },
+    {
+      "school": "university-of-massachusetts-lowell",
+      "title": "A gym with fewer than a thousand seats",
+      "deck": "Lowell’s renovation put the crowd right around the court.",
+      "refs": [
+        "northeast-168"
+      ],
+      "body": [
+        "Look for the building longtime fans remember as Costello Athletic Center. The 2019–20 renovation enclosed the basketball space, and the university lists just 957 seats.",
+        "Take a moment to listen for the first teammate calling out a screen. In a room this size you might get to hear the warning before you see the defender turn."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Kennedy Family Athletic Complex",
+      "id": "university-of-massachusetts-lowell-basketball-visit",
+      "visit": "Check the venue and current ticket information with UMass Lowell Athletics before traveling."
+    },
+    {
+      "school": "university-of-new-hampshire",
+      "title": "The class of 1921 in the Field House",
+      "deck": "A New Hampshire graduate gave his name to the home of the Wildcats.",
+      "refs": [
+        "northeast-171"
+      ],
+      "body": [
+        "Find the Field House and you’ve found the building that holds Lundholm Gymnasium. Carl Lundholm graduated from New Hampshire in 1921 and returned to serve as athletics director from 1939 to 1963.",
+        "The gym took his name in 1968. Basketball, volleyball and gymnastics have all brought athletes through those doors. Ask a graduate which sport first brought them inside."
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Lundholm Gymnasium",
+      "id": "university-of-new-hampshire-basketball-visit",
+      "visit": "Check the venue and current ticket information with New Hampshire Athletics before traveling."
+    },
+    {
+      "school": "university-of-vermont",
+      "title": "Closer to the floor in Burlington",
+      "deck": "A change to the bleachers brought Patrick Gym fans closer to the Catamounts.",
+      "refs": [
+        "northeast-174"
+      ],
+      "body": [
+        "Vermont has played at Patrick Gym since 1963. In 1982 the school installed bleachers that brought spectators closer to the action. New lighting and a new wood floor followed in 1990.",
+        "From your seat, see how many sounds you can separate on a quiet possession. The bounce is easy. Can you hear the catch at the other end of a pass?"
+      ],
+      "sports": [
+        "men",
+        "women"
+      ],
+      "venue": "Patrick Gymnasium",
+      "id": "university-of-vermont-basketball-visit",
+      "visit": "Check the venue and current ticket information with Vermont Athletics before traveling."
+    }
+  ],
+  "sources": {
+    "northeast-100": [
+      "American Athletics · Carr’s March 2008 player of the week honor",
+      "https://aueagles.com/sports/2019/8/15/student-athlete-of-the-week-031708.aspx"
+    ],
+    "northeast-101": [
+      "American Athletics · American’s 2018 milestones",
+      "https://aueagles.com/sports/2020/6/9/timeline-of-au-athletics.aspx"
+    ],
+    "northeast-2": [
+      "American Athletics · American’s Bender Arena renovation announcement",
+      "https://aueagles.com/news/2026/11/19/general-american-university-announces-major-renovations-to-bender-arena.aspx"
+    ],
+    "northeast-103": [
+      "Boston University Athletics · Max Mahoney’s tournament MVP performance",
+      "https://goterriers.com/awards/9140"
+    ],
+    "northeast-4": [
+      "Boston University Athletics · Debra Miller Palmore in the Hall of Fame",
+      "https://goterriers.com/sports/2016/6/13/hallfame-palmore-debra-miller-html"
+    ],
+    "northeast-105": [
+      "Boston University Athletics · BU’s guide to Case Gym",
+      "https://goterriers.com/documents/download/2016/6/21/09mg-1.pdf#page=12"
+    ],
+    "northeast-106": [
+      "Bucknell Athletics · Bucknell’s 15th anniversary remembrance",
+      "https://bucknellbison.com/news/2020/3/18/15-years-ago-today-bucknell-mens-basketball-made-history"
+    ],
+    "northeast-7": [
+      "Bucknell Athletics · Bucknell’s Hall of Fame profile of Jennifer Walz Lapioli",
+      "https://bucknellbison.com/documents/download/2023/11/6/2023-24_Women_s_Basketball_Record_Book.pdf#page=35"
+    ],
+    "northeast-208": [
+      "Bucknell Athletics · Sojka Pavilion history",
+      "https://bucknellbison.com/facilities/sojka-pavilion/4"
+    ],
+    "northeast-109": [
+      "Colgate Athletics · Jordan Burns’ Colgate career",
+      "https://colgateathletics.com/sports/mens-basketball/roster/jordan--burns/11211"
+    ],
+    "northeast-210": [
+      "Colgate Athletics · Sarah Cashman Gersky in the Hall of Honor",
+      "https://colgateathletics.com/honors/hall-of-honor/sarah-b-cashman-gersky/113?path=academic_support"
+    ],
+    "northeast-11": [
+      "Colgate Athletics · Colgate’s original court sale",
+      "https://colgateathletics.com/news/2017/11/6/general-pieces-of-original-cotterell-court-on-sale.aspx?path=mbball"
+    ],
+    "northeast-112": [
+      "Holy Cross Athletics · Bob Cousy in the Holy Cross Hall of Fame",
+      "https://goholycross.com/honors/hall-of-fame/robert-j-cousy/57"
+    ],
+    "northeast-113": [
+      "Holy Cross Athletics · Amy O’Brien in the Hall of Fame",
+      "https://goholycross.com/honors/hall-of-fame/amy-o-brien/272"
+    ],
+    "northeast-14": [
+      "Holy Cross Athletics · Hart Center Arena guide",
+      "https://goholycross.com/facilities/hart-center-arena/3"
+    ],
+    "northeast-115": [
+      "Lafayette Athletics · Lafayette’s 2015 Patriot League final",
+      "https://goleopards.com/news/2015/3/12/DANCE_PARTY_Lafayette_Captures_Third_Patriot_League_Title.aspx"
+    ],
+    "northeast-116": [
+      "Lafayette Athletics · Maureen McManus in the Hall of Fame",
+      "https://goleopards.com/honors/hall-of-fame/maureen-mo-mcmanus/96"
+    ],
+    "northeast-117": [
+      "Lafayette Athletics · Kirby Sports Center arena facts",
+      "https://goleopards.com/sports/2018/7/26/_facilities_kirby_center_renovation_html.aspx"
+    ],
+    "northeast-118": [
+      "Lehigh Athletics · Lehigh’s account of the Duke game",
+      "https://lehighsports.com/news/2012/3/21/MBB_19844"
+    ],
+    "northeast-319": [
+      "Lehigh Athletics · Shawn Steward Butler in the Lehigh Hall of Fame",
+      "https://lehighsports.com/honors/roger-s-penskelehigh-athletics-hall-of-fame/shawn-steward-butler/37"
+    ],
+    "northeast-20": [
+      "Lehigh Athletics · Stabler Arena attendance records",
+      "https://lehighsports.com/facilities/stabler-arena/5"
+    ],
+    "northeast-121": [
+      "Loyola Maryland Athletics · Loyola’s January 2012 comeback",
+      "https://loyolagreyhounds.com/news/2012/1/13/Men_s_Basketball_Rallies_From_15_Down_To_Beat_Fairfield.aspx"
+    ],
+    "northeast-22": [
+      "Loyola Maryland Athletics · Mary Rieman in the Hall of Fame",
+      "https://loyolagreyhounds.com/honors/hall-of-fame/mary-rieman/106"
+    ],
+    "northeast-23": [
+      "Loyola Maryland Athletics · Reitz Arena guide",
+      "https://loyolagreyhounds.com/sports/2018/5/22/facilities-locl-facilities-html"
+    ],
+    "northeast-224": [
+      "Brown Athletics · Jason Forte in the Brown Hall of Fame",
+      "https://brownbears.com/honors/hall-of-fame/jason-a-forte/585"
+    ],
+    "northeast-125": [
+      "Brown Athletics · Brown’s visit to Longwood in 2019",
+      "https://brownbears.com/news/2019/11/16/gaziano-scores-22-womens-basketball-falls-at-longwood-86-76"
+    ],
+    "northeast-26": [
+      "Brown Athletics · Pizzitola Sports Center history",
+      "https://brownbears.com/facilities/pizzitola-sports-center/15"
+    ],
+    "northeast-227": [
+      "Columbia Athletics · Columbia’s thousand-point scorers",
+      "https://gocolumbialions.com/documents/download/2023/11/28/2023-24_MBB_Record_Book.pdf#page=36"
+    ],
+    "northeast-28": [
+      "Columbia Athletics · Columbia women’s career scoring records",
+      "https://gocolumbialions.com/documents/download/2026/2/12/Columbia_WBB_Notes_02_12_26.pdf#page=8"
+    ],
+    "northeast-229": [
+      "Columbia Athletics · Columbia’s guide to Schiller Court at Levien Gymnasium",
+      "https://gocolumbialions.com/facilities/levien-gymnasium/14"
+    ],
+    "northeast-30": [
+      "Cornell Athletics · Cornell’s 2010 win over Wisconsin",
+      "https://cornellbigred.com/news/2010/3/21/MBB_0321102042.aspx"
+    ],
+    "northeast-131": [
+      "Cornell Athletics · Jeomi Maduka in the Cornell Hall of Fame",
+      "https://cornellbigred.com/honors/hall-of-fame/jeomi-maduka/615"
+    ],
+    "northeast-32": [
+      "Cornell Athletics · Cornell’s guide to Bartels Hall",
+      "https://cornellbigred.com/facilities/bartels-hall/69"
+    ],
+    "northeast-133": [
+      "Dartmouth Athletics · Dartmouth career rebounding records",
+      "https://dartmouthsports.com/documents/download/2022/2/25/220226_Penn_Notes.pdf#page=9"
+    ],
+    "northeast-34": [
+      "Dartmouth Athletics · Dartmouth’s Ivy League weekly award for Victoria Page",
+      "https://dartmouthsports.com/news/2024/12/9/womens-basketball-page-named-ivy-league-player-of-the-week"
+    ],
+    "northeast-35": [
+      "Dartmouth Athletics · Leede Arena improvements in Dartmouth’s game notes",
+      "https://dartmouthsports.com/documents/download/2024/11/8/Game_1_Notes_-_Keene_State.pdf#page=2"
+    ],
+    "northeast-136": [
+      "Harvard Athletics · Harvard’s 2012–13 season review",
+      "https://gocrimson.com/story.aspx?file_date=4-24-2013&filename=4_24_2013_2990"
+    ],
+    "northeast-137": [
+      "Harvard Athletics · Harvard remembers Feaster’s career",
+      "https://gocrimson.com/news/2019/9/9/9_9_2019_12958"
+    ],
+    "northeast-38": [
+      "Harvard Athletics · Lavietes Pavilion guide",
+      "https://gocrimson.com/sports/2020/5/8/lavietes-pavilion"
+    ],
+    "northeast-39": [
+      "Princeton Athletics · Princeton’s 1996 postseason results",
+      "https://goprincetontigers.com/documents/download/2023/3/9/2022-23_MBB_Postseason_Guide_Updated_With_All-Ivy.pdf#page=8"
+    ],
+    "northeast-240": [
+      "Princeton Athletics · Princeton’s 2022 NCAA win over Kentucky",
+      "https://goprincetontigers.com/news/2022/3/19/womens-basketball-top-cats-meyers-chen-power-tigers-past-wildcats-for-ncaa-win-69-62"
+    ],
+    "northeast-41": [
+      "Princeton Athletics · Princeton’s guide to Dillon and Jadwin",
+      "https://goprincetontigers.com/sports/2016/6/28/wrestling-historic-facilities"
+    ],
+    "northeast-42": [
+      "Penn Athletics · Penn’s 1979 Final Four itinerary",
+      "https://pennathletics.com/sports/2016/7/22/_131485203993076889"
+    ],
+    "northeast-43": [
+      "Penn Athletics · Diana Caramanico in the Penn Hall of Fame",
+      "https://pennathletics.com/news/2016/6/27/5771aebae4b0028e723608d9_131492841879046717"
+    ],
+    "northeast-244": [
+      "Penn Athletics · Penn’s account of the Palestra opener",
+      "https://pennathletics.com/news/2017/1/19/5880eb78e4b0c05d89284f6f_131492829737950760"
+    ],
+    "northeast-145": [
+      "Yale Athletics · Makai Mason’s sophomore season",
+      "https://yalebulldogs.com/sports/mens-basketball/roster/makai-mason/664"
+    ],
+    "northeast-146": [
+      "Yale Athletics · Allison Guth’s 2017–18 team",
+      "https://yalebulldogs.com/sports/womens-basketball/roster/coaches/allison-guth/907"
+    ],
+    "northeast-47": [
+      "Yale Athletics · John J. Lee Amphitheater guide",
+      "https://yalebulldogs.com/sports/2019/6/25/information-facilities-payne-whitney-gym-john-j-lee-amphitheater-index.aspx"
+    ],
+    "northeast-148": [
+      "Binghamton Athletics · Binghamton’s 2009 America East final",
+      "https://binghamtonbearcats.com/news/2009/3/14/mens-basketball-mens-basketball-defeats-umbc-61-51-to-seize-first-ever-ncaa-bid.aspx"
+    ],
+    "northeast-49": [
+      "Binghamton Athletics · Andrea Holmes in the Binghamton Hall of Fame",
+      "https://binghamtonbearcats.com/honors/hall-of-fame/andrea-holmes/133"
+    ],
+    "northeast-50": [
+      "Binghamton Athletics · Events Center basketball guide",
+      "https://binghamtonbearcats.com/facilities/events-center/3"
+    ],
+    "northeast-151": [
+      "Bryant Athletics · Bryant’s February 2022 win over Wagner",
+      "https://bryantbulldogs.com/news/2022/2/26/2_26_2022_4913.aspx"
+    ],
+    "northeast-52": [
+      "Bryant Athletics · Susan Crisafi in Bryant’s Hall of Fame",
+      "https://bryantbulldogs.com/honors/hall-of-fame/susan-crisafi/39"
+    ],
+    "northeast-53": [
+      "Bryant Athletics · Chace Athletic Center guide",
+      "https://bryantbulldogs.com/sports/2024/4/23/information-Facilities-Chace.aspx"
+    ],
+    "northeast-154": [
+      "NJIT Athletics · NJIT’s win at Michigan",
+      "https://njithighlanders.com/news/2014/12/6/MBB_1206144545.aspx"
+    ],
+    "northeast-155": [
+      "NJIT Athletics · Kelly Guarino’s senior biography",
+      "https://njithighlanders.com/sports/womens-basketball/roster/kelly-guarino/5888"
+    ],
+    "northeast-256": [
+      "NJIT Athletics · NJIT previews its first game at the WEC",
+      "https://njithighlanders.com/news/2017/11/3/njit-mens-basketball-to-play-wagner-in-wellness-and-events-center-inaugural-game"
+    ],
+    "northeast-157": [
+      "UAlbany Athletics · UAlbany’s first NCAA tournament win",
+      "https://ualbanysports.com/news/2014/3/18/209438577.aspx"
+    ],
+    "northeast-158": [
+      "UAlbany Athletics · UAlbany’s Hall of Fame tribute to the 2015–16 women",
+      "https://ualbanysports.com/news/2026/7/21/ualbany-athletics-announces-hall-of-fame-class-of-2026.aspx?path=gdac"
+    ],
+    "northeast-459": [
+      "UAlbany Athletics · Broadview Center renovation history",
+      "https://ualbanysports.com/facilities/broadview-center/3"
+    ],
+    "northeast-60": [
+      "Maine Athletics · Maine remembers its 1959–60 team",
+      "https://goblackbears.com/news/2023/9/29/hall-of-fame-profile-umaines-1959-60-mens-basketball-team-among-the-programs-best-ever"
+    ],
+    "northeast-161": [
+      "Maine Athletics · Amy Vachon in the Maine Sports Hall of Fame",
+      "https://goblackbears.com/honors/university-of-maine-sports-hall-of-fame/amy-vachon/199"
+    ],
+    "northeast-62": [
+      "Maine Athletics · Maine basketball game-day guide",
+      "https://goblackbears.com/sports/2026/2/16/basketball-gameday-information"
+    ],
+    "northeast-63": [
+      "UMBC Athletics · UMBC remembers the first men’s 16-over-1 win",
+      "https://umbcretrievers.com/news/2025/11/10/mens-basketball-set-to-battle-local-rival-morgan-state-on-tuesday-evening.aspx"
+    ],
+    "northeast-463": [
+      "UMBC Athletics · The Virginia box score",
+      "https://umbcretrievers.com/sports/mens-basketball/stats/2017-18/virginia/boxscore/1325"
+    ],
+    "northeast-164": [
+      "UMBC Athletics · UMBC’s championship history",
+      "https://umbcretrievers.com/sports/womens-basketball/roster/coaches/phil-stern/309"
+    ],
+    "northeast-65": [
+      "UMBC Athletics · UMBC’s account of the Vermont championship crowd",
+      "https://umbcretrievers.com/news/2026/12/1/mens-basketball-travels-to-west-point-for-wednesday-morning-match-up-against-army.aspx"
+    ],
+    "northeast-66": [
+      "UMass Lowell Athletics · Lowell’s 1988 championship reunion",
+      "https://goriverhawks.com/news/2013/1/28/MBB_0128132250"
+    ],
+    "northeast-67": [
+      "UMass Lowell Athletics · Chris Azzarito in the Hall of Fame",
+      "https://goriverhawks.com/honors/umass-lowell-athletics-hall-of-fame/christina-a-azzarito/7/kiosk"
+    ],
+    "northeast-168": [
+      "UMass Lowell Athletics · Kennedy Family Athletic Complex guide",
+      "https://goriverhawks.com/sports/2014/7/18/general_0718141622"
+    ],
+    "northeast-369": [
+      "New Hampshire Athletics · UNH’s rebounding milestones",
+      "https://unhwildcats.com/documents/download/2018/1/30/MBB_notes_Hartford_013118.pdf#page=3"
+    ],
+    "northeast-70": [
+      "New Hampshire Athletics · Peyton Booth’s coaching biography",
+      "https://unhwildcats.com/sports/womens-basketball/roster/coaches/peyton-booth/557"
+    ],
+    "northeast-171": [
+      "New Hampshire Athletics · Lundholm Gymnasium history",
+      "https://unhwildcats.com/sports/2015/7/1/GEN_0701155002"
+    ],
+    "northeast-372": [
+      "Vermont Athletics · Vermont looks back ten years later",
+      "https://uvmathletics.com/news/2015/3/18/MBB_0318152441.aspx"
+    ],
+    "northeast-173": [
+      "Vermont Athletics · Vermont’s profile of Pilypaitis",
+      "https://static.uvmathletics.com/custompages/WomensBasketball/2012-13/WBBGameNotes.pdf#page=3"
+    ],
+    "northeast-174": [
+      "Vermont Athletics · Patrick Gymnasium history",
+      "https://uvmathletics.com/sports/2010/6/8/MBB_0608100941.aspx"
+    ]
+  }
+}
