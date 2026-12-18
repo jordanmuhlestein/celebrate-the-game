@@ -562,11 +562,12 @@
       "title": "The baskets Kevin Downey gave away",
       "deck": "A scorer’s place on the Canisius assist list tells a second story.",
       "refs": [
-        "courts10-39"
+        "courts10-39",
+        "courts10-downey-career"
       ],
       "body": [
-        "When Kevin Downey graduated in 2005, his 1,583 points put him seventh on the Canisius scoring list. He ranked even higher for the baskets he helped someone else make.",
-        "Downey handed out 404 assists, good for fifth at the time. Try following the passer after a basket on your next trip to Buffalo. Sometimes the first thank-you is a finger pointed back upcourt."
+        "Kevin Downey finished his Canisius playing career in 2006 with 1,583 points. When the school announced his Hall of Fame selection in 2016, that total still stood seventh in program history. He ranked even higher for the baskets he helped someone else make.",
+        "Downey handed out 404 assists, good for fifth at that point. Try following the passer after a basket on your next trip to Buffalo. Sometimes the first thank-you is a finger pointed back upcourt."
       ],
       "sports": [
         "men"
@@ -595,7 +596,7 @@
         "courts10-42"
       ],
       "body": [
-        "Of the 26 points Greg Francis scored when sixteenth-seeded Fairfield took on North Carolina, twenty-four came from beyond the arc.",
+        "Of the 26 points Greg Francis scored when sixteenth-seeded Fairfield took on North Carolina in the 1997 NCAA tournament, twenty-four came from beyond the arc.",
         "Francis hit eight threes, a Fairfield record at the time, as the Stags came close to toppling Dean Smith’s Tar Heels. He finished his Fairfield career with 1,570 points and a place in a lot of fans’ March memories."
       ],
       "sports": [
@@ -2188,6 +2189,10 @@
     "courts10-98": [
       "North Florida Athletics · UNF Arena history",
       "https://unfospreys.com/facilities/unf-arena/54"
+    ],
+    "courts10-downey-career": [
+      "Canisius Athletics · Kevin Downey’s 2002–06 playing career and Hall of Fame selection",
+      "https://gogriffs.com/news/2016/12/5/211340595.aspx"
     ]
   }
 }
