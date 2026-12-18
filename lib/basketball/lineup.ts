@@ -38,6 +38,8 @@ export const accGroupTwoLineup = {
 type TeamRivalry = { id: string; name: string; teams: readonly BasketballTeam[]; schools?: readonly string[]; standalone?: boolean };
 const byuUtahState = { id: "old-wagon-wheel", name: "BYU–Utah State basketball", teams: ["men", "women"], schools: ["brigham-young", "utah-state"], standalone: true } as const;
 const carolinaState = { id: "unc-nc-state", name: "North Carolina–NC State basketball", teams: ["men", "women"], schools: ["north-carolina", "north-carolina-state"], standalone: true } as const;
+const byuSanDiegoState = { id: "byu-sdsu-basketball", name: "BYU–San Diego State rivalry", teams: ["men"], standalone: true } as const;
+const delawareRouteOne = { id: "delaware-delaware-state-basketball", name: "Delaware–Delaware State rivalry", teams: ["men", "women"], standalone: true } as const;
 const holyWar = { id: "holy-war", name: "BYU–Utah rivalry", teams: ["men", "women"] } as const;
 const sunflower = { id: "sunflower-showdown", name: "Sunflower Showdown", teams: ["men", "women"] } as const;
 const huskiesLadyVols = { id: "tennessee-uconn-womens-basketball", name: "Tennessee–UConn rivalry", teams: ["women"] } as const;
@@ -148,7 +150,8 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   liberty: { id: "liberty-radford-basketball", name: "Liberty–Radford rivalry", teams: ["men", "women"], standalone: true },
   "jacksonville-state": { id: "jaxstate-kennesaw", name: "Jax State–Kennesaw State rivalry", teams: ["men", "women"], schools: ["kennesaw-state"] },
   "kennesaw-state": { id: "jaxstate-kennesaw", name: "Jax State–Kennesaw State rivalry", teams: ["men", "women"], schools: ["jacksonville-state"] },
-  delaware: { id: "delaware-delaware-state-basketball", name: "Delaware–Delaware State rivalry", teams: ["men", "women"], standalone: true },
+  delaware: delawareRouteOne,
+  "delaware-state-university": delawareRouteOne,
   "missouri-state": [
     { id: "missouri-state-southern-illinois-basketball", name: "Missouri State–Southern Illinois rivalry", teams: ["men"], standalone: true },
     { id: "missouri-state-missouri-womens-basketball", name: "Missouri State–Missouri rivalry", teams: ["women"], standalone: true },
@@ -262,7 +265,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   northwestern: illinoisNorthwestern,
   indiana: barnBurner,
   purdue: barnBurner,
-  "san-diego-state": { id: "byu-sdsu-basketball", name: "BYU–San Diego State rivalry", teams: ["men"], standalone: true },
+  "san-diego-state": byuSanDiegoState,
   cal: bay,
   stanford: bay,
   virginia: commonwealth,
@@ -270,7 +273,7 @@ export const teamRivalries: Partial<Record<string, TeamRivalry | TeamRivalry[]>>
   duke: { id: "duke-unc", name: "Duke–Carolina rivalry", teams: ["men", "women"] },
   "north-carolina": [{ id: "duke-unc", name: "Duke–Carolina rivalry", teams: ["men", "women"] }, carolinaState],
   "north-carolina-state": carolinaState,
-  "brigham-young": [holyWar, byuUtahState],
+  "brigham-young": [holyWar, byuUtahState, byuSanDiegoState],
   "utah-state": byuUtahState,
   utah: holyWar,
   kansas: [sunflower, borderShowdown],

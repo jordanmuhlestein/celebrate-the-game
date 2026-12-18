@@ -19,6 +19,7 @@ require.extensions[".ts"] = (mod,file) => mod._compile(ts.transpileModule(fs.rea
 const {getExpansionSchools, expansionDirectorySchool} = require("../lib/division-i/catalog");
 const {pledgeSchoolCatalog} = require("../lib/pledge/schoolCatalog");
 const {hasBasketballCoverage} = require("../lib/basketball/pilot");
+const {teamRivalries} = require("../lib/basketball/lineup");
 const {allVerifiedRivalries, getPilotRivalriesForSchool, externalRivalrySchools} = require("../lib/rivalries/verifiedPilots");
 const {getFullRivalryArticle} = require("../lib/rivalries/fullArticles");
 const {getConferencePilot} = require("../lib/conferences/pilotMemberships");
@@ -72,4 +73,27 @@ test("basketball includes eligible expansion schools and San José State keeps i
   assert.match(read("app/schools/page.tsx"),/getExpansionSchools\(\)\s*\.filter\(\(school\) => !basketball \|\| hasBasketballCoverage\(school.slug\)/);
   assert.ok(schools.has("san-jose-state-"));
   assert.match(read("next.config.ts"),/source: "\/schools\/san-jose-state\/:path\*",\s*destination: "\/schools\/san-jose-state-\/:path\*"/);
+});
+
+test("basketball rivalry links offer the same teams a return path at every covered participant",()=>{
+  const entries = value => Array.isArray(value) ? value : value ? [value] : [];
+  for (const [school, value] of Object.entries(teamRivalries)) {
+    for (const link of entries(value)) {
+      const rivalry = allVerifiedRivalries.find(item => item.id === link.id);
+      if (!rivalry) {
+        // A dedicated rivalry route can own its own participant list.
+        assert.ok(fs.existsSync(path.join(root, "app/rivalries", link.id, "page.tsx")), link.id);
+        continue;
+      }
+      assert.ok(getFullRivalryArticle(link.id), `${school}: ${link.id} has no published story`);
+      assert.ok(rivalry.schools.includes(school), `${school} is not a participant in ${link.id}`);
+      for (const opponent of rivalry.schools.filter(hasBasketballCoverage)) {
+        for (const team of link.teams) {
+          assert.ok(entries(teamRivalries[opponent]).some(other =>
+            other.id === link.id && other.teams.includes(team)
+          ), `${opponent}: missing ${team} return link for ${link.id}`);
+        }
+      }
+    }
+  }
 });
