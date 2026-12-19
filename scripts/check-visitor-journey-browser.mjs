@@ -61,6 +61,32 @@ try {
     await activateWithKeyboard(page, utah, "/schools/utah");
     await page.getByRole("heading", { name: "University of Utah", level: 1 }).waitFor();
 
+    const stadium = await page.goto(base + "/experiences/lavell-edwards-stadium");
+    assert.equal(stadium?.status(), 200);
+    await page.getByRole("heading", { name: "LaVell Edwards Stadium", level: 1 }).waitFor();
+    const gallery = page.getByRole("region", { name: "LaVell Edwards Stadium photo gallery" });
+    await gallery.getByText("1 / 6", { exact: true }).waitFor();
+    assert.equal(await gallery.getByRole("button", { name: /^View photo / }).count(), 6);
+    assert.equal(await page.getByRole("heading", { name: "A setting unlike any other" }).count(), 1);
+    assert.equal(await page.getByRole("heading", { name: "When the lights go down" }).count(), 1);
+    for (let index = 1; index <= 6; index++) {
+      await gallery.getByRole("button", { name: new RegExp(`^View photo ${index}:`) }).click();
+      await gallery.getByText(`${index} / 6`, { exact: true }).waitFor();
+      const mainPhoto = gallery.locator("img").first();
+      await mainPhoto.scrollIntoViewIfNeeded();
+      await mainPhoto.evaluate((img) => img.decode());
+      assert.ok(await mainPhoto.evaluate((img) => img.naturalWidth > 0));
+      assert.ok(await mainPhoto.getAttribute("alt"));
+    }
+    await gallery.getByRole("button", { name: "Open photograph full screen" }).click();
+    await page.getByRole("dialog").waitFor();
+    await page.keyboard.press("ArrowRight");
+    await page.getByRole("dialog").getByText("1 of 6", { exact: true }).waitFor();
+    await page.keyboard.press("Escape");
+    assert.equal(await page.getByRole("dialog").count(), 0);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), "No horizontal overflow on stadium page");
+    console.log("Stadium gallery, six photographs, and keyboard navigation passed at " + width + "px.");
+
     const sample = await page.goto(base + "/schools/sample-university");
     assert.equal(sample?.status(), 200, "Expected a fixture school with no published rivalry");
     await page.getByRole("heading", { name: "Sample University", level: 1 }).waitFor();
