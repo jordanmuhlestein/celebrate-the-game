@@ -22,6 +22,44 @@ async function activateWithKeyboard(page, control, destination) {
 
 const browser = await chromium.launch({ executablePath });
 try {
+  // Exercise mouse and touch selection independently of the keyboard journey.
+  for (const width of [1440, 390]) {
+    const touch = width === 390;
+    const page = await browser.newPage({ viewport: { width, height: 844 }, hasTouch: touch, isMobile: touch });
+    page.setDefaultTimeout(15_000);
+    await page.goto(base);
+    const search = page.getByRole("combobox", { name: "Search for a school" });
+    const result = page.getByRole("option", { name: /Fresno State/ });
+    await search.fill("Fres");
+    await result.waitFor({ state: "visible" });
+    assert.equal(await result.getAttribute("href"), "/schools/fresno-state");
+    if (touch) {
+      // Reproduce Safari's keyboard-dismissal sequence: blur occurs before link activation.
+      await search.evaluate((input) => input.blur());
+      await result.waitFor({ state: "visible" });
+      await Promise.all([page.waitForURL(base + "/schools/fresno-state"), result.tap()]);
+    } else {
+      await Promise.all([page.waitForURL(base + "/schools/fresno-state"), result.click()]);
+    }
+    await page.getByRole("heading", { name: /Fresno State/, level: 1 }).waitFor();
+    await page.goto(base);
+    await search.fill("Fres");
+    await result.waitFor({ state: "visible" });
+    await search.press("Escape");
+    assert.equal(await search.getAttribute("aria-expanded"), "false");
+    await search.fill("Fresno");
+    await result.waitFor({ state: "visible" });
+    const outside = page.getByRole("heading", { name: "First, find your school." });
+    if (touch) await outside.tap(); else await outside.click();
+    assert.equal(await search.getAttribute("aria-expanded"), "false");
+    await search.fill("Fres");
+    await result.waitFor({ state: "visible" });
+    await search.press("Tab");
+    assert.equal(await search.getAttribute("aria-expanded"), "false");
+    console.log("Homepage Fresno State " + (touch ? "touch after input blur" : "mouse") + " navigation and dismissal passed at " + width + "px.");
+    await page.close();
+  }
+
   for (const width of [1440, 390]) {
     const page = await browser.newPage({ viewport: { width, height: 900 } });
     const errors = [];

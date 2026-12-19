@@ -1,11 +1,12 @@
 "use client";
-import {useMemo,useState} from "react";
+import {useEffect,useMemo,useRef,useState} from "react";
 import Link from "next/link";
 import {useRouter} from "next/navigation";
 import styles from "./SchoolFinder.module.css";
 export type SchoolChoice={slug:string;name:string;nickname:string;aliases:string[]};
 export default function SchoolFinder({schools, basketballSchools = []}:{schools:SchoolChoice[]; basketballSchools?: string[]}){
  const router=useRouter();
+ const wrapRef=useRef<HTMLDivElement>(null);
  const [query,setQuery]=useState("");
  const [focus,setFocus]=useState(false);
  const [activeIndex,setActiveIndex]=useState(-1);
@@ -23,13 +24,25 @@ export default function SchoolFinder({schools, basketballSchools = []}:{schools:
  const expanded = focus && Boolean(query.trim()) && matches.length > 0;
  const activeId = expanded && activeIndex >= 0 ? `home-school-match-${activeIndex}` : undefined;
 
- return (
-   <div className={styles.wrap} onBlur={(event) => {
-     if (!event.currentTarget.contains(event.relatedTarget)) {
+ // A touch can blur the search input before Safari dispatches the link click.
+ // Close only on a genuine outside interaction, not an ambiguous null relatedTarget.
+ useEffect(() => {
+   const dismissOutside = (event: Event) => {
+     if (event.target instanceof Node && !wrapRef.current?.contains(event.target)) {
        setFocus(false);
        setActiveIndex(-1);
      }
-   }}>
+   };
+   document.addEventListener("pointerdown", dismissOutside, true);
+   document.addEventListener("focusin", dismissOutside, true);
+   return () => {
+     document.removeEventListener("pointerdown", dismissOutside, true);
+     document.removeEventListener("focusin", dismissOutside, true);
+   };
+ }, []);
+
+ return (
+   <div ref={wrapRef} className={styles.wrap}>
      <label className={styles.label} htmlFor="home-school-search">Search for a school</label>
      <div className={styles.inputRow}>
        <span aria-hidden="true">⌕</span>
@@ -38,6 +51,9 @@ export default function SchoolFinder({schools, basketballSchools = []}:{schools:
          type="search"
          placeholder="Try BYU, Duke, Pirates, ULM…"
          autoComplete="off"
+         autoCorrect="off"
+         spellCheck={false}
+         enterKeyHint="search"
          value={query}
          onFocus={() => setFocus(true)}
          onChange={(event) => {
@@ -77,21 +93,22 @@ export default function SchoolFinder({schools, basketballSchools = []}:{schools:
      {expanded && (
        <ul id="home-school-matches" className={styles.matches} role="listbox" aria-label="Matching schools">
          {matches.map((school, index) => (
-           <li
-             key={school.slug}
-             id={`home-school-match-${index}`}
-             role="option"
-             aria-selected={index === activeIndex}
-             onPointerDown={(event) => event.preventDefault()}
-             onClick={() => {
-               router.push(schoolHref(school.slug));
-               setFocus(false);
-               setActiveIndex(-1);
-             }}
-           >
+           <li key={school.slug} role="presentation">
+             <Link
+               href={schoolHref(school.slug)}
+               id={`home-school-match-${index}`}
+               role="option"
+               tabIndex={-1}
+               aria-selected={index === activeIndex}
+               onNavigate={() => {
+                 setFocus(false);
+                 setActiveIndex(-1);
+               }}
+             >
              <strong>{school.name}</strong>
              {team ? <small>{team === "women" ? "Women’s Basketball" : "Men’s Basketball"}</small>
                : school.nickname && <small>{school.nickname}</small>}
+             </Link>
            </li>
          ))}
        </ul>
