@@ -87,6 +87,36 @@ try {
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), "No horizontal overflow on stadium page");
     console.log("Stadium gallery, six photographs, and keyboard navigation passed at " + width + "px.");
 
+    for (const [slug, count, headings] of [
+      ["fresno-state-red-tractor-entrance", 4, ["A welcome rooted in the Valley", "The next generation of Valley fans"]],
+      ["fresno-state-red-wave", 2, ["A little music between the plays"]],
+    ]) {
+      const result = await page.goto(base + "/experiences/" + slug);
+      assert.equal(result?.status(), 200);
+      const photos = page.getByRole("region", { name: /Fresno State.*photo gallery/ });
+      await photos.getByText("1 / " + count, { exact: true }).waitFor();
+      assert.equal(await photos.getByRole("button", { name: /^View photo / }).count(), count);
+      for (const heading of headings) await page.getByRole("heading", { name: heading }).waitFor();
+      for (let i = 1; i <= count; i++) {
+        await photos.getByRole("button", { name: new RegExp("^View photo " + i + ":") }).click();
+        await photos.getByText(i + " / " + count, { exact: true }).waitFor();
+        const image = photos.locator("img").first();
+        await image.scrollIntoViewIfNeeded();
+        await image.evaluate((img) => img.decode());
+        assert.ok(await image.evaluate((img) => img.naturalHeight > img.naturalWidth));
+        assert.ok(await image.getAttribute("alt"));
+        await photos.getByText("Photo: Kimmy Sorensen", { exact: true }).waitFor();
+      }
+      await photos.getByRole("button", { name: "Open photograph full screen" }).click();
+      await page.getByRole("dialog").waitFor();
+      await page.keyboard.press("ArrowRight");
+      await page.getByRole("dialog").getByText("1 of " + count, { exact: true }).waitFor();
+      await page.keyboard.press("Escape");
+      assert.equal(await page.getByRole("dialog").count(), 0);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+      console.log("Fresno State gallery " + slug + ", " + count + " photographs passed at " + width + "px.");
+    }
+
     const sample = await page.goto(base + "/schools/sample-university");
     assert.equal(sample?.status(), 200, "Expected a fixture school with no published rivalry");
     await page.getByRole("heading", { name: "Sample University", level: 1 }).waitFor();
