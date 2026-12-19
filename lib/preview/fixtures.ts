@@ -346,10 +346,17 @@ const existingPilotExperiences = [...returningExperiences, ...accGroupOneFootbal
     };
   });
 
+const fresnoSchool = schools.find((school) => school.SchoolSlug === "fresno-state");
+if (!fresnoSchool) throw new Error("Fresno State preview fixture school is required.");
+const fresnoPhotoExperiences = [
+  { experience_id: 5000, experience_slug: "fresno-state-red-tractor-entrance", experience_name: "The Red Tractor: Fresno State's Valley Welcome", short_description: "A red tractor leads the Bulldogs onto the field." },
+  { experience_id: 5001, experience_slug: "fresno-state-red-wave", experience_name: "The Red Wave: Fresno State Fans Make Their Own Identity", short_description: "Fans in red gather to cheer for the Bulldogs." },
+].map((story) => ({ ...story, school_id: fresnoSchool.SchoolID, schools: fresnoSchool, display_order: 4, experience_type: "Game day tradition", sport_scope: "Football" }));
+
 export const fixtureTables = {
   conferences,
   schools: [...schools, ...additionalSchoolFixtures],
-  experiences: [...experiences, ...byuExperiences, ...schoolFootballExperiences, ...existingPilotExperiences],
+  experiences: [...experiences, ...byuExperiences, ...schoolFootballExperiences, ...existingPilotExperiences.filter((story) => !fresnoPhotoExperiences.some((entry) => entry.experience_slug === story.experience_slug)), ...fresnoPhotoExperiences],
   experience_photos: [{
     photo_id: 1,
     experience_id: 1,
@@ -418,6 +425,67 @@ export const fixtureTables = {
     "caption": "An aerial football player formation and fireworks brighten the sky on Dec. 18, 2026.",
     "creator": "Jordan Muhlestein",
     "license": "Personal Photo",
+    "featured_flag": false
+  }
+], ...[
+  {
+    "photo_id": 201,
+    "experience_id": 5000,
+    "sort_order": 0,
+    "photo_url": "/experiences/fresno-state/tractor-close.webp",
+    "caption": "A bright-red tractor rolls onto the field as Fresno State football players run past.",
+    "creator": "Kimmy Sorensen",
+    "license": "Used with permission",
+    "featured_flag": true
+  },
+  {
+    "photo_id": 202,
+    "experience_id": 5000,
+    "sort_order": 1,
+    "photo_url": "/experiences/fresno-state/tractor-band.webp",
+    "caption": "Fresno State's red tractor crosses the field with the marching band nearby.",
+    "creator": "Kimmy Sorensen",
+    "license": "Used with permission",
+    "featured_flag": false
+  },
+  {
+    "photo_id": 203,
+    "experience_id": 5000,
+    "sort_order": 2,
+    "photo_url": "/experiences/fresno-state/tractor-entrance.webp",
+    "caption": "Bulldogs players take the field behind the tractor at Valley Children's Stadium.",
+    "creator": "Kimmy Sorensen",
+    "license": "Used with permission",
+    "featured_flag": false
+  },
+  {
+    "photo_id": 204,
+    "experience_id": 5000,
+    "sort_order": 3,
+    "photo_url": "/experiences/fresno-state/tractor-race.webp",
+    "caption": "Young fans race miniature tractors in the checkered end zone during a timeout.",
+    "creator": "Kimmy Sorensen",
+    "license": "Used with permission",
+    "featured_flag": false
+  },
+  {
+    "photo_id": 205,
+    "experience_id": 5001,
+    "sort_order": 0,
+    "photo_url": "/experiences/fresno-state/red-wave.webp",
+    "caption": "Fans in red watch the Bulldogs take the field at Valley Children's Stadium.",
+    "creator": "Kimmy Sorensen",
+    "license": "Used with permission",
+    "featured_flag": true
+  },
+  {
+    "photo_id": 206,
+    "experience_id": 5001,
+    "sort_order": 1,
+    "photo_url": "/experiences/fresno-state/mariachi.webp",
+    "caption": "Mariachi musicians perform in the checkered end zone during a timeout.",
+    "creator": "Kimmy Sorensen",
+    "license": "Used with permission",
     "featured_flag": false
   }
 ]],
