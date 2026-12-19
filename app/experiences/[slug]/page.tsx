@@ -17,6 +17,7 @@ import { getSchoolCardTheme } from "@/lib/schoolCardTheme";
 import ExperienceGallery from "@/components/experiences/ExperienceGallery";
 import { byuExperiencePilots, type ExperiencePhoto } from "@/lib/experiences/byuPilots";
 import { experiencePhotoCovers } from "@/lib/experiences/experiencePhotoCovers";
+import { stadiumPhotoDetails, stadiumPhotoChapters } from "@/lib/experiences/stadiumPhotoStory";
 import styles from "./ExperiencePage.module.css";
 import ContributionLinks from "@/components/contributions/ContributionLinks";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
@@ -110,7 +111,13 @@ export default async function ExperiencePage({
     license: p.license || "",
     width: 1200,
     height: 800,
+    ...stadiumPhotoDetails[p.photo_url],
   }));
+  const stadiumChapters = slug === "lavell-edwards-stadium" && school?.SchoolSlug === "brigham-young"
+    ? stadiumPhotoChapters.flatMap((chapter) => {
+        const photo = photos.find((item) => item.src === chapter.src);
+        return photo ? [{ ...chapter, photo }] : [];
+      }) : [];
 
   const databaseCover = experiencePhotoCovers(databasePhotos)[String(experience.experience_id)];
   const hero = pilot ? featuredPhoto(photos, pilot.featuredPhotoId)
@@ -214,6 +221,23 @@ export default async function ExperiencePage({
           ) : experience.why_it_matters ? (
             <div className={styles.why}><h3>Why it matters</h3><p>{experience.why_it_matters}</p></div>
           ) : null}
+
+          {stadiumChapters.length > 0 && (
+            <div className={styles.chapters}>
+              {stadiumChapters.map(({ heading, text, photo }) => (
+                <article className={styles.chapter} key={photo.id}>
+                  <div className={styles.chapterImage}>
+                    <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 850px) 100vw, 55vw" unoptimized />
+                  </div>
+                  <div className={styles.chapterCopy}>
+                    <h3>{heading}</h3>
+                    <p>{text}</p>
+                    <small>{photo.caption} · Photo: {photo.creator}</small>
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
 
           {pilot && <p className={styles.closing}>{pilot.closing}</p>}
           {((pilot?.sources.length ?? 0) > 0 || (!pilot && experience.source_url?.trim())) && (

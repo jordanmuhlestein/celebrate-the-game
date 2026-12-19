@@ -240,6 +240,12 @@ const byuExperiences = [
     experience_type: "Game day treat",
     short_description: "Part enormous maple bar, part game-day ritual, and a little more frosting than you expected.",
   },
+  {
+    experience_slug: "lavell-edwards-stadium",
+    experience_name: "LaVell Edwards Stadium",
+    experience_type: "Stadium Experience",
+    short_description: "The home of BYU football, beneath the Wasatch Mountains.",
+  },
 ].map((experience, index) => ({
   experience_id: index + 3,
   ...experience,
@@ -352,7 +358,69 @@ export const fixtureTables = {
     caption: "Existing CTG artwork used as a preview stand-in.",
     creator: "Celebrate The Game",
     license: "CTG artwork",
-  }],
+    featured_flag: false,
+  }, ...[
+  {
+    "photo_id": 101,
+    "experience_id": 5,
+    "sort_order": 1,
+    "photo_url": "/about-hero.png",
+    "caption": "Existing stadium photograph A (fixture stand-in).",
+    "creator": "Jordan Muhlestein",
+    "license": "Personal Photo",
+    "featured_flag": false
+  },
+  {
+    "photo_id": 102,
+    "experience_id": 5,
+    "sort_order": 2,
+    "photo_url": "/about-hero.png",
+    "caption": "Existing stadium photograph B (fixture stand-in).",
+    "creator": "Jordan Muhlestein",
+    "license": "Personal Photo",
+    "featured_flag": false
+  },
+  {
+    "photo_id": 103,
+    "experience_id": 5,
+    "sort_order": 0,
+    "photo_url": "/experiences/byu/lavell-edwards-stadium/go-cougs.webp",
+    "caption": "GO COUGS glows across the field as blue lights fill LaVell Edwards Stadium on Dec. 18, 2026.",
+    "creator": "Jordan Muhlestein",
+    "license": "Personal Photo",
+    "featured_flag": true
+  },
+  {
+    "photo_id": 104,
+    "experience_id": 5,
+    "sort_order": 3,
+    "photo_url": "/experiences/byu/lavell-edwards-stadium/mountain-y.webp",
+    "caption": "Blue beams illuminate the Y on the Wasatch Mountains above the stadium on Dec. 18, 2026.",
+    "creator": "Jordan Muhlestein",
+    "license": "Personal Photo",
+    "featured_flag": false
+  },
+  {
+    "photo_id": 105,
+    "experience_id": 5,
+    "sort_order": 4,
+    "photo_url": "/experiences/byu/lavell-edwards-stadium/cougar-drone.webp",
+    "caption": "A cougar-shaped aerial light display appears above the stands on Dec. 18, 2026.",
+    "creator": "Jordan Muhlestein",
+    "license": "Personal Photo",
+    "featured_flag": false
+  },
+  {
+    "photo_id": 106,
+    "experience_id": 5,
+    "sort_order": 5,
+    "photo_url": "/experiences/byu/lavell-edwards-stadium/football-drone.webp",
+    "caption": "An aerial football player formation and fireworks brighten the sky on Dec. 18, 2026.",
+    "creator": "Jordan Muhlestein",
+    "license": "Personal Photo",
+    "featured_flag": false
+  }
+]],
   rivalries: [{
     RivalryID: 1,
     SchoolID: 1,
