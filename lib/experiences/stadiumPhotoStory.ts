@@ -21,7 +21,7 @@ export const stadiumPhotoDetails = {
     "width": 1200,
     "height": 1600
   }
-} as Record<string, { alt: string; width: number; height: number }>;
+} as Partial<Record<string, { alt: string; width: number; height: number }>>;
 
 export const stadiumPhotoChapters = [
   {
