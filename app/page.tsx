@@ -12,7 +12,7 @@ import { readableTextOn } from "@/lib/schoolCardTheme";
 import { getDailySpotlightFeatures, withBasketballRotation } from "@/lib/home/dailySpotlight";
 import styles from "./WelcomeHome.module.css";
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Welcome Home | Celebrate The Game", description: "Every school has a story. Every fan belongs. Find your school, explore a rivalry, and experience traditions that make college sports worth celebrating." };
+export const metadata: Metadata = { title: "Celebrate The Game", description: "Every school has a story. Every fan belongs. Find your school, explore a rivalry, and experience traditions that make college sports worth celebrating." };
 type SchoolChoice={slug:string;name:string;nickname:string;aliases:string[]};
 async function findSchools():Promise<SchoolChoice[]>{
   const fixture=process.env.CTG_PREVIEW_FIXTURES==="1" || process.env.NEXT_PUBLIC_CTG_FIXTURE_MODE==="1";
