@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import PledgeScoreboard from "./PledgeScoreboard";
 import styles from "./PledgeExperience.module.css";
@@ -193,8 +194,18 @@ export default function PledgeExperience({ schools, developmentEnabled, producti
     <main className={styles.page}>
       <div className={styles.container}>
         <div className={styles.frame}>
+          <div className={styles.emblem}>
+            <Image
+              src="/brand/ctg-pledge-badge.png"
+              alt="I Will Celebrate The Game — CTG pennant pledge badge"
+              width={622}
+              height={620}
+              sizes="(max-width: 480px) 152px, 196px"
+              className={styles.badge}
+              preload
+            />
+          </div>
           <p className={styles.brand}>Celebrate The Game</p>
-          <span className={styles.rule} aria-hidden="true" />
           <h1 className={styles.heading}>The Respectful Fan Pledge</h1>
           <section className={styles.pledge} aria-label="The Respectful Fan Pledge">
             {pledge.map((sentence, index) => (
