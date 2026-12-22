@@ -1,3 +1,4 @@
+import { isKyoSchool, kyoHref } from "@/lib/kyo/shared";
 import { teamLabels } from "@/lib/basketball/sports";
 import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
@@ -99,6 +100,7 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
           )}
         </div>
       </header>
+      {isKyoSchool(school.slug) && <nav className={styles.visitLinks} aria-label="Know Your Opponent"><Link href={kyoHref(school.slug)}>Know Your Opponent →</Link></nav>}
       {basketball && <>
         <nav className={styles.visitLinks} aria-label="Sports at this school">
           {basketballTeams.filter((team) => pilotArticles.some((article) => article.school === slug && article.team === team)).map((team) => (

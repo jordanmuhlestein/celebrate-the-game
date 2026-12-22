@@ -4,6 +4,9 @@ on:
   pull_request:
     branches: [main, "fix/ctg-published-rivalries-audit-2026-12-01", "feature/ctg-rivalries-all-138-integration-2026-12-01"]
     paths:
+      - 'app/know-your-opponent/**'
+      - 'lib/kyo/**'
+      - 'scripts/check-kyo-browser.mjs'
       - 'app/experiences/[slug]/**'
       - 'app/schools/[slug]/**'
       - 'components/experiences/**'
@@ -80,6 +83,8 @@ jobs:
           fi
           node scripts/check-visitor-journey-browser.mjs "$(command -v "$browser")"
           mkdir -p out/profile-qa
+          KYO_TEST_URL=http://127.0.0.1:3000 node scripts/check-kyo-browser.mjs "$(command -v "$browser")"
+          cp /tmp/kyo-desktop.png /tmp/kyo-mobile.png out/profile-qa/
           # Logo readiness: inspect the other visual school-reference surfaces,
           # without loading any credentials or using unlicensed artwork.
           for entry in "homepage:/" "school-directory:/schools" "conference-members:/conferences/acc" "experience-directory:/experiences"; do

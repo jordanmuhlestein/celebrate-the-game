@@ -1,3 +1,4 @@
+import { isKyoSchool, kyoHref } from "@/lib/kyo/shared";
 import { splitMemberships } from "@/lib/conferences/sportMemberships";
 import { schoolMedia } from "@/lib/schoolMedia";
 import SchoolGallery from "@/components/schools/SchoolGallery";
@@ -246,6 +247,7 @@ export default async function SchoolPage({
           )}
         </div>
       </header>
+      {isKyoSchool(slug) && <nav className={styles.visitLinks} aria-label="Know Your Opponent"><Link href={kyoHref(slug)}>Know Your Opponent →</Link></nav>}
 
       {basketball && <nav className={styles.visitLinks} aria-label="Sports at this school">
         {(football || experiences?.some((item) => item.experience_slug === returningFootball[slug]?.feature)) && <a href="#football">Football ↓</a>}

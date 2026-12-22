@@ -1,0 +1,20 @@
+import Link from "next/link";
+import { kyoSchools, kyoHref } from "@/lib/kyo/shared";
+import { GuidePicker } from "./KyoControls";
+import styles from "./Kyo.module.css";
+export const metadata = { title: "Know Your Opponent | Celebrate The Game", description: "Discover the stories and traditions of the school across the court or field." };
+export default function KyoHub() {
+  return <main className={styles.page}><div className={styles.shell}>
+    <header className={styles.hero}>
+      <p className={styles.kicker}>Celebrate The Game</p>
+      <h1>Know Your Opponent</h1>
+      <p>Every school has something worth celebrating. Discover what makes the other side special.</p>
+    </header>
+    <GuidePicker />
+    <section className={styles.panel} aria-labelledby="pilot-schools">
+      <h2 id="pilot-schools">Explore the first five schools</h2>
+      <ul className={styles.schoolList}>{kyoSchools.map(s => <li key={s.slug}><Link href={kyoHref(s.slug)}><strong>{s.name} {s.nickname}</strong><span>{s.location} <span aria-hidden="true">→</span></span></Link></li>)}</ul>
+      <p className={styles.note}>This is the first collection of guides. More schools and sports will follow.</p>
+    </section>
+  </div></main>;
+}

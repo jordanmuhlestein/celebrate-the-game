@@ -1,0 +1,50 @@
+import assert from "node:assert/strict";
+import { chromium } from "playwright-core";
+const base = process.env.KYO_TEST_URL || "http://127.0.0.1:3100";
+const schools = ["brigham-young","delaware-state-university","kansas","ohio-state","south-carolina"];
+const browser = await chromium.launch({executablePath:process.argv[2] || "/usr/bin/chromium", args:["--no-sandbox"]});
+try {
+  const page = await browser.newPage({viewport:{width:390,height:844}});
+  await page.goto(base+"/know-your-opponent");
+  await page.getByLabel("Who are you playing?").selectOption("kansas");
+  await page.getByLabel("Sport", {exact:true}).selectOption("men");
+  await page.getByRole("button",{name:"Discover your opponent"}).click();
+  await page.waitForURL("**/know-your-opponent/kansas?sport=men");
+  await page.getByRole("heading",{name:"Hear the whole room say Rock Chalk"}).waitFor();
+  await page.getByRole("link",{name:"Women’s basketball",exact:true}).click();
+  await page.getByRole("heading",{name:"Lynette Woodard’s Allen Fieldhouse"}).waitFor();
+  await page.getByRole("link",{name:"Family view"}).click();
+  await page.getByRole("heading",{name:"Something to talk about"}).waitFor();
+  await page.getByRole("link",{name:"Athlete view"}).click();
+  await page.waitForURL("**/know-your-opponent/kansas?sport=women");
+  assert.equal(await page.getByRole("heading",{name:"Something to talk about"}).count(),0);
+  for (const width of [320,390,1440]) {
+    await page.setViewportSize({width,height:844});
+    for (const slug of schools) {
+      for (const sport of ["all","football","men","women"]) {
+        const res=await page.goto(base+"/know-your-opponent/"+slug+"?sport="+sport);
+        assert.equal(res.status(),200,slug+" "+sport);
+        assert.equal(await page.locator("main h1").count(),1);
+        assert.ok(await page.locator("main").evaluate(el=>el.scrollWidth<=el.clientWidth+1),slug+" "+sport+" overflow at "+width);
+        if (sport!=="all") assert.equal(await page.getByText("A dedicated story for this sport is still in preparation.").count(),0,slug+" "+sport);
+      }
+      const profile=await page.goto(base+"/schools/"+slug);
+      assert.equal(profile.status(),200,slug+" profile");
+      await page.getByRole("navigation",{name:"Know Your Opponent",exact:true}).getByRole("link").waitFor();
+    }
+  }
+  assert.equal((await page.goto(base+"/know-your-opponent/not-a-school")).status(),404);
+  await page.goto(base+"/know-your-opponent/kansas?sport=men&view=family");
+  await page.screenshot({path:"/tmp/kyo-desktop.png",fullPage:true});
+  await page.setViewportSize({width:390,height:844});
+  await page.screenshot({path:"/tmp/kyo-mobile.png",fullPage:true});
+  for (const slug of schools) {
+    for (const sport of ["all","football","men","women"]) {
+      await page.goto(base+"/know-your-opponent/"+slug+"?sport="+sport+"&view=family");
+      const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-"+slug+"-"+sport+".pdf"});
+      // PDFs expose page dictionaries even when stream content is compressed.
+      assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" print page count");
+    }
+  }
+  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; invalid route; 20 one-page PDFs passed.");
+} finally {await browser.close();}
