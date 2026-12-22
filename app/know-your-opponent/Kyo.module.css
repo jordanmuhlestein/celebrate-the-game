@@ -47,7 +47,8 @@
   .guide{border:0;border-radius:0;overflow:visible}
   .hero{border-radius:0;background:white;color:#234448;border-bottom:2px solid #234448;padding:0 0 .1in}
   .hero h1{font-size:26pt}.kicker{color:#234448;font-size:9pt}.guideLabel{font-size:12pt}
-  .rail,.tabs,.actions,.noPrint,.profile,.readMore{display:none}
+  .rail,.tabs,.actions,.noPrint,.profile{display:none}
+  .readMore{font-size:9pt;margin-top:.04in}
   .body{padding:.1in 0 0;gap:.08in}
   .story{padding-top:.09in;break-inside:avoid}
   .story h2,.family h2{font-size:15pt;margin:0 0 .04in}

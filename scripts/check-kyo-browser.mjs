@@ -18,6 +18,7 @@ try {
   await page.getByRole("link",{name:"Athlete view"}).click();
   await page.waitForURL("**/know-your-opponent/kansas?sport=women");
   assert.equal(await page.getByRole("heading",{name:"Something to talk about"}).count(),0);
+  const checkedDeepLinks = new Set();
   for (const width of [320,390,1440]) {
     await page.setViewportSize({width,height:844});
     for (const slug of schools) {
@@ -27,12 +28,27 @@ try {
         assert.equal(await page.locator("main h1").count(),1);
         assert.ok(await page.locator("main").evaluate(el=>el.scrollWidth<=el.clientWidth+1),slug+" "+sport+" overflow at "+width);
         if (sport!=="all") assert.equal(await page.getByText("A dedicated story for this sport is still in preparation.").count(),0,slug+" "+sport);
+        // A short introduction, not a second library of full-length articles.
+        const stories=page.locator("[data-kyo-story] > p:first-of-type");
+        assert.equal(await stories.count(), sport==="all"?1:2,slug+" "+sport);
+        const wordCount=(await stories.allTextContents()).join(" ").trim().split(/\s+/).length;
+        assert.ok(wordCount<=110,slug+" "+sport+" exceeds editorial word budget ("+wordCount+")");
+        const links=await page.locator("[data-kyo-read-more]").evaluateAll(nodes=>nodes.map(a=>a.getAttribute("href")));
+        for(const href of links){
+          assert.ok(href.startsWith("/schools/") || href.startsWith("/experiences/"),href);
+          if(!checkedDeepLinks.has(href)){
+            assert.equal((await page.request.get(base+href)).status(),200,slug+" canonical story "+href);
+            checkedDeepLinks.add(href);
+          }
+        }
+        await page.getByRole("link",{name:/Explore the full .* profile/}).waitFor();
       }
       const profile=await page.goto(base+"/schools/"+slug);
       assert.equal(profile.status(),200,slug+" profile");
       await page.getByRole("navigation",{name:"Know Your Opponent",exact:true}).getByRole("link").waitFor();
     }
   }
+  assert.equal(checkedDeepLinks.size,18,"canonical story links");
   assert.equal((await page.goto(base+"/know-your-opponent/not-a-school")).status(),404);
   await page.goto(base+"/know-your-opponent/kansas?sport=men&view=family");
   await page.screenshot({path:"/tmp/kyo-desktop.png",fullPage:true});
@@ -46,5 +62,5 @@ try {
       assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" print page count");
     }
   }
-  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; invalid route; 20 one-page PDFs passed.");
+  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 18 canonical deep links; 20 concise content variants; invalid route; 20 one-page PDFs passed.");
 } finally {await browser.close();}

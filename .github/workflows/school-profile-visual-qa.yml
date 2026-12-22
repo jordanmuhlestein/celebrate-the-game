@@ -84,7 +84,7 @@ jobs:
           node scripts/check-visitor-journey-browser.mjs "$(command -v "$browser")"
           mkdir -p out/profile-qa
           KYO_TEST_URL=http://127.0.0.1:3000 node scripts/check-kyo-browser.mjs "$(command -v "$browser")"
-          cp /tmp/kyo-desktop.png /tmp/kyo-mobile.png out/profile-qa/
+          cp /tmp/kyo-desktop.png /tmp/kyo-mobile.png /tmp/kyo-*.pdf out/profile-qa/
           # Logo readiness: inspect the other visual school-reference surfaces,
           # without loading any credentials or using unlicensed artwork.
           for entry in "homepage:/" "school-directory:/schools" "conference-members:/conferences/acc" "experience-directory:/experiences"; do
@@ -171,6 +171,8 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: ctg-school-profile-fixture-screenshots
-          path: out/profile-qa/*.png
+          path: |
+            out/profile-qa/*.png
+            out/profile-qa/kyo-*.pdf
           retention-days: 3
           if-no-files-found: error

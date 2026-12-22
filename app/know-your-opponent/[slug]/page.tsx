@@ -12,10 +12,10 @@ export async function generateMetadata({params}: Props) {
   return {title: school ? `Know Your Opponent: ${school.name} | Celebrate The Game` : "Know Your Opponent | Celebrate The Game"};
 }
 function Story({story}: {story: KyoStory}) {
-  return <section className={styles.story}>
+  return <section className={styles.story} data-kyo-story>
     <h2>{story.title}</h2><p>{story.text}</p>
     {story.venue && <p className={styles.venue}>Venue: {story.venue}</p>}
-    {story.href && <Link className={styles.readMore} href={story.href}>Read the full story</Link>}
+    {story.href && <Link className={styles.readMore} href={story.href} data-kyo-read-more>{story.linkLabel ?? "Explore the full story"}</Link>}
     {story.sources.length > 0 && <div className={styles.sources}><strong>Sources:</strong> {story.sources.map((s,i) => <span key={s.href+i}>{i > 0 && " · "}<a href={s.href}>{s.label}</a></span>)}</div>}
   </section>;
 }
@@ -45,7 +45,7 @@ export default async function Guide({params,searchParams}: Props) {
           <Link href={kyoHref(slug,sport,true)} aria-current={family?"page":undefined}>Family view</Link>
         </nav>
         {family && <section className={styles.family}><h2>Something to talk about</h2><p>What tradition would you show a visiting {school.nickname} fan at your own school? What have you learned about theirs?</p></section>}
-        <Link className={styles.profile} href={profileHref}>Discover more about {school.name} →</Link>
+        <Link className={styles.profile} href={profileHref}>Explore the full {school.name} profile →</Link>
         <p className={styles.motto}>Cheer for your team. Respect your opponent. Celebrate the game.</p>
         <p className={styles.printSport}>celebratethegame.org{profileHref}</p>
       </div>

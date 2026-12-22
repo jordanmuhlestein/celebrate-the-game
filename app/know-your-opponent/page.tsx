@@ -8,7 +8,7 @@ export default function KyoHub() {
     <header className={styles.hero}>
       <p className={styles.kicker}>Celebrate The Game</p>
       <h1>Know Your Opponent</h1>
-      <p>Every school has something worth celebrating. Discover what makes the other side special.</p>
+      <p>Get to know the other side before your next game. Start with a quick introduction, then explore the full school stories.</p>
     </header>
     <GuidePicker />
     <section className={styles.panel} aria-labelledby="pilot-schools">
