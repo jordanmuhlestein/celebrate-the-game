@@ -7,6 +7,8 @@ on:
       - 'app/know-your-opponent/**'
       - 'lib/kyo/**'
       - 'scripts/check-kyo-browser.mjs'
+      - 'scripts/check-conference-sport-links.mjs'
+      - 'lib/conferences/**'
       - 'scripts/check-school-profile-anchors.mjs'
       - 'app/experiences/[slug]/**'
       - 'app/schools/[slug]/**'
@@ -86,6 +88,7 @@ jobs:
           mkdir -p out/profile-qa
           KYO_TEST_URL=http://127.0.0.1:3000 node scripts/check-kyo-browser.mjs "$(command -v "$browser")"
           KYO_TEST_URL=http://127.0.0.1:3000 node scripts/check-school-profile-anchors.mjs
+          PROFILE_TEST_URL=http://127.0.0.1:3000 node scripts/check-conference-sport-links.mjs "$(command -v "$browser")"
           cp /tmp/kyo-desktop.png /tmp/kyo-mobile.png /tmp/kyo-*.pdf /tmp/profile-nav-baylor-*.png out/profile-qa/
           # Logo readiness: inspect the other visual school-reference surfaces,
           # without loading any credentials or using unlicensed artwork.
