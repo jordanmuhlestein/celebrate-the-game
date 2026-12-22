@@ -7,7 +7,14 @@ import type { SchoolExperienceItem } from "@/components/experiences/SchoolExperi
 import { teamNames } from "@/lib/basketball/team-names";
 import styles from "./BasketballSections.module.css";
 
+const identityLinks: Record<string, { sport: string; anchor: string }> = {
+  "texas-tech": { sport: "basketball-women", anchor: "names-meet-the-lady-raiders" },
+  georgia: { sport: "basketball-women", anchor: "names-a-lady-bulldog-on-both-sides-of-the-court" },
+  utah: { sport: "basketball-men", anchor: "names-where-the-running-comes-in" },
+};
+
 export default function BasketballSections({ slug, experiences }: { slug: string; experiences: SchoolExperienceItem[] }) {
+  const identityLink = identityLinks[slug];
   const football = footballPilots[slug];
   const existingFootball = returningFootball[slug];
   const story = experiences.find((item) => item.experience_slug === existingFootball?.feature);
@@ -58,7 +65,11 @@ export default function BasketballSections({ slug, experiences }: { slug: string
     {sections.map(({ id, label, teamName, title, deck, href, links }) => (
       <section key={id} id={id} className={styles.section} aria-labelledby={`${id}-heading`}>
         <h2 id={`${id}-heading`}>{label}</h2>
-        {teamName && <p className={styles.teamName}>{teamName}</p>}
+        {teamName && <p className={styles.teamName}>
+          {identityLink?.sport === id
+            ? <a href={`#${identityLink.anchor}`} className="underline underline-offset-4">{teamName} <span aria-hidden="true">↓</span><span className="sr-only"> — name history</span></a>
+            : teamName}
+        </p>}
         <h3><Link href={href}>{title}</Link></h3>
         <p>{deck}</p>
         <ul className={styles.links}>{links.map((link) =>

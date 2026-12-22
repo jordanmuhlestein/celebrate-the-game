@@ -1,3 +1,4 @@
+import SchoolNamesSection from "./SchoolNamesSection";
 import { teamLabels } from "@/lib/basketball/sports";
 import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
@@ -141,6 +142,7 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
           </div>
         </details>
       </section>
+      <SchoolNamesSection slug={slug} nickname={profile?.nickname} />
       {experiences.length > 0 && (
         <section className={styles.visit} aria-labelledby="school-experiences-heading">
           <p className={styles.visitLabel}>On Campus</p>
