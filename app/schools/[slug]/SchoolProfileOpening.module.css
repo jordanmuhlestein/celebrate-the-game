@@ -172,3 +172,16 @@
 .campusMap svg { flex: 0 0 100px; width: 100px; height: 90px; }
 .campusMap figcaption { min-width: 0; display: grid; gap: 4px; font-size: .83rem; line-height: 1.4; }
 .campusMap a { color: #234448; font-size: .75rem; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Page contents, grouped by editorial purpose rather than the number of teams. */
+.profileNavigation { display: grid; gap: 14px; padding: 16px 0; border-bottom: 1px solid #ddd4bf; }
+.navigationGroup { min-width: 0; display: grid; gap: 3px; }
+.navigationLabel { margin: 0; color: #52645f; font-size: .77rem; font-weight: 750; letter-spacing: .055em; text-transform: uppercase; }
+.navigationLinks { display: flex; flex-wrap: wrap; gap: 0 clamp(12px, 2vw, 26px); padding: 0; margin: 0; list-style: none; }
+.navigationLinks a { display: inline-flex; align-items: center; min-height: 44px; gap: 4px; color: #234448; font-weight: 750; font-size: .94rem; line-height: 1.35; text-decoration: underline; text-underline-offset: 4px; }
+.navigationLinks a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 2px; }
+.page :is(:global(#school-colors-title), :global(#school-names-title), :global(#school-experiences-heading), :global(#school-off-campus), :global(#school-rivalries-title)) { scroll-margin-top: 5rem; }
+@media (max-width: 460px) {
+  .navigationLinks { column-gap: 14px; }
+  .navigationLinks a { font-size: .9rem; }
+}

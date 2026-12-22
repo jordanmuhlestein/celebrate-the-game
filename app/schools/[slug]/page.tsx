@@ -1,3 +1,5 @@
+import SchoolProfileNavigation from "./SchoolProfileNavigation";
+import {nameFacts} from "@/lib/schoolNames";
 import {getSchoolMotto} from "@/lib/schoolFacts/mottos";
 import {stateMapFor} from "@/lib/schoolFacts/stateMap";
 import StateCampusMap from "@/components/schools/StateCampusMap";
@@ -10,10 +12,10 @@ import SchoolGallery from "@/components/schools/SchoolGallery";
 import ExpansionSchoolProfile from "./ExpansionSchoolProfile";
 import { getExpansionSchools } from "@/lib/division-i/catalog";
 import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
-import { returningBasketballExperiences, returningFootball } from "@/lib/basketball/lineup";
+import { returningBasketballExperiences } from "@/lib/basketball/lineup";
 import { footballPilots } from "@/lib/basketball/football";
 import athleticsColors from "@/lib/verifiedAthleticColorPalettes.json";
-import BasketballSections from "@/components/basketball/BasketballSections";
+import BasketballSections, {getSchoolSportSections} from "@/components/basketball/BasketballSections";
 import { basketballLabels, hasBasketballCoverage, pilotExperiences } from "@/lib/basketball/pilot";
 import CampusPlaces from "@/components/around-campus/CampusPlaces";
 import { campusPlaces } from "@/lib/around-campus";
@@ -260,23 +262,14 @@ export default async function SchoolPage({
           )}
         </div>
       </header>
+      <SchoolProfileNavigation names={nameFacts(slug, school.Nickname).length > 0} traditions aroundTown
+        sports={basketball ? getSchoolSportSections(slug, experiences ?? []) : []} rivalries />
       {isKyoSchool(slug) && <nav className={styles.visitLinks} aria-label="Know Your Opponent"><Link href={kyoHref(slug)}>Know Your Opponent →</Link></nav>}
-
-      {basketball && <nav className={styles.visitLinks} aria-label="Sports at this school">
-        {(football || experiences?.some((item) => item.experience_slug === returningFootball[slug]?.feature)) && <a href="#football">Football ↓</a>}
-        <a href="#basketball-men">Men’s Basketball ↓</a>
-        <a href="#basketball-women">Women’s Basketball ↓</a>
-      </nav>}
       <div className={styles.mainSections}>
-        {basketball && <BasketballSections slug={slug} experiences={experiences ?? []} />}
         <SchoolColorsSection schoolSlug={slug} palette={profilePalette} storyTeaser={colorStory ? { ...colorStory.profileTeaser, headline: colorStory.title } : undefined} />
         <SchoolNamesSection slug={slug} nickname={school.Nickname} />
         <section aria-labelledby="plan-your-visit" className={styles.visit}>
           <h2 id="plan-your-visit">Explore campus and beyond</h2>
-          <nav className={styles.visitLinks} aria-label="Explore campus and beyond">
-            <a href="#school-experiences-heading">Traditions on Campus <span aria-hidden="true">↓</span></a>
-            <a href="#school-off-campus">Around Town <span aria-hidden="true">↓</span></a>
-          </nav>
           <section aria-labelledby="school-experiences-heading">
             <p className={styles.visitLabel}>On Campus</p>
             <h3 id="school-experiences-heading" className={styles.visitHeading}>Traditions on Campus</h3>
@@ -295,6 +288,7 @@ export default async function SchoolPage({
             <CampusPlaces places={nearbyPlaces} />
           </section>
         </section>
+        {basketball && <BasketballSections slug={slug} experiences={experiences ?? []} />}
         <SchoolRivalriesSection schoolName={school.SchoolName} cards={rivalryCards} />
         <ContributionLinks schoolName={school.SchoolName} sourcePath={"/schools/" + slug} context="school" />
 

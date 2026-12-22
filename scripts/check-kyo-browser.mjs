@@ -60,9 +60,50 @@ try {
       }
     }
   }
-  assert.equal(checkedDeepLinks.size,20,"canonical story links");
+  // Test both school templates with and without football, name histories,
+  // campus coverage and rivalries; no quick link may point to a missing section.
+  const profileSamples=["baylor","brigham-young","ohio-state","kansas","south-carolina","delaware-state-university","gonzaga","university-of-montana","university-of-california-irvine","saint-louis-university","harvard-university","wagner-college"];
+  for (const width of [320,390,1440]) {
+    await page.setViewportSize({width,height:844});
+    for (const slug of profileSamples) {
+      assert.equal((await page.goto(base+"/schools/"+slug)).status(),200,slug);
+      const nav=page.getByRole("navigation",{name:"On this school page"});
+      await nav.waitFor();
+      const result=await nav.evaluate(el=>{
+        const links=[...el.querySelectorAll("a")];
+        const ids=links.map(a=>a.hash.slice(1));
+        const targets=ids.map(id=>document.getElementById(id));
+        const order=["school-colors-title","school-names-title","school-experiences-heading","school-off-campus","football","basketball-men","basketball-women","school-rivalries-title"];
+        return {ids,missing:ids.filter((id,i)=>!targets[i]),order:ids.map(id=>order.indexOf(id)),
+          domOrder:targets.every((target,i)=>i===0||!target||!targets[i-1]||Boolean(targets[i-1].compareDocumentPosition(target)&Node.DOCUMENT_POSITION_FOLLOWING)),
+          groupNames:[...el.querySelectorAll("ul")].map(ul=>ul.getAttribute("aria-label")),
+          touch:links.every(a=>a.getBoundingClientRect().height>=44),overflow:el.scrollWidth>el.clientWidth+1,
+          rendered:order.filter(id=>document.getElementById(id))};
+      });
+      assert.deepEqual(result.missing,[],slug+" broken anchors");
+      assert.deepEqual(result.ids,result.rendered,slug+" coverage of rendered sections");
+      assert.deepEqual(result.order,[...result.order].sort((a,b)=>a-b),slug+" group order");
+      assert.equal(result.groupNames[0],"School & culture");
+      if(result.groupNames.length>1)assert.equal(result.groupNames[1],"Sports & rivalries");
+      assert.ok(result.domOrder&&result.touch&&!result.overflow,slug+" navigation layout "+width);
+      assert.ok(await page.locator("main").evaluate(el=>el.scrollWidth<=el.clientWidth+1),slug+" main overflow "+width);
+      assert.equal(await page.getByRole("img",{name:/Approximate campus location/}).count(),1,slug+" map");
+      // Click and verify each hash without a full-page navigation.
+      for (const id of result.ids) {
+        await nav.locator('a[href="#'+id+'"]').click();
+        assert.equal(new URL(page.url()).hash,"#"+id,slug+" "+id);
+        assert.ok(await page.locator('[id="'+id+'"]').evaluate(el=>el.getBoundingClientRect().top>=0),slug+" hidden anchor "+id);
+      }
+      if (slug==="baylor" && width!==320) {
+        await page.evaluate(()=>window.scrollTo(0,0));
+        await page.screenshot({path:"/tmp/profile-nav-baylor-"+width+".png",fullPage:true});
+      }
+    }
+  }
+  console.log("Profile navigation: 36 desktop/mobile renders, exact anchor coverage, order, touch targets, clicks, state maps and no horizontal overflow.");
+  assert.equal(checkedDeepLinks.size,21,"canonical story links");
   assert.equal((await page.goto(base+"/know-your-opponent/not-a-school")).status(),404);
-  for (const slug of ["brigham-young","ohio-state"]) {
+  for (const slug of ["brigham-young","ohio-state","kansas"]) {
     await page.goto(base+"/know-your-opponent/"+slug);
     await page.getByRole("link",{name:"Explore the full mascot story"}).click();
     await page.locator("details#names-story[open]").waitFor();
@@ -85,5 +126,5 @@ try {
     const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-"+slug+"-"+sport+"-athlete.pdf"});
     assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" athlete print page count");
   }
-  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 20 canonical deep links; 20 concise content variants; five shared school-fact snapshots; state maps; invalid route; 20 family and 3 athlete one-page PDFs passed.");
+  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 21 canonical deep links; 20 concise content variants; five shared school-fact snapshots; state maps; invalid route; 20 family and 3 athlete one-page PDFs passed.");
 } finally {await browser.close();}

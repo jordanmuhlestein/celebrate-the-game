@@ -27,7 +27,7 @@ test("school profile accent bars are taller on desktop and compact on mobile", (
 });
 
 test("main discovery sections are in the agreed order", () => {
-  const sections = ["<SchoolColorsSection", 'aria-labelledby="plan-your-visit"', "<SchoolRivalriesSection", "<details className={styles.moreAbout}>"];
+  const sections = ["<SchoolProfileNavigation", "<SchoolColorsSection", "<SchoolNamesSection", 'aria-labelledby="plan-your-visit"', "<BasketballSections", "<SchoolRivalriesSection", "<details className={styles.moreAbout}>"];
   const positions = sections.map((section) => page.indexOf(section));
   assert.ok(positions.every((index) => index > 0), "all sections must be present");
   assert.deepEqual(positions, [...positions].sort((a, b) => a - b));
@@ -87,4 +87,22 @@ test("only vetted rivalry stories are displayed; old unreviewed leads stay unpub
 
 test("research branch cannot automatically deploy to production-linked Vercel Preview", () => {
   assert.equal(vercel.git.deploymentEnabled["feature/ctg-school-profile-four-sections-2026-12-01"], false);
+});
+
+test("both profile templates use the grouped nav ahead of identity, campus and sport content", () => {
+  const expansion=read("app/schools/[slug]/ExpansionSchoolProfile.tsx");
+  const ordered=["<SchoolProfileNavigation", 'id="school-colors-title"', "<SchoolNamesSection", 'id="school-experiences-heading"', 'id="school-off-campus"', "<BasketballSections", 'id="school-rivalries-title"'];
+  const positions=ordered.map(marker=>expansion.indexOf(marker));
+  assert.ok(positions.every(index=>index>0));
+  assert.deepEqual(positions,[...positions].sort((a,b)=>a-b));
+  for(const template of [page,expansion]){
+    assert.match(template,/sports=\{basketball \? getSchoolSportSections/);
+    assert.match(template,/names=\{nameFacts/);
+    assert.doesNotMatch(template,/aria-label="Sports at this school"|aria-label="Explore campus and beyond"/);
+  }
+  const nav=read("app/schools/[slug]/SchoolProfileNavigation.tsx");
+  assert.match(nav,/School & culture/);
+  assert.match(nav,/Sports & rivalries/);
+  assert.match(nav,/groups\.map/);
+  assert.match(css,/\.navigationLinks a \{[^}]*min-height: 44px/);
 });
