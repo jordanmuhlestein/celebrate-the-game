@@ -1,5 +1,9 @@
+import {getSchoolMotto} from "@/lib/schoolFacts/mottos";
+import {stateMapFor} from "@/lib/schoolFacts/stateMap";
+import StateCampusMap from "@/components/schools/StateCampusMap";
 import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/schoolFacts/pilot";
 import { isKyoSchool, kyoHref } from "@/lib/kyo/shared";
+import SchoolNamesSection from "./SchoolNamesSection";
 import { splitMemberships } from "@/lib/conferences/sportMemberships";
 import { schoolMedia } from "@/lib/schoolMedia";
 import SchoolGallery from "@/components/schools/SchoolGallery";
@@ -142,12 +146,14 @@ export default async function SchoolPage({
     ? Number(school.Enrollment).toLocaleString("en-US")
     : null;
   const verifiedFacts = getVerifiedSchoolFacts(slug);
+  const motto = getSchoolMotto(slug, school.Motto);
+  const campusMap = stateMapFor(slug);
   const snapshot = [
     { label: "Founded", value: school.FoundingYear ? String(school.FoundingYear) : null },
     { label: "Enrollment", value: verifiedFacts ? formatEnrollment(verifiedFacts.enrollment) : enrollment, note: verifiedFacts ? verifiedFacts.enrollment.period+" · "+verifiedFacts.enrollment.scope : undefined, source: verifiedFacts?.enrollment.source.href },
     { label: "Campus-area elevation", value: verifiedFacts ? formatElevation(verifiedFacts.location) : null, note: verifiedFacts?.location.reference, source: verifiedFacts?.location.source.href },
     { label: "University type", value: school.UniversityType },
-    { label: "Motto", value: verifiedFacts?.motto.text ?? school.Motto, note: verifiedFacts?.motto.translation, source: verifiedFacts?.motto.source.href },
+    { label: motto.label ?? "Motto", value: motto.text, note: motto.translation, source: motto.source },
   ].filter((fact) => fact.value != null && String(fact.value).trim() !== "");
 
   // Keep existing copy accessible until approved Experiences and rivalry
@@ -235,7 +241,7 @@ export default async function SchoolPage({
               <p className={styles.paletteReview}>Army athletics colors use a founder-approved secondary reference; no official digital standard is claimed.</p>
             )}
           </div>
-          {snapshot.length > 0 && (
+          {(snapshot.length > 0 || campusMap) && (
             <aside className={styles.snapshot} aria-label="School Snapshot">
               <h2 className={styles.snapshotTitle}>School Snapshot</h2>
               <dl className={styles.snapshotGrid}>
@@ -246,6 +252,10 @@ export default async function SchoolPage({
                   </div>
                 ))}
               </dl>
+              {campusMap && <figure className={styles.campusMap}>
+                <StateCampusMap slug={slug} location={location || campusMap.state}/>
+                <figcaption><strong>{location || [campusMap.city,campusMap.state].filter(Boolean).join(", ")}</strong><a href={campusMap.source}>Approximate campus location</a></figcaption>
+              </figure>}
             </aside>
           )}
         </div>
@@ -260,6 +270,7 @@ export default async function SchoolPage({
       <div className={styles.mainSections}>
         {basketball && <BasketballSections slug={slug} experiences={experiences ?? []} />}
         <SchoolColorsSection schoolSlug={slug} palette={profilePalette} storyTeaser={colorStory ? { ...colorStory.profileTeaser, headline: colorStory.title } : undefined} />
+        <SchoolNamesSection slug={slug} nickname={school.Nickname} />
         <section aria-labelledby="plan-your-visit" className={styles.visit}>
           <h2 id="plan-your-visit">Explore campus and beyond</h2>
           <nav className={styles.visitLinks} aria-label="Explore campus and beyond">

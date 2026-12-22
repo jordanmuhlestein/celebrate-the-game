@@ -168,3 +168,7 @@
 .visitLinks a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 
 .snapshotNote { display: block; margin-top: 4px; color: #5a6664; font-weight: 400; }
+.campusMap { margin: 17px 0 0; padding-top: 12px; border-top: 1px solid #ddd7c7; display: flex; align-items: center; gap: 14px; color: #234448; }
+.campusMap svg { flex: 0 0 100px; width: 100px; height: 90px; }
+.campusMap figcaption { min-width: 0; display: grid; gap: 4px; font-size: .83rem; line-height: 1.4; }
+.campusMap a { color: #234448; font-size: .75rem; text-decoration: underline; text-underline-offset: 2px; }

@@ -13,7 +13,9 @@ function loadTs(file,requires={}) {
 }
 const lib=loadTs("lib/schoolFacts/pilot.ts");
 const geo=require("../lib/schoolFacts/stateOutlines.json");
-const map=loadTs("lib/schoolFacts/stateMap.ts",{"./pilot":lib,"./stateOutlines.json":geo});
+const locations=require("../lib/schoolFacts/campusLocations.json");
+const map=loadTs("lib/schoolFacts/stateMap.ts",{"./pilot":lib,"./stateOutlines.json":geo,"./campusLocations.json":locations});
+const mottos=loadTs("lib/schoolFacts/mottos.ts",{"./pilot":lib});
 const slugs=["brigham-young","delaware-state-university","kansas","ohio-state","south-carolina"];
 test("verified shared facts exist only for reviewed schools and preserve sources",()=>{
   for(const slug of slugs){
@@ -41,4 +43,25 @@ test("state outline and campus dot share coordinate projection",()=>{
     assert.ok(m.point[0]>=0&&m.point[0]<=120&&m.point[1]>=0&&m.point[1]<=108);
   }
   assert.equal(map.stateMapFor("not-reviewed"),null);
+});
+
+test("all 361 school locations produce visible state locator coordinates",()=>{
+  assert.equal(Object.keys(locations).length,361);
+  assert.equal(Object.keys(geo).length,51);
+  for(const [slug,loc] of Object.entries(locations)){
+    const m=map.stateMapFor(slug);
+    assert.ok(m && m.path.startsWith("M") && m.state===loc.state,slug);
+    assert.ok(m.point[0]>=0&&m.point[0]<=120&&m.point[1]>=0&&m.point[1]<=108,slug);
+    assert.match(loc.unitId,/^\d{6}$/);
+    assert.match(m.source,/^https:\/\//);
+  }
+});
+test("profile motto glosses preserve original terms and handle reviewed corrections",()=>{
+  assert.equal(mottos.getSchoolMotto("cal","Fiat Lux").translation,"English: Let there be light");
+  assert.equal(mottos.getSchoolMotto("stanford","Die Luft der Freiheit weht").translation,"English: The wind of freedom blows");
+  assert.equal(mottos.getSchoolMotto("ohio-state","Disciplina in Civitatem").translation,"Education for Citizenship");
+  assert.equal(mottos.getSchoolMotto("oklahoma","Civitas sine Suffragio").text,"Civi et Reipublicae");
+  assert.ok(mottos.getSchoolMotto("kansas","Videbo Progrediam").translation);
+  assert.deepEqual(mottos.getSchoolMotto("unknown",null),{});
+  assert.equal(mottos.getSchoolMotto("unknown","Learning").translation,undefined);
 });

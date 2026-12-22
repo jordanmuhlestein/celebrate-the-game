@@ -43,7 +43,7 @@ const facts: Readonly<Record<string, SchoolFacts>> = {
     mascot:{"name": "Brutus Buckeye", "source": {"label": "Ohio State Biological Sciences Museum", "href": "https://u.osu.edu/biomuseum/2017/01/23/what-is-a-buckeye/"}},
     conference:{"name": "Big Ten", "source": {"label": "Big Ten membership", "href": "https://bigten.org/api/media/file/2024-25%20Women_s_Lacrosse%20Record%20Books.pdf#page=5"}},
     enrollment:{count:62010,period:"Autumn 2026",scope:"Columbus campus",source:{label:"Ohio State: Enrollment announcement",href:"https://lima.osu.edu/story/feature-enrollment-2026-09-28"}},
-    motto:{text:"Education for Citizenship",source:{label:"Ohio State Office of Student Life",href:"https://studentlife.osu.edu/about"}},
+    motto:{text:"Disciplina in Civitatem",translation:"Education for Citizenship",source:{label:"Ohio State",href:"https://democracyinstitute.osu.edu/education-citizenship"}},
     location:{state:"OH",latitude:40.0112,longitude:-83.0442,elevationFeet:800,reference:"Ohio State Columbus weather station",source:{label:"Ohio State CFAES Weather System",href:"https://weather.cfaes.osu.edu/stationinfo.asp?id=14"}},
     nicknameStory:{title:"A seed with a familiar face",text:"Ohio's native buckeye tree bears a seed that resembles a deer's eye. The state nickname became a name for Ohio State's teams, and Brutus brings the seed to life on game day.",source:{label:"Ohio State Biological Sciences Museum",href:"https://u.osu.edu/biomuseum/2017/01/23/what-is-a-buckeye/"}},
   },

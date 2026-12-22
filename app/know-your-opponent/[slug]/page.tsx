@@ -8,6 +8,7 @@ import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/sch
 import StateCampusMap from "@/components/schools/StateCampusMap";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 import {readableTextOn} from "@/lib/schoolCardTheme";
+import {nameStory} from "@/lib/schoolNames";
 
 type Props = { params: Promise<{slug:string}>; searchParams: Promise<{sport?:string;view?:string}> };
 export async function generateMetadata({params}: Props) {
@@ -34,6 +35,7 @@ export default async function Guide({params,searchParams}: Props) {
   const primary=colors[0]?.hex ?? "#234448";
   const secondary=colors[1]?.hex ?? "#D5A14A";
   const names=facts?.nicknameStory;
+  const canonicalNameStory=nameStory(slug);
   const colorSection=slug==="delaware-state-university"?{
     title:"The colors of Hornet pride",text:"Delaware State describes its traditional blue and red as symbols of inspiration and loyalty. Its 2023 identity update retained these colors as a connection between generations.",
     sources:[{label:"Delaware State: identity history",href:"https://www.desu.edu/news/2023/08/university-unveils-new-academic-athletics-logos"}]
@@ -65,7 +67,7 @@ export default async function Guide({params,searchParams}: Props) {
         <nav className={styles.tabs} aria-label="Choose sport">{kyoSports.map(([key,label])=><Link key={key} aria-current={sport===key?"page":undefined} href={kyoHref(slug,key,family)}>{label}</Link>)}</nav>
         <p className={styles.printSport}>{kyoSports.find(([key])=>key===sport)?.[1]}</p>
         <Story story={colorSection} label="The Colors We Wear"/>
-        {names && <Story story={{title:names.title,text:names.text,sources:[names.source]}} label="The Names We Cheer"/>}
+        {names && <Story story={{title:names.title,text:names.text,sources:[names.source],href:canonicalNameStory?profileHref+"#names-story":undefined,linkLabel:"Explore the full mascot story"}} label="The Names We Cheer"/>}
         {featured ? <Story story={featured} label="On Game Day"/> : sport!=="all" ? <p className={styles.note}>A dedicated story for this sport is still in preparation. Explore the school profile for more.</p> : null}
         <nav className={styles.tabs} aria-label="Choose reading view">
           <Link href={kyoHref(slug,sport)} aria-current={!family?"page":undefined}>Athlete view</Link>

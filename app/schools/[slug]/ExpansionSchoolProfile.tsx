@@ -1,5 +1,9 @@
+import {getSchoolMotto} from "@/lib/schoolFacts/mottos";
+import {stateMapFor} from "@/lib/schoolFacts/stateMap";
+import StateCampusMap from "@/components/schools/StateCampusMap";
 import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/schoolFacts/pilot";
 import { isKyoSchool, kyoHref } from "@/lib/kyo/shared";
+import SchoolNamesSection from "./SchoolNamesSection";
 import { teamLabels } from "@/lib/basketball/sports";
 import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
@@ -32,12 +36,14 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
   const colors = profile?.colors ?? [];
   const [primary, secondary] = colors.map((color) => color.hex);
   const verifiedFacts=getVerifiedSchoolFacts(slug);
+  const motto = getSchoolMotto(slug, profile?.motto);
+  const campusMap = stateMapFor(slug);
   const snapshot = profile ? [
     { label: "Founded", value: profile.foundingYear },
     { label: "Enrollment", value: verifiedFacts ? formatEnrollment(verifiedFacts.enrollment) : profile.enrollment.toLocaleString("en-US"), note: verifiedFacts ? verifiedFacts.enrollment.period+" · "+verifiedFacts.enrollment.scope : profile.enrollmentPeriod, source:verifiedFacts?.enrollment.source.href },
     { label: "Campus-area elevation", value: verifiedFacts ? formatElevation(verifiedFacts.location) : null, note: verifiedFacts?.location.reference, source: verifiedFacts?.location.source.href },
     { label: "University type", value: profile.universityType },
-    { label: "Motto", value: verifiedFacts?.motto.text ?? profile.motto, note: verifiedFacts?.motto.translation, source:verifiedFacts?.motto.source.href },
+    { label: motto.label ?? "Motto", value: motto.text, note: motto.translation, source: motto.source },
   ].filter((fact) => fact.value != null && String(fact.value).trim() !== "") : [];
   const swatches = (group: typeof colors): PilotSwatch[] => group.flatMap(({ name, hex, approximate }) =>
     hex ? [[approximate ? `${name} (approximate)` : name, hex] as const] : [],
@@ -88,7 +94,7 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
               ))}
             </div>}
           </div>
-          {snapshot.length > 0 && (
+          {(snapshot.length > 0 || campusMap) && (
             <aside className={styles.snapshot} aria-label="School Snapshot">
               <h2 className={styles.snapshotTitle}>School Snapshot</h2>
               <dl className={styles.snapshotGrid}>
@@ -99,6 +105,10 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
                   </div>
                 ))}
               </dl>
+              {campusMap && <figure className={styles.campusMap}>
+                <StateCampusMap slug={slug} location={profile ? profile.city+", "+profile.state : (campusMap.city ?? "")+", "+campusMap.state}/>
+                <figcaption><strong>{profile ? profile.city+", "+profile.state : [campusMap.city,campusMap.state].filter(Boolean).join(", ")}</strong><a href={campusMap.source}>Approximate campus location</a></figcaption>
+              </figure>}
             </aside>
           )}
         </div>
@@ -146,6 +156,7 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
           </div>
         </details>
       </section>
+      <SchoolNamesSection slug={slug} nickname={profile?.nickname} />
       {experiences.length > 0 && (
         <section className={styles.visit} aria-labelledby="school-experiences-heading">
           <p className={styles.visitLabel}>On Campus</p>

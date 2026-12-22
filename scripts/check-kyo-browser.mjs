@@ -60,8 +60,13 @@ try {
       }
     }
   }
-  assert.equal(checkedDeepLinks.size,18,"canonical story links");
+  assert.equal(checkedDeepLinks.size,20,"canonical story links");
   assert.equal((await page.goto(base+"/know-your-opponent/not-a-school")).status(),404);
+  for (const slug of ["brigham-young","ohio-state"]) {
+    await page.goto(base+"/know-your-opponent/"+slug);
+    await page.getByRole("link",{name:"Explore the full mascot story"}).click();
+    await page.locator("details#names-story[open]").waitFor();
+  }
   await page.goto(base+"/know-your-opponent/kansas?sport=men&view=family");
   await page.screenshot({path:"/tmp/kyo-desktop.png",fullPage:true});
   await page.setViewportSize({width:390,height:844});
@@ -80,5 +85,5 @@ try {
     const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-"+slug+"-"+sport+"-athlete.pdf"});
     assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" athlete print page count");
   }
-  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 18 canonical deep links; 20 concise content variants; five shared school-fact snapshots; state maps; invalid route; 20 family and 3 athlete one-page PDFs passed.");
+  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 20 canonical deep links; 20 concise content variants; five shared school-fact snapshots; state maps; invalid route; 20 family and 3 athlete one-page PDFs passed.");
 } finally {await browser.close();}
