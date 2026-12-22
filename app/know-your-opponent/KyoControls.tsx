@@ -21,17 +21,45 @@ export function GuidePicker() {
     <button type="button" disabled={!school} onClick={() => router.push(kyoHref(school, sport))}>Discover your opponent</button>
   </div>;
 }
-export function GuideActions() {
+export function GuideActions({ guideHref }: { guideHref: string }) {
   const [status, setStatus] = useState("");
+  const [manualLink, setManualLink] = useState("");
+  const guideUrl = () => new URL(guideHref, window.location.origin).href;
+
+  async function copyLink() {
+    const url = guideUrl();
+    setStatus("");
+    setManualLink("");
+    try {
+      if (!navigator.clipboard) throw new Error("Clipboard unavailable");
+      await navigator.clipboard.writeText(url);
+      setStatus("Guide link copied.");
+    } catch {
+      setManualLink(url);
+      setStatus("Select and copy the guide link below.");
+    }
+  }
+
+  async function shareGuide() {
+    setStatus("");
+    setManualLink("");
+    if (!navigator.share) return copyLink();
+    try {
+      await navigator.share({ title: document.title, url: guideUrl() });
+    } catch (error) {
+      if (error instanceof DOMException && error.name === "AbortError") return;
+      await copyLink();
+    }
+  }
+
   return <div className={styles.actions}>
-    <button type="button" onClick={async () => {
-      try {
-        if (navigator.share) await navigator.share({ title: document.title, url: location.href });
-        else if (navigator.clipboard) { await navigator.clipboard.writeText(location.href); setStatus("Link copied."); }
-        else setStatus("Copy the address from your browser to share.");
-      } catch { setStatus("Share the address from your browser."); }
-    }}>Share guide</button>
+    <button type="button" onClick={shareGuide}>Share guide</button>
+    <button type="button" onClick={copyLink}>Copy guide link</button>
     <button type="button" onClick={() => window.print()}>Print one-page guide</button>
     <span role="status">{status}</span>
+    {manualLink && <div className={styles.manualLink}>
+      <label htmlFor="kyo-copy-url">Guide link</label>
+      <input id="kyo-copy-url" value={manualLink} readOnly onFocus={e => e.target.select()} />
+    </div>}
   </div>;
 }

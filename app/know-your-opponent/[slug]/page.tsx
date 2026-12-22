@@ -29,6 +29,7 @@ export default async function Guide({params,searchParams}: Props) {
   const {slug}=await params;
   if (!isKyoSchool(slug)) notFound();
   const query=await searchParams, sport=readKyoSport(query.sport), family=query.view==="family";
+  const guideHref=kyoHref(slug,sport,family);
   const guide=guideFor(slug,sport);
   if (!guide) notFound();
   const {school,core,featured,colors,profileHref}=guide;
@@ -78,9 +79,9 @@ export default async function Guide({params,searchParams}: Props) {
         {family && <section className={styles.family}><h2>Something to talk about</h2><p>What tradition would you show a visiting {school.nickname} fan at your own school? What have you learned about theirs?</p></section>}
         <Link className={styles.profile} href={profileHref}>Explore the full {school.name} profile →</Link>
         <p className={styles.motto}>Cheer for your team. Respect your opponent. Celebrate the game.</p>
-        <p className={styles.printSport}>celebratethegame.org{profileHref}</p>
+        <p className={styles.printSport} data-kyo-print-link>Find this guide: <Link href={guideHref}>celebratethegame.org{guideHref}</Link></p>
       </div>
     </article>
-    <GuideActions />
+    <GuideActions guideHref={guideHref} />
   </div></main>;
 }

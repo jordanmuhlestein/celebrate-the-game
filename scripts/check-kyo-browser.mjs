@@ -47,9 +47,10 @@ try {
   assert.equal(await page.getByRole("heading",{name:"Something to talk about"}).count(),0);
   // Verify the actual guide controls without sharing externally or opening a print dialog.
   await page.evaluate(()=>{
-    const captured={share:null,print:0};
+    const captured={share:null,copy:null,print:0};
     Object.defineProperty(window,"__kyoControlTest",{value:captured});
     Object.defineProperty(navigator,"share",{configurable:true,value:async data=>{captured.share=data;}});
+    Object.defineProperty(navigator,"clipboard",{configurable:true,value:{writeText:async url=>{captured.copy=url;}}});
     window.print=()=>{captured.print++;};
   });
   await page.getByRole("button",{name:"Share guide"}).click();
@@ -57,6 +58,37 @@ try {
   const controls=await page.evaluate(()=>window.__kyoControlTest);
   assert.equal(controls.share.url,page.url());
   assert.equal(controls.print,1);
+  await page.getByRole("button",{name:"Copy guide link"}).click();
+  await page.getByRole("status").filter({hasText:"Guide link copied."}).waitFor();
+  assert.equal(await page.evaluate(()=>window.__kyoControlTest.copy),page.url());
+  // A browser without native share still copies the exact sport/audience URL.
+  await page.goto(base+"/know-your-opponent/kansas?sport=women&view=family&unused=1");
+  const canonical=base+"/know-your-opponent/kansas?sport=women&view=family";
+  await page.evaluate(()=>{
+    const captured={copy:null};
+    Object.defineProperty(window,"__kyoControlTest",{value:captured});
+    Object.defineProperty(navigator,"share",{configurable:true,value:undefined});
+    Object.defineProperty(navigator,"clipboard",{configurable:true,value:{writeText:async url=>{captured.copy=url;}}});
+  });
+  await page.getByRole("button",{name:"Share guide"}).click();
+  await page.getByRole("status").filter({hasText:"Guide link copied."}).waitFor();
+  assert.equal(await page.evaluate(()=>window.__kyoControlTest.copy),canonical);
+  await page.evaluate(()=>{
+    Object.defineProperty(navigator,"share",{configurable:true,value:async()=>{throw new DOMException("Declined","AbortError");}});
+    window.__kyoControlTest.copy=null;
+  });
+  await page.getByRole("button",{name:"Share guide"}).click();
+  assert.equal(await page.evaluate(()=>window.__kyoControlTest.copy),null);
+  await page.evaluate(()=>{
+    Object.defineProperty(navigator,"share",{configurable:true,value:async()=>{throw new Error("Unavailable");}});
+    Object.defineProperty(navigator,"clipboard",{configurable:true,value:{writeText:async()=>{throw new Error("Denied");}}});
+  });
+  await page.getByRole("button",{name:"Share guide"}).click();
+  await page.getByRole("status").filter({hasText:"Select and copy the guide link below."}).waitFor();
+  assert.equal(await page.getByLabel("Guide link",{exact:true}).inputValue(),canonical);
+  await page.getByLabel("Guide link",{exact:true}).focus();
+  assert.equal(await page.getByLabel("Guide link",{exact:true}).evaluate(el=>el.selectionEnd-el.selectionStart),canonical.length);
+  console.log("KYO sharing: native, clipboard, no-native-share, cancellation and denied clipboard/manual selection passed.");
   const checkedDeepLinks = new Set();
   for (const width of [320,390,1440]) {
     await page.setViewportSize({width,height:844});
@@ -154,6 +186,9 @@ try {
   for (const slug of schools) {
     for (const sport of ["all","football","men","women"]) {
       await page.goto(base+"/know-your-opponent/"+slug+"?sport="+sport+"&view=family");
+      const expected="/know-your-opponent/"+slug+(sport==="all"?"?view=family":"?sport="+sport+"&view=family");
+      assert.equal(await page.locator("[data-kyo-print-link] a").getAttribute("href"),expected);
+      assert.equal(await page.locator("[data-kyo-print-link] a").textContent(),"celebratethegame.org"+expected);
       const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-"+slug+"-"+sport+".pdf"});
       // PDFs expose page dictionaries even when stream content is compressed.
       assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" print page count");
@@ -162,6 +197,9 @@ try {
   for (const [slug,sport] of schools.flatMap(slug=>["all","football","men","women"].map(sport=>[slug,sport]))) {
     await page.goto(base+"/know-your-opponent/"+slug+"?sport="+sport);
     assert.equal(await page.getByRole("heading",{name:"Something to talk about"}).count(),0);
+    const expected="/know-your-opponent/"+slug+(sport==="all"?"":"?sport="+sport);
+    assert.equal(await page.locator("[data-kyo-print-link] a").getAttribute("href"),expected);
+    assert.equal(await page.locator("[data-kyo-print-link] a").textContent(),"celebratethegame.org"+expected);
     const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-"+slug+"-"+sport+"-athlete.pdf"});
     assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" athlete print page count");
   }
