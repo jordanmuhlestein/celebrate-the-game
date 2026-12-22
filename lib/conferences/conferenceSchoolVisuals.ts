@@ -48,5 +48,7 @@ export function getConferenceSchoolAppearance(schoolId: string, historical = fal
 
 /** Current-conference membership links already contain the stable school slug. */
 export function schoolIdFromConferenceHref(href: string): string {
-  return /^\/schools\/([a-z0-9-]+)/.exec(href)?.[1] ?? "";
+  const slug = /^\/schools\/([^/?#]+)/.exec(href)?.[1];
+  if (!slug) return "";
+  try { return decodeURIComponent(slug); } catch { return ""; }
 }
