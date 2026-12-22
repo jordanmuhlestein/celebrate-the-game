@@ -4,6 +4,9 @@ on:
   pull_request:
     branches: [main, "fix/ctg-published-rivalries-audit-2026-12-01", "feature/ctg-rivalries-all-138-integration-2026-12-01"]
     paths:
+      - 'scripts/check-school-profile-browser.mjs'
+      - 'lib/schoolFacts/**'
+      - 'scripts/check-school-profile-anchors.mjs'
       - 'app/experiences/[slug]/**'
       - 'app/schools/[slug]/**'
       - 'components/experiences/**'
@@ -80,6 +83,9 @@ jobs:
           fi
           node scripts/check-visitor-journey-browser.mjs "$(command -v "$browser")"
           mkdir -p out/profile-qa
+          PROFILE_TEST_URL=http://127.0.0.1:3000 node scripts/check-school-profile-browser.mjs "$(command -v "$browser")"
+          KYO_TEST_URL=http://127.0.0.1:3000 node scripts/check-school-profile-anchors.mjs
+          cp /tmp/profile-nav-baylor-*.png out/profile-qa/
           # Logo readiness: inspect the other visual school-reference surfaces,
           # without loading any credentials or using unlicensed artwork.
           for entry in "homepage:/" "school-directory:/schools" "conference-members:/conferences/acc" "experience-directory:/experiences"; do
@@ -166,6 +172,7 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: ctg-school-profile-fixture-screenshots
-          path: out/profile-qa/*.png
+          path: |
+            out/profile-qa/*.png
           retention-days: 3
           if-no-files-found: error
