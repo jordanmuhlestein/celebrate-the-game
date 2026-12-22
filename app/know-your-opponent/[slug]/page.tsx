@@ -1,3 +1,4 @@
+import {getCampusElevation} from "@/lib/schoolFacts/elevation";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { guideFor, type KyoStory } from "@/lib/kyo/catalog";
@@ -32,6 +33,7 @@ export default async function Guide({params,searchParams}: Props) {
   if (!guide) notFound();
   const {school,core,featured,colors,profileHref}=guide;
   const facts=getVerifiedSchoolFacts(slug);
+  const elevation=getCampusElevation(slug);
   const primary=colors[0]?.hex ?? "#234448";
   const secondary=colors[1]?.hex ?? "#D5A14A";
   const names=facts?.nicknameStory;
@@ -59,7 +61,7 @@ export default async function Guide({params,searchParams}: Props) {
           <div><dt>Mascot</dt><dd>{facts ? <a href={facts.mascot.source.href}>{facts.mascot.name}</a> : school.nickname}</dd></div>
           {facts && <>
             <div><dt>Enrollment</dt><dd>{formatEnrollment(facts.enrollment)}<small><a href={facts.enrollment.source.href}>{facts.enrollment.period} · {facts.enrollment.scope}</a></small></dd></div>
-            <div><dt>Campus-area elevation</dt><dd>{formatElevation(facts.location)}<small><a href={facts.location.source.href}>{facts.location.reference}</a></small></dd></div>
+            {elevation && <div><dt>Campus-area elevation</dt><dd>{formatElevation(elevation)}<small><a href={elevation.source.href}>{elevation.reference}</a></small></dd></div>}
             <div className={styles.mottoFact}><dt>University motto</dt><dd><a href={facts.motto.source.href}>{facts.motto.text}</a>{facts.motto.translation && <small>{facts.motto.translation}</small>}</dd></div>
           </>}
           {sport!=="all" && facts && <div className={styles.mottoFact}><dt>Conference</dt><dd><a href={facts.conference.source.href}>{facts.conference.name}</a></dd></div>}

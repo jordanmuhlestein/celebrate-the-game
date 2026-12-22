@@ -1,3 +1,4 @@
+import {getCampusElevation} from "@/lib/schoolFacts/elevation";
 import SchoolProfileNavigation from "./SchoolProfileNavigation";
 import {nameFacts} from "@/lib/schoolNames";
 import {getSchoolMotto} from "@/lib/schoolFacts/mottos";
@@ -150,10 +151,11 @@ export default async function SchoolPage({
   const verifiedFacts = getVerifiedSchoolFacts(slug);
   const motto = getSchoolMotto(slug, school.Motto);
   const campusMap = stateMapFor(slug);
+  const campusElevation = getCampusElevation(slug);
   const snapshot = [
     { label: "Founded", value: school.FoundingYear ? String(school.FoundingYear) : null },
     { label: "Enrollment", value: verifiedFacts ? formatEnrollment(verifiedFacts.enrollment) : enrollment, note: verifiedFacts ? verifiedFacts.enrollment.period+" · "+verifiedFacts.enrollment.scope : undefined, source: verifiedFacts?.enrollment.source.href },
-    { label: "Campus-area elevation", value: verifiedFacts ? formatElevation(verifiedFacts.location) : null, note: verifiedFacts?.location.reference, source: verifiedFacts?.location.source.href },
+    { label: "Campus-area elevation", value: campusElevation ? formatElevation(campusElevation) : null, note: campusElevation?.reference, source: campusElevation?.source.href },
     { label: "University type", value: school.UniversityType },
     { label: motto.label ?? "Motto", value: motto.text, note: motto.translation, source: motto.source },
   ].filter((fact) => fact.value != null && String(fact.value).trim() !== "");

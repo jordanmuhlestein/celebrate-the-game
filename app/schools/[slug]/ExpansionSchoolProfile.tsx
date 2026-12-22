@@ -1,3 +1,4 @@
+import {getCampusElevation} from "@/lib/schoolFacts/elevation";
 import SchoolProfileNavigation from "./SchoolProfileNavigation";
 import {nameFacts} from "@/lib/schoolNames";
 import CampusPlaces from "@/components/around-campus/CampusPlaces";
@@ -42,13 +43,14 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
   const verifiedFacts=getVerifiedSchoolFacts(slug);
   const motto = getSchoolMotto(slug, profile?.motto);
   const campusMap = stateMapFor(slug);
-  const snapshot = profile ? [
-    { label: "Founded", value: profile.foundingYear },
-    { label: "Enrollment", value: verifiedFacts ? formatEnrollment(verifiedFacts.enrollment) : profile.enrollment.toLocaleString("en-US"), note: verifiedFacts ? verifiedFacts.enrollment.period+" · "+verifiedFacts.enrollment.scope : profile.enrollmentPeriod, source:verifiedFacts?.enrollment.source.href },
-    { label: "Campus-area elevation", value: verifiedFacts ? formatElevation(verifiedFacts.location) : null, note: verifiedFacts?.location.reference, source: verifiedFacts?.location.source.href },
-    { label: "University type", value: profile.universityType },
+  const campusElevation = getCampusElevation(slug);
+  const snapshot = [
+    { label: "Founded", value: profile?.foundingYear },
+    { label: "Enrollment", value: verifiedFacts ? formatEnrollment(verifiedFacts.enrollment) : profile?.enrollment.toLocaleString("en-US"), note: verifiedFacts ? verifiedFacts.enrollment.period+" · "+verifiedFacts.enrollment.scope : profile?.enrollmentPeriod, source:verifiedFacts?.enrollment.source.href },
+    { label: "Campus-area elevation", value: campusElevation ? formatElevation(campusElevation) : null, note: campusElevation?.reference, source: campusElevation?.source.href },
+    { label: "University type", value: profile?.universityType },
     { label: motto.label ?? "Motto", value: motto.text, note: motto.translation, source: motto.source },
-  ].filter((fact) => fact.value != null && String(fact.value).trim() !== "") : [];
+  ].filter((fact) => fact.value != null && String(fact.value).trim() !== "");
   const swatches = (group: typeof colors): PilotSwatch[] => group.flatMap(({ name, hex, approximate }) =>
     hex ? [[approximate ? `${name} (approximate)` : name, hex] as const] : [],
   );

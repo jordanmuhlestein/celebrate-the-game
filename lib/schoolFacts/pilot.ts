@@ -2,8 +2,7 @@
  * Enrollment preserves the institution's published reporting scope and term.
  * Elevation is approximate at a named campus-area reference point; never
  * imply the whole campus is at one elevation or use venue altitude instead.
- * State geometry: Natural Earth (public domain), via datasets/geo-admin1-us.
- * https://github.com/datasets/geo-admin1-us
+ * Boundary geometry provenance is in stateMap.ts.
  */
 export type Source = { label: string; href: string };
 type SchoolFacts = {
@@ -58,4 +57,4 @@ const facts: Readonly<Record<string, SchoolFacts>> = {
 };
 export function getVerifiedSchoolFacts(slug: string): SchoolFacts | undefined { return facts[slug]; }
 export function formatEnrollment(fact: SchoolFacts["enrollment"]): string {return (fact.approximate?"≈ ":"")+fact.count.toLocaleString("en-US");}
-export function formatElevation(fact: SchoolFacts["location"]): string {return "≈ "+fact.elevationFeet.toLocaleString("en-US")+" ft";}
+export function formatElevation(fact: { elevationFeet: number }): string {return "≈ "+fact.elevationFeet.toLocaleString("en-US")+" ft";}

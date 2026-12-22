@@ -4,7 +4,9 @@ import {getVerifiedSchoolFacts} from "./pilot";
 
 /** Equirectangular local projection with latitude-adjusted longitude and an
  * equal scale on both axes; points and outlines share the same projection.
- * Simplified Natural Earth geometry (public domain); not navigation maps. */
+ * U.S. Census Bureau 2024 1:500,000 cartographic boundaries; simplified
+ * to 0.06° or 0.03° and tested against every campus point. Not navigation maps.
+ * https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html */
 export function stateMapFor(slug:string) {
   const pilot=getVerifiedSchoolFacts(slug);
   const record=locations[slug as keyof typeof locations];

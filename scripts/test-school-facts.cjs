@@ -16,6 +16,8 @@ const geo=require("../lib/schoolFacts/stateOutlines.json");
 const locations=require("../lib/schoolFacts/campusLocations.json");
 const map=loadTs("lib/schoolFacts/stateMap.ts",{"./pilot":lib,"./stateOutlines.json":geo,"./campusLocations.json":locations});
 const mottos=loadTs("lib/schoolFacts/mottos.ts",{"./pilot":lib});
+const elevationData=require("../lib/schoolFacts/campusElevations.json");
+const elevation=loadTs("lib/schoolFacts/elevation.ts",{"./campusLocations.json":locations,"./campusElevations.json":elevationData,"./pilot":lib});
 const slugs=["brigham-young","delaware-state-university","kansas","ohio-state","south-carolina"];
 test("verified shared facts exist only for reviewed schools and preserve sources",()=>{
   for(const slug of slugs){
@@ -27,8 +29,7 @@ test("verified shared facts exist only for reviewed schools and preserve sources
   }
   assert.equal(lib.getVerifiedSchoolFacts("not-reviewed"),undefined);
 });
-test("state outline and campus dot share coordinate projection",()=>{
-  const contains=(ring,x,y)=>{
+const contains=(ring,x,y)=>{
     let inside=false;
     for(let i=0,j=ring.length-1;i<ring.length;j=i++){
       const [xi,yi]=ring[i], [xj,yj]=ring[j];
@@ -36,9 +37,11 @@ test("state outline and campus dot share coordinate projection",()=>{
     }
     return inside;
   };
+const insideState=(state,x,y)=>geo[state].reduce((n,r)=>n+Number(contains(r,x,y)),0)%2===1;
+test("state outline and campus dot share coordinate projection",()=>{
   for(const slug of slugs){
     const f=lib.getVerifiedSchoolFacts(slug),m=map.stateMapFor(slug);
-    assert.ok(contains(geo[f.location.state][0],f.location.longitude,f.location.latitude),slug);
+    assert.ok(insideState(f.location.state,f.location.longitude,f.location.latitude),slug);
     assert.ok(m.path.startsWith("M")&&m.path.includes("Z"));
     assert.ok(m.point[0]>=0&&m.point[0]<=120&&m.point[1]>=0&&m.point[1]<=108);
   }
@@ -52,6 +55,7 @@ test("all 361 school locations produce visible state locator coordinates",()=>{
     const m=map.stateMapFor(slug);
     assert.ok(m && m.path.startsWith("M") && m.state===loc.state,slug);
     assert.ok(m.point[0]>=0&&m.point[0]<=120&&m.point[1]>=0&&m.point[1]<=108,slug);
+    assert.ok(insideState(loc.state,loc.longitude,loc.latitude),slug+" outside state geometry");
     assert.match(loc.unitId,/^\d{6}$/);
     assert.match(m.source,/^https:\/\//);
   }
@@ -64,4 +68,21 @@ test("profile motto glosses preserve original terms and handle reviewed correcti
   assert.ok(mottos.getSchoolMotto("kansas","Videbo Progrediam").translation);
   assert.deepEqual(mottos.getSchoolMotto("unknown",null),{});
   assert.equal(mottos.getSchoolMotto("unknown","Learning").translation,undefined);
+});
+
+test("all campus elevations are source-backed, match locator coordinates, and preserve pilot facts",()=>{
+  assert.equal(Object.keys(elevationData).length,356);
+  for (const [slug,loc] of Object.entries(locations)) {
+    const e=elevation.getCampusElevation(slug);
+    assert.ok(e && Number.isFinite(e.elevationFeet) && e.reference,slug);
+    if (slugs.includes(slug)) {
+      assert.deepEqual(e,lib.getVerifiedSchoolFacts(slug).location);
+    } else {
+      assert.equal(elevationData[slug].latitude,loc.latitude);
+      assert.equal(elevationData[slug].longitude,loc.longitude);
+      assert.equal(e.elevationFeet,(Math.round(elevationData[slug].meters/.3048/10)*10 || 0));
+      assert.match(e.source.href,/^https:\/\/www.usgs.gov/);
+    }
+  }
+  assert.equal(elevation.getCampusElevation("not-a-school"),undefined);
 });

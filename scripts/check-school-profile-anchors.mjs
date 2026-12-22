@@ -23,6 +23,7 @@ for (let i=0;i<slugs.length;i+=8) {
       last=index;
     }
     assert.match(html,/aria-label="Approximate campus location:/,slug+" missing locator");
+    assert.match(html,/Campus-area elevation/,slug+" missing elevation");
     checked++;
   }));
 }
