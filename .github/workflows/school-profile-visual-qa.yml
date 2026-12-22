@@ -5,6 +5,8 @@ on:
     branches: [main, "fix/ctg-published-rivalries-audit-2026-12-01", "feature/ctg-rivalries-all-138-integration-2026-12-01"]
     paths:
       - 'scripts/check-school-profile-browser.mjs'
+      - 'scripts/check-conference-sport-links.mjs'
+      - 'lib/conferences/**'
       - 'lib/schoolFacts/**'
       - 'scripts/check-school-profile-anchors.mjs'
       - 'app/experiences/[slug]/**'
@@ -85,6 +87,7 @@ jobs:
           mkdir -p out/profile-qa
           PROFILE_TEST_URL=http://127.0.0.1:3000 node scripts/check-school-profile-browser.mjs "$(command -v "$browser")"
           KYO_TEST_URL=http://127.0.0.1:3000 node scripts/check-school-profile-anchors.mjs
+          PROFILE_TEST_URL=http://127.0.0.1:3000 node scripts/check-conference-sport-links.mjs "$(command -v "$browser")"
           cp /tmp/profile-nav-baylor-*.png out/profile-qa/
           # Logo readiness: inspect the other visual school-reference surfaces,
           # without loading any credentials or using unlicensed artwork.
