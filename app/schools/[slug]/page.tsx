@@ -1,3 +1,4 @@
+import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/schoolFacts/pilot";
 import { isKyoSchool, kyoHref } from "@/lib/kyo/shared";
 import { splitMemberships } from "@/lib/conferences/sportMemberships";
 import { schoolMedia } from "@/lib/schoolMedia";
@@ -140,11 +141,13 @@ export default async function SchoolPage({
     && Number.isFinite(Number(school.Enrollment))
     ? Number(school.Enrollment).toLocaleString("en-US")
     : null;
+  const verifiedFacts = getVerifiedSchoolFacts(slug);
   const snapshot = [
     { label: "Founded", value: school.FoundingYear ? String(school.FoundingYear) : null },
-    { label: "Enrollment", value: enrollment },
+    { label: "Enrollment", value: verifiedFacts ? formatEnrollment(verifiedFacts.enrollment) : enrollment, note: verifiedFacts ? verifiedFacts.enrollment.period+" · "+verifiedFacts.enrollment.scope : undefined, source: verifiedFacts?.enrollment.source.href },
+    { label: "Campus-area elevation", value: verifiedFacts ? formatElevation(verifiedFacts.location) : null, note: verifiedFacts?.location.reference, source: verifiedFacts?.location.source.href },
     { label: "University type", value: school.UniversityType },
-    { label: "Motto", value: school.Motto },
+    { label: "Motto", value: verifiedFacts?.motto.text ?? school.Motto, note: verifiedFacts?.motto.translation, source: verifiedFacts?.motto.source.href },
   ].filter((fact) => fact.value != null && String(fact.value).trim() !== "");
 
   // Keep existing copy accessible until approved Experiences and rivalry
@@ -239,7 +242,7 @@ export default async function SchoolPage({
                 {snapshot.map((fact) => (
                   <div className={styles.snapshotItem} key={fact.label}>
                     <dt>{fact.label}</dt>
-                    <dd>{fact.value}</dd>
+                    <dd>{fact.source ? <a href={fact.source}>{fact.value}</a> : fact.value}{fact.note && <small className={styles.snapshotNote}>{fact.note}</small>}</dd>
                   </div>
                 ))}
               </dl>

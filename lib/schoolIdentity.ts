@@ -8,7 +8,7 @@ import { getSchoolColorPresentation, type StoredSchoolColors } from "./schoolCol
  * written permission, asset provenance and any university brand requirements.
  * No school marks are approved in this initial release.
  */
-export type SchoolLogoUse = "directory" | "profile" | "conference" | "rivalry" | "experience" | "homepage";
+export type SchoolLogoUse = "directory" | "profile" | "conference" | "rivalry" | "experience" | "homepage" | "kyo";
 export type SchoolLogoBackground = "primary" | "ivory" | "custom";
 export type SchoolLogoVariant = "primary" | "reversed" | "alternative";
 
@@ -218,7 +218,7 @@ export function getApprovedSchoolLogo(
   now: Date = new Date(),
   registry: Readonly<Record<string, SchoolLogoLicense>> = approvedSchoolLogos,
 ): ResolvedSchoolLogo | null {
-  const websiteUses: readonly SchoolLogoUse[] = ["directory", "profile", "conference", "rivalry", "experience", "homepage"];
+  const websiteUses: readonly SchoolLogoUse[] = ["directory", "profile", "conference", "rivalry", "experience", "homepage", "kyo"];
   if (!websiteUses.includes(use) || !/^[a-z0-9-]+$/.test(schoolSlug) || !Number.isFinite(now.getTime())) return null;
   const record = registry[schoolSlug];
   if (!record || record.status !== "approved" || record.schoolSlug !== schoolSlug) return null;

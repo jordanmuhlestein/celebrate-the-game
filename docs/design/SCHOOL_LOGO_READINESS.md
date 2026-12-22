@@ -32,3 +32,8 @@ This is infrastructure only, not a university licensing project.
 - Keep original editorial URLs and content. The visible school name labels logo-adjacent images accessibly.
 - Deny pending, missing, revoked, expired, malformed, remote, SVG, and out-of-scope assets.
 - Use image-loading error fallbacks. Preserve accessible contrast and mobile text wrapping.
+
+## Know Your Opponent (December 22 revision)
+
+- KYO adds a dedicated website-use context, `kyo`, checked on both the license and asset. A profile grant alone is not enough.
+- The KYO logo slot is hidden when no approval exists and all logos are suppressed in the print layout. Explicit print/handout permission and a separate print approval workflow must precede any logo on printed tailgate materials.

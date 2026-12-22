@@ -22,6 +22,7 @@ try {
   for (const width of [320,390,1440]) {
     await page.setViewportSize({width,height:844});
     for (const slug of schools) {
+      const expectedFacts={};
       for (const sport of ["all","football","men","women"]) {
         const res=await page.goto(base+"/know-your-opponent/"+slug+"?sport="+sport);
         assert.equal(res.status(),200,slug+" "+sport);
@@ -30,9 +31,15 @@ try {
         if (sport!=="all") assert.equal(await page.getByText("A dedicated story for this sport is still in preparation.").count(),0,slug+" "+sport);
         // A short introduction, not a second library of full-length articles.
         const stories=page.locator("[data-kyo-story] > p:first-of-type");
-        assert.equal(await stories.count(), sport==="all"?1:2,slug+" "+sport);
+        assert.equal(await stories.count(), sport==="all"?2:3,slug+" "+sport);
         const wordCount=(await stories.allTextContents()).join(" ").trim().split(/\s+/).length;
-        assert.ok(wordCount<=110,slug+" "+sport+" exceeds editorial word budget ("+wordCount+")");
+        assert.ok(wordCount<=155,slug+" "+sport+" exceeds editorial word budget ("+wordCount+")");
+        assert.equal(await page.getByRole("img",{name:/Approximate campus location/}).count(),1);
+        for(const label of ["Enrollment","Campus-area elevation","University motto"]) {
+          const term=page.getByText(label,{exact:true});
+          assert.equal(await term.count(),1);
+          expectedFacts[label]=(await term.locator("xpath=following-sibling::dd").innerText()).replace(/\s+/g," ").trim();
+        }
         const links=await page.locator("[data-kyo-read-more]").evaluateAll(nodes=>nodes.map(a=>a.getAttribute("href")));
         for(const href of links){
           assert.ok(href.startsWith("/schools/") || href.startsWith("/experiences/"),href);
@@ -46,6 +53,11 @@ try {
       const profile=await page.goto(base+"/schools/"+slug);
       assert.equal(profile.status(),200,slug+" profile");
       await page.getByRole("navigation",{name:"Know Your Opponent",exact:true}).getByRole("link").waitFor();
+      await page.getByText("Campus-area elevation",{exact:true}).waitFor();
+      for(const label of ["Enrollment","Campus-area elevation","Motto"]) {
+        const actual=(await page.getByRole("complementary",{name:"School Snapshot"}).getByText(label,{exact:true}).locator("xpath=following-sibling::dd").innerText()).replace(/\s+/g," ").trim();
+        assert.equal(actual,expectedFacts[label==="Motto"?"University motto":label],slug+" "+label+" shared data");
+      }
     }
   }
   assert.equal(checkedDeepLinks.size,18,"canonical story links");
@@ -62,5 +74,11 @@ try {
       assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" print page count");
     }
   }
-  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 18 canonical deep links; 20 concise content variants; invalid route; 20 one-page PDFs passed.");
+  for (const [slug,sport] of [["brigham-young","men"],["brigham-young","women"],["delaware-state-university","women"]]) {
+    await page.goto(base+"/know-your-opponent/"+slug+"?sport="+sport);
+    assert.equal(await page.getByRole("heading",{name:"Something to talk about"}).count(),0);
+    const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-"+slug+"-"+sport+"-athlete.pdf"});
+    assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" athlete print page count");
+  }
+  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 18 canonical deep links; 20 concise content variants; five shared school-fact snapshots; state maps; invalid route; 20 family and 3 athlete one-page PDFs passed.");
 } finally {await browser.close();}

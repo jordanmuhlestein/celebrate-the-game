@@ -1,3 +1,4 @@
+import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/schoolFacts/pilot";
 import { isKyoSchool, kyoHref } from "@/lib/kyo/shared";
 import { teamLabels } from "@/lib/basketball/sports";
 import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
@@ -30,11 +31,13 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
   const footballConference = profile?.footballConference;
   const colors = profile?.colors ?? [];
   const [primary, secondary] = colors.map((color) => color.hex);
+  const verifiedFacts=getVerifiedSchoolFacts(slug);
   const snapshot = profile ? [
     { label: "Founded", value: profile.foundingYear },
-    { label: "Enrollment", value: profile.enrollment.toLocaleString("en-US"), note: profile.enrollmentPeriod },
+    { label: "Enrollment", value: verifiedFacts ? formatEnrollment(verifiedFacts.enrollment) : profile.enrollment.toLocaleString("en-US"), note: verifiedFacts ? verifiedFacts.enrollment.period+" · "+verifiedFacts.enrollment.scope : profile.enrollmentPeriod, source:verifiedFacts?.enrollment.source.href },
+    { label: "Campus-area elevation", value: verifiedFacts ? formatElevation(verifiedFacts.location) : null, note: verifiedFacts?.location.reference, source: verifiedFacts?.location.source.href },
     { label: "University type", value: profile.universityType },
-    { label: "Motto", value: profile.motto },
+    { label: "Motto", value: verifiedFacts?.motto.text ?? profile.motto, note: verifiedFacts?.motto.translation, source:verifiedFacts?.motto.source.href },
   ].filter((fact) => fact.value != null && String(fact.value).trim() !== "") : [];
   const swatches = (group: typeof colors): PilotSwatch[] => group.flatMap(({ name, hex, approximate }) =>
     hex ? [[approximate ? `${name} (approximate)` : name, hex] as const] : [],
@@ -89,10 +92,10 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
             <aside className={styles.snapshot} aria-label="School Snapshot">
               <h2 className={styles.snapshotTitle}>School Snapshot</h2>
               <dl className={styles.snapshotGrid}>
-                {snapshot.map(({ label, value, note }) => (
+                {snapshot.map(({ label, value, note, source }) => (
                   <div className={styles.snapshotItem} key={label}>
                     <dt>{label}</dt>
-                    <dd>{value}{note && <small className={styles.snapshotNote}>{note}</small>}</dd>
+                    <dd>{source ? <a href={source}>{value}</a> : value}{note && <small className={styles.snapshotNote}>{note}</small>}</dd>
                   </div>
                 ))}
               </dl>

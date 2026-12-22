@@ -58,3 +58,47 @@
   .printSport{display:block}
   .family{padding:.09in .12in;break-inside:avoid}
 }
+
+/* School-first identity within a consistent CTG framework. */
+.hero{padding:0}
+.brandBand{padding:.75rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.25rem}
+.brandBand .guideLabel{margin:0!important}
+.schoolHero{padding:clamp(1rem,4vw,2rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,120px);align-items:center;gap:.6rem}
+.stateMap{display:flex;justify-content:center;align-items:center}
+.stateMap svg{width:100%;height:auto;max-width:120px}
+.logoSlot:empty{display:none}
+.colorRibbon{display:flex;min-height:42px;flex-wrap:wrap;border-bottom:1px solid #d5cdbd}
+.colorRibbon span{flex:1;min-width:75px;text-align:center;padding:.65rem .35rem;font-size:.88rem;font-weight:750}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:0}
+.facts>div{border:1px solid #d5cdbd;background:#f4f0e6;padding:.7rem .8rem;border-radius:.55rem;overflow-wrap:anywhere}
+.facts dt,.storyLabel{font-size:.72rem!important;text-transform:uppercase;letter-spacing:.07em;font-weight:750;color:#455a5b}
+.facts dd{font-size:1.18rem;font-weight:750;line-height:1.35;margin:.25rem 0 0}
+.facts small{display:block;font-size:.77rem;line-height:1.45;font-weight:400;margin-top:.2rem}
+.facts a{text-decoration:underline;text-underline-offset:2px}
+.mottoFact{grid-column:1/-1}
+.mottoFact dd{font-size:1rem}
+.storyLabel{display:block;margin:0 0 .25rem}
+@media print{
+  .hero{padding:0;border-bottom:0}
+  .brandBand{padding:0 0 .06in;gap:.15in}
+  .schoolHero{background:white!important;color:#234448!important;padding:0 0 .06in;grid-template-columns:minmax(0,1fr) 0.82in}
+  .schoolHero h1{font-size:23pt;margin:.02in 0}
+  .schoolHero p{font-size:10pt}
+  .stateMap svg{max-height:.75in}
+  .logoSlot{display:none!important}
+  .colorRibbon{min-height:0;border:1px solid #ccc}
+  .colorRibbon span{min-width:0;font-size:8pt;padding:.045in}
+  .facts{grid-template-columns:repeat(4,minmax(0,1fr));gap:.045in}
+  .facts>div{padding:.045in;border-radius:0}
+  .facts dt,.storyLabel{font-size:7pt!important}
+  .facts dd{font-size:10pt;margin:0}
+  .facts small{font-size:7.5pt;line-height:1.15;margin-top:0}
+  .mottoFact{grid-column:1/-1}
+  .mottoFact dd{font-size:9pt}
+  .story h2,.family h2{font-size:13pt;margin:0 0 .025in}
+  .story p,.family p{font-size:9.5pt;line-height:1.28}
+  .story{padding-top:.055in}
+  .body{gap:.055in;padding:.06in 0}
+  .sources{font-size:7.5pt;margin-top:.035in}
+  .family{padding:.05in .1in}
+}
