@@ -7,12 +7,18 @@ import type { SchoolExperienceItem } from "@/components/experiences/SchoolExperi
 import { teamNames } from "@/lib/basketball/team-names";
 import styles from "./BasketballSections.module.css";
 
-const identityLinks: Record<string, { sport: string; anchor: string }> = {
-  "oklahoma-state": { sport: "basketball-women", anchor: "names-meet-the-cowgirls" },
-  "university-of-montana": { sport: "basketball-women", anchor: "names-meet-the-lady-griz" },
-  "texas-tech": { sport: "basketball-women", anchor: "names-meet-the-lady-raiders" },
-  georgia: { sport: "basketball-women", anchor: "names-a-lady-bulldog-on-both-sides-of-the-court" },
-  utah: { sport: "basketball-men", anchor: "names-where-the-running-comes-in" },
+const identityLinks: Record<string, Record<string, string>> = {
+  hawaii: { "basketball-women": "names-the-rainbow-wahine" },
+  "nevada---las-vegas": {
+    "basketball-men": "names-the-runnin-rebels-and-lady-rebels",
+    "basketball-women": "names-the-runnin-rebels-and-lady-rebels",
+  },
+  wyoming: { "basketball-women": "names-cheering-for-the-cowgirls" },
+  "oklahoma-state": { "basketball-women": "names-meet-the-cowgirls" },
+  "university-of-montana": { "basketball-women": "names-meet-the-lady-griz" },
+  "texas-tech": { "basketball-women": "names-meet-the-lady-raiders" },
+  georgia: { "basketball-women": "names-a-lady-bulldog-on-both-sides-of-the-court" },
+  utah: { "basketball-men": "names-where-the-running-comes-in" },
 };
 
 export default function BasketballSections({ slug, experiences }: { slug: string; experiences: SchoolExperienceItem[] }) {
@@ -68,8 +74,8 @@ export default function BasketballSections({ slug, experiences }: { slug: string
       <section key={id} id={id} className={styles.section} aria-labelledby={`${id}-heading`}>
         <h2 id={`${id}-heading`}>{label}</h2>
         {teamName && <p className={styles.teamName}>
-          {identityLink?.sport === id
-            ? <a href={`#${identityLink.anchor}`} className="underline underline-offset-4">{teamName} <span aria-hidden="true">↓</span><span className="sr-only"> — name history</span></a>
+          {identityLink?.[id]
+            ? <a href={`#${identityLink[id]}`} className="underline underline-offset-4">{teamName} <span aria-hidden="true">↓</span><span className="sr-only"> — name history</span></a>
             : teamName}
         </p>}
         <h3><Link href={href}>{title}</Link></h3>
