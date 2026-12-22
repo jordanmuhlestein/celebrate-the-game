@@ -1,3 +1,10 @@
+import {getCampusElevation} from "@/lib/schoolFacts/elevation";
+import SchoolProfileNavigation from "./SchoolProfileNavigation";
+import {nameFacts} from "@/lib/schoolNames";
+import {getSchoolMotto} from "@/lib/schoolFacts/mottos";
+import {stateMapFor} from "@/lib/schoolFacts/stateMap";
+import StateCampusMap from "@/components/schools/StateCampusMap";
+import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/schoolFacts/pilot";
 import SchoolNamesSection from "./SchoolNamesSection";
 import { splitMemberships } from "@/lib/conferences/sportMemberships";
 import { schoolMedia } from "@/lib/schoolMedia";
@@ -5,10 +12,10 @@ import SchoolGallery from "@/components/schools/SchoolGallery";
 import ExpansionSchoolProfile from "./ExpansionSchoolProfile";
 import { getExpansionSchools } from "@/lib/division-i/catalog";
 import { getAdditionalBasketballSchool } from "@/lib/basketball/additional-schools";
-import { returningBasketballExperiences, returningFootball } from "@/lib/basketball/lineup";
+import { returningBasketballExperiences } from "@/lib/basketball/lineup";
 import { footballPilots } from "@/lib/basketball/football";
 import athleticsColors from "@/lib/verifiedAthleticColorPalettes.json";
-import BasketballSections from "@/components/basketball/BasketballSections";
+import BasketballSections, {getSchoolSportSections} from "@/components/basketball/BasketballSections";
 import { basketballLabels, hasBasketballCoverage, pilotExperiences } from "@/lib/basketball/pilot";
 import CampusPlaces from "@/components/around-campus/CampusPlaces";
 import { campusPlaces } from "@/lib/around-campus";
@@ -140,11 +147,16 @@ export default async function SchoolPage({
     && Number.isFinite(Number(school.Enrollment))
     ? Number(school.Enrollment).toLocaleString("en-US")
     : null;
+  const verifiedFacts = getVerifiedSchoolFacts(slug);
+  const motto = getSchoolMotto(slug, school.Motto);
+  const campusMap = stateMapFor(slug);
+  const campusElevation = getCampusElevation(slug);
   const snapshot = [
     { label: "Founded", value: school.FoundingYear ? String(school.FoundingYear) : null },
-    { label: "Enrollment", value: enrollment },
+    { label: "Enrollment", value: verifiedFacts ? formatEnrollment(verifiedFacts.enrollment) : enrollment, note: verifiedFacts ? verifiedFacts.enrollment.period+" · "+verifiedFacts.enrollment.scope : undefined, source: verifiedFacts?.enrollment.source.href },
+    { label: "Campus-area elevation", value: campusElevation ? formatElevation(campusElevation) : null, note: campusElevation?.reference, source: campusElevation?.source.href },
     { label: "University type", value: school.UniversityType },
-    { label: "Motto", value: school.Motto },
+    { label: motto.label ?? "Motto", value: motto.text, note: motto.translation, source: motto.source },
   ].filter((fact) => fact.value != null && String(fact.value).trim() !== "");
 
   // Keep existing copy accessible until approved Experiences and rivalry
@@ -232,37 +244,32 @@ export default async function SchoolPage({
               <p className={styles.paletteReview}>Army athletics colors use a founder-approved secondary reference; no official digital standard is claimed.</p>
             )}
           </div>
-          {snapshot.length > 0 && (
+          {(snapshot.length > 0 || campusMap) && (
             <aside className={styles.snapshot} aria-label="School Snapshot">
               <h2 className={styles.snapshotTitle}>School Snapshot</h2>
               <dl className={styles.snapshotGrid}>
                 {snapshot.map((fact) => (
                   <div className={styles.snapshotItem} key={fact.label}>
                     <dt>{fact.label}</dt>
-                    <dd>{fact.value}</dd>
+                    <dd>{fact.source ? <a href={fact.source}>{fact.value}</a> : fact.value}{fact.note && <small className={styles.snapshotNote}>{fact.note}</small>}</dd>
                   </div>
                 ))}
               </dl>
+              {campusMap && <figure className={styles.campusMap}>
+                <StateCampusMap slug={slug} location={location || campusMap.state}/>
+                <figcaption><strong>{location || [campusMap.city,campusMap.state].filter(Boolean).join(", ")}</strong><a href={campusMap.source}>Approximate campus location</a></figcaption>
+              </figure>}
             </aside>
           )}
         </div>
       </header>
-
-      {basketball && <nav className={styles.visitLinks} aria-label="Sports at this school">
-        {(football || experiences?.some((item) => item.experience_slug === returningFootball[slug]?.feature)) && <a href="#football">Football ↓</a>}
-        <a href="#basketball-men">Men’s Basketball ↓</a>
-        <a href="#basketball-women">Women’s Basketball ↓</a>
-      </nav>}
+      <SchoolProfileNavigation names={nameFacts(slug, school.Nickname).length > 0} traditions aroundTown
+        sports={basketball ? getSchoolSportSections(slug, experiences ?? []) : []} rivalries />
       <div className={styles.mainSections}>
-        {basketball && <BasketballSections slug={slug} experiences={experiences ?? []} />}
         <SchoolColorsSection schoolSlug={slug} palette={profilePalette} storyTeaser={colorStory ? { ...colorStory.profileTeaser, headline: colorStory.title } : undefined} />
         <SchoolNamesSection slug={slug} nickname={school.Nickname} />
         <section aria-labelledby="plan-your-visit" className={styles.visit}>
           <h2 id="plan-your-visit">Explore campus and beyond</h2>
-          <nav className={styles.visitLinks} aria-label="Explore campus and beyond">
-            <a href="#school-experiences-heading">Traditions on Campus <span aria-hidden="true">↓</span></a>
-            <a href="#school-off-campus">Around Town <span aria-hidden="true">↓</span></a>
-          </nav>
           <section aria-labelledby="school-experiences-heading">
             <p className={styles.visitLabel}>On Campus</p>
             <h3 id="school-experiences-heading" className={styles.visitHeading}>Traditions on Campus</h3>
@@ -281,6 +288,7 @@ export default async function SchoolPage({
             <CampusPlaces places={nearbyPlaces} />
           </section>
         </section>
+        {basketball && <BasketballSections slug={slug} experiences={experiences ?? []} />}
         <SchoolRivalriesSection schoolName={school.SchoolName} cards={rivalryCards} />
         <ContributionLinks schoolName={school.SchoolName} sourcePath={"/schools/" + slug} context="school" />
 

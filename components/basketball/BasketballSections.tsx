@@ -15,8 +15,7 @@ const identityLinks: Record<string, { sport: string; anchor: string }> = {
   utah: { sport: "basketball-men", anchor: "names-where-the-running-comes-in" },
 };
 
-export default function BasketballSections({ slug, experiences }: { slug: string; experiences: SchoolExperienceItem[] }) {
-  const identityLink = identityLinks[slug];
+export function getSchoolSportSections(slug: string, experiences: SchoolExperienceItem[]) {
   const football = footballPilots[slug];
   const existingFootball = returningFootball[slug];
   const story = experiences.find((item) => item.experience_slug === existingFootball?.feature);
@@ -63,6 +62,13 @@ export default function BasketballSections({ slug, experiences }: { slug: string
       }];
     }),
   ];
+  return sections;
+}
+
+export default function BasketballSections({ slug, experiences }: { slug: string; experiences: SchoolExperienceItem[] }) {
+  const identityLink = identityLinks[slug];
+  const sections = getSchoolSportSections(slug, experiences);
+  if (!sections.length) return null;
   return <div className={styles.sections}>
     {sections.map(({ id, label, teamName, title, deck, href, links }) => (
       <section key={id} id={id} className={styles.section} aria-labelledby={`${id}-heading`}>

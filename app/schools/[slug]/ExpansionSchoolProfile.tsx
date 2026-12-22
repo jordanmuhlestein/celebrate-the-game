@@ -1,13 +1,21 @@
+import {getCampusElevation} from "@/lib/schoolFacts/elevation";
+import SchoolProfileNavigation from "./SchoolProfileNavigation";
+import {nameFacts} from "@/lib/schoolNames";
+import CampusPlaces from "@/components/around-campus/CampusPlaces";
+import {campusPlaces} from "@/lib/around-campus";
+import {getSchoolMotto} from "@/lib/schoolFacts/mottos";
+import {stateMapFor} from "@/lib/schoolFacts/stateMap";
+import StateCampusMap from "@/components/schools/StateCampusMap";
+import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/schoolFacts/pilot";
 import SchoolNamesSection from "./SchoolNamesSection";
-import { teamLabels } from "@/lib/basketball/sports";
 import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
 import { schoolMedia } from "@/lib/schoolMedia";
 import SchoolGallery from "@/components/schools/SchoolGallery";
 import Link from "next/link";
-import BasketballSections from "@/components/basketball/BasketballSections";
+import BasketballSections, {getSchoolSportSections} from "@/components/basketball/BasketballSections";
 import SchoolExperienceDiscovery from "@/components/experiences/SchoolExperienceDiscovery";
-import { basketballLabels, basketballTeams, hasBasketballCoverage, pilotArticles, pilotExperiences } from "@/lib/basketball/pilot";
+import { basketballLabels, hasBasketballCoverage, pilotExperiences } from "@/lib/basketball/pilot";
 import { SchoolAccentSync } from "@/components/SchoolBrandAccent";
 import SchoolIdentityMark from "@/components/schools/SchoolIdentityMark";
 import type { PilotSwatch } from "@/lib/colorFeaturePilots";
@@ -18,6 +26,7 @@ import styles from "./SchoolProfileOpening.module.css";
 
 export default async function ExpansionSchoolProfile({ school }: { school: ReturnType<typeof getExpansionSchools>[number] }) {
   const { profile, slug } = school;
+  const nearbyPlaces = campusPlaces.filter(place => place.schoolSlug === slug);
   const rivalries = getPilotRivalriesForSchool(slug).filter(({ rivalry }) => getFullRivalryArticle(rivalry.id));
   const basketball = hasBasketballCoverage(slug);
   const experiences = basketball ? pilotExperiences.filter((entry) => entry.school === slug).map((entry) => ({
@@ -30,12 +39,17 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
   const footballConference = profile?.footballConference;
   const colors = profile?.colors ?? [];
   const [primary, secondary] = colors.map((color) => color.hex);
-  const snapshot = profile ? [
-    { label: "Founded", value: profile.foundingYear },
-    { label: "Enrollment", value: profile.enrollment.toLocaleString("en-US"), note: profile.enrollmentPeriod },
-    { label: "University type", value: profile.universityType },
-    { label: "Motto", value: profile.motto },
-  ].filter((fact) => fact.value != null && String(fact.value).trim() !== "") : [];
+  const verifiedFacts=getVerifiedSchoolFacts(slug);
+  const motto = getSchoolMotto(slug, profile?.motto);
+  const campusMap = stateMapFor(slug);
+  const campusElevation = getCampusElevation(slug);
+  const snapshot = [
+    { label: "Founded", value: profile?.foundingYear },
+    { label: "Enrollment", value: verifiedFacts ? formatEnrollment(verifiedFacts.enrollment) : profile?.enrollment.toLocaleString("en-US"), note: verifiedFacts ? verifiedFacts.enrollment.period+" · "+verifiedFacts.enrollment.scope : profile?.enrollmentPeriod, source:verifiedFacts?.enrollment.source.href },
+    { label: "Campus-area elevation", value: campusElevation ? formatElevation(campusElevation) : null, note: campusElevation?.reference, source: campusElevation?.source.href },
+    { label: "University type", value: profile?.universityType },
+    { label: motto.label ?? "Motto", value: motto.text, note: motto.translation, source: motto.source },
+  ].filter((fact) => fact.value != null && String(fact.value).trim() !== "");
   const swatches = (group: typeof colors): PilotSwatch[] => group.flatMap(({ name, hex, approximate }) =>
     hex ? [[approximate ? `${name} (approximate)` : name, hex] as const] : [],
   );
@@ -85,29 +99,29 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
               ))}
             </div>}
           </div>
-          {snapshot.length > 0 && (
+          {(snapshot.length > 0 || campusMap) && (
             <aside className={styles.snapshot} aria-label="School Snapshot">
               <h2 className={styles.snapshotTitle}>School Snapshot</h2>
               <dl className={styles.snapshotGrid}>
-                {snapshot.map(({ label, value, note }) => (
+                {snapshot.map(({ label, value, note, source }) => (
                   <div className={styles.snapshotItem} key={label}>
                     <dt>{label}</dt>
-                    <dd>{value}{note && <small className={styles.snapshotNote}>{note}</small>}</dd>
+                    <dd>{source ? <a href={source}>{value}</a> : value}{note && <small className={styles.snapshotNote}>{note}</small>}</dd>
                   </div>
                 ))}
               </dl>
+              {campusMap && <figure className={styles.campusMap}>
+                <StateCampusMap slug={slug} location={profile ? profile.city+", "+profile.state : (campusMap.city ?? "")+", "+campusMap.state}/>
+                <figcaption><strong>{profile ? profile.city+", "+profile.state : [campusMap.city,campusMap.state].filter(Boolean).join(", ")}</strong><a href={campusMap.source}>Approximate campus location</a></figcaption>
+              </figure>}
             </aside>
           )}
         </div>
       </header>
-      {basketball && <>
-        <nav className={styles.visitLinks} aria-label="Sports at this school">
-          {basketballTeams.filter((team) => pilotArticles.some((article) => article.school === slug && article.team === team)).map((team) => (
-            <a key={team} href={`#basketball-${team}`}>{teamLabels[team]} ↓</a>
-          ))}
-        </nav>
-        <BasketballSections slug={slug} experiences={[]} />
-      </>}
+      <SchoolProfileNavigation names={nameFacts(slug, profile?.nickname).length > 0}
+        traditions={experiences.length > 0} aroundTown={nearbyPlaces.length > 0}
+        sports={basketball ? getSchoolSportSections(slug, []) : []} rivalries={rivalries.length > 0} />
+      <div className={styles.mainSections}>
       <section className={colorStyles.section} aria-labelledby="school-colors-title">
         <p className={colorStyles.eyebrow}>A shared school identity</p>
         <h2 className={colorStyles.title} id="school-colors-title">The Colors We Wear</h2>
@@ -150,10 +164,17 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
           <SchoolExperienceDiscovery schoolName={school.name} experiences={experiences} />
         </section>
       )}
+      {nearbyPlaces.length > 0 && (
+        <section className={styles.visit} aria-labelledby="school-off-campus">
+          <h2 id="school-off-campus" className={styles.visitHeading}>Around Town</h2>
+          <CampusPlaces places={nearbyPlaces} />
+        </section>
+      )}
+      {basketball && <BasketballSections slug={slug} experiences={[]} />}
       {rivalries.length > 0 && (
-        <section className={styles.visit} aria-labelledby="school-rivalry-heading">
+        <section className={styles.visit} aria-labelledby="school-rivalries-title">
           <p className={styles.visitLabel}>Shared histories</p>
-          <h2 className={styles.visitHeading} id="school-rivalry-heading">Rivalry stories</h2>
+          <h2 className={styles.visitHeading} id="school-rivalries-title">Rivalries</h2>
           {rivalries.map(({ rivalry, opponentName, opponentSlug }) => (
             <div key={rivalry.id}>
               <p>{rivalry.sport}</p>
@@ -163,6 +184,7 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
           ))}
         </section>
       )}
+      </div>
     </main>
   );
 }
