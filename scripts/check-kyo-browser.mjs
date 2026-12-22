@@ -18,6 +18,18 @@ try {
   await page.getByRole("link",{name:"Athlete view"}).click();
   await page.waitForURL("**/know-your-opponent/kansas?sport=women");
   assert.equal(await page.getByRole("heading",{name:"Something to talk about"}).count(),0);
+  // Verify the actual guide controls without sharing externally or opening a print dialog.
+  await page.evaluate(()=>{
+    const captured={share:null,print:0};
+    Object.defineProperty(window,"__kyoControlTest",{value:captured});
+    Object.defineProperty(navigator,"share",{configurable:true,value:async data=>{captured.share=data;}});
+    window.print=()=>{captured.print++;};
+  });
+  await page.getByRole("button",{name:"Share guide"}).click();
+  await page.getByRole("button",{name:"Print one-page guide"}).click();
+  const controls=await page.evaluate(()=>window.__kyoControlTest);
+  assert.equal(controls.share.url,page.url());
+  assert.equal(controls.print,1);
   const checkedDeepLinks = new Set();
   for (const width of [320,390,1440]) {
     await page.setViewportSize({width,height:844});
@@ -120,11 +132,11 @@ try {
       assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" print page count");
     }
   }
-  for (const [slug,sport] of [["brigham-young","men"],["brigham-young","women"],["delaware-state-university","women"]]) {
+  for (const [slug,sport] of schools.flatMap(slug=>["all","football","men","women"].map(sport=>[slug,sport]))) {
     await page.goto(base+"/know-your-opponent/"+slug+"?sport="+sport);
     assert.equal(await page.getByRole("heading",{name:"Something to talk about"}).count(),0);
     const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-"+slug+"-"+sport+"-athlete.pdf"});
     assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" athlete print page count");
   }
-  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 21 canonical deep links; 20 concise content variants; five shared school-fact snapshots; state maps; invalid route; 20 family and 3 athlete one-page PDFs passed.");
+  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 21 canonical deep links; 20 concise content variants; five shared school-fact snapshots; state maps; invalid route; 20 family and 20 athlete one-page PDFs; share and print controls passed.");
 } finally {await browser.close();}
