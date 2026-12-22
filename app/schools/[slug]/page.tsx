@@ -1,3 +1,4 @@
+import SchoolNamesSection from "./SchoolNamesSection";
 import { splitMemberships } from "@/lib/conferences/sportMemberships";
 import { schoolMedia } from "@/lib/schoolMedia";
 import SchoolGallery from "@/components/schools/SchoolGallery";
@@ -255,6 +256,7 @@ export default async function SchoolPage({
       <div className={styles.mainSections}>
         {basketball && <BasketballSections slug={slug} experiences={experiences ?? []} />}
         <SchoolColorsSection schoolSlug={slug} palette={profilePalette} storyTeaser={colorStory ? { ...colorStory.profileTeaser, headline: colorStory.title } : undefined} />
+        <SchoolNamesSection slug={slug} nickname={school.Nickname} />
         <section aria-labelledby="plan-your-visit" className={styles.visit}>
           <h2 id="plan-your-visit">Explore campus and beyond</h2>
           <nav className={styles.visitLinks} aria-label="Explore campus and beyond">

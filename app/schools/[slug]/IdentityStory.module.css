@@ -1,0 +1,22 @@
+.compact { margin-top: 1.5rem; }
+.facts { margin: 0; display: grid; gap: 1rem; overflow-wrap: anywhere; }
+.compact .facts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+.facts div { border-left: 4px solid #d5a14a; padding-left: 1rem; }
+.facts dt { margin-bottom: .2rem; }
+.facts dd { margin: 0; color: #234448; font: bold clamp(1.35rem, 2.4vw, 2rem)/1.2 Georgia, serif; }
+.disclosure { margin-top: 1.5rem; border-top: 1px solid #d9ddd8; color: #234448; scroll-margin-top: 8rem; }
+.disclosure summary { width: fit-content; cursor: pointer; font-weight: 750; padding: 1rem 0 .65rem; }
+.disclosure summary::marker { color: #80561a; }
+.less, .disclosure[open] .read { display: none; }
+.disclosure[open] .less { display: inline; }
+.prose { max-width: 65ch; margin: 1.5rem auto; line-height: 1.75; font-size: clamp(1rem, 1.45vw, 1.13rem); overflow-wrap: anywhere; color: #30474a; }
+.prose p { margin: 1em 0; }
+.prose h3 { font: bold 1.45em/1.24 Georgia, serif; margin: 1.6em 0 .55em; scroll-margin-top: 8rem; color: #234448; }
+.prose ol { list-style: decimal; padding-left: 1.4rem; font-size: 1rem; }
+.prose li { margin: .75rem 0; }
+.references { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; }
+.references a, .prose a, .disclosure summary { color: #234448; text-decoration: underline #a97224; text-underline-offset: .25em; }
+.disclosure :focus-visible, .references a:focus-visible { outline: 3px solid #234448; outline-offset: 4px; }
+.legend { padding: 1.3rem 1.5rem; background: #f4f0e6; border-left: 4px solid #d5a14a; margin: 2rem 0; }
+.legend h3 { margin-top: 0; }
+.legend p:last-child { margin-bottom: 0; }

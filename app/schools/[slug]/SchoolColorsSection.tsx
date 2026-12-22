@@ -1,3 +1,5 @@
+import StoryDisclosure from "./StoryDisclosure";
+import { getSchoolColorStory } from "@/lib/schoolColorStories";
 import Link from "next/link";
 import type { ColorSelection } from "@/lib/schoolColorPresentation";
 import { getColorFeaturePilot, type PilotSwatch } from "@/lib/colorFeaturePilots";
@@ -88,6 +90,7 @@ export default function SchoolColorsSection({
   schoolSlug,
   storyTeaser,
 }: SchoolColorsSectionProps) {
+  const story = getSchoolColorStory(schoolSlug);
   const pilot = getColorFeaturePilot(schoolSlug);
   const athletic = Object.hasOwn(verifiedAthleticColorPalettes, schoolSlug)
     ? verifiedAthleticColorPalettes[schoolSlug as keyof typeof verifiedAthleticColorPalettes]
@@ -149,13 +152,37 @@ export default function SchoolColorsSection({
             <div className={styles.featureStory}>
               <h3 className={styles.featureHeadline}>{headline}</h3>
               {introduction && <p className={styles.featureIntroduction}>{introduction}</p>}
-              {storyTeaser && (
+              {!story && storyTeaser && (
                 <Link className={styles.featureStoryLink} href={storyTeaser.href}>
                   {storyTeaser.linkText}<span aria-hidden="true"> →</span>
                 </Link>
               )}
             </div>
           </div>
+          {story && (
+            <StoryDisclosure id="colors-story" label="The Colors We Wear">
+              {story.sections.map((section) => (
+                <div key={section.id}>
+                  {section.title && <h3>{section.title}</h3>}
+                  {section.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                  {story.royalFeature?.afterSectionId === section.id && (
+                    <aside>
+                      <h3>{story.royalFeature.title}</h3>
+                      <p>{story.royalFeature.description}</p>
+                    </aside>
+                  )}
+                </div>
+              ))}
+              <h3>Sources</h3>
+              <p>{story.sourcesIntroduction}</p>
+              <ol>{story.sources.map((source) => (
+                <li key={source.href}><a href={source.href}>{source.title}</a> — {source.publisher}{source.date && `, ${source.date}`}</li>
+              ))}</ol>
+              <Link className={styles.featureStoryLink} href={story.profileTeaser.href}>
+                {story.profileTeaser.linkText} <span aria-hidden="true">→</span>
+              </Link>
+            </StoryDisclosure>
+          )}
           <details className={styles.aboutColors}>
             <summary>About these colors</summary>
             <div className={styles.aboutContent}>
