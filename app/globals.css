@@ -67,7 +67,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: clamp(12px, 2.2vw, 30px);
+  gap: clamp(12px, 1.2vw, 18px);
 }
 
 .site-nav__links a,
@@ -166,7 +166,7 @@ body {
 }
 
 /* Switch to the menu before the full set of links runs out of room. */
-@media (max-width: 1100px) {
+@media (max-width: 1240px) {
   .site-nav__inner {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;

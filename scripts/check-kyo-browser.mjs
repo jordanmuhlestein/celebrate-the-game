@@ -5,6 +5,33 @@ const schools = ["brigham-young","delaware-state-university","kansas","ohio-stat
 const browser = await chromium.launch({executablePath:process.argv[2] || "/usr/bin/chromium", args:["--no-sandbox"]});
 try {
   const page = await browser.newPage({viewport:{width:390,height:844}});
+  // Discoverability: verify actual primary navigation and the pilot-only
+  // school-profile link, with mobile menu and desktop navigation.
+  for (const width of [320,390,768,1101,1241,1280,1440]) {
+    await page.setViewportSize({width,height:844});
+    await page.goto(base+"/");
+    const primary=page.getByRole("navigation",{name:"Primary navigation"});
+    const menu=primary.getByRole("button",{name:"Menu",exact:true});
+    if (await menu.isVisible()) await menu.click();
+    await primary.getByRole("link",{name:"Know Your Opponent",exact:true}).click();
+    await page.waitForURL("**/know-your-opponent");
+    await page.getByRole("heading",{name:"Know Your Opponent",exact:true}).waitFor();
+    assert.ok(await primary.evaluate(el=>el.scrollWidth<=el.clientWidth+1),"primary navigation overflow "+width);
+    await page.goto(base+"/schools/brigham-young");
+    await page.getByRole("navigation",{name:"Know Your Opponent",exact:true}).getByRole("link").click();
+    await page.waitForURL("**/know-your-opponent/brigham-young");
+    await page.goto(base+"/schools/baylor");
+    assert.equal(await page.getByRole("navigation",{name:"Know Your Opponent",exact:true}).count(),0,"non-pilot school must not advertise a guide");
+  }
+  const savedListPage=await browser.newPage({viewport:{width:1241,height:844}});
+  await savedListPage.addInitScript(()=>localStorage.setItem("ctg-bucket-list-v1",JSON.stringify([{href:"/experiences/cougar-walk",title:"Cougar Walk",category:"Experiences"}])));
+  await savedListPage.goto(base+"/");
+  const savedListNav=savedListPage.getByRole("navigation",{name:"Primary navigation"});
+  await savedListNav.getByRole("link",{name:"My Bucket List"}).waitFor();
+  assert.ok(await savedListNav.evaluate(el=>el.scrollWidth<=el.clientWidth+1),"navigation with saved list");
+  await savedListPage.close();
+  console.log("KYO: seven responsive primary-navigation and profile discovery journeys plus saved Bucket List navigation passed.");
+  await page.setViewportSize({width:390,height:844});
   await page.goto(base+"/know-your-opponent");
   await page.getByLabel("Who are you playing?").selectOption("kansas");
   await page.getByLabel("Sport", {exact:true}).selectOption("men");
