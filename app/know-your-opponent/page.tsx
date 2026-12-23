@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { kyoSchools, kyoHref } from "@/lib/kyo/shared";
+import { getVerifiedSchoolFacts } from "@/lib/schoolFacts/pilot";
 import { GuidePicker } from "./KyoControls";
 import styles from "./Kyo.module.css";
 export const metadata = { title: "Know Your Opponent | Celebrate The Game", description: "Discover the stories and traditions of the school across the court or field." };
@@ -13,7 +14,17 @@ export default function KyoHub() {
     <GuidePicker />
     <section className={styles.panel} aria-labelledby="pilot-schools">
       <h2 id="pilot-schools">Explore the first five schools</h2>
-      <ul className={styles.schoolList}>{kyoSchools.map(s => <li key={s.slug}><Link href={kyoHref(s.slug)}><strong>{s.name} {s.nickname}</strong><span>{s.location} <span aria-hidden="true">→</span></span></Link></li>)}</ul>
+      <ul className={styles.schoolList}>{kyoSchools.map(s => {
+        const conference = getVerifiedSchoolFacts(s.slug)?.conference.name;
+        return <li key={s.slug}><Link href={kyoHref(s.slug)}>
+          <strong>{s.name} {s.nickname}</strong>
+          <span>{s.location}</span>
+          <span className={styles.schoolCardMeta}>
+            {conference && <span className={styles.schoolConference}>{conference}</span>}
+            <span aria-hidden="true">→</span>
+          </span>
+        </Link></li>;
+      })}</ul>
       <p className={styles.note}>This is the first collection of guides. More schools and sports will follow.</p>
     </section>
   </div></main>;

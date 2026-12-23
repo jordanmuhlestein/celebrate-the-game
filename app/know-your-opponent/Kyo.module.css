@@ -1,6 +1,6 @@
 .page{background:#f4f0e6;color:#234448;min-height:65vh;padding:1.25rem 1rem 3rem}
 .shell{max-width:760px;margin:auto;display:grid;gap:1rem}
-.hero{background:#234448;color:#f4f0e6;padding:clamp(1.25rem,5vw,2.75rem);border-radius:1rem 1rem 0 0}
+.hero{background:#234448;color:#f4f0e6;padding:clamp(1.25rem,5vw,2.75rem);border-radius:1rem}
 .hero h1{font-weight:800;font-size:clamp(1.9rem,7vw,3rem);line-height:1.08;margin:.35rem 0 .7rem;overflow-wrap:anywhere}
 .hero p{margin:0;line-height:1.5}
 .kicker{font-size:.85rem;letter-spacing:.09em;text-transform:uppercase;color:#f4dda7;font-weight:700}
@@ -15,6 +15,8 @@
 .panel h2,.story h2,.family h2{font-weight:750;font-size:1.35rem;line-height:1.2;margin-bottom:.55rem}
 .schoolList{display:grid;gap:.6rem;list-style:none;padding:0;margin:1rem 0}
 .schoolList a{display:grid;gap:.25rem;border:1px solid #d5cdbd;border-radius:.5rem;padding:.9rem;background:white}
+.schoolList .schoolConference{font-weight:650;color:#234448}
+.schoolList .schoolCardMeta{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
 .schoolList span,.note{color:#4c6060;font-size:.9rem;line-height:1.5}
 .guide{overflow:hidden}
 .rail{display:flex;height:8px}.rail span{flex:1;border-bottom:1px solid #bbb}
@@ -65,7 +67,7 @@
 }
 
 /* School-first identity within a consistent CTG framework. */
-.hero{padding:0}
+.guide .hero{padding:0;border-radius:1rem 1rem 0 0}
 .brandBand{padding:.75rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.25rem}
 .brandBand .guideLabel{margin:0!important}
 .schoolHero{padding:clamp(1rem,4vw,2rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,120px);align-items:center;gap:.6rem}
@@ -84,7 +86,7 @@
 .mottoFact dd{font-size:1rem}
 .storyLabel{display:block;margin:0 0 .25rem}
 @media print{
-  .hero{padding:0;border-bottom:0}
+  .guide .hero{padding:0;border-bottom:0;border-radius:0}
   .brandBand{padding:0 0 .06in;gap:.15in}
   .schoolHero{background:white!important;color:#234448!important;padding:0 0 .06in;grid-template-columns:minmax(0,1fr) 0.82in}
   .schoolHero h1{font-size:23pt;margin:.02in 0}
