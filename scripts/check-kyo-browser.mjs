@@ -16,6 +16,24 @@ try {
     await primary.getByRole("link",{name:"Know Your Opponent",exact:true}).click();
     await page.waitForURL("**/know-your-opponent");
     await page.getByRole("heading",{name:"Know Your Opponent",exact:true}).waitFor();
+    const hubHeading=page.getByRole("heading",{name:"Know Your Opponent",exact:true});
+    const header=hubHeading.locator("xpath=..");
+    const headerInsets=await header.evaluate(el=>{
+      const bounds=el.getBoundingClientRect();
+      const title=el.querySelector("h1").getBoundingClientRect();
+      const kicker=el.querySelector("p").getBoundingClientRect();
+      const description=el.querySelector("p:last-child").getBoundingClientRect();
+      return {left:title.left-bounds.left,top:kicker.top-bounds.top,bottom:bounds.bottom-description.bottom,right:bounds.right-title.right};
+    });
+    assert.ok(Object.values(headerInsets).every(n=>n>=19),"hub hero padding at "+width);
+    const cards=page.getByRole("region",{name:"Explore the first five schools"}).getByRole("link");
+    assert.equal(await cards.count(),5);
+    for (const [slug,conference] of [["brigham-young","Big 12"],["delaware-state-university","MEAC"],["kansas","Big 12"],["ohio-state","Big Ten"],["south-carolina","SEC"]]) {
+      const card=cards.and(page.locator('a[href="/know-your-opponent/'+slug+'"]'));
+      assert.equal(await card.getByText(conference,{exact:true}).count(),1,slug+" conference");
+      assert.ok(await card.evaluate(el=>el.scrollWidth<=el.clientWidth+1),slug+" card overflow "+width);
+    }
+
     assert.ok(await primary.evaluate(el=>el.scrollWidth<=el.clientWidth+1),"primary navigation overflow "+width);
     await page.goto(base+"/schools/brigham-young");
     await page.getByRole("navigation",{name:"Know Your Opponent",exact:true}).getByRole("link").click();
