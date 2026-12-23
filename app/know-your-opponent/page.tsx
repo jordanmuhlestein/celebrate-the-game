@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { kyoSchools, kyoHref } from "@/lib/kyo/shared";
+import { kyoSchools, kyoHref, hasSwimmingGuide } from "@/lib/kyo/shared";
 import { getVerifiedSchoolFacts } from "@/lib/schoolFacts/pilot";
 import { GuidePicker } from "./KyoControls";
 import styles from "./Kyo.module.css";
@@ -19,7 +19,7 @@ export default function KyoHub() {
         return <li key={s.slug}><Link href={kyoHref(s.slug,s.slug==="arizona" ? "swim" : "all")}>
           <strong>{s.name} {s.nickname}</strong>
           <span>{s.location}</span>
-          {s.slug==="arizona" && <span>Swimming &amp; diving</span>}
+          {hasSwimmingGuide(s.slug) && <span>Swimming &amp; diving</span>}
           <span className={styles.schoolCardMeta}>
             {conference && <span className={styles.schoolConference}>{conference}</span>}
             <span aria-hidden="true">→</span>

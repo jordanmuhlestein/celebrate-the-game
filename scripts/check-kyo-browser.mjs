@@ -150,9 +150,36 @@ try {
     const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-arizona-swim-"+view+".pdf"});
     assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,view+" Arizona print page count");
   }
-  await page.goto(base+"/know-your-opponent/kansas?sport=swim");
+  await page.goto(base+"/know-your-opponent/delaware-state-university?sport=swim");
   assert.equal(await page.getByRole("navigation",{name:"Choose sport"}).getByRole("link",{name:"Swimming & diving"}).count(),0);
   console.log("Arizona: 3 responsive swimming guide/profile journeys, shared facts, picker, reading views and both one-page print variants passed.");
+  for (const [slug,title,venue] of [["brigham-young","A legacy that leaps from the platform","Richards Building Pool"],["kansas","The Jayhawk who taught generations","Robinson Natatorium"]]) {
+    for (const width of [320,390,1440]) {
+      await page.setViewportSize({width,height:844});
+      await page.goto(base+"/know-your-opponent");
+      await page.getByLabel("Who are you playing?").selectOption(slug);
+      await page.getByLabel("Sport",{exact:true}).selectOption("swim");
+      await page.getByRole("button",{name:"Discover your opponent"}).click();
+      await page.waitForURL("**/know-your-opponent/"+slug+"?sport=swim");
+      await page.getByRole("heading",{name:title}).waitFor();
+      assert.ok(await page.getByText("Venue: "+venue,{exact:false}).isVisible());
+      assert.ok(await page.locator("main").evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+      assert.equal(await page.getByRole("img",{name:/Approximate campus location/}).count(),1);
+      assert.equal(await page.getByRole("navigation",{name:"Choose sport"}).getByRole("link",{name:"Football",exact:true}).count(),1);
+      const stories=page.locator("[data-kyo-story] > p:first-of-type");
+      assert.equal(await stories.count(),3);
+      assert.ok((await stories.allTextContents()).join(" ").trim().split(/\s+/).length<=155);
+      await page.getByRole("link",{name:"Family view"}).click();
+      await page.getByRole("heading",{name:"Something to talk about"}).waitFor();
+      assert.match(page.url(),/sport=swim&view=family/);
+    }
+    for(const view of ["athlete","family"]) {
+      await page.goto(base+"/know-your-opponent/"+slug+"?sport=swim"+(view==="family"?"&view=family":""));
+      const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-"+slug+"-swim-"+view+".pdf"});
+      assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+view+" swim print page count");
+    }
+  }
+  console.log("BYU and Kansas: six responsive swimming guides, existing sport links, sport picker, family views and four one-page print variants passed.");
   const checkedDeepLinks = new Set();
   for (const width of [320,390,1440]) {
     await page.setViewportSize({width,height:844});
