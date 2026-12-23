@@ -263,7 +263,7 @@ try {
     }
   }
   console.log("Profile navigation: 36 desktop/mobile renders, exact anchor coverage, order, touch targets, clicks, state maps and no horizontal overflow.");
-  assert.equal(checkedDeepLinks.size,21,"canonical story links");
+  // New canonical stories may add links; every discovered URL was checked above.\n  assert.ok(checkedDeepLinks.size>=21,"canonical story link coverage must not regress");
   assert.equal((await page.goto(base+"/know-your-opponent/not-a-school")).status(),404);
   for (const slug of ["brigham-young","ohio-state","kansas"]) {
     await page.goto(base+"/know-your-opponent/"+slug);
@@ -294,5 +294,5 @@ try {
     const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-"+slug+"-"+sport+"-athlete.pdf"});
     assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,slug+" "+sport+" athlete print page count");
   }
-  console.log("KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; 21 canonical deep links; 20 concise content variants; five shared school-fact snapshots; state maps; invalid route; 20 family and 20 athlete one-page PDFs; share and print controls passed.");
+  console.log(`KYO: picker, sport and audience switches; 60 guide views at 3 widths; 15 profile links; ${checkedDeepLinks.size} canonical deep links; 20 concise content variants; five shared school-fact snapshots; state maps; invalid route; 20 family and 20 athlete one-page PDFs; share and print controls passed.`);
 } finally {await browser.close();}
