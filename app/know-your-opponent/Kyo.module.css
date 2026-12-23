@@ -1,0 +1,109 @@
+.page{background:#f4f0e6;color:#234448;min-height:65vh;padding:1.25rem 1rem 3rem}
+.shell{max-width:760px;margin:auto;display:grid;gap:1rem}
+.hero{background:#234448;color:#f4f0e6;padding:clamp(1.25rem,5vw,2.75rem);border-radius:1rem 1rem 0 0}
+.hero h1{font-weight:800;font-size:clamp(1.9rem,7vw,3rem);line-height:1.08;margin:.35rem 0 .7rem;overflow-wrap:anywhere}
+.hero p{margin:0;line-height:1.5}
+.kicker{font-size:.85rem;letter-spacing:.09em;text-transform:uppercase;color:#f4dda7;font-weight:700}
+.guideLabel{font-size:1rem;font-weight:600;margin-top:.5rem!important}
+.picker,.panel,.guide{background:#fffdf8;border:1px solid #d5cdbd;border-radius:1rem}
+.picker,.panel{padding:1.35rem}
+.picker{display:grid;gap:.6rem}
+.picker label{font-size:.9rem;font-weight:700}
+.picker select{width:100%;min-height:48px;background:white;border:1px solid #899d9e;padding:.65rem;border-radius:.5rem;color:#234448}
+.picker button,.profile{background:#234448;color:#fffdf8;padding:.85rem 1rem;border-radius:.5rem;font-weight:700;text-align:center;min-height:46px;display:block}
+.picker button:disabled{opacity:.5;cursor:not-allowed}
+.panel h2,.story h2,.family h2{font-weight:750;font-size:1.35rem;line-height:1.2;margin-bottom:.55rem}
+.schoolList{display:grid;gap:.6rem;list-style:none;padding:0;margin:1rem 0}
+.schoolList a{display:grid;gap:.25rem;border:1px solid #d5cdbd;border-radius:.5rem;padding:.9rem;background:white}
+.schoolList span,.note{color:#4c6060;font-size:.9rem;line-height:1.5}
+.guide{overflow:hidden}
+.rail{display:flex;height:8px}.rail span{flex:1;border-bottom:1px solid #bbb}
+.body{padding:clamp(1rem,4vw,2rem);display:grid;gap:1rem}
+.colors{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.9rem}
+.colors span{display:inline-flex;gap:.35rem;align-items:center}
+.colors i{display:inline-block;width:1rem;height:1rem;border:1px solid #879293;border-radius:50%}
+.tabs{display:flex;flex-wrap:wrap;gap:.4rem}
+.tabs a,.actions button{border:1px solid #75898a;border-radius:.4rem;min-height:44px;padding:.65rem .8rem;display:flex;align-items:center;justify-content:center;font-size:.9rem;font-weight:600;background:white;color:#234448}
+.tabs a[aria-current="page"]{background:#234448;color:#fffdf8;border-color:#234448}
+.story{border-top:1px solid #d5cdbd;padding-top:1rem;overflow-wrap:anywhere}
+.story p,.family p{line-height:1.65;color:#263e40;font-size:1rem}
+.readMore,.sources a,.noPrint a{text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.readMore{display:inline-block;margin-top:.5rem}
+.sources{font-size:.78rem;color:#455a5b;margin-top:.5rem;line-height:1.5}
+.venue{font-weight:650;margin-top:.6rem}
+.family{background:#f4f0e6;border-left:4px solid #d5a14a;padding:1rem}
+.motto{text-align:center;font-size:.87rem;font-weight:650;line-height:1.5}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+.actions span{font-size:.9rem}
+.manualLink{flex:1 0 100%;min-width:0;display:grid;gap:.25rem}
+.manualLink label{font-size:.9rem;font-weight:700}
+.manualLink input{width:100%;min-height:44px;padding:.65rem;border:1px solid #75898a;border-radius:.4rem;background:white;color:#234448}
+.manualLink input:focus-visible{outline:3px solid #825716;outline-offset:3px}
+.printSport{display:none}
+.page :is(a,button,select):focus-visible{outline:3px solid #825716;outline-offset:3px}
+@media (min-width:620px){.schoolList{grid-template-columns:repeat(2,1fr)}}
+@media print{
+  @page{size:letter;margin:.5in}
+  :global(body:has([data-kyo-print]))>*:not(:global(#main-content)){display:none!important}
+  :global(body:has([data-kyo-print])) :global(.site-nav),:global(body:has([data-kyo-print])) :global(footer),:global(body:has([data-kyo-print])) :global(.skip-link){display:none!important}
+  .page{background:white;color:#234448;padding:0;min-height:0}
+  .shell{max-width:none;display:block}
+  .guide{border:0;border-radius:0;overflow:visible}
+  .hero{border-radius:0;background:white;color:#234448;border-bottom:2px solid #234448;padding:0 0 .1in}
+  .hero h1{font-size:26pt}.kicker{color:#234448;font-size:9pt}.guideLabel{font-size:12pt}
+  .rail,.tabs,.actions,.noPrint,.profile{display:none}
+  .readMore{font-size:9pt;margin-top:.04in}
+  .body{padding:.1in 0 0;gap:.08in}
+  .story{padding-top:.09in;break-inside:avoid}
+  .story h2,.family h2{font-size:15pt;margin:0 0 .04in}
+  .story p,.family p{font-size:10pt;line-height:1.35}
+  .sources{font-size:8pt;line-height:1.25}
+  .colors,.motto,.printSport{font-size:9pt}
+  .printSport{display:block;overflow-wrap:anywhere}
+  .printSport a{text-decoration:underline;text-underline-offset:2px}
+  .family{padding:.09in .12in;break-inside:avoid}
+}
+
+/* School-first identity within a consistent CTG framework. */
+.hero{padding:0}
+.brandBand{padding:.75rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.25rem}
+.brandBand .guideLabel{margin:0!important}
+.schoolHero{padding:clamp(1rem,4vw,2rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,120px);align-items:center;gap:.6rem}
+.stateMap{display:flex;justify-content:center;align-items:center}
+.stateMap svg{width:100%;height:auto;max-width:120px}
+.logoSlot:empty{display:none}
+.colorRibbon{display:flex;min-height:42px;flex-wrap:wrap;border-bottom:1px solid #d5cdbd}
+.colorRibbon span{flex:1;min-width:75px;text-align:center;padding:.65rem .35rem;font-size:.88rem;font-weight:750}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:0}
+.facts>div{border:1px solid #d5cdbd;background:#f4f0e6;padding:.7rem .8rem;border-radius:.55rem;overflow-wrap:anywhere}
+.facts dt,.storyLabel{font-size:.72rem!important;text-transform:uppercase;letter-spacing:.07em;font-weight:750;color:#455a5b}
+.facts dd{font-size:1.18rem;font-weight:750;line-height:1.35;margin:.25rem 0 0}
+.facts small{display:block;font-size:.77rem;line-height:1.45;font-weight:400;margin-top:.2rem}
+.facts a{text-decoration:underline;text-underline-offset:2px}
+.mottoFact{grid-column:1/-1}
+.mottoFact dd{font-size:1rem}
+.storyLabel{display:block;margin:0 0 .25rem}
+@media print{
+  .hero{padding:0;border-bottom:0}
+  .brandBand{padding:0 0 .06in;gap:.15in}
+  .schoolHero{background:white!important;color:#234448!important;padding:0 0 .06in;grid-template-columns:minmax(0,1fr) 0.82in}
+  .schoolHero h1{font-size:23pt;margin:.02in 0}
+  .schoolHero p{font-size:10pt}
+  .stateMap svg{max-height:.75in}
+  .logoSlot{display:none!important}
+  .colorRibbon{min-height:0;border:1px solid #ccc}
+  .colorRibbon span{min-width:0;font-size:8pt;padding:.045in}
+  .facts{grid-template-columns:repeat(4,minmax(0,1fr));gap:.045in}
+  .facts>div{padding:.045in;border-radius:0}
+  .facts dt,.storyLabel{font-size:7pt!important}
+  .facts dd{font-size:10pt;margin:0}
+  .facts small{font-size:7.5pt;line-height:1.15;margin-top:0}
+  .mottoFact{grid-column:1/-1}
+  .mottoFact dd{font-size:9pt}
+  .story h2,.family h2{font-size:13pt;margin:0 0 .025in}
+  .story p,.family p{font-size:9.5pt;line-height:1.28}
+  .story{padding-top:.055in}
+  .body{gap:.055in;padding:.06in 0}
+  .sources{font-size:7.5pt;margin-top:.035in}
+  .family{padding:.05in .1in}
+}

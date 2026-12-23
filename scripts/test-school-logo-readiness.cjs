@@ -150,3 +150,13 @@ test("stable text marks retain familiar shorthand and can repeat", () => {
     assert.equal(schoolFallbackLabels[slug], label);
   }
 });
+
+test("KYO requires express website-use and asset permission; print stays excluded", () => {
+  assert.equal(resolve(license(), "kyo"), null);
+  assert.equal(resolve(license({ permittedUses: ["kyo"] }), "kyo"), null);
+  const explicit=license({ permittedUses:["kyo"], assets:[{...license().assets[0],permittedUses:["kyo"]}] });
+  assert.ok(resolve(explicit,"kyo"));
+  assert.equal(resolve(explicit,"print"),null);
+  const css=fs.readFileSync(path.join(__dirname,"..","app/know-your-opponent/Kyo.module.css"),"utf8");
+  assert.match(css,/\.logoSlot\{display:none!important\}/);
+});

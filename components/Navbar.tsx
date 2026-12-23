@@ -10,6 +10,7 @@ import { useSchoolBrandAccent } from "./SchoolBrandAccent";
 const navigationLinks = [
   { href: "/", label: "Home" },
   { href: "/schools", label: "Schools" },
+  { href: "/know-your-opponent", label: "Know Your Opponent" },
   { href: "/rivalries", label: "Rivalries" },
   { href: "/experiences", label: "Experiences" },
   { href: "/conferences", label: "Conferences" },

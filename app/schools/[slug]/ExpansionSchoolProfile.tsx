@@ -7,6 +7,7 @@ import {getSchoolMotto} from "@/lib/schoolFacts/mottos";
 import {stateMapFor} from "@/lib/schoolFacts/stateMap";
 import StateCampusMap from "@/components/schools/StateCampusMap";
 import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/schoolFacts/pilot";
+import { isKyoSchool, kyoHref } from "@/lib/kyo/shared";
 import SchoolNamesSection from "./SchoolNamesSection";
 import { getPilotRivalriesForSchool } from "@/lib/rivalries/verifiedPilots";
 import { getFullRivalryArticle } from "@/lib/rivalries/fullArticles";
@@ -121,6 +122,7 @@ export default async function ExpansionSchoolProfile({ school }: { school: Retur
       <SchoolProfileNavigation names={nameFacts(slug, profile?.nickname).length > 0}
         traditions={experiences.length > 0} aroundTown={nearbyPlaces.length > 0}
         sports={basketball ? getSchoolSportSections(slug, []) : []} rivalries={rivalries.length > 0} />
+      {isKyoSchool(school.slug) && <nav className={styles.visitLinks} aria-label="Know Your Opponent"><Link href={kyoHref(school.slug)}>Know Your Opponent →</Link></nav>}
       <div className={styles.mainSections}>
       <section className={colorStyles.section} aria-labelledby="school-colors-title">
         <p className={colorStyles.eyebrow}>A shared school identity</p>

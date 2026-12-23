@@ -5,6 +5,7 @@ import {getSchoolMotto} from "@/lib/schoolFacts/mottos";
 import {stateMapFor} from "@/lib/schoolFacts/stateMap";
 import StateCampusMap from "@/components/schools/StateCampusMap";
 import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/schoolFacts/pilot";
+import { isKyoSchool, kyoHref } from "@/lib/kyo/shared";
 import SchoolNamesSection from "./SchoolNamesSection";
 import { splitMemberships } from "@/lib/conferences/sportMemberships";
 import { schoolMedia } from "@/lib/schoolMedia";
@@ -265,6 +266,7 @@ export default async function SchoolPage({
       </header>
       <SchoolProfileNavigation names={nameFacts(slug, school.Nickname).length > 0} traditions aroundTown
         sports={basketball ? getSchoolSportSections(slug, experiences ?? []) : []} rivalries />
+      {isKyoSchool(slug) && <nav className={styles.visitLinks} aria-label="Know Your Opponent"><Link href={kyoHref(slug)}>Know Your Opponent →</Link></nav>}
       <div className={styles.mainSections}>
         <SchoolColorsSection schoolSlug={slug} palette={profilePalette} storyTeaser={colorStory ? { ...colorStory.profileTeaser, headline: colorStory.title } : undefined} />
         <SchoolNamesSection slug={slug} nickname={school.Nickname} />
