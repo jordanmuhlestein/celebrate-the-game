@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { kyoHref, kyoSchools, kyoSports, type KyoSport } from "@/lib/kyo/shared";
+import { kyoHref, kyoSchools, sportsForSchool, readKyoSport, type KyoSport } from "@/lib/kyo/shared";
 import styles from "./Kyo.module.css";
 
 export function GuidePicker() {
@@ -10,13 +10,13 @@ export function GuidePicker() {
   const router = useRouter();
   return <div className={styles.picker}>
     <label htmlFor="kyo-school">Who are you playing?</label>
-    <select id="kyo-school" value={school} onChange={e => setSchool(e.target.value)}>
+    <select id="kyo-school" value={school} onChange={e => { const slug=e.target.value; setSchool(slug); setSport(slug==="arizona" ? "swim" : readKyoSport(sport,slug)); }}>
       <option value="">Choose a school</option>
       {kyoSchools.map(s => <option key={s.slug} value={s.slug}>{s.name} {s.nickname}</option>)}
     </select>
     <label htmlFor="kyo-sport">Sport</label>
     <select id="kyo-sport" value={sport} onChange={e => setSport(e.target.value as KyoSport)}>
-      {kyoSports.map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+      {sportsForSchool(school).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
     </select>
     <button type="button" disabled={!school} onClick={() => router.push(kyoHref(school, sport))}>Discover your opponent</button>
   </div>;

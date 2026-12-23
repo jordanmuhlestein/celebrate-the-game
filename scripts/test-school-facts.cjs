@@ -18,7 +18,7 @@ const map=loadTs("lib/schoolFacts/stateMap.ts",{"./pilot":lib,"./stateOutlines.j
 const mottos=loadTs("lib/schoolFacts/mottos.ts",{"./pilot":lib});
 const elevationData=require("../lib/schoolFacts/campusElevations.json");
 const elevation=loadTs("lib/schoolFacts/elevation.ts",{"./campusLocations.json":locations,"./campusElevations.json":elevationData,"./pilot":lib});
-const slugs=["brigham-young","delaware-state-university","kansas","ohio-state","south-carolina"];
+const slugs=["arizona","brigham-young","delaware-state-university","kansas","ohio-state","south-carolina"];
 test("verified shared facts exist only for reviewed schools and preserve sources",()=>{
   for(const slug of slugs){
     const f=lib.getVerifiedSchoolFacts(slug);
@@ -85,4 +85,15 @@ test("all campus elevations are source-backed, match locator coordinates, and pr
     }
   }
   assert.equal(elevation.getCampusElevation("not-a-school"),undefined);
+});
+
+test("Arizona shares verified enrollment, seal motto and campus elevation",()=>{
+  const f=lib.getVerifiedSchoolFacts("arizona");
+  assert.equal(f.enrollment.count,67714);
+  assert.match(f.enrollment.scope,/Global Campus/);
+  assert.equal(mottos.getSchoolMotto("arizona","Bear Down").text,"Sursum");
+  assert.equal(mottos.getSchoolMotto("arizona","Bear Down").translation,"Upwards");
+  assert.equal(elevation.getCampusElevation("arizona").elevationFeet,2440);
+  assert.equal(f.location.latitude,locations.arizona.latitude);
+  assert.equal(f.location.longitude,locations.arizona.longitude);
 });

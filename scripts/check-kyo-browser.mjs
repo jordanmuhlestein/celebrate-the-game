@@ -26,14 +26,17 @@ try {
       return {left:title.left-bounds.left,top:kicker.top-bounds.top,bottom:bounds.bottom-description.bottom,right:bounds.right-title.right};
     });
     assert.ok(Object.values(headerInsets).every(n=>n>=19),"hub hero padding at "+width);
-    const cards=page.getByRole("region",{name:"Explore the first five schools"}).getByRole("link");
-    assert.equal(await cards.count(),5);
+    const cards=page.getByRole("region",{name:"Explore opponent guides"}).getByRole("link");
+    assert.equal(await cards.count(),6);
     for (const [slug,conference] of [["brigham-young","Big 12"],["delaware-state-university","MEAC"],["kansas","Big 12"],["ohio-state","Big Ten"],["south-carolina","SEC"]]) {
       const card=cards.and(page.locator('a[href="/know-your-opponent/'+slug+'"]'));
       assert.equal(await card.getByText(conference,{exact:true}).count(),1,slug+" conference");
       assert.ok(await card.evaluate(el=>el.scrollWidth<=el.clientWidth+1),slug+" card overflow "+width);
     }
 
+    const arizonaCard=cards.and(page.locator('a[href="/know-your-opponent/arizona?sport=swim"]'));
+    assert.equal(await arizonaCard.getByText("Big 12",{exact:true}).count(),1);
+    assert.equal(await arizonaCard.getByText("Swimming & diving",{exact:true}).count(),1);
     assert.ok(await primary.evaluate(el=>el.scrollWidth<=el.clientWidth+1),"primary navigation overflow "+width);
     await page.goto(base+"/schools/brigham-young");
     await page.getByRole("navigation",{name:"Know Your Opponent",exact:true}).getByRole("link").click();
@@ -107,6 +110,49 @@ try {
   await page.getByLabel("Guide link",{exact:true}).focus();
   assert.equal(await page.getByLabel("Guide link",{exact:true}).evaluate(el=>el.selectionEnd-el.selectionStart),canonical.length);
   console.log("KYO sharing: native, clipboard, no-native-share, cancellation and denied clipboard/manual selection passed.");
+  for (const width of [320,390,1440]) {
+    await page.setViewportSize({width,height:844});
+    await page.goto(base+"/know-your-opponent");
+    await page.getByLabel("Who are you playing?").selectOption("arizona");
+    assert.equal(await page.getByLabel("Sport",{exact:true}).inputValue(),"swim");
+    assert.deepEqual(await page.getByLabel("Sport",{exact:true}).locator("option").evaluateAll(options=>options.map(o=>o.value)),["all","swim"]);
+    await page.getByRole("button",{name:"Discover your opponent"}).click();
+    await page.waitForURL("**/know-your-opponent/arizona?sport=swim");
+    await page.getByRole("heading",{name:"Two titles, one unforgettable spring"}).waitFor();
+    assert.equal(await page.getByRole("img",{name:/Approximate campus location/}).count(),1);
+    assert.ok(await page.locator("main").evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+    const facts={};
+    for (const label of ["Enrollment","Campus-area elevation","University motto"]) {
+      facts[label]=(await page.getByText(label,{exact:true}).locator("xpath=following-sibling::dd").innerText()).replace(/\s+/g," ").trim();
+    }
+    assert.match(facts.Enrollment,/67,714.*Global Campus/);
+    assert.equal(facts["University motto"],"Sursum Upwards");
+    assert.match(facts["Campus-area elevation"],/2,440/);
+    await page.getByRole("link",{name:"Family view"}).click();
+    await page.getByRole("heading",{name:"Something to talk about"}).waitFor();
+    assert.match(page.url(),/sport=swim&view=family/);
+    await page.getByRole("link",{name:"Athlete view"}).click();
+    await page.waitForURL("**/know-your-opponent/arizona?sport=swim");
+    if(width!==320) await page.screenshot({path:"/tmp/kyo-arizona-"+width+".png",fullPage:true});
+    await page.getByRole("link",{name:"Explore the full Arizona profile"}).click();
+    await page.waitForURL("**/schools/arizona");
+    for (const label of ["Enrollment","Campus-area elevation","Motto"]) {
+      const actual=(await page.getByRole("complementary",{name:"School Snapshot"}).getByText(label,{exact:true}).locator("xpath=following-sibling::dd").innerText()).replace(/\s+/g," ").trim();
+      assert.equal(actual,facts[label==="Motto"?"University motto":label]);
+    }
+    assert.ok(await page.locator("main").evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+    await page.getByRole("navigation",{name:"Know Your Opponent",exact:true}).getByRole("link").click();
+    await page.getByRole("link",{name:"Swimming & diving",exact:true}).click();
+    await page.getByRole("heading",{name:"Two titles, one unforgettable spring"}).waitFor();
+  }
+  for(const view of ["athlete","family"]) {
+    await page.goto(base+"/know-your-opponent/arizona?sport=swim"+(view==="family"?"&view=family":""));
+    const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true,path:"/tmp/kyo-arizona-swim-"+view+".pdf"});
+    assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)||[]).length,1,view+" Arizona print page count");
+  }
+  await page.goto(base+"/know-your-opponent/kansas?sport=swim");
+  assert.equal(await page.getByRole("navigation",{name:"Choose sport"}).getByRole("link",{name:"Swimming & diving"}).count(),0);
+  console.log("Arizona: 3 responsive swimming guide/profile journeys, shared facts, picker, reading views and both one-page print variants passed.");
   const checkedDeepLinks = new Set();
   for (const width of [320,390,1440]) {
     await page.setViewportSize({width,height:844});

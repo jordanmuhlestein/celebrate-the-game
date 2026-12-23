@@ -8,12 +8,20 @@ export type Source = { label: string; href: string };
 type SchoolFacts = {
   enrollment: { count: number; period: string; scope: string; approximate?: boolean; source: Source };
   motto: { text: string; translation?: string; source: Source };
-  location: { state: "UT"|"DE"|"KS"|"OH"|"SC"; latitude: number; longitude: number; elevationFeet: number; reference: string; source: Source };
+  location: { state: "UT"|"DE"|"KS"|"OH"|"SC"|"AZ"; latitude: number; longitude: number; elevationFeet: number; reference: string; source: Source };
   mascot: { name: string; source: Source };
   conference: { name: string; source: Source };
   nicknameStory: { title: string; text: string; source: Source };
 };
 const facts: Readonly<Record<string, SchoolFacts>> = {
+  "arizona": {
+    mascot: {name:"Wilbur and Wilma Wildcat",source:{label:"University of Arizona: Spirit and traditions",href:"https://www.arizona.edu/campus-life/spirit-traditions"}},
+    conference: {name:"Big 12",source:{label:"Big 12 membership",href:"https://big12sports.com/news/2019/7/31/big-12-conference.aspx"}},
+    enrollment: {count:67714,period:"Fall 2026",scope:"All campuses, Arizona Online and UA Global Campus",source:{label:"University of Arizona: Fall enrollment",href:"https://news.arizona.edu/news/enrollment-u-sees-major-gains-academic-quality-preparedness-access-arizonans"}},
+    motto: {text:"Sursum",translation:"Upwards",source:{label:"University of Arizona: The university seal",href:"https://marcom.arizona.edu/resources/presidential-assets"}},
+    location: {state:"AZ",latitude:32.232672,longitude:-110.950815,elevationFeet:2440,reference:"Campus locator point · USGS 3DEP terrain",source:{label:"USGS 3D Elevation Program",href:"https://www.usgs.gov/3d-elevation-program/about-3dep-products-services"}},
+    nicknameStory: {title:"When Tigers met Wildcats",text:"In 1914, a writer covering Arizona’s game against Occidental compared the team’s determination to wildcats. The nickname stuck. Years later, costumed mascots Wilbur and Wilma even celebrated their wedding at a game in 1986.",source:{label:"University of Arizona: Wildcat history",href:"https://news.arizona.edu/employee-news/look-wildcat-history-universitys-founding-homecoming-2021"}},
+  },
   "brigham-young": {
     mascot:{"name": "Cosmo the Cougar", "source": {"label": "BYU Magazine: History of the Cosmos", "href": "https://magazine.byu.edu/article/history-cosmos/"}},
     conference:{"name": "Big 12", "source": {"label": "Big 12 membership", "href": "https://big12sports.com/news/2019/7/31/big-12-conference.aspx"}},
