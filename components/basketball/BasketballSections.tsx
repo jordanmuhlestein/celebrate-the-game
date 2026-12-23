@@ -8,6 +8,7 @@ import { teamNames } from "@/lib/basketball/team-names";
 import styles from "./BasketballSections.module.css";
 
 const identityLinks: Record<string, Record<string, string>> = {
+  tennessee: { "basketball-women": "names-the-lady-vols" },
   "penn-state": { "basketball-women": "names-meet-the-lady-lions" },
   hawaii: { "basketball-women": "names-the-rainbow-wahine" },
   "nevada---las-vegas": {
