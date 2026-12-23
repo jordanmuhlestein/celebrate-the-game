@@ -9,8 +9,10 @@ export const kyoSchools = [
 
 export const kyoSports = [["all", "School culture"], ["football", "Football"], ["men", "Men’s basketball"], ["women", "Women’s basketball"], ["swim", "Swimming & diving"]] as const;
 export type KyoSport = typeof kyoSports[number][0];
+const swimmingSchools = new Set(["arizona", "brigham-young", "kansas"]);
+export const hasSwimmingGuide = (slug: string) => swimmingSchools.has(slug);
 export function sportsForSchool(slug: string) {
-  return kyoSports.filter(([key]) => !slug || key === "all" || (slug === "arizona" ? key === "swim" : key !== "swim"));
+  return kyoSports.filter(([key]) => !slug || key === "all" || (key === "swim" ? hasSwimmingGuide(slug) : slug !== "arizona"));
 }
 export const readKyoSport = (value: unknown, slug = ""): KyoSport => sportsForSchool(slug).some(([key]) => key === value) ? value as KyoSport : "all";
 export const isKyoSchool = (slug: string) => kyoSchools.some(school => school.slug === slug);

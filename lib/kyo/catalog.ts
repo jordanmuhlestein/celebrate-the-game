@@ -55,6 +55,25 @@ export function guideFor(slug: string, sport: KyoSport) {
       {label:"Arizona Athletics: Hillenbrand Aquatic Center",href:"https://arizonawildcats.com/sports/2019/1/31/facilities-hillenbrand-aquatic-center"},
     ],
   };
+  else if (sport === "swim" && slug === "brigham-young") featured = {
+    title: "A legacy that leaps from the platform",
+    text: "BYU’s Courtney Nelson Murrell won consecutive NCAA platform diving championships in 1990 and 1991, and Vanessa Bergman Thelin won the one-meter title in 1994. In 2024, more than 20 alumni returned to the Richards Building Pool to meet the next generation of Cougars.",
+    venue: "Richards Building Pool",
+    sources: [
+      {label:"BYU Athletics: women’s NCAA championship results",href:"https://byucougars.com/womens-swim-and-dive-ncaa-championships-results"},
+      {label:"BYU Athletics: alumni return to the pool",href:"https://byucougars.com/news/2024/09/21/swim-and-dive-welcomes-home-alumni-showcases-2024-25-team"},
+      {label:"BYU Athletics: swimming and diving facilities",href:"https://byucougars.com/swimming-and-diving-facilities"},
+    ],
+  };
+  else if (sport === "swim" && slug === "kansas") featured = {
+    title: "The Jayhawk who taught generations",
+    text: "Maureen Sheehan captained Kansas, twice earned All-America honors in the AIAW era and helped the Jayhawks to four Big Eight championships. After her time in Lawrence, she spent decades serving the swimming community as a coach, helping young swimmers who would later become Olympians.",
+    venue: "Robinson Natatorium (women’s swimming and diving)",
+    sources: [
+      {label:"Kansas Athletics: remembering Maureen Sheehan",href:"https://kuathletics.com/news/2024/4/2/kansas-swimming-legend-maureen-mo-sheehan-passes"},
+      {label:"Kansas Athletics: Robinson Natatorium",href:"https://kuathletics.com/sports/2024/4/23/robinson-natatorium"},
+    ],
+  };
   else if (sport === "football") featured = football[slug];
   else if ((sport === "men" || sport === "women") && hasBasketballCoverage(slug)) {
     const article = pilotArticles.find(a => a.school === slug && a.team === sport);
