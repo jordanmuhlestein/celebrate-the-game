@@ -46,7 +46,16 @@ export function guideFor(slug: string, sport: KyoSport) {
   // Keep verified venue context even when the full experience comes from another CTG collection.
   const arena: Record<string,string> = { "brigham-young": "Marriott Center", "kansas": "Allen Fieldhouse", "delaware-state-university": "Memorial Hall / Bayhealth Court" };
   let featured: KyoStory | undefined;
-  if (sport === "football") featured = football[slug];
+  if (sport === "swim" && slug === "arizona") featured = {
+    title: "Two titles, one unforgettable spring",
+    text: "In 2008, Arizona’s women won the university’s first NCAA swimming team title. One week later, the men earned their own championship, finishing with a victory in the 400 freestyle relay.",
+    venue: "Hillenbrand Aquatic Center (outdoor pool)",
+    sources: [
+      {label:"Arizona Athletics: 2008 championship team",href:"https://arizonawildcats.com/sports/2014/2/19/209411210"},
+      {label:"Arizona Athletics: Hillenbrand Aquatic Center",href:"https://arizonawildcats.com/sports/2019/1/31/facilities-hillenbrand-aquatic-center"},
+    ],
+  };
+  else if (sport === "football") featured = football[slug];
   else if ((sport === "men" || sport === "women") && hasBasketballCoverage(slug)) {
     const article = pilotArticles.find(a => a.school === slug && a.team === sport);
     const experience = pilotExperiences.find(e => e.school === slug && e.sports.includes(sport));

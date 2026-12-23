@@ -2,7 +2,7 @@ import {getCampusElevation} from "@/lib/schoolFacts/elevation";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { guideFor, type KyoStory } from "@/lib/kyo/catalog";
-import { isKyoSchool, kyoHref, kyoSchools, kyoSports, readKyoSport } from "@/lib/kyo/shared";
+import { isKyoSchool, kyoHref, kyoSchools, kyoSports, sportsForSchool, readKyoSport } from "@/lib/kyo/shared";
 import { GuideActions } from "../KyoControls";
 import styles from "../Kyo.module.css";
 import {getVerifiedSchoolFacts,formatEnrollment,formatElevation} from "@/lib/schoolFacts/pilot";
@@ -28,7 +28,7 @@ function Story({story, label}: {story: KyoStory; label: string}) {
 export default async function Guide({params,searchParams}: Props) {
   const {slug}=await params;
   if (!isKyoSchool(slug)) notFound();
-  const query=await searchParams, sport=readKyoSport(query.sport), family=query.view==="family";
+  const query=await searchParams, sport=readKyoSport(query.sport,slug), family=query.view==="family";
   const guideHref=kyoHref(slug,sport,family);
   const guide=guideFor(slug,sport);
   if (!guide) notFound();
@@ -67,11 +67,11 @@ export default async function Guide({params,searchParams}: Props) {
           </>}
           {sport!=="all" && facts && <div className={styles.mottoFact}><dt>Conference</dt><dd><a href={facts.conference.source.href}>{facts.conference.name}</a></dd></div>}
         </dl>
-        <nav className={styles.tabs} aria-label="Choose sport">{kyoSports.map(([key,label])=><Link key={key} aria-current={sport===key?"page":undefined} href={kyoHref(slug,key,family)}>{label}</Link>)}</nav>
+        <nav className={styles.tabs} aria-label="Choose sport">{sportsForSchool(slug).map(([key,label])=><Link key={key} aria-current={sport===key?"page":undefined} href={kyoHref(slug,key,family)}>{label}</Link>)}</nav>
         <p className={styles.printSport}>{kyoSports.find(([key])=>key===sport)?.[1]}</p>
         <Story story={colorSection} label="The Colors We Wear"/>
         {names && <Story story={{title:names.title,text:names.text,sources:[names.source],href:canonicalNameStory?profileHref+"#names-story":undefined,linkLabel:"Explore the full mascot story"}} label="The Names We Cheer"/>}
-        {featured ? <Story story={featured} label="On Game Day"/> : sport!=="all" ? <p className={styles.note}>A dedicated story for this sport is still in preparation. Explore the school profile for more.</p> : null}
+        {featured ? <Story story={featured} label={sport==="swim" ? "In the Pool" : "On Game Day"}/> : sport!=="all" ? <p className={styles.note}>A dedicated story for this sport is still in preparation. Explore the school profile for more.</p> : null}
         <nav className={styles.tabs} aria-label="Choose reading view">
           <Link href={kyoHref(slug,sport)} aria-current={!family?"page":undefined}>Athlete view</Link>
           <Link href={kyoHref(slug,sport,true)} aria-current={family?"page":undefined}>Family view</Link>

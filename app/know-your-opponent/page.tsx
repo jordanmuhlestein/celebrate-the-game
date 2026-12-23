@@ -3,7 +3,7 @@ import { kyoSchools, kyoHref } from "@/lib/kyo/shared";
 import { getVerifiedSchoolFacts } from "@/lib/schoolFacts/pilot";
 import { GuidePicker } from "./KyoControls";
 import styles from "./Kyo.module.css";
-export const metadata = { title: "Know Your Opponent | Celebrate The Game", description: "Discover the stories and traditions of the school across the court or field." };
+export const metadata = { title: "Know Your Opponent | Celebrate The Game", description: "Discover the stories and traditions of the school across the court, field or pool." };
 export default function KyoHub() {
   return <main className={styles.page}><div className={styles.shell}>
     <header className={styles.hero}>
@@ -13,12 +13,13 @@ export default function KyoHub() {
     </header>
     <GuidePicker />
     <section className={styles.panel} aria-labelledby="pilot-schools">
-      <h2 id="pilot-schools">Explore the first five schools</h2>
+      <h2 id="pilot-schools">Explore opponent guides</h2>
       <ul className={styles.schoolList}>{kyoSchools.map(s => {
         const conference = getVerifiedSchoolFacts(s.slug)?.conference.name;
-        return <li key={s.slug}><Link href={kyoHref(s.slug)}>
+        return <li key={s.slug}><Link href={kyoHref(s.slug,s.slug==="arizona" ? "swim" : "all")}>
           <strong>{s.name} {s.nickname}</strong>
           <span>{s.location}</span>
+          {s.slug==="arizona" && <span>Swimming &amp; diving</span>}
           <span className={styles.schoolCardMeta}>
             {conference && <span className={styles.schoolConference}>{conference}</span>}
             <span aria-hidden="true">→</span>
